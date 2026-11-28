@@ -25,4 +25,4 @@ created: 2026-11-28T10:34:15.257Z
 
 # Un'interpolazione perfetta può generalizzare bene
 
-La curva del rischio classica a forma di U dice che oltre una certa complessità il modello peggiora sui dati nuovi. Nelle reti profonde, però, si osserva una seconda discesa: superata una soglia di parametri, l'errore sui dati di test torna a calare anche quando il training error è zero. Secondo l'autore, una ragione è che un modello più grande può trovare funzioni interpolanti con norma minore, quindi in un certo senso più semplici, e che il numero di parametri non misura bene il bias induttivo.
+La curva del rischio classica a forma di U dice che oltre una certa complessità il modello peggiora sui dati nuovi. Nelle reti profonde, però, si osserva una seconda discesa: superata una soglia di parametri, l'errore sui dati di test torna a calare anche quando l'errore di addestramento è zero. Secondo l'autrice, una ragione è che un modello più grande può trovare funzioni interpolanti con norma minore, quindi in un certo senso più semplici, e che il numero di parametri non misura bene il bias induttivo.

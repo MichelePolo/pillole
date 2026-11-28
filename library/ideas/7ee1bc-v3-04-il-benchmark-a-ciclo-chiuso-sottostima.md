@@ -12,6 +12,7 @@ source:
   id: 7ee1bc77600b
   lang: en
   title: Some latency measurement pitfalls
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/latency-pitfalls/
 anchor: they effectively send a single request, wait for it to come back, and then send another request

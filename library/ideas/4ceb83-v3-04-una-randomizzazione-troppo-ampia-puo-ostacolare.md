@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.998Z
 
 # Una randomizzazione troppo ampia può ostacolare l'apprendimento
 
-Secondo l'autore, la randomizzazione uniforme richiede intervalli scelti a mano, spesso con esperienza di dominio e vari tentativi. Intervalli troppo larghi possono produrre configurazioni irrealistiche o infattibili, che rendono più difficile trovare una politica efficace. Questo motiva le versioni guidate della randomizzazione, che usano il feedback del compito, dati reali o il simulatore per scegliere le variazioni più utili invece di campionarle in modo cieco.
+Secondo l'autrice, la randomizzazione uniforme richiede intervalli scelti a mano, spesso con esperienza di dominio e vari tentativi. Intervalli troppo larghi possono produrre configurazioni irrealistiche o infattibili, che rendono più difficile trovare una politica efficace. Questo motiva le versioni guidate della randomizzazione, che usano il feedback del compito, dati reali o il simulatore per scegliere le variazioni più utili invece di campionarle in modo cieco.

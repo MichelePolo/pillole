@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.991Z
 
 # Freud ridusse la malinconia a ferita dell'io
 
-Secondo l'autore, Freud distingue il lutto dalla melanconia per la presenza o l'assenza di una causa nota. Nel lutto è il mondo a impoverirsi, nella melanconia è l'io stesso a essere svuotato, e questo rende la malinconia una condizione abnorme da curare con la terapia. Per Földényi questa separazione è artificiosa: riducendo il mondo a oggetto neutro, Freud avrebbe sacrificato la profondità che la malinconia aveva assunto in due secoli di cultura europea. Va letta come tesi critica dell'autore, non come giudizio neutrale.
+Secondo l'autore, Freud distingue il lutto dalla melanconia per la presenza o l'assenza di una causa nota. Nel lutto è il mondo a impoverirsi, nella melanconia è l'io stesso a essere svuotato, e questo rende la malinconia una condizione abnorme da curare con la terapia. Per Földényi questa separazione è artificiosa: riducendo il mondo a oggetto neutro, Freud avrebbe sacrificato la profondità che la malinconia aveva assunto in due secoli di cultura europea.

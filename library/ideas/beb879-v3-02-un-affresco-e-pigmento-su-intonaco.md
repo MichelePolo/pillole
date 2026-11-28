@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.156Z
 
 # Un affresco è pigmento su intonaco umido
 
-L'autore spiega che un affresco è una pittura murale in cui il pigmento viene applicato direttamente sull'intonaco ancora bagnato di pareti e soffitti. Questa tecnica è quella con cui sono realizzati i cicli della Cappella degli Scrovegni a Padova. ==Il colore non sta sopra il muro, ma diventa parte della sua stessa superficie.== Capire il metodo aiuta a comprendere perché questi dipinti siano sopravvissuti per secoli e perché richiedano un lavoro rapido e preciso.
+L'autrice spiega che un affresco è una pittura murale in cui il pigmento viene applicato direttamente sull'intonaco ancora bagnato di pareti e soffitti. Questa tecnica è quella con cui sono realizzati i cicli della Cappella degli Scrovegni a Padova. ==Il colore non sta sopra il muro, ma diventa parte della sua stessa superficie.== Capire il metodo aiuta a comprendere perché questi dipinti siano sopravvissuti per secoli e perché richiedano un lavoro rapido e preciso.

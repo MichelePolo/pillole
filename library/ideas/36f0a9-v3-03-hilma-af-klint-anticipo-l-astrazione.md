@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.131Z
 
 # Hilma af Klint anticipò l'astrazione prima di Kandinsky
 
-Hilma af Klint dipinse opere astratte prima di Kandinsky, che per decenni furono considerate le prime del genere. Era interessata allo spiritismo, alla teosofia e all'antroposofia, e credeva che una coscienza superiore parlasse attraverso di lei mentre dipingeva. Le sue composizioni colorate, piene di forme geometriche e simboli, crearono universi astratti nuovi. La storia dell'arte fu riscritta solo dopo che il suo lavoro tornò alla luce, a dimostrazione di quanto la memoria dei canoni possa essere selettiva.
+Hilma af Klint dipinse opere astratte prima di Kandinsky, le cui opere per decenni furono considerate le prime del genere. Era interessata allo spiritismo, alla teosofia e all'antroposofia, e credeva che una coscienza superiore parlasse attraverso di lei mentre dipingeva. Le sue composizioni colorate, piene di forme geometriche e simboli, crearono universi astratti nuovi. La storia dell'arte fu riscritta solo dopo che il suo lavoro tornò alla luce, a dimostrazione di quanto la memoria dei canoni possa essere selettiva.

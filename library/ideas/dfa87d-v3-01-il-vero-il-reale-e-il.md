@@ -18,7 +18,7 @@ source:
 anchor: "confonde tre piani differenti: il vero, il reale e il giusto"
 anchor_check: exact
 quiz:
-  q: Perché, secondo l'autore, interpretare un fatto non equivale a negare che quel fatto sia accaduto?
+  q: Perché, secondo l'autrice, interpretare un fatto non equivale a negare che quel fatto sia accaduto?
   a: Perché l'interpretazione riguarda il significato dei fatti, mentre i fatti si sono sviluppati nel piano del reale con le proprie dinamiche.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.184Z
 
 # Il vero, il reale e il giusto sono piani distinti
 
-Secondo l'autore, il film confonde tre piani che andrebbero tenuti separati: ciò che è vero (l'interpretazione di un fatto), ciò che è reale (i fatti accaduti con le loro concatenazioni) e ciò che è giusto (la responsabilità e la giustizia). Un'opera che parla di manipolazione dovrebbe chiarire questi confini, perché l'interpretazione di un fatto non cancella il fatto stesso. Negare il contesto significa rendere impossibile giudicare, anche quando la verità interiore di una persona resta inconoscibile.
+Secondo l'autrice, il film confonde tre piani che andrebbero tenuti separati: ciò che è vero (l'interpretazione di un fatto), ciò che è reale (i fatti accaduti con le loro concatenazioni) e ciò che è giusto (la responsabilità e la giustizia). Un'opera che parla di manipolazione dovrebbe chiarire questi confini, perché l'interpretazione di un fatto non cancella il fatto stesso. Negare il contesto significa rendere impossibile giudicare, anche quando la verità interiore di una persona resta inconoscibile.

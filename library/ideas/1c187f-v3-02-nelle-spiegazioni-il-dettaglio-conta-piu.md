@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.037Z
 ---
 
-# Nelle spiegazioni, il dettaglio conta più del problema
+# Negli enigmi, la spiegazione conta più del problema
 
 Bellos scrive i suoi enigmi per la rubrica del Guardian riscrivendo quasi sempre problemi che esistono già, cercando di renderli comprensibili a un quattordicenne sveglio. L'obiettivo non è che il lettore risolva il problema: può non riuscirci, ma deve capire l'enunciato e soprattutto la spiegazione della soluzione. Per questo, dice, dedica più cura alla spiegazione che al soggetto della domanda. È un principio che vale anche fuori dalla matematica: chi divulga un'idea difficile deve preoccuparsi meno di sembrare brillante e più di far capire il ragionamento. Le critiche dei lettori, quando un enigma è ambiguo o contiene spoiler, diventano parte del lavoro di correzione.

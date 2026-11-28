@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:26.997Z
 
 # Calibrare a mano il simulatore è costoso e fragile
 
-L'identificazione di sistema costruisce un modello matematico del sistema fisico, cioè il simulatore, tramite una calibrazione accurata. L'autore sottolinea che questa calibrazione è costosa e che i parametri fisici di una stessa macchina cambiano nel tempo con temperatura, umidità, posizionamento e usura. Per questo, rendere il simulatore fedele alla realtà richiede un lavoro continuo che non regge bene al cambiamento.
+L'identificazione di sistema costruisce un modello matematico del sistema fisico, cioè il simulatore, tramite una calibrazione accurata. L'autrice sottolinea che questa calibrazione è costosa e che i parametri fisici di una stessa macchina cambiano nel tempo con temperatura, umidità, posizionamento e usura. Per questo, rendere il simulatore fedele alla realtà richiede un lavoro continuo che non regge bene al cambiamento.

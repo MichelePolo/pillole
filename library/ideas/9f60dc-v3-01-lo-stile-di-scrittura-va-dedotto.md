@@ -10,6 +10,7 @@ source:
   id: 9f60dce697dc
   lang: en
   title: Some thoughts on writing
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/writing-non-advice/
 anchor: I view style as something that should fall out of your goals

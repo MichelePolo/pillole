@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.146Z
 
 # La dettatura può modellare lo stile di uno scrittore
 
-Secondo lo studioso Leon Edel e altri, il passaggio di Henry James alla dettatura avrebbe contribuito a trasformare il suo stile tardo. Libero dal dolore al polso, James poteva srotolare le frasi senza interruzioni, e le sue pagine divennero ancora più elaborate. L'autrice presenta questa lettura come tesi di alcuni studiosi, non come fatto certo, e nota che lo stile sarebbe comunque cambiato anche senza la collaboratrice. Il mezzo con cui si scrive può dunque incidere sulla forma del testo.
+Secondo lo studioso Leon Edel e altri, il passaggio di Henry James alla dettatura avrebbe contribuito a trasformare il suo stile tardo. Libero dal dolore al polso, James poteva srotolare le frasi senza interruzioni, e le sue pagine divennero ancora più elaborate. Si tratta però di un'ipotesi, e l'autrice nota che lo stile sarebbe comunque cambiato anche senza la collaboratrice. Il mezzo con cui si scrive può dunque incidere sulla forma del testo.

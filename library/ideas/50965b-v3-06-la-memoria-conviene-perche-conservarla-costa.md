@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.093Z
 
 # La memoria conviene perché conservarla costa poco
 
-Secondo l'analisi dell'autore, codificare nuovi ricordi è energeticamente economico, e così anche conservarli a lungo a certe condizioni. Questo spiega perché l'interferenza non cancelli i ricordi duraturi: mantenere quelli vecchi costa così poco che la sinapsi può permettersi di conservarli mentre ne forma di nuovi. Un modello ciclico, in cui le transizioni tra stati hanno velocità diverse e quindi non raggiungono l'equilibrio, rende questo quadro coerente.
+Secondo l'analisi degli autori, codificare nuovi ricordi è energeticamente economico, e così anche conservarli a lungo a certe condizioni. Questo spiega perché l'interferenza non cancelli i ricordi duraturi: mantenere quelli vecchi costa così poco che la sinapsi può permettersi di conservarli mentre ne forma di nuovi. Un modello ciclico, in cui le transizioni tra stati hanno velocità diverse e quindi non raggiungono l'equilibrio, rende questo quadro coerente.

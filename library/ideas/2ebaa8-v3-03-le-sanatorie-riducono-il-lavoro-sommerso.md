@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.152Z
 ---
 
-# Le sanatorie riducono il lavoro sommerso
+# Regolarizzare con regole stabili invece che con sanatorie
 
-Secondo il testo, la Spagna ha usato a lungo sanatorie straordinarie per regolarizzare lavoratori irregolari. Il paese ha poi introdotto l'arraigo, una regolarizzazione strutturale che concede il permesso a chi dimostra legami con la Spagna attraverso permanenza, famiglia, lavoro o formazione. Questo meccanismo sostituisce i provvedimenti una tantum con regole stabili. L'autore presenta l'approccio come un fattore che ha sostenuto la crescita economica, pur notando che genera anche una percezione negativa in alcune fasce della popolazione.
+Secondo il testo, la Spagna ha usato a lungo sanatorie straordinarie per regolarizzare lavoratori irregolari. Il paese ha poi introdotto l'arraigo, una regolarizzazione strutturale che concede il permesso a chi dimostra legami con la Spagna attraverso permanenza, famiglia, lavoro o formazione. Questo meccanismo sostituisce i provvedimenti una tantum con regole stabili. Gli autori presentano l'approccio come un fattore che ha sostenuto la crescita economica, pur notando che genera anche una percezione negativa in alcune fasce della popolazione.

@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z
 ---
 
-# Beksinski dipingeva la paura della morte senza fede
+# Beksiński dipingeva la paura della morte senza fede
 
 Zdzisław Beksiński non era religioso in modo tradizionale, e per questo la prospettiva cristiana della morte non lo consolava. Secondo la fonte, proprio questa assenza di conforto alimentava la sua paura dell'annientamento, che diventava la forza motrice della sua arte. Eppure nei suoi quadri ricorrono motivi religiosi come il crocifisso, e lui stesso non seppe mai spiegarne la ragione. L'opera è più inquieta quando le contraddizioni restano aperte invece di essere risolte.

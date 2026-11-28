@@ -18,7 +18,7 @@ source:
 anchor: many others offered their hard-won typing skills at no cost, but rather, in their capacity as wives, mothers, or daughters.
 anchor_check: exact
 quiz:
-  q: Perché il contributo delle collaboratrici domestiche è stato spesso trascurato?
+  q: Perché il contributo di mogli, madri e figlie dattilografe è stato spesso trascurato?
   a: Perché il loro lavoro era svolto gratuitamente in ambito familiare e raramente veniva registrato negli archivi e nei cataloghi.
 prompt_version: v3
 model: claude-haiku-5-5

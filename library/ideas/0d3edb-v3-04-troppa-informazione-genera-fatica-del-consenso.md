@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.111Z
 
 # Troppa informazione genera fatica del consenso
 
-Secondo l'autore, se ogni singolo impiego della valuta fosse trattato come un nuovo contratto, il consumatore riceverebbe una quantità enorme di informazioni precontrattuali e conferme per ogni azione di gioco. Questo effetto di saturazione informativa, che l'autore chiama fatica del consenso, rischia di non giovare a chi dovrebbe essere protetto. Più informazione non significa automaticamente più tutela: quando gli avvisi sono troppi, l'attenzione si consuma e il consenso diventa meno consapevole.
+Secondo l'autrice, se ogni singolo impiego della valuta fosse trattato come un nuovo contratto, il consumatore riceverebbe una quantità enorme di informazioni precontrattuali e conferme per ogni azione di gioco. Questo effetto di saturazione informativa, che l'autrice chiama fatica del consenso, rischia di non giovare a chi dovrebbe essere protetto. Più informazione non significa automaticamente più tutela: quando gli avvisi sono troppi, l'attenzione si consuma e il consenso diventa meno consapevole.

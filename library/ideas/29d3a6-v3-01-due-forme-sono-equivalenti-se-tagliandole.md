@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.250Z
 ---
 
-# Due forme sono equivalenti se tagliandole si ottiene l'altra
+# Due forme sono equivalenti se tagliandone una si ottiene l'altra
 
 In matematica si dice che due oggetti sono equivalenti quando si può ottenere l'uno dall'altro con certe operazioni. Per i poligoni l'operazione è il taglia e incolla: due poligoni sono equivalenti se si può tagliare l'uno in pezzi e riassemblarli nell'altro. Questa nozione è diversa da quella scolastica, che ammette solo movimenti rigidi come traslazioni e rotazioni. ==Tagliare e incollare cambia il modo di definire l'uguaglianza tra figure.== Capire quando due oggetti sono davvero equivalenti è però un problema molto difficile in generale.

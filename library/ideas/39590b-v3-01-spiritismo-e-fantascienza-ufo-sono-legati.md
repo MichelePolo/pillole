@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z
 ---
 
-# Spiritismo e fantascienza UFO sono legati
+# Spiritismo e movimento UFO sono legati
 
 Secondo l'autore, tra lo spiritismo ottocentesco e la stagione degli UFO del dopoguerra c'è un filo continuo, più stretto di quanto sembri. Entrambi i movimenti offrono rivelazioni personali e dirette, fuori dalle gerarchie religiose, e spesso ruotano attorno a figure femminili. Il passaggio dall'aldilà allo spazio è quindi meno una rottura che una trasformazione dello stesso bisogno di contatto con l'invisibile, che cambia solo il luogo in cui viene collocato.

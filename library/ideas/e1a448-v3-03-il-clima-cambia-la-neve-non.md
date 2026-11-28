@@ -15,7 +15,7 @@ source:
 anchor: Il cambiamento climatico non impedisce nevicate abbondanti né elimina le irruzioni di aria fredda
 anchor_check: exact
 quiz:
-  q: Se il clima si riscalda, cosa cambia davvero per la neve in montagna, secondo l'autore?
+  q: Se il clima si riscalda, cosa cambia davvero per la neve in montagna, secondo l'articolo?
   a: Non cambiano necessariamente le nevicate intense, ma aumentano i casi in cui piove invece di nevicare e il manto nevoso dura meno.
 warnings:
   - corpo di 59 parole (60-120)
@@ -26,4 +26,4 @@ created: 2026-11-27T10:59:27.114Z
 
 # Il clima cambia la neve, non le nevicate
 
-Secondo l'autore, il cambiamento climatico non impedisce nevicate abbondanti né elimina le irruzioni di aria fredda. Ciò che cambia è la frequenza con cui la pioggia sostituisce la neve, quindi il manto nevoso tende a sciogliersi prima e a durare meno. L'effetto va letto soprattutto sulla durata e sulla persistenza del manto, più che sul singolo evento di precipitazione.
+Secondo l'articolo, il cambiamento climatico non impedisce nevicate abbondanti né elimina le irruzioni di aria fredda. Ciò che cambia è la frequenza con cui la pioggia sostituisce la neve, quindi il manto nevoso tende a sciogliersi prima e a durare meno. L'effetto va letto soprattutto sulla durata e sulla persistenza del manto, più che sul singolo evento di precipitazione.

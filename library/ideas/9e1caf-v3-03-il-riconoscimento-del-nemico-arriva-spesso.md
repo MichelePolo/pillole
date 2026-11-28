@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.958Z
 
 # Il riconoscimento del nemico arriva spesso troppo tardi
 
-Nel dramma di Civica il soldato francese scopre che il soldato tedesco ucciso era un musicista come lui, con una vita, una fidanzata e dei genitori. Il nemico diventa finalmente un simile, ma è già morto. Secondo l'autore questo schema segna molte storie di guerra: la pace è stata per un momento possibile, ma non si è riusciti a trattenerla. ==Riconoscere l'altro serve a poco se avviene dopo la violenza==, quando non può più salvare nessuno.
+Nel dramma di Civica il soldato francese scopre che il soldato tedesco ucciso era un musicista come lui, con una vita, una fidanzata e dei genitori. Il nemico diventa finalmente un simile, ma è già morto. Secondo l'autrice questo schema segna molte storie di guerra: la pace è stata per un momento possibile, ma non si è riusciti a trattenerla. ==Riconoscere l'altro serve a poco se avviene dopo la violenza==, quando non può più salvare nessuno.

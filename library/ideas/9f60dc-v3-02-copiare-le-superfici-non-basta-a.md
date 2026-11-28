@@ -10,6 +10,7 @@ source:
   id: 9f60dce697dc
   lang: en
   title: Some thoughts on writing
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/writing-non-advice/
 anchor: a person who doesn't understand the thing they're trying to copy will end up copying unimportant superficial aspects

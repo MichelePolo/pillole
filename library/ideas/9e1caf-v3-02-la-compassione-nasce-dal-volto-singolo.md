@@ -18,7 +18,7 @@ source:
 anchor: la compassione non si attiva davanti ai fatti in sé
 anchor_check: exact
 quiz:
-  q: Perché la compassione, secondo l'autore, non si attiva davanti a milioni di morti?
+  q: Perché la compassione, secondo l'autrice, non si attiva davanti a milioni di morti?
   a: Perché si attiva nella prossimità di un volto specifico e di una ferita in cui ci riconosciamo, non davanti ai fatti in sé.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.957Z
 
 # La compassione nasce dal volto singolo, non dai numeri
 
-Riprendendo Antonio Prete, l'autore sostiene che la compassione non si attiva davanti ai fatti in sé, neppure davanti a milioni di morti. Si attiva nella prossimità di un volto preciso, di una ferita in cui ci riconosciamo. Il dolore dell'altro diventa comprensibile quando ritroviamo in esso la radice del nostro stesso dolore. ==Il singolo volto muove più della statistica==, e per questo l'arte che lavora sulla forma e sulla vicinanza può toccarci dove la cronaca non arriva.
+Riprendendo Antonio Prete, l'autrice sostiene che la compassione non si attiva davanti ai fatti in sé, neppure davanti a milioni di morti. Si attiva nella prossimità di un volto preciso, di una ferita in cui ci riconosciamo. Il dolore dell'altro diventa comprensibile quando ritroviamo in esso la radice del nostro stesso dolore. ==Il singolo volto muove più della statistica==, e per questo l'arte che lavora sulla forma e sulla vicinanza può toccarci dove la cronaca non arriva.

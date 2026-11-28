@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.121Z
 
 # Le prove moderne poggiano su edifici teorici enormi
 
-Secondo l'autore, la dimostrazione non è una scorciatoia elementare: usa risultati costruiti in decenni di ricerca, dalla teoria dei campi di classi alle rappresentazioni di Galois. Una parte della prova è libreria di teoria già nota, e solo una parte minore contiene l'argomento nuovo. Un risultato apparentemente breve può quindi dipendere da una quantità enorme di matematica preesistente, ==ogni nuova idea si appoggia su un'intera tradizione==.
+Secondo l'autore, la nuova dimostrazione dell'ipotesi di Riemann non è una scorciatoia elementare: usa risultati costruiti in decenni di ricerca, dalla teoria dei campi di classi alle rappresentazioni di Galois. Una parte della prova è libreria di teoria già nota, e solo una parte minore contiene l'argomento nuovo. Un risultato apparentemente breve può quindi dipendere da una quantità enorme di matematica preesistente: ==ogni nuova idea si appoggia su un'intera tradizione==.

@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.098Z
 
 # Le leggi fisiche valgono per ogni osservatore inerziale
 
-La invarianza di Lorentz è il principio, incorporato da Einstein nella relatività ristretta nel 1905, secondo cui le leggi della fisica sono le stesse per tutti gli osservatori inerziali, cioè per chiunque si muova a velocità costante, ovunque si trovi nell'universo. Il nome deriva dal fisico olandese Hendrik Lorentz. Sembra un principio ovvio, ma proprio per questo verificarne eventuali violazioni è interessante: una rottura, anche minima, sarebbe un indizio di fisica oltre le teorie attuali.
+L'invarianza di Lorentz è il principio, incorporato da Einstein nella relatività ristretta nel 1905, secondo cui le leggi della fisica sono le stesse per tutti gli osservatori inerziali, cioè per chiunque si muova a velocità costante, ovunque si trovi nell'universo. Il nome deriva dal fisico olandese Hendrik Lorentz. Sembra un principio ovvio, ma proprio per questo verificarne eventuali violazioni è interessante: una rottura, anche minima, sarebbe un indizio di fisica oltre le teorie attuali.

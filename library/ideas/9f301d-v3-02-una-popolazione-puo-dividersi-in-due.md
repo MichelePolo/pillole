@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.274Z
 
 # Una popolazione può dividersi in due rami distinti
 
-Il modello descritto nella fonte mostra che, in certe condizioni, una popolazione con un tratto continuo può svilupparsi in due gruppi: uno che resta selvatico e uno che diventa sempre più docile. Il punto di diramazione si verifica quando la competizione tra individui simili è abbastanza stretta e il punto è un massimo della capacità di carico. Secondo l'autore, questo accade perché gli individui con tratti vicini competono di più tra loro che con quelli molto diversi. ==Una specie può dividersi senza separazione geografica.==
+Il modello descritto nella fonte mostra che, in certe condizioni, una popolazione con un tratto continuo può svilupparsi in due gruppi: uno che resta selvatico e uno che diventa sempre più docile. Il punto di diramazione si verifica quando la competizione tra individui simili è abbastanza stretta e il punto è un massimo della capacità di carico. Secondo l'autrice, questo accade perché gli individui con tratti vicini competono di più tra loro che con quelli molto diversi. ==Una specie può dividersi senza separazione geografica.==

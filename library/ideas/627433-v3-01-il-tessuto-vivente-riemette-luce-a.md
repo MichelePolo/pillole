@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.130Z
 ---
 
-# Il tessuto vivente riemette luce a lunghezza maggiore
+# Il tessuto vivente riemette luce a lunghezza d'onda maggiore
 
-La fotoluminescenza è il processo con cui un tessuto biologico assorbe luce a onde corte e la riemette a lunghezze d'onda più lunghe. ==È così che un animale può brillare sotto luce ultravioletta==, pur apparendo normale alla luce ordinaria. Il fenomeno non è raro: l'autore riporta che circa 125 specie di mammiferi lo mostrano, con emissioni che vanno dal rosso fino a blu e viola, con intensità variabili. Gran parte delle osservazioni proviene però da esemplari da museo, mentre i casi documentati su animali vivi sono pochi. Osservare gli animali vivi in natura resta quindi una lacuna che studi di questo tipo cercano di colmare.
+La fotoluminescenza è il processo con cui un tessuto biologico assorbe luce a onde corte e la riemette a lunghezze d'onda più lunghe. ==È così che un animale può brillare sotto luce ultravioletta==, pur apparendo normale alla luce ordinaria. Il fenomeno non è raro: l'autrice riporta che circa 125 specie di mammiferi lo mostrano, con emissioni che vanno dal rosso fino a blu e viola, con intensità variabili. Gran parte delle osservazioni proviene però da esemplari da museo, mentre i casi documentati su animali vivi sono pochi. Osservare gli animali vivi in natura resta quindi una lacuna che studi di questo tipo cercano di colmare.

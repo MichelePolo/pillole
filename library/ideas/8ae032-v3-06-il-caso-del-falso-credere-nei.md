@@ -24,6 +24,6 @@ model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.238Z
 ---
 
-# Il caso del falso credere nei neonati resta aperto
+# La falsa credenza nei bambini piccoli resta un caso aperto
 
 Nel 2005 Onishi e Baillargeon hanno riportato che bambini di quindici mesi reagiscono come se capissero che altri possono avere credenze false, usando un compito non verbale. Il risultato ha riaperto la questione di quando nasca la capacità di attribuire credenze, ma non è ancora chiaro se questi test misurino davvero credenze false o qualcosa di più semplice, come la conoscenza o la registrazione di un fatto. Secondo l'autore, la sfida per la teoria della simulazione è spiegare quale tipo di simulazione sostenga la cognizione sociale infantile e come si sviluppi nella capacità adulta di attribuire stati mentali in modo esplicito.

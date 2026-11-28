@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.110Z
 
 # Il rischio di un prezzo in euro fuorviante
 
-Secondo l'autore, imporre di indicare in euro il valore di ogni oggetto acquistato con valuta di gioco può essere controproducente. Il prezzo esatto spesso non esiste, perché la stessa valuta si compra in pacchetti con sconti diversi, in promozioni temporanee o si guadagna giocando. Un prezzo convenzionale calcolato sul prezzo pieno rischia quindi di essere più alto della spesa reale e di ingannare il consumatore, proprio mentre dovrebbe proteggerlo.
+Secondo l'autrice, imporre di indicare in euro il valore di ogni oggetto acquistato con valuta di gioco può essere controproducente. Il prezzo esatto spesso non esiste, perché la stessa valuta si compra in pacchetti con sconti diversi, in promozioni temporanee o si guadagna giocando. Un prezzo convenzionale calcolato sul prezzo pieno rischia quindi di essere più alto della spesa reale e di ingannare il consumatore, proprio mentre dovrebbe proteggerlo.

@@ -12,6 +12,7 @@ source:
   id: 7ee1bc77600b
   lang: en
   title: Some latency measurement pitfalls
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/latency-pitfalls/
 anchor: an unweighted average frequently underestimates the actual latency

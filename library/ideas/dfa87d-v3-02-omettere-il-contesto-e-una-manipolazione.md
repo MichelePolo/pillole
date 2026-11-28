@@ -18,7 +18,7 @@ source:
 anchor: omette le coordinate del suo proprio farsi
 anchor_check: exact
 quiz:
-  q: Qual è, secondo l'autore, la manipolazione originaria del film?
+  q: Qual è, secondo l'autrice, la manipolazione originaria del film?
   a: Non fornire informazioni pertinenti, note e accertate sulla storia che racconta, pur parlando di manipolazione.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.185Z
 
 # Omettere il contesto è una manipolazione
 
-Secondo l'autore, un documentario che non fornisce informazioni verificabili e pertinenti sulla storia che racconta manipola lo spettatore proprio nel gesto con cui pretende di denunciare la manipolazione. Nel caso di questo film, mancano il contesto familiare ed economico di Elizabeth Holmes e le condizioni con cui il film è stato realizzato. Tacere queste coordinate, secondo questa tesi, è una scelta deliberata e non un'ambiguità neutrale, e lascia lo spettatore con più dubbi che strumenti per giudicare.
+Secondo l'autrice, un documentario che non fornisce informazioni verificabili e pertinenti sulla storia che racconta manipola lo spettatore proprio nel gesto con cui pretende di denunciare la manipolazione. Nel caso di questo film, mancano il contesto familiare ed economico di Elizabeth Holmes e le condizioni con cui il film è stato realizzato. Tacere queste coordinate, secondo questa tesi, è una scelta deliberata e non un'ambiguità neutrale, e lascia lo spettatore con più dubbi che strumenti per giudicare.

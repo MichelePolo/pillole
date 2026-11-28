@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.105Z
 
 # La musica può essere dichiaratamente un messaggio morale
 
-Secondo i musicologi citati nella fonte, le sinfonie di Honegger trasmettono convinzioni profonde e vogliono esercitare un'influenza morale e sociale. La Terza sinfonia, Liturgique, è il caso più esplicito: il compositore la descrive come un dramma tra Sventura, Felicità e Uomo, e come una ribellione moderna contro barbarie e burocrazia. Qui la musica diventa una presa di posizione sul mondo, non solo un oggetto estetico. Il fatto che il compositore la presenti così è una sua tesi, riportata dalla fonte.
+Secondo i musicologi citati nella fonte, le sinfonie di Honegger trasmettono convinzioni profonde e vogliono esercitare un'influenza morale e sociale. La Terza sinfonia, Liturgique, è il caso più esplicito: il compositore la descrive come un dramma tra Sventura, Felicità e Uomo, e come una ribellione moderna contro barbarie e burocrazia. Qui la musica diventa una presa di posizione sul mondo, non solo un oggetto estetico.

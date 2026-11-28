@@ -17,7 +17,7 @@ source:
 anchor: celebrated for its visual synthesis and use of empty space
 anchor_check: exact
 quiz:
-  q: Che ruolo ha lo spazio vuoto nelle opere di Sekka secondo l'autore?
+  q: Che ruolo ha lo spazio vuoto nelle opere di Sekka secondo l'autrice?
   a: Lo spazio vuoto è parte della composizione e aiuta a concentrare l'attenzione sugli elementi essenziali.
 warnings:
   - corpo di 58 parole (60-120)
@@ -28,4 +28,4 @@ created: 2026-11-28T10:34:15.178Z
 
 # Il vuoto come parte della composizione
 
-Nelle opere di Kamisaka Sekka la scena è ridotta a pochi elementi essenziali e lo spazio vuoto ha un ruolo attivo. L'autore descrive questo stile come vicino alla sensibilità zen e al modernismo che stava entrando nell'arte giapponese del Novecento. Togliere il superfluo non impoverisce l'immagine: lascia respirare la composizione e concentra lo sguardo sui pochi elementi rimasti.
+Nelle opere di Kamisaka Sekka la scena è ridotta a pochi elementi essenziali e lo spazio vuoto ha un ruolo attivo. L'autrice descrive questo stile come vicino alla sensibilità zen e al modernismo che stava entrando nell'arte giapponese del Novecento. Togliere il superfluo non impoverisce l'immagine: lascia respirare la composizione e concentra lo sguardo sui pochi elementi rimasti.

@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.191Z
 
 # Il ricordo riscrive i fatti per dare loro forma
 
-Il testo mostra come Simenon trattasse i fatti autobiografici come materia da rimodellare. Il suicida fu trovato di mattina, ma nel ricordo la scena si sposta a una notte di Natale dopo uno spettacolo di marionette, perché funziona meglio letterariamente. Lo stesso biografo nota che i brani più autobiografici sono proprio quelli in cui l'autore amplia la finzione. La memoria, in questa lettura, è un processo creativo che privilegia la forza narrativa rispetto all'esattezza.
+Il testo mostra come Simenon trattasse i fatti autobiografici come materia da rimodellare. Il fatto reale avvenne di mattina, ma nel ricordo la scena si sposta a una notte di Natale dopo uno spettacolo di marionette, perché funziona meglio letterariamente. Lo stesso biografo nota che i brani più autobiografici sono proprio quelli in cui Simenon amplia la finzione. La memoria, in questa lettura, è un processo creativo che privilegia la forza narrativa rispetto all'esattezza.

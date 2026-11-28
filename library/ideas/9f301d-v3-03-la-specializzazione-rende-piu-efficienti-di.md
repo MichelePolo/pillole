@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.274Z
 
 # La specializzazione rende più efficienti di un generalista
 
-Nel modello, un'area di risorse molto specifica produce due picchi distinti di popolazione quando le nicchie sono strette. Secondo l'autore, questo significa che essere specialisti conviene più che essere generalisti. I lupi più selvatici sono i migliori cacciatori, mentre quelli più docili hanno più successo con gli scarti umani. Chi ha meno successo con una delle due risorse può quindi spostarsi sull'altra. ==Essere esperti in una nicchia batte il tentare tutto.==
+Nel modello, un'area di risorse molto specifica produce due picchi distinti di popolazione quando le nicchie sono strette. Secondo l'autrice, questo significa che essere specialisti conviene più che essere generalisti. I lupi più selvatici sono i migliori cacciatori, mentre quelli più docili hanno più successo con gli scarti umani. Chi ha meno successo con una delle due risorse può quindi spostarsi sull'altra. ==Essere esperti in una nicchia batte il tentare tutto.==

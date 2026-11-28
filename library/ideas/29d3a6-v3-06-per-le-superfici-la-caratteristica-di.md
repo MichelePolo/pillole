@@ -25,4 +25,4 @@ created: 2026-11-28T10:34:15.252Z
 
 # Per le superfici la caratteristica di Eulero è l'unico invariante
 
-Negli anni settanta Karras, Kreck, Neumann e Ossa hanno dimostrato che, per le superfici, la caratteristica di Eulero è l'unico invariante da taglio e incolla. Questo significa che due superfici con la stessa caratteristica possono sempre essere trasformate l'una nell'altra. Nel caso della palla e dell'anello doppio, le caratteristiche si compensano e il risultato è possibile. ==Per le superfici, un solo numero basta a decidere che cosa è possibile.== Per dimensioni superiori, invece, la questione resta aperta.
+Negli anni settanta Karras, Kreck, Neumann e Ossa hanno dimostrato che, per le superfici, la caratteristica di Eulero è l'unico invariante da taglio e incolla. Questo significa che due superfici con la stessa caratteristica possono sempre essere trasformate l'una nell'altra. Per esempio, una palla (2) e un anello doppio (−2) hanno insieme caratteristica 0, come un anello singolo: tagliandoli e incollandoli se ne può quindi ottenere uno. ==Per le superfici, un solo numero basta a decidere che cosa è possibile.==

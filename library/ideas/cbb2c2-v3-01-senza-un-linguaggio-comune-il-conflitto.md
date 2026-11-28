@@ -16,7 +16,7 @@ source:
 anchor: del rifiuto aprioristico di cercare un vocabolario condiviso
 anchor_check: exact
 quiz:
-  q: Perché, secondo l'autore, un conflitto senza vocabolario condiviso diventa difficile da gestire?
+  q: Perché, secondo l'autrice, un conflitto senza vocabolario condiviso diventa difficile da gestire?
   a: Perché le sfumature delle parole si perdono e le dichiarazioni possono essere travisate, senza che nessuno possa garantire una comprensione reciproca.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -25,4 +25,4 @@ created: 2026-11-28T10:34:15.115Z
 
 # Senza un linguaggio comune, il conflitto non si risolve
 
-Il testo mostra come la mancanza di un vocabolario condiviso, sia linguistico sia valoriale, trasformi un disaccordo in uno scontro senza mediazione. Quando le parti non hanno mediatori né un modo comune di intendere le parole, le sfumature si perdono e i verbali possono travisare ciò che è stato detto. Secondo l'autore, il problema non è solo la distanza tra le posizioni, ma il rifiuto aprioristico di cercare un terreno comune. ==Senza un vocabolario condiviso ogni parola può diventare un'accusa.== Il film di Mungiu usa questa dinamica per indagare le conseguenze di una frattura non mediata.
+Il testo mostra come la mancanza di un vocabolario condiviso, sia linguistico sia valoriale, trasformi un disaccordo in uno scontro senza mediazione. Quando le parti non hanno mediatori né un modo comune di intendere le parole, le sfumature si perdono e i verbali possono travisare ciò che è stato detto. Secondo l'autrice, il problema non è solo la distanza tra le posizioni, ma il rifiuto aprioristico di cercare un terreno comune. ==Senza un vocabolario condiviso ogni parola può diventare un'accusa.== Il film di Mungiu usa questa dinamica per indagare le conseguenze di una frattura non mediata.

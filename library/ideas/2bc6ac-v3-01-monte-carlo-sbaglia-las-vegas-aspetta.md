@@ -12,7 +12,7 @@ source:
   id: 2bc6ac828588
   lang: en
   title: Las Vegas, Monte Carlo, and Integer Factorization
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/
 anchor: Las Vegas algorithms have a variable runtime but a fixed (i.e. zero) error rate.

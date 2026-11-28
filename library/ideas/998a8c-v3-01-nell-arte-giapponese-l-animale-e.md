@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.176Z
 
 # Nell'arte giapponese l'animale è un simbolo
 
-Nella tradizione giapponese gli animali raffigurati raramente sono semplici soggetti naturalistici: portano significati legati al buddhismo, alla fortuna o alla protezione. Il tigre viene dalla cultura cinese, la scimmia fa da ponte tra mondo divino e umano, la rana e il topo indicano prosperità. ==Guardare un animale significa spesso leggere un simbolo==, e per capire l'opera bisogna conoscere il codice culturale che la sostiene, non solo il soggetto dipinto.
+Nella tradizione giapponese gli animali raffigurati raramente sono semplici soggetti naturalistici: portano significati legati al buddhismo, alla fortuna o alla protezione. La tigre viene dalla cultura cinese, la scimmia fa da ponte tra mondo divino e umano, la rana e il topo indicano prosperità. ==Guardare un animale significa spesso leggere un simbolo==, e per capire l'opera bisogna conoscere il codice culturale che la sostiene, non solo il soggetto dipinto.

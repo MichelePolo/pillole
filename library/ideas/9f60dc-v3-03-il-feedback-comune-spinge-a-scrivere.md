@@ -10,6 +10,7 @@ source:
   id: 9f60dce697dc
   lang: en
   title: Some thoughts on writing
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/writing-non-advice/
 anchor: most feedback is a form of "you should write it like I would've written it"

@@ -26,4 +26,4 @@ created: 2026-11-27T10:59:26.984Z
 
 # Provincializzare l'Europa senza cancellarla
 
-Secondo l'autore, l'obiettivo non è sostituire la storia europea con una storia alternativa, ma mostrare come le teorie europee vengano spesso presentate come globali mentre quelle di altre aree restano relegate ai margini. Il concetto di provincializzare l'Europa, ripreso dallo storico Dipesh Chakrabarty, invita a considerare l'Europa una prospettiva tra le tante. ==Una storia davvero globale non parte da un unico centro==, ma tiene insieme tradizioni diverse e connessioni reciproche.
+Secondo Lorenzo Kamel, l'obiettivo non è sostituire la storia europea con una storia alternativa, ma mostrare come le teorie europee vengano spesso presentate come globali mentre quelle di altre aree restano relegate ai margini. Il concetto di provincializzare l'Europa, ripreso dallo storico Dipesh Chakrabarty, invita a considerare l'Europa una prospettiva tra le tante. ==Una storia davvero globale non parte da un unico centro==, ma tiene insieme tradizioni diverse e connessioni reciproche.

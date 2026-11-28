@@ -26,4 +26,4 @@ created: 2026-11-27T10:59:27.018Z
 
 # Le esperienze si valutano per accuratezza come le credenze
 
-Secondo l'autore, il contenuto dell'esperienza va inteso come le condizioni alle quali l'esperienza è accurata, cioè come un giornale che trasmette informazioni, non come il contenuto di un secchio. Un'esperienza può essere veridica o falsidica, esattamente come una credenza o un'affermazione. ==Un'esperienza si valuta per accuratezza, e questo la rende simile alle credenze e non ai desideri.== Le credenze ereditano il valore di verità dal loro contenuto, e secondo questa tesi le esperienze fanno lo stesso.
+Secondo l'autrice, il contenuto dell'esperienza va inteso come le condizioni alle quali l'esperienza è accurata, cioè come un giornale che trasmette informazioni, non come il contenuto di un secchio. Un'esperienza può essere veridica o falsidica, esattamente come una credenza o un'affermazione. ==Un'esperienza si valuta per accuratezza, e questo la rende simile alle credenze e non ai desideri.== Le credenze ereditano il valore di verità dal loro contenuto, e secondo questa tesi le esperienze fanno lo stesso.

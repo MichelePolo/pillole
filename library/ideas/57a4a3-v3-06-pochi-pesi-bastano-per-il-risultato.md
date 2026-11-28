@@ -25,4 +25,4 @@ created: 2026-11-28T10:34:15.258Z
 
 # Pochi pesi bastano per il risultato finale
 
-L'ipotesi del biglietto vincente sostiene che una rete densa con inizializzazione casuale contiene sottoreti che, addestrate da sole con i loro pesi iniziali, raggiungono la stessa accuratezza. Il procedimento è: addestrare, potare i pesi piccoli, poi riaddestrare la sottorete con l'inizializzazione originale. Secondo l'autore, ==la rete grande serve per l'addestramento, non per la soluzione finale==, perché offre un ampio insieme di inizializzazioni candidate.
+L'ipotesi del biglietto vincente sostiene che una rete densa con inizializzazione casuale contiene sottoreti che, addestrate da sole con i loro pesi iniziali, raggiungono la stessa accuratezza. Il procedimento è: addestrare, potare i pesi piccoli, poi riaddestrare la sottorete con l'inizializzazione originale. Secondo l'autrice, ==la rete grande serve per l'addestramento, non per la soluzione finale==, perché offre un ampio insieme di inizializzazioni candidate.

@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z
 ---
 
-# Il confucianesimo come filosofia è una scoperta occidentale tardiva
+# La filosofia confuciana fu esclusa dalla storia della filosofia
 
 Secondo l'autore, l'idea del confucianesimo come filosofia nacque in Occidente con l'antologia gesuita Confucius Sinarum Philosophus del 1687, ma subito dopo prese piede una reazione: Hegel e Kant ridussero il pensiero confuciano a semplice dottrina morale. Questo giudizio, sostenuto anche da pregiudizi razziali, escluse per molto tempo la filosofia dell'Asia orientale dalla storia della filosofia. ==La filosofia asiatica fu esclusa per motivi che l'autore riconosce come in parte razzisti.== Il problema del riconoscimento riguarda quindi non solo i contenuti ma anche chi decide cosa conta come filosofia.

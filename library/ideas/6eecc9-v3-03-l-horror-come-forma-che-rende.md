@@ -29,4 +29,4 @@ created: 2026-11-27T10:59:26.972Z
 
 # L'horror come forma che rende riconoscibile la paura
 
-Secondo l'intervista citata nel testo, il body horror sarebbe terapeutico perché nasce dai margini e offre una forma a paure diffuse. Quando la gente è spaventata senza riuscire a dare un nome alla sua paura, il genere le presta immagini riconoscibili. Nel rendersi riconoscibile, l'orrore rassicura, perché trasforma un timore indistinto in qualcosa che si può guardare e affrontare.
+Secondo un'intervista citata dall'autrice, il body horror sarebbe terapeutico perché nasce dai margini e offre una forma a paure diffuse. Quando la gente è spaventata senza riuscire a dare un nome alla sua paura, il genere le presta immagini riconoscibili. Nel rendersi riconoscibile, l'orrore rassicura, perché trasforma un timore indistinto in qualcosa che si può guardare e affrontare.

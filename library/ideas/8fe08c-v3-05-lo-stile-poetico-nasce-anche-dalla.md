@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z
 ---
 
-# Lo stile poetico nasce anche dalla fretta
+# La fretta nel canto toglie forza al testo
 
-Secondo Carrera, nelle canzoni di Guccini degli anni Ottanta il verso va spesso fuori misura: le parole si accumulano e la voce non lascia mai una pausa, come se nel canto si nascondesse un horror vacui. Il risultato è che il testo diventa difficile da capire e che anche i momenti migliori perdono forza. L'autore sostiene che una canzone lenta e cantata con pause, come un brano alla Jacques Brel, richiederebbe il respiro che l'interpretazione tende a togliere. La tesi riguarda il rapporto tra parola, ritmo e interpretazione.
+Secondo Carrera, nelle canzoni di Guccini degli anni Ottanta il verso va spesso fuori misura: le parole si accumulano e la voce non lascia mai una pausa, come se nel canto si nascondesse un horror vacui. Il risultato è che il testo diventa difficile da capire e che anche i momenti migliori perdono forza. L'autore sostiene che una canzone lenta e cantata con pause, come un brano alla Jacques Brel, richiederebbe il respiro che l'interpretazione tende a togliere.

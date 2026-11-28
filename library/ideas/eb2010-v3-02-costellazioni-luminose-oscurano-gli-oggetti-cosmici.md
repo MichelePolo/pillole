@@ -17,7 +17,7 @@ anchor: ostacolerebbero la possibilità di tutta l'umanità di osservare oggetti
 anchor_check: exact
 quiz:
   q: Perché un grande numero di satelliti poco luminosi può comunque danneggiare l'osservazione astronomica?
-  a: Perché la quantità complessiva delle scie si somma nelle immagini e supera ogni possibilità di mitigazione, anche se ogni satellite è poco luminoso.
+  a: Perché la quantità complessiva delle scie si somma nelle immagini e copre i segnali deboli, anche se ogni satellite è poco luminoso.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.172Z

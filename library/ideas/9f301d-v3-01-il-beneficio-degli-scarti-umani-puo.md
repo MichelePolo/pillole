@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.273Z
 
 # Il beneficio degli scarti umani può domesticare i lupi
 
-Secondo l'autore, la teoria dell'autodomesticazione sostiene che i lupi più docili abbiano tratto vantaggio dal nutrirsi degli avanzi degli insediamenti umani, più affidabili come fonte di cibo rispetto alle prede selvatiche. Un modello matematico basato sull'adaptive dynamics mostra che questo vantaggio può spingere l'evoluzione verso una maggiore mansuetudine. Il risultato non dimostra come sia andata davvero, ma rende plausibile lo scenario. ==La pressione della nicchia alimentare basta a spiegare il primo passo verso i cani.==
+Secondo l'autrice, la teoria dell'autodomesticazione sostiene che i lupi più docili abbiano tratto vantaggio dal nutrirsi degli avanzi degli insediamenti umani, più affidabili come fonte di cibo rispetto alle prede selvatiche. Un modello matematico basato sull'adaptive dynamics mostra che questo vantaggio può spingere l'evoluzione verso una maggiore mansuetudine. Il risultato non dimostra come sia andata davvero, ma rende plausibile lo scenario. ==La pressione della nicchia alimentare può spiegare il primo passo verso i cani.==

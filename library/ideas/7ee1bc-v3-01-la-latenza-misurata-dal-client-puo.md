@@ -10,6 +10,7 @@ source:
   id: 7ee1bc77600b
   lang: en
   title: Some latency measurement pitfalls
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/latency-pitfalls/
 anchor: the difference between client and server latency is large even though the lines don't look all that far apart

@@ -18,7 +18,7 @@ source:
 anchor: La pace non è una buona storia.
 anchor_check: exact
 quiz:
-  q: Perché, secondo l'autore, la guerra sembra più persuasiva della pace sul piano narrativo?
+  q: Perché, secondo l'autrice, la guerra sembra più persuasiva della pace sul piano narrativo?
   a: Perché la guerra ha un principio, un nemico, un obiettivo e promette una soluzione, mentre la pace è un processo lento e contraddittorio.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.956Z
 
 # La pace non ha una forza narrativa come la guerra
 
-Secondo l'autore la guerra è raccontabile con facilità perché ha un inizio, un nemico, un obiettivo e promette una soluzione. La pace invece è un processo lento e contraddittorio, fatto di negoziazioni, rinunce e compromessi, e per questo fatica a diventare una buona storia. ==Il problema è di forma prima che di contenuto==: raccontiamo meglio la violenza perché la sua struttura drammatica è più semplice. Il teatro, per l'autore, deve quindi trovare modi nuovi per rendere la pace desiderabile.
+Secondo l'autrice la guerra è raccontabile con facilità perché ha un inizio, un nemico, un obiettivo e promette una soluzione. La pace invece è un processo lento e contraddittorio, fatto di negoziazioni, rinunce e compromessi, e per questo fatica a diventare una buona storia. ==Il problema è di forma prima che di contenuto==: raccontiamo meglio la violenza perché la sua struttura drammatica è più semplice. Il teatro, per l'autrice, deve quindi trovare modi nuovi per rendere la pace desiderabile.

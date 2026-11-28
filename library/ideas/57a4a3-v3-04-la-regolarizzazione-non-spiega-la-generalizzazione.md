@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.257Z
 
 # La regolarizzazione non spiega la generalizzazione
 
-Tecniche come data augmentation, weight decay e dropout aiutano poco nella generalizzazione delle reti profonde, e nessuna è critica da sola. Secondo gli studi citati, né necessarie né sufficienti. Di conseguenza i regolarizzatori espliciti difficilmente sono la ragione fondamentale per cui queste reti generalizzano, e la domanda resta aperta.
+Tecniche come data augmentation, weight decay e dropout aiutano poco nella generalizzazione delle reti profonde, e nessuna è critica da sola. Secondo gli studi citati, non sono né necessarie né sufficienti. Di conseguenza i regolarizzatori espliciti difficilmente sono la ragione fondamentale per cui queste reti generalizzano, e la domanda resta aperta.

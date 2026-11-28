@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.177Z
 
 # La stampa a blocchi separa i colori in matrici
 
-Il ukiyo-e, la stampa giapponese a colori su carta, si realizzava incidendo più blocchi di legno a partire dal disegno originale. Ogni blocco serviva ad applicare un colore diverso: uno per il rosso, uno per il bianco e così via. Il risultato finale nasceva dalla sovrapposizione controllata di queste stampe successive. ==Il colore non era dipinto in un unico gesto, ma costruito per strati separati==, con una precisione tecnica che Hiroshige padroneggiava.
+L'ukiyo-e, la stampa giapponese a colori su carta, si realizzava incidendo più blocchi di legno a partire dal disegno originale. Ogni blocco serviva ad applicare un colore diverso: uno per il rosso, uno per il bianco e così via. Il risultato finale nasceva dalla sovrapposizione controllata di queste stampe successive. ==Il colore non era dipinto in un unico gesto, ma costruito per strati separati==, con una precisione tecnica che Hiroshige padroneggiava.

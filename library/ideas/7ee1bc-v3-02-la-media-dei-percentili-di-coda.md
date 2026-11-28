@@ -12,6 +12,7 @@ source:
   id: 7ee1bc77600b
   lang: en
   title: Some latency measurement pitfalls
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/latency-pitfalls/
 anchor: taking the average of per-shard tail latency defeats the purpose of monitoring tail latency

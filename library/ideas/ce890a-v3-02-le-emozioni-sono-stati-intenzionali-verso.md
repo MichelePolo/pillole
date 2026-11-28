@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.208Z
 
 # Le emozioni sono stati intenzionali verso stati di cose
 
-Stumpf distingue due tipi di sentimento: le sensazioni di piacere e dolore corporeo, che sono qualità sensoriali come il suono o il colore, ed le emozioni come gioia, tristezza o disgusto, che sono stati intenzionali rivolti a stati di cose. Secondo l'autore, le emozioni presuppongono un giudizio su un fatto e si differenziano da esso per la presa di posizione positiva o negativa verso ciò che è giudicato. ==Le emozioni sono valutazioni di uno stato di cose giudicato come vero==.
+Stumpf distingue due tipi di sentimento: le sensazioni di piacere e dolore corporeo, che sono qualità sensoriali come il suono o il colore, e le emozioni come gioia, tristezza o disgusto, che sono stati intenzionali rivolti a stati di cose. Per Stumpf, le emozioni presuppongono un giudizio su un fatto e si differenziano da esso per la presa di posizione positiva o negativa verso ciò che è giudicato. ==Le emozioni sono valutazioni di uno stato di cose giudicato come vero==.

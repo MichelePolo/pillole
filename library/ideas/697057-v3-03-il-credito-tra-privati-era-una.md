@@ -18,7 +18,7 @@ anchor: nessuna cifra era troppo esigua per chiedere l’intervento di un notaio
 anchor_check: exact
 quiz:
   q: Chi partecipava, secondo il testo, alla rete di prestiti medievali?
-  a: Uomini e donne comuni, in egual misura, non solo mercanti e banchieri.
+  a: Persone comuni, non solo mercanti e banchieri.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.977Z

@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.209Z
 
 # Le verità necessarie non derivano dall'induzione
 
-Nella sua tesi di abilitazione, Stumpf sostiene che assiomi e proposizioni matematiche non sono generalizzazioni tratte dall'esperienza. Secondo l'autore, l'idea di Mill che i principi della matematica derivino per induzione è circolare, perché la necessità di queste verità non può venire da osservazioni accumulate. ==Gli assiomi sono verità analitiche a priori, ricavate deduttivamente dai concetti==, e l'origine psicologica dei concetti va distinta dalla giustificazione della conoscenza.
+Nella sua tesi di abilitazione, Stumpf sostiene che assiomi e proposizioni matematiche non sono generalizzazioni tratte dall'esperienza. Secondo Stumpf, l'idea di Mill che i principi della matematica derivino per induzione è circolare, perché la necessità di queste verità non può venire da osservazioni accumulate. ==Gli assiomi sono verità analitiche a priori, ricavate deduttivamente dai concetti==, e l'origine psicologica dei concetti va distinta dalla giustificazione della conoscenza.

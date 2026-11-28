@@ -26,4 +26,4 @@ created: 2026-11-28T10:34:15.110Z
 
 # Scrivere è un modo per trovare le cose
 
-Nella conclusione, l'autore sostiene che la scrittura in prosa è stata per secoli considerata l'arte più alta, e che il suo valore sta nel fatto che scrivere porta a cercare e a trovare idee. Chi insiste abbastanza finisce per scoprire qualcosa di reale. Questa è la sua tesi, che lui stesso presenta come un'esperienza personale più che come una verità assoluta. ==Scrivere è un modo di esplorare e di scoprire==, non soltanto di comunicare ciò che si sa già.
+Nella conclusione, l'autore sostiene che la scrittura in prosa è stata per secoli considerata l'arte più alta, e che il suo valore sta nel fatto che scrivere porta a cercare e a trovare idee. Chi insiste abbastanza finisce per scoprire qualcosa di reale. ==Scrivere è un modo di esplorare e di scoprire==, non soltanto di comunicare ciò che si sa già.

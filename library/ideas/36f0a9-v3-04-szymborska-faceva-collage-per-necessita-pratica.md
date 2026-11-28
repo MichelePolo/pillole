@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.131Z
 
 # Szymborska faceva collage per necessità pratica
 
-Wisława Szymborska creava piccoli collage con ritagli di giornali e riviste, chiamati wyklejanki, per quarant'anni. Li inviava agli amici come cartoline, perché non trovava cartoline che le piacessero. Il motivo era pratico e non un improvviso desiderio di isolamento creativo. La fonte suggerisce che la creatività nasce spesso da un problema concreto, risolto con mezzi semplici e a portata di mano, senza bisogno di ispirazione straordinaria.
+Wisława Szymborska creava piccoli collage con ritagli di giornali e riviste, chiamati wyklejanki, per quarant'anni. Li inviava agli amici come cartoline, perché non trovava cartoline che le piacessero. La fonte suggerisce che la creatività nasce spesso da un problema concreto, risolto con mezzi semplici e a portata di mano, senza bisogno di ispirazione straordinaria.

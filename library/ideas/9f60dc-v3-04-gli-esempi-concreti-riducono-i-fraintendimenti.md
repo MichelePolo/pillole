@@ -10,6 +10,7 @@ source:
   id: 9f60dce697dc
   lang: en
   title: Some thoughts on writing
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/writing-non-advice/
 anchor: adding more examples than I would naturally tend to can really clarify things for readers

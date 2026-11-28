@@ -16,7 +16,7 @@ source:
 anchor: puniscono prima ancora di provare a capire e forniscono all'individuo spiegazioni assiomatiche
 anchor_check: exact
 quiz:
-  q: Quale caratteristica comune l'autore attribuisce allo Stato e al dogmatismo religioso?
+  q: Quale caratteristica comune l'autrice attribuisce allo Stato e al dogmatismo religioso?
   a: Entrambi si fondano su un'organizzazione verticale del potere, puniscono prima di capire e offrono spiegazioni assiomatiche.
 prompt_version: v3
 model: claude-haiku-5-5
@@ -25,4 +25,4 @@ created: 2026-11-28T10:34:15.115Z
 
 # Il potere verticale tende a punire prima di capire
 
-Secondo l'autore, sia l'apparato statale sia il dogmatismo religioso si fondano su un'organizzazione verticale del potere. Entrambi tendono a punire prima ancora di cercare di comprendere, e offrono all'individuo spiegazioni assiomatiche che non ammettono discussione. Nel racconto, la famiglia rappresenta il dogma in scala domestica, mentre la comunità e le istituzioni lo riproducono su scala più ampia. La tesi è che la struttura del potere, più che i contenuti specifici, produce questo esito.
+Secondo l'autrice, sia l'apparato statale sia il dogmatismo religioso si fondano su un'organizzazione verticale del potere. Entrambi tendono a punire prima ancora di cercare di comprendere, e offrono all'individuo spiegazioni assiomatiche che non ammettono discussione. Nel racconto, la famiglia rappresenta il dogma in scala domestica, mentre la comunità e le istituzioni lo riproducono su scala più ampia. La tesi è che la struttura del potere, più che i contenuti specifici, produce questo esito.

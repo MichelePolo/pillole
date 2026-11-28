@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:26.990Z
 
 # La depressione ha sostituito la malinconia
 
-Nell'Ottocento la relazione tra i due concetti si è rovesciata: se prima la depressione era una sottocategoria della malinconia, poi la malinconia è diventata una sottocategoria della depressione. Secondo l'autore questo passaggio ha ridotto un concetto ampio e ricco a un sintomo facile da definire e da trattare con farmaci. La civiltà moderna, sostiene, tende a considerare malato chi trova malata la civiltà stessa, perché la depressione viene vista come sua conseguenza. È una tesi discutibile, che l'autore propone come lettura critica della storia della psichiatria.
+Nell'Ottocento la relazione tra i due concetti si è rovesciata: se prima la depressione era una sottocategoria della malinconia, poi la malinconia è diventata una sottocategoria della depressione. Secondo l'autore questo passaggio ha ridotto un concetto ampio e ricco a un sintomo facile da definire e da trattare con farmaci. La civiltà moderna, sostiene, tende a considerare malato chi trova malata la civiltà stessa, perché la depressione viene vista come sua conseguenza.

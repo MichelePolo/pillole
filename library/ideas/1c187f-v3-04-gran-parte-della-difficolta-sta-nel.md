@@ -24,6 +24,6 @@ model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z
 ---
 
-# Gran parte della difficoltà sta nel linguaggio
+# Parte della difficoltà sta nel linguaggio
 
 Un'amica dell'agente di Bellos si spaventò davanti ai compiti di matematica del figlio alla scuola primaria, perché il problema era un vocabolario nuovo, come la parola 'chunking'. Bellos, parlando con gli insegnanti, si sentì dire che il metodo non era complicato, anzi forse più semplice di prima, ed era cambiata solo la terminologia. Questo suggerisce che una parte dell'ansia verso la matematica nasce dal non riconoscere i termini, non dai concetti. Quando il lessico viene spiegato, un argomento che sembrava oscuro può diventare accessibile. Per chi insegna o divulga, il primo passo è quindi chiarire le parole prima di complicare le idee.

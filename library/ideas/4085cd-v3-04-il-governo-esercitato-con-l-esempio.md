@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.064Z
 
 # Il governo esercitato con l'esempio morale
 
-Secondo l'autore, Confucio sostenne che il governo basato sull'esempio morale è più efficace di quello basato sulla legge e sulla minaccia della punizione. La legge può ottenere obbedienza, ma non produce una vera coscienza morale. ==Chi governa con la virtù ottiene obbedienza anche quando la forza non si vede.== Il testo presenta questa come tesi dell'autore sul pensiero confuciano delle origini.
+Secondo l'autore, Confucio sostenne che il governo basato sull'esempio morale è più efficace di quello basato sulla legge e sulla minaccia della punizione. La legge può ottenere obbedienza, ma non produce una vera coscienza morale. ==Chi governa con la virtù ottiene obbedienza anche quando la forza non si vede.==

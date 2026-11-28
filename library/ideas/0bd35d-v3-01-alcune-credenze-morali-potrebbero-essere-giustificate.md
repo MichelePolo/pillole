@@ -26,4 +26,4 @@ created: 2026-11-27T10:59:26.918Z
 
 # Alcune credenze morali potrebbero essere giustificate a priori
 
-Secondo l'autrice, il principale argomento a favore dell'apriorismo morale è il cosiddetto argomento della regressione epistemica: alcune proposizioni etiche devono essere conosciute immediatamente, perché non è possibile dimostrarle interamente a partire da premesse non etiche. Le fatti morali non si scoprono con i sensi, quindi, per conoscere qualcosa di morale, bisogna ammettere una qualche forma di intuizione. Questo argomento è centrale nella discussione, anche se resta contestato.
+Secondo l'autore, il principale argomento a favore dell'apriorismo morale è il cosiddetto argomento della regressione epistemica: alcune proposizioni etiche devono essere conosciute immediatamente, perché non è possibile dimostrarle interamente a partire da premesse non etiche. I fatti morali non si scoprono con i sensi, quindi, per conoscere qualcosa di morale, bisogna ammettere una qualche forma di intuizione. Questo argomento è centrale nella discussione, anche se resta contestato.

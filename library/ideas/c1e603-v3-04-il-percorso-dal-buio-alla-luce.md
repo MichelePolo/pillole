@@ -27,4 +27,4 @@ created: 2026-11-27T10:59:27.106Z
 
 # Il percorso dal buio alla luce nelle sinfonie
 
-La fonte legge le sinfonie di Honegger come un percorso emotivo: la Seconda e la Terza sono cupe e legate alla guerra e all'Occupazione, mentre la Quarta, Deliciae basiliensis, è luminosa e nasce dalla gioia di tornare alla vita. La Quinta, Di tre re, chiude invece nel vuoto. Questa lettura è dell'autrice dell'articolo, che la propone come chiave d'ascolto. Il valore dell'idea sta nel suggerire che un intero corpus di opere possa essere letto come risposta al proprio tempo.
+La fonte legge le sinfonie di Honegger come un percorso emotivo: la Seconda e la Terza sono cupe e legate alla guerra e all'Occupazione, mentre la Quarta, Deliciae basiliensis, è luminosa e nasce dalla gioia di tornare alla vita. La Quinta, Di tre re, chiude invece nel vuoto. L'intero ciclo si può così leggere come una risposta al proprio tempo.

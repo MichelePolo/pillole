@@ -26,4 +26,4 @@ created: 2026-11-27T10:59:27.102Z
 
 # Honegger costruiva le sinfonie sulla forma, non sulla descrizione
 
-Honegger, pur avendo dato titoli evocativi ad alcuni suoi brani, non intendeva che fossero programmi narrativi: i titoli servivano da spunto musicale. Il suo interesse principale era l'architettura formale, costruita sul contrappunto di Bach. Secondo la fonte, anche i pezzi più descrittivi, come Pacific 231, erano esercizi di organizzazione del suono più che quadri sonori. Ascoltare le sinfonie significa quindi seguirne la struttura interna, non cercare una storia precisa.
+Honegger, pur avendo dato titoli evocativi ad alcuni suoi brani, non intendeva che fossero programmi narrativi: i titoli servivano da spunto musicale. Il suo interesse principale era l'architettura formale, costruita sul contrappunto di Bach. Secondo la fonte, anche i pezzi più descrittivi, come Pacific 231, pur evocando i loro soggetti, usavano il titolo come spunto e non come programma. Ascoltare le sinfonie significa quindi seguirne la struttura interna, non cercare una storia precisa.

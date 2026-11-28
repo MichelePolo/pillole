@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.073Z
 
 # Osservare migliaia di oggetti con fibre ottiche
 
-Nella fonte, un sistema di fibre ottiche convoglia la luce di molte sorgenti verso gli spettrografi nello stesso momento, così da produrre spettri di oltre duemila oggetti simultaneamente. ==Il vantaggio è soprattutto quantitativo==: invece di studiare poche sorgenti per volta, si può costruire un catalogo molto più ampio nello stesso tempo di osservazione. Secondo la fonte, è questo che rende possibili grandi survey scientifiche, campagne che studiano insiemi numerosi di oggetti invece di casi singoli.
+Nello strumento 4MOST, un sistema di fibre ottiche convoglia la luce di molte sorgenti verso gli spettrografi nello stesso momento, così da produrre spettri di oltre duemila oggetti simultaneamente. ==Il vantaggio è soprattutto quantitativo==: invece di studiare poche sorgenti per volta, si può costruire un catalogo molto più ampio nello stesso tempo di osservazione. Secondo la fonte, è questo che rende possibili grandi survey scientifiche, campagne che studiano insiemi numerosi di oggetti invece di casi singoli.

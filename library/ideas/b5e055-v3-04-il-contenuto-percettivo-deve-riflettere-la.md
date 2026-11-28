@@ -25,4 +25,4 @@ created: 2026-11-27T10:59:27.019Z
 
 # Il contenuto percettivo deve riflettere la fenomenologia
 
-Secondo l'autore, molte teorie sul contenuto dell'esperienza sono difese o criticate sulla base della loro capacità di rendere giustizia alla fenomenologia, cioè a come l'esperienza appare a chi la vive. Un contenuto che non riflette le differenze fenomeniche tra due esperienze è considerato inadeguato. ==Il vincolo di adeguatezza fenomenica è una delle condizioni più forti per valutare le teorie del contenuto.== Questo vincolo presuppone che il contenuto debba in qualche modo riflettere ciò che l'esperienza è come vissuta.
+Secondo l'autrice, molte teorie sul contenuto dell'esperienza sono difese o criticate sulla base della loro capacità di rendere giustizia alla fenomenologia, cioè a come l'esperienza appare a chi la vive. Un contenuto che non riflette le differenze fenomeniche tra due esperienze è considerato inadeguato. ==Il vincolo di adeguatezza fenomenica è una delle condizioni più forti per valutare le teorie del contenuto.== Questo vincolo presuppone che il contenuto debba in qualche modo riflettere ciò che l'esperienza è come vissuta.

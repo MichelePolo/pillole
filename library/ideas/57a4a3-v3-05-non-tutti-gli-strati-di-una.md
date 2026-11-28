@@ -27,4 +27,4 @@ created: 2026-11-28T10:34:15.258Z
 
 # Non tutti gli strati di una rete contano allo stesso modo
 
-Reinizializzare o ri-randomizzare un singolo strato mostra quanto ciascuno sia critico. Ri-randomizzare qualunque strato distrugge le prestazioni, mentre reinizializzare riporta al valore iniziale solo i primi strati, vicini all'ingresso, come critici; gli strati superiori contano poco. Nelle reti residuali le connessioni di scorciatoia distribuiscono questa sensibilità lungo la rete. ==Gli strati non sono tutti uguali==, e questo suggerisce che le reti sovra-capacitate si limitano da sole a pochi strati critici.
+Reinizializzare o ri-randomizzare un singolo strato mostra quanto ciascuno sia critico. Ri-randomizzare qualunque strato distrugge le prestazioni, mentre se lo si riporta al valore iniziale risultano critici solo i primi strati, vicini all'ingresso; gli strati superiori contano poco. Nelle reti residuali le connessioni di scorciatoia distribuiscono questa sensibilità lungo la rete. ==Gli strati non sono tutti uguali==, e questo suggerisce che le reti sovra-capacitate si limitano da sole a pochi strati critici.
