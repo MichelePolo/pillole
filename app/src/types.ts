@@ -9,6 +9,7 @@ export interface Idea {
   sourceLang: string;
   source: { id: string; title: string; author?: string; site?: string; url?: string };
   quiz: { q: string; a: string };
+  created?: string; // ISO, dalla libreria: serve all'API di nous-mobile (passo 5)
   vec?: number[]; // embedding centrato e normalizzato (multilingual-e5-small), decodificato
 }
 
