@@ -71,6 +71,7 @@ const ideas: Idea[] = all
     sourceLang: meta.source.lang ?? meta.lang,
     source: { id: meta.source.id, title: meta.source.title, author: meta.source.author, site: meta.source.site, url: meta.source.url },
     quiz: meta.quiz,
+    created: meta.created, // l'API di nous-mobile numera le idee in ordine di pubblicazione
   }));
 
 // Embedding centrati: e5 dà coseni tra 0,78 e 0,86 anche tra idee scollegate, e con
