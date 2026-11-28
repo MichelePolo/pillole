@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.26](https://github.com/MichelePolo/pillole/compare/v0.1.25...v0.1.26) (2026-11-28)
+
+
+### Features
+
+* **app:** data di creazione delle idee in ideas.json ([#87](https://github.com/MichelePolo/pillole/issues/87)) ([b76aa6e](https://github.com/MichelePolo/pillole/commit/b76aa6eddd33eeb20fbd28f3f3c5b1c894965c04))
+
 ## [0.1.25](https://github.com/MichelePolo/pillole/compare/v0.1.24...v0.1.25) (2026-11-26)
 
 
