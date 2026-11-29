@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/MichelePolo/pillole/compare/v0.1.26...v0.2.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* **app:** la PWA lascia il posto all'app Nòus ([#89](https://github.com/MichelePolo/pillole/issues/89))
+
+### Features
+
+* **app:** la PWA lascia il posto all'app Nòus ([#89](https://github.com/MichelePolo/pillole/issues/89)) ([8c36e46](https://github.com/MichelePolo/pillole/commit/8c36e46fc1b0e72a49b7f32aa736769b36df0372))
+
 ## [0.1.26](https://github.com/MichelePolo/pillole/compare/v0.1.25...v0.1.26) (2026-11-28)
 
 
