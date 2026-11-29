@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/MichelePolo/pillole/compare/v0.2.0...v0.2.1) (2026-11-29)
+
+
+### Features
+
+* **prompt:** v4, chi lo dice, niente commenti sull'idea, titoli e quiz fedeli ([#91](https://github.com/MichelePolo/pillole/issues/91)) ([c74715a](https://github.com/MichelePolo/pillole/commit/c74715ac0b3a37e1c93f352ca2e376998e645958))
+
 ## [0.2.0](https://github.com/MichelePolo/pillole/compare/v0.1.26...v0.2.0) (2026-11-29)
 
 
