@@ -1,9 +1,10 @@
-# Intestazioni degli static assets di Cloudflare (non finisce nel precache: Workbox prende solo js, css, html, svg, json).
+# Intestazioni degli static assets di Cloudflare.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
 
-# Il service worker va sempre ricontrollato, altrimenti un aggiornamento può restare bloccato.
+# Il service worker che disinstalla la vecchia PWA va sempre ricontrollato, altrimenti chi l'aveva
+# installata resterebbe con quella in cache.
 /sw.js
   Cache-Control: no-cache

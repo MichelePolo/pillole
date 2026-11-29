@@ -1,6 +1,6 @@
 # Come si sceglie la pillola
 
-La pillola sono 6 idee nuove al giorno, seguite dai ripassi. La compone `composePill` in `app/src/pill.ts`; l'app Android usa la stessa funzione (`packages/core/src/pill.ts` in nous-mobile). Questo file spiega le regole e i loro numeri. I pesi sono costanti in cima a `pill.ts` e `profile.ts`: se ne cambi uno, aggiorna anche questo file.
+La pillola sono 6 idee nuove al giorno, seguite dai ripassi. La compone `composePill` nell'app Nòus (`packages/core/src/pill.ts` nel repository dell'app; fino alla release 0.1.26 di questo repository c'era la stessa funzione nella PWA, `app/src/pill.ts`). Questo file spiega le regole e i loro numeri. I pesi sono costanti in cima a `pill.ts` e `profile.ts`: se ne cambi uno, aggiorna anche questo file.
 
 ## 1. Da dove si pesca
 
@@ -14,7 +14,7 @@ Senza temi scelti valgono tutti i temi.
 
 ## 2. Il profilo
 
-Il profilo si ricostruisce dagli eventi (`app/src/profile.ts`) a ogni apertura:
+Il profilo si ricostruisce dagli eventi (`packages/core/src/profile.ts` nell'app) a ogni apertura:
 
 - **Gusto.** C'è una distribuzione Beta per ogni argomento (`t:filosofia`) e per ogni sotto-argomento (`s:etica`).
   - Si parte da 2/1 per gli argomenti, leggermente ottimista, e da 1/1 per i sotto-argomenti.
