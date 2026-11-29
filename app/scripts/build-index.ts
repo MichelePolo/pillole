@@ -13,20 +13,21 @@ const { COMPATIBLE_PROMPT_VERSIONS, PROMPT_VERSION, REVIEWS_FILE } = await impor
 const { loadEmbeddings } = await import('../../src/embeddings.js');
 const { loadIdeas } = await import('../../src/markdown.js');
 const { TOPICS } = await import('../../src/vocabulary.js');
-const { THEMES } = await import('../src/themes.js');
+const { THEME_IDS } = await import('./themes.js');
 
 // Ogni argomento del vocabolario deve essere sceglibile nell'app, e nessun tema deve restare orfano.
-const themeIds = new Set(THEMES.map((t) => t.id));
+const themeIds = new Set(THEME_IDS);
 const missing = TOPICS.filter((t) => !themeIds.has(t));
 const orphans = [...themeIds].filter((t) => !(TOPICS as readonly string[]).includes(t));
 if (missing.length || orphans.length) {
-  console.error(`Temi non allineati al vocabolario: mancano ${missing.join(', ') || '—'} · in più ${orphans.join(', ') || '—'} (app/src/themes.ts)`);
+  console.error(`Temi non allineati al vocabolario: mancano ${missing.join(', ') || '—'} · in più ${orphans.join(', ') || '—'} (app/scripts/themes.ts, e packages/core/src/themes.ts in nous-mobile)`);
   process.exit(1);
 }
-type Idea = import('../src/types.js').StoredIdea;
+type Idea = import('./types.js').StoredIdea;
 
-// Oltre questa dimensione si avvisa: il precache del service worker ha un limite (vite.config.ts).
-const WARN_BYTES = 4 * 1024 * 1024;
+// Oltre questa dimensione si avvisa: l'app 0.1.x scarica e tiene in memoria tutto il file. Dalla
+// 0.2.0 le idee arrivano dall'API di nous-mobile (passo 5) e il file serve solo alla sincronizzazione.
+const WARN_BYTES = 6 * 1024 * 1024;
 
 // 384 float in [-1, 1] → 384 interi a 8 bit su scala 127, in base64. L'app li decodifica
 // e rinormalizza (src/vectors.ts): 512 caratteri al posto di ~2.450.
@@ -97,5 +98,5 @@ const json = JSON.stringify({ version, generated: new Date().toISOString(), idea
 await writeFile(out, json);
 const bytes = Buffer.byteLength(json);
 console.log(`ideas.json: ${ideas.length} idee dei prompt ${published.join(', ')} (${discarded.size} scartate in revisione escluse), ${(bytes / 1024 / 1024).toFixed(2)} MB`);
-if (bytes > WARN_BYTES) console.warn(`  ideas.json supera ${WARN_BYTES / 1024 / 1024} MB: si avvicina al limite del precache in vite.config.ts`);
+if (bytes > WARN_BYTES) console.warn(`  ideas.json supera ${WARN_BYTES / 1024 / 1024} MB: pesa sulle versioni 0.1.x dell'app, che lo scaricano intero`);
 if (missingVec) console.warn(`  ${missingVec} idee senza embedding: lancia «npm run embed» nella radice`);

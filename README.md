@@ -59,7 +59,7 @@ cp .env.example .env    # poi inserisci ANTHROPIC_API_KEY
 
 ```
 library/
-  ideas/        un file .md per idea: è la libreria che leggerà la PWA
+  ideas/        un file .md per idea: la libreria da cui nasce ideas.json
   sources/      cache dei testi estratti (esclusa da git)
   reviews.jsonl le tue revisioni
   runs.jsonl    token e costo di ogni chiamata
@@ -80,58 +80,30 @@ La chiamata sincrona a Claude Haiku 5.5 costa 0,10 $ per milione di token in ing
 
 Il testo delle fonti arriva dal web ed è trattato come dati: il prompt chiede al modello di ignorare eventuali istruzioni contenute nella pagina, e un corpo con HTML viene segnalato in revisione. In più mdlib-pure non interpreta HTML grezzo.
 
-## Passo 2: il lettore
+## Dalla PWA all'app Nòus
 
-La PWA in `app/` mostra le idee una card alla volta: **swipe a destra salva, a sinistra scarta** (anche con le frecce della tastiera o i pulsanti), con 5 secondi per annullare. Le idee salvate stanno nella scheda *Salvate*. ▶ Ascolta legge la card con le voci italiane del sistema, e dopo la prima apertura l'app funziona offline.
+I passi 2–4 (lettore a card, pillola quotidiana con selezione personalizzata, ripasso con quiz) sono nati come PWA in `app/`. A novembre 2026 sono diventati **Nòus, un'app per Android**, sviluppata in un repository a parte; la PWA è stata dismessa e il suo codice è nella storia di questo repository (fino alla release 0.1.26). Le regole della pillola sono descritte in [Come si sceglie la pillola](docs/selezione-pillola.md).
+
+Questo repository resta la **fonte delle idee**: la pipeline (feed, distillazione, revisione) produce la libreria in `library/ideas/`, e `app/` la pubblica.
 
 ```bash
 cd app
 npm install
-npm run dev       # rigenera public/ideas.json dalla libreria e apre l'app
-npm run build     # build di produzione in app/dist, con service worker
+npm run index     # rigenera public/ideas.json dalla libreria
+npm run build     # index + dist/ (pagina di rimando all'app, icone, ideas.json)
 ```
 
-`npm run index` costruisce `public/ideas.json` con le idee delle versioni compatibili del prompt (per ogni fonte, la più recente), escluse quelle scartate in `npm run review`. Salvataggi, scarti e ogni evento (con origine e tempo sulla card) restano nel browser, in IndexedDB: sono i dati da cui partiranno la selezione del passo 3 e le metriche.
+- **`ideas.json`**: le idee delle versioni compatibili del prompt (per ogni fonte, la più recente), escluse quelle scartate in revisione, con la data di creazione e l'embedding `multilingual-e5-small` centrato sulla media della libreria (384 interi a 8 bit in base64). `npm run embed` calcola gli embedding delle idee nuove, di solito già fatti da `distill`. `npm run index` si ferma se un argomento del vocabolario non ha il suo tema in `app/scripts/themes.ts`.
+- **Chi lo legge**: l'app Nòus fino alla 0.1.x lo scarica intero; dalla 0.2.0 le idee arrivano dall'API di Nòus, che copia `ideas.json` nel suo database ogni ora.
+- **Il sito** `https://pillole.michele-polo.workers.dev` (Cloudflare Workers, static assets): la pagina che rimanda a Nòus su Google Play e `/ideas.json`. Chi aveva installato la PWA riceve un service worker (`app/site/sw.js`) che svuota le cache e si disinstalla.
 
-## Passo 3: la selezione
+### Pubblicare
 
-L'app non mostra più tutte le idee in fila ma una **pillola** di 6 card al giorno, poi *Per oggi hai finito* (con un'uscita discreta: *Un'altra pillola*). Ogni card mostra il motivo della scelta: *simile a «…»*, *esplorazione*, *ti interessa*, *evergreen*.
-
-```bash
-npm run embed     # embedding delle idee nuove: di solito li ha già calcolati distill (il primo avvio scarica ~120 MB di modello)
-cd app && npm run dev
-```
-
-- **Embedding**: `multilingual-e5-small` con Transformers.js, sul PC e mai sul telefono, in `library/embeddings/`. `build-index` li centra (sottrae la media della libreria) prima di scriverli in `ideas.json`: grezzi, i coseni di e5 stanno tutti tra 0,78 e 0,86.
-- **Profilo** (`app/src/profile.ts`): ricostruito a ogni apertura dagli eventi in IndexedDB. Una Beta per argomento (partenza 2/1) e per sotto-argomento (1/1): salvataggio +1 al successo, scarto rapido (sotto 4 s) +1 all'insuccesso, scarto dopo la lettura +0,5. Contatori con emivita di 30 giorni; due medie degli embedding salvati, lenta (90 giorni) e veloce (3 giorni).
-- **Pillola** (`app/src/pill.ts`): gusto campionato con Thompson sampling + 0,5 × somiglianza − 0,7 × ridondanza, più le regole della sezione 13: almeno 2 card di filosofia, penalità per la stessa fonte, bonus per le card ponte. Tutti i pesi sono costanti in cima ai due file. Regole, numeri ed esempi sono in [Come si sceglie la pillola](docs/selezione-pillola.md).
-- **Temi** (`app/src/Themes.tsx`): al primo accesso l'app si apre qui, con un benvenuto e *Inizia*; dalla volta dopo atterra sulla pillola. Nella scheda *Temi* si scelgono fino a 6 dei 13 argomenti del vocabolario (`src/vocabulary.ts`), da AI e filosofia a fisica, biologia, letteratura e cinema. Con più temi scelti la pillola li alterna, card per card, così un tema con molte idee non copre gli altri. Le idee con tutti i temi tra quelli scelti hanno un bonus di +3, più dell'intera escursione degli altri termini; quelle solo in parte nei temi (un «AI · Filosofia» a chi ha scelto Filosofia) +2, quindi vengono dopo. Le idee fuori tema entrano solo per completare la pillola, con il motivo *fuori dai tuoi temi*. La quota di filosofia vale solo se la filosofia è tra i temi. Cambiando temi a pillola iniziata, le card già decise restano e le altre si ricompongono. Etichette e tinte sono in `app/src/themes.ts`; `npm run index` si ferma se un argomento non ha il suo tema.
-
-## Passo 4: il ripasso
-
-Dopo le 6 idee nuove, la pillola mette in coda fino a 3 **ripassi** tra le idee salvate: card quiz con l'etichetta *Ripasso* e *Ti era piaciuto* (il primo ritorno di un'idea) o *Ti ricordi?* (i successivi). Si prova a rispondere, si scopre la risposta con l'idea completa e si vota: *Non ricordavo · A fatica · Ricordavo · Facile*, con il prossimo intervallo scritto sul pulsante. Da tastiera: spazio per la risposta, 1-4 per il voto.
-
-- **Pianificazione** (`app/src/reviews.ts`): [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) senza passi nella stessa giornata (Ricordavo: 3, 14, 57, 196 giorni…). Un'idea salvata entra in ripasso dal giorno dopo.
-- **La coda**: 3 ripassi al giorno in tutto (anche con *Un'altra pillola*), scelti a caso tra quelli scaduti, preferendo fonti e temi diversi tra loro; un ripasso scaduto da più di 10 giorni esce senza tornare. Non serve ripassare tutto: con chi salva molto la coda non si smaltisce, ma il ripasso resta leggero.
-- **Salvate**: con scroll infinito (15 idee alla volta, le successive caricate prima di arrivare in fondo, più un pulsante *Mostra altre* per tastiera e screen reader); le idee ripassate hanno l'etichetta *Ripassata* e, aperte, il pulsante *Apri il ripasso* con la card quiz in sola lettura (un voto da lì sposterebbe la pianificazione).
-- **Stato**: ogni voto è un evento `review` nel registro; le schede FSRS si ricostruiscono dagli eventi a ogni apertura, come il profilo. Togliere un'idea dalle salvate la toglie dal ripasso.
-- I ripassi non toccano il profilo dei gusti: non ricordare un'idea non vuol dire che non ti interessi.
-
-## Usarla sul telefono
-
-L'app si pubblica su Cloudflare Workers come static assets (gratis, HTTPS: serve per installarla e usarla offline). Cloudflare Pages è confluito in Workers, quindi non si usano i comandi `wrangler pages`.
-
-L'indirizzo è `https://pillole.michele-polo.workers.dev`: aprilo dal telefono e aggiungilo alla schermata Home.
-
-- **Al rilascio**: unire la PR `chore(main): release x.y.z` pubblica da sola l'app costruita da `main` (workflow `deploy`).
+- **Al rilascio**: unire la PR `chore(main): release x.y.z` pubblica da sola il sito costruito da `main` (workflow `deploy`).
 - **A mano**: le idee nuove entrano con un `chore:`, che non produce release. Per pubblicarle subito: *Actions → deploy → Run workflow* su `main`, oppure `gh workflow run deploy.yml`.
 - **Dal PC**, se serve: `cd app && npx wrangler login` (una volta sola), poi `npm run deploy`.
 
 Il workflow usa il secret `CLOUDFLARE_API_TOKEN` (token con il modello *Edit Cloudflare Workers*) e la variabile `CLOUDFLARE_ACCOUNT_ID`.
-
-- **I dati restano nel browser del telefono** (IndexedDB) e non si sincronizzano con il PC fino al passo 6. Usa un solo dispositivo, e non cancellare i dati del sito.
-- **Esporta dati**, in fondo alla scheda *Salvate*, scarica (o condivide, sul telefono) un JSON con eventi, stato e pillola corrente: è il file da cui tarare i pesi della selezione.
-- Chiunque abbia l'indirizzo vede le card, che sono comunque già pubbliche in questo repository. Per un accesso solo tuo: Cloudflare Access, gratuito.
 
 ## Il job notturno
 
@@ -141,7 +113,7 @@ Ogni notte GitHub Actions (workflow `nightly`, alle 3:17 italiane) porta idee nu
 2. `npm run distill -- --batch` li distilla con l'[API batch](https://platform.claude.com/docs/en/build-with-claude/batch-processing), a metà prezzo: la risposta arriva in qualche minuto, al massimo in 5 ore. Alla fine calcola gli embedding e scarta i duplicati.
 3. Il job apre una PR `chore: idee della notte del …` con le idee nuove e il registro del giro.
 
-Per rivedere le idee: `git switch chore/notte-…`, poi `npm run review`, poi commit e push. Il push fa partire la CI, che nelle PR aperte dal bot non parte da sola. Poi unisci la PR e pubblica l'app (*Actions → deploy → Run workflow*). Se la PR della notte è ancora aperta, il giro successivo non si salta: lavora sul suo ramo (con dentro `main`) e aggiunge lì le idee nuove, con il registro in un commento. Così nessun articolo si perde e gli stessi articoli non vengono scelti due volte; prima di rivedere basta un `git pull` sul ramo. Se nel frattempo arriva una revisione, il job la unisce prima di spingere (`reviews.jsonl` si unisce per righe, vedi `.gitattributes`).
+Per rivedere le idee: `git switch chore/notte-…`, poi `npm run review`, poi commit e push. Il push fa partire la CI, che nelle PR aperte dal bot non parte da sola. Poi unisci la PR e pubblica (*Actions → deploy → Run workflow*). Se la PR della notte è ancora aperta, il giro successivo non si salta: lavora sul suo ramo (con dentro `main`) e aggiunge lì le idee nuove, con il registro in un commento. Così nessun articolo si perde e gli stessi articoli non vengono scelti due volte; prima di rivedere basta un `git pull` sul ramo. Se nel frattempo arriva una revisione, il job la unisce prima di spingere (`reviews.jsonl` si unisce per righe, vedi `.gitattributes`).
 
 - **A mano**: *Actions → nightly → Run workflow*, anche con meno articoli per feed. In locale si fa lo stesso con `npm run feeds -- --out coda.txt` e poi `npm run distill -- --batch coda.txt`.
 - **Costi**: ogni articolo costa circa 0,002 $ con il batch, più circa 0,001 $ di controllo dei duplicati. Con 21 feed e 3 articoli ciascuno, il primo giro costa circa 0,20 $; poi i feed portano solo gli articoli nuovi.
@@ -151,7 +123,7 @@ Per rivedere le idee: `git switch chore/notte-…`, poi `npm run review`, poi co
 
 ## Prossimi passi
 
-- Passo 6: account e dati sul server, così lo storico (letture, ripassi) sopravvive a reinstallazioni e cambi di dispositivo.
+- Fonti nuove per i temi ancora scarsi (cinema, arte) e un prompt che sbagli meno spesso chi parla dietro «l'autore».
 
 ## Come contribuire
 
