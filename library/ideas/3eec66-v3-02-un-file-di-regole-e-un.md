@@ -12,6 +12,7 @@ source:
   id: 3eec660b664a
   lang: en
   title: Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/160
 anchor: make sure the agent has a markdown file with the rules of how to perform the coding tasks, and a trace of what it is doing

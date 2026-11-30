@@ -12,6 +12,7 @@ source:
   id: 5a5322fb32a7
   lang: en
   title: From where I left
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/144
 anchor: Involvement of companies, in many large projects, actually slows down this process of skewing the right path.

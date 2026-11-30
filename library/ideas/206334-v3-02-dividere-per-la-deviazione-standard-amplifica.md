@@ -12,6 +12,7 @@ source:
   id: 2063347b816b
   lang: en
   title: Reproducing Hacker News writing style fingerprinting
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/150
 anchor: words that have a much higher variance among usage of different writers are less important

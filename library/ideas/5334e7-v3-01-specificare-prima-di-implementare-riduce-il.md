@@ -10,6 +10,7 @@ source:
   id: 5334e7d1c1ef
   lang: en
   title: "Redis array type: short story of a long development"
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/164
 anchor: To write the initial huge specification was the key to the successive work

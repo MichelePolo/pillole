@@ -10,6 +10,7 @@ source:
   id: 4810e1d5f1e4
   lang: en
   title: Vector Sets are part of Redis
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/149
 anchor: if you split your vectors into N different keys (hashing the item you are inserting or alike to select which key to pick)

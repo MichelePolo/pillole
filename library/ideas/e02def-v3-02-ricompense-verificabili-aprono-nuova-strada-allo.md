@@ -10,6 +10,7 @@ source:
   id: e02def1370d5
   lang: en
   title: Reflections on AI at the end of 2025
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/157
 anchor: where in theory the model can continue to make progress with a very clear reward signal

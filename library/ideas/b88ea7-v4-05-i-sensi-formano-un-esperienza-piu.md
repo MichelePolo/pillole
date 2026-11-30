@@ -1,0 +1,32 @@
+---
+id: b88ea7-v4-05-i-sensi-formano-un-esperienza-piu
+lang: it
+kind: concetto
+topics:
+  - arte
+  - filosofia
+subtopics:
+  - architettura
+  - filosofia-della-tecnica
+source:
+  id: b88ea74a7172
+  lang: en
+  title: "A Thousand and One Nights in Italy: The Moorish Fantasias of Cesare Mattei and Ferdinando Panciatichi"
+  author: Iván Moure Pazos
+  site: The Public Domain Review
+  url: https://publicdomainreview.org/essay/a-thousand-and-one-nights-in-italy
+anchor: Sight isolates, whereas sound incorporates
+anchor_check: exact
+quiz:
+  q: Perché, secondo Pallasmaa, il primato della vista è problematico in architettura?
+  a: Perché lo sguardo isola, mentre il suono e gli altri sensi incorporano chi osserva nello spazio.
+warnings:
+  - corpo di 59 parole (60-120)
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.952Z
+---
+
+# I sensi formano un'esperienza più ricca della sola vista
+
+Juhani Pallasmaa mette in guardia contro l'ocularcentrismo, cioè il primato dell'occhio nell'esperienza dell'architettura. Lo sguardo isola, mentre il suono avvolge e include. Nel castello di Sammezzano, profumi e acque che scorrono creano un paesaggio sonoro e olfattivo che integra la vista. Progettare uno spazio significa quindi tenere conto di tutti i sensi, non solo di ciò che si vede.

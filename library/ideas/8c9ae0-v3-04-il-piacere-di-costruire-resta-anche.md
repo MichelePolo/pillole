@@ -12,6 +12,7 @@ source:
   id: 8c9ae0e08b86
   lang: en
   title: Don't fall into the anti-AI hype
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/158
 anchor: It was building. And now you can build more and better

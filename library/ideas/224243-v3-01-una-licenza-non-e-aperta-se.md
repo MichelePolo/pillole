@@ -10,6 +10,7 @@ source:
   id: 2242438fd5df
   lang: en
   title: Redis is open source again
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/151
 anchor: The OSI wouldn’t accept it, nor would the software community regard the SSPL as an open license.

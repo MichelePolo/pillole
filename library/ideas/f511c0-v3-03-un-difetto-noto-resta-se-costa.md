@@ -10,6 +10,7 @@ source:
   id: f511c001562f
   lang: en
   title: The origins of the Idle Scan
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/139
 anchor: And resolving that issue, deemed negligible, would require a significant overhaul of operating systems.

@@ -1,0 +1,28 @@
+---
+id: a945b6-v4-01-lo-spartito-di-prokofiev-e-molto
+lang: it
+kind: concetto
+topics:
+  - musica
+subtopics:
+  - teoria-musicale
+source:
+  id: a945b697993e
+  lang: en
+  title: "Interview: Antonina Suhanova on Prokofiev’s Piano Sonatas 6, 7 & 8"
+  author: Fanny Po Sim Head
+  site: interlude.hk
+  url: https://interlude.hk/antonina-suhanovas-interpretation-of-prokofievs-piano-sonatas-nos-6-7-and-8/
+anchor: He was so precise in his notation in the music.
+anchor_check: exact
+quiz:
+  q: Perché, secondo Suhanova, lo spartito di Prokofiev è una guida affidabile per l'interprete?
+  a: Perché la notazione è molto precisa e lascia chiaro ciò che il compositore voleva dagli esecutori.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.831Z
+---
+
+# Lo spartito di Prokofiev è molto preciso
+
+Secondo la pianista Antonina Suhanova, Sergei Prokofiev lasciò pochi scritti su come eseguire le sue sonate per pianoforte, ma la sua notazione musicale è estremamente precisa. Per lei questo è il punto di partenza dell'interpretazione: ==chi suona deve leggere con attenzione ciò che il compositore ha scritto==, perché le indicazioni bastano a capire che cosa lui volesse. Il rigore della scrittura non limita l'esecutore, ma gli offre una base solida su cui costruire un'interpretazione personale. Dalle note stesse, dice Suhanova, è abbastanza chiaro ciò che il compositore chiedeva a chi lo esegue.

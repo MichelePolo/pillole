@@ -12,6 +12,7 @@ source:
   id: 045d8a127815
   lang: en
   title: Automatic programming
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/159
 anchor: automatic programming produces vastly different results with the same LLMs depending on the human that is guiding the process

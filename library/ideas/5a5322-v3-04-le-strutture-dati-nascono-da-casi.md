@@ -10,6 +10,7 @@ source:
   id: 5a5322fb32a7
   lang: en
   title: From where I left
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/144
 anchor: "the fitness of new features into Redis was about two things: use cases and internal design fit"

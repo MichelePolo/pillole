@@ -12,6 +12,7 @@ source:
   id: 1b6c5fd23745
   lang: en
   title: Scaling HNSWs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/156
 anchor: I don’t really need to explore the whole graph if the condition on the JSON attributes is not satisfied by many nodes

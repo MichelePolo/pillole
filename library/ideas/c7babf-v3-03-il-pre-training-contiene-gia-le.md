@@ -10,6 +10,7 @@ source:
   id: c7babf95d158
   lang: en
   title: Reasoning models are just LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/146
 anchor: the models already learned the representations needed in order to perform reasoning

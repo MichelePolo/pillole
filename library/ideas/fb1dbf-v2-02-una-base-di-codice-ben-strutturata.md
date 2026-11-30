@@ -12,6 +12,7 @@ source:
   id: fb1dbfd32b33
   lang: en
   title: Not just development, distribution of software may change as well
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/170
 anchor: once you have two solid examples of tensor parallel graph execution, a strong coding agent can infer how to implement the same thing for other backend/model pairs.

@@ -12,6 +12,7 @@ source:
   id: 873010a9ddd2
   lang: en
   title: First Token Cutoff LLM sampling
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/142
 anchor: Despite the fact that LLM logits are one of the few completely understandable parts of the LLM inner working

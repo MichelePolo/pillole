@@ -11,6 +11,7 @@ subtopics:
 source:
   id: 65396d7e31ee
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: https://antirez.com/news/163
 anchor: eventually the possible branches based on the code possible states are saturated

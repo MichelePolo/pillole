@@ -10,6 +10,7 @@ source:
   id: 873010a9ddd2
   lang: en
   title: First Token Cutoff LLM sampling
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/142
 anchor: Nucleus sampling fails at doing this because accumulating tokens up to “p”, depending on the distribution may include tokens that are extremely weaker than the first choice.

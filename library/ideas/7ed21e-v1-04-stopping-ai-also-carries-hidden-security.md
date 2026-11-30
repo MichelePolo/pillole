@@ -11,6 +11,7 @@ subtopics:
 source:
   id: 7ed21e3c6e07
   title: The real AI risk is inside the labs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/172
 anchor: stopping AI *also* has a security cost embedded inside, which is just a lot more hidden

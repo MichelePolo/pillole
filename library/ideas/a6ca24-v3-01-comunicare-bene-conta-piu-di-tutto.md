@@ -10,6 +10,7 @@ source:
   id: a6ca24d98e40
   lang: en
   title: Coding with LLMs in the summer of 2025 (an update)
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/154
 anchor: the ability to communicate efficiently is a key factor in using LLMs

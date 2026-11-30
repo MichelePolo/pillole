@@ -10,6 +10,7 @@ source:
   id: 48934fdfc38a
   lang: en
   title: In defense of linked lists
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/138
 anchor: you can split a linked list into two in O(1), and you can glue two linked lists in O(1) as well

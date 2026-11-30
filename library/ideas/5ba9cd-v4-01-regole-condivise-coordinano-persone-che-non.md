@@ -1,0 +1,30 @@
+---
+id: 5ba9cd-v4-01-regole-condivise-coordinano-persone-che-non
+lang: it
+kind: metodo
+topics:
+  - matematica
+  - arte
+subtopics:
+  - altro
+  - arte-contemporanea
+source:
+  id: 5ba9cd9d2222
+  lang: en
+  title: "On the cover: crochet, community and cellular automata"
+  author: Laura Taalman
+  site: Chalkdust
+  url: https://chalkdustmagazine.com/features/on-the-cover-crochet-community-and-cellular-automata/
+anchor: I used mathematics as a design engine, by creating a custom 2D cellular automaton
+anchor_check: exact
+quiz:
+  q: Che cosa ha reso coerente un'opera realizzata da persone che non si conoscevano?
+  a: Una stessa regola matematica, un automa cellulare, che ha generato tutti i motivi.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.989Z
+---
+
+# Regole condivise coordinano persone che non si conoscono
+
+Laura Taalman, l'autrice, ha raccolto a distanza 242 quadrati all'uncinetto, realizzati da persone in molti paesi che non si erano mai parlate. Il segreto non è stato un controllo centrale, ma una regola matematica comune: un automa cellulare bidimensionale che ha generato tutti i motivi. Ogni partecipante ha seguito le stesse istruzioni e la stessa regola, e quando i quadrati sono stati messi insieme si sono armonizzati in un'unica opera. ==La matematica funziona come motore del progetto==, e la coerenza nasce dalla regola condivisa più che dalla collaborazione diretta.

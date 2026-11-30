@@ -1,0 +1,30 @@
+---
+id: 943e3c-v4-03-una-pittrice-poteva-ricevere-onori-pubblici
+lang: it
+kind: storia
+topics:
+  - arte
+  - storia
+subtopics:
+  - storia-moderna
+  - pittura-scultura
+source:
+  id: 943e3c8c21e1
+  lang: en
+  title: Hidden Places to See Celebrating Women Artists in Bologna
+  author: Kitty Perring
+  site: DailyArt Magazine
+  url: https://www.dailyartmagazine.com/hidden-gems-by-women-artists-to-see-in-bologna/
+anchor: Contemporary accounts describe how the finished painting was carried through the streets of Bologna in a solemn procession
+anchor_check: exact
+quiz:
+  q: Perché la commissione ricevuta da Ginevra Cantofoli era considerata eccezionale?
+  a: Perché per una donna del Seicento era quasi inaudito ricevere una pala d'altare con una processione e una benedizione.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.844Z
+---
+
+# Una pittrice poteva ricevere onori pubblici rarissimi
+
+Ginevra Cantofoli, allieva e amica di Elisabetta Sirani, ricevette nella basilica bolognese di San Giacomo Maggiore una commissione rara per una pala d'altare. Le cronache dell'epoca raccontano che il dipinto fu portato in processione solenne per le strade della città prima di essere collocato in chiesa e benedetto dal clero. Per una donna del Seicento un riconoscimento simile era quasi inaudito, e mostra che il valore del lavoro artistico poteva superare i pregiudizi di genere.

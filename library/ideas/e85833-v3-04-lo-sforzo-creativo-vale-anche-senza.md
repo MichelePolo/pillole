@@ -12,6 +12,7 @@ source:
   id: e85833465668
   lang: it
   title: Scrivendo Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/137
 anchor: Scrivendo si cercano delle cose, e se si insiste abbastanza si finisce per trovarle davvero.

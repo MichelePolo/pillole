@@ -10,6 +10,7 @@ source:
   id: 5a1ed213c3c6
   lang: en
   title: What I learned during the license switch
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/152
 anchor: the AGPL vs SSPL main difference is that AGPL is "understood"

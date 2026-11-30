@@ -10,6 +10,7 @@ source:
   id: 5a5322fb32a7
   lang: en
   title: From where I left
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/144
 anchor: the fracture with the community is not about licensing, or at least it’s not mainly about licensing

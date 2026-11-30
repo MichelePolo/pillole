@@ -1,0 +1,29 @@
+---
+id: 1c2464-v4-02-la-chiave-delle-cose-sta-dentro
+lang: it
+kind: metodo
+topics:
+  - filosofia
+subtopics:
+  - filosofia-della-mente
+  - epistemologia
+source:
+  id: 1c24648c6eb6
+  lang: en
+  title: Reading Schopenhauer’s ‘The World as Will and Representation’
+  author: David Bather Woods
+  site: Aeon
+  url: https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation
+anchor: there is a secret passageway to the inner essence of things – and it lies within us
+anchor_check: exact
+quiz:
+  q: Dove, secondo Schopenhauer, va cercata la via per l'essenza delle cose?
+  a: Dentro di noi, nell'esperienza che abbiamo di noi stessi come volontà.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.862Z
+---
+
+# La chiave delle cose sta dentro di noi
+
+Secondo Schopenhauer, i filosofi che cercavano di andare oltre le apparenze hanno sbagliato strada, perché si limitavano a studiare altre rappresentazioni, come chi gira intorno a un castello senza trovare l'ingresso. Il passaggio segreto verso l'essenza delle cose sta invece nella nostra esperienza di noi stessi, che ci appare insieme come rappresentazione e come qualcosa di diverso. È da lì che Schopenhauer parte per interpretare la volontà come essenza di tutto ciò che esiste.

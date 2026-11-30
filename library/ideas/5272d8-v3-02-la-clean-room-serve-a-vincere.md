@@ -10,6 +10,7 @@ source:
   id: 5272d862d335
   lang: en
   title: GNU and the AI reimplementations
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/162
 anchor: it is just an optimization in case of litigation, it makes it simpler to win in court

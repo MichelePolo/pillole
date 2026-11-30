@@ -10,6 +10,7 @@ subtopics:
 source:
   id: b872d6d47939
   title: Control the ideas, not the code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/169
 anchor: they learn some programming language and implement a small interpreter, a small database

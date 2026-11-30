@@ -10,6 +10,7 @@ source:
   id: 84bb78b0fbe3
   lang: en
   title: AI is different
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/155
 anchor: there is no clear sign that the future will not hold more

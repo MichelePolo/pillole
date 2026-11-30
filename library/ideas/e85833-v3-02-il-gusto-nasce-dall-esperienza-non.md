@@ -10,6 +10,7 @@ source:
   id: e85833465668
   lang: it
   title: Scrivendo Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/137
 anchor: Il giocatore di scacchi poco abile, poco esperto, non ha un vero gusto per le mosse

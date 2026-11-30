@@ -10,6 +10,7 @@ subtopics:
 source:
   id: 65396d7e31ee
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: https://antirez.com/news/163
 anchor: It's just pattern matching of bug classes on code that looks may have a problem

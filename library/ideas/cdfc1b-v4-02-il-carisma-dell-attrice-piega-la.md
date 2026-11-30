@@ -1,0 +1,28 @@
+---
+id: cdfc1b-v4-02-il-carisma-dell-attrice-piega-la
+lang: it
+kind: storia
+topics:
+  - cinema
+subtopics:
+  - regia
+source:
+  id: cdfc1b068fca
+  lang: it
+  title: '"Bellissima", la Mamma di Roma'
+  author: Luigi Gensabella
+  site: Cinefilia Ritrovata
+  url: https://www.cinefiliaritrovata.it/bellissima-la-mamma-di-roma/
+anchor: costretta a inseguirla per le vie di Roma per stare dietro al suo temperamento vulcanico
+anchor_check: exact
+quiz:
+  q: Che cosa accade alla regia di Visconti quando lavora con un'attrice dal carisma così forte?
+  a: Le indicazioni compositive del regista cedono al ritmo dell'attrice, e la macchina da presa la segue.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.855Z
+---
+
+# Il carisma dell'attrice piega la regia
+
+In Bellissima di Luchino Visconti, Anna Magnani interpreta Maddalena, una madre così forte da orientare il lavoro sul set. Secondo l'autore, il suo temperamento vulcanico spinge Visconti ad arrendersi davanti a tanta padronanza scenica, e le sue indicazioni compositive cedono il passo al ritmo dell'attrice. La macchina da presa è costretta a inseguirla per le strade di Roma e il film sembra diventare suo più che del regista. Forse è anche per questo che Bellissima è considerato un Visconti minore.

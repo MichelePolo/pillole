@@ -12,6 +12,7 @@ source:
   id: 045d8a127815
   lang: en
   title: Automatic programming
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/159
 anchor: The code I generate in this way is mine.

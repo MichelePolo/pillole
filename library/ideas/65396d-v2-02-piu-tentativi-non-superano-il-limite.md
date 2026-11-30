@@ -12,6 +12,7 @@ source:
   id: 65396d7e31ee
   lang: en
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: https://antirez.com/news/163
 anchor: eventually the cap becomes not "M" (because of saturated state of the code AND the LLM sampler meaningful paths)

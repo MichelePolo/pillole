@@ -12,6 +12,7 @@ source:
   id: f7bd02e65f32
   lang: en
   title: Writing Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/136
 anchor: By writing you look for things, and if you insist enough you end up really finding them.

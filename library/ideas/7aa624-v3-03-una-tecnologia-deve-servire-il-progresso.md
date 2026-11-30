@@ -12,6 +12,7 @@ source:
   id: 7aa62477aecc
   lang: en
   title: AI is useless, but it is our best bet for the future
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/148
 anchor: Technologies should serve humanity by enabling greater cultural development, reducing suffering

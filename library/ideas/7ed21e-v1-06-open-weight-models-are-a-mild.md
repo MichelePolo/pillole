@@ -11,6 +11,7 @@ subtopics:
 source:
   id: 7ed21e3c6e07
   title: The real AI risk is inside the labs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/172
 anchor: Open models are released *after* testing, and after similarly capable models were already available for some time under an API.

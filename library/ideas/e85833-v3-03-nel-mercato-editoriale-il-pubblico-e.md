@@ -12,6 +12,7 @@ source:
   id: e85833465668
   lang: it
   title: Scrivendo Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/137
 anchor: In Italia un libro di fantascienza che ha un buon successo, edito da un piccolo o medio editore, vende 500 copie.

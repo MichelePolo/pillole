@@ -10,6 +10,7 @@ source:
   id: 3eec660b664a
   lang: en
   title: Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/160
 anchor: LLMs can memorize certain over-represented documents and code

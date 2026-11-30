@@ -12,6 +12,7 @@ source:
   id: 5272d862d335
   lang: en
   title: GNU and the AI reimplementations
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/162
 anchor: Reimplementations are cheap to make, but this is the new playfield for all of us

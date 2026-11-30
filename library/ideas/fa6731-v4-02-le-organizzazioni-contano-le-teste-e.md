@@ -1,0 +1,32 @@
+---
+id: fa6731-v4-02-le-organizzazioni-contano-le-teste-e
+lang: it
+kind: concetto
+topics:
+  - economia
+  - tecnologia
+subtopics:
+  - economia-comportamentale
+  - architettura-software
+source:
+  id: fa67316a154c
+  lang: en
+  title: Individuals matter
+  author: Dan Luu
+  site: danluu.com
+  url: https://danluu.com/people-matter/
+anchor: HR at the company had no notion of the value of an employee, only the cost
+anchor_check: exact
+quiz:
+  q: Che cosa misura il sistema di budget aziendale descritto, secondo la fonte?
+  a: Il costo di una persona in termini di titolo, livello e sede, non il valore che produce.
+warnings:
+  - titolo di 11 parole (avviso oltre 10)
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.926Z
+---
+
+# Le organizzazioni contano le teste e perdono il valore delle persone
+
+Molte aziende gestiscono il budget in termini di "teste", trattando un ingegnere molto efficace come una posizione qualsiasi dello stesso livello e della stessa sede. Dan Luu osserva che così si perdono talenti: chi crea molto valore viene sostituito con più persone meno capaci, o se ne va quando la retribuzione viene tagliata per ragioni di sede. Il sistema è costruito per conoscere il costo di una persona, non il suo valore.

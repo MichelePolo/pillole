@@ -12,6 +12,7 @@ source:
   id: 4810e1d5f1e4
   lang: en
   title: Vector Sets are part of Redis
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/149
 anchor: I don't use tombstone deletions, but effectively unlink the node in the moment it gets deleted

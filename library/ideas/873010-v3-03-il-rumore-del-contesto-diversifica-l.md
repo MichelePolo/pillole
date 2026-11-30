@@ -10,6 +10,7 @@ source:
   id: 873010a9ddd2
   lang: en
   title: First Token Cutoff LLM sampling
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/142
 anchor: the input context will change, thus the output of the LLM will be perturbed

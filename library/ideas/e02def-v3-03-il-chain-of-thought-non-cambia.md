@@ -10,6 +10,7 @@ source:
   id: e02def1370d5
   lang: en
   title: Reflections on AI at the end of 2025
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/157
 anchor: It is still the same architecture with the same next token target

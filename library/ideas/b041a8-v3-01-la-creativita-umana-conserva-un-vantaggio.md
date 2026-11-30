@@ -12,6 +12,7 @@ source:
   id: b041a8829559
   lang: en
   title: Human coders are still better than LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/153
 anchor: we are capable of really thinking out of the box, envisioning strange and imprecise solutions
