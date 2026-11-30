@@ -1,0 +1,29 @@
+---
+id: 0c80e7-v4-02-le-scelte-segrete-dei-comitati-pesano
+lang: it
+kind: dato
+topics:
+  - storia
+  - matematica
+subtopics:
+  - storia-della-scienza
+source:
+  id: 0c80e72f1da1
+  lang: en
+  title: "Oπnions: How I became a Fields medal killjoy"
+  author: Michael J Barany
+  site: Chalkdust
+  url: https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/
+anchor: the committee chairs had considerable power to influence the outcomes
+anchor_check: exact
+quiz:
+  q: Che ruolo avevano i presidenti dei comitati nella scelta dei vincitori della medaglia Fields?
+  a: Potevano influenzare molto l'esito, perché selezionavano e presentavano al resto del comitato i messaggi e i pareri.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.896Z
+---
+
+# Le scelte segrete dei comitati pesano più dei meriti
+
+Barany mostra che i presidenti dei comitati della medaglia Fields potevano orientare le decisioni, selezionando e inquadrando i messaggi inviati agli altri membri. Nel 1950 il presidente Harald Bohr portò il comitato verso Laurent Schwartz e lontano da André Weil, che molti consideravano più brillante. Secondo lo studio di Barany, la selezione dipendeva dunque anche da dinamiche interne e da rapporti di forza, non solo dal valore dei candidati.

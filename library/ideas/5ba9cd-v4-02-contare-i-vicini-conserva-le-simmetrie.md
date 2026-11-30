@@ -1,0 +1,28 @@
+---
+id: 5ba9cd-v4-02-contare-i-vicini-conserva-le-simmetrie
+lang: it
+kind: concetto
+topics:
+  - matematica
+subtopics:
+  - geometria-topologia
+source:
+  id: 5ba9cd9d2222
+  lang: en
+  title: "On the cover: crochet, community and cellular automata"
+  author: Laura Taalman
+  site: Chalkdust
+  url: https://chalkdustmagazine.com/features/on-the-cover-crochet-community-and-cellular-automata/
+anchor: then that rule will preserve any symmetries in our starting generation
+anchor_check: exact
+quiz:
+  q: Perché una regola che conta solo i vicini conserva le simmetrie?
+  a: Perché non dipende dalla disposizione dei vicini, quindi le simmetrie di partenza si ripresentano in ogni generazione.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.990Z
+---
+
+# Contare i vicini conserva le simmetrie
+
+Se la regola di un automa dipende solo dal numero di vicini di ogni cellula, e non da come sono disposti, allora conserva le simmetrie della configurazione di partenza. Partendo da un segno più, che è simmetrico, ogni generazione successiva mantiene la simmetria di rotazione e quella di specchio. Per i quadrati di Granny Life questo significa che il disegno resta ordinato in tutte le sue fasi. ==La simmetria iniziale non si perde== mentre la regola evolve, proprio perché la regola ignora la disposizione precisa dei vicini.

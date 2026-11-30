@@ -1,0 +1,28 @@
+---
+id: 3239eb-v4-01-le-cure-palliative-iniziano-alla-diagnosi
+lang: it
+kind: concetto
+topics:
+  - psicologia
+subtopics:
+  - altro
+source:
+  id: 3239eba820d6
+  lang: it
+  title: "Cure palliative pediatriche: in Italia solo una minoranza le riceve"
+  author: Maria Cristina Valsecchi
+  site: Scienza in rete
+  url: https://www.scienzainrete.it/articoli/cure-palliative-pediatriche-diritto-salute-bambini/
+anchor: Le cure palliative non riguardano solo il fine vita
+anchor_check: exact
+quiz:
+  q: Quando iniziano le cure palliative secondo la definizione dell'Organizzazione mondiale della sanità?
+  a: Al momento della diagnosi, e proseguono anche se il paziente riceve trattamenti diretti contro la malattia.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.901Z
+---
+
+# Le cure palliative iniziano alla diagnosi, non alla fine
+
+Secondo Luca Manfredini, responsabile dell'hospice pediatrico Il guscio dei bimbi di Genova, le cure palliative non riguardano solo il fine vita. Secondo l'Organizzazione mondiale della sanità iniziano al momento della diagnosi e proseguono anche quando il paziente riceve terapie dirette contro la malattia. ==Il loro obiettivo è preservare la qualità della vita== e proteggere la dignità della persona, dare valore al tempo che resta. Per questo possono durare mesi o anni, e includere anche l'obiettivo di favorire la crescita del bambino.

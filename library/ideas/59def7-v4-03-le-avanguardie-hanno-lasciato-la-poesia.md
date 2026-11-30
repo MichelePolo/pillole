@@ -1,0 +1,30 @@
+---
+id: 59def7-v4-03-le-avanguardie-hanno-lasciato-la-poesia
+lang: it
+kind: storia
+topics:
+  - letteratura
+  - storia
+subtopics:
+  - poesia
+  - storia-contemporanea
+source:
+  id: 59def7fbed64
+  lang: it
+  title: Valerio Magrelli centravanti di manovra | Franco Nasi
+  author: Franco Nasi
+  site: doppiozero
+  url: https://www.doppiozero.com/valerio-magrelli-centravanti-di-manovra
+anchor: l'avanguardia, come scrive Magrelli, era stata una sorta di balia
+anchor_check: exact
+quiz:
+  q: Che cosa rimproveravano i poeti degli anni Ottanta alle avanguardie?
+  a: Di aver eliminato l'io e dimenticato il pubblico, chiudendo la poesia in forme impersonali e poco intelligibili.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.891Z
+---
+
+# Le avanguardie hanno lasciato la poesia senza lettori
+
+Negli anni Ottanta molti poeti che si erano formati nelle avanguardie hanno cercato strade diverse. L'avanguardia aveva imposto una poesia impersonale, con l'io eliminato e il pubblico dimenticato. Questi autori sono tornati a una parola più intelligibile, rimettendo al centro l'io e la vita quotidiana. La poesia è così diventata un atto che non parte da un progetto ma procede lentamente sulla lingua, quasi scoprendo qualcosa per caso.

@@ -1,0 +1,29 @@
+---
+id: f0e2ef-v4-02-parker-costruiva-nuove-melodie-sugli-accordi
+lang: it
+kind: metodo
+topics:
+  - musica
+subtopics:
+  - storia-della-musica
+  - teoria-musicale
+source:
+  id: f0e2ef14afc2
+  lang: en
+  title: Happy Public Domain Day 2026!
+  author: Project Gutenberg
+  site: The Public Domain Review
+  url: https://publicdomainreview.org/blog/2026/01/public-domain-day-2026
+anchor: His style of composition involved interpolation of original melodies over existing jazz forms and standards
+anchor_check: exact
+quiz:
+  q: Che cosa significa comporre un contrafact?
+  a: Scrivere una melodia originale su una struttura armonica già esistente di un brano standard.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.959Z
+---
+
+# Parker costruiva nuove melodie sugli accordi altrui
+
+Charlie Parker, figura centrale del bebop, componeva spesso melodie originali appoggiandole sulle strutture armoniche di brani standard già esistenti. Questa pratica, chiamata contrafact, era diffusa anche prima del bebop, ma con Parker e il suo movimento diventò un tratto distintivo, quando i musicisti cominciarono a creare materiale proprio invece di limitarsi a reinterpretare standard. ==Il contrafact resta una pratica comune nel jazz==, e mostra come una struttura armonica possa generare brani nuovi.

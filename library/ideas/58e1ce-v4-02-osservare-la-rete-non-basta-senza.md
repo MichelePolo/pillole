@@ -1,0 +1,28 @@
+---
+id: 58e1ce-v4-02-osservare-la-rete-non-basta-senza
+lang: it
+kind: concetto
+topics:
+  - tecnologia
+subtopics:
+  - infrastrutture
+source:
+  id: 58e1ce59e027
+  lang: en
+  title: A Review on local flexibility markets for European distribution system operators
+  author: Lorna Brigham
+  site: Physics World
+  url: https://physicsworld.com/a/a-review-on-local-flexibility-markets-for-european-distribution-system-operators/
+anchor: It must be matched by controllability.
+anchor_check: exact
+quiz:
+  q: Perché l'osservabilità da sola non basta a gestire la rete?
+  a: Perché il gestore deve anche poter influenzare lo stato della rete, cioè avere controllabilità.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.932Z
+---
+
+# Osservare la rete non basta senza poterla controllare
+
+Secondo Gábor Mihály Péter, rendere le reti di distribuzione più visibili, con misure migliori, stima dello stato e previsioni, è necessario ma non basta. Il gestore deve anche avere modi reali per influenzare lo stato della rete. ==Senza controllabilità, la conoscenza della rete resta inutile==. Per controllabilità non si intende solo l'intervento in tempo reale, ma anche la possibilità di scegliere tra flessibilità, automazione di rete e soluzioni di pianificazione alternative.

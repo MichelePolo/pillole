@@ -1,0 +1,30 @@
+---
+id: bdb815-v4-03-una-scelta-insolita-come-il-turbante
+lang: it
+kind: concetto
+topics:
+  - arte
+subtopics:
+  - pittura-scultura
+source:
+  id: bdb8153620d0
+  lang: en
+  title: "Masterpiece Story: Virgin and Child by Elisabetta Sirani"
+  author: James W Singer
+  site: DailyArt Magazine
+  url: https://www.dailyartmagazine.com/masterpiece-story-virgin-and-child-by-elisabetta-sirani/
+anchor: It is a masterstroke of adding a contemporary element to a 1,600-year-old motif
+anchor_check: exact
+quiz:
+  q: Perché il turbante della Vergine rende il dipinto più vicino al pubblico di Bologna?
+  a: Perché riprende un copricapo diffuso tra le contadine bolognesi, rendendo la figura sacra più familiare.
+warnings:
+  - titolo di 12 parole (avviso oltre 10)
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.887Z
+---
+
+# Una scelta insolita come il turbante rende l'immagine più vicina al pubblico
+
+Nel dipinto Madonna con Bambino, Sirani fa indossare alla Vergine un turbante, un copricapo insolito per questo soggetto nell'arte occidentale. Secondo l'articolo, il turbante riprende uno stile diffuso tra le contadine della zona di Bologna del Seicento. In questo modo la figura sacra diventa più riconoscibile per lo spettatore bolognese dell'epoca. È un gesto che innesta un elemento contemporaneo su un motivo antico di circa milleseicento anni.

@@ -1,0 +1,30 @@
+---
+id: 4864f8-v4-02-bruciare-per-custodire-la-cenere-conserva
+lang: it
+kind: storia
+topics:
+  - arte
+  - storia
+subtopics:
+  - arte-contemporanea
+  - storia-della-scienza
+source:
+  id: 4864f813a47c
+  lang: it
+  title: Sophie Ko testimone senza volto | Gigliola Foschi
+  author: Gigliola Foschi
+  site: doppiozero
+  url: https://www.doppiozero.com/sophie-ko-testimone-senza-volto
+anchor: la carta bruciava lentamente, e nella cenere s'intravedevano ancora le figure
+anchor_check: exact
+quiz:
+  q: Perché l'artista ha scelto di bruciare i cataloghi invece di gettarli?
+  a: Per conservare la memoria delle immagini in un'altra forma, la cenere, invece di cancellarla.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-11-30T11:45:29.938Z
+---
+
+# Bruciare per custodire: la cenere conserva la memoria
+
+Sophie Ko ha bruciato le pagine di cataloghi di pittori antichi amati, non per cancellarne il ricordo ma per conservarlo in una forma diversa. Nella cenere restano visibili le figure, e secondo l'artista l'immagine oppone una forza di resistenza anche quando sembra distrutta. Il gesto racconta una memoria che cambia forma senza scomparire, trasformandosi in qualcosa di metamorfico e segreto.
