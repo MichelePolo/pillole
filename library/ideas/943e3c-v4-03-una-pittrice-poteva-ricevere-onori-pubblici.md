@@ -27,4 +27,4 @@ created: 2026-11-30T11:45:29.844Z
 
 # Una pittrice poteva ricevere onori pubblici rarissimi
 
-Il racconto della guida descrive come Ginevra Cantofoli ricevette a San Giacomo Maggiore una commissione rara per una pala d'altare. Le cronache dell'epoca raccontano che il dipinto fu portato in processione solenne per le strade della città prima di essere collocato in chiesa e benedetto dal clero. Per una donna del Seicento un riconoscimento simile era quasi inaudito, e mostra che il valore del lavoro artistico poteva superare i pregiudizi di genere.
+Ginevra Cantofoli, allieva e amica di Elisabetta Sirani, ricevette nella basilica bolognese di San Giacomo Maggiore una commissione rara per una pala d'altare. Le cronache dell'epoca raccontano che il dipinto fu portato in processione solenne per le strade della città prima di essere collocato in chiesa e benedetto dal clero. Per una donna del Seicento un riconoscimento simile era quasi inaudito, e mostra che il valore del lavoro artistico poteva superare i pregiudizi di genere.

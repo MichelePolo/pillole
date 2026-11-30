@@ -17,7 +17,7 @@ anchor: The Garden of Earthly Delights seems to have different connotations.
 anchor_check: exact
 quiz:
   q: In che cosa il Giardino delle delizie terrestri si differenzia dagli altri trittici di Bosch?
-  a: Non segue la narrazione moralizzante da sinistra a destra, con il paradiso a sinistra e l'inferno a destra.
+  a: Pur avendo anch'esso il paradiso a sinistra e l'inferno a destra, non costruisce una narrazione moralizzante da sinistra a destra.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.168Z
@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.168Z
 
 # Il Giardino rompe lo schema morale di Bosch
 
-Gli altri due trittici di Bosch, Il giudizio universale (circa 1482) e Il carro di fieno (circa 1516), seguono uno schema moralistico: il paradiso a sinistra, la dannazione a destra, e una narrazione che va da sinistra a destra. Il Giardino delle delizie terrestri rompe questo schema. Il pannello centrale è luminoso e gioioso, mentre a destra compaiono cavalieri e monache puniti per i peccati, figure che non si trovano negli altri pannelli. ==Per questo il trittico ha un significato diverso==, più vicino alla celebrazione della vita terrena che all'ammonimento.
+Gli altri due trittici di Bosch, Il giudizio universale (circa 1482) e Il carro di fieno (circa 1516), seguono uno schema moralistico: il paradiso a sinistra, la dannazione a destra, e una narrazione che va da sinistra a destra. Il Giardino delle delizie terrestri ne condivide la composizione, ma non la narrazione moralizzante. Il pannello centrale è luminoso e gioioso, mentre a destra compaiono cavalieri e monache puniti per i peccati, figure che non si trovano negli altri pannelli. ==Per questo il trittico sembra avere un significato diverso==, in cui si esprime una nuova spiritualità più che un ammonimento.

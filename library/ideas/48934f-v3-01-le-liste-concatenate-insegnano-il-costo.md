@@ -10,6 +10,7 @@ source:
   id: 48934fdfc38a
   lang: en
   title: In defense of linked lists
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/138
 anchor: how order is fundamentally costly, because if you want to insert an element “in place” you have to go from one node to the other

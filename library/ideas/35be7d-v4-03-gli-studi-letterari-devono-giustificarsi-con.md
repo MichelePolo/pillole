@@ -10,7 +10,7 @@ source:
   id: 35be7d02071f
   lang: it
   title: Letteratura fuori testo. Sugli studi letterari e sui finanziamenti ERC
-  author: Alessandro Metlica, Gabriele Pedullà
+  author: Alessandro Metlica
   site: Le parole e le cose²
   url: https://www.leparoleelecose.it/letteratura-fuori-testo/
 anchor: Agli studi letterari, invece, occorre un delegato più assennato

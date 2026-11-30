@@ -12,6 +12,7 @@ source:
   id: 8c9ae0e08b86
   lang: en
   title: Don't fall into the anti-AI hype
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/158
 anchor: Test these new tools, with care, with weeks of work, not in a five minutes test

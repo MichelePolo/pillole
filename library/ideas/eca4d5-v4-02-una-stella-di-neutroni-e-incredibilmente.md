@@ -17,7 +17,7 @@ anchor: una tipica stella di neutroni racchiude infatti circa 1.4 volte la massa
 anchor_check: exact
 quiz:
   q: Che cosa resta del nucleo di una stella dopo l'esplosione?
-  a: Una stella di neutroni, che concentra circa 1.4 volte la massa del Sole in una sfera di 20 chilometri di diametro.
+  a: Una stella di neutroni, che concentra circa 1,4 volte la massa del Sole in una sfera di 20 chilometri di diametro.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.234Z
@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.234Z
 
 # Una stella di neutroni è incredibilmente compatta
 
-Quando il nucleo di una stella massiccia collassa sotto la gravità, può restare una stella di neutroni. Una tipica stella di neutroni racchiude circa 1.4 volte la massa del Sole in una sfera di appena 20 chilometri di diametro. ==La sua densità è enorme, molto superiore a quella di qualunque oggetto conosciuto sulla Terra.== Anche la rotazione è rapidissima: la stella 1E 1207.4−5209, al centro del resto G295.5+09.7, ruota su sé stessa più di due volte al secondo. Ciò che resta del nucleo, mentre il materiale esterno si allontana nello spazio, occupa così un volume sorprendentemente piccolo.
+Quando il nucleo di una stella massiccia collassa sotto la gravità, può restare una stella di neutroni. Una tipica stella di neutroni racchiude circa 1,4 volte la massa del Sole in una sfera di appena 20 chilometri di diametro. ==La sua densità è enorme, molto superiore a quella di qualunque oggetto conosciuto sulla Terra.== Anche la rotazione è rapidissima: la stella 1E 1207.4−5209, al centro del resto G295.5+09.7, ruota su sé stessa più di due volte al secondo. Ciò che resta del nucleo, mentre il materiale esterno si allontana nello spazio, occupa così un volume sorprendentemente piccolo.

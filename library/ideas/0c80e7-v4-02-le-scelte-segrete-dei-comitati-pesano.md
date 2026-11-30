@@ -24,6 +24,6 @@ model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z
 ---
 
-# Le scelte segrete dei comitati pesano più dei meriti
+# Le scelte dei comitati pesano accanto ai meriti
 
 Barany mostra che i presidenti dei comitati della medaglia Fields potevano orientare le decisioni, selezionando e inquadrando i messaggi inviati agli altri membri. Nel 1950 il presidente Harald Bohr portò il comitato verso Laurent Schwartz e lontano da André Weil, che molti consideravano più brillante. Secondo lo studio di Barany, la selezione dipendeva dunque anche da dinamiche interne e da rapporti di forza, non solo dal valore dei candidati.

@@ -18,7 +18,7 @@ source:
 anchor: Both deeply feel, both meditate, both think
 anchor_check: exact
 quiz:
-  q: Perché Kropotkin rifiuta l'incarico alla Società Geografica?
+  q: Perché Kropotkin rifiuta una carriera accademica?
   a: Perché ritiene che il progresso proclamato dalle élite sia vuoto se esse si tengono lontane da chi vuole aiutare, e decide di dedicarsi a chi vive in condizioni di oppressione.
 prompt_version: v4
 model: claude-haiku-5-5

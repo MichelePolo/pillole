@@ -11,6 +11,7 @@ source:
   id: b041a8829559
   lang: en
   title: Human coders are still better than LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/153
 anchor: We just xor the output of murmur-128(S:A:B:X) into the 128 bit register

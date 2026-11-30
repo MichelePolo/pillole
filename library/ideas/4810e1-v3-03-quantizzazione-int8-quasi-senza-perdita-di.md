@@ -12,6 +12,7 @@ source:
   id: 4810e1d5f1e4
   lang: en
   title: Vector Sets are part of Redis
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/149
 anchor: take 25% of the memory of FP32, and the results are nearly identical to those from full vectors

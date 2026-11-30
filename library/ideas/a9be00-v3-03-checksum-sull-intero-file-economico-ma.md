@@ -12,6 +12,7 @@ source:
   id: a9be0014ddbc
   lang: en
   title: Alternatives for the EDIT tool of LLM agents
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/166
 anchor: we fail the edit even if *unrelated* changes happened, so there is a strong tradeoff at play

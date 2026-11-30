@@ -12,6 +12,7 @@ source:
   id: 3eec660b664a
   lang: en
   title: Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/160
 anchor: After all, information technology evolved so fast even thanks to this massive cross pollination effect.

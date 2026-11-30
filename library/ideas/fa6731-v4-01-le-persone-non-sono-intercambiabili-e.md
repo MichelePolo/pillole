@@ -10,6 +10,7 @@ source:
   id: fa67316a154c
   lang: en
   title: Individuals matter
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/people-matter/
 anchor: treating people as interchangeable, as if it doesn't matter who is doing what

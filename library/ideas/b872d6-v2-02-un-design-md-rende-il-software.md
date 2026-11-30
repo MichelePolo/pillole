@@ -12,6 +12,7 @@ source:
   id: b872d6d47939
   lang: en
   title: Control the ideas, not the code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/169
 anchor: use LLMs to write a DESIGN.md file where each data structure is described in human language

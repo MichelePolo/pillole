@@ -10,6 +10,7 @@ source:
   id: 81001b41cce4
   lang: en
   title: A new era for software testing
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/168
 anchor: starting with an inspection of the changes and with the identification of what could be affected

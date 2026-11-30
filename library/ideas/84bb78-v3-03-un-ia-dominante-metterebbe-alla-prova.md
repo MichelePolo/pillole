@@ -12,6 +12,7 @@ source:
   id: 84bb78b0fbe3
   lang: en
   title: AI is different
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/155
 anchor: if AI could replace a sizable amount of workers, the economic system will be put to a very hard test

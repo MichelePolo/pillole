@@ -10,6 +10,7 @@ source:
   id: fa67316a154c
   lang: en
   title: Individuals matter
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/people-matter/
 anchor: there was no way to make a quantitative case for the intervention ex ante

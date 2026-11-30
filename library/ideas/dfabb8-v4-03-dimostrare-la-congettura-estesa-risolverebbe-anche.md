@@ -10,7 +10,7 @@ source:
   id: dfabb8e02b65
   lang: en
   title: Progress toward proving the Extended Riemann Hypothesis
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/
 anchor: The ERH implies GRH, even though Dirichlet L-functions are not Dirichlet zeta functions.

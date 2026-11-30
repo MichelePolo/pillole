@@ -10,6 +10,7 @@ source:
   id: fe055818bb71
   lang: en
   title: Playing audio files in a Pi Pico without a DAC
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/143
 anchor: A duty cycle of 65535 means 100% of time pin high. 0% means all the time low.

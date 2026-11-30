@@ -10,7 +10,7 @@ source:
   id: a5279c24620f
   lang: it
   title: Calano gli studenti e sulle spese per la scuola è tempo di scelte | G. Casalone e D. Checchi
-  author: Giorgia Casalone
+  author: Giorgia Casalone, Daniele Checchi
   site: Lavoce.info
   url: https://lavoce.info/archives/116237/calano-gli-studenti-e-sulle-spese-per-la-scuola-e-tempo-di-scelte/
 anchor: questo non significa governare i fenomeni, bensì farsene governare passivamente
@@ -25,4 +25,4 @@ created: 2026-11-30T11:45:29.997Z
 
 # Il calo demografico va governato, non subito
 
-Le risorse liberate dalla diminuzione degli studenti possono essere spostate verso altri settori oppure reinvestite nella scuola con interventi mirati. Spostarle è la strada più semplice, perché basta lasciare che il bilancio segua la demografia. L'autrice sostiene però che questo significhi subire il fenomeno invece di guidarlo. ==Governare il calo demografico vuol dire decidere in anticipo come usare i margini liberati==, anche se le preferenze politiche su questo possono essere molto diverse tra loro.
+Le risorse liberate dalla diminuzione degli studenti possono essere spostate verso altri settori oppure reinvestite nella scuola con interventi mirati. Spostarle è la strada più semplice, perché basta lasciare che il bilancio segua la demografia. Giorgia Casalone e Daniele Checchi sostengono però che questo significhi subire il fenomeno invece di guidarlo. ==Governare il calo demografico vuol dire decidere in anticipo come usare i margini liberati==, anche se le preferenze politiche su questo possono essere molto diverse tra loro.

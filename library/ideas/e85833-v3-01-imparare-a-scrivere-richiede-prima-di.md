@@ -10,6 +10,7 @@ source:
   id: e85833465668
   lang: it
   title: Scrivendo Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/137
 anchor: bisogna prima di tutto scrivere per imparare a scrivere

@@ -12,6 +12,7 @@ source:
   id: 65396d7e31ee
   lang: en
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: https://antirez.com/news/163
 anchor: better models, and faster access to such models, will win.

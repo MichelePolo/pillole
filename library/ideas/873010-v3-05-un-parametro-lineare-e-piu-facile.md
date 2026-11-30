@@ -11,6 +11,7 @@ source:
   id: 873010a9ddd2
   lang: en
   title: First Token Cutoff LLM sampling
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/142
 anchor: "\"co\" is a linear parameter, so it's particularly simple to reason about"

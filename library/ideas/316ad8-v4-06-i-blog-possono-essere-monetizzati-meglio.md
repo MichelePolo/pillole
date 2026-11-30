@@ -10,6 +10,7 @@ source:
   id: 316ad881ef51
   lang: en
   title: Major errors on this blog (and their corrections)
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/corrections/
 anchor: boring, long-form, writing monetizes much better than I exepected

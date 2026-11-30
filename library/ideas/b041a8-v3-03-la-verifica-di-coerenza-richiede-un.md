@@ -12,6 +12,7 @@ source:
   id: b041a8829559
   lang: en
   title: Human coders are still better than LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/153
 anchor: Hey, I told Gemini, what about using a fixed accumulator for A:B:X?

@@ -12,6 +12,7 @@ source:
   id: a4888026e64f
   lang: en
   title: LLMs and Programming in the first days of 2024
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/140
 anchor: I have a problem, I need to quickly know something that *I can verify* if the LLM is feeding me nonsense

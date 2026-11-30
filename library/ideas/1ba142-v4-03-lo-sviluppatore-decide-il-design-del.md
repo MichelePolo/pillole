@@ -10,12 +10,13 @@ source:
   id: 1ba142770e1d
   lang: en
   title: The open source paradox
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/134
 anchor: you are the only one that can decide about the design of your software
 anchor_check: exact
 quiz:
-  q: Quale diritto ha, secondo la fonte, chi scrive un progetto open source?
+  q: Quale diritto ha, secondo antirez, chi scrive un progetto open source?
   a: Quello di decidere il design del software, anche rifiutando modifiche che non si inseriscono nella sua visione.
 prompt_version: v4
 model: claude-haiku-5-5

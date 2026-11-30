@@ -10,6 +10,7 @@ source:
   id: 316ad881ef51
   lang: en
   title: Major errors on this blog (and their corrections)
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/corrections/
 anchor: Since this was a proposal and not a claim, this technically wasn't an error

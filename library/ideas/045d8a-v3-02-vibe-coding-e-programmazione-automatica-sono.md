@@ -11,6 +11,7 @@ source:
   id: 045d8a127815
   lang: en
   title: Automatic programming
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/159
 anchor: Vibe coding is the process of generating software using AI without being part of the process at all.

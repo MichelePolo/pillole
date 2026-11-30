@@ -18,7 +18,7 @@ anchor: a press release with a few quotes from a Fields medal winner is not gove
 anchor_check: exact
 quiz:
   q: Perché le opinioni di un vincitore della medaglia Fields non rappresentano l'intera matematica?
-  a: Perché sono competenze specialistiche in un'area ristretta, ma vengono prese come voce generale di tutta la disciplina.
+  a: Perché nascono da competenze specialistiche in un'area ristretta, ma vengono prese come voce generale di tutta la disciplina.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.898Z

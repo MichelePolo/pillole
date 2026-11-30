@@ -11,6 +11,7 @@ source:
   id: 65396d7e31ee
   lang: en
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: https://antirez.com/news/163
 anchor: Stronger models hallucinate less, so they can't see the problem in any side of the spectrum

@@ -10,6 +10,7 @@ source:
   id: 1ba142770e1d
   lang: en
   title: The open source paradox
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/134
 anchor: don’t think they are abusing you because they are not paying you

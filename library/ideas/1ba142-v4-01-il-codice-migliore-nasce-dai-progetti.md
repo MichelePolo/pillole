@@ -10,6 +10,7 @@ source:
   id: 1ba142770e1d
   lang: en
   title: The open source paradox
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/134
 anchor: The best programs are the ones written when the programmer is supposed to be working on something else.

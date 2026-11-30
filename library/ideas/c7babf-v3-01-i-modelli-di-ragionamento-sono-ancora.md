@@ -10,6 +10,7 @@ source:
   id: c7babf95d158
   lang: en
   title: Reasoning models are just LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/146
 anchor: DeepSeek R1 is a pure decoder only autoregressive model

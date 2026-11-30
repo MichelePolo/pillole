@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.883Z
 ---
 
-# Algoritmi di apprendimento automatico rendono economici i modelli fisici
+# Gli strumenti dell'apprendimento automatico rendono economici i modelli fisici
 
-Costruire modelli fisici dettagliati di un telescopio era un tempo molto costoso dal punto di vista computazionale. I progressi spinti dall'apprendimento automatico, come i chip per le GPU e gli algoritmi capaci di ottimizzare milioni di parametri, hanno abbassato di molto questi costi. Restano però difficoltà, come usare al meglio le informazioni ottenute e correggere gli errori anche dei modelli migliori.
+Costruire modelli fisici dettagliati di un telescopio era un tempo molto costoso dal punto di vista computazionale. I progressi spinti dall'apprendimento automatico, come le GPU e gli algoritmi capaci di ottimizzare milioni di parametri, hanno abbassato di molto questi costi. Restano però difficoltà, come usare al meglio le informazioni ottenute e correggere gli errori anche dei modelli migliori.

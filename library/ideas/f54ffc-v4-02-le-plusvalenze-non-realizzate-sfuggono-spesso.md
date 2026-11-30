@@ -25,4 +25,4 @@ created: 2026-11-30T11:45:29.849Z
 
 # Le plusvalenze non realizzate sfuggono spesso al fisco
 
-In Italia le plusvalenze sulle azioni si tassano di norma solo al momento della vendita. Chi può permettersi di non vendere mai può accumulare grandi guadagni senza pagare imposte su di essi. Possono anche ottenere liquidità dando i titoli in garanzia per un prestito, senza realizzare fiscalmente la plusvalenza. Il rinvio della tassazione, durante la vita del contribuente, può così diventare una mancata tassazione definitiva.
+In Italia le plusvalenze sulle azioni si tassano di norma solo al momento della vendita. Chi può permettersi di non vendere mai può accumulare grandi guadagni senza pagare imposte su di essi. Può anche ottenere liquidità dando i titoli in garanzia per un prestito, senza realizzare fiscalmente la plusvalenza. Il rinvio della tassazione, durante la vita del contribuente, può così diventare una mancata tassazione definitiva.

@@ -10,6 +10,7 @@ source:
   id: 659fc1318f48
   lang: en
   title: Distributing LLM inference in DwarfStar
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/167
 anchor: you can pick the continuation where the perplexity is lower

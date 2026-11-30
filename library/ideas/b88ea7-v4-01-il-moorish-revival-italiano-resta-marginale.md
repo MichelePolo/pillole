@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.950Z
 ---
 
-# Il Moorish Revival italiano resta marginale e aristocratico
+# Il revival moresco in Italia restò marginale e aristocratico
 
-Mentre in Spagna il neo-mudéjar diventò uno stile nazionale legato al patrimonio multiculturale, in Italia il Risorgimento cercò la continuità nella cultura greco-romana. Lo storico dell'architettura Iván Moure Pazos sostiene che gli stili arabeggianti comparvero in Italia solo ai margini, confinati alle stravaganze di aristocratici come Cesare Mattei e Ferdinando Panciatichi, senza mai diventare parte dell'identità nazionale. ==Lo stile restò sempre esterno all'identità nazionale.== Il caso italiano mostra quanto un linguaggio architettonico dipenda dal racconto che una nazione fa di sé.
+Mentre in Spagna il neo-mudéjar diventò uno stile nazionale legato al patrimonio multiculturale, in Italia il Risorgimento cercò la continuità nella cultura greco-romana. Lo storico dell'architettura Iván Moure Pazos sostiene che gli stili arabeggianti comparvero in Italia solo ai margini, confinati alle stravaganze di aristocratici come Cesare Mattei e Ferdinando Panciatichi, ==senza mai diventare parte dell'identità nazionale==. Il caso italiano mostra quanto un linguaggio architettonico dipenda dal racconto che una nazione fa di sé.

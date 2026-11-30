@@ -25,4 +25,4 @@ created: 2026-11-30T11:45:29.855Z
 
 # Il carisma dell'attrice piega la regia
 
-Nel film Anna Magnani interpreta Maddalena, una madre così forte da orientare il lavoro sul set. Secondo l'autore, il suo temperamento vulcanico spinge Visconti ad arrendersi davanti a tanta padronanza scenica, e le sue indicazioni compositive cedono il passo al ritmo dell'attrice. La macchina da presa è costretta a inseguirla per le strade di Roma e il film sembra diventare suo più che del regista. Forse è anche per questo che Bellissima è considerato un Visconti minore.
+In Bellissima di Luchino Visconti, Anna Magnani interpreta Maddalena, una madre così forte da orientare il lavoro sul set. Secondo l'autore, il suo temperamento vulcanico spinge Visconti ad arrendersi davanti a tanta padronanza scenica, e le sue indicazioni compositive cedono il passo al ritmo dell'attrice. La macchina da presa è costretta a inseguirla per le strade di Roma e il film sembra diventare suo più che del regista. Forse è anche per questo che Bellissima è considerato un Visconti minore.

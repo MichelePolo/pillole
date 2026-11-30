@@ -11,6 +11,7 @@ source:
   id: ae558da72e14
   lang: en
   title: AI cybersecurity is not proof of work
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/163
 anchor: The proof of work is the wrong analogy

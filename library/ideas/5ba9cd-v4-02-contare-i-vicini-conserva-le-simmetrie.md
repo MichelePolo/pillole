@@ -25,4 +25,4 @@ created: 2026-11-30T11:45:29.990Z
 
 # Contare i vicini conserva le simmetrie
 
-Se la regola di un automa dipende solo dal numero di vicini di ogni cellula, e non da come sono disposti, allora conserva le simmetrie della configurazione di partenza. Partendo da un segno più, che è simmetrico, ogni generazione successiva mantiene la simmetria di rotazione e quella di specchio. Per i quadrati di Granny Life questo significa che il disegno resta ordinato in tutte le sue fasi. ==La simmetria iniziale non si perde== mentre la regola evolve, proprio perché la regola ignora la disposizione precisa dei vicini.
+Se la regola di un automa dipende solo dal numero di vicini di ogni cellula, e non da come sono disposti, allora conserva le simmetrie della configurazione di partenza. Partendo da un segno più, che è simmetrico, ogni generazione successiva mantiene la simmetria di rotazione e quella di specchio. Per i quadrati di Granny Life questo significa che il disegno resta ordinato in tutte le sue fasi. ==La simmetria iniziale non si perde== mentre il disegno evolve, proprio perché la regola ignora la disposizione precisa dei vicini.

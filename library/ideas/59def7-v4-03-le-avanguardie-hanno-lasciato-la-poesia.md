@@ -27,4 +27,4 @@ created: 2026-11-30T11:45:29.891Z
 
 # Le avanguardie hanno lasciato la poesia senza lettori
 
-Negli anni Ottanta molti poeti che si erano formati nelle avanguardie hanno cercato strade diverse. L'avanguardia aveva imposto una poesia impersonale, con l'io eliminato e il pubblico dimenticato. Questi autori sono tornati a una parola più intelligibile, rimettendo al centro l'io e la vita quotidiana. La poesia è così diventata un atto che non parte da un progetto ma procede lentamente sulla lingua, quasi scoprendo qualcosa per caso.
+Negli anni Ottanta molti poeti che si erano formati nelle avanguardie hanno cercato strade diverse. Secondo Magrelli, l'avanguardia aveva imposto una poesia impersonale, con l'io eliminato e il pubblico dimenticato. Questi autori sono tornati a una parola più intelligibile, rimettendo al centro l'io e la vita quotidiana. La poesia è così diventata un atto che non parte da un progetto ma procede lentamente sulla lingua, quasi scoprendo qualcosa per caso.

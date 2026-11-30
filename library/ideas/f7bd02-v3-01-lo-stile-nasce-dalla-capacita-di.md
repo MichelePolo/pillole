@@ -10,6 +10,7 @@ source:
   id: f7bd02e65f32
   lang: en
   title: Writing Wohpe
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/136
 anchor: when he reads a book he adores, he rarely understands exactly * what * happens on the page

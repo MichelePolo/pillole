@@ -10,7 +10,7 @@ source:
   id: a5279c24620f
   lang: it
   title: Calano gli studenti e sulle spese per la scuola è tempo di scelte | G. Casalone e D. Checchi
-  author: Giorgia Casalone
+  author: Giorgia Casalone, Daniele Checchi
   site: Lavoce.info
   url: https://lavoce.info/archives/116237/calano-gli-studenti-e-sulle-spese-per-la-scuola-e-tempo-di-scelte/
 anchor: una distribuzione della spesa sempre più sbilanciata a favore di quella pensionistica e a sfavore di quella per i giovani

@@ -10,6 +10,7 @@ source:
   id: 48934fdfc38a
   lang: en
   title: In defense of linked lists
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/138
 anchor: Add a pointer to the previous element, and now it is possible to go both sides.

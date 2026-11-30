@@ -11,6 +11,7 @@ subtopics:
 source:
   id: fb1dbfd32b33
   title: Not just development, distribution of software may change as well
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/170
 anchor: the documentation itself should not be just good for humans, but also for coding agents to understand how to change the system

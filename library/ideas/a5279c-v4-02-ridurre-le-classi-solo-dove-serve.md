@@ -10,7 +10,7 @@ source:
   id: a5279c24620f
   lang: it
   title: Calano gli studenti e sulle spese per la scuola è tempo di scelte | G. Casalone e D. Checchi
-  author: Giorgia Casalone
+  author: Giorgia Casalone, Daniele Checchi
   site: Lavoce.info
   url: https://lavoce.info/archives/116237/calano-gli-studenti-e-sulle-spese-per-la-scuola-e-tempo-di-scelte/
 anchor: una riduzione della dimensione media delle classi solo laddove davvero necessario
@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.996Z
 ---
 
-# Ridurre le classi solo dove serve davvero
+# Ridurre gli alunni per classe solo dove serve davvero
 
 Il dato medio sulle dimensioni delle classi, inferiore a quello Ocse, nasconde differenze forti tra territori con dinamiche demografiche molto diverse. Per questo avrebbe più senso ridurre il numero di alunni per classe solo dove è davvero necessario, invece di intervenire ovunque. Alcuni studi condotti in Francia, paese con classi più numerose di quelle italiane, stimano che nella scuola primaria la riduzione si ripaghi da sola in pochissimi anni. ==Le maggiori entrate fiscali future, dovute a retribuzioni più alte, compensano il costo dell'intervento==, perché le competenze migliorate aumentano i redditi.

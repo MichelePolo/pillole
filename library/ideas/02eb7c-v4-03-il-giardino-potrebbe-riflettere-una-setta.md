@@ -27,4 +27,4 @@ created: 2026-11-29T10:33:24.169Z
 
 # Il Giardino potrebbe riflettere una setta eretica
 
-Lo studioso Wilhelm Fraenger suggerì che Bosch conoscesse la dottrina degli Homines Intelligentiae, detti anche Fratelli del Libero Spirito, una setta ritenuta eretica. Secondo questa dottrina ci si può avvicinare a Dio tornando alla natura, dove corpo e sensualità sono puri come nel Paradiso prima del peccato originale, e chi non segue questa via è condannato all'inferno. Si tratta però di un'ipotesi: il quadro potrebbe riflettere quelle idee, ma non esistono prove definitive che lo dimostrino.
+Lo studioso Wilhelm Fraenger suggerì che Bosch conoscesse la dottrina degli Homines Intelligentiae, detti anche Fratelli del Libero Spirito, una setta ritenuta eretica. Secondo questa dottrina ci si può avvicinare a Dio tornando alla natura, dove il corpo è puro come nel Paradiso prima del peccato originale, e chi non segue questa via è condannato all'inferno. Si tratta però di un'ipotesi: il quadro potrebbe riflettere quelle idee, ma non esistono prove definitive che lo dimostrino.

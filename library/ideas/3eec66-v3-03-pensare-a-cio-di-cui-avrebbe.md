@@ -12,6 +12,7 @@ source:
   id: 3eec660b664a
   lang: en
   title: Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/160
 anchor: To think in terms of “what a human would need” is often the best bet

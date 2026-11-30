@@ -18,8 +18,8 @@ source:
 anchor: The idea that the Fields medal was a very top award comparable to a Nobel prize was far-fetched
 anchor_check: exact
 quiz:
-  q: Perché la medaglia Fields è diventata un simbolo dell'eccellenza matematica solo dopo il 1966?
-  a: Perché in quell'anno il comitato fissò un limite d'età di quarant'anni e i vincitori divennero più affermati, rendendo il premio visibile anche al di fuori della professione.
+  q: Che cosa cambiò nel 1966 nei criteri della medaglia Fields?
+  a: Il comitato adottò un limite d'età di quarant'anni, che favorì chi era già affermato da giovane.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

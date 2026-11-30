@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.219Z
 
 # La cura non è un obbligo naturale femminile
 
-Guidi, seguendo gli scritti di Laura Conti sull'aborto, critica l'idea di una maternità innata che riduce l'impegno ecologico delle donne a un destino biologico. Quando la cura viene presentata come una disposizione spontanea, inesauribile e gratuita, finisce per ricadere quasi sempre sulle donne. ==Responsabilità verso gli altri e libertà di scelta devono poter stare insieme==, perché senza la seconda la prima diventa un obbligo imposto.
+Laura Guidi, seguendo gli scritti di Laura Conti sull'aborto, critica l'idea di una maternità innata che riduce l'impegno ecologico delle donne a un destino biologico. Quando la cura viene presentata come una disposizione spontanea, inesauribile e gratuita, finisce per ricadere quasi sempre sulle donne. ==Responsabilità verso gli altri e libertà di scelta devono poter stare insieme==, perché senza la seconda la prima diventa un obbligo imposto.

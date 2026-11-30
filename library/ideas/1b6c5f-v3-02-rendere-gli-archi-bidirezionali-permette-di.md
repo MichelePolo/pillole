@@ -12,6 +12,7 @@ source:
   id: 1b6c5fd23745
   lang: en
   title: Scaling HNSWs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/156
 anchor: so, my implementation in Redis does things differently by forcing links to be bidirectional

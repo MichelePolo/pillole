@@ -27,4 +27,4 @@ created: 2026-11-30T11:45:29.886Z
 
 # Una donna poteva guidare una bottega e mantenere la famiglia
 
-Elisabetta Sirani aprì una propria bottega e gestì la sua carriera già a diciannove anni, mostrando doti da imprenditrice oltre che da pittrice. Dopo la malattia del padre, assunse la guida dello studio e si fece carico delle finanze, sostenendo la famiglia. Il suo successo commerciale rese lei la pittrice donna più celebre e più pagata di Bologna del suo tempo, e questo esempio mostra come il talento artistico possa unirsi a una forte capacità di gestione economica.
+Elisabetta Sirani aprì una propria bottega e gestì la sua carriera già a diciannove anni, mostrando doti da imprenditrice oltre che da pittrice. Dopo la malattia del padre, assunse la guida dello studio e si fece carico delle finanze, sostenendo la famiglia. Il suo successo commerciale la rese la pittrice più celebre e più pagata di Bologna del suo tempo, e questo esempio mostra come il talento artistico possa unirsi a una forte capacità di gestione economica.

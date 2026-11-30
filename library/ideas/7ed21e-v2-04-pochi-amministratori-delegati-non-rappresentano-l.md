@@ -12,6 +12,7 @@ source:
   id: 7ed21e3c6e07
   lang: en
   title: The real AI risk is inside the labs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/172
 anchor: They can't speak for everybody, given the stakes, just because they have GPUs and money.

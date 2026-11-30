@@ -12,6 +12,7 @@ source:
   id: fe055818bb71
   lang: en
   title: Playing audio files in a Pi Pico without a DAC
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/143
 anchor: use a square wave with a very high frequency, but with a different duty cycle for the different voltages

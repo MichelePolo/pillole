@@ -12,6 +12,7 @@ source:
   id: 91f58ce6d906
   lang: en
   title: Big LLMs weights are a piece of history
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/147
 anchor: every year a fraction of old web pages disappear, lost forever

@@ -12,6 +12,7 @@ source:
   id: a1c591a39902
   lang: en
   title: "Translating blog posts with GPT-4, or: on hope and fear"
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/141
 anchor: Hope for the possibilities the humanity will have, with machines that can talk.

@@ -12,6 +12,7 @@ source:
   id: fa67316a154c
   lang: en
   title: Individuals matter
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/people-matter/
 anchor: reducing the perceived complexity of the problem via imagining that individuals are fungible

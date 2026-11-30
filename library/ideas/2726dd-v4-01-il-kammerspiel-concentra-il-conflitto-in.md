@@ -16,7 +16,7 @@ source:
 anchor: un kammerspiel (un dramma da camera) urlato e dolente
 anchor_check: exact
 quiz:
-  q: Che cosa caratterizza un kammerspiel, come quello costruito da De Angelis?
+  q: Che cosa caratterizza un kammerspiel?
   a: Un dramma intimo ambientato in spazi chiusi, dove il conflitto esplode senza vie di fuga.
 prompt_version: v4
 model: claude-haiku-5-5

@@ -11,6 +11,7 @@ source:
   id: dd6e31229501
   lang: en
   title: We are destroying software
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/145
 anchor: reinventing the wheel is how you learn how things work

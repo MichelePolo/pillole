@@ -27,4 +27,4 @@ created: 2026-11-30T11:45:29.843Z
 
 # Elisabetta Sirani fondò una delle prime scuole per artiste
 
-Elisabetta Sirani, pur senza accesso al disegno dal vero, sviluppò uno stile personale e intimo, formandosi nello studio del padre. Secondo la guida, aprì quella che viene spesso descritta come la prima scuola d'arte europea per donne, con allievi di entrambi i sessi, e completò oltre cento dipinti prima di morire a ventisette anni. ==La sua carriera fu costruita nonostante barriere sociali precise.== Il suo caso mostra quanto il lavoro e la formazione contassero più delle regole di genere.
+Elisabetta Sirani, pur senza accesso al disegno dal vero, sviluppò uno stile personale e intimo, formandosi nello studio del padre. Aprì quella che viene spesso descritta come la prima scuola d'arte europea per donne, con allievi di entrambi i sessi, e completò oltre cento dipinti prima di morire a ventisette anni. ==La sua carriera fu costruita nonostante barriere sociali precise.== Il suo caso mostra che lavoro e formazione potevano aprire spazi anche dentro regole di genere rigide.

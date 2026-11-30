@@ -12,6 +12,7 @@ source:
   id: a4888026e64f
   lang: en
   title: LLMs and Programming in the first days of 2024
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/140
 anchor: my experience over the past few months suggests that for system programming, LLMs almost never provide acceptable solutions if you are already an experienced programmer

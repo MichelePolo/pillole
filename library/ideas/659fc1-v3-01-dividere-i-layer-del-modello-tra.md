@@ -12,6 +12,7 @@ source:
   id: 659fc1318f48
   lang: en
   title: Distributing LLM inference in DwarfStar
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/167
 anchor: One is to duplicate memory by loading 50% of the transformer layers in computer A

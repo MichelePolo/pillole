@@ -10,6 +10,7 @@ source:
   id: c7babf95d158
   lang: en
   title: Reasoning models are just LLMs
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/146
 anchor: just generating chain of thoughts, and improving it with a reward function, using reinforcement learning

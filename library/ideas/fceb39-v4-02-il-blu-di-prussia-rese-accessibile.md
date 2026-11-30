@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.087Z
 
 # Il blu di Prussia rese accessibile il colore blu
 
-Il blu di Prussia, creato in Germania all'inizio del Settecento, è stato il primo pigmento sintetico moderno. Costava molto meno dei colori a base di lapislazzuli, la pietra da cui si ricavava il blu tradizionale. All'inizio dell'Ottocento gli stampatori giapponesi, come Hokusai e Hiroshige, lo usarono ampiamente per mari, laghi e cieli. ==Un pigmento più economico rese possibili immagini dal blu intenso anche per un mercato ampio.== Il caso mostra come un materiale nuovo possa cambiare ciò che un'arte riesce a produrre.
+Il blu di Prussia, creato in Germania all'inizio del Settecento, è stato il primo pigmento sintetico moderno. Costava molto meno dei colori a base di lapislazzuli, la pietra da cui si ricavava il blu tradizionale. All'inizio dell'Ottocento artisti giapponesi delle stampe come Hokusai e Hiroshige lo usarono ampiamente per mari, laghi e cieli. ==Un pigmento più economico rese possibili immagini dal blu intenso anche per un mercato ampio.== Il caso mostra come un materiale nuovo possa cambiare ciò che un'arte riesce a produrre.

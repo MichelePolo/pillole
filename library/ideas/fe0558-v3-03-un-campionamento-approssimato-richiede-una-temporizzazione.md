@@ -10,6 +10,7 @@ source:
   id: fe055818bb71
   lang: en
   title: Playing audio files in a Pi Pico without a DAC
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/143
 anchor: it is not a perfect match, so I added “x=1” statements to delay it a bit

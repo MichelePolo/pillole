@@ -12,6 +12,7 @@ source:
   id: 5d7cd2195fd5
   lang: en
   title: Programming and Writing
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/135
 anchor: a good program and a good novel are both the sum of local and global elements that work well

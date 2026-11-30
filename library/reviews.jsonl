@@ -3393,3 +3393,176 @@
 {"id":"b88ea7-v4-02-lo-stile-di-un-epoca-nasce","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Lo stile architettonico come campo di identità politica»: L'affermazione che lo stile architettonico riflette l'identità collettiva e la scelta del passato da ricordare è già detta da «Lo stile architettonico come campo di identità politica» (stile architettonico come campo di identità politica, con il dibattito bizantino ad Atene e il rimando a molte città). «Lo stile di un'epoca nasce da ciò che la nazione vuole ricordare» applica lo stesso principio al caso spagnolo/italiano senza aggiungere una tesi nuova.","by":"auto","duplicate_of":"17e2b8-v3-02-lo-stile-architettonico-come-campo-di","at":"2026-11-30T11:47:19.831Z"}
 {"id":"b88ea7-v4-04-il-pensiero-dell-uomo-solo-sceglie","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «La casa come rifugio costruito non regge la realtà»: Il ritiro dal mondo come rifugio costruito contro la realtà è già espresso da «La casa come rifugio costruito non regge la realtà» (la casa come rifugio costruito che non regge la realtà) e da «Il mondo non va confuso con la sua immagine» (rinunciare alla realtà confondendola con le sue immagini); «Il pensiero dell'uomo solo sceglie la solitudine come destino» dice la stessa cosa a partire dal caso di Panciatichi.","by":"auto","duplicate_of":"7386dd-v3-01-la-casa-come-rifugio-costruito-non","at":"2026-11-30T11:47:19.832Z"}
 {"id":"bdb815-v4-01-elisabetta-sirani-pittrice-di-grande-talento","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Elisabetta Sirani fondò una delle prime scuole per artiste»: Riconoscere Sirani come artista importante dimenticata a causa del genere è affermazione già detta in «Elisabetta Sirani fondò una delle prime scuole per artiste», che parla della sua carriera costruita nonostante barriere sociali e della formazione decisiva; «Elisabetta Sirani, pittrice di grande talento dimenticata dalla storia» aggiunge solo l'attribuzione a Singer e il giudizio di revisione, che non cambia la sostanza.","by":"auto","duplicate_of":"943e3c-v4-02-elisabetta-sirani-fondo-una-delle-prime","at":"2026-11-30T11:47:22.534Z"}
+{"id":"316ad8-v4-01-gli-errori-seri-vanno-distinti-da","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: regola pratica per tenere un elenco di errate di un blog, con un esempio ovvio (una data sbagliata non cambia la tesi): non è un'idea.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"316ad8-v4-02-una-proposta-non-e-una-tesi","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: distinzione tecnica su una vecchia proposta dell'autore per Hacker News; la lezione resta generica e la risposta del quiz attribuisce a Digg il contrario di quanto dice il corpo.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"316ad8-v4-03-il-sapere-istituzionale-richiede-tempo-per","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"316ad8-v4-04-una-cattiva-verifica-dei-dati-porta","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"316ad8-v4-05-il-tasso-di-errore-dipende-dalla","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa fonte e stesso esempio del 95° percentile di «Gli esempi concreti riducono i fraintendimenti», già pubblicata; in più il titolo non c'entra con il corpo e c'è l'inglese «è off di».","duplicate_of":"9f60dc-v3-04-gli-esempi-concreti-riducono-i-fraintendimenti","at":"2026-11-30T23:50:41.789Z"}
+{"id":"316ad8-v4-06-i-blog-possono-essere-monetizzati-meglio","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1c2464-v4-01-il-mondo-e-volonta-e-rappresentazione","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: stessa presentazione di base già scartata come banale in «Il mondo dell'esperienza è rappresentazione» (f0ad2b-v3-02).","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1c2464-v4-02-la-chiave-delle-cose-sta-dentro","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1c2464-v4-03-la-vita-oscilla-tra-dolore-e","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1c2464-v4-05-il-fondamento-della-morale-e-la","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: stessa tesi già scartata come banale in «La compassione riconosce l'unità di ogni essere umano» (f0ad2b-v3-05).","at":"2026-11-30T23:50:41.789Z"}
+{"id":"35be7d-v4-01-il-testo-letterario-e-confuso-con","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"35be7d-v4-02-la-lettura-sintomatica-ha-soppiantato-quella","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"35be7d-v4-03-gli-studi-letterari-devono-giustificarsi-con","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"35be7d-v4-04-la-letteratura-puo-curare-col-dubbio","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5d7cd2-v4-01-scrivere-codice-e-romanzi-condivide-processi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5d7cd2-v4-02-la-scrittura-richiede-costanza-quotidiana","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: «scrivere ogni giorno, la continuità conta più dell'ispirazione» è un luogo comune, e in psicologia vale il criterio severo.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5d7cd2-v4-03-un-romanzo-pubblicato-resta-quasi-immutabile","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5d7cd2-v4-04-il-primo-nucleo-di-un-sistema","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fceb39-v4-01-l-ukiyo-e-cattura-la-effimerita","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fceb39-v4-02-il-blu-di-prussia-rese-accessibile","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fceb39-v4-03-il-mondo-come-evento-mutevole-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fceb39-v4-04-copie-multiple-non-riducono-il-valore","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"4864f8-v4-01-il-passato-sopravvive-come-memoria-che","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: formule critiche suggestive («la memoria lavora dal di dentro») senza un'affermazione concreta; le altre due idee della fonte dicono di più.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"4864f8-v4-02-bruciare-per-custodire-la-cenere-conserva","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"4864f8-v4-03-il-pigmento-vive-nel-tempo","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8b6b82-v4-01-immagini-generate-con-codice-sono-modificabili","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8b6b82-v4-02-i-modelli-di-testo-possono-progettare","prompt_version":"v4","verdict":"discard","reason":"effimero","note":"revisione di Claude: legata ai modelli «usciti nella seconda metà dell'anno»; il meccanismo durevole è già in «Immagini generate con codice sono modificabili».","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8b6b82-v4-03-i-modelli-generativi-di-immagini-restano","prompt_version":"v4","verdict":"discard","reason":"effimero","note":"revisione di Claude: descrive i limiti attuali dei modelli di immagini, destinati a cambiare presto.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"acce07-v4-01-il-giudizio-sostituisce-la-logica-dicotomica","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"acce07-v4-02-le-verita-assolute-si-annullano-a","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"acce07-v4-03-le-nuove-generazioni-pagano-i-conflitti","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: che i figli paghino i conflitti degli adulti è un luogo comune, e la generalizzazione a «ogni società divisa» non aggiunge nulla.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"dfabb8-v4-01-gli-zeri-banali-stanno-fuori-dalla","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"dfabb8-v4-02-l-ipotesi-estesa-riguarda-i-campi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"dfabb8-v4-03-dimostrare-la-congettura-estesa-risolverebbe-anche","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f7a8c2-v4-01-le-orbite-estreme-richiedono-una-causa","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa tesi, detta in modo meno preciso, di «Un pianeta lontano può spiegare orbite che Nettuno non spiega», della stessa fonte.","duplicate_of":"f7a8c2-v4-03-un-pianeta-lontano-puo-spiegare-orbite","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f7a8c2-v4-02-le-simulazioni-al-computer-testano-ipotesi","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: che le simulazioni servano a confrontare scenari con i dati è ovvio; il resto sono i dettagli dello studio.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f7a8c2-v4-03-un-pianeta-lontano-puo-spiegare-orbite","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8a2f18-v4-01-i-nuovi-asili-hanno-bisogno-di","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8a2f18-v4-02-il-calo-demografico-libera-risorse-ma","prompt_version":"v4","verdict":"discard","reason":"effimero","note":"revisione di Claude: stime di bilancio del dopo-PNRR (198 e 660 milioni) destinate a invecchiare; il meccanismo durevole è già in «I nuovi asili hanno bisogno di fondi correnti».","at":"2026-11-30T23:50:41.789Z"}
+{"id":"ada5a9-v4-01-un-idea-buona-resiste-al-passare","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: stessa tesi già scartata come banale in «Le idee vanno lasciate maturare nel tempo» (4544d4-v3-01), qui attraverso Antonioni.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"ada5a9-v4-03-le-idee-di-regia-maturano-nel","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: stessa tesi già scartata come banale in «Le idee vanno lasciate maturare nel tempo» (4544d4-v3-01), qui attraverso Bergman; ripete anche l'idea di Antonioni della stessa fonte.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f7109b-v4-01-pagare-i-compositori-per-presentarsi-al","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f7109b-v4-02-jazz-classica-e-sperimentale-hanno-pari","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: «il valore di una musica non dipende dall'etichetta di genere» è oggi un luogo comune; il ricordo di Fran Richard non aggiunge un meccanismo.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-01-le-persone-non-sono-intercambiabili-e","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-02-le-organizzazioni-contano-le-teste-e","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-03-far-uscire-le-persone-migliori-con","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-04-le-aziende-non-sono-un-gioco","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa tesi di «Far uscire le persone migliori con più turnover è sbagliato» (le leve generiche colpiscono chi ha più alternative), quiz quasi identico.","duplicate_of":"fa6731-v4-03-far-uscire-le-persone-migliori-con","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-05-il-valore-di-un-intervento-spesso","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fa6731-v4-06-cio-che-e-misurabile-non-e","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: già pubblicata «Misurare tutto non basta a capire il futuro»: ciò che è misurabile prevale su ciò che conta.","duplicate_of":"3a5f87-v3-05-misurare-tutto-non-basta-a-capire","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1f079c-v4-01-cassavetes-faceva-cinema-per-amore-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1f079c-v4-02-il-cinema-indipendente-nasce-dalla-rinuncia","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1f079c-v4-03-il-cinema-deve-parlare-alla-parte","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: tesi generica sul comunicare emozioni autentiche, con una frase centrale che non si capisce.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1f079c-v4-04-i-soldi-non-misurano-il-valore","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: truismo sul denaro che non misura il valore di un uomo; inoltre «l'autore» indica Cassavetes, non la redazione.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"39c9d9-v4-01-prima-delle-ragioni-si-attacca-il","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"39c9d9-v4-02-screditare-chi-divulga-scienza-scomoda","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa tesi di «Prima delle ragioni si attacca il diritto a parlare» (screditare la persona per non discutere il merito), con Carson al posto di Maathai.","duplicate_of":"39c9d9-v4-01-prima-delle-ragioni-si-attacca-il","at":"2026-11-30T23:50:41.789Z"}
+{"id":"39c9d9-v4-03-le-immagini-della-natura-guidano-le","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"39c9d9-v4-04-la-cura-non-e-un-obbligo","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8d814f-v4-01-la-schizofrenia-non-ha-un-marcatore","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8d814f-v4-02-non-esiste-una-sola-schizofrenia-ma","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8d814f-v4-03-la-psicosi-nasce-da-processi-comuni","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"8d814f-v4-04-prevenire-significa-cambiare-le-condizioni-sociali","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: in psicologia è già pubblicata «La salute mentale dipende dalle scelte politiche»: il disagio dipende dalle condizioni di vita e va affrontato lì.","duplicate_of":"4c3bf6-v3-01-la-salute-mentale-dipende-dalle-scelte","at":"2026-11-30T23:50:41.789Z"}
+{"id":"02eb7c-v4-01-il-giardino-delle-delizie-resta-un","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: dice solo che il quadro resta un enigma, senza una tesi concreta.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"02eb7c-v4-02-il-giardino-rompe-lo-schema-morale","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"02eb7c-v4-03-il-giardino-potrebbe-riflettere-una-setta","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09d425-v4-01-una-grande-opera-non-richiede-una","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09d425-v4-02-una-rivelazione-puo-nascere-dall-osservazione","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09d425-v4-03-la-scienza-puo-sostenere-chi-e","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"59def7-v4-01-la-poetica-nasce-dopo-la-scrittura","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"59def7-v4-02-il-gioco-linguistico-ha-bisogno-di","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"59def7-v4-03-le-avanguardie-hanno-lasciato-la-poesia","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"943e3c-v4-01-bologna-ha-sostenuto-le-pittrici-piu","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"943e3c-v4-02-elisabetta-sirani-fondo-una-delle-prime","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"943e3c-v4-03-una-pittrice-poteva-ricevere-onori-pubblici","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"b88ea7-v4-01-il-moorish-revival-italiano-resta-marginale","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"b88ea7-v4-03-un-eccentricita-privata-puo-diventare-un","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: conclusione generica sull'ossessione privata che diventa linguaggio comune; il quiz cita riferimenti architettonici assenti dal testo.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"b88ea7-v4-05-i-sensi-formano-un-esperienza-piu","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e4d657-v4-01-il-perturbante-puo-nascere-dalla-figura","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e4d657-v4-02-nell-horror-l-ombra-spaventa-piu","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e4d657-v4-03-il-terrore-credibile-nasce-dal-folklore","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1e14d7-v4-01-le-immagini-di-uccelli-cercano-lo","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1e14d7-v4-02-una-rappresentazione-della-natura-e-sempre","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa conclusione di «Le immagini di uccelli cercano lo sguardo di chi guarda» (la natura rappresentata è già cultura), con un dettaglio tecnico in più.","duplicate_of":"1e14d7-v4-01-le-immagini-di-uccelli-cercano-lo","at":"2026-11-30T23:50:41.789Z"}
+{"id":"908c2e-v4-01-donizetti-cresciuto-in-poverta-scrisse-circa","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"908c2e-v4-02-l-interpretazione-puo-sopravvivere-al-cambiamento","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"bdb815-v4-02-una-donna-poteva-guidare-una-bottega","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"bdb815-v4-03-una-scelta-insolita-come-il-turbante","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fd159f-v4-01-dallo-spazio-i-confini-non-si","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: luogo comune noto sui confini invisibili dallo spazio, senza un'idea in più.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"fd159f-v4-02-gli-astronauti-fotografano-la-terra-per","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: aneddoto che introduce il progetto Earth Music Theater, senza una tesi; e la fotografia della Terra fa anche parte dei compiti degli astronauti.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"466144-v4-01-rilevare-oggetti-in-un-passaggio-solo","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa tesi di «Dividere l'immagine in celle rende la rilevazione immediata»: saltare la fase di proposta permette di rilevare in un solo passaggio, più rapido.","duplicate_of":"466144-v4-02-dividere-l-immagine-in-celle-rende","at":"2026-11-30T23:50:41.789Z"}
+{"id":"466144-v4-02-dividere-l-immagine-in-celle-rende","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"466144-v4-03-scale-diverse-di-mappa-vedono-oggetti","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"466144-v4-04-il-focal-loss-attenua-gli-esempi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"466144-v4-05-piu-scale-di-predizione-migliorano-la","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: ripete «Scale diverse di mappa vedono oggetti di dimensioni diverse» (i livelli fini ad alta risoluzione aiutano con gli oggetti piccoli) e aggiunge solo un confronto di prestazioni confuso.","duplicate_of":"466144-v4-03-scale-diverse-di-mappa-vedono-oggetti","at":"2026-11-30T23:50:41.789Z"}
+{"id":"607baf-v4-01-il-contesto-cambia-il-significato-delle","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"607baf-v4-03-le-rappresentazioni-profonde-catturano-informazioni-diverse","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"607baf-v4-04-il-pre-addestramento-puo-sostituire-i","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"607baf-v4-05-prevedere-parole-mascherate-permette-di-leggere","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"607baf-v4-06-la-permutazione-dell-ordine-unisce-i","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"474f1c-v4-01-i-cani-liberi-sono-la-maggioranza","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"474f1c-v4-02-i-cani-liberi-sono-piu-socievoli","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"474f1c-v4-03-la-liberta-di-muoversi-e-un","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"474f1c-v4-04-il-randagismo-non-e-un-fenomeno","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"edd62f-v4-01-l-artigiano-cerca-qualita-non-perfezione","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"edd62f-v4-02-il-gusto-e-un-compito-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"edd62f-v4-03-l-innovoro-confonde-il-nuovo-con","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"edd62f-v4-04-gli-umani-rischiano-di-diventare-macchine","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09192a-v4-01-per-wragge-l-astronomia-era-una","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09192a-v4-02-wragge-attribui-il-fallimento-ai-suoi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09192a-v4-03-l-insignificanza-umana-come-fonte-di","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: come «Per Wragge l'astronomia era una religione universale», dice che le conferenze di Wragge univano lo sguardo sul cosmo e il conforto spirituale; psicologia sottile.","duplicate_of":"09192a-v4-01-per-wragge-l-astronomia-era-una","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09f682-v4-01-la-sorpresa-e-una-quantita-di","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09f682-v4-02-il-paradosso-ignora-le-sorprese-mancate","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"09f682-v4-03-la-strategia-migliore-e-scegliere-a","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5ba9cd-v4-01-regole-condivise-coordinano-persone-che-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5ba9cd-v4-02-contare-i-vicini-conserva-le-simmetrie","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"5ba9cd-v4-03-la-regola-6-produce-1407-motivi","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: la tesi (quadrati di persone diverse si armonizzano grazie alla regola comune) e persino il quiz ripetono «Regole condivise coordinano persone che non si conoscono»; il resto è un numero.","duplicate_of":"5ba9cd-v4-01-regole-condivise-coordinano-persone-che-non","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a5279c-v4-01-il-calo-demografico-rischia-di-spostare","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: economia, criterio stretto: già pubblicata «Il voto degli anziani pesa sulle priorità politiche» (l'invecchiamento sposta la spesa verso le pensioni e via dai giovani).","duplicate_of":"13ce5f-v3-01-il-voto-degli-anziani-pesa-sulle","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a5279c-v4-02-ridurre-le-classi-solo-dove-serve","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a5279c-v4-03-il-calo-demografico-va-governato-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cb5e1f-v4-01-un-modello-fisico-della-luce-stellare","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cb5e1f-v4-02-la-precisione-del-modello-decide-se","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cb5e1f-v4-03-algoritmi-di-apprendimento-automatico-rendono-economici","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e54ec9-v4-01-la-polvere-conserva-la-memoria-della","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e54ec9-v4-02-prima-di-morire-la-stella-probabilmente","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e54ec9-v4-03-il-rimescolamento-potrebbe-aver-contribuito-all","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"2726dd-v4-01-il-kammerspiel-concentra-il-conflitto-in","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"2726dd-v4-02-il-disagio-familiare-nasce-dentro-di","prompt_version":"v4","verdict":"discard","reason":"vago","note":"revisione di Claude: lettura metaforica di un singolo film generalizzata a massima psicologica («il disagio nasce dentro di noi»), senza un'affermazione concreta.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"97b4b4-v4-01-il-suono-puo-guidare-un-fluido","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"97b4b4-v4-02-il-controllo-dinamico-supera-il-limite","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: stessa tesi di «Il suono può guidare un fluido senza tubi»: un campo acustico programmabile guida un flusso continuo; in più solo gergo («campi di Bessel allungati»).","duplicate_of":"97b4b4-v4-01-il-suono-puo-guidare-un-fluido","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e460e6-v4-01-il-populismo-di-milei-si-regge","prompt_version":"v4","verdict":"discard","reason":"effimero","note":"revisione di Claude: analisi del consenso attuale a Milei, legata alla cronaca politica argentina.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"e460e6-v4-02-il-potere-puo-ignorare-la-legge","prompt_version":"v4","verdict":"discard","reason":"effimero","note":"revisione di Claude: legata allo scontro in corso tra il governo Milei e le università; il meccanismo generale che ne resta è banale e il titolo è una domanda.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"7c7bd7-v4-01-un-esposizione-breve-viola-comunque-la","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"58e1ce-v4-01-la-flessibilita-e-alternativa-al-rinforzo","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"58e1ce-v4-02-osservare-la-rete-non-basta-senza","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"58e1ce-v4-03-controllare-un-sistema-complesso-richiede-varieta","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"58e1ce-v4-04-previsioni-locali-piu-difficili-di-quelle","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"58e1ce-v4-05-la-flessibilita-va-valutata-insieme-alle","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: Dire che la flessibilità va confrontata con tutte le alternative in un'analisi costi-benefici è ovvio e ripete in parte «La flessibilità è alternativa al rinforzo della rete».","at":"2026-11-30T23:50:41.789Z"}
+{"id":"0c80e7-v4-01-la-medaglia-fields-non-misura-i","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"0c80e7-v4-02-le-scelte-segrete-dei-comitati-pesano","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"0c80e7-v4-03-i-premi-individuali-distorcono-l-immagine","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"0c80e7-v4-04-dare-la-parola-ai-premiati-crea","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"3239eb-v4-01-le-cure-palliative-iniziano-alla-diagnosi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"3239eb-v4-02-morire-non-e-una-sconfitta-da","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"3239eb-v4-03-tacere-con-i-bambini-aumenta-la","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"3239eb-v4-04-la-morte-e-stata-allontanata-dalla","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"54cc93-v4-01-lo-zero-fu-accettato-come-numero","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"54cc93-v4-02-un-equazione-con-zero-puo-essere","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"54cc93-v4-03-il-nulla-non-coincide-con-il","prompt_version":"v4","verdict":"discard","reason":"forma","note":"revisione di Claude: Il titolo («Il nulla non coincide con il suo simbolo») contraddice l'evidenziato («il nulla ha un simbolo preciso») e chiama zero l'espressione 0x; il caso è già spiegato meglio in «Un'equazione con zero può essere impossibile».","at":"2026-11-30T23:50:41.789Z"}
+{"id":"54cc93-v4-04-tradurre-il-simbolo-in-parole-chiare","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f54ffc-v4-01-riformare-la-successione-e-preferibile-a","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f54ffc-v4-02-le-plusvalenze-non-realizzate-sfuggono-spesso","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f54ffc-v4-03-alla-morte-le-plusvalenze-potrebbero-essere","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f54ffc-v4-04-le-grandi-fortune-non-si-accumulano","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: Ripete con un esempio datato (azioni Meta 2023-2024) il punto di «Le plusvalenze non realizzate sfuggono spesso al fisco».","duplicate_of":"f54ffc-v4-02-le-plusvalenze-non-realizzate-sfuggono-spesso","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1ba142-v4-01-il-codice-migliore-nasce-dai-progetti","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1ba142-v4-02-chi-segnala-difetti-aiuta-non-sfrutta","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"1ba142-v4-03-lo-sviluppatore-decide-il-design-del","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"62db2a-v4-01-stessi-risultati-possono-nascere-da-meccanismi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"62db2a-v4-02-assumere-che-il-cervello-sia-uguale","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"62db2a-v4-03-le-femmine-sono-sottorappresentate-nella-ricerca","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: Che la ricerca biomedica abbia studiato soprattutto i maschi è ormai noto; il quiz riguarda le differenze latenti con dettagli non presenti nel testo.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a945b6-v4-01-lo-spartito-di-prokofiev-e-molto","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a945b6-v4-02-le-grandi-opere-offrono-sempre-qualcosa","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: «Le grandi opere offrono sempre qualcosa di nuovo» è un luogo comune senza un'affermazione specifica.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"a945b6-v4-03-le-etichette-collettive-possono-limitare-l","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cdfc1b-v4-01-il-cinema-e-sempre-messa-in","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: Stessa tesi (il cinema è per natura finzione e costruzione) di «Il film prende le distanze dal neorealismo», che la lega meglio a Bellissima; vicina anche alla pubblicata «Documentario e finzione non sono davvero separati».","duplicate_of":"cdfc1b-v4-03-il-film-prende-le-distanze-dal","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cdfc1b-v4-02-il-carisma-dell-attrice-piega-la","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"cdfc1b-v4-03-il-film-prende-le-distanze-dal","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"eca4d5-v4-01-la-forma-di-un-resto-dipende","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"eca4d5-v4-02-una-stella-di-neutroni-e-incredibilmente","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"eca4d5-v4-03-lo-spazio-tra-le-stelle-e","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"revisione di Claude: Stessa affermazione della pubblicata «Lo spazio tra le stelle non è vuoto ma dinamico».","duplicate_of":"f1ef52-v3-01-lo-spazio-tra-le-stelle-non","at":"2026-11-30T23:50:41.789Z"}
+{"id":"60311b-v4-01-una-pausa-creativa-sblocca-il-ragionamento","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: «La pausa non è tempo perso» è un luogo comune di psicologia, generalizzato da un aneddoto su Einstein e il violino.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"60311b-v4-02-il-genio-di-einstein-convive-con","prompt_version":"v4","verdict":"discard","reason":"banale","note":"revisione di Claude: Stessa tesi di «Una buona biografia equilibra meriti e difetti» (7ef4fe-v3-02), già scartata come banale.","at":"2026-11-30T23:50:41.789Z"}
+{"id":"9d31dc-v4-01-dipingere-serve-dove-le-parole-non","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"9d31dc-v4-02-le-parole-del-progettista-portano-le","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f0e2ef-v4-01-la-civilta-chiede-di-reprimere-gli","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"f0e2ef-v4-02-parker-costruiva-nuove-melodie-sugli-accordi","prompt_version":"v4","verdict":"keep","at":"2026-11-30T23:50:41.789Z"}
+{"id":"b88ea7-v4-04-il-pensiero-dell-uomo-solo-sceglie","prompt_version":"v4","verdict":"discard","reason":"forma","note":"revisione di Claude: Il titolo «Il pensiero dell'uomo solo sceglie la solitudine come destino» non si capisce e non riassume il testo, che è un aneddoto su Panciatichi senza una tesi chiara.","at":"2026-11-30T23:50:41.789Z"}

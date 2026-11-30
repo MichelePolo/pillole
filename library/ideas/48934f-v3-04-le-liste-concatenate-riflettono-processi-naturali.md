@@ -11,6 +11,7 @@ source:
   id: 48934fdfc38a
   lang: en
   title: In defense of linked lists
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/138
 anchor: "they resemble certain natural processes: adding things in the order they arrive, or in the reverse order, is natural even in the physical world"

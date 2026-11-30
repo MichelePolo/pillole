@@ -12,6 +12,7 @@ source:
   id: e3f34c1a0808
   lang: en
   title: Being Linux Torvalds
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/171
 anchor: automatic programming, when it is done well, means to assume the role of Linus

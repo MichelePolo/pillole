@@ -10,6 +10,7 @@ source:
   id: a4888026e64f
   lang: en
   title: LLMs and Programming in the first days of 2024
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/140
 anchor: Writing this type of program would be, in my opinion, an imprudent use of my time.

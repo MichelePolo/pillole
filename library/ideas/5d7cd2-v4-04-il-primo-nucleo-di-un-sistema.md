@@ -10,6 +10,7 @@ source:
   id: 5d7cd2195fd5
   lang: en
   title: Programming and Writing
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/135
 anchor: this initial design will greatly inform what will happen later

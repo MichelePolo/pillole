@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.202Z
 
 # L'interpretazione può sopravvivere al cambiamento della voce
 
-Nel caso di Luciano Pavarotti, con gli anni la voce si scurì e acquistò una qualità vellutata, cambiando in modo evidente rispetto ai primi anni di carriera. ==La tenerezza con cui cantava l'aria== però restò riconoscibile per decenni. Il cantante considerava quell'aria un'occasione per raccontare un sentimento, e questo intento poteva mantenersi anche quando il mezzo vocale cambiava. Un'interpretazione, dunque, non coincide con lo strumento che la esegue.
+Nel caso di Luciano Pavarotti, con gli anni la voce si scurì e acquistò una qualità vellutata, cambiando in modo evidente rispetto ai primi anni di carriera. ==La tenerezza con cui cantava «Una furtiva lagrima»== però restò riconoscibile per decenni. Il cantante considerava quell'aria un'occasione per raccontare un sentimento, e questo intento poteva mantenersi anche quando il mezzo vocale cambiava. Un'interpretazione, dunque, non coincide con lo strumento che la esegue.

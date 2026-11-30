@@ -27,4 +27,4 @@ created: 2026-11-30T11:45:29.985Z
 
 # La schizofrenia non ha un marcatore biologico oggettivo
 
-La schizofrenia è una diagnosi relativamente recente, coniata in Svizzera all'inizio del Novecento, e ancora oggi nessuno psichiatra può confermarla con un esame del sangue, una risonanza o un altro indicatore biologico oggettivo. ==Non esiste un test che dica con certezza se una persona ne è affetta==, e questo la distingue da condizioni più antiche come la melanconia. La diagnosi resta quindi basata sul racconto dei sintomi e sull'osservazione clinica, con tutte le incertezze che ne derivano sulla natura stessa del disturbo.
+A differenza di condizioni antiche come la melanconia, la schizofrenia è una diagnosi relativamente recente, coniata in Svizzera all'inizio del Novecento, e ancora oggi nessuno psichiatra può confermarla con un esame del sangue, una risonanza o un altro indicatore biologico oggettivo. ==Non esiste un test che dica con certezza se una persona ne è affetta==. La diagnosi resta quindi basata sul racconto dei sintomi e sull'osservazione clinica, con tutte le incertezze che ne derivano sulla natura stessa del disturbo.

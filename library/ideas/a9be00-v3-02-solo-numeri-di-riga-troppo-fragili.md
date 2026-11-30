@@ -10,6 +10,7 @@ source:
   id: a9be0014ddbc
   lang: en
   title: Alternatives for the EDIT tool of LLM agents
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/166
 anchor: This means, basically, that just using line numbers is very fragile

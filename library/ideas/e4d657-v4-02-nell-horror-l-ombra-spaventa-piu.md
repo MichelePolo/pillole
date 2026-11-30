@@ -25,4 +25,4 @@ created: 2026-11-29T10:33:24.223Z
 
 # Nell'horror l'ombra spaventa più del sangue
 
-Nel film Soulala, diretto da Hisham Fqih, il terrore nasce soprattutto dall'atmosfera. ==Il regista lavora sulle ombre e sul gioco del vedo e non vedo==, più che sull'esibizione di scene cruente, che pure ci sono. Le figure inquietanti sono numerose, a tratti anche troppe, e gli effetti digitali compaiono in modo residuale. Per l'autore questa scelta è un punto di forza: una paura che si costruisce lentamente, lasciando allo spettatore il compito di immaginare, resta più a lungo di un'immagine che mostra tutto. Il principio vale anche fuori da questo film.
+Nel film Soulala, diretto da Hisham Fqih, il terrore nasce soprattutto dall'atmosfera. ==Il regista lavora sulle ombre e sul gioco del vedo e non vedo==, più che sull'esibizione di scene cruente, che pure ci sono. Le figure inquietanti sono numerose, a tratti anche troppe, e gli effetti digitali compaiono in modo residuale. Per l'autore questa scelta è un punto di forza: una paura che si costruisce lentamente, lasciando allo spettatore il compito di immaginare, resta più a lungo di un'immagine che mostra tutto.

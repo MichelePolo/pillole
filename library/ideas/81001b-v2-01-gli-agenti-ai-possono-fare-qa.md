@@ -12,6 +12,7 @@ source:
   id: 81001b41cce4
   lang: en
   title: A new era for software testing
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/168
 anchor: The idea is to create a markdown file where an AI agent is asked to work as a QA engineer

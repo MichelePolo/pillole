@@ -16,7 +16,7 @@ source:
 anchor: Il suo obiettivo è allora la qualità, valore difficile da definire
 anchor_check: exact
 quiz:
-  q: Qual è, secondo questa idea, l'obiettivo dell'artigiano?
+  q: Qual è, secondo Perullo, l'obiettivo dell'artigiano?
   a: La qualità, un valore che si riconosce nel contesto e non si misura in modo oggettivo.
 prompt_version: v4
 model: claude-haiku-5-5

@@ -10,7 +10,7 @@ source:
   id: f0e2ef14afc2
   lang: en
   title: Happy Public Domain Day 2026!
-  author: Project Gutenberg
+  author: The Public Domain Review
   site: The Public Domain Review
   url: https://publicdomainreview.org/blog/2026/01/public-domain-day-2026
 anchor: civilization’s contrary demand for conformity and repression of instincts

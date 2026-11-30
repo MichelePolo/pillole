@@ -10,6 +10,7 @@ source:
   id: c7d5799b4d90
   lang: en
   title: A few words on DS4
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/165
 anchor: AI is too critical to be just a provided service

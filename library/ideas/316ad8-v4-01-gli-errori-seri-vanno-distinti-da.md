@@ -10,6 +10,7 @@ source:
   id: 316ad881ef51
   lang: en
   title: Major errors on this blog (and their corrections)
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/corrections/
 anchor: A list that included everything, including typos would both be uninteresting for other people to read

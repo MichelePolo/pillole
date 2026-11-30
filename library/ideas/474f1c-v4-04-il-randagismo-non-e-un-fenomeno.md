@@ -25,4 +25,4 @@ created: 2026-11-30T11:45:29.913Z
 
 # Il randagismo non è un fenomeno unico
 
-Il termine randagismo copre situazioni molto diverse. Nel 1983 il zoologo Luigi Boitani e la biologa Maria Laura Fabbri hanno distinto quattro categorie di cani vaganti in base al legame con gli esseri umani e alla dipendenza da loro: cani di proprietà limitati nella libertà, cani di proprietà liberi di vagare, cani randagi che vivono vicino agli insediamenti e cani inselvatichiti che evitano il contatto. I confini tra queste categorie sono permeabili, perché un cane può passare da una all'altra più volte nella vita.
+Il termine randagismo copre situazioni molto diverse. Nel 1983 lo zoologo Luigi Boitani e la biologa Maria Laura Fabbri hanno distinto quattro categorie di cani vaganti in base al legame con gli esseri umani e alla dipendenza da loro: cani di proprietà limitati nella libertà, cani di proprietà liberi di vagare, cani randagi che vivono vicino agli insediamenti e cani inselvatichiti che evitano il contatto. I confini tra queste categorie sono permeabili, perché un cane può passare da una all'altra più volte nella vita.

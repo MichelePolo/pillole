@@ -12,6 +12,7 @@ source:
   id: 2063347b816b
   lang: en
   title: Reproducing Hacker News writing style fingerprinting
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/150
 anchor: most of the accounts associated with a given user style will be just other people that have a similar writing style
