@@ -1,0 +1,27 @@
+---
+id: a6b064-v4-04-una-cultura-della-responsabilita-batte-incentivi
+lang: it
+kind: concetto
+topics:
+  - psicologia
+subtopics:
+  - psicologia-sociale
+source:
+  id: a6b0641fccb5
+  lang: en
+  title: Culture matters
+  site: danluu.com
+  url: https://danluu.com/culture/
+anchor: none of those attempts have worked even half as well as having a culture of ownership
+anchor_check: exact
+quiz:
+  q: Perché nelle grandi aziende i problemi trascurati spesso restano irrisolti?
+  a: Perché nessuno vuole occuparsi di problemi che non rientrano nel mandato del proprio team.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.393Z
+---
+
+# Una cultura della responsabilità batte incentivi e processi
+
+In un'azienda dove le persone si sentono responsabili di tutti i problemi, chi ne vede uno lo risolve oppure avvisa chi può sistemarlo, senza aspettare che qualcuno lo inserisca in una lista. Nelle grandi aziende invece i problemi fuori dal proprio mandato restano spesso irrisolti, anche quelli molto costosi, perché nessuno vuole prenderli in carico. L'articolo osserva che i tentativi di correggere questo con premi o con liste di progetti gestite centralmente non hanno funzionato nemmeno per metà come una cultura di responsabilità. ==Quando la responsabilità è diffusa, i problemi vengono risolti prima di diventare gravi.== Gli incentivi restano utili, ma da soli non bastano.

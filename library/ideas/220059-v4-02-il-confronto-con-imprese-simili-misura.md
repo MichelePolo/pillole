@@ -1,0 +1,28 @@
+---
+id: 220059-v4-02-il-confronto-con-imprese-simili-misura
+lang: it
+kind: metodo
+topics:
+  - economia
+subtopics:
+  - economia-comportamentale
+source:
+  id: "220059344456"
+  lang: it
+  title: "Morti sul lavoro: senza dati non c'è prevenzione | I. Ferrari e M. Picchio"
+  author: Irene Ferrari
+  site: Lavoce.info
+  url: https://lavoce.info/archives/116313/morti-sul-lavoro-senza-dati-non-ce-prevenzione/
+anchor: confrontando l'andamento degli infortuni nelle imprese interessate da un intervento di prevenzione
+anchor_check: exact
+quiz:
+  q: Come si può stimare l'effetto di un intervento di prevenzione distinguendolo da altri fattori?
+  a: Confrontando l'andamento degli infortuni nelle imprese che hanno ricevuto l'intervento con quello di imprese comparabili, prima e dopo la sua introduzione.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.373Z
+---
+
+# Il confronto con imprese simili misura l'effetto reale
+
+Un metodo statistico permette di stimare l'effetto causale di un intervento pubblico. Si confrontano gli infortuni nelle imprese che hanno ricevuto la misura con quelli di imprese comparabili che non l'hanno ricevuta, prima e dopo la sua introduzione. Questa tecnica si chiama difference-in-differences ed è una delle più usate nella valutazione delle politiche pubbliche. ==Il confronto tra gruppi simili separa l'effetto dell'intervento dagli altri fattori.==

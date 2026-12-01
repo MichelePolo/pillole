@@ -1,0 +1,27 @@
+---
+id: a6b064-v4-05-si-assorbono-i-valori-dell-ambiente
+lang: it
+kind: concetto
+topics:
+  - psicologia
+subtopics:
+  - psicologia-sociale
+source:
+  id: a6b0641fccb5
+  lang: en
+  title: Culture matters
+  site: danluu.com
+  url: https://danluu.com/culture/
+anchor: not many people are able to avoid at least somewhat absorbing the cultural values around them
+anchor_check: exact
+quiz:
+  q: Perché la scelta del primo ambiente di lavoro è importante?
+  a: Perché i valori che si respirano lì si assorbono e restano anche quando si cambia lavoro.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.393Z
+---
+
+# Si assorbono i valori dell'ambiente di lavoro
+
+Chi lavora in un'organizzazione con una cultura forte finisce quasi sempre per adottarne i valori, anche chi all'inizio li trova sbagliati. L'articolo sostiene che pochissime persone riescono a restare immuni, e che chi resta in un ambiente con valori diversi dai propri finisce per assorbirne almeno una parte. Lo stesso vale per la carriera: le abitudini apprese nel primo lavoro a tempo pieno si portano dietro per anni, anche quando si cambia campo. ==Scegliere un ambiente di lavoro conta più di quanto si pensi, perché i valori che si respirano diventano anche i nostri.==

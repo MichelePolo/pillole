@@ -1,0 +1,28 @@
+---
+id: 25dfbd-v4-04-in-jackson-la-famiglia-e-una
+lang: it
+kind: concetto
+topics:
+  - letteratura
+subtopics:
+  - narrativa
+source:
+  id: 25dfbdb7a313
+  lang: it
+  title: I bambini antipatici di Shirley Jackson | Giovanna Zoboli
+  author: Giovanna Zoboli
+  site: doppiozero
+  url: https://www.doppiozero.com/i-bambini-antipatici-di-shirley-jackson
+anchor: La famiglia come messinscena, luogo di conflitti dissimulati
+anchor_check: exact
+quiz:
+  q: Che cosa resta nascosto dietro la facciata della vita familiare nei racconti di Jackson?
+  a: Conflitti dissimulati, che emergono nonostante i copioni, perché la verità affiora sempre.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.313Z
+---
+
+# In Jackson la famiglia è una messinscena
+
+Nei racconti di Shirley Jackson la famiglia è spesso un teatro: si recita una parte, si seguono copioni e buone maniere, ma sotto affiorano conflitti dissimulati. Il meccanismo è evidente nel primo racconto di Per favore torna a casa, dove la madre tenta un ricongiungimento perfettamente orchestrato che si trasforma in una goffa messinscena. ==Il rituale familiare regge finché nessuno dice la verità, e la verità affiora comunque==. Jackson, che definiva orrore domestico il dover impersonare un ruolo in casa, rende questo teatro uno dei temi più ricorrenti della sua scrittura.

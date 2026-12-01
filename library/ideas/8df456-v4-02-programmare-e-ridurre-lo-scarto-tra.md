@@ -1,0 +1,28 @@
+---
+id: 8df456-v4-02-programmare-e-ridurre-lo-scarto-tra
+lang: it
+kind: concetto
+topics:
+  - tecnologia
+subtopics:
+  - architettura-software
+source:
+  id: 8df4568b1171
+  lang: en
+  title: Programming existed before code. It will survive AI too
+  author: Samuel Arbesman
+  site: Aeon
+  url: https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too
+anchor: It is ultimately the process of taking ideas and transmitting these from your mind into the computer
+anchor_check: exact
+quiz:
+  q: Qual è, secondo l'autore, l'essenza della programmazione?
+  a: Trasferire le idee dalla mente alla macchina riducendo lo scarto tra ciò che si vuole e ciò che la macchina esegue.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.341Z
+---
+
+# Programmare è ridurre lo scarto tra volere e fare
+
+Secondo Samuel Arbesman, programmare consiste nel trasferire le idee dalla mente alla macchina, cercando di ridurre il più possibile la distanza tra ciò che si vuole e ciò che la macchina fa davvero. Le sintassi cambiano e i linguaggi diventano obsoleti, ma questo compito di fondo resta. Il debugging, per esempio, è proprio il lavoro di chiudere quella distanza, eliminando gli errori che separano l'intenzione dal risultato. ==Il cuore della programmazione è il rapporto tra intenzione ed esecuzione==, non la forma in cui il codice viene scritto.

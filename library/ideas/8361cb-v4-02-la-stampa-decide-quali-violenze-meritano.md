@@ -1,0 +1,28 @@
+---
+id: 8361cb-v4-02-la-stampa-decide-quali-violenze-meritano
+lang: it
+kind: concetto
+topics:
+  - storia
+subtopics:
+  - storia-contemporanea
+source:
+  id: 8361cbc5cbb0
+  lang: en
+  title: The 1891 New Orleans Lynching That Shocked the World
+  author: Matthew Wills
+  site: JSTOR Daily
+  url: https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/
+anchor: Most of these cases were completely ignored by the press.
+anchor_check: exact
+quiz:
+  q: Perché la maggior parte dei linciaggi di afroamericani non ebbe risonanza nazionale?
+  a: Perché la stampa ne parlò raramente, e spesso li presentò come semplici fatti di cronaca.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.305Z
+---
+
+# La stampa decide quali violenze meritano attenzione
+
+Secondo Charles Seguin e Sabrina Nardin, la stampa bianca, sia del Nord sia del Sud, raccontava i linciaggi come fatti di cronaca nera, presentando le folle come giustizia popolare e le vittime come criminali. Gran parte dei casi che coinvolgevano afroamericani non trovava spazio sui giornali nazionali: otto uomini linciati nella contea di Barnwell, in South Carolina, nel dicembre 1889 non furono menzionati affatto. ==Ciò che la stampa sceglie di raccontare decide quali violenze diventano questioni pubbliche.==

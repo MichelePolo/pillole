@@ -1,0 +1,29 @@
+---
+id: 8df456-v4-04-scrivere-codice-a-mano-ha-valore
+lang: it
+kind: concetto
+topics:
+  - filosofia
+subtopics:
+  - etica
+  - filosofia-della-tecnica
+source:
+  id: 8df4568b1171
+  lang: en
+  title: Programming existed before code. It will survive AI too
+  author: Samuel Arbesman
+  site: Aeon
+  url: https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too
+anchor: They find inherent value in specific activities involved in software creation
+anchor_check: exact
+quiz:
+  q: In che cosa l'etica delle virtù si differenzia dal consequenzialismo, secondo il testo?
+  a: L'etica delle virtù attribuisce valore intrinseco ad alcune attività, mentre il consequenzialismo giudica le scelte in base alle loro conseguenze.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.342Z
+---
+
+# Scrivere codice a mano ha valore in sé
+
+Il programmatore Les Orchard distingue tra chi ama l'artigianato del codice e chi vuole soprattutto far funzionare le cose. L'autore osserva che questa divisione somiglia a quella della filosofia morale tra consequenzialismo ed etica delle virtù. Il primo valuta le scelte dalle loro conseguenze, la seconda riconosce valore intrinseco ad alcune attività, come dire la verità. Chi scrive codice a mano trova un valore in sé nel capire come funziona il software, anche quando l'IA sarebbe più rapida. ==Il piacere e l'apprendimento del fare sono un valore, non solo un mezzo==.

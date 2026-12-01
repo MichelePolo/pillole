@@ -1,0 +1,28 @@
+---
+id: adacf6-v4-01-il-comportamento-verrebbe-da-uno-spazio
+lang: it
+kind: concetto
+topics:
+  - filosofia
+subtopics:
+  - filosofia-della-mente
+source:
+  id: adacf68a836b
+  lang: en
+  title: Does Behavior Emerge From Beyond the Physical World?
+  author: Natalie Wolchover
+  site: Quanta Magazine
+  url: https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
+anchor: spring from a nonphysical realm he calls Platonic space
+anchor_check: exact
+quiz:
+  q: Quale spiegazione alternativa propone Levin per i comportamenti di cellule e agenti artificiali?
+  a: Pattern che provengono da uno spazio non fisico chiamato spazio platonico, non solo da ingegneria, evoluzione o addestramento.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.396Z
+---
+
+# Il comportamento verrebbe da uno spazio platonico
+
+Il biologo sintetico Michael Levin propone che i pattern di forma e comportamento di cellule, organismi e agenti artificiali non nascano solo dalla fisica, dall'evoluzione o dall'addestramento, ma provengano da uno spazio non fisico che chiama spazio platonico. Secondo lui questi schemi esistono prima dei viventi e si manifestano quando entrano nei corpi fisici. ==Lo spazio platonico spiegherebbe l'intelligenza senza bisogno di ingegneria, evoluzione o addestramento.== Molti scienziati restano scettici, perché non è chiaro quali esperimenti potrebbero confermare un'ipotesi del genere.

@@ -1,0 +1,28 @@
+---
+id: 8361cb-v4-01-il-linciaggio-diventa-scandalo-quando-minaccia
+lang: it
+kind: storia
+topics:
+  - storia
+subtopics:
+  - storia-contemporanea
+source:
+  id: 8361cbc5cbb0
+  lang: en
+  title: The 1891 New Orleans Lynching That Shocked the World
+  author: Matthew Wills
+  site: JSTOR Daily
+  url: https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/
+anchor: brought direct and immediate political pressure on American policy elites from the Italian embassy
+anchor_check: exact
+quiz:
+  q: Perché il linciaggio di New Orleans del 1891 ebbe un peso politico maggiore di altri linciaggi?
+  a: Perché le vittime erano italiane e l'ambasciata italiana fece pressione sul governo americano, trasformando il caso in una crisi diplomatica.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.304Z
+---
+
+# Il linciaggio diventa scandalo quando minaccia la diplomazia
+
+Secondo gli storici Charles Seguin e Sabrina Nardin, il linciaggio di undici italiani a New Orleans nel 1891 fu un punto di svolta. Prima di allora il linciaggio era spesso considerato una faccenda locale del Sud, quasi un costume regionale di cui non occuparsi. Quando le vittime erano cittadini italiani, sostenuti dalla loro ambasciata, la violenza si trasformò in una crisi diplomatica. L'Italia ruppe le relazioni con Washington, e la pressione politica costrinse le élite americane a prendere posizione. ==Il linciaggio divenne inaccettabile proprio perché toccava i rapporti tra Stati==, e la condanna si estese anche ad altri paesi europei.
