@@ -1,0 +1,28 @@
+---
+id: 4b8d37-v4-01-soutine-rifaceva-i-maestri-non-li
+lang: it
+kind: concetto
+topics:
+  - arte
+subtopics:
+  - pittura-scultura
+source:
+  id: 4b8d37edd3fd
+  lang: en
+  title: "Nature Morte: Chaïm Soutine’s Still Lifes (ca. 1920s)"
+  author: Mathilde Montpetit
+  site: The Public Domain Review
+  url: https://publicdomainreview.org/collection/chaim-soutine-still-lifes
+anchor: Rather than copying, however, Chiara Palermo argues that Soutine “reenacted” the paintings of his heroes
+anchor_check: exact
+quiz:
+  q: Che differenza c'è, secondo Palermo, tra copiare un maestro e rifarne i dipinti?
+  a: Copiare riproduce l'immagine, mentre rifare significa misurarsi con la materia viva e con l'esperienza dei maestri.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.357Z
+---
+
+# Soutine rifaceva i maestri, non li copiava
+
+Secondo la studiosa Chiara Palermo, Soutine non copiava i grandi maestri del passato: li rifaceva. Le sue nature morte, come quella che riprende La razza di Chardin, ripartono da un'esperienza diretta, dipingendo dal vero carcasse di animali. Il gesto consiste nel confrontarsi con la memoria dei maestri e con la loro stessa esperienza della materia viva, non nel riprodurne le immagini. Ne nasce una pittura insieme erudita e materica, dove la tradizione non è un modello da imitare ma un punto di partenza da mettere alla prova.

@@ -1,0 +1,28 @@
+---
+id: 25dfbd-v4-02-nelle-fiabe-la-convenienza-sostituisce-la
+lang: it
+kind: concetto
+topics:
+  - letteratura
+subtopics:
+  - saggistica
+source:
+  id: 25dfbdb7a313
+  lang: it
+  title: I bambini antipatici di Shirley Jackson | Giovanna Zoboli
+  author: Giovanna Zoboli
+  site: doppiozero
+  url: https://www.doppiozero.com/i-bambini-antipatici-di-shirley-jackson
+anchor: Nella fiaba, anche se non esistono giusto e sbagliato, esiste una regola diversa
+anchor_check: exact
+quiz:
+  q: Perché la morale della vita reale non basta per giudicare i personaggi delle fiabe?
+  a: Perché la fiaba segue una regola di convenienza diversa dal giusto e sbagliato, in cui strega e Gretel rappresentano forze interiori più che persone.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.312Z
+---
+
+# Nelle fiabe la convenienza sostituisce la morale
+
+Secondo Ursula Le Guin, nelle fiabe non esiste un modo giusto di comportarsi per l'eroe. Nella vita reale spingere un'anziana in un forno è inaccettabile, ma nella fiaba quell'atto può essere conveniente. La strega e Gretel non sono persone, ma parti della psiche: la vecchia arcaica che divora e la bambina innocente e indifesa. ==Distruggere la prima è ciò che permette alla seconda di crescere==. Il bene e il male appaiono intrecciati, come nel simbolo yin e yang, e nessuno dei due prevale sull'altro. Per questo giudicare i personaggi con la morale quotidiana non funziona.

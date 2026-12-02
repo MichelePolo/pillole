@@ -1,0 +1,28 @@
+---
+id: a8dc6b-v4-03-confrontare-esempi-nuovi-con-quelli-noti
+lang: it
+kind: concetto
+topics:
+  - ai
+subtopics:
+  - modelli-linguistici
+source:
+  id: a8dc6bf17c71
+  lang: en
+  title: "Meta-Learning: Learning to Learn Fast"
+  author: Lilian Weng
+  site: Lil'Log
+  url: https://lilianweng.github.io/posts/2018-11-30-meta-learning/
+anchor: To learn a good kernel is crucial to the success of a metric-based meta-learning model.
+anchor_check: exact
+quiz:
+  q: Da che cosa dipende soprattutto il successo di un modello di meta-learning basato su metriche?
+  a: Dipende dalla capacità di apprendere una buona funzione di similarità, quindi una buona rappresentazione dei dati.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.333Z
+---
+
+# Confrontare esempi nuovi con quelli noti
+
+Molti modelli di few-shot learning classificano un nuovo esempio confrontandolo con i pochi esempi di supporto. Una funzione di similarità, come quella usata nelle reti siamesi o nelle reti prototipali, pesa le etichette dei casi noti in base alla vicinanza. Il punto chiave è che la qualità dell'embedding, cioè della rappresentazione numerica dei dati, determina quanto bene funziona il confronto.

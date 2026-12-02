@@ -1,0 +1,28 @@
+---
+id: ad1c8d-v4-02-il-magnetismo-nasce-dal-moto-delle
+lang: it
+kind: concetto
+topics:
+  - fisica
+subtopics:
+  - termodinamica
+source:
+  id: ad1c8dd1674a
+  lang: it
+  title: All’origine dei campi magnetici nell’universo
+  author: Marco Malaspina
+  site: MEDIA INAF
+  url: https://www.media.inaf.it/2026/12/01/semi-magnetismo-universo/
+anchor: il campo magnetico è prodotto dalle correnti elettriche, cioè da cariche in movimento
+anchor_check: exact
+quiz:
+  q: Da che cosa nasce il campo magnetico in un plasma?
+  a: Dalle correnti elettriche, cioè dalle cariche elettriche in movimento.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.443Z
+---
+
+# Il magnetismo nasce dal moto delle cariche, non dall'ordine
+
+Nelle calamite il magnetismo deriva dall'allineamento di piccoli magneti atomici, quindi dall'ordine. In un plasma invece il campo magnetico è prodotto dalle correnti elettriche, cioè da cariche in movimento, come accade in un elettromagnete. Secondo il fisico Sergio Servidio, il paradosso tra disordine e magnetismo è solo apparente. ==Ogni corrente elettrica genera un campo magnetico, anche quando nasce dal caos.== Il disordine riguarda il moto del plasma, non il risultato.

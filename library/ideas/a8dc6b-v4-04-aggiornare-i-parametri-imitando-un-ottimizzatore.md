@@ -1,0 +1,28 @@
+---
+id: a8dc6b-v4-04-aggiornare-i-parametri-imitando-un-ottimizzatore
+lang: it
+kind: metodo
+topics:
+  - ai
+subtopics:
+  - modelli-linguistici
+source:
+  id: a8dc6bf17c71
+  lang: en
+  title: "Meta-Learning: Learning to Learn Fast"
+  author: Lilian Weng
+  site: Lil'Log
+  url: https://lilianweng.github.io/posts/2018-11-30-meta-learning/
+anchor: The goal of the meta-learner is to efficiently update the learner's parameters using a small support set
+anchor_check: exact
+quiz:
+  q: In che senso il meta-learner basato su LSTM impara ad aggiornare il modello?
+  a: Impara a modificare i parametri del modello principale usando piccoli insiemi di esempi, al posto della semplice regola fissa del gradiente.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.333Z
+---
+
+# Aggiornare i parametri imitando un ottimizzatore
+
+Un approccio al meta-learning tratta l'aggiornamento dei parametri come un compito da apprendere. Un modello separato, spesso una rete LSTM, impara come modificare i pesi del modello principale a partire da pochi esempi, invece di usare solo la discesa del gradiente standard. Il ==metodo di aggiornamento stesso diventa oggetto di apprendimento==, perché può sfruttare la storia dei gradienti come fa il metodo del momento (momentum).

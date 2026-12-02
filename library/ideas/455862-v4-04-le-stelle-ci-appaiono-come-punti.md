@@ -1,0 +1,30 @@
+---
+id: 455862-v4-04-le-stelle-ci-appaiono-come-punti
+lang: it
+kind: concetto
+topics:
+  - fisica
+subtopics:
+  - cosmologia-astrofisica
+source:
+  id: 455862db66ce
+  lang: en
+  title: How to appreciate the night sky
+  author: Peter Allan
+  site: Psyche
+  url: https://psyche.co/guides/how-to-appreciate-the-night-sky
+anchor: Stars are so far away that they appear to us as a point with no discernible size
+anchor_check: exact
+quiz:
+  q: Perché i pianeti non scintillano come le stelle?
+  a: Perché sono molto più vicini, quindi appaiono come dischi e non come punti, e la turbolenza atmosferica non ne altera la luce allo stesso modo.
+warnings:
+  - corpo di 58 parole (60-120)
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.400Z
+---
+
+# Le stelle ci appaiono come punti luminosi per distanza
+
+Le stelle sono così lontane da apparire come punti senza dimensione apprezzabile. La turbolenza dell'atmosfera devia i raggi della loro luce, provocando una variazione apparente di luminosità che si percepisce come scintillio. I pianeti, più vicini, appaiono come piccoli dischi e non mostrano questo effetto e per questo non scintillano. Distinguere un pianeta da una stella è quindi possibile anche a occhio nudo.

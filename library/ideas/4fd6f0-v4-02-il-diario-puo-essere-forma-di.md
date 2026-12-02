@@ -1,0 +1,30 @@
+---
+id: 4fd6f0-v4-02-il-diario-puo-essere-forma-di
+lang: it
+kind: concetto
+topics:
+  - cinema
+  - letteratura
+subtopics:
+  - documentario
+  - saggistica
+source:
+  id: 4fd6f05946c0
+  lang: it
+  title: '"Making Marie Antoinette" e il set dentro lo sguardo materno'
+  author: Valentino Saccà
+  site: Cinefilia Ritrovata
+  url: https://www.cinefiliaritrovata.it/making-marie-antoinette-e-il-set-dentro-lo-sguardo-materno/
+anchor: Making Marie Antoinette è lo Zibaldone di Eleanor Coppola
+anchor_check: exact
+quiz:
+  q: Che cosa rende Making Marie Antoinette simile a uno Zibaldone?
+  a: Unisce documentazione di set, appunti, riflessioni e stralci di realtà in un insieme frammentario che procede parallelo al film.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.299Z
+---
+
+# Il diario può essere forma di cinema
+
+Making Marie Antoinette unisce riprese di set, diario intimo e riflessioni personali, come uno Zibaldone di appunti e osservazioni. Il materiale non è organizzato come una cronaca lineare, ma procede in parallelo al film che si sta realizzando. ==La forma frammentaria del diario diventa un modo di raccontare il processo creativo.== Così il documentario restituisce la vita del set nella sua complessità, senza ridurla a una sequenza ordinata di eventi.

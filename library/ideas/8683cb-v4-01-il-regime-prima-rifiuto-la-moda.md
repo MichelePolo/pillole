@@ -1,0 +1,28 @@
+---
+id: 8683cb-v4-01-il-regime-prima-rifiuto-la-moda
+lang: it
+kind: storia
+topics:
+  - storia
+subtopics:
+  - storia-contemporanea
+source:
+  id: 8683cbd1078c
+  lang: en
+  title: Making Fashion for the Soviet Citizen
+  author: Livia Gershon
+  site: JSTOR Daily
+  url: https://daily.jstor.org/making-fashion-for-the-soviet-citizen/
+anchor: In the early years of the Soviet Union, Communist authorities generally viewed fashion as a bourgeois affectation
+anchor_check: exact
+quiz:
+  q: Perché le autorità sovietiche guardavano inizialmente con sospetto alla moda?
+  a: Perché la consideravano un vezzo borghese, in contrasto con l'ideologia comunista.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.379Z
+---
+
+# Il regime prima rifiutò la moda come borghese
+
+Nei primi anni dell'Unione Sovietica le autorità comuniste consideravano la moda un vezzo borghese, incompatibile con il nuovo ordine. La storica Olha Korniienko mostra che la situazione cambiò nella seconda metà del Novecento, quando l'URSS iniziò a sostenere le case di moda, laboratori che cercavano uno stile propriamente sovietico. ==Il cambiamento mostra come un'ideologia possa rivedere la propria posizione su ciò che prima condannava.== Una lezione che va oltre il caso specifico: anche i divieti culturali più netti possono trasformarsi quando il potere scopre un uso utile per ciò che aveva rifiutato.

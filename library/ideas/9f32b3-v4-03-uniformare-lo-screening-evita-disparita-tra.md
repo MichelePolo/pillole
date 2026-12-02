@@ -1,0 +1,27 @@
+---
+id: 9f32b3-v4-03-uniformare-lo-screening-evita-disparita-tra
+lang: it
+kind: concetto
+topics:
+  - economia
+subtopics:
+  - macroeconomia
+source:
+  id: 9f32b320571a
+  lang: it
+  title: La terapia c'è, lo screening non per tutti
+  site: Il Post
+  url: https://www.ilpost.it/2026/11/30/leucodistrofia-metacromatica-screening/
+anchor: l'accesso resterà legato a dove si nasce
+anchor_check: exact
+quiz:
+  q: Che cosa dovrebbe succedere perché lo screening sia uguale per tutti i neonati italiani?
+  a: L'esame dovrebbe entrare nelle prestazioni uniformi del Servizio sanitario nazionale.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.337Z
+---
+
+# Uniformare lo screening evita disparità tra territori
+
+In Italia la sanità è affidata alle Regioni, e il test neonatale per la leucodistrofia metacromatica non è ancora diffuso in modo uniforme. Così l'accesso alla diagnosi precoce dipende da dove si nasce, non dal diritto del neonato. Secondo l'articolo, la vera sfida è inserire l'esame tra le prestazioni garantite dal Servizio sanitario nazionale, in modo che ogni nuovo nato possa essere controllato allo stesso modo.

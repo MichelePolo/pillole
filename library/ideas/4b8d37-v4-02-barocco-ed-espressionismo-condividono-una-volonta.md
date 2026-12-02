@@ -1,0 +1,30 @@
+---
+id: 4b8d37-v4-02-barocco-ed-espressionismo-condividono-una-volonta
+lang: it
+kind: concetto
+topics:
+  - arte
+  - storia
+subtopics:
+  - pittura-scultura
+  - storia-moderna
+source:
+  id: 4b8d37edd3fd
+  lang: en
+  title: "Nature Morte: Chaïm Soutine’s Still Lifes (ca. 1920s)"
+  author: Mathilde Montpetit
+  site: The Public Domain Review
+  url: https://publicdomainreview.org/collection/chaim-soutine-still-lifes
+anchor: like expressionism, the baroque is not so much an age of genuine artistic achievement as an age possessed of an unremitting artistic will
+anchor_check: exact
+quiz:
+  q: Che cosa accomuna, secondo Benjamin, barocco ed espressionismo?
+  a: Entrambi sono animati da una volontà artistica instancabile più che dalla piena riuscita delle opere.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.359Z
+---
+
+# Barocco ed espressionismo condividono una volontà artistica
+
+Walter Benjamin, nella sua tesi di abilitazione sul dramma barocco tedesco, sostiene che il barocco, come l'espressionismo, non è tanto un'epoca di grandi risultati artistici quanto un'epoca animata da una volontà artistica instancabile. Soutine lo mostra nelle sue carcasse di manzo, che sono un omaggio espressionista al Bue squartato di Rembrandt. Il valore di questi movimenti sta nell'impeto e nell'ostinazione più che nella perfezione, e così due stili lontani nel tempo si avvicinano.

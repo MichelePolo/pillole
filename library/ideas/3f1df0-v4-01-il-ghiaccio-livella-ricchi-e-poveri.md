@@ -1,0 +1,30 @@
+---
+id: 3f1df0-v4-01-il-ghiaccio-livella-ricchi-e-poveri
+lang: it
+kind: concetto
+topics:
+  - arte
+  - storia
+subtopics:
+  - pittura-scultura
+  - storia-moderna
+source:
+  id: 3f1df0fb50e3
+  lang: en
+  title: "Hendrick Avercamp: Chronicler of the Little Ice Age"
+  author: Guest Author
+  site: DailyArt Magazine
+  url: https://www.dailyartmagazine.com/hendrick-avercamp-little-ice-age/
+anchor: Art historians like Michael Glover have described Avercamp’s ice as a
+anchor_check: exact
+quiz:
+  q: Perché i pittori olandesi del Seicento mostrano fianco a fianco persone di classi sociali diverse sul ghiaccio?
+  a: Perché il ghiaccio dei canali è uno spazio pubblico su cui ricchi e poveri hanno uguale diritto di stare.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-01T19:28:32.323Z
+---
+
+# Il ghiaccio livella ricchi e poveri
+
+Nei dipinti di Hendrick Avercamp, sul ghiaccio dei canali olandesi del Seicento pattinano insieme borghesi benestanti, contadini e lavoratori. Lo storico dell'arte Michael Glover ha descritto quel ghiaccio come un «grande livellatore». ==Ricchi e poveri vi vivono, lavorano e giocano con uguale diritto allo spazio pubblico.== Il paesaggio riflette una società in cui la terra era stata strappata all'acqua e in cui cresceva una classe media con potere d'acquisto. Lo storico Simon Schama ha notato che queste scene sono un idillio, ma non molto lontano dal vero.
