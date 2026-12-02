@@ -19,7 +19,7 @@ anchor: To save time on unanswered mail during the busy festive period
 anchor_check: exact
 quiz:
   q: Perché Henry Cole fece creare il primo biglietto di Natale commerciale?
-  a: Per risparmiare tempo nella risposta alla posta non risposta durante il periodo festivo.
+  a: Per ridurre il tempo speso a rispondere alla posta durante le festività.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z
@@ -27,4 +27,4 @@ created: 2026-12-01T19:28:32.403Z
 
 # Il primo biglietto di Natale commerciale nacque nel 1843
 
-Il businessman e inventore britannico Henry Cole fece stampare circa mille biglietti natalizi per ridurre il tempo speso a rispondere alla posta durante le festività. Il biglietto, disegnato dall'artista John Callcott Horsley, mostrava una famiglia che brinda, e la sua vendita non ebbe successo commerciale. ==L'idea del biglietto di auguri nacque per risparmiare tempo==, e da allora la pratica non si è più fermata.
+Nel 1843 l'inventore e funzionario britannico Henry Cole fece stampare circa mille biglietti natalizi per ridurre il tempo speso a rispondere alla posta durante le festività. Il biglietto, disegnato dall'artista John Callcott Horsley, mostrava una famiglia che brinda, e la sua vendita non ebbe successo commerciale. ==L'idea del biglietto di auguri nacque per risparmiare tempo==, e da allora la pratica non si è più fermata.

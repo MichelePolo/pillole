@@ -27,4 +27,4 @@ created: 2026-12-01T19:28:32.428Z
 
 # Il chilling effect frena le condotte lecite
 
-Il chilling effect descrive la rinuncia a comportamenti perfettamente legali per timore di conseguenze. Nel caso studiato, dopo le rivelazioni di Snowden le ricerche su Wikipedia riguardanti temi sensibili calarono in modo netto e il calo durò a lungo. Il termine nasce nel diritto americano per leggi vaghe, ma si è poi esteso anche alla sorveglianza e alla raccolta di dati. Il timore non è necessariamente violare una norma, ma essere schedati come sospetti.
+Il chilling effect descrive la rinuncia a comportamenti perfettamente legali per timore di conseguenze. In uno studio di Jonathon Penney, dopo le rivelazioni di Snowden le ricerche su Wikipedia riguardanti temi sensibili calarono in modo netto e il calo durò a lungo. Il termine nasce nel diritto americano per leggi vaghe, ma si è poi esteso anche alla sorveglianza e alla raccolta di dati. Il timore non è necessariamente violare una norma, ma essere schedati come sospetti.

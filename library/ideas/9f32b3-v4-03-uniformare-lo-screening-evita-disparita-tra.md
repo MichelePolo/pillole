@@ -24,4 +24,4 @@ created: 2026-12-01T19:28:32.337Z
 
 # Uniformare lo screening evita disparità tra territori
 
-In Italia la sanità è affidata alle Regioni, e il test neonatale per questa malattia non è ancora diffuso in modo uniforme. Così l'accesso alla diagnosi precoce dipende da dove si nasce, non dal diritto del neonato. Secondo l'articolo, la vera sfida è inserire l'esame tra le prestazioni garantite dal Servizio sanitario nazionale, in modo che ogni nuovo nato possa essere controllato allo stesso modo.
+In Italia la sanità è affidata alle Regioni, e il test neonatale per la leucodistrofia metacromatica non è ancora diffuso in modo uniforme. Così l'accesso alla diagnosi precoce dipende da dove si nasce, non dal diritto del neonato. Secondo l'articolo, la vera sfida è inserire l'esame tra le prestazioni garantite dal Servizio sanitario nazionale, in modo che ogni nuovo nato possa essere controllato allo stesso modo.

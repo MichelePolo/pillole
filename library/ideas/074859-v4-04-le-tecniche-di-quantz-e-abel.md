@@ -29,4 +29,4 @@ created: 2026-12-01T19:28:32.377Z
 
 # Le tecniche di Quantz e Abel nascono da una scuola di corte
 
-Il flautista Johann Joachim Quantz e il violoncellista Carl Friedrich Abel crebbero come musicisti a Dresda, dentro l'orchestra di corte. La cura per l'insieme e l'alto livello del gruppo permisero loro di affinare tecnica e sensibilità, che portarono poi a Berlino e Londra. Il valore di una scuola sta nel lavoro quotidiano di un'orchestra che si ascolta e si corregge.
+Il flautista Johann Joachim Quantz e il violista da gamba Carl Friedrich Abel crebbero come musicisti a Dresda, dentro l'orchestra di corte. La cura per l'insieme e l'alto livello del gruppo permisero loro di affinare tecnica e sensibilità, che portarono poi a Berlino e Londra. Il valore di una scuola sta nel lavoro quotidiano di un'orchestra che si ascolta e si corregge.

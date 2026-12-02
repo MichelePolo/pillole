@@ -15,8 +15,8 @@ source:
 anchor: agisce su un bersaglio molecolare che per molti anni si è ritenuto non aggredibile farmacologicamente
 anchor_check: exact
 quiz:
-  q: Perché le proteine RAS erano considerate per molto tempo difficili da colpire con un farmaco?
-  a: Perché per molti anni si è ritenuto che non fossero aggredibili farmacologicamente, cioè che nessun farmaco potesse bloccarne l'attività.
+  q: Che cosa dimostra il farmaco daraxonrasib a proposito delle proteine RAS?
+  a: Che un bersaglio ritenuto per anni non aggredibile da un farmaco può essere colpito, rallentando la crescita del tumore.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.320Z

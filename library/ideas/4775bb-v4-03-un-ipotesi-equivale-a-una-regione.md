@@ -10,7 +10,7 @@ source:
   id: 4775bbb02789
   lang: en
   title: Chipping away at the Extended Riemann Hypothesis
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/01/quasi-erh/
 anchor: is equivalent to saying ζK(s) ≠ 0 if Re(s) > ½

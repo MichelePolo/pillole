@@ -27,4 +27,4 @@ created: 2026-12-01T19:28:32.377Z
 
 # La guerra cancellò un patrimonio musicale irripetibile
 
-Nel 1760 l'artiglieria prussiana bombardò Dresda, e gli incendi distrussero la casa di Hasse insieme alla maggior parte dei suoi manoscritti musicali, raccolti in una vita. Un patrimonio di decenni di lavoro andò perduto in pochi giorni. La fonte sottolinea come la musica scritta su carta fosse fragile di fronte alla guerra, e che solo gli archivi sopravvissuti ne conservano oggi la memoria.
+Nel 1760 l'artiglieria prussiana bombardò Dresda, e gli incendi distrussero la casa del compositore Johann Adolf Hasse insieme alla maggior parte dei suoi manoscritti musicali, raccolti in una vita. Un patrimonio di decenni di lavoro andò perduto in pochi giorni. La musica scritta su carta era fragile di fronte alla guerra, e solo gli archivi sopravvissuti ne conservano oggi la memoria.

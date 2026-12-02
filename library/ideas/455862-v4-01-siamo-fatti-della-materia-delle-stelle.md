@@ -27,4 +27,4 @@ created: 2026-12-01T19:28:32.399Z
 
 # Siamo fatti della materia delle stelle
 
-Quasi tutti gli atomi del nostro corpo, come il calcio delle ossa e il ferro del sangue, si sono formati dentro una stella. Quando quella stella è morta, ha disperso gli elementi nello spazio, che si sono poi riaggregati in nuove stelle e nuovi pianeti, compreso il nostro. Guardare il cielo notturno significa quindi vedere i nostri lontani parenti. ==Non siamo ospiti dell'universo, ne siamo fatti.== Questa prospettiva rende l'idea di insignificanza meno definitiva di quanto sembri.
+Quasi tutti gli elementi del nostro corpo, idrogeno a parte, come il calcio delle ossa e il ferro del sangue, si sono formati dentro una stella. Quando quella stella è morta, ha disperso gli elementi nello spazio, che si sono poi riaggregati in nuove stelle e nuovi pianeti, compreso il nostro. Guardare il cielo notturno significa quindi vedere i nostri lontani parenti. ==Non siamo ospiti dell'universo, ne siamo fatti.== Questa prospettiva rende l'idea di insignificanza meno definitiva di quanto sembri.

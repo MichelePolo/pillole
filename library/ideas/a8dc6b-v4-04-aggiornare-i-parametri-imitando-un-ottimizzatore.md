@@ -25,4 +25,4 @@ created: 2026-12-01T19:28:32.333Z
 
 # Aggiornare i parametri imitando un ottimizzatore
 
-Un approccio al meta-learning tratta l'aggiornamento dei parametri come un compito da apprendere. Un modello separato, spesso una rete LSTM, impara come modificare i pesi del modello principale a partire da pochi esempi, invece di usare solo la discesa del gradiente standard. Il ==metodo di aggiornamento stesso diventa oggetto di apprendimento==, perché può sfruttare la storia dei gradienti come fa il momento.
+Un approccio al meta-learning tratta l'aggiornamento dei parametri come un compito da apprendere. Un modello separato, spesso una rete LSTM, impara come modificare i pesi del modello principale a partire da pochi esempi, invece di usare solo la discesa del gradiente standard. Il ==metodo di aggiornamento stesso diventa oggetto di apprendimento==, perché può sfruttare la storia dei gradienti come fa il metodo del momento (momentum).

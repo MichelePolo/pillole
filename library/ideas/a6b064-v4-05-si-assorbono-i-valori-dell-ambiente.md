@@ -10,6 +10,7 @@ source:
   id: a6b0641fccb5
   lang: en
   title: Culture matters
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/culture/
 anchor: not many people are able to avoid at least somewhat absorbing the cultural values around them

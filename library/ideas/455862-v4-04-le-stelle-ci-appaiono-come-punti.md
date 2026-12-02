@@ -4,7 +4,6 @@ lang: it
 kind: concetto
 topics:
   - fisica
-  - ai
 subtopics:
   - cosmologia-astrofisica
 source:
@@ -28,4 +27,4 @@ created: 2026-12-01T19:28:32.400Z
 
 # Le stelle ci appaiono come punti luminosi per distanza
 
-Le stelle sono così lontane da apparire come punti senza dimensione apprezzabile. La turbolenza dell'atmosfera devia i raggi della loro luce, provocando una variazione apparente di luminosità che si percepisce come scintillio. I pianeti, più vicini, non mostrano questo effetto e per questo non scintillano. Distinguere un pianeta da una stella è quindi possibile anche a occhio nudo.
+Le stelle sono così lontane da apparire come punti senza dimensione apprezzabile. La turbolenza dell'atmosfera devia i raggi della loro luce, provocando una variazione apparente di luminosità che si percepisce come scintillio. I pianeti, più vicini, appaiono come piccoli dischi e non mostrano questo effetto e per questo non scintillano. Distinguere un pianeta da una stella è quindi possibile anche a occhio nudo.

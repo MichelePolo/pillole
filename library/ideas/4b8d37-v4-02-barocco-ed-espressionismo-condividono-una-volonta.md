@@ -27,4 +27,4 @@ created: 2026-12-01T19:28:32.359Z
 
 # Barocco ed espressionismo condividono una volontà artistica
 
-Walter Benjamin, nella sua tesi di dottorato, sostiene che il barocco, come l'espressionismo, non è tanto un'epoca di grandi risultati artistici quanto un'epoca animata da una volontà artistica instancabile. Soutine lo mostra nelle sue carcasse di manzo, che sono un omaggio espressionista al Boeuf écorché di Rembrandt. Il valore di questi movimenti sta nell'impeto e nell'ostinazione più che nella perfezione, e così due stili lontani nel tempo si avvicinano.
+Walter Benjamin, nella sua tesi di abilitazione sul dramma barocco tedesco, sostiene che il barocco, come l'espressionismo, non è tanto un'epoca di grandi risultati artistici quanto un'epoca animata da una volontà artistica instancabile. Soutine lo mostra nelle sue carcasse di manzo, che sono un omaggio espressionista al Bue squartato di Rembrandt. Il valore di questi movimenti sta nell'impeto e nell'ostinazione più che nella perfezione, e così due stili lontani nel tempo si avvicinano.

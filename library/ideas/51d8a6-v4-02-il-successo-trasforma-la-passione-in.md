@@ -10,6 +10,7 @@ source:
   id: 51d8a6bc7159
   lang: en
   title: The end of the Redis adventure
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/133
 anchor: to express myself less and to maintain the project more

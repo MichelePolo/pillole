@@ -25,4 +25,4 @@ created: 2026-12-01T19:28:32.357Z
 
 # Soutine rifaceva i maestri, non li copiava
 
-Secondo la studiosa Chiara Palermo, Soutine non copiava i grandi maestri del passato: li rifaceva. Le sue nature morte, come il quadro di Chardin sulla raia, ripartono da un'esperienza diretta, dipingendo dal vero carcasse, sangue e decomposizione. Il gesto consiste nel confrontarsi con la memoria dei maestri e con la loro stessa esperienza della materia viva, non nel riprodurne le immagini. Ne nasce una pittura insieme erudita e carnale, dove la tradizione non è un modello da imitare ma un punto di partenza da mettere alla prova.
+Secondo la studiosa Chiara Palermo, Soutine non copiava i grandi maestri del passato: li rifaceva. Le sue nature morte, come quella che riprende La razza di Chardin, ripartono da un'esperienza diretta, dipingendo dal vero carcasse di animali. Il gesto consiste nel confrontarsi con la memoria dei maestri e con la loro stessa esperienza della materia viva, non nel riprodurne le immagini. Ne nasce una pittura insieme erudita e materica, dove la tradizione non è un modello da imitare ma un punto di partenza da mettere alla prova.

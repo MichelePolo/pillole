@@ -10,6 +10,7 @@ source:
   id: a6b0641fccb5
   lang: en
   title: Culture matters
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/culture/
 anchor: none of those attempts have worked even half as well as having a culture of ownership

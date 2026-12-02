@@ -10,6 +10,7 @@ source:
   id: a6b0641fccb5
   lang: en
   title: Culture matters
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/culture/
 anchor: As Julia Evans has noted, having a good attitude is a major component of debugging effectiveness.
@@ -22,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z
 ---
 
-# Saper trovare i guasti è questione di atteggiamento
+# Saper trovare i guasti è anche questione di atteggiamento
 
 Come ha notato Julia Evans, avere un buon atteggiamento è una componente importante della capacità di trovare i guasti. Nelle grandi aziende è comune arrendersi dopo pochi tentativi falliti, convinti che non valga la pena insistere. In un ambiente dove si lavora per settimane su problemi difficili, invece, si accumulano tecniche pratiche e pazienza. Chi ha imparato a considerare accettabile lasciare un bug irrisolto tende a restare un risolutore debole finché non cambia modo di pensare. ==Il modo in cui si affronta un problema difficile conta quanto le competenze tecniche che si hanno.==

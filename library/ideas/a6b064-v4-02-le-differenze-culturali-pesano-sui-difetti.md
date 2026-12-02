@@ -10,6 +10,7 @@ source:
   id: a6b0641fccb5
   lang: en
   title: Culture matters
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/culture/
 anchor: some countries persistently have lower defect rates than others on a timescale of decades

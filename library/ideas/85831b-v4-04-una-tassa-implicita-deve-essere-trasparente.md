@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z
 ---
 
-# Una tassa implicita deve essere trasparente e proporzionata
+# Una tassa implicita deve essere trasparente ed equa
 
 Secondo Tito Boeri, Luigi Guiso e Daniele Terlizzese, il Parlamento può tassare le pensioni come gli altri redditi, ma deve farlo in modo trasparente ed esplicito. A parità di ammontare, il prelievo dovrebbe essere equivalente su tutti i redditi, qualunque sia la loro origine. Una tassa nascosta dentro un meccanismo tecnico, che cresce in modo irregolare al crescere della pensione, viola invece i principi di equità orizzontale e di progressività.

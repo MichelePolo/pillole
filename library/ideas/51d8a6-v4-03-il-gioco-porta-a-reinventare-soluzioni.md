@@ -10,6 +10,7 @@ source:
   id: 51d8a6bc7159
   lang: en
   title: The end of the Redis adventure
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/133
 anchor: we didn’t know, nor we cared to check
@@ -24,4 +25,4 @@ created: 2026-12-01T19:28:32.422Z
 
 # Il gioco porta a reinventare soluzioni già note
 
-Per far funzionare i suoi servizi su larga scala, il creatore di Redis ha dovuto inventare molti concetti che nel settore erano spesso già noti, senza saperlo né preoccuparsi di verificarlo. Il punto non è la mancanza di studio in sé, ma l'ambiente in cui i problemi venivano affrontati: si cercava una soluzione perché risolvere problemi divertiva. ==Questo tipo di curiosità ludica può produrre lavori originali e utili anche quando nasce da una conoscenza incompleta della letteratura.== Il rischio è spendere tempo su qualcosa già risolto, ma il vantaggio è affrontare il problema con un approccio libero. Nell'articolo questo spirito viene associato alla nascita di Redis.
+Per far funzionare i suoi servizi su larga scala, il creatore di Redis ha dovuto inventare molti concetti che nel settore erano spesso già noti, senza saperlo né preoccuparsi di verificarlo. Il punto non è la mancanza di studio in sé, ma l'ambiente in cui i problemi venivano affrontati: si cercava una soluzione perché risolvere problemi divertiva. ==Questo tipo di curiosità ludica può produrre lavori originali e utili anche quando nasce da una conoscenza incompleta della letteratura.== Il rischio è spendere tempo su qualcosa già risolto, ma il vantaggio è affrontare il problema con un approccio libero. Secondo antirez, è proprio in questo ambiente giocoso che è nato Redis.
