@@ -1,0 +1,28 @@
+---
+id: 8d48fb-v4-04-trovare-materiale-marziano-non-prova-l
+lang: it
+kind: concetto
+topics:
+  - filosofia
+subtopics:
+  - epistemologia
+source:
+  id: 8d48fbcd0117
+  lang: en
+  title: "Fear and terror: how Japan’s MMX mission will explore the origins of Mars’s moons"
+  author: No Author
+  site: Physics World
+  url: https://physicsworld.com/a/fear-and-terror-how-japans-mmx-mission-will-explore-the-origins-of-marss-moons/
+anchor: Finding Martian material does not automatically prove that Phobos formed when something struck Mars.
+anchor_check: exact
+quiz:
+  q: Perché trovare frammenti di Marte su Fobos non chiude da solo la questione dell'origine della luna?
+  a: Perché quei frammenti potrebbero essere arrivati dopo la formazione della luna, quindi vanno separati dal materiale originario.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.200Z
+---
+
+# Trovare materiale marziano non prova l'origine della luna
+
+Se su una luna si trovano frammenti di Marte, non significa automaticamente che la luna si sia formata dopo un impatto contro il pianeta. Un asteroide catturato potrebbe aver accumulato quei frammenti in un secondo momento. Bisogna quindi distinguere il materiale che ha costruito la luna da quello depositato sopra di essa in seguito. La superficie può contenere insieme la traccia della formazione e l'archivio degli arrivi successivi, e separarli richiede un confronto attento.

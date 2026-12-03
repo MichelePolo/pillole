@@ -1,0 +1,30 @@
+---
+id: e325c9-v4-01-il-comportamento-individuale-rivela-l-appartenenza
+lang: it
+kind: dato
+topics:
+  - biologia
+  - ai
+subtopics:
+  - ecologia
+  - sicurezza-allineamento
+source:
+  id: e325c9e246ee
+  lang: en
+  title: In naked mole rats, solitary behavior yields social data
+  author: Madeline Shaw
+  site: "The Transmitter: Neuroscience News and Perspectives"
+  url: https://www.thetransmitter.org/social-cognition/in-naked-mole-rats-solitary-behavior-yields-social-data/
+anchor: carries signatures that machine learning models can use to identify not only an individual animal
+anchor_check: exact
+quiz:
+  q: Perché un comportamento osservato in isolamento può rivelare informazioni sociali?
+  a: Perché i gesti abituali dell'animale portano con sé le tracce del gruppo sociale e del rango in cui vive.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.166Z
+---
+
+# Il comportamento individuale rivela l'appartenenza al gruppo
+
+Anche animali osservati da soli, fuori dalla colonia, mostrano nei loro gesti abituali segni precisi del gruppo sociale a cui appartengono e del loro rango. Un modello di apprendimento automatico, addestrato sui movimenti di ciascun animale, riesce a riconoscere la colonia di provenienza e persino la posizione gerarchica. Secondo i ricercatori, il modo in cui un individuo si muove porta con sé le tracce della sua vita sociale, anche quando non c'è nessun altro intorno.

@@ -1,0 +1,30 @@
+---
+id: c14e84-v4-02-l-agenzia-umana-non-si-puo
+lang: it
+kind: concetto
+topics:
+  - ai
+  - filosofia
+subtopics:
+  - sicurezza-allineamento
+  - filosofia-della-mente
+source:
+  id: c14e84e29b08
+  lang: en
+  title: "Lenny’s Podcast: Coding is solved—now what do we do?"
+  author: Simon Willison
+  site: Simon Willison’s Weblog
+  url: https://simonwillison.net/2026/Nov/29/lennys-podcast/
+anchor: The one thing I don’t think agents have is agency.
+anchor_check: exact
+quiz:
+  q: Perché Willison dice di non temere troppo scenari di presa di potere da parte dell'IA?
+  a: Perché gli esseri umani sanno adattarsi e reagire collettivamente, e l'agenzia è una capacità propriamente umana.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.267Z
+---
+
+# L'agenzia umana non si può delegare alle macchine
+
+Secondo Simon Willison, i sistemi di intelligenza artificiale non hanno agency, cioè la capacità di riflettere sulla propria posizione nel mondo, decidere che cosa cambiare e perché, e muoversi per ottenerlo. ==Questa capacità è una caratteristica propriamente umana.== Dalla stessa premessa deriva una certa fiducia: le persone sanno adattarsi e reagire collettivamente ai rischi, anche quelli legati a sistemi molto potenti. Willison riconosce però che si tratta di una visione ottimistica.

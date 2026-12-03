@@ -1,0 +1,28 @@
+---
+id: 0b29fb-v4-03-la-crittografia-e-matematica-mescolata-a
+lang: it
+kind: concetto
+topics:
+  - tecnologia
+subtopics:
+  - privacy-sicurezza
+source:
+  id: 0b29fbf4fe63
+  lang: en
+  title: Prepper Cryptography
+  author: John
+  site: John D. Cook | Applied Mathematics Consulting
+  url: https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/
+anchor: Cryptography is a mixture of mathematics and muddle
+anchor_check: exact
+quiz:
+  q: Dove si concentra il rischio nella cifratura a chiave pubblica?
+  a: Nella matematica, che offre più appigli da sfruttare rispetto alla cifratura simmetrica.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.225Z
+---
+
+# La crittografia è matematica mescolata a confusione
+
+Secondo Ian Cassels, la crittografia è una miscela di matematica e confusione. La cifratura a chiave pubblica è ricca di matematica e povera di confusione: proprio per questo desta più preoccupazione, perché offre più appigli da sfruttare. La cifratura simmetrica è povera di matematica e ricca di confusione, quindi offre meno appigli a chi cerca scorciatoie teoriche. Capire dove si trova la matematica aiuta a capire dove è più probabile una sorpresa.
