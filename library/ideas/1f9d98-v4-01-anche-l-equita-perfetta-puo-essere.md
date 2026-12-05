@@ -1,0 +1,28 @@
+---
+id: 1f9d98-v4-01-anche-l-equita-perfetta-puo-essere
+lang: it
+kind: dato
+topics:
+  - matematica
+subtopics:
+  - teoria-dei-giochi
+source:
+  id: 1f9d98a39a04
+  lang: en
+  title: With a Counterexample, Mathematicians Show That It’s an Unfair World
+  author: Erica Klarreich
+  site: Quanta Magazine
+  url: https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
+anchor: But now, a team in Germany has shown that the world is not as fair as many researchers hoped.
+anchor_check: exact
+quiz:
+  q: Che cosa hanno mostrato i ricercatori tedeschi sulla divisione EFX?
+  a: Hanno costruito situazioni in cui è impossibile distribuire gli oggetti in modo EFX, quindi l'equità EFX non esiste sempre.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.253Z
+---
+
+# Anche l'equità perfetta può essere impossibile da garantire
+
+Erica Klarreich racconta che per anni i matematici hanno cercato di dimostrare che una divisione EFX, in cui l'invidia resta al massimo per un solo oggetto, esiste sempre. Un team tedesco ha invece costruito casi in cui una divisione così non è possibile. ==Anche il criterio di equità più forte può fallire in alcuni scenari==, anche se non è chiaro quanto questi scenari siano diffusi nella vita reale. Il risultato chiude una strada che sembrava promettente e costringe a ripensare cosa significhi dividere equamente.

@@ -1,0 +1,28 @@
+---
+id: 0b29fb-v4-04-scambiare-le-chiavi-in-anticipo-protegge
+lang: it
+kind: metodo
+topics:
+  - tecnologia
+subtopics:
+  - privacy-sicurezza
+source:
+  id: 0b29fbf4fe63
+  lang: en
+  title: Prepper Cryptography
+  author: John
+  site: John D. Cook | Applied Mathematics Consulting
+  url: https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/
+anchor: by exchanging keys before you need them
+anchor_check: exact
+quiz:
+  q: Perché lo scambio anticipato delle chiavi resiste anche se la crittografia a chiave pubblica viene rotta?
+  a: Perché le chiavi simmetriche sono già condivise prima e non passano più attraverso i metodi a chiave pubblica.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.227Z
+---
+
+# Scambiare le chiavi in anticipo protegge i messaggi
+
+Un modo per prepararsi a un crollo della crittografia a chiave pubblica è scambiare le chiavi simmetriche prima che servano, a mano. Ad esempio, due persone possono riempire due chiavette con liste identiche di chiavi AES e tenerne una ciascuna. Da quel momento i messaggi si cifrano con queste chiavi, anche se tutta la crittografia a chiave pubblica venisse rotta. Il canale con cui si spostano i messaggi, come email, posta o piccioni viaggiatori, conta poco, perché la sicurezza non dipende da esso. Il prezzo di questo metodo è la scomodità.

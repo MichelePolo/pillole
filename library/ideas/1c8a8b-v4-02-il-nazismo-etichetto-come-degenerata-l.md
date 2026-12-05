@@ -1,0 +1,30 @@
+---
+id: 1c8a8b-v4-02-il-nazismo-etichetto-come-degenerata-l
+lang: it
+kind: storia
+topics:
+  - arte
+  - storia
+subtopics:
+  - arte-contemporanea
+  - storia-contemporanea
+source:
+  id: 1c8a8bb80291
+  lang: en
+  title: The Degenerate World of Otto Dix
+  author: Wendy Gray
+  site: DailyArt Magazine
+  url: https://www.dailyartmagazine.com/degenerate-world-otto-dix/
+anchor: used the term to denounce modern art as Entartete Kunst
+anchor_check: exact
+quiz:
+  q: Qual era lo scopo politico dell'etichetta di arte degenerata?
+  a: Portare le idee e i concetti degli artisti sotto il controllo dello Stato.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.162Z
+---
+
+# Il nazismo etichettò come degenerata l'arte scomoda
+
+Negli anni trenta il partito nazionalsocialista usò il termine degenerato per attaccare l'arte moderna, che chiamò Entartete Kunst. Lo scopo non era solo condannare certe opere: era portare le idee e i concetti degli artisti sotto il controllo dello Stato. Secondo il partito, l'arte doveva rappresentare soltanto i valori tedeschi di famiglia, casa e chiesa. Chi non si adeguava rischiava la carriera e alcune opere furono poi distrutte. ==Un'etichetta morale diventava così uno strumento politico==.
