@@ -2,7 +2,7 @@
 id: 1cd93a-v5-01-le-barriere-isolano-le-popolazioni-animali
 lang: it
 kind: concetto
-context: Wallis Annenberg Wildlife Crossing, Los Angeles
+context: I puma di Los Angeles e le autostrade
 topics:
   - biologia
 subtopics:
@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel caso dei puma di Los Angeles, che cosa rischia una popolazione isolata dalle grandi autostrade?
   a: Rischia di riprodursi tra individui sempre più imparentati, con una forte perdita di diversità genetica.
+image_subjects:
+  - en:Puma
+  - it:Puma
+  - en:Los Angeles
+image:
+  key: d200799a1565c815a3576fe9.webp
+  w: 800
+  h: 533
+  credit: Gnaphron
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg
+  article: en:Los Angeles
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.413Z

@@ -18,8 +18,20 @@ source:
 anchor: Her marriage was deeply unhappy, especially after Johann became increasingly addicted to alcohol.
 anchor_check: exact
 quiz:
-  q: Quali difficoltà segnarono la vita di Maria Magdalena Beethoven prima della sua morte nel 1787?
-  a: Un matrimonio infelice con un marito alcolizzato, la perdita di molti figli e la tubercolosi che la uccise a quaranta anni.
+  q: Quali difficoltà segnarono la vita di Maria Magdalena Beethoven, la madre di Ludwig?
+  a: Un matrimonio infelice, la perdita di molti figli e la tubercolosi che la uccise a quaranta anni.
+image_subjects:
+  - en:Maria Magdalena Keverich
+  - en:Ludwig van Beethoven
+  - it:Ludwig van Beethoven
+image:
+  key: 5a10663a73456423e1940f1a.webp
+  w: 800
+  h: 996
+  credit: Joseph Karl Stieler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
+  article: en:Ludwig van Beethoven
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z
@@ -27,4 +39,4 @@ created: 2026-12-06T10:31:02.579Z
 
 # Una madre segnata da povertà, malattia e lutti
 
-Maria Magdalena Keverich sposò giovanissima un uomo quasi doppio della sua età, rimase vedova e poi visse un matrimonio infelice con un marito dipendente dall'alcol, che maltrattava anche il figlio Ludwig. Dei sette figli che ebbe, solo tre sopravvissero all'infanzia. Morì di tubercolosi a quaranta anni, quando Ludwig ne aveva sedici. Questa storia mostra quanto la vita quotidiana delle famiglie di musicisti fosse difficile.
+Maria Magdalena Keverich sposò giovanissima un uomo che aveva quasi il doppio della sua età, rimase vedova e poi visse un matrimonio infelice con un marito difficile, duro anche con il figlio Ludwig. Dei sette figli che ebbe, solo tre sopravvissero all'infanzia. Morì di tubercolosi a quaranta anni, quando Ludwig ne aveva sedici. Questa storia mostra quanto la vita quotidiana delle famiglie di musicisti fosse difficile.

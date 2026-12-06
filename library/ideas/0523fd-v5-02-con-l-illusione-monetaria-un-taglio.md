@@ -21,11 +21,16 @@ anchor_check: exact
 quiz:
   q: Perché una rivalutazione delle pensioni inferiore all'inflazione può apparire come un aumento?
   a: Perché si guarda al valore nominale e non al potere d'acquisto reale, e l'illusione monetaria fa il resto.
+image_subjects:
+  - it:Inflazione
+  - it:Pensione
+  - it:Economia
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.403Z
 ---
 
-# Con l'illusione monetaria un taglio sembra aumento
+# Con l'illusione monetaria un taglio sembra un aumento
 
-Una rivalutazione delle pensioni inferiore all'inflazione è, nella sostanza, una perdita reale, una forma di tassazione occulta. Chi studia economia impara a distinguere le grandezze nominali da quelle reali, perché il ==valore nominale inganna==. Proprio sull'illusione monetaria i governi fanno leva: una perequazione inferiore all'inflazione può essere presentata come la concessione di un aumento, mentre il potere d'acquisto dei pensionati diminuisce. Secondo Gronchi, per questo questa forma di prelievo resta facile da imporre e difficile da riconoscere.
+Una rivalutazione delle pensioni inferiore all'inflazione è, nella sostanza, una perdita reale, una forma di tassazione occulta. Chi studia economia impara a distinguere le grandezze nominali da quelle reali, perché il ==valore nominale inganna==. Proprio sull'illusione monetaria i governi fanno leva: una perequazione inferiore all'inflazione può essere presentata come la concessione di un aumento, mentre il potere d'acquisto dei pensionati diminuisce. Secondo Gronchi, è per questo che una simile forma di prelievo resta facile da imporre e difficile da riconoscere.

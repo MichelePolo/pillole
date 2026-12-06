@@ -23,6 +23,11 @@ quiz:
   a: Un elemento dell'input, restituito come output, cioè una posizione dell'input invece di un vettore di contesto mescolato.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Pointer network
+  - en:Travelling salesman problem
+  - en:Oriol Vinyals
+image_miss: "qualita: punti sparsi illeggibili a dimensione di card"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.425Z
@@ -30,4 +35,4 @@ created: 2026-12-06T10:31:02.425Z
 
 # Puntare a posizioni dell'input come output
 
-Per problemi come l'ordinamento o il commesso viaggiatore, l'output è costituito da posizioni dell'input, e il numero di categorie dipende dalla lunghezza variabile dell'input. Le Pointer Network usano l'attenzione per scegliere, a ogni passo, quale elemento dell'input restituire, senza mescolare i contenuti in un vettore di contesto. La risposta dipende quindi dalla posizione e non dal contenuto degli elementi.
+Per problemi come l'ordinamento o il commesso viaggiatore, l'output è costituito da posizioni dell'input, e il numero di categorie dipende dalla lunghezza variabile dell'input. Le Pointer Network usano l'attenzione per scegliere, a ogni passo, quale elemento dell'input restituire, senza mescolare i contenuti in un vettore di contesto. La risposta è quindi una posizione dell'input, non una miscela dei suoi contenuti.

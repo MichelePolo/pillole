@@ -18,7 +18,9 @@ anchor: il costo stimato di un’agevolazione non coincide con quanto si incassa
 anchor_check: exact
 quiz:
   q: Perché il costo stimato di un'agevolazione fiscale non basta a prevedere il gettito recuperato abolendola?
-  a: Perché il costo stimato non coincide con quanto si incassa davvero abolendo l'agevolazione, quindi va verificato anno per anno.
+  a: Perché abolendola cambiano i comportamenti dei contribuenti e il quadro normativo, quindi il gettito effettivo va verificato anno per anno.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.523Z

@@ -19,8 +19,11 @@ source:
 anchor: prevents adversaries from perfectly copying information and distributing it among collaborators
 anchor_check: exact
 quiz:
-  q: Nel protocollo del NIST per la verifica quantistica della posizione, che cosa impedisce a un avversario di copiare perfettamente le misure e distribuirle tra complici?
+  q: Nel protocollo del NIST per la verifica quantistica della posizione, che cosa impedisce a un avversario di copiare perfettamente l'informazione quantistica ricevuta e distribuirla tra complici?
   a: Il teorema di non clonazione della meccanica quantistica, che rende impossibile copiare perfettamente uno stato quantistico, combinato con i vincoli di tempo.
+image_subjects:
+  - en:No-cloning theorem
+image_miss: "voce senza immagine libera: en:No-cloning theorem, e voce senza immagine libera: it:Teorema di no-cloning quantistico"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.501Z
@@ -28,4 +31,4 @@ created: 2026-12-06T10:31:02.501Z
 
 # Le informazioni quantistiche non si possono copiare perfettamente
 
-Un'informazione quantistica non può essere copiata con perfezione, e il teorema di non clonazione della meccanica quantistica lo impedisce. Nel protocollo del NIST questo conta perché un avversario che volesse fingersi nel luogo dichiarato non potrebbe duplicare le misure e distribuirle tra complici, cosa che invece rende vulnerabili i metodi classici. Il vincolo da solo non basta: va combinato con i tempi di risposta. Insieme, correlazioni quantistiche sufficientemente forti permettono di certificare che le misure sono state eseguite nel luogo dichiarato.
+Un'informazione quantistica non può essere copiata con perfezione, e il teorema di non clonazione della meccanica quantistica lo impedisce. Nel protocollo del NIST questo conta perché un avversario che volesse fingersi nel luogo dichiarato non potrebbe copiare lo stato quantistico del fotone ricevuto e distribuirlo tra complici, cosa che invece rende vulnerabili i metodi classici. Il vincolo da solo non basta: va combinato con i tempi di risposta. Insieme, correlazioni quantistiche sufficientemente forti permettono di certificare che le misure sono state eseguite nel luogo dichiarato.

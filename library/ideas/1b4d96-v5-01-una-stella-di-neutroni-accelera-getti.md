@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Nella Nebulosa Africa, che cosa accelera la stella di neutroni che si trova vicino al centro del resto di supernova?
   a: Getti di materia a velocità prossime a quella della luce, che si fanno strada tra i detriti dell'esplosione.
+image_subjects:
+  - en:Circinus X-1
+  - en:Supernova remnant
+  - en:Neutron star
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.544Z
@@ -26,4 +31,4 @@ created: 2026-12-06T10:31:02.544Z
 
 # Una stella di neutroni accelera getti relativistici
 
-Il resto della Nebulosa Africa, nota anche come Circinus X-1, è ciò che rimane dell'esplosione di una stella massiccia avvenuta diverse migliaia di anni fa nella Via Lattea. Vicino al centro di questo resto si trova una stella di neutroni, nata durante l'esplosione stessa. ==Questa stella accelera getti di materia quasi alla velocità della luce==, che si fanno strada tra i detriti dell'esplosione che li ha generati. Anche dopo millenni, quindi, il resto di una stella morta può continuare a essere un sistema molto attivo, con getti che attraversano il materiale intorno.
+La Nebulosa Africa, nota anche come nebulosa di Circinus X-1, è ciò che rimane dell'esplosione di una stella massiccia avvenuta diverse migliaia di anni fa nella Via Lattea. Vicino al centro di questo resto si trova una stella di neutroni, nata durante l'esplosione stessa. ==Questa stella accelera getti di materia quasi alla velocità della luce==, che si fanno strada tra i detriti dell'esplosione che li ha generati. Anche dopo millenni, quindi, il resto di una stella morta può continuare a essere un sistema molto attivo, con getti che attraversano il materiale intorno.

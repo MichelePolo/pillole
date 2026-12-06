@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Nel caso di Norbert Goeneutte, perché un pittore considerato minore rischia di restare poco visibile anche quando le sue opere si trovano nei musei?
   a: Perché i musei conservano le sue tele senza esporle, e così la sua fama non cresce.
+image_subjects:
+  - en:Norbert Goeneutte
+  - it:Norbert Goeneutte
+  - en:Impressionism
+image_miss: "licenza non ammessa (Public domain): Norbert-Goeneutte_photo.jpg · voce inesistente: it:Norbert Goeneutte · en:Impressionism: immagine già usata da un'idea della stessa fonte"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.559Z
@@ -26,4 +31,4 @@ created: 2026-12-06T10:31:02.559Z
 
 # Senza esposizione, nessun riconoscimento per l'artista
 
-Secondo l'autore, Goeneutte è poco noto perché le sue tele sono sparse in molti musei che non le espongono, dato che è considerato un artista minore. Il problema è circolare: senza esposizione non cresce la fama, e senza fama non arriva l'esposizione. ==Il giudizio sull'importanza di un artista finisce per bloccare la visibilità che potrebbe confermarlo==. Per uscire da questo circolo servirebbe qualcosa che sposti l'equilibrio, perché altrimenti il pittore resta una nota a piè di pagina nei libri sull'Impressionismo.
+Secondo James W. Singer, Goeneutte è poco noto perché le sue tele sono sparse in molti musei che non le espongono, dato che è considerato un artista minore. Il problema è circolare: senza esposizione non cresce la fama, e senza fama non arriva l'esposizione. ==Il giudizio sull'importanza di un artista finisce per bloccare la visibilità che potrebbe confermarlo==. Per uscire da questo circolo servirebbe qualcosa che sposti l'equilibrio, perché altrimenti il pittore resta una nota a piè di pagina nei libri sull'Impressionismo.

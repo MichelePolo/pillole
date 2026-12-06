@@ -18,8 +18,20 @@ source:
 anchor: there isn’t just one Rhapsody in Blue
 anchor_check: exact
 quiz:
-  q: Perché è difficile stabilire se la Rhapsody in Blue sia jazz o classica, secondo le diverse versioni del brano?
+  q: Perché le molte versioni della Rhapsody in Blue rendono difficile stabilire se sia jazz o classica?
   a: Perché esistono molte versioni, orchestrate per contesti diversi, e ognuna sposta il brano verso il jazz o verso la musica classica.
+image_subjects:
+  - en:Rhapsody in Blue
+  - en:Ferde Grofé
+  - en:Béla Fleck
+image:
+  key: 9187e7aa5122cb6290748e45.webp
+  w: 431
+  h: 595
+  credit: Bain News Service, publisher
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ferde_Grof%C3%A9.jpg
+  article: en:Ferde Grofé
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.597Z

@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Secondo Daniel Immerwahr, perché lo storico dovrebbe prendere qualcosa che sembra naturale e mostrare che non è sempre stato così?
   a: Perché mostrare che una cosa ha una storia e avrebbe potuto essere diversa rende visibile il lavoro critico dello storico.
+image_subjects:
+  - en:Daniel Immerwahr
+image_miss: "voce senza immagine libera: en:Daniel Immerwahr"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.516Z

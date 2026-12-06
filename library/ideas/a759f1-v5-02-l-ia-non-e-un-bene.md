@@ -21,6 +21,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Riccardo Cesari, il possesso di un servizio di IA è diverso da quello di una pentola acquistata?
   a: Il possesso dell'IA dipende dalla validità dell'abbonamento e dalla volontà del fornitore, mentre una pentola acquistata appartiene pienamente al compratore.
+image_subjects:
+  - it:Abbonamento
+  - it:Intelligenza artificiale
+  - it:Monopolio
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.440Z

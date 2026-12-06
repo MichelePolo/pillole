@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nella dimostrazione di Eulero che i numeri primi sono infiniti, che cosa succede alla funzione zeta quando s tende a 1?
   a: Tende a infinito, perché la serie armonica diverge, mentre un prodotto finito di fattori resterebbe finito.
+image_subjects:
+  - it:Leonhard Euler
+  - it:Funzione zeta di Riemann
+  - it:Numero primo
+image:
+  key: 178fa13a381fc6bdc729d0ca.webp
+  w: 614
+  h: 767
+  credit: Jakob Emanuel Handmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Leonhard_Euler_2.jpg
+  article: it:Eulero
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.432Z

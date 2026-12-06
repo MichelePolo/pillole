@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel Tramonto sulla Senna a Lavacourt di Monet, quale stato d'animo del pittore accompagna la realizzazione di tanti dipinti del paesaggio nel 1880?
   a: Il lutto per la morte della moglie Camille, che spinse Monet a dipingere molte tele di Lavacourt come distrazione.
+image_subjects:
+  - it:Tramonto sulla Senna a Lavacourt, effetto d'inverno
+  - it:Claude Monet
+  - it:Lavacourt
+image:
+  key: d33c22b8d60614e9a63c5a88.webp
+  w: 800
+  h: 1067
+  credit: Nadar
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg
+  article: it:Claude Monet
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.450Z

@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Nel libro How to Hide an Empire di Daniel Immerwahr, che cosa cambia quando si usa una mappa che mostra anche gli avamposti oltremare degli Stati Uniti?
   a: "Cambia la storia raccontata: emerge un impero fatto di basi e isole che la mappa dei soli stati nasconde."
+image_subjects:
+  - en:How to Hide an Empire
+  - en:Daniel Immerwahr
+image_miss: "voce inesistente: en:How to Hide an Empire · voce senza immagine libera: en:Daniel Immerwahr"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.517Z

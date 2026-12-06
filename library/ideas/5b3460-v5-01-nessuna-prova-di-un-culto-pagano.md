@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel caso del libro Aradia, perché gli storici ritengono improbabile che esistesse una setta di streghe pagane nell'Italia dell'Ottocento?
   a: Perché i regimi cattolici dell'epoca l'avrebbero notata e nelle fonti medievali e rinascimentali sulle eresie non compare nessun culto simile.
+image_subjects:
+  - en:Ronald Hutton
+  - en:Witchcraft
+  - en:Italy
+image:
+  key: 40564f875252ca064de97d49.webp
+  w: 800
+  h: 837
+  credit: Evan T Jones
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Ronald_Hutton_2002.jpg
+  article: en:Ronald Hutton
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.584Z

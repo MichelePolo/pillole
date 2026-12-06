@@ -23,6 +23,18 @@ quiz:
   a: Perché il reddito prima delle tasse è esso stesso un prodotto del sistema legale, quindi usarlo come criterio indipendente significa giudicare il sistema con un suo effetto.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - en:Thomas Nagel
+  - it:Thomas Nagel
+  - en:Taxation
+image:
+  key: f2d38b7e7df279a135f0782d.webp
+  w: 800
+  h: 800
+  credit: Nagelt
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Nagel_(cropped).jpg
+  article: en:Thomas Nagel
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.536Z

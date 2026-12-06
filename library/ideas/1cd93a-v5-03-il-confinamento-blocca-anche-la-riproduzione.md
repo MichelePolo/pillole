@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il puma P-22, pur avendo attraversato due grandi autostrade, non riuscì a riprodursi?
   a: Perché rimase confinato in un territorio troppo angusto, dove era improbabile trovare una femmina con cui accoppiarsi.
+image_subjects:
+  - en:P-22 (cougar)
+  - en:Griffith Park
+  - it:Puma
+image:
+  key: 46ab5c1b9a53bbae9fa0f641.webp
+  w: 800
+  h: 533
+  credit: Amatullah Guyot
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Ferndell_griffith_park.jpg
+  article: en:Griffith Park
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.414Z

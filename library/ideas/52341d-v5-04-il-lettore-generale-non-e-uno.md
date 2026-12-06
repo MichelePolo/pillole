@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Daniel Immerwahr, è condiscendente pensare che il lettore generale si interessi solo a contenuti annacquati?
   a: Perché presuppone che il pubblico non specialista sia incapace di apprezzare la storia nella sua complessità, mentre la domanda di storia è ampia e spontanea.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.519Z

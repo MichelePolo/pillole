@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nella raccolta di Charles Godfrey Leland sulla stregoneria italiana, chi forniva davvero il materiale su cui lui fondava la sua immagine del fenomeno?
   a: Soprattutto due donne, tra cui Roma Lister, e i loro informatori locali, il cui lavoro di raccolta ha plasmato quella immagine.
+image_subjects:
+  - en:Charles Godfrey Leland
+  - en:Folklore
+  - en:Witchcraft
+image:
+  key: 01b3f4653d96694e028623b0.webp
+  w: 768
+  h: 1092
+  credit: Arthur Rackham
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg
+  article: en:Folklore
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.585Z

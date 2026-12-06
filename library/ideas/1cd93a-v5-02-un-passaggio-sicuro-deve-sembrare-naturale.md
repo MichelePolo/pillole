@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Nel cavalcavia per la fauna di Los Angeles, perché la vegetazione e i terrapieni sono studiati per sembrare paesaggio naturale?
   a: Perché gli animali attraversano più volentieri un passaggio che appare sicuro e simile al territorio circostante, senza rumori e fari delle auto.
+image_subjects:
+  - en:Wildlife crossing
+  - it:Autostrada
+image:
+  key: 7b79085a23d230fbd898cbe5.webp
+  w: 800
+  h: 533
+  credit: Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:WildlifeCrossingA1IsraelSept202022_01.jpg
+  article: en:Wildlife crossing
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.414Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché un encoder che riassume una frase in un vettore di contesto di lunghezza fissa fatica con input lunghi?
   a: Perché, dopo aver elaborato tutto l'input, tende a perdere le informazioni delle parti iniziali, dato che tutto deve stare in un unico vettore.
+image_subjects:
+  - en:Sequence to sequence learning
+  - en:Autoencoder
+  - it:Intelligenza artificiale
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.422Z

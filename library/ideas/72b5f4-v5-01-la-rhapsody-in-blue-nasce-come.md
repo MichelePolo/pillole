@@ -19,8 +19,20 @@ source:
 anchor: An Experiment in Modern Music
 anchor_check: exact
 quiz:
-  q: Nella Rhapsody in Blue di Gershwin, perché la scelta di portare il jazz in sala da concerto era un'idea deliberata?
-  a: Perché il concerto del 1924 era presentato come un esperimento di musica moderna, con il jazz portato nella sala da concerto di proposito.
+  q: Come presentò Paul Whiteman il concerto del 1924 in cui debuttò la Rhapsody in Blue di Gershwin?
+  a: Come «un esperimento di musica moderna», con il jazz portato di proposito nella sala da concerto.
+image_subjects:
+  - en:Rhapsody in Blue
+  - en:George Gershwin
+  - en:Paul Whiteman
+image:
+  key: 3418ade8dbe6b4c64cab69c8.webp
+  w: 583
+  h: 772
+  credit: Harms
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rhapsody_in_Blue_cover.jpg
+  article: en:Rhapsody in Blue
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.596Z
@@ -28,4 +40,4 @@ created: 2026-12-06T10:31:02.596Z
 
 # La Rhapsody in Blue nasce come esperimento tra due mondi
 
-Alla prima del 1924 a Aeolian Hall, Paul Whiteman presentò il concerto come «Un esperimento di musica moderna»: portare il jazz nella sala da concerto era una scelta deliberata. Gershwin aveva pensato a un concerto jazz-classico, ma con i tempi stretti preferì la forma più libera della rapsodia. Il risultato non è né jazz né classica in senso puro, ma un brano da sala da concerto costruito con ingredienti jazz e della canzone popolare.
+Alla prima del 1924 all'Aeolian Hall, Paul Whiteman presentò il concerto come «Un esperimento di musica moderna»: portare il jazz nella sala da concerto era una scelta deliberata. Gershwin aveva pensato a un concerto jazz-classico, ma con i tempi stretti preferì la forma più libera della rapsodia. Il risultato non è né jazz né classica in senso puro, ma un brano da sala da concerto costruito con ingredienti jazz e della canzone popolare.

@@ -18,7 +18,10 @@ anchor: What do you see differently about American history once you have an envi
 anchor_check: exact
 quiz:
   q: Nella prospettiva ambientale di Daniel Immerwahr sulla storia americana, perché le staccionate di legno colpivano gli europei?
-  a: Perché usavano enormi quantità di legno per staccionate a zigzag, mentre in Gran Bretagna si usavano siepi, fossati o muri.
+  a: Perché gli americani usavano enormi quantità di legno per le staccionate, mentre in Gran Bretagna si usavano siepi, fossati o muri.
+image_subjects:
+  - en:Environmental history
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.519Z

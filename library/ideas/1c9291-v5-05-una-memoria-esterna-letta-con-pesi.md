@@ -23,6 +23,18 @@ quiz:
   a: Come somma di tutte le righe della memoria pesata dai pesi di attenzione, in modo morbido e differenziabile.
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
+image_subjects:
+  - en:Neural Turing machine
+  - en:Turing machine
+  - en:Alex Graves
+image:
+  key: 305838239003153b81f29ac0.webp
+  w: 800
+  h: 533
+  credit: Rocky Acosta
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg
+  article: en:Turing machine
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.424Z

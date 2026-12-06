@@ -12,7 +12,7 @@ source:
   id: b7d11fbd7197
   lang: it
   title: Variazioni su un rompicapo di Nobuyuki Yoshigahara - Maddmaths!
-  author: admin
+  author: Alessandro Logar
   site: maddmaths.simai.eu
   url: https://maddmaths.simai.eu/divulgazione/rubriche/giochi/variazioni-su-un-rompicapo-di-nobuyuki-yoshigahara/
 anchor: questa seconda dimostrazione è indiscutibilmente più bella, elegante, veloce della precedente
@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Nel problema della scacchiera 4x4 con due caselle opposte tolte, perché la colorazione a scacchiera rende la copertura impossibile?
   a: Perché ogni tassello 1x2 copre una casella nera e una bianca, mentre restano sei caselle nere e otto bianche.
+image_subjects:
+  - it:Scacchiera
+  - it:Domino (matematica)
+  - it:Matematica ricreativa
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.446Z

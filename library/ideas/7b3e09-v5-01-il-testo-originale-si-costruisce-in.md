@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Nel lavoro di Diego Pleuteri, perché un testo originale richiede di costruire da sé una solidità che un adattamento di Shakespeare offre già?
   a: Perché manca un materiale di partenza consolidato, e il testo prende forma durante le prove, in rapporto con il regista e con la scena.
+image_subjects:
+  - it:Teatro
+  - en:Playwriting
+  - it:Shakespeare
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.380Z

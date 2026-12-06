@@ -13,6 +13,7 @@ source:
   id: 355fffbd02b2
   lang: en
   title: Some reasons to work on productivity and velocity
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/productivity-velocity/
 anchor: if I think an idea has a 5% chance of success, in expectation, I need to spend ~20 days writing docs to have one of those land
@@ -20,6 +21,9 @@ anchor_check: exact
 quiz:
   q: Nell'esperienza di Dan Luu, perché una scrittura più rapida rende possibili proposte rischiose e poco convenzionali?
   a: Perché con più velocità si possono scrivere molti documenti e quindi sostenere anche idee con poche probabilità di successo.
+image_subjects:
+  - en:Computer keyboard
+image_miss: "formato non gestito (application/ogg): Typing_example.ogv"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.510Z

@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Nel caso di Lorenzo Calogero, che cosa distingue il silenzio editoriale dal silenzio di scrittura?
   a: Il primo riguarda la pubblicazione dei libri, il secondo la stesura, che nel suo caso non si interruppe mai.
+image_subjects:
+  - it:Lorenzo Calogero
+image_miss: "it:Lorenzo Calogero: immagine già usata da un'idea della stessa fonte"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.461Z

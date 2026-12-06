@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel caso di Aradia, perché un testo di origine incerta ha avuto tanta influenza sulla Wicca moderna?
   a: Perché Doreen Valiente lo usò per riscrivere i rituali wiccan ereditati da Gerald Gardner, dando forma all'estetica e alla filosofia della religione.
+image_subjects:
+  - en:Doreen Valiente
+  - en:Wicca
+  - en:Gerald Gardner
+image:
+  key: 2e0af7d40788920de8c9d689.webp
+  w: 650
+  h: 629
+  credit: Centre For Pagan Studies
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:GeraldBrosseauGardnerPlaque.jpg
+  article: it:Gerald Gardner
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.586Z

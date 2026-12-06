@@ -18,7 +18,10 @@ anchor: un vero e proprio laboratorio stilistico e compositivo
 anchor_check: exact
 quiz:
   q: Perché il Diario di Guido Morselli va letto come un laboratorio e non come un semplice diario privato?
-  a: Perché vi progetta e prova forme e idee che i romanzi avrebbero poi realizzato, più che raccontare la vita privata dell'autore.
+  a: Perché vi progetta e prova forme e idee che i romanzi avrebbero poi realizzato, più che raccontare la vita privata dello scrittore.
+image_subjects:
+  - it:Guido Morselli
+image_miss: "immagine troppo piccola (192 px): Guido_Morselli.jpg"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.484Z

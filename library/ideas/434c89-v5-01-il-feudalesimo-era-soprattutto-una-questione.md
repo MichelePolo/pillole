@@ -2,7 +2,7 @@
 id: 434c89-v5-01-il-feudalesimo-era-soprattutto-una-questione
 lang: it
 kind: concetto
-context: Frances e Joseph Gies, sulla vita medievale
+context: Frances e Joseph Gies, sul feudalesimo
 topics:
   - storia
 subtopics:
@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel medioevo, perché il feudalesimo non va inteso come un'esperienza uguale per tutti, secondo Frances e Joseph Gies?
   a: Perché contava molto per i signori e poco per i contadini, che vivevano secondo regole locali e consuetudini diverse.
+image_subjects:
+  - it:Feudalesimo
+  - en:Feudalism
+  - en:Medieval manorialism
+image:
+  key: e490bc28094f18cd062adc1d.webp
+  w: 346
+  h: 450
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cerit3.jpg
+  article: it:Feudalesimo
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.604Z

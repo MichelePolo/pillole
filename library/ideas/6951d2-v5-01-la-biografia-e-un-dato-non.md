@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nella critica su Lorenzo Calogero, che cosa cambia se la biografia è trattata come dato invece che come spiegazione?
   a: Le date diventano verificabili e le ipotesi sul poeta possono essere smentite, invece di restare affidate alla scelta di un episodio.
+image_subjects:
+  - it:Lorenzo Calogero
+  - it:Biografia
+  - it:Poesia
+image:
+  key: a7a5b394c0a59f5184985105.webp
+  w: 800
+  h: 633
+  credit: it:Carmelo Lupini
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Monumento_a_Lorenzo_Calogero.jpg
+  article: it:Lorenzo Calogero
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.459Z

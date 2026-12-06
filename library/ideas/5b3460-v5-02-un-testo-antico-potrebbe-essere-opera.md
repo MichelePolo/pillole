@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Nel libro Aradia di Charles Godfrey Leland, che cosa sospettano molti studiosi sull'origine del manoscritto?
   a: Che sia stato scritto da Leland, o da lui insieme a Maddalena, e non sia la trascrizione di una tradizione orale antica.
+image_subjects:
+  - en:Charles Godfrey Leland
+  - "en:Aradia: Gospel of the Witches"
+  - en:Witchcraft
+image:
+  key: f91dbc333e10e995b2afdbfd.webp
+  w: 800
+  h: 1123
+  credit: Elizabeth Robins Pennell
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_Godfrey_Leland.jpg
+  article: en:Charles Godfrey Leland
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.585Z
@@ -26,4 +38,4 @@ created: 2026-12-06T10:31:02.585Z
 
 # Un testo antico potrebbe essere opera recente
 
-Il Vangelo delle streghe viene presentato come una tradizione orale antica, trascritta da un manoscritto oggi perduto. Molti studiosi scettici pensano invece che il testo sia stato scritto da Leland, oppure da lui insieme a Maddalena, la sua informatrice. Hutton ipotizza che Maddalena abbia fatto passare per storico un proprio lavoro, e Leland le pagava un salario per raccogliere folklore. ==Un testo presentato come antico può essere recente.==
+Aradia, il Vangelo delle streghe pubblicato da Charles Godfrey Leland, viene presentato come una tradizione orale antica, trascritta da un manoscritto oggi perduto. Molti studiosi scettici pensano invece che il testo sia stato scritto da Leland, oppure da lui insieme a Maddalena, la sua informatrice. Lo storico Ronald Hutton ipotizza che Maddalena abbia fatto passare per storico un proprio lavoro, e Leland le pagava un salario per raccogliere folklore. ==Un testo presentato come antico può essere recente.==

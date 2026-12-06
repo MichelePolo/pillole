@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Nella visione di Gunther Schuller sul Third Stream, che cosa deve accadere tra jazz e musica classica perché il genere sia autentico?
   a: "Lo scambio deve andare nei due sensi: i compositori classici lasciano spazio all'improvvisazione e i jazzisti adottano le strutture orchestrali."
+image_subjects:
+  - en:Third stream
+  - en:Gunther Schuller
+  - en:Jazz
+image_miss: "voce senza immagine libera: en:Third stream, e voce senza immagine libera: it:Third stream · immagine troppo piccola (108 px): Gunther_Schuller_(2008).jpg · voce senza immagine libera: en:Jazz, e voce senza immagine libera: it:Jazz"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.596Z

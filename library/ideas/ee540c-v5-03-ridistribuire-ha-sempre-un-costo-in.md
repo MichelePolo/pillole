@@ -2,7 +2,7 @@
 id: ee540c-v5-03-ridistribuire-ha-sempre-un-costo-in
 lang: it
 kind: concetto
-context: Mirrlees, il modello del trade-off equità-efficienza
+context: Mirrlees e la tassazione ottimale del reddito
 topics:
   - economia
 subtopics:
@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Nel modello di Mirrlees, perché redistribuire attraverso il reddito produce inevitabilmente una perdita di efficienza?
   a: Perché il governo non può osservare direttamente la capacità di guadagno, quindi tassa il reddito, che dipende anche dalle scelte di lavoro, scoraggiando l'impegno.
+image_subjects:
+  - en:James Mirrlees
+  - it:James Mirrlees
+  - en:Optimal tax theory
+image_miss: "voce senza immagine libera: en:James Mirrlees, e immagine troppo piccola (190 px): Sir_James_Mirrlees.jpg · immagine troppo piccola (190 px): Sir_James_Mirrlees.jpg · voce inesistente: en:Optimal tax theory"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.538Z

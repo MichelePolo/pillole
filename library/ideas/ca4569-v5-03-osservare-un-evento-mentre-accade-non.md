@@ -2,7 +2,7 @@
 id: ca4569-v5-03-osservare-un-evento-mentre-accade-non
 lang: it
 kind: metodo
-context: Lo studio su At 2025abao
+context: La fusione stellare AT 2025abao
 topics:
   - fisica
 subtopics:
@@ -17,8 +17,20 @@ source:
 anchor: il team di ricerca ha infatti condotto le analisi e le osservazioni della fusione in tempo reale
 anchor_check: exact
 quiz:
-  q: Nello studio su At 2025abao, che cosa cambia quando un evento astronomico viene seguito mentre accade?
+  q: Nella fusione stellare Bao (AT 2025abao), che cosa cambia quando un evento astronomico viene seguito mentre accade?
   a: Si possono osservare le fasi della fusione man mano che avvengono, invece di ricostruirle a ritroso dai suoi resti.
+image_subjects:
+  - en:James Webb Space Telescope
+  - en:NEOWISE
+  - en:Astronomical survey
+image:
+  key: 3b9ec3bdae7de3275c07326d.webp
+  w: 775
+  h: 664
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png
+  article: en:James Webb Space Telescope
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.589Z

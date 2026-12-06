@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Nel Tramonto sulla Senna a Lavacourt di Monet, come il clima di un inverno reale contribuisce al tono emotivo del quadro?
   a: L'inverno 1879-1880, con ghiaccio, neve e isolamento, dà al dipinto un'atmosfera fredda e malinconica che attraversa tutta la scena.
+image_subjects:
+  - it:Tramonto sulla Senna a Lavacourt, effetto d'inverno
+  - it:Claude Monet
+  - it:Lavacourt
+image_miss: "voce inesistente: it:Tramonto sulla Senna a Lavacourt, effetto d'inverno · it:Claude Monet: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Lavacourt"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.452Z

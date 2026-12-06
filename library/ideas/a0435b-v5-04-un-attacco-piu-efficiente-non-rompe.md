@@ -21,6 +21,18 @@ anchor_check: exact
 quiz:
   q: Nel rapporto tra intelligenza artificiale e crittografia, perché un attacco più efficiente non basta a rompere un'intera famiglia di algoritmi?
   a: Perché renderlo più efficiente non equivale a compromettere tutta la famiglia, e una falla di implementazione non prova una debolezza matematica dello schema.
+image_subjects:
+  - en:Post-quantum cryptography
+  - en:Cryptanalysis
+  - en:Cryptography
+image:
+  key: 778f59523acc8b6552206d4e.webp
+  w: 800
+  h: 553
+  credit: Szymon Pilecki, Szymon Dąbrowski
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cyklometr.jpg
+  article: en:Cryptanalysis
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.574Z

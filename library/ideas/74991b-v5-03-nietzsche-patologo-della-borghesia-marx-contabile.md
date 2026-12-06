@@ -21,6 +21,17 @@ quiz:
   a: "Nietzsche ne è il patologo, Marx il contabile: un ruolo cruciale quanto quello di Marx, ma di tipo diverso."
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - it:Friedrich Nietzsche
+  - it:Karl Marx
+image:
+  key: 7502d690d082e254b60a7dfb.webp
+  w: 800
+  h: 1068
+  credit: Gustav-Adolf Schultze (d. 1897)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg
+  article: it:Friedrich Nietzsche
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.486Z
@@ -28,4 +39,4 @@ created: 2026-12-06T10:31:02.486Z
 
 # Nietzsche patologo della borghesia, Marx contabile
 
-Nel Diario Morselli riconosce a Nietzsche, contro i suoi detrattori come Adorno, un ruolo nella critica della borghesia cruciale quanto quello di Marx. Marx ne fu il contabile, cioè ne analizzò i rapporti economici; Nietzsche ne fu il patologo, che ne diagnosticò i sintomi. Morselli lo afferma verso la fine del 1963, dopo aver terminato Aurora.
+Nel Diario Morselli riconosce a Nietzsche, contro i suoi detrattori come Adorno, un ruolo nella critica della borghesia cruciale quanto quello di Marx. Marx ne fu il contabile, cioè ne analizzò i rapporti economici; Nietzsche ne fu il patologo, che ne diagnosticò i sintomi. Morselli lo afferma verso la fine del 1963, dopo aver finito di leggere Aurora di Nietzsche.

@@ -21,6 +21,11 @@ anchor_check: exact
 quiz:
   q: Nella tesi di Riccardo Cesari, in che cosa i modelli di IA si oppongono all'architettura originaria di Internet?
   a: Internet è una rete di nodi senza un centro unico, mentre i modelli di IA sono pochi e concentrati in grandi centri di calcolo e dati.
+image_subjects:
+  - it:Internet
+  - it:Intelligenza artificiale
+  - it:Centro di elaborazione dati
+image_miss: "pertinenza: immagine generica o di un soggetto diverso"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.439Z

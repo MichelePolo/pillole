@@ -2,7 +2,7 @@
 id: 8c9ae1-v5-03-una-madre-schiava-che-segui-il
 lang: it
 kind: storia
-context: Joseph Bologne, Chevalier de Saint-Georges, e la madre Nanon
+context: Nanon, madre di Joseph Bologne
 topics:
   - musica
   - storia
@@ -22,6 +22,18 @@ quiz:
   a: Nanon, ridotta in schiavitù a Guadalupa, seguì il figlio in Francia e lo vide diventare un musicista e spadaccino celebre.
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
+image_subjects:
+  - en:Joseph Bologne, Chevalier de Saint-Georges
+  - it:Joseph Bologne, cavaliere di Saint-Georges
+  - en:Guadeloupe
+image:
+  key: 627325f3050bbec14cfe9ef5.webp
+  w: 672
+  h: 800
+  credit: Mather Brown, William Ward
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mather_Brown,_William_Ward_-_Monsieur_de_St_George,_1788,_NPG_D4132,_London.png
+  article: en:Chevalier de Saint-Georges
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z

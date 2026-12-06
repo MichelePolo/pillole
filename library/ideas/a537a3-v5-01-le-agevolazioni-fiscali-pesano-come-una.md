@@ -2,7 +2,7 @@
 id: a537a3-v5-01-le-agevolazioni-fiscali-pesano-come-una
 lang: it
 kind: concetto
-context: Lavoce.info, Francesco Montagnani sulle agevolazioni fiscali
+context: Francesco Montagnani, sulle spese fiscali
 topics:
   - economia
 subtopics:
@@ -21,6 +21,8 @@ quiz:
   a: Perché lo stato, invece di erogare denaro, rinuncia a incassare una somma che avrebbe altrimenti ricevuto.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.522Z

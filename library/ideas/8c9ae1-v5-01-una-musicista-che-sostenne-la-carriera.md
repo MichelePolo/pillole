@@ -22,6 +22,18 @@ quiz:
   a: Cantava in pubblico, copiava i manoscritti del marito per le esecuzioni e dava lezioni di musica ai figli.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Anna Magdalena Bach
+  - en:Anna Magdalena Bach
+  - en:Johann Sebastian Bach
+image:
+  key: 5903d1c848b64d8a46342ce2.webp
+  w: 720
+  h: 600
+  credit: Christian Friedrich Boëtius
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Anna_Magdalena_Bach.jpg
+  article: it:Anna Magdalena Bach
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.578Z
