@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un tubo fatto di ultrasuoni può evitare corrosione e intasamenti?
   a: Perché il materiale viene guidato senza contatto con superfici solide, quindi non ci sono pareti che si corrodono o si ostruiscono.
+image_subjects:
+  - it:Ultrasuono
+  - en:Acoustic levitation
+  - it:Fluido
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.215Z

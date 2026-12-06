@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un modello costruito sulla fisica del telescopio funziona meglio di uno basato su immagini di altre stelle?
   a: Perché tiene conto delle imperfezioni dello strumento e non è esposto alle instabilità come errori di puntamento e deriva termica.
+image_subjects:
+  - it:Esopianeta
+  - en:Exoplanet
+image:
+  key: 6e964007a8edc8e6fa69783a.webp
+  w: 800
+  h: 600
+  credit: NASA/JPL-Caltech L'utente che ha caricato in origine il file è stato SnoopY di Wikipedia in inglese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Triple-star_sunset.jpg
+  article: it:Pianeta extrasolare
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.881Z

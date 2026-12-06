@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché Carus ritiene che una persona fatta solo di virtù sarebbe poco piacevole?
   a: Perché sarebbe una macchina etica noiosa, priva dei piccoli difetti che la rendono umana e simpatica.
+image_subjects:
+  - it:Paul Carus
+  - it:Diavolo
+  - it:Virtù
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.767Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché in questo metodo il compito proposto da Alice è sempre risolvibile?
   a: Perché Alice ha già eseguito il compito prima di proporlo a Bob, quindi sa che è possibile raggiungerlo.
+image_subjects:
+  - en:Reinforcement learning
+  - en:Self-play
+  - it:Apprendimento per rinforzo
+image_miss: "en:Reinforcement learning: immagine già usata da 6 idee · voce senza immagine libera: en:Self-play · it:Apprendimento per rinforzo: immagine già usata da 6 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.472Z

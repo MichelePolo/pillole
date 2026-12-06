@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché anche i desideri buoni possono diventare dannosi secondo l'etica di Saadya?
   a: Perché quando un desiderio diventa l'unico scopo, spinge fuori gli altri valori e va ridimensionato dalla ragione.
+image_subjects:
+  - en:Saadia Gaon
+  - en:The Book of Beliefs and Opinions
+image_miss: "en:Saadia Gaon: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:The Book of Beliefs and Opinions"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.992Z

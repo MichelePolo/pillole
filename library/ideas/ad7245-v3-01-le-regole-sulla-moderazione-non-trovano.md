@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, una regola semplice come "niente veicoli nel parco" non produce un accordo ampio?
   a: Perché anche casi di confine e interpretazioni diverse della regola producono opinioni molto disperse, senza un insieme di risposte condiviso dalla maggioranza.
+image_subjects:
+  - en:Content moderation
+  - it:Moderazione dei contenuti
+  - en:Dan Luu
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.944Z

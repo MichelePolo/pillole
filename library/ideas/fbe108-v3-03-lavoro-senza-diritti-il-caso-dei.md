@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la qualifica di lavoratore autonomo può essere dannosa per chi lavora?
   a: Perché priva il lavoratore di diritti e tutele, rendendolo licenziabile in qualsiasi momento.
+image_subjects:
+  - it:Barbara Kopple
+  - en:Amazon (company)
+image:
+  key: be5570aa45fee98532b8a4f8.webp
+  w: 800
+  h: 1200
+  credit: SounderBruce
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg
+  article: en:Amazon (company)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.353Z

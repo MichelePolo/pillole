@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché le soluzioni autosimili sono un candidato naturale per descrivere una singolarità?
   a: Perché il flusso si concentra verso un punto mantenendo la stessa forma a ogni scala, come uno zoom infinito.
+image_subjects:
+  - en:Navier–Stokes existence and smoothness
+  - en:Jean Leray
+  - en:Self-similar solution
+image_miss: "en:Navier–Stokes existence and smoothness: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (279 px): Jean_Leray.jpeg · voce senza immagine libera: en:Self-similar solution"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.077Z

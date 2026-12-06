@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un concetto matematico oggi elementare poteva risultare confuso nell'Ottocento?
   a: Perché era ancora in fase di chiarimento e veniva compreso in modo approssimativo anche da persone colte.
+image_subjects:
+  - it:Calcolo differenziale
+  - en:Limit of a function
+  - en:Calculus
+image_miss: "voce senza immagine libera: it:Calcolo infinitesimale, e voce senza immagine libera: en:Calculus · voce senza immagine libera: en:Limit of a function, e voce senza immagine libera: it:Limite di una funzione · voce senza immagine libera: en:Calculus, e voce senza immagine libera: it:Calcolo infinitesimale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.859Z

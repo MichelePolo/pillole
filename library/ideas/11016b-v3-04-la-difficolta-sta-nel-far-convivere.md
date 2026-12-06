@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale problema aperto resta nella teoria del metabolismo primario, secondo la fonte?
   a: Capire come le prime reazioni metaboliche si siano stabilizzate e come si colleghino all'informazione genetica senza interferire tra loro nelle membrane cellulari.
+image_subjects:
+  - en:RNA world
+  - en:Abiogenesis
+  - en:Protocell
+image:
+  key: 1086af1e5777da39d066503b.webp
+  w: 800
+  h: 640
+  credit: "File:Difference DNA RNA-DE.svg : Sponk / *translation: Sponk"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
+  article: en:RNA world
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.361Z

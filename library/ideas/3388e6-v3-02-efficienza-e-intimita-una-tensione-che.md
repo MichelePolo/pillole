@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, le compagnie telefoniche hanno scoraggiato le chiamate sociali?
   a: Perché minacciavano la serietà del telefono come strumento di lavoro e, occupando linee e operatori, la velocità su cui si basava il business.
+image_subjects:
+  - en:Telephone operator
+  - it:Telefono
+  - en:Telephone directory
+image:
+  key: b2898930dd75a92426a87335.webp
+  w: 800
+  h: 551
+  credit: F l a n k e r
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Italian_FACE_F51_telephone_2.jpg
+  article: it:Telefono
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.667Z

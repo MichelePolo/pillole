@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la sintesi proteica diminuisce nei neuroni dei topi con il modello della sindrome?
   a: Perché l'accumulo di aminoacidi attiva la via dello stress integrato, che blocca la produzione di proteine neuronali.
+image_subjects:
+  - it:Sindrome di Angelman
+  - en:Integrated stress response
+  - en:Asparagine
+image:
+  key: 47d761da7eacd38f8a34b085.webp
+  w: 800
+  h: 474
+  credit: NEUROtiker
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:L-Asparagin_-_L-Asparagine.svg
+  article: en:Asparagine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.973Z

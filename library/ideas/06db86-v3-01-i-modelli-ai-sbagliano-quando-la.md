@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un buon punteggio in un test a risposta multipla non basta a provare la competenza clinica di un modello?
   a: Perché il modello può riconoscere la forma dell'esame senza ragionare davvero, e basta cambiare la formulazione della domanda per farne emergere i limiti.
+image_subjects:
+  - en:Large language model
+  - en:Artificial intelligence in healthcare
+image_miss: "en:Large language model: immagine già usata da 20 idee · en:Artificial intelligence in healthcare: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.015Z

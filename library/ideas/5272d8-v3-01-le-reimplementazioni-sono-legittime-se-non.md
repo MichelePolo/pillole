@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa la legge sul copyright protegge nel software secondo l'autore?
   a: Le espressioni concrete del codice, cioè la struttura e il testo specifico, non le idee o i comportamenti.
+image_subjects:
+  - en:Clean room design
+  - it:Diritto d'autore
+  - en:Copyright
+image:
+  key: 4a060edceefb3494095cbfd3.webp
+  w: 800
+  h: 800
+  credit: Arthur Shlain
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg
+  article: en:Copyright
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.700Z

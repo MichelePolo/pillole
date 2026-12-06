@@ -22,6 +22,9 @@ quiz:
   a: Assumere il ruolo di guida del progetto, con gli agenti nel ruolo dei manutentori, definendo design e direzione e verificando le idee.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Large language model
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.572Z

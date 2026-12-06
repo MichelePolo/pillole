@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un turismo lasciato crescere senza gestione tende a degradare il territorio che lo ospita?
   a: Perché ogni presenza turistica modifica il territorio e, senza regole, la trasformazione procede verso il declino.
+image_subjects:
+  - en:Tourism area life cycle
+  - it:Turismo
+image:
+  key: dd72f95a54cc7abd1efcbee6.webp
+  w: 746
+  h: 463
+  credit: L'utente che ha caricato in origine il file è stato Adriano di Wikipedia in italiano
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_4_novembre_2001_(Venice).JPG
+  article: it:Turismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.569Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché contrastare direttamente una convinzione delirante tende a essere controproducente?
   a: Perché la persona percepisce la credenza come reale, quindi la sfida provoca difesa, allontanamento o maggiore angoscia.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.143Z

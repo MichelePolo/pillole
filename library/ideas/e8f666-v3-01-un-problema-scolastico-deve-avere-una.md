@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, molti bambini sommano i numeri anche quando il problema non si può risolvere?
   a: Perché danno per scontato che un problema assegnato a scuola abbia sempre una soluzione, e cercano un'operazione con i numeri disponibili.
+image_subjects:
+  - it:Contratto didattico
+  - en:Didactic contract
+image_miss: "voce inesistente: it:Contratto didattico · voce inesistente: en:Didactic contract"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.219Z

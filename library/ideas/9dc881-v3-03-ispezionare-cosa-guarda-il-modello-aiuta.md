@@ -20,6 +20,17 @@ quiz:
   a: Perché permette di individuare se il modello basa le decisioni su dettagli irrilevanti, come lo sfondo, e quindi di prevederne la scarsa generalizzazione.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Saliency map
+  - en:Explainable artificial intelligence
+image:
+  key: 9447e3b9fdd44c80b62de177.webp
+  w: 800
+  h: 300
+  credit: Mariusthart
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Saliencymap_example.jpg
+  article: en:Saliency map
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.408Z

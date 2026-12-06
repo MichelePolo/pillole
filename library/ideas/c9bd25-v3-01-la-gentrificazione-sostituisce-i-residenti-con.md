@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa la sostituzione della popolazione residente in un quartiere, nel processo di gentrificazione?
   a: Significa che i residenti originari vengono rimpiazzati da una nuova ondata di abitanti, spesso più giovani, che modificano il carattere del quartiere e i suoi valori immobiliari.
+image_subjects:
+  - it:Gentrificazione
+  - en:Gentrification
+  - it:Milano
+image:
+  key: 059ccdf11f50cf91725b65c7.webp
+  w: 800
+  h: 526
+  credit: Adrian Grycuk
+  license: CC BY-SA 3.0 pl
+  page: https://commons.wikimedia.org/wiki/File:Gentryfikacja_ulica_Okrzei_r%C3%B3g_Wrzesi%C5%84skiej_w_Warszawie.jpg
+  article: it:Gentrificazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.265Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa dire che il cervello è un organo di previsione?
   a: Che usa le esperienze passate per anticipare ciò che accadrà dopo.
+image_subjects:
+  - it:Lisa Feldman Barrett
+  - it:Cervello
+image:
+  key: c40f294f9d7b4fa3ddac1673.webp
+  w: 402
+  h: 466
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Human_brain.png
+  article: it:Cervello
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.082Z

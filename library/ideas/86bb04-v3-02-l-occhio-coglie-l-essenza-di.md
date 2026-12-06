@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa coglie l'occhio umano prima di identificare i singoli oggetti di una scena?
   a: Una sintesi globale dell'ambiente, il gist, ottenuta da un riassunto statistico delle proprietà d'insieme.
+image_subjects:
+  - en:Antonio Torralba
+  - en:Aude Oliva
+image_miss: "voce inesistente: en:Antonio Torralba · voce senza immagine libera: en:Aude Oliva"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.129Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il metodo delle correzioni successive non basta a trattare tutte le interazioni del Modello Standard?
   a: Perché diventa insufficiente quando le interazioni sono forti e non possono essere considerate piccole.
+image_subjects:
+  - it:Modello standard
+  - en:Standard Model
+image:
+  key: 309f0afa788c4b8e86a88c7b.webp
+  w: 800
+  h: 714
+  credit: Fermi National Accelerator Laboratory
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Standard_Model_From_Fermi_Lab.jpg
+  article: it:Modello standard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.232Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché aumentare il numero di test fissi può peggiorare la verifica della correttezza?
   a: Perché i test a output fisso tendono a codificare il comportamento già prodotto dal codice, invece di verificare ciò che dovrebbe essere corretto.
+image_subjects:
+  - en:Software testing
+  - it:Test del software
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.359Z

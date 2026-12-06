@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la capacità di definire bene un obiettivo sia ancora preziosa?
   a: Perché definire obiettivi, vincoli e strumenti è proprio ciò che fa un ingegnere del software, e i modelli lo sfruttano solo se è fatto bene.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.869Z

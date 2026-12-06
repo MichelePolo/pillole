@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra una spiegazione normativa e una descrittiva del significato, secondo Kripke?
   a: La spiegazione descrittiva dice cosa farei; quella normativa dice cosa dovrei fare per restare fedele al significato che intendo.
+image_subjects:
+  - en:Saul Kripke
+  - it:Saul Kripke
+  - it:Normatività
+image:
+  key: 059a515767b6a8f116d596f7.webp
+  w: 800
+  h: 833
+  credit: Phlsph7
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Should,_ought,_must.svg
+  article: en:Normativity
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

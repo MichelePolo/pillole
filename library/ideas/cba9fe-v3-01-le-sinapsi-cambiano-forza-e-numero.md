@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può cambiare nelle sinapsi secondo la plasticità sinaptica?
   a: "La loro intensità: possono rafforzarsi o indebolirsi, nascerne di nuove o eliminarne alcune."
+image_subjects:
+  - it:Plasticità sinaptica
+  - it:Sinapsi
+  - it:Neurone
+image:
+  key: 6594d1dee29b11498be69b8c.webp
+  w: 360
+  h: 369
+  credit: SurajHonnur
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Synaptic_Plasticity_Rule.png
+  article: en:Synaptic plasticity
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.391Z

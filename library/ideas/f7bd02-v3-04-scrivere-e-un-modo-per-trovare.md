@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autore, che scrivere è un modo di cercare?
   a: Scrivendo si esplora e si scoprono idee che prima non si avevano, purché si insista.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.110Z

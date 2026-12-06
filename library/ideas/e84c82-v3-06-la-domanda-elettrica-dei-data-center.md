@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la crescita dei data center può ostacolare la decarbonizzazione di altri settori?
   a: Perché assorbe quasi tutta la nuova energia pulita disponibile, lasciando poca capacità agli altri settori come trasporti e riscaldamento.
+image_subjects:
+  - it:Data center
+  - it:Energia eolica
+  - it:Irlanda
+image:
+  key: cb094d981a7fbc879347246d.webp
+  w: 800
+  h: 1067
+  credit: Roberto Petruzzo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Centrale_Eolica_Frigento.jpg
+  article: it:Energia eolica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.418Z

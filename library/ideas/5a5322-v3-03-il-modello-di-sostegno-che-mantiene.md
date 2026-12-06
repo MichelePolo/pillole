@@ -22,6 +22,17 @@ quiz:
   a: Perché il finanziamento aziendale permette di lavorare per la comunità senza che il lavoro serva gli interessi della società stessa.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Salvatore Sanfilippo
+  - en:Open-source software
+image:
+  key: ac27161d7f45812347d2992c.webp
+  w: 544
+  h: 763
+  credit: dotconferences
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Salvatore_Sanfilippo.png
+  article: en:Salvatore Sanfilippo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.145Z

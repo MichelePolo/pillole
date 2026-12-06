@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il prezzo dell'elettricità dipende da un'unica offerta?
   a: Perché il prezzo marginale di sistema è quello dell'ultima offerta necessaria a coprire la domanda, e si applica a tutte le offerte accettate.
+image_subjects:
+  - it:Mercato elettrico
+  - en:Electricity market
+image:
+  key: 123770949961711db53a168e.webp
+  w: 800
+  h: 787
+  credit: Rsparks3
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Retail_and_wholesale_market_interactions.png
+  article: en:Electricity market
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.274Z

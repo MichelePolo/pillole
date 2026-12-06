@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Carrera, una canzone può perdere forza anche quando il testo è buono?
   a: Perché l'interpretazione eccessivamente veloce e senza pause accumula parole, rende il verso poco chiaro e impedisce al ritornello di entrare davvero nell'ascoltatore.
+image_subjects:
+  - it:Francesco Guccini
+  - it:Jacques Brel
+image:
+  key: 96fb1027868979332af02543.webp
+  w: 800
+  h: 800
+  credit: Jack de Nijs per Anefo
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Jacques_Brel_(1962).jpg
+  article: it:Jacques Brel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

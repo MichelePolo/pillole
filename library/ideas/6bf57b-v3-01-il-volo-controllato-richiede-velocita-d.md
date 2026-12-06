@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un uccello che rallenta molto perde la capacità di manovrare?
   a: Perché le ali generano portanza e controllo solo quando l'aria scorre sopra di esse, quindi senza velocità dell'aria il controllo si annulla.
+image_subjects:
+  - en:Bird flight
+  - en:Harris's hawk
+image:
+  key: ff386538473878a17fc625f2.webp
+  w: 800
+  h: 1151
+  credit: Toby Hudson
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Domestic_Pigeon_Flock.jpg
+  article: en:Bird flight
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.121Z

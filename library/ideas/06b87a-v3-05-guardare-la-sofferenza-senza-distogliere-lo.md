@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il metodo che Glassman chiamava pratica del campo di sepoltura?
   a: Entrare nei luoghi di sofferenza senza distogliere lo sguardo.
+image_subjects:
+  - en:Zen Peacemakers
+  - en:Joan Halifax
+image_miss: "voce senza immagine libera: en:Zen Peacemakers · en:Joan Halifax: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

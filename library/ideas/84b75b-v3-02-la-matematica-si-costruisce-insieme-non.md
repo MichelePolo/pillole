@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché il podcast considera la matematica una disciplina legata al confronto?
   a: Perché le idee matematiche nascono dal dialogo e si affinano attraverso la discussione.
+image_subjects:
+  - en:Mathematics education
+image:
+  key: f987334ce82d9863ec71805f.webp
+  w: 800
+  h: 577
+  credit: Dr. Klaus Retzlaff
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg
+  article: en:Mathematics education
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.545Z

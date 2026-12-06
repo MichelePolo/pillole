@@ -22,6 +22,18 @@ quiz:
   a: Dalle conseguenze dell'errore, dalla sua irreversibilità, dall'incertezza del contesto e dalla difficoltà di accorgersi dell'errore, non dalla sofisticazione del modello.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Fiducia
+  - it:Intelligenza artificiale
+  - en:Human–computer interaction
+image:
+  key: 58d65d46862fe58e30d98c72.webp
+  w: 800
+  h: 1011
+  credit: "https://wellcomeimages.org/indexplus/obf_images/bf/07/51bd4493d65a58cc88f0b9c66376.jpg Gallery: https://wellcomeimage…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:The_eye_of_God,_the_hand_of_God_and_the_Sacred_Heart._Stippl_Wellcome_V0035661.jpg
+  article: it:Fiducia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.781Z

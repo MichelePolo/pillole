@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende vuota la ripetizione di un'immagine del passato?
   a: La sua riproposizione solo per abitudine o cliché, senza una riflessione critica che le dia senso.
+image_subjects:
+  - it:Walter Benjamin
+  - en:Walter Benjamin
+  - it:Tesi di filosofia della storia
+image:
+  key: 61a221b8c122df360733570a.webp
+  w: 750
+  h: 907
+  credit: Photo d'identité sans auteur, 1928
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walter_Benjamin_vers_1928.jpg
+  article: it:Walter Benjamin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.201Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo Nordhaus, il modo migliore per correggere le esternalità climatiche?
   a: Un'imposta sull'inquinamento, cioè una tassa sul carbonio, che fa pagare il costo a chi emette.
+image_subjects:
+  - en:Carbon tax
+  - en:William Nordhaus
+image:
+  key: a6f6316e39df6fd4978d6acb.webp
+  w: 800
+  h: 600
+  credit: luchegorsk.ru
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
+  article: en:Carbon tax
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.883Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il pre-training su dati non etichettati aiuta quando le etichette sono scarse?
   a: Perché il modello impara una rappresentazione generale da grandi quantità di dati non etichettati, che poi serve come base per il compito specifico con pochi esempi etichettati.
+image_subjects:
+  - en:Transfer learning
+  - en:Semi-supervised learning
+  - en:Self-supervised learning
+image:
+  key: b885d8ee211b40ea2a794a77.webp
+  w: 800
+  h: 600
+  credit: Biggerj1
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Transfer_learning.svg
+  article: en:Transfer learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.185Z

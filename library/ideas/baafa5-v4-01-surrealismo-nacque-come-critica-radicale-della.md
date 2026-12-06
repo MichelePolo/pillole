@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual era la finalità politica originaria del movimento surrealista di Breton?
   a: Sovvertire lo status quo razionalista, capitalista e repressivo, liberando psiche e società.
+image_subjects:
+  - it:Surrealismo
+  - en:André Breton
+image:
+  key: 0ad0f641dc863db398aa9e06.webp
+  w: 800
+  h: 515
+  credit: Willem den Broeder
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:%22BrainChain%22_Willem_den_Broeder_2001_.png
+  article: it:Surrealismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.194Z

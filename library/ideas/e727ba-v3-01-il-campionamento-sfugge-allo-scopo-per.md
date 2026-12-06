@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il campionamento ha preso strade diverse da quelle previste dai suoi inventori?
   a: Perché gli artisti lo hanno spinto oltre gli usi previsti, trasformandolo in una pratica creativa autonoma.
+image_subjects:
+  - it:Campionamento (musica)
+  - it:Drum machine
+  - it:Mellotron
+image:
+  key: 035b5cced7c28a119c6b644d.webp
+  w: 447
+  h: 271
+  credit: Eriq di Wikipedia in olandese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Roland_TR-808_drum_machine.jpg
+  article: it:Drum machine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.768Z

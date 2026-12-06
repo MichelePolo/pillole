@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Walter Siti, il romanzo perderebbe la sua natura se diventasse soprattutto strumento di educazione civile?
   a: Perché la sua vocazione è destabilizzare i preconcetti e visitare i luoghi oscuri dell'individuo, non affermare valori positivi.
+image_subjects:
+  - it:Walter Siti
+  - it:Romanzo
+image:
+  key: 0063a5bcc3a59cb80d522d07.webp
+  w: 416
+  h: 412
+  credit: . [d] oppia. [d] i.
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Walter_Siti.jpg
+  article: it:Walter Siti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.605Z

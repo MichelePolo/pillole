@@ -20,6 +20,18 @@ quiz:
   a: Perché producono varianti su cui la selezione naturale può agire, favorendo le copie più veloci.
 warnings:
   - corpo di 54 parole (60-120)
+image_subjects:
+  - it:Selezione naturale
+  - en:Natural selection
+  - en:RNA world
+image:
+  key: 6f687e936a88c7a364d71c9f.webp
+  w: 800
+  h: 528
+  credit: User:TimVickers , SVG conversion by User:User_A1
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:CollapsedtreeLabels-simplified.svg
+  article: it:Selezione naturale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.584Z

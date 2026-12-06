@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che modo un'opera esclusa dagli editori può cambiare il canone?
   a: Allargando ciò che il canone può includere e spingendo a rileggere anche le opere già consolidate.
+image_subjects:
+  - en:The Bluest Eye
+  - it:Toni Morrison
+  - en:Toni Morrison
+image:
+  key: 9382f1c3ff2ffef1e4e4f895.webp
+  w: 800
+  h: 1177
+  credit: 'From dust jacket: "Photograph: Bert Andrews"'
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Toni_Morrison_(The_Bluest_Eye_author_portrait).jpg
+  article: en:The Bluest Eye
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.105Z

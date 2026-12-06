@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Secondo Marwecki, perché la Germania ha sostenuto Israele dopo la guerra?
   a: "Per uno scambio pragmatico: aiuti e supporto militare in cambio di una riabilitazione morale e diplomatica."
+image_subjects:
+  - en:Konrad Adenauer
+  - en:Israel–Germany relations
+image:
+  key: cc8f718f2f621a5540b7feae.webp
+  w: 800
+  h: 1106
+  credit: Peter Bouserath
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg
+  article: en:Konrad Adenauer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.362Z

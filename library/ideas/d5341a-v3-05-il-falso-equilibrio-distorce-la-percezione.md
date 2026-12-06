@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché dare lo stesso spazio a posizioni minoritarie può essere fuorviante?
   a: Perché fa sembrare che ci sia un disaccordo serio nella comunità scientifica, anche quando il consenso è quasi unanime.
+image_subjects:
+  - en:False balance
+  - en:Scientific consensus on climate change
+image:
+  key: 2b705d300ab2784a21a37786.webp
+  w: 800
+  h: 501
+  credit: Lord Belbury
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:False_balance_in_climate_science.png
+  article: en:False balance
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

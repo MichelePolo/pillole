@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa è cambiato nelle cerimonie di apertura a partire da Barcellona 1992?
   a: Hanno adottato un formato narrativo lineare, basato su miti e simboli nazionali, invece di puntare solo su scenografie e grandi gruppi.
+image_subjects:
+  - en:1992 Summer Olympics
+  - it:Giochi della XXV Olimpiade
+  - en:Olympic Games
+image:
+  key: b3ee3cbb6f3a3b659109374c.webp
+  w: 800
+  h: 754
+  credit: "Designer of emblem (not including the rings): Josep Maria Trias i Folch"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:1992_Summer_Olympics_logo.svg
+  article: en:1992 Summer Olympics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.431Z

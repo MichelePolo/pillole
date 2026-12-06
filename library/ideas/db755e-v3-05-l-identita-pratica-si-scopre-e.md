@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Che cos'è, secondo l'autore, l'identità pratica?
   a: È la descrizione con cui valutiamo noi stessi e che ci fa ritenere la vita degna di essere vissuta.
+image_subjects:
+  - en:Personal identity
+image_miss: "voce senza immagine libera: en:Personal identity, e voce senza immagine libera: it:Identità personale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.299Z

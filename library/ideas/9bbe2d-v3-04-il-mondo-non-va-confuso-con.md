@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i cavalieri che entrano nel castello di Atlante smettono di cercare?
   a: Perché trovano il simulacro di ciò che desiderano e si fermano, scambiando l'immagine per la realtà.
+image_subjects:
+  - it:Orlando furioso
+  - it:Ludovico Ariosto
+image:
+  key: cb93194169d590649ae3740f.webp
+  w: 546
+  h: 732
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto_1532.jpg
+  article: it:Ludovico Ariosto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.518Z

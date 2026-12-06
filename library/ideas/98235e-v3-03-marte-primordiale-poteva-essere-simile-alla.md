@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale epoca di Marte sarebbe la più favorevole alla vita?
   a: Il Pre-Noachiano, tra circa 4,5 e 4,1 miliardi di anni fa, quando il pianeta era più simile alla Terra.
+image_subjects:
+  - it:Marte (pianeta)
+  - it:Pre-Noachiano
+  - en:Noachian
+image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg · voce senza immagine libera: it:Pre-Noachiano · licenza non ammessa (GFDL): Noachian_Terrain.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.812Z

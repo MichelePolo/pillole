@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che senso il meta-learner basato su LSTM impara ad aggiornare il modello?
   a: Impara a modificare i parametri del modello principale usando piccoli insiemi di esempi, al posto della semplice regola fissa del gradiente.
+image_subjects:
+  - en:Meta-learning (computer science)
+  - en:Long short-term memory
+  - en:Gradient descent
+image:
+  key: 92e4468e60df78035be63825.webp
+  w: 800
+  h: 568
+  credit: Leouscin
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:NN_LSTM-Cell_v2.svg
+  article: en:Long short-term memory
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.333Z

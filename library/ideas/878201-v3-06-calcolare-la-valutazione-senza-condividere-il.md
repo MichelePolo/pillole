@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Cosa viene scambiato tra i nodi di calcolo nel metodo OpenAI ES?
   a: Solo i semi del generatore casuale, non i grandi parametri del modello, che restano locali a ciascun nodo.
+image_subjects:
+  - en:Evolution strategy
+  - en:OpenAI
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.910Z

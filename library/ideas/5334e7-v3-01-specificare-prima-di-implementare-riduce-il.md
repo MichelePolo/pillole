@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, scrivere una specifica iniziale dettagliata è stato utile nelle fasi successive?
   a: Perché ha permesso di revisionare il codice rispetto a decisioni già definite, senza dover riesaminare tutto ogni volta.
+image_subjects:
+  - en:Redis
+image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.450Z

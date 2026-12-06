@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché è riduttivo considerare il gospel soltanto un genere afroamericano?
   a: Perché anche gli evangelici bianchi lo hanno adottato, adattato e politicizzato, rendendolo parte del conservatorismo americano.
+image_subjects:
+  - en:Gospel music
+  - it:Gospel
+  - en:Southern gospel
+image:
+  key: 7d311e89671699ab5c4ae5a2.webp
+  w: 800
+  h: 457
+  credit: Ann Larie Valentine from San Francisco, CA, USA
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Dartmouth_Gospel_Choir_at_the_Gospel_Brunch_(3232282945).jpg
+  article: en:Gospel music
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

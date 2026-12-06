@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché i parametri di un chatbot non sono scritti direttamente dal programmatore?
   a: Perché vengono trovati dalla macchina adattandosi a enormi quantità di esempi, e nessuno saprebbe scriverli a mano.
+image_subjects:
+  - it:Intelligenza artificiale generativa
+  - it:Modello linguistico di grandi dimensioni
+  - it:Rete neurale artificiale
+image_miss: "it:Intelligenza artificiale generativa: immagine già usata da 3 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 3 idee · it:Rete neurale artificiale: immagine già usata da 3 idee"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.262Z

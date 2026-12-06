@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, nella poesia di Sambi, la speranza viene definita un azzardo?
   a: Perché è fragile e priva di fondamento, ma proprio per questo è l'unico terreno su cui abbia senso gettarsi.
+image_subjects:
+  - it:Speranza
+  - en:Hope
+  - it:Mauro Sambi
+image:
+  key: bb47655b286a46f288c08bcf.webp
+  w: 800
+  h: 989
+  credit: Ludwik Stasiak
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludwik_Stasiak_-_Nadzieja.jpg
+  article: it:Speranza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.079Z

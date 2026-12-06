@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la teoria di Chomsky non sostiene pienamente l'innatismo razionalista?
   a: Perché postula capacità innate di apprendimento, non conoscenze di proposizioni possedute dal soggetto.
+image_subjects:
+  - it:Noam Chomsky
+  - en:Universal grammar
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.370Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'artista, perché una cantautrice degli anni Settanta aveva bisogno di un appoggio maschile?
   a: Perché senza un protettore, cioè un compagno o un uomo inserito nell'ambiente, era esposta a chiunque e aveva meno possibilità di lavorare.
+image_subjects:
+  - it:Cantautore
+  - it:Industria discografica
+  - it:Produttore discografico
+image:
+  key: 59561998de0cca3e40755749.webp
+  w: 800
+  h: 566
+  credit: Rowland Scherman
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Joan_Baez_Bob_Dylan.jpg
+  article: en:Singer-songwriter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.320Z

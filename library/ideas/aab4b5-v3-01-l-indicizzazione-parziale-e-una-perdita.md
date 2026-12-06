@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la perdita da indicizzazione parziale non si recupera mai?
   a: Perché ogni adeguamento parziale abbassa la base di calcolo di quelli successivi, quindi la perdita si accumula.
+image_subjects:
+  - it:Pensione
+  - it:Inflazione
+image_miss: "pagina di disambiguazione: it:Pensione · it:Inflazione: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.111Z

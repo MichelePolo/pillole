@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché la teoria della simulazione prevede errori egocentrici nell'attribuire stati mentali agli altri?
   a: Perché usiamo i nostri stati mentali come modello e dobbiamo sforzarci di metterli da parte quando non corrispondono a quelli altrui.
+image_subjects:
+  - en:Egocentric bias
+  - it:Empatia
+image_miss: "voce senza immagine libera: en:Egocentric bias · it:Empatia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

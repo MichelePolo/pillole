@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché imporre il ritiro immediato di prodotti già in commercio può essere controproducente per l’ambiente?
   a: Perché genera rifiuti e distrugge beni ancora utilizzabili, contrastando gli obiettivi della norma.
+image_subjects:
+  - en:Product recall
+  - en:Proportionality (law)
+image:
+  key: 60dea03e4571d7145dc7bc7d.webp
+  w: 800
+  h: 741
+  credit: Cullen328
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Auto_fire_Vallejo_1.jpg
+  article: en:Product recall
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.483Z

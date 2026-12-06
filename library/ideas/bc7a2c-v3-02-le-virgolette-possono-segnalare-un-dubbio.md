@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, le virgolette possono essere ambigue?
   a: Possono indicare un termine tecnico, un cambiamento nel tempo o un dubbio sulla parola, e il lettore deve scegliere quale senso attribuire.
+image_subjects:
+  - it:Virgolette
+  - en:Quotation mark
+image:
+  key: 6c00c3ad0bb629ee3d53b3a5.webp
+  w: 800
+  h: 1152
+  credit: Orzetto di Wikipedia in italiano
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Tipi_di_virgolette.svg
+  article: it:Virgolette
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.602Z

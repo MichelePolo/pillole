@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quali sono le due vie che Henrich e Gil-White individuano per esercitare influenza sociale?
   a: La dominanza, fondata su coercizione e intimidazione, e il prestigio, fondato su competenze apprezzate e comportamento prosociale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.391Z

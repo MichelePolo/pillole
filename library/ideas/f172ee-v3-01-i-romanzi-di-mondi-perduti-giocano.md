@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché i romanzi di mondi perduti esibivano i propri artifici documentari?
   a: Perché il gioco ironico tra resoconto reale e invenzione era il tratto distintivo del genere, che si presentava come documento pur restando fantastico.
+image_subjects:
+  - en:The Lost World (novel)
+  - it:Il mondo perduto
+  - en:Arthur Conan Doyle
+image:
+  key: 08d8e81fc57a6e28c7ab4ca6.webp
+  w: 517
+  h: 682
+  credit: Walter Benington
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png
+  article: en:Arthur Conan Doyle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.388Z

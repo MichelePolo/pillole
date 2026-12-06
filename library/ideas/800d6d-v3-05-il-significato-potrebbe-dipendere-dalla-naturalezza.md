@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la proposta di Lewis sulla naturalezza delle proprietà incontra difficoltà nel caso matematico?
   a: Perché non è chiaro quale nozione di naturalezza valga sia per le proprietà sia per le funzioni matematiche come l'addizione.
+image_subjects:
+  - en:David Lewis (philosopher)
+  - it:David Lewis
+  - en:New riddle of induction
+image:
+  key: 845180533e64367e1189ecfa.webp
+  w: 563
+  h: 784
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:David_Lewis_(1962)_(cropped).webp
+  article: en:David Lewis (philosopher)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.025Z

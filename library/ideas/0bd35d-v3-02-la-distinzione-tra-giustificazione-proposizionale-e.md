@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra giustificazione proposizionale e giustificazione doxastica?
   a: La giustificazione proposizionale riguarda l'avere ragioni appropriate per una credenza, quella doxastica riguarda il tenere la credenza basandosi correttamente su quelle ragioni.
+image_subjects:
+  - en:Epistemic justification
+  - en:Belief
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.920Z

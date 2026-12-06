@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende Jago più inquietante di un cattivo tradizionale?
   a: "La sua indifferenza: il male è un progetto fine a sé stesso, senza una vendetta o uno scopo malvagio preciso."
+image_subjects:
+  - it:Otello (opera)
+  - it:Iago
+  - it:Giuseppe Verdi
+image_miss: "pagina di disambiguazione: it:Otello (opera) · voce senza immagine libera: it:Iago · it:Giuseppe Verdi: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.290Z

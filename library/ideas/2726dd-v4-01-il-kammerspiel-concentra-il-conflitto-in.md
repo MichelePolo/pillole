@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa caratterizza un kammerspiel?
   a: Un dramma intimo ambientato in spazi chiusi, dove il conflitto esplode senza vie di fuga.
+image_subjects:
+  - it:Kammerspiel
+  - en:Kammerspiel
+image_miss: "voce senza immagine libera: it:Kammerspiel, e voce senza immagine libera: en:Chamber play · voce senza immagine libera: en:Chamber play"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.170Z

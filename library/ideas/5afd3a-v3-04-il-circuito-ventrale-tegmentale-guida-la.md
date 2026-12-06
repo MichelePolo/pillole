@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa dimostra la stimolazione di questo circuito su un sapore non calorico?
   a: Che è sufficiente a far preferire quel sapore, quindi il circuito causa l'apprendimento.
+image_subjects:
+  - en:Ventral tegmental area
+  - it:Dopamina
+  - en:Nucleus accumbens
+image:
+  key: 59223ed683e7623e6f237a1c.webp
+  w: 800
+  h: 450
+  credit: scientificanimations.com
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Mid-Brain_Different_Parts.jpg
+  article: en:Ventral tegmental area
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.337Z

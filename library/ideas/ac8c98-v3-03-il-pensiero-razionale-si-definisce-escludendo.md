@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale differenza fa Foucault tra il sognatore e il folle che si crede di vetro?
   a: Il sognatore ha quell'immagine senza trarne conclusioni, mentre il folle ne deduce fragilità e comportamenti di conseguenza.
+image_subjects:
+  - it:Cartesio
+  - it:Michel Foucault
+  - en:Madness and Civilization
+image:
+  key: 415ec8397a63bcd132af3c29.webp
+  w: 800
+  h: 979
+  credit: Da Frans Hals
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg
+  article: it:Cartesio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.573Z

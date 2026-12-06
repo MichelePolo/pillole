@@ -27,6 +27,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, un LLM non risolve il problema del grounding dei simboli?
   a: Perché non ha accesso diretto al mondo e lavora solo su contenuti già ancorati da esseri umani, ereditandone il significato senza possederlo.
+image_subjects:
+  - en:Symbol grounding problem
+  - en:Large language model
+  - it:Luciano Floridi
+image_miss: "voce senza immagine libera: en:Symbol grounding problem · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Luciano Floridi: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.003Z

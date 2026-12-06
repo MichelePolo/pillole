@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che cosa la serialità si oppone alla tradizione epifanica?
   a: La serialità distribuisce l'apparizione del senso nel tempo, invece di concentrarlo in un istante privilegiato e isolato.
+image_subjects:
+  - it:Epifania (letteratura)
+  - it:James Joyce
+  - en:Epiphany (feeling)
+image:
+  key: ff1c15406731c329573211f0.webp
+  w: 800
+  h: 1214
+  credit: "James_Joyce_by_Alex_Ehrenzweig,_1915_restored.jpg : * James_Joyce_by_Alex_Ehrenzweig,_1915.jpg : Alex Ehrenzweig deri…"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915_cropped.jpg
+  article: it:James Joyce
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.579Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Cosa offre il monitoraggio continuo rispetto a un audit periodico?
   a: Fornisce evidenze aggiornate sul comportamento del sistema tra una verifica e l'altra, invece di una fotografia statica.
+image_subjects:
+  - en:Quality control
+  - en:Statistical process control
+  - en:Concept drift
+image:
+  key: f370a406401eb7ffa786085d.webp
+  w: 800
+  h: 486
+  credit: DeminJanu
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Example_Control_Chart_-_DSE_Si_Etch.jpg
+  article: en:Statistical process control
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.406Z

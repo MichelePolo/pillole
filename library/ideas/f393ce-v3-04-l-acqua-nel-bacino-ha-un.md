@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un'offerta idroelettrica alta non è di per sé un indizio di abuso?
   a: Perché usare l'acqua oggi significa non averla domani, quando il prezzo potrebbe essere più alto.
+image_subjects:
+  - it:Centrale idroelettrica
+  - en:Hydroelectric power
+image:
+  key: b09325546cdfe9fa686aa08c.webp
+  w: 800
+  h: 521
+  credit: Ra Boe / Wikipedia
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Lago_di_Campotosto_2015_by-RaBoe_002.jpg
+  article: it:Centrale idroelettrica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.276Z

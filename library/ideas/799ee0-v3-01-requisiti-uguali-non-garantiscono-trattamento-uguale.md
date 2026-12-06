@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché due persone con gli stessi requisiti possono ricevere risposte diverse?
   a: Perché la discrezionalità di chi risponde può introdurre trattamenti diversi, anche quando le regole amministrative sono le stesse.
+image_subjects:
+  - it:Discriminazione
+  - en:Discrimination
+image:
+  key: 4f793b9e558d8411125032cf.webp
+  w: 800
+  h: 538
+  credit: Russell Lee / Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal,_Oklahoma_City,_Oklahoma_by_Russell_Lee.jpg
+  article: en:Discrimination
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.900Z

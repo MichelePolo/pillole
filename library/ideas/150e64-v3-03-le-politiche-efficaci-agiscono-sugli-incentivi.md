@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il principio alla base delle riforme agricole proposte dagli autori?
   a: Far ricadere sui produttori o sui consumatori i costi di produzione che oggi pesano sulla società, usando incentivi economici.
+image_subjects:
+  - en:Agricultural subsidy
+  - en:Common Agricultural Policy
+image:
+  key: adede63cb766f8e255a1aad0.webp
+  w: 800
+  h: 525
+  credit: Bob Nichols
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Agricultural_machinery.jpg
+  article: en:Agricultural subsidy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.006Z

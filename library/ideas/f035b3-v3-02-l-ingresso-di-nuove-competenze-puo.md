@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Quando, secondo i dati presentati, l'occupazione tende ad aumentare dopo un passaggio di controllo?
   a: Quando il controllo passa a soggetti esterni alla famiglia, che portano nuove competenze e risorse.
+image_subjects:
+  - en:Family business
+image_miss: "voce senza immagine libera: en:Family business, e voce senza immagine libera: it:Impresa familiare"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.939Z

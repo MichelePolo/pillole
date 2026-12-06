@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché un test del DNA non basta a dimostrare un'appartenenza indigena?
   a: Perché l'appartenenza si determina attraverso legami di parentela e comunità tribale, non attraverso tracce genetiche remote.
+image_subjects:
+  - en:Genetic genealogy
+image_miss: "voce senza immagine libera: en:Genetic genealogy"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.140Z

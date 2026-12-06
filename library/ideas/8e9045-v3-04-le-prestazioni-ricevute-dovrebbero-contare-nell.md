@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i benefici già ricevuti dovrebbero entrare nel calcolo dell'Isee?
   a: Perché così l'indicatore riflette le risorse aggiuntive effettivamente ottenute, evitando che famiglie identiche ricevano trattamenti molto diversi.
+image_subjects:
+  - it:Indicatore della situazione economica equivalente
+  - it:Istituto nazionale della previdenza sociale
+image:
+  key: 52d97f0ac402f72676b36f2d.webp
+  w: 800
+  h: 944
+  credit: Istituto nazionale della previdenza sociale
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:INPS_logo_2023.svg
+  article: it:Istituto Nazionale della Previdenza Sociale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.007Z

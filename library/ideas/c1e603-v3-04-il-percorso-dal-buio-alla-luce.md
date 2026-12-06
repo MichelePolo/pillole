@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Come viene descritta la Quarta sinfonia rispetto alle due precedenti?
   a: È luminosa e ottimista, nata dalla gioia di emergere dagli orrori della guerra, in contrasto con la cupezza delle sinfonie precedenti.
+image_subjects:
+  - it:Arthur Honegger
+image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.106Z

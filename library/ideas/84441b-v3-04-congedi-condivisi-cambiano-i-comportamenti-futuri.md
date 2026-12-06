@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale effetto di lungo periodo si attribuisce al congedo riservato ai padri, secondo la tesi riportata?
   a: Che i padri continuano a dedicare molte più ore settimanali alla cura dei figli anche dopo il congedo.
+image_subjects:
+  - en:Caroline Criado Perez
+  - it:Congedo di paternità
+image:
+  key: ae28659ea771893cd1cd14e6.webp
+  w: 786
+  h: 978
+  credit: Open Data Institute Knowledge for Everyone c/o:Paul Clarke
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Caroline_Criado-Perez_2019.jpg
+  article: en:Caroline Criado Perez
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.183Z

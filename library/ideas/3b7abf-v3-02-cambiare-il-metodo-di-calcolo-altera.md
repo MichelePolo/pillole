@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un cambio di metodo di calcolo può rendere un obiettivo raggiungibile senza ridurre davvero le emissioni?
   a: Perché la nuova definizione include e esclude settori diversi, così il risultato numerico cambia anche se le emissioni reali non calano abbastanza.
+image_subjects:
+  - en:Carbon intensity
+  - en:Paris Agreement
+image:
+  key: 576b5e60be2ddcce5ff0081a.webp
+  w: 800
+  h: 527
+  credit: Our World In Data
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Carbon_intensity_electricity,_World,_2024_(cropped).svg
+  article: en:Emission intensity
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.799Z

@@ -20,6 +20,10 @@ quiz:
   a: Perché la latenza accodata nello stack di rete e del kernel, fuori dal codice del servizio, non compare nelle metriche lato server.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Latency (engineering)
+  - en:Linux kernel
+image_miss: "voce senza immagine libera: en:Latency (engineering), e voce senza immagine libera: it:Latenza · licenza non ammessa (Attribution): Tux.svg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.261Z

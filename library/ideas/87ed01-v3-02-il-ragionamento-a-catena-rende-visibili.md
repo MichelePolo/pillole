@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio del ragionamento a catena rispetto a una risposta immediata?
   a: Permette di usare una quantità di calcolo variabile, adattata alla difficoltà del problema, prima di produrre la risposta.
+image_subjects:
+  - en:Chain-of-thought prompting
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

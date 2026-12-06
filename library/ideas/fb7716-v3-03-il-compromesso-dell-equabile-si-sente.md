@@ -22,6 +22,17 @@ quiz:
   a: Perché solo un ascoltatore allenato riesce a percepire la differenza tra gli intervalli equabili e quelli della scala naturale.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Gottfried Leibniz
+  - it:Temperamento equabile
+image:
+  key: f1972937579fdfbcdd2d83c2.webp
+  w: 600
+  h: 724
+  credit: Andreas Scheits
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Leibniz_Hannover.jpg
+  article: it:Gottfried Wilhelm von Leibniz
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

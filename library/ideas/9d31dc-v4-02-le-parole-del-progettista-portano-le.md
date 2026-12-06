@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa conservano le parole di un progettista accanto ai suoi oggetti?
   a: La traccia delle domande da cui quegli oggetti sono nati.
+image_subjects:
+  - en:ADI Design Museum
+  - it:ADI Design Museum
+image:
+  key: 257113931d9406ab2c6b1b84.webp
+  w: 800
+  h: 600
+  credit: DeLo 99
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:ADI_Design_Museum.jpg
+  article: en:ADI Design Museum
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.945Z

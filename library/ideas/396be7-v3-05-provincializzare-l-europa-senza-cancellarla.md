@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nel testo, provincializzare l'Europa?
   a: Considerare la prospettiva europea come una prospettiva tra le altre, senza farne il centro naturale della storia globale.
+image_subjects:
+  - en:Provincializing Europe
+  - it:Dipesh Chakrabarty
+  - it:Eurocentrismo
+image:
+  key: a4f4cfb1d0986efc1182247d.webp
+  w: 800
+  h: 814
+  credit: Sebastian C. Adams
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Adams_Synchronological_Chart,_1881_(cropped).jpg
+  article: en:Eurocentrism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.984Z

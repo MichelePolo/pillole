@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Da quale materiale si produceva la carta prima dell'uso del legno come fonte di polpa?
   a: Da stracci di lino usati, riciclati e trasformati in carta.
+image_subjects:
+  - it:Lino
+  - it:Carta
+  - en:Bookbinding
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la sola analisi delle sequenze genetiche non bastava a capire la proteina?
   a: Perché le sequenze mostrano la struttura della proteina, non il suo comportamento, che va verificato sperimentalmente.
+image_subjects:
+  - en:Xenopus
+  - it:Retinale
+  - it:Vitamina A
+image:
+  key: fe744f75ef35998aee549e87.webp
+  w: 800
+  h: 382
+  credit: Jynto
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Retinal_3D_ball.png
+  article: it:Retinale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.373Z

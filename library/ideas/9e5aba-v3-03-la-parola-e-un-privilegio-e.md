@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la parola può essere sia una risorsa sia un peso nelle relazioni?
   a: Perché offre un campo espressivo illimitato, ma spesso ricade in modo sproporzionato sulle donne come lavoro relazionale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.696Z

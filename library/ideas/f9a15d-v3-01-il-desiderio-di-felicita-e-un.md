@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Horkheimer, il desiderio di felicità è il punto di partenza della teoria sociale?
   a: Perché è un fatto naturale che non richiede giustificazioni e che rivela la sofferenza reale da cui la teoria deve partire.
+image_subjects:
+  - it:Max Horkheimer
+  - it:Teoria critica
+  - it:Scuola di Francoforte
+image:
+  key: 1ac990de42283be733c221cd.webp
+  w: 800
+  h: 599
+  credit: Jjshapiro di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:AdornoHorkheimerHabermasbyJeremyJShapiro2.png
+  article: it:Max Horkheimer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.020Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa fece prevalere Bickerdyke sul grado di Sherman?
   a: La sua competenza, riconosciuta anche da un generale che aveva ogni vantaggio formale.
+image_subjects:
+  - en:Mary Ann Bickerdyke
+  - en:William Tecumseh Sherman
+image:
+  key: db7d5875436b7018773ef619.webp
+  w: 800
+  h: 1001
+  credit: Mathew Benjamin Brady
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gen._William_T._Sherman_-_NARA_-_525970.jpg
+  article: en:William Tecumseh Sherman
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.393Z

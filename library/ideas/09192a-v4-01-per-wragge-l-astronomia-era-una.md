@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa intendeva Wragge quando definiva l'astronomia una religione universale?
   a: Una scienza capace di sollevare la mente oltre ciò che è finito, unendo lo studio del cosmo e la spiritualità.
+image_subjects:
+  - en:Clement Lindley Wragge
+  - en:Auckland War Memorial Museum
+image:
+  key: 306bceff8b308928f05844e4.webp
+  w: 664
+  h: 1000
+  credit: Sir Harold Nicholas
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Clement_Wragge,_circa_1901.JPG
+  article: en:Clement Lindley Wragge
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.229Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale ruolo assunse Sirani nella bottega di famiglia dopo la malattia del padre?
   a: Ne assunse la guida e si occupò delle finanze, sostenendo il padre e le sorelle.
+image_subjects:
+  - it:Elisabetta Sirani
+  - en:Elisabetta Sirani
+image:
+  key: a079457138145f03b2ada7f4.webp
+  w: 595
+  h: 861
+  credit: Da Elisabetta Sirani
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Siraniportrait_stich.JPG
+  article: it:Elisabetta Sirani
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.886Z

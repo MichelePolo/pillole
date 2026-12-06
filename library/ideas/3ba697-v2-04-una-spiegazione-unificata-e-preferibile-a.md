@@ -21,6 +21,17 @@ quiz:
   a: Perché fornire una spiegazione unificata è in generale una virtù teorica, quindi è una ragione pro tanto per preferirla.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Occam's razor
+  - en:Infinite regress
+image:
+  key: 29cf41ab779a6c03a90433ba.webp
+  w: 800
+  h: 417
+  credit: "Original work: Jennifer Garcia ( User:Reverie ) Derivative work: User:Pbroks13 Derivative work of derivative work: Us…"
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Infinite_regress_of_homunculus.svg
+  article: en:Infinite regress
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.256Z

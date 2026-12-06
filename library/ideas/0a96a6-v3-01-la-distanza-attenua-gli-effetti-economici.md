@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo lo studio, i Paesi vicini al conflitto subiscono un impatto economico maggiore?
   a: Perché la guerra si propaga attraverso reti commerciali, energetiche e finanziarie che si indeboliscono con la distanza, quindi la vicinanza aumenta l'esposizione.
+image_subjects:
+  - it:Guerra in Ucraina
+  - en:Russian invasion of Ukraine
+image:
+  key: f88c52038a542ab175804ce9.webp
+  w: 800
+  h: 538
+  credit: Viewsridge
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:2022_Russian_invasion_of_Ukraine.svg
+  article: it:Invasione russa dell'Ucraina del 2022
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.978Z

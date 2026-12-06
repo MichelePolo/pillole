@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le utopie socialiste dell'Ottocento usavano spesso immagini di natura e abbondanza?
   a: Perché il futuro desiderato veniva immaginato come un'età di abbondanza e armonia, espressa con simboli naturali e agricoli invece che con l'industria.
+image_subjects:
+  - it:Walter Crane
+  - en:Walter Crane
+  - it:Cerere
+image:
+  key: 38f79569996bbf730800bede.webp
+  w: 389
+  h: 515
+  credit: Frederick Hollyer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walter_crane_small.jpg
+  article: it:Walter Crane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.113Z

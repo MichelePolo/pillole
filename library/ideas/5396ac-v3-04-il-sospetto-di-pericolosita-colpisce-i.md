@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le categorie colpite dalla repressione sono scelte in modo arbitrario?
   a: Perché il vero bersaglio è la differenza che portano, cioè il fatto di non essere omologate al modello di governo e di Stato.
+image_subjects:
+  - it:Daspo
+image_miss: "voce senza immagine libera: it:Daspo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.010Z

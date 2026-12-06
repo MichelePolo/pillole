@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Cosa intende Weber con carisma, secondo la fonte, e perché l'autore lo considera importante?
   a: È la forza creativa e rivoluzionaria della storia, da cui nascono le istituzioni; l'autore lo considera il motore del progresso, al posto dei processi evolutivi impersonali.
+image_subjects:
+  - en:Max Weber
+  - it:Carisma
+  - en:Charisma
+image_miss: "en:Max Weber: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Carisma, e voce senza immagine libera: en:Charisma · voce senza immagine libera: en:Charisma, e voce senza immagine libera: it:Carisma"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.401Z

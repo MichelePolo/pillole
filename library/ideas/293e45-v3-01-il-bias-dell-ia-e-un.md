@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera il bias dei modelli generativi un bug e non una caratteristica accettabile?
   a: Perché produce output opposti a quelli richiesti dall'utente, come farebbe un qualsiasi software difettoso, e dovrebbe quindi essere trattato come tale.
+image_subjects:
+  - en:Algorithmic bias
+  - en:Software bug
+  - en:ChatGPT
+image:
+  key: baff511bc14ce8b225be3e5d.webp
+  w: 800
+  h: 793
+  credit: OpenAI
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
+  article: en:ChatGPT
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.653Z

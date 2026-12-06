@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché chiedere consiglio a un esperto non sempre risolve il problema di scegliere un buon prodotto?
   a: Perché per capire se il consiglio è affidabile bisogna già avere una competenza nel settore, che il consumatore spesso non ha.
+image_subjects:
+  - en:Air conditioning
+image:
+  key: 446cde1507862da1fbd2e5fd.webp
+  w: 800
+  h: 468
+  credit: Dinkun Chen
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg
+  article: en:Air conditioning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.435Z

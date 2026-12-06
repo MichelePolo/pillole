@@ -20,6 +20,8 @@ quiz:
   a: Quando le spiegazioni sono trasmissive, cioè la proprietà dell'elemento successivo contribuisce a spiegare quella del precedente.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.256Z

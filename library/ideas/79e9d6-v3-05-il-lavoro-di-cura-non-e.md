@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro di riproduzione sociale, secondo il testo, viene trascurato dagli investimenti?
   a: Perché non è legato alla produttività e alla vendita di beni o servizi, quindi non attira capitali.
+image_subjects:
+  - it:Lavoro di cura
+  - en:Care work
+image:
+  key: e83fd60dbe17ef562f503faa.webp
+  w: 800
+  h: 1055
+  credit: "https://wellcomeimages.org/indexplus/obf_images/ce/f5/b53448d2565ed09020c3628ff448.jpg Gallery: https://wellcomeimage…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:A_female_servant_holds_a_small_child_whilst_its_fashionably_Wellcome_V0015091.jpg
+  article: it:Lavoro di cura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.121Z

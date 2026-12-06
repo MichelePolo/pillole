@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, pace e tutela ambientale non si possono affrontare separatamente?
   a: Perché la sicurezza armata e lo sviluppo fossile derivano dallo stesso paradigma di dominio, estrazione e competizione, quindi vanno contrastati insieme.
+image_subjects:
+  - en:Climate change
+  - en:Ecological economics
+  - en:Disarmament
+image:
+  key: 8d20e9c1e02f59c342a7be92.webp
+  w: 800
+  h: 842
+  credit: "Д.Ильин : vectorization, translation"
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Diagram_of_natural_resource_flows-en.svg
+  article: en:Ecological economics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.261Z

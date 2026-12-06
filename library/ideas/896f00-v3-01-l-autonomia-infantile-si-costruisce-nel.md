@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'autonomia è importante nell'infanzia?
   a: Perché è il motore con cui il bambino costruisce identità, fiducia in sé e competenze come pensiero critico e problem solving.
+image_subjects:
+  - it:Smartphone
+  - it:Infanzia
+image:
+  key: 2ac68650bb523ec29cc43d08.webp
+  w: 800
+  h: 533
+  credit: Sage Ross
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
+  article: en:Smartphone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.942Z

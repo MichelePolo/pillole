@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'effetto a catena della sindrome di Kessler può restare nascosto per anni?
   a: Perché un singolo evento genera pochi detriti e il loro effetto si accumula lentamente, senza conseguenze immediate evidenti.
+image_subjects:
+  - en:Kessler syndrome
+  - it:Detriti spaziali
+  - en:Low Earth orbit
+image:
+  key: fdeb7cb2cf578980b4adadb0.webp
+  w: 800
+  h: 640
+  credit: NASA image
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
+  article: en:Kessler syndrome
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.670Z

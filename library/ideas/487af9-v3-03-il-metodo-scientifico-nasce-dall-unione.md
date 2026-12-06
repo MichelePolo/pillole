@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale elemento distingue lo scienziato sperimentale moderno dal dotto medievale?
   a: Convalida le teorie con esperimenti effettuati con strumenti, fondendo teoria e tecnica.
+image_subjects:
+  - it:Galileo Galilei
+  - it:Rivoluzione scientifica
+  - it:Metodo scientifico
+image:
+  key: 7ef5490708698056282fbca4.webp
+  w: 800
+  h: 947
+  credit: Justus Sustermans
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg
+  article: it:Galileo Galilei
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.902Z

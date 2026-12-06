@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale tipo di informazione tende a trovarsi negli strati alti di un modello linguistico bidirezionale?
   a: Quella semantica, cioè legata al significato, mentre quella sintattica sta negli strati bassi.
+image_subjects:
+  - en:ELMo
+  - en:Word embedding
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.148Z

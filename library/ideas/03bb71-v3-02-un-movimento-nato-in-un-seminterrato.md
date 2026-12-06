@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la costruzione di telescopi è diventata una pratica diffusa tra gli amatori e non solo per pochi?
   a: Perché Porter insegnò la tecnica a un gruppo di persone, rendendo accessibile una pratica che i telescopi commerciali, costosi, riservavano a pochi.
+image_subjects:
+  - en:Stellafane
+  - en:Russell W. Porter
+image:
+  key: 12a8322837b540faafbab9ec.webp
+  w: 800
+  h: 600
+  credit: Tkeator
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Stellafane_Observatory.JPG
+  article: en:Stellafane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.131Z

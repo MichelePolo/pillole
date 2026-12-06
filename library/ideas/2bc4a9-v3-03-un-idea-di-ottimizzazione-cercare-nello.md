@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché rendere il design dell'harness uno spazio di ricerca eseguibile è utile?
   a: Perché permette a un agente di programmazione forte di esplorare e migliorare sistematicamente le scelte di design, come farebbe un ingegnere umano.
+image_subjects:
+  - it:Ottimizzazione matematica
+  - it:Intelligenza artificiale
+image_miss: "voce inesistente: it:Ottimizzazione matematica · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.591Z

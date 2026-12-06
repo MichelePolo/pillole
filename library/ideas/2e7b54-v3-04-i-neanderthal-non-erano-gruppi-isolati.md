@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa suggeriscono i genomi di Neanderthal europei sulla loro organizzazione sociale?
   a: Che alcuni gruppi erano più ampi e collegati tra loro di quanto si ipotizzava, e non piccole famiglie isolate.
+image_subjects:
+  - it:Uomo di Neanderthal
+  - en:Neanderthal
+image_miss: "it:Uomo di Neanderthal: immagine già usata da un'idea della stessa fonte · en:Neanderthal: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.120Z

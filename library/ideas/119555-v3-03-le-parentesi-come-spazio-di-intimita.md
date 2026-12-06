@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Perché le parentesi possono creare un rapporto di intimità tra autore e lettore?
   a: Perché isolano le parole più delicate e obbligano il lettore a un movimento di avanti e indietro che lo coinvolge nel pensiero dell'autore.
+image_subjects:
+  - it:Parentesi
+  - en:Parenthesis
+  - en:Typography
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.825Z

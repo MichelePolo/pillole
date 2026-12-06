@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale capacità innata attribuisce Dehaene al cervello umano, secondo la sua tesi sulla geometria?
   a: Un'intuizione innata di spazio e di numero, presente fin dalla nascita.
+image_subjects:
+  - en:Stanislas Dehaene
+  - en:Parietal lobe
+image:
+  key: c48d31e6923ef473cf088a6b.webp
+  w: 800
+  h: 1028
+  credit: Per Henning/NTNU
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Stanislas_Dehaene_2014.jpg
+  article: en:Stanislas Dehaene
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.652Z

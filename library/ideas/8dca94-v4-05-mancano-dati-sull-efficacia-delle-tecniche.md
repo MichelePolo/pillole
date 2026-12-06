@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché è difficile decidere quali misure adottare contro l'ibridazione?
   a: Mancano dati sull'efficacia delle diverse tecniche di gestione dell'ibridazione causata dall'uomo.
+image_subjects:
+  - it:Lupo
+  - en:Gray wolf
+  - it:Cane
+image:
+  key: 881a80b34b7a2acf8591e696.webp
+  w: 800
+  h: 619
+  credit: User:Mas3cf
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg
+  article: en:Wolf
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.150Z

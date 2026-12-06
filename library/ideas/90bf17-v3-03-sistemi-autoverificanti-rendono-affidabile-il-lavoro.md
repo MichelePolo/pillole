@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale caratteristica deve avere un problema perché l'IA sia utile in modo efficace, secondo l'autore?
   a: Deve essere possibile costruire un sistema, anche solo parzialmente, che verifichi automaticamente il risultato e che un umano possa predisporre con poco tempo.
+image_subjects:
+  - en:Fuzzing
+  - en:Property testing
+  - it:Intelligenza artificiale generativa
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.616Z

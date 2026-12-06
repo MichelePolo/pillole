@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché due rivelatori collegati a un divisore di fascio non possono scattare contemporaneamente se la sorgente emette un solo fotone?
   a: Perché un fotone singolo non può dividersi, quindi prende un solo percorso e fa scattare un solo rivelatore.
+image_subjects:
+  - en:Beam splitter
+  - it:Fotone
+  - en:Hanbury Brown and Twiss effect
+image:
+  key: 98b86b6f166536da337f424c.webp
+  w: 800
+  h: 603
+  credit: MikeRun
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Beam-splitter.svg
+  article: en:Beam splitter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.961Z

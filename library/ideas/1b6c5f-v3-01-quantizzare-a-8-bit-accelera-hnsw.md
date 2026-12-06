@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la quantizzazione per vettore basata sul massimo valore assoluto rende veloce il calcolo della similarità coseno?
   a: Perché il prodotto scalare si può calcolare con moltiplicazioni intere e poi riportare al valore reale con un unico fattore di scala.
+image_subjects:
+  - en:Hierarchical navigable small world
+  - en:Vector quantization
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.325Z

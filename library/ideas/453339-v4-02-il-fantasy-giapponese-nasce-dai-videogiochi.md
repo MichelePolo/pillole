@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che ruolo hanno avuto i videogiochi nella nascita del fantasy giapponese?
   a: Hanno aperto la strada alle opere fantasy autoctone, più delle traduzioni di opere occidentali.
+image_subjects:
+  - it:The Legend of Zelda
+  - en:The Legend of Zelda
+image:
+  key: 32194b7e64ecf2c2cb7b78e4.webp
+  w: 800
+  h: 318
+  credit: Nintendo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Zelda_2017.svg
+  article: en:The Legend of Zelda
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.186Z

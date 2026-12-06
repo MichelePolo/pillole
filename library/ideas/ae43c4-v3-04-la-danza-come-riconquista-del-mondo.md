@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la danza della protagonista è un tentativo di riconquista?
   a: Perché attraverso il suono e la musica senza parole ricostruisce un mondo interiore che le parole dei genitori hanno frantumato.
+image_subjects:
+  - en:Symphony No. 5 (Mahler)
+  - en:Gustav Mahler
+  - it:Danza
+image:
+  key: 6e89e9476fb136c2ddf01c25.webp
+  w: 800
+  h: 955
+  credit: Moritz Nähr
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
+  article: en:Symphony No. 5 (Mahler)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.659Z

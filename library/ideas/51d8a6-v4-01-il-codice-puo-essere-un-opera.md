@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il creatore di Redis considera il codice più un'opera che uno strumento?
   a: Perché lo considera un mezzo per esprimersi, mentre l'utilità pratica è solo un effetto collaterale.
+image_subjects:
+  - it:Redis
+  - en:Salvatore Sanfilippo
+  - it:Programmazione informatica
+image:
+  key: b383689e589ed0f1b7497875.webp
+  w: 800
+  h: 545
+  credit: User:K.lee
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
+  article: it:Programmazione (informatica)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.419Z

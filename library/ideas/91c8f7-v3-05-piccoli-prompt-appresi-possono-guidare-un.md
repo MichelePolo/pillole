@@ -20,6 +20,11 @@ quiz:
   a: Costano molto meno in calcolo e permettono di adattare un modello congelato a più compiti, competendo con il fine-tuning sui modelli grandi.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Prompt tuning
+  - en:Large language model
+  - en:GPT-3
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

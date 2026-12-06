@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il vero obiettivo della democrazia secondo il testo?
   a: "Non l'unanimità, ma la convivenza: civilizzare il conflitto senza eliminarlo."
+image_subjects:
+  - it:Democrazia
+  - it:Conflitto sociale
+image:
+  key: a647ce8ee75e65a5e86797ab.webp
+  w: 800
+  h: 406
+  credit: Wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Democracy_Index_2022.svg
+  article: it:Democrazia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.329Z

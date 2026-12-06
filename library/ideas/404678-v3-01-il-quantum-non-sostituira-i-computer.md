@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Per quali classi di problemi è pensato il computer quantistico?
   a: Per la simulazione di materiali e molecole, alcuni problemi di ottimizzazione e la rottura di algoritmi crittografici a chiave pubblica.
+image_subjects:
+  - it:Computer quantistico
+  - en:Quantum computing
+image:
+  key: 32c9a594180d464f45cc1b2b.webp
+  w: 800
+  h: 1200
+  credit: Ragsxl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg
+  article: it:Computer quantistico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.697Z

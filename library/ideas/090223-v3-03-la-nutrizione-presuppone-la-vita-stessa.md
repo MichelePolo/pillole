@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Aristotele, non si può definire la vita come capacità di nutrirsi?
   a: Perché il nutrimento è definito in rapporto alla vita, quindi la definizione diventerebbe circolare.
+image_subjects:
+  - it:De anima
+  - it:Aristotele
+image:
+  key: 8db29d6a3b43890aa27a6af9.webp
+  w: 800
+  h: 1071
+  credit: Da Lisippo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg
+  article: it:Aristotele
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.537Z

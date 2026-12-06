@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la perdita di un futuro credibile rende difficile anche vivere il presente?
   a: Perché senza un'immagine del futuro diventa difficile definire il presente e immaginare ciò che verrà.
+image_subjects:
+  - en:Capitalist Realism
+  - it:Mark Fisher
+image:
+  key: ac28e5ef5f5e940df425df12.webp
+  w: 386
+  h: 427
+  credit: MACBA
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Mark_fisher.jpg
+  article: it:Mark Fisher
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.538Z

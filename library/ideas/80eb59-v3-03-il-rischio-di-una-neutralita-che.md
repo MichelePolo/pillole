@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la neutralità di un osservatore può non essere innocente?
   a: Perché può nascondere pregiudizi e privilegi del proprio ambiente sociale, lasciandoli senza critica.
+image_subjects:
+  - en:Franz Hessel
+  - it:Flâneur
+  - it:Berlino
+image:
+  key: 778d9bad9770965fab393294.webp
+  w: 517
+  h: 819
+  credit: Paul Gavarni
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rosler-LeFlaneur.jpg
+  article: it:Flâneur
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.386Z

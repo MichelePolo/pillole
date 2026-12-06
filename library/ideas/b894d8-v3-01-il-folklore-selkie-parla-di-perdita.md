@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore la leggenda selkie può aiutare a gestire relazioni difficili?
   a: Perché mostra come restare in rapporto con una persona cara che se n'è andata e ci ha fatto del male, anche quando non c'è possibilità di riconciliazione.
+image_subjects:
+  - en:Selkie
+  - it:Selkie
+image_miss: "immagine troppo piccola (226 px): Faroese_stamp_585_the_seal_woman.jpg · immagine troppo piccola (227 px): Faroese_stamp_579_the_seal_woman.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.966Z

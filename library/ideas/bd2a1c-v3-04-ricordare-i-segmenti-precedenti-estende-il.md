@@ -20,6 +20,11 @@ quiz:
   a: Riutilizza gli stati nascosti dei segmenti precedenti come memoria, permettendo al modello di considerare informazioni di segmenti più lontani.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Transformer-XL
+  - en:Transformer (deep learning architecture)
+  - en:Attention (machine learning)
+image_miss: "voce inesistente: en:Transformer-XL · en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · en:Attention (machine learning): immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.451Z

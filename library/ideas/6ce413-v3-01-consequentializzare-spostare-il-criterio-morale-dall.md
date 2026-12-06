@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia, nel consequentializzare, rispetto all'utilitarismo classico?
   a: Si cambia il modo di ordinare i risultati, mantenendo però l'idea che la permissibilità di un atto dipenda solo dal suo risultato.
+image_subjects:
+  - it:Consequenzialismo
+  - en:Consequentialism
+image_miss: "voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism · voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.591Z

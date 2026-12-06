@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Da dove nasce l'armonia in una composizione dodecafonica?
   a: Dal gioco polifonico delle linee melodiche, affidato alla sensibilità del compositore invece che a regole fisse.
+image_subjects:
+  - it:Contrappunto
+  - en:Counterpoint
+  - it:Musica fiamminga
+image:
+  key: 327dc0119399dce25e35ba98.webp
+  w: 719
+  h: 592
+  credit: Memoryboy
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:BachFugueBar.png
+  article: it:Contrappunto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.929Z

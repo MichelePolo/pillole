@@ -22,6 +22,18 @@ quiz:
   a: Nella vita quotidiana delle persone, attraverso il modo di vivere insieme e le decisioni collettive, più che nella firma di un accordo.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - it:Pace
+  - it:Autodeterminazione
+  - it:Cooperativa
+image:
+  key: cc3e048cacf3c4ff6ef0ecc0.webp
+  w: 800
+  h: 800
+  credit: Kwamikagami
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Peace_symbol_(fixed_width).svg
+  article: it:Pace
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

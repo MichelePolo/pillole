@@ -22,6 +22,8 @@ quiz:
   a: Perché gli agenti usano la tecnica in modo superficiale, scrivendo i test abituali dentro il framework indicato, senza sfruttare ciò che rende la tecnica utile.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.347Z

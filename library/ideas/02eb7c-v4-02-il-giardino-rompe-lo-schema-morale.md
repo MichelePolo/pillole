@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che cosa il Giardino delle delizie terrestri si differenzia dagli altri trittici di Bosch?
   a: Pur avendo anch'esso il paradiso a sinistra e l'inferno a destra, non costruisce una narrazione moralizzante da sinistra a destra.
+image_subjects:
+  - it:Il giardino delle delizie terrestri
+  - it:Hieronymus Bosch
+  - it:Trittico
+image:
+  key: 8186a4b82b00137821dee6dc.webp
+  w: 800
+  h: 1068
+  credit: Cornelis Cort
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hieronymo_Boschio_pictori.jpg
+  article: it:Hieronymus Bosch
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.168Z

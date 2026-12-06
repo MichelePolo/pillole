@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra aspettare e attendere secondo il testo?
   a: Aspettare è una condizione di partenza subita, mentre attendere è una posizione attiva e una tensione verso ciò che può trascenderci.
+image_subjects:
+  - en:Waiting
+  - it:Attesa
+  - en:Hope
+image:
+  key: c108ce1ac2613004e49098ee.webp
+  w: 800
+  h: 533
+  credit: Ahill34
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hopeful.jpg
+  article: en:Hope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.734Z

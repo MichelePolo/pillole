@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come viene riletto l'esperimento di Milgram alla luce di ricerche successive?
   a: Come collaborazione spesso volontaria di persone con tratti di diligenza e disponibilità, più che come obbedienza cieca.
+image_subjects:
+  - it:Esperimento di Milgram
+  - en:Milgram experiment
+  - it:Stanley Milgram
+image:
+  key: 08af2a7ad2c370932522468c.webp
+  w: 800
+  h: 1017
+  credit: Fred the Oyster
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Milgram_experiment_v2.svg
+  article: en:Milgram experiment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come si può evitare il ritardo dei cambi di energia senza modificare l'energia del sincrotrone?
   a: Usando un modulatore passivo specifico per il paziente, il cui spessore variabile genera i diversi livelli di energia.
+image_subjects:
+  - en:Bragg peak
+  - en:Hadron therapy
+  - it:Adroterapia
+image:
+  key: 3ea7d1efc39ac8c5859eef80.webp
+  w: 800
+  h: 533
+  credit: "Д.Ильин : vectorization"
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Bragg_Curve_for_Alphas_in_Air-PT-en.svg
+  article: en:Bragg peak
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.451Z

@@ -21,6 +21,17 @@ quiz:
   a: Perché riduce la robustezza minima necessaria alle zampe, che così possono essere più leggere e il volo più efficiente.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Uccello
+  - en:Bird anatomy
+image:
+  key: 2b0516ae75b450d7f4651334.webp
+  w: 800
+  h: 1115
+  credit: Concerto
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Bird_Diversity_2013.png
+  article: it:Aves
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.123Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché uno strumento di programmazione con IA non viene usato quotidianamente, secondo l'autore?
   a: Perché richiede troppe correzioni e non appare abbastanza affidabile.
+image_subjects:
+  - en:Large language model
+  - en:Software development
+image_miss: "en:Large language model: immagine già usata da 5 idee · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.892Z

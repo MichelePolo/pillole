@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa hanno mostrato i ricercatori tedeschi sulla divisione EFX?
   a: Hanno costruito situazioni in cui è impossibile distribuire gli oggetti in modo EFX, quindi l'equità EFX non esiste sempre.
+image_subjects:
+  - en:Envy-free cake-cutting
+  - en:Fair division
+  - it:Divisione equa
+image:
+  key: ee34d67a228351b30e11fe1c.webp
+  w: 639
+  h: 594
+  credit: Smart Servier, edited by Belbury
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cake_cutting_division.png
+  article: en:Fair division
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.253Z

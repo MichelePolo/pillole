@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché gli edifici antichi sembrano costruiti meglio di quelli moderni, secondo il survivorship bias?
   a: Perché vediamo solo quelli sopravvissuti, mentre la maggior parte di quelli antichi è crollata nel tempo.
+image_subjects:
+  - en:Survivorship bias
+  - en:Abraham Wald
+image:
+  key: 9912e9b48faef83aa6cc796c.webp
+  w: 800
+  h: 597
+  credit: Martin Grandjean (vector), McGeddon (picture), US Air Force (hit plot concept)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Survivorship-bias.svg
+  article: en:Survivorship bias
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.667Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il cringe può farci vedere le norme sociali che di solito diamo per scontate?
   a: Perché interrompe per un momento la percezione abituale dell'ordine sociale, rendendo visibili le strutture di sentimento che regolano ciò che sentiamo come appropriato.
+image_subjects:
+  - en:Second-hand embarrassment
+  - en:Social norm
+image:
+  key: 63403ed6c7bc3faa1ede5332.webp
+  w: 800
+  h: 623
+  credit: Nessun autore leggibile automaticamente. Xqno presunto (secondo quanto affermano i diritti d'autore).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Normas.JPG
+  article: it:Norma (scienze sociali)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.522Z

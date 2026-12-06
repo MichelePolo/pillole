@@ -22,6 +22,17 @@ quiz:
   a: Sottraendo l'immagine con il solo fondo termico da quella con il target.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Infrared astronomy
+  - it:Telescopio
+image:
+  key: 56e94ce40d36e8a1287f8ab3.webp
+  w: 800
+  h: 410
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Centro_Galattico_visibile_infrarosso_comparato.jpg
+  article: it:Astronomia dell'infrarosso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

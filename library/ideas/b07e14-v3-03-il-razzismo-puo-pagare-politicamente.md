@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il blocco di Johnson è considerato un esempio di imprenditoria politica?
   a: Perché, pur avendo effetti reali minimi, generò un ampio sostegno pubblico che Johnson sfruttò per vincere le elezioni al Senato.
+image_subjects:
+  - it:Colorado
+  - it:New Mexico
+  - it:Stati Uniti d'America
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.355Z

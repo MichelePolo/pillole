@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un sistema deterministico può risultare imprevedibile nella pratica?
   a: Perché piccolissime variazioni nelle condizioni iniziali possono amplificarsi fino a produrre esiti molto diversi.
+image_subjects:
+  - en:Chaos theory
+  - en:Three-body problem
+  - en:Edward Lorenz
+image:
+  key: 3d9c065ffcf3605127d20a15.webp
+  w: 800
+  h: 800
+  credit: Wikimol , Dschwen
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lorenz_attractor_yb.svg
+  article: en:Chaos theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

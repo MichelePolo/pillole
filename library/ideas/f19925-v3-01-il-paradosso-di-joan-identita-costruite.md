@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la protagonista di Lady Oracle cambia continuamente identità?
   a: Per sfuggire alle proprie responsabilità e alle conseguenze delle proprie azioni passate.
+image_subjects:
+  - en:Lady Oracle
+  - it:Margaret Atwood
+image:
+  key: 811f6f1c82d3e79eab16a914.webp
+  w: 800
+  h: 1107
+  credit: Collision Conf
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Margaret_Atwood_(52161564186)_(cropped).jpg
+  article: it:Margaret Atwood
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

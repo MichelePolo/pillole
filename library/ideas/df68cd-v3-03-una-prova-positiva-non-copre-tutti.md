@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un test riuscito su un percorso non prova la sicurezza degli altri percorsi?
   a: Perché ogni percorso va verificato separatamente, e il risultato vale solo per il perimetro effettivamente testato.
+image_subjects:
+  - en:Software testing
+  - en:Cyber Resilience Act
+  - en:Software verification and validation
+image_miss: "en:Software testing: immagine già usata da 3 idee · en:Cyber Resilience Act: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software verification and validation"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.171Z

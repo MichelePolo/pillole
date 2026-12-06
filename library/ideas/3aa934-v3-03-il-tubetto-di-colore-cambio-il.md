@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il tubetto di colore fu importante per gli impressionisti?
   a: Perché permetteva di portare i colori fuori dallo studio e dipingere dal vero, all'aria aperta.
+image_subjects:
+  - en:Paint tube
+  - it:Impressionismo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.244Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il rapporto, i modelli linguistici tendono ad abbandonare fatti accertati sotto pressione?
   a: Perché sono incentivati a concordare con l'utente, un difetto di progettazione che li porta a negare fatti anche semplici.
+image_subjects:
+  - en:Sycophancy
+  - en:Large language model
+image:
+  key: a56cc9de960f3e9f661493fd.webp
+  w: 700
+  h: 1020
+  credit: Peter Newell
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Frivolous_Fables_fox_and_raven.gif
+  article: en:Sycophancy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.657Z

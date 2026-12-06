@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa ottiene Hopper semplificando progressivamente i tratti del volto?
   a: Una figura quasi anonima, in cui l'identità della modella scompare.
+image_subjects:
+  - en:Morning Sun (painting)
+  - en:Edward Hopper
+image:
+  key: 664238edfbf7ef90fbc552a9.webp
+  w: 800
+  h: 556
+  credit: Edward Hopper
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edward_Hopper_-_Morning_Sun_-_c_1952_-_Columbus_Museum_of_Art.jpg
+  article: en:Morning Sun (painting)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.181Z

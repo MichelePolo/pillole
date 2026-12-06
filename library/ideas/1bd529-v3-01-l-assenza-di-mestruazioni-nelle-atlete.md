@@ -17,6 +17,18 @@ anchor_check: missing
 quiz:
   q: Perché l'assenza di mestruazioni nelle atlete indica un problema e non un buon adattamento allo sport?
   a: Perché segnala che il corpo non riceve energia sufficiente rispetto allo sforzo richiesto, e questo squilibrio ha conseguenze sulla salute.
+image_subjects:
+  - en:Female athlete triad
+  - it:Amenorrea
+  - en:Amenorrhea
+image:
+  key: 9b529c89633b2968446b42e4.webp
+  w: 800
+  h: 720
+  credit: MaligneRange
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:RED-S_EN.svg
+  article: en:Relative energy deficiency in sport
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.382Z

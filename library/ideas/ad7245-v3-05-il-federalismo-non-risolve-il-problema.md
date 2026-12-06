@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la federazione non risolve il problema della moderazione secondo l'autore?
   a: Perché utenti di server diversi vogliono regole diverse, quindi alcuni contenuti restano bloccati su alcuni server e la frammentazione aumenta.
+image_subjects:
+  - en:Fediverse
+  - it:Fediverso
+  - en:Mastodon (software)
+image:
+  key: 5995f93dc663509839a5f759.webp
+  w: 800
+  h: 800
+  credit: Eukombos
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Fediverse_logo_proposal.svg
+  article: en:Fediverse
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.947Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra la solitudine di Yang-yang e quella degli adulti in Yi Yi?
   a: Quella di Yang-yang è una solitudine che gli permette di capire il mondo, mentre quella degli adulti li porta a ritirarsi dalla società.
+image_subjects:
+  - it:Yi Yi
+  - en:Yi Yi
+  - it:Edward Yang
+image_miss: "licenza non ammessa (Copyrighted): Yi_Yi_-_e_uno..._e_due....png · voce senza immagine libera: en:Yi Yi, e licenza non ammessa (Copyrighted): Yi_Yi_-_e_uno..._e_due....png · immagine troppo piccola (237 px): 第31屆金馬「最佳原著劇本獎」得主楊德昌.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.835Z

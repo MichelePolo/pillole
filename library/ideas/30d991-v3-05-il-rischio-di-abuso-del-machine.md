@@ -21,6 +21,10 @@ quiz:
   a: Decidere cosa sia indesiderabile o inaccettabile, perché chi controlla il processo potrebbe cancellare informazioni legittime.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Nineteen Eighty-Four
+  - it:Totalitarismo
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.941Z

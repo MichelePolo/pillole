@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il numero di pubblicazioni non basta a misurare il valore di un ricercatore?
   a: Perché numero di articoli, citazioni e originalità sono dimensioni diverse, e un solo lavoro innovativo può avere un impatto che una lunga lista non eguaglia.
+image_subjects:
+  - it:Bibliometria
+  - en:Bibliometrics
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.621Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Su quale base si giustificano principalmente i risultati di una rete neurale secondo l'autore?
   a: Sulla sua storia di affidabilità, cioè sull'accuratezza mostrata su dati di addestramento e di test, più che su una conoscenza dei meccanismi interni.
+image_subjects:
+  - en:Artificial neural network
+  - it:Rete neurale artificiale
+image:
+  key: 0400834b9e12cdcaeb7cb9d3.webp
+  w: 800
+  h: 963
+  credit: Glosser.ca
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
+  article: en:Neural network (machine learning)
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.774Z

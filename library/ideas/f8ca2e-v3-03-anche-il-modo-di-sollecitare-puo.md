@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una busta con la scritta recupero crediti crea un problema di privacy?
   a: Perché l'esistenza di un debito è un'informazione riservata e la scritta la rivela a chiunque legga la busta.
+image_subjects:
+  - it:Recupero crediti
+  - it:Telemarketing
+  - it:Privacy
+image:
+  key: 59ec3d537efe50f9ad31fd8b.webp
+  w: 800
+  h: 533
+  credit: Autore sconosciutophotographer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Woman_talking_on_phone_(1).jpg
+  article: en:Telemarketing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.339Z

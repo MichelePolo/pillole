@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché dividere i layer di un modello tra due computer non accelera la generazione di un singolo token?
   a: Perché ogni token attraversa i layer in sequenza, quindi la seconda macchina deve aspettare che la prima finisca la sua parte.
+image_subjects:
+  - en:Pipeline parallelism
+  - en:Distributed computing
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Pipeline (computing) · voce senza immagine libera: en:Distributed computing, e voce senza immagine libera: it:Calcolo distribuito · en:Large language model: immagine già usata da 71 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.562Z

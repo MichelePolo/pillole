@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come aiuta una storia della buonanotte a far addormentare, secondo gli esperti citati?
   a: Distoglie la mente da pensieri ansiosi e autosabotanti, permettendo al corpo di rilassarsi e al cervello di passare al sonno.
+image_subjects:
+  - en:Sleep
+  - it:Sonno
+  - en:Relaxation technique
+image:
+  key: 868a7037ee12c3dfd53f0c59.webp
+  w: 777
+  h: 679
+  credit: Domenico Fetti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg
+  article: en:Sleep
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

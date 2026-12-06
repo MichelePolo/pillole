@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un filtro di perplessità può individuare i suffissi avversariali?
   a: Perché spesso sono sequenze senza senso, con perplessità molto alta rispetto al testo normale.
+image_subjects:
+  - en:Perplexity
+  - en:Adversarial machine learning
+image_miss: "voce senza immagine libera: en:Perplexity, e voce senza immagine libera: it:Perplessità · voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.879Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, l'orchestra di Louisville decise di cambiare la propria missione nel 1953?
   a: Perché era in pericolo finanziario e l'unica via di salvezza sembrava reinventarsi come committente di nuova musica.
+image_subjects:
+  - en:Louisville Orchestra
+  - it:Orchestra sinfonica di Louisville
+image:
+  key: 56a0eef1193ffa25dd45fc8a.webp
+  w: 800
+  h: 570
+  credit: System71
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Louisville_Orchestra_Portrait.jpg
+  article: en:Louisville Orchestra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.227Z

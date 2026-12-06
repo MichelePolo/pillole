@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, chi dovrebbe sostenere il costo di una proroga concessa senza gara?
   a: Chi ottiene il diritto di gestire più a lungo il monopolio, non gli utenti attraverso la bolletta.
+image_subjects:
+  - it:Monopolio naturale
+  - it:Rete elettrica
+  - it:Tariffa
+image:
+  key: 35a09e0da50b6009fab9f379.webp
+  w: 800
+  h: 1052
+  credit: MBizon
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
+  article: it:Rete elettrica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

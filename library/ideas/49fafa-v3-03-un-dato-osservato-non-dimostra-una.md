@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché una differenza osservata nell'occupazione giovanile non basta a dire che l'AI ha causato la perdita di posti?
   a: Perché potrebbe dipendere da altri fattori, come il ciclo economico o altre trasformazioni, e serve un confronto più rigoroso per attribuirla alla tecnologia.
+image_subjects:
+  - it:Intelligenza artificiale
+  - en:Artificial intelligence
+  - it:Mercato del lavoro
+image_miss: "it:Intelligenza artificiale: immagine già usata da 10 idee · en:Artificial intelligence: immagine già usata da 10 idee · it:Mercato del lavoro: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.925Z

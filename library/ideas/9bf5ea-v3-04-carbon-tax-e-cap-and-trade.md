@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che effetto medio sulle emissioni hanno carbon tax e sistemi cap-and-trade, secondo il rapporto?
   a: Producono tagli medi delle emissioni compresi tra il 5% e il 13%.
+image_subjects:
+  - en:Carbon tax
+  - en:Cap and trade
+image:
+  key: a6f6316e39df6fd4978d6acb.webp
+  w: 800
+  h: 600
+  credit: luchegorsk.ru
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
+  article: en:Carbon tax
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.444Z

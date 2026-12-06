@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore sostiene che la sofferenza psichica sia anche una questione politica?
   a: Perché condizioni di vita come casa, lavoro e relazioni dipendono dalle scelte su risorse, servizi e diritti, che influiscono sulla salute.
+image_subjects:
+  - it:Salute mentale
+  - it:Servizio sanitario nazionale
+  - it:Psichiatria
+image:
+  key: ff2104af1fbc8ab3fb79b684.webp
+  w: 523
+  h: 820
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000217_011_Dr._(Arno_%5E)_Schellenberg.jpg
+  article: it:Modello Beveridge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.703Z

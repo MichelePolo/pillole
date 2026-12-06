@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore i testi di Conte non vanno considerati poesia in senso proprio?
   a: Perché il talento di Conte investe le parole sempre in relazione con la musica, e sulla pagina i testi perdono gran parte della loro forza.
+image_subjects:
+  - it:Paolo Conte
+image:
+  key: c1d46e446de37b88a95c3379.webp
+  w: 800
+  h: 1067
+  credit: Paolo Piscolla, Papisc
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PaoloConte_04.jpg
+  article: it:Paolo Conte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.059Z

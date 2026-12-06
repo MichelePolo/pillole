@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Secondo i narrativisti, in che senso la narrazione spiega il passato?
   a: Collegando gli eventi in uno sviluppo che si rivela solo in retrospettiva, invece di sussumerli sotto leggi generali.
+image_subjects:
+  - en:Arthur Danto
+  - en:Hayden White
+image:
+  key: ce1d55001c209a74b6cf3bd1.webp
+  w: 800
+  h: 951
+  credit: AmeOnTheLoose at Italian Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Arthur_Danto,_2012.jpg
+  article: en:Arthur Danto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.845Z

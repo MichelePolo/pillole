@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo i ricercatori la classificazione dei tipi cellulari non è mai definitiva?
   a: Perché nuovi dati possono rivelare tipi ibridi e differenze che le categorie precedenti non catturavano, quindi la tassonomia deve evolvere.
+image_subjects:
+  - it:Neurone
+  - it:Gangli della base
+  - en:Basal ganglia
+image:
+  key: 2793ccd229feb0ee8b99669d.webp
+  w: 800
+  h: 431
+  credit: Mauro Lanari di Wikimedia Commons in
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Neuron_Hand-tuned2.svg
+  article: it:Neurone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

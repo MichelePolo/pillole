@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la stessa lista di giudizi morali può essere spiegata da teorie diverse?
   a: "Perché i dati morali sono sottodeterminati rispetto alla teoria: lo stesso insieme di giudizi può avere spiegazioni alternative."
+image_subjects:
+  - en:Divine command theory
+  - en:Consequentialism
+image:
+  key: da044704a939d09e2eebd3d3.webp
+  w: 800
+  h: 1021
+  credit: Philippe de Champaigne
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg
+  article: en:Divine command theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.593Z

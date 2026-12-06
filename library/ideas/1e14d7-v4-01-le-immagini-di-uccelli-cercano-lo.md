@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché le stampe di Fornazeris si distinguono dalle illustrazioni naturalistiche coeve?
   a: Perché gli uccelli sembrano recitare per lo spettatore, con un tono più giocoso, invece di documentare solo l'accuratezza fisica.
+image_subjects:
+  - en:Woodcut
+  - en:Engraving
+  - en:Metropolitan Museum of Art
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.204Z

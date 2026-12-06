@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Come viene misurato, nel First Token Cutoff, quanto un token è peggiore del migliore?
   a: Con la formula 1 meno la probabilità del token diviso per la probabilità del token migliore T0, e lo si accetta solo se non supera la soglia co.
+image_subjects:
+  - en:Large language model
+  - en:Softmax function
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Softmax function, e voce senza immagine libera: it:Funzione softmax"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.496Z

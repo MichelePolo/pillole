@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché non rendere pubblici i pesi di un modello non basta a contenere i suoi rischi?
   a: Perché un modello commerciale con un prompt adeguato può comunque ottenere localizzazioni precise, quindi la capacità si diffonde comunque.
+image_subjects:
+  - en:GeoGuessr
+  - en:Geolocation
+image:
+  key: db38042532ff79dfa6313b73.webp
+  w: 800
+  h: 589
+  credit: Éric Chassaing
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Geolocation.png
+  article: en:Geopositioning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.131Z

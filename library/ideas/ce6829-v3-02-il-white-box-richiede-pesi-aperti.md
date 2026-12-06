@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché gli attacchi white-box sono praticabili soprattutto su modelli open source?
   a: Perché richiedono pieno accesso ai pesi e all'architettura, necessario per calcolare i gradienti.
+image_subjects:
+  - en:Adversarial machine learning
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.877Z

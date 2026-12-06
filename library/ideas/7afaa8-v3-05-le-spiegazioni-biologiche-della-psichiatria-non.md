@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che il fallimento della ricerca biomedica in psichiatria non dimostri che quelle spiegazioni siano sbagliate?
   a: Perché il problema sarebbe il trasferimento del modello biomedico somatico alla psichiatria, non necessariamente la validità delle spiegazioni biomediche in sé.
+image_subjects:
+  - en:Thomas Insel
+  - en:National Institute of Mental Health
+  - en:Psychiatry
+image:
+  key: 0729cbf23c20380ddd9d42cb.webp
+  w: 800
+  h: 1204
+  credit: National Institute of Mental Health
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Insel_NIMH_2011.JPG
+  article: en:Thomas R. Insel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale di rendere continua la scelta delle operazioni nella ricerca di architetture?
   a: Permette di ottimizzare architettura e pesi insieme con la discesa del gradiente, invece di usare una ricerca a scatola nera.
+image_subjects:
+  - en:Gradient descent
+  - en:Neural architecture search
+  - en:Reinforcement learning
+image_miss: "formato non gestito (video/webm): Gradient_Descent_in_2D.webm · voce senza immagine libera: en:Neural architecture search · en:Reinforcement learning: immagine già usata da 12 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.095Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la tolleranza non può essere il fine proprio di un'accademia di filosofia, secondo Spaventa?
   a: Perché la tolleranza è un fatto negativo, che consiste nel lasciar fare, e come fine diventa indifferenza.
+image_subjects:
+  - it:Bertrando Spaventa
+  - en:Bertrando Spaventa
+image:
+  key: d85359ce8420743c9eb554a9.webp
+  w: 759
+  h: 1102
+  credit: Henri Le Lieure
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bertrando-Spaventa.png
+  article: en:Bertrando Spaventa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

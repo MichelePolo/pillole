@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'aspettativa può far comparire sintomi che prima non c'erano?
   a: Perché diventiamo più attenti alle sensazioni che confermano l'attesa e filtriamo quelle che non la confermano.
+image_subjects:
+  - it:Effetto nocebo
+  - it:Social network
+image:
+  key: 73f9f6f79e866f52f5456e4a.webp
+  w: 800
+  h: 525
+  credit: Wilgengebroed on Flickr
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Social_networking_services.jpg
+  article: en:Social networking service
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.954Z

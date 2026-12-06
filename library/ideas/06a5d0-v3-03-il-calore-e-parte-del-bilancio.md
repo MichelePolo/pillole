@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché non basta spegnere due riscaldatori per risparmiare energia su una sonda?
   a: Perché si risparmierebbe elettricità ma alcune zone della sonda si raffredderebbero eccessivamente, alterando l'equilibrio termico.
+image_subjects:
+  - en:Voyager 1
+  - en:Spacecraft thermal control
+  - en:Voyager program
+image:
+  key: 7ec4ac85aaf331e61f57e465.webp
+  w: 800
+  h: 580
+  credit: National Aeronautics and Space Administration (NASA)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png
+  article: en:Voyager 1
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

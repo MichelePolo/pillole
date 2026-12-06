@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la trasparenza di Danionella è un vantaggio rispetto allo zebrafish?
   a: Perché resta trasparente da adulta, quindi il cervello si può osservare in un animale vivo per tutta la vita.
+image_subjects:
+  - en:Danionella cerebrum
+  - en:Zebrafish
+image:
+  key: 97b06693a1347ee9184e23de.webp
+  w: 800
+  h: 450
+  credit: AngryBurmese
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Danionella_cerebrum.jpg
+  article: en:Danionella cerebrum
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.431Z

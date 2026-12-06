@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quali sono le quattro cause che, secondo Aristotele, servono a spiegare un oggetto?
   a: Materia, forma, causa efficiente e causa finale.
+image_subjects:
+  - en:Four causes
+  - it:Aristotele
+image:
+  key: 094b868622a41975deb53574.webp
+  w: 800
+  h: 566
+  credit: Ian Alexander
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Aristotle%27s_Four_Causes_of_a_Table.svg
+  article: en:Four causes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.536Z

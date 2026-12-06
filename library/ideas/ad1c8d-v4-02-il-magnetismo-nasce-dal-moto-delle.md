@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Da che cosa nasce il campo magnetico in un plasma?
   a: Dalle correnti elettriche, cioè dalle cariche elettriche in movimento.
+image_subjects:
+  - en:Electromagnet
+  - en:Magnet
+  - en:Plasma (physics)
+image:
+  key: bb1b23b51b3e17d9a7fb3240.webp
+  w: 800
+  h: 533
+  credit: MikeRun
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Electromagnet-with-9V-battery.jpg
+  article: en:Electromagnet
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

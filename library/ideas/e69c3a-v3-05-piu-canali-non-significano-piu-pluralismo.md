@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la tv di Stato decise di non trasmettere in diretta la finale di Santiago?
   a: Per timore che il regime cileno imponesse immagini manipolate, cioè per ragioni politiche prevalse sulla logica del mercato.
+image_subjects:
+  - it:Televisione
+  - it:Coppa Davis
+  - it:Radiotelevisione italiana
+image:
+  key: efd444718060436c10e57ee8.webp
+  w: 800
+  h: 623
+  credit: Per questo file non è stato specificato nessun autore . Per favore fornisci le informazioni relative all'autore.
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:Tele.JPG
+  article: it:Televisione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.095Z

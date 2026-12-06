@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la ricercatrice preferisce studiare specie evolutivamente lontane dai modelli standard?
   a: Perché il confronto tra specie distanti produce intuizioni evolutive, più soddisfacenti di quelle valide per un solo organismo.
+image_subjects:
+  - it:Evoluzione biologica
+  - en:Charles Darwin
+  - it:Charles Darwin
+image:
+  key: 6f687e936a88c7a364d71c9f.webp
+  w: 800
+  h: 528
+  credit: User:TimVickers , SVG conversion by User:User_A1
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:CollapsedtreeLabels-simplified.svg
+  article: it:Evoluzione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.169Z

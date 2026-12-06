@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché l'eterogeneità dei piaceri mette in difficoltà le teorie fenomenali?
   a: Perché sembra non esserci un carattere sentito comune a tutte le forme di piacere.
+image_subjects:
+  - en:Hedonism
+  - en:Pleasure
+  - en:Qualia
+image:
+  key: 17e8d1d1ce8db7e2b2f357c2.webp
+  w: 800
+  h: 545
+  credit: Phlsph7
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Role_of_pleasure_in_hedonism.svg
+  article: en:Hedonism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

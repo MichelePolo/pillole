@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore propone i giochi come strumento filosofico, e non solo come oggetto di studio?
   a: Perché permettono di sperimentare il pensiero attraverso l'interazione, anziché solo leggerlo in un testo lineare, raggiungendo anche un pubblico più ampio.
+image_subjects:
+  - en:Interactive fiction
+  - it:Videogioco
+  - en:Philosophy of video games
+image:
+  key: 0410c600f219c6b1858dde2b.webp
+  w: 558
+  h: 367
+  credit: it:Enrico Colombini
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Avventura_nel_castello.jpg
+  article: it:Avventura testuale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.081Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il divario di accuratezza tra lingue è considerato un problema sociale oltre che tecnico?
   a: Perché aumenta le disparità geografiche e nell'accesso alle informazioni, penalizzando chi parla lingue meno rappresentate.
+image_subjects:
+  - en:Large language model
+  - en:Swahili language
+image:
+  key: 333cf74e70e74c87b8f638e1.webp
+  w: 383
+  h: 332
+  credit: Kwamikagami
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.png
+  article: en:Swahili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.658Z

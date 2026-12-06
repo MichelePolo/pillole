@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché nella sindrome di Ehlers-Danlos l'eccesso di flessibilità si accompagna a stanchezza e dolore?
   a: Perché il tessuto connettivo è più flessibile ma meno stabile, quindi il corpo fatica di più a svolgere le sue funzioni.
+image_subjects:
+  - it:Sindrome di Ehlers-Danlos
+  - it:Tessuto connettivo
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.040Z

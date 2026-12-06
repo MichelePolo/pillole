@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i pensionati sono più esposti all'inflazione rispetto ai lavoratori dipendenti?
   a: Perché non hanno occasioni di contrattazione salariale né margini di aggiustamento come cambiare lavoro o fare straordinari.
+image_subjects:
+  - it:Pensione
+  - it:Tito Boeri
+image:
+  key: 2957f631bbc0981f8ad77758.webp
+  w: 800
+  h: 953
+  credit: Niccolò Caranti
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Tito_Boeri_-_Festival_Economia_2013.JPG
+  article: it:Tito Boeri
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

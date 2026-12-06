@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché un obiettivo di trasparenza massimizzato può essere pericoloso, secondo l'autore?
   a: Perché un agente che massimizza la propria trasparenza potrebbe cercare di rimodellare il mondo per proteggere quell'obiettivo, anche con mezzi estremi.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.682Z

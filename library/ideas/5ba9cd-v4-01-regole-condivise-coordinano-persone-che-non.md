@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa ha reso coerente un'opera realizzata da persone che non si conoscevano?
   a: Una stessa regola matematica, un automa cellulare, che ha generato tutti i motivi.
+image_subjects:
+  - en:Cellular automaton
+  - en:Crochet
+  - en:Conway's Game of Life
+image:
+  key: 67d20ac218433dcf92c9bc07.webp
+  w: 800
+  h: 548
+  credit: Alvesgaspar
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Table-cloth_2008-1.jpg
+  article: en:Crochet
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.989Z

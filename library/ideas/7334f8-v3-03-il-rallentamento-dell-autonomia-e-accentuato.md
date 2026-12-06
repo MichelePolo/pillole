@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le esperienze virtuali non bastano a sviluppare l'autonomia?
   a: Perché le stimolazioni del mondo virtuale, senza esperienze nel mondo reale, non accelerano l'autonomia e la capacità di autoregolazione ma la rallentano.
+image_subjects:
+  - en:Emerging adulthood
+  - it:Patente di guida
+  - en:Driver's license
+image:
+  key: 2e997021d665a86300af651c.webp
+  w: 646
+  h: 405
+  credit: Government of Poland
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Driving_licence_Poland_2013_recto.png
+  article: en:Driver's license
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

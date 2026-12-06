@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché Vito Teti critica il borghismo?
   a: Perché idealizza i paesi come luoghi felici e rassicuranti, negando la loro complessità e il reale spopolamento.
+image_subjects:
+  - it:Vito Teti
+  - it:Paese (insediamento)
+  - it:Spopolamento
+image_miss: "voce senza immagine libera: it:Vito Teti · voce inesistente: it:Paese (insediamento) · voce inesistente: it:Spopolamento"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.396Z

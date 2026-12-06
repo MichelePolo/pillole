@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa l'autore considera una parte importante dell'alfabetizzazione informatica?
   a: Lo sviluppo di un ampio repertorio di abitudini inconsce che evitano le trappole dei programmi.
+image_subjects:
+  - en:Computer literacy
+  - en:Software bug
+  - en:User interface
+image:
+  key: f962323c56e708288275c3cd.webp
+  w: 800
+  h: 533
+  credit: Lucélia Ribeiro
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Children_at_school_(8720604364).jpg
+  article: en:Computer literacy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.541Z

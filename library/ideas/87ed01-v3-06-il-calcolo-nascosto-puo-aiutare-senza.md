@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché i token di pausa possono migliorare le prestazioni pur non contenendo informazione?
   a: Perché aumentano il calcolo e i cicli di elaborazione disponibili al modello prima della risposta.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da 58 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.418Z

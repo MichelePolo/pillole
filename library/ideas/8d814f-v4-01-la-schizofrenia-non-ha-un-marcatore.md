@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la diagnosi di schizofrenia è difficile da confermare con esami oggettivi?
   a: Perché non esiste ancora un marcatore biologico affidabile che la identifichi con certezza.
+image_subjects:
+  - it:Schizofrenia
+  - en:Schizophrenia
+  - en:Eugen Bleuler
+image:
+  key: 05b159239f11fc7f342b39f4.webp
+  w: 800
+  h: 600
+  credit: cometstarmoon
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Cloth_embroidered_by_a_schizophrenia_sufferer.jpg
+  article: it:Schizofrenia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.985Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché conviene tradurre un caso simbolico in una domanda ordinaria?
   a: Perché la domanda in parole rende evidente la risposta, come per il caso di ax = 0.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.227Z

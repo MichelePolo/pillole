@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un numero di riga da solo non basta per modificare in sicurezza un file?
   a: Perché le righe possono spostarsi per modifiche fatte altrove, quindi il numero potrebbe indicare un contenuto diverso da quello atteso.
+image_subjects:
+  - en:Checksum
+  - en:Cyclic redundancy check
+image:
+  key: 707607a7e3ed85b842f8d82d.webp
+  w: 800
+  h: 795
+  credit: Original by Helix84 , adapted by Jorge Stolfi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Checksum.svg
+  article: en:Checksum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

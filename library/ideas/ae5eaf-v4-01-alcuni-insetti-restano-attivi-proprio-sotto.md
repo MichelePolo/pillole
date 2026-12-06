@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende insolite le mosche della neve rispetto agli altri insetti?
   a: Restano attive fino al congelamento, invece di entrare in dormienza come quasi tutti gli insetti.
+image_subjects:
+  - en:Snow fly
+  - en:Chionea
+  - en:Marcus Stensmyr
+image:
+  key: 371f95b74f80751e270d8382.webp
+  w: 777
+  h: 579
+  credit: Jyri Mäki-Jaakkola
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Chionea_lutescens,_male,_Pyh%C3%A4ranta,_Finland_(cropped).jpg
+  article: en:Chionea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.340Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il tempo di CPU è una metrica più affidabile dell'LCP per valutare l'usabilità?
   a: Perché è difficile manipolarlo senza migliorare davvero l'esperienza, mentre l'LCP può essere ottimizzato con trucchi che non aiutano l'utente.
+image_subjects:
+  - en:Central processing unit
+  - en:Web performance
+  - en:Largest Contentful Paint
+image_miss: "en:Central processing unit: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Web performance · voce senza immagine libera: en:Web performance"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.475Z

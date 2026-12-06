@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un modello addestrato su una colonia non funziona bene su un'altra?
   a: Perché il modo in cui il rango si esprime nel comportamento è in gran parte specifico di ciascuna colonia.
+image_subjects:
+  - en:Naked mole-rat
+  - en:Dominance hierarchy
+  - en:Machine learning
+image:
+  key: 949aeecc969dff290f74b22a.webp
+  w: 800
+  h: 600
+  credit: © Hans Hillewaert
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Mandrillus_sphinx_(alpha_male).jpg
+  article: en:Dominance hierarchy
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.167Z

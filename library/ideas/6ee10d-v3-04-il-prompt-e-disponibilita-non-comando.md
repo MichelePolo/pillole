@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore sostiene che un prompt non è un ordine?
   a: "Perché prompt rimanda a esposizione e disponibilità: apre uno spazio di possibilità invece di imporre una risposta."
+image_subjects:
+  - en:Prompt engineering
+  - it:Intelligenza artificiale generativa
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · it:Intelligenza artificiale generativa: immagine già usata da 4 idee · en:Large language model: immagine già usata da 10 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.175Z

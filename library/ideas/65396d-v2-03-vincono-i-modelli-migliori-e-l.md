@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo l'autore, determinerà chi vince nella sicurezza informatica futura?
   a: La qualità dei modelli e la rapidità di accesso ad essi, non il numero di GPU.
+image_subjects:
+  - it:Graphics processing unit
+  - en:Graphics processing unit
+  - en:Large language model
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.462Z

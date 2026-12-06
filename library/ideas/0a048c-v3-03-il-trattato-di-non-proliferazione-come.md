@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, il principale ostacolo a un trattato di non-proliferazione dei fossili?
   a: "Il dilemma del prigioniero: ogni paese teme che gli altri continuino a usare le risorse, e quindi esita a rinunciarvi per primo."
+image_subjects:
+  - en:Treaty on the Non-Proliferation of Nuclear Weapons
+  - it:Trattato di non proliferazione nucleare
+image:
+  key: 71b85276ba6f42adb35d0c2d.webp
+  w: 800
+  h: 411
+  credit: "File:NPT Participation.svg : Allstar86 , L.tak , Danlaycock derivative work: Danlaycock"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:NPT_parties.svg
+  article: en:Treaty on the Non-Proliferation of Nuclear Weapons
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.227Z

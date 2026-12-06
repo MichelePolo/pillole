@@ -21,6 +21,11 @@ quiz:
   a: Rischia di scegliere la teoria che giustifica una decisione già presa, invece di usarla per trovare la decisione giusta.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Clinical ethics
+  - en:Ethics committee
+  - en:Moral reasoning
+image_miss: "voce senza immagine libera: en:Medical ethics, e voce senza immagine libera: it:Principi di bioetica · voce senza immagine libera: en:Ethics committee · voce senza immagine libera: en:Moral reasoning"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.935Z

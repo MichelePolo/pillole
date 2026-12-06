@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa richiede, nel film Fjord di Mungiu, la convivenza tra culture diverse?
   a: Richiede di cedere una parte della propria identità, e pochi sono disposti a farlo.
+image_subjects:
+  - it:Fjord (film)
+  - it:Cristian Mungiu
+  - it:Roy Menarini
+image:
+  key: 2115c9c0b9fd05f85795d6d3.webp
+  w: 800
+  h: 1068
+  credit: LucaFazPhoto
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_(1_of_1)_(cropped).jpg
+  article: it:Cristian Mungiu
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.158Z

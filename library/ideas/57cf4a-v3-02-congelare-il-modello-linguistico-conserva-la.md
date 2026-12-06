@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio offre tenere congelati i parametri del modello linguistico?
   a: Il modello conserva la sua capacità linguistica e la conoscenza acquisita, mentre si addestra solo il modulo visivo.
+image_subjects:
+  - en:Multimodal learning
+  - en:Large language model
+  - en:Visual question answering
+image_miss: "voce senza immagine libera: en:Multimodal learning · en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.725Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché le persone senza casa non possono controllare il proprio aspetto?
   a: Perché mancano delle risorse estetiche di base, come docce, prodotti per l'igiene e vestiti puliti, necessarie per curarsi.
+image_subjects:
+  - en:Homelessness
+  - en:Personal hygiene
+  - en:Dignity
+image:
+  key: 88c6bd9eb2577d9cb8e6ce31.webp
+  w: 800
+  h: 833
+  credit: Lars Klintwall Malmqvist ( Larsklintwallmalmqvist )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg
+  article: en:Hygiene
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

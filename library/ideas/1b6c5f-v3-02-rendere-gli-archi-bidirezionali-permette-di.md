@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Perché in una struttura a grafo la cancellazione reale di un nodo richiede archi bidirezionali?
   a: Perché, con archi reciproci, si conoscono tutti i collegamenti in entrata e quindi si possono rimuovere tutti i puntatori verso il nodo.
+image_subjects:
+  - en:Hierarchical navigable small world
+  - en:Graph theory
+image:
+  key: 3ae05c5f6fd8aab439ebec53.webp
+  w: 800
+  h: 529
+  credit: Michel Bakni
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Example_of_simple_undirected_graph_3.svg
+  article: en:Graph theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

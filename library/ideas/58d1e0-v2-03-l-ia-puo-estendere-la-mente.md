@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa dire che un essere umano e uno strumento di IA formano un sistema epistemico accoppiato?
   a: Significa attribuire la conoscenza o la capacità cognitiva all'insieme persona più strumento, e non alla sola persona.
+image_subjects:
+  - it:Calcolatrice
+  - en:Extended mind thesis
+image:
+  key: ba47b34506e17b54fc5e19fb.webp
+  w: 800
+  h: 1160
+  credit: Christian " VisualBeo " Horvat
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Casio_fx-85WA_20050529.jpg
+  article: it:Calcolatrice
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.775Z

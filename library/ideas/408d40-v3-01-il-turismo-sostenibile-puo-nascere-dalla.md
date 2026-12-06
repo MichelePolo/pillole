@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il turismo di Puerto Nariño può favorire la conservazione della foresta?
   a: Perché offre una ragione economica per mantenere il patrimonio naturale, e lo fa con una scala piccola e distribuita nelle comunità locali.
+image_subjects:
+  - en:Puerto Nariño
+  - it:Colombia
+image:
+  key: f263e7c92f6b916f6026f358.webp
+  w: 800
+  h: 600
+  credit: Felipe Beltran-Mejia
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Puerto_Narinno-Amazonas-Colombia.jpg
+  article: en:Puerto Nariño
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.321Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mette in evidenza, nel dipinto, l'assenza di strumenti medici?
   a: Sposta l'attenzione sull'attenzione del medico verso il bambino e sulla relazione con il paziente.
+image_subjects:
+  - it:Il medico condotto
+  - en:The Doctor (painting)
+  - it:Luke Fildes
+image:
+  key: d420abf1e264322d21a54689.webp
+  w: 800
+  h: 548
+  credit: Luke Fildes
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg
+  article: en:The Doctor (painting)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.939Z

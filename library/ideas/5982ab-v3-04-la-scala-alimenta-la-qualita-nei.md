@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la scala di utenti conta per la qualità della ricerca secondo l'autore?
   a: Perché più utenti generano più dati di clic, che servono a migliorare la classifica dei risultati e attirano altri utenti.
+image_subjects:
+  - en:Web search engine
+  - en:Google Search
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.548Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa acquista un cliente da una fabbrica di articoli?
   a: La paternità di un articolo già scritto, con la garanzia che verrà pubblicato, pagata in base alla posizione tra gli autori e al prestigio della rivista.
+image_subjects:
+  - en:Academic publishing
+  - en:Scientific journal
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.502Z

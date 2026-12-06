@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando la proprietà familiare diventa un ostacolo alla crescita di un'impresa?
   a: Quando la famiglia tiene insieme la proprietà e la direzione, senza affidare la gestione a manager esterni competenti.
+image_subjects:
+  - en:Family business
+  - it:Impresa familiare
+  - en:Mittelstand
+image:
+  key: 8df7d5950e85b9921d6a1832.webp
+  w: 480
+  h: 836
+  credit: Ferdinand Brod (1869–1944) [ 1 ]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mittelstand.jpg
+  article: en:Mittelstand
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.334Z

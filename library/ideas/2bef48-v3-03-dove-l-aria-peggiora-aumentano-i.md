@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra lo studio sui comuni con alta intensità di biomassa quando si accendono i riscaldamenti?
   a: Un peggioramento della qualità dell'aria e un aumento dei ricoveri urgenti per patologie cardiache e respiratorie.
+image_subjects:
+  - it:Inquinamento atmosferico
+  - it:Infarto del miocardio
+image:
+  key: 84eb2089f93261e86b022c02.webp
+  w: 800
+  h: 619
+  credit: Alfred Palmer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Alfred_Palmer_Smokestacks.jpg
+  article: it:Inquinamento atmosferico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.377Z

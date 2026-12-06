@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché non basta dare a un modello l'accesso a uno strumento esterno per farlo funzionare bene?
   a: Perché il modello deve sapere quando usare lo strumento e saper estrarre gli argomenti corretti dalla richiesta.
+image_subjects:
+  - en:Toolformer
+  - en:Large language model
+  - it:Calcolatrice
+image:
+  key: ba47b34506e17b54fc5e19fb.webp
+  w: 800
+  h: 1160
+  credit: Christian " VisualBeo " Horvat
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Casio_fx-85WA_20050529.jpg
+  article: it:Calcolatrice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.719Z

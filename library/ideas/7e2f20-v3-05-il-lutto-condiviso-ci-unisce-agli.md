@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché dare un nome al lutto aiuta le persone a stare insieme?
   a: Perché un dolore riconosciuto può essere condiviso, e scoprire che altri provano lo stesso rende meno solitaria la sofferenza.
+image_subjects:
+  - en:Grief
+  - it:Lutto
+image:
+  key: 19bd0c28d39164e209f1fcde.webp
+  w: 600
+  h: 800
+  credit: Ion Chibzii from Chisinau. , Moldova.
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Grief_-_old_woman_(70-ies).jpg
+  article: en:Grief
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.603Z

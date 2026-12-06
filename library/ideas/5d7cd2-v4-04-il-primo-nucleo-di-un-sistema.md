@@ -20,6 +20,8 @@ quiz:
   a: Perché un buon progetto iniziale orienta in modo decisivo la crescita futura del sistema, anche se il nucleo è una piccola parte del tutto.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.174Z

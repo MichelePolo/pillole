@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale condizione dice l'autore essere necessaria perché la segnalazione dei difetti funzioni?
   a: La persona deve essere recettiva; chi non vuole vedere resta cieco.
+image_subjects:
+  - en:Quality assurance
+  - en:Software testing
+  - en:Software bug
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.542Z

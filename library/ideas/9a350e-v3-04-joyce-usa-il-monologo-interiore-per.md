@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa elimina Joyce nell'Ulisse tra percezione e rielaborazione mentale?
   a: Quasi ogni barriera tra la percezione reale delle cose e la loro rielaborazione mentale.
+image_subjects:
+  - it:Gente di Dublino
+  - it:Ulisse (romanzo)
+  - it:James Joyce
+image:
+  key: d5289428b34789dd3af19fb9.webp
+  w: 522
+  h: 850
+  credit: James Joyce
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Joyce_-_Dubliners,_1914_-_3690390_F.jpg
+  article: it:Gente di Dublino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.957Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché il carbone pesa in modo sproporzionato sulle emissioni di CO2 rispetto ad altri combustibili fossili?
   a: Perché a parità di energia generata produce più anidride carbonica di petrolio e gas.
+image_subjects:
+  - it:Carbone fossile
+  - en:Coal
+image:
+  key: 56d18446abbf39983b70d92b.webp
+  w: 800
+  h: 1067
+  credit: Saupreiß
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DBM_Deutsches_Bergbau-Museum_Bochum,_Glanzkohle.JPG
+  article: it:Carbone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.461Z

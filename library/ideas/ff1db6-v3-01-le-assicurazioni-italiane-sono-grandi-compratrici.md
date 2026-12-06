@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché le assicurazioni italiane preferiscono tradizionalmente i Btp?
   a: Perché le polizze vita richiedono investimenti lunghi, in euro e considerati sicuri, e il Btp offre un rendimento più alto dei titoli tedeschi.
+image_subjects:
+  - it:Buono del Tesoro Poliennale
+  - it:Debito pubblico italiano
+  - en:Italian government bond
+image_miss: "voce senza immagine libera: it:Buono del tesoro poliennale · voce senza immagine libera: it:Dati macroeconomici italiani · voce inesistente: en:Italian government bond"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.590Z

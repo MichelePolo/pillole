@@ -22,6 +22,10 @@ quiz:
   a: Che i default hanno un valore economico molto alto, quindi non sono irrilevanti né facilmente aggirabili dagli utenti.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Google Search
+  - en:Google
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.543Z

@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Di quale tipo di segnale ha bisogno un modello per migliorare davvero le proprie risposte?
   a: Di un feedback esterno, come la verifica rispetto a una risposta corretta, unit test o un giudizio umano o di un modello più forte.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

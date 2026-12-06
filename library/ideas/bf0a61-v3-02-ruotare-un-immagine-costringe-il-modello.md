@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché predire la rotazione di un'immagine porta il modello a imparare concetti semantici?
   a: Perché per riconoscere l'orientamento deve identificare parti degli oggetti e le loro posizioni relative, non solo pattern locali.
+image_subjects:
+  - en:Artificial neural network
+image_miss: "en:Artificial neural network: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.171Z

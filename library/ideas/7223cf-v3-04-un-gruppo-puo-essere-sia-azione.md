@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Quali sono i due modi complementari di vedere un gruppo?
   a: Come insieme di simmetrie che agiscono su un oggetto, oppure come oggetto astratto definito da un'operazione binaria.
+image_subjects:
+  - en:Group action
+  - en:Group (mathematics)
+  - it:Teoria dei gruppi
+image:
+  key: 18ed77831a7e9dc410235d77.webp
+  w: 800
+  h: 833
+  credit: This image was created by me, Booyabazooka
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
+  article: en:Group (mathematics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

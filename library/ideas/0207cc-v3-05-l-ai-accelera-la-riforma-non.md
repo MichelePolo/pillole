@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'AI non può sostituire la riforma dell'organizzazione?
   a: Perché la tecnologia eredita i limiti di responsabilità e processi frammentati, quindi va preceduta dalla riforma del modello operativo.
+image_subjects:
+  - it:Pubblica amministrazione
+  - it:Intelligenza artificiale generativa
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.516Z

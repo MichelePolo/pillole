@@ -22,6 +22,11 @@ quiz:
   a: Il contesto conserva le informazioni quasi integralmente per il breve periodo, mentre lo stato le comprime e le filtra per una memoria più lunga.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Recurrent neural network
+  - en:Working memory
+image_miss: "en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · en:Recurrent neural network: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Working memory"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.918Z

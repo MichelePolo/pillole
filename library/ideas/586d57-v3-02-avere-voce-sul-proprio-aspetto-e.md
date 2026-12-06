@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Sangiovanni, il controllo su come si appare è importante?
   a: Perché sviluppare e mantenere un senso di sé integro richiede di poter gestire in parte il modo in cui si è percepiti dagli altri.
+image_subjects:
+  - en:Aesthetics
+  - en:Self-presentation
+  - en:Dignity
+image:
+  key: 4fa2bcd139593e759c52c7e1.webp
+  w: 800
+  h: 1173
+  credit: Antonio Canova
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Le_tre_Grazie.jpg
+  article: it:Estetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.950Z

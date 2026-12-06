@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, il limite della distinzione freudiana tra lutto e melanconia?
   a: Riduce il mondo a un oggetto neutro e fa della malinconia una semplice malattia dell'io, perdendo la sua concezione ampia e positiva.
+image_subjects:
+  - it:Sigmund Freud
+  - en:Mourning and Melancholia
+image_miss: "it:Sigmund Freud: immagine già usata da 4 idee · voce senza immagine libera: en:Mourning and Melancholia, e voce senza immagine libera: it:Lutto e melanconia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.991Z

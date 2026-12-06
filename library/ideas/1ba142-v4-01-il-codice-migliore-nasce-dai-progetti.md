@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, i programmi scritti nel tempo libero tendono a essere migliori di quelli da lavoro?
   a: Perché nascono da ciò che lo sviluppatore vuole davvero costruire, quindi ci mette più energia e cura.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.992Z

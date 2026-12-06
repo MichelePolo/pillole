@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Rand, il bene non è una questione di semplici gusti personali?
   a: Perché il valore dipende dalla natura di chi valuta e di ciò che viene valutato, quindi si può valutare male.
+image_subjects:
+  - it:Ayn Rand
+  - en:Objectivism (Ayn Rand)
+  - it:Etica
+image_miss: "it:Ayn Rand: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Objectivism, e voce senza immagine libera: it:Oggettivismo (Ayn Rand) · licenza non ammessa (No restrictions): Della_nouissima_Iconologia_di_Cesare_Ripa_Perugino_Caualier_de_SS._Mauritio_and_Lazzaro_-_parte_prima_(-terza)_-_nella_quale_si_descriuono_diuerse_imagini_di_virtu,_vitij,_affetti,_passioni_humane,_(14744928014).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

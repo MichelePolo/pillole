@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale fenomeno percettivo, in cui due occhi ricevono immagini diverse, fa da base allo studio?
   a: La rivalità binoculare, per cui la percezione si alterna tra un'immagine e l'altra invece di fonderle.
+image_subjects:
+  - en:Binocular rivalry
+  - it:Corteccia cerebrale
+  - it:Neurone
+image:
+  key: e9eefe8ea05bcce66ca8fc72.webp
+  w: 571
+  h: 548
+  credit: Eliran t
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Binocular_rivalry.jpg
+  article: en:Binocular rivalry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.028Z

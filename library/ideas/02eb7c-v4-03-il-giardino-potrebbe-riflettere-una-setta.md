@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale ipotesi lega il Giardino delle delizie terrestri a una setta religiosa?
   a: Che Bosch ne abbia condiviso le idee sul ritorno alla natura e sull'innocenza del corpo, un'ipotesi non dimostrata.
+image_subjects:
+  - it:Il giardino delle delizie terrestri
+  - it:Fratelli del Libero Spirito
+  - it:Hieronymus Bosch
+image_miss: "voce inesistente: it:Il giardino delle delizie terrestri · voce senza immagine libera: it:Libero Spirito, e voce senza immagine libera: en:Brethren of the Free Spirit · it:Hieronymus Bosch: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.169Z

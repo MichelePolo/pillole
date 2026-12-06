@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa ha permesso di completare la teoria della selezione naturale di Darwin?
   a: L'integrazione con la genetica mendeliana, che spiega come i caratteri vengono ereditati tramite i geni.
+image_subjects:
+  - it:Charles Darwin
+  - en:Ronald Fisher
+image:
+  key: b7174fb3bf495d7be5b78aac.webp
+  w: 800
+  h: 1098
+  credit: Elliott & Fry
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_Darwin_1880.jpg
+  article: it:Charles Darwin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

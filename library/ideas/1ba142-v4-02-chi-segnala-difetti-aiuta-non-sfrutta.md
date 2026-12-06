@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché le richieste esigenti di un utente di software open source non vanno lette come abuso?
   a: Perché chi le fa condivide l'obiettivo di migliorare il software e aiuta lo sviluppatore, anche se non paga.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.992Z

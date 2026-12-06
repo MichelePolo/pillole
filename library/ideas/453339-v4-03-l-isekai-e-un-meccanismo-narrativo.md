@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché Soumaré suggerisce di leggere l'isekai come un meccanismo astratto?
   a: Perché è un sistema di regole fisse e variabili che permette di esplorare un tema da prospettive inedite.
+image_subjects:
+  - en:Isekai
+  - it:Isekai
+image_miss: "voce senza immagine libera: en:Isekai, e licenza non ammessa (): Re_Zero_-_Starting_Life_in_Another_World_-_Una_settimana_alla_magione_Volume_1.jpg · licenza non ammessa (): Re_Zero_-_Starting_Life_in_Another_World_-_Una_settimana_alla_magione_Volume_1.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.187Z

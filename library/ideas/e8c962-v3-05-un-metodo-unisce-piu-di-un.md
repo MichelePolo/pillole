@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa accomunava i cineasti del Super 8 brasiliano, secondo la fonte?
   a: Non uno stile comune, ma un metodo basato sulla contraddizione e una posizione ai margini della cultura dominante.
+image_subjects:
+  - en:Cinema of Brazil
+  - en:Brazilian military dictatorship
+image:
+  key: 42f2f7da9744c0e417892f44.webp
+  w: 500
+  h: 334
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://en.wikipedia.org/wiki/File:Palacio_festivais.jpg
+  article: en:Cinema of Brazil
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.421Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la sola riduzione dei cablaggi non rende utile un computer quantistico?
   a: Perché gli errori si accumulano durante il calcolo e, su problemi complessi, vanno individuati e corretti.
+image_subjects:
+  - en:Quantum error correction
+  - it:Computer quantistico
+  - en:Qubit
+image:
+  key: 32c9a594180d464f45cc1b2b.webp
+  w: 800
+  h: 1200
+  credit: Ragsxl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg
+  article: it:Computer quantistico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.576Z

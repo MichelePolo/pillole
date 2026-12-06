@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché Degas preferiva lavorare in studio invece che all'aperto?
   a: Perché si affidava alla memoria e agli schizzi, e si considerava un realista che osservava la vita moderna.
+image_subjects:
+  - it:Edgar Degas
+  - en:The Dance Class (Degas)
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.181Z

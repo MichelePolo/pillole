@@ -20,6 +20,10 @@ quiz:
   a: Se sai P e credi Q perché Q segue da P, allora sai anche Q.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Epistemic closure
+  - en:Epistemology
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.738Z

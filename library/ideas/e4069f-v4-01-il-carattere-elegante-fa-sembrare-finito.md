@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una pagina scritta al computer può sembrare più compiuta di quanto sia?
   a: Perché il carattere ordinato e pulito dà l'impressione di un testo già finito, nascondendo i problemi strutturali.
+image_subjects:
+  - it:Macchina da scrivere
+  - it:Carattere tipografico
+image:
+  key: 12ff212fc2103899127ff104.webp
+  w: 800
+  h: 763
+  credit: GodeNehler
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg
+  article: it:Macchina per scrivere
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.437Z

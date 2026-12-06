@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché chi ha più mezzi economici è meno esposto ai problemi dell'acqua di rubinetto?
   a: Perché può proteggersi con impianti domestici, filtri o acqua minerale, mentre chi non ha risorse resta sul servizio pubblico.
+image_subjects:
+  - it:Acqua potabile
+  - it:Siccità
+image_miss: "immagine troppo piccola (300 px): Drinking_water.jpg · it:Siccità: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.359Z

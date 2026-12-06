@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che un'equazione come 0x = 3 è impossibile?
   a: Che nessun valore di x la rende vera, perché nessun numero moltiplicato per zero dà 3.
+image_subjects:
+  - it:Equazione
+  - en:Division by zero
+image:
+  key: 9570b7b485e067da52c679d0.webp
+  w: 800
+  h: 267
+  credit: Pixeltoo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:First_Equation_Ever_(without_modulus).svg
+  article: it:Equazione
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.226Z

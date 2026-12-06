@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Cosa succede a un patrimonio se non si decide esplicitamente quali beni proteggere?
   a: La scelta viene fatta comunque, ma dal caso, senza criteri espliciti né responsabilità politica.
+image_subjects:
+  - it:ICOMOS
+  - en:International Council on Monuments and Sites
+  - en:Conservation and restoration of cultural heritage
+image:
+  key: 5c69ce03dc967f3c14c94108.webp
+  w: 800
+  h: 1067
+  credit: CERECS ART S.R.L
+  license: CC-BY-SA-3.0
+  page: https://en.wikipedia.org/wiki/File:Conservation_at_the_Church_of_Sucevi%C5%A3a.jpg
+  article: en:Conservation and restoration of cultural property
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.629Z

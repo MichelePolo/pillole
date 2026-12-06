@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue il labirinto barocco da quello greco?
   a: Il labirinto barocco separa entrata e uscita e riduce il centro a un elemento decorativo.
+image_subjects:
+  - it:Labirinto
+  - it:Barocco
+image:
+  key: cf08595fcf7f0fd73c25df3e.webp
+  w: 640
+  h: 480
+  credit: Radomz
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Laberinto11.JPG
+  article: it:Labirinto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.517Z

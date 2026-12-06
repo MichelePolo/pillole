@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la mancanza di fede di Beksiński avrebbe alimentato la sua arte invece di placarla?
   a: Secondo la fonte, senza il conforto della fede la paura della morte diventava per lui un motore creativo intenso.
+image_subjects:
+  - en:Zdzisław Beksiński
+  - it:Zdzisław Beksiński
+  - en:Crucifixion (Beksiński)
+image:
+  key: 20437e252023f7391816e039.webp
+  w: 395
+  h: 536
+  credit: Piotr Dmochowski
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Zdzis%C5%82aw_Beksi%C5%84ski_i_Piotr_Dmochowski_(28.06.2003)_(cropped).jpg
+  article: en:Zdzisław Beksiński
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

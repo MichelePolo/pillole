@@ -22,6 +22,17 @@ quiz:
   a: Nel primo caso le si accetta come dati immutabili; nel secondo si riconosce che sono frutto di scelte storiche e possono essere ripensate.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Economics
+  - it:Mercato
+image:
+  key: 95f42f226171355aa3f9daf4.webp
+  w: 800
+  h: 561
+  credit: Myrabella
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg
+  article: it:Mercato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.085Z

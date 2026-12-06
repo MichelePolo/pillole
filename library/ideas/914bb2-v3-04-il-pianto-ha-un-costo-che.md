@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il pianto può essere considerato un handicap temporaneo?
   a: Perché offusca la vista e riduce la prontezza nell'attacco e nella difesa, abbassando le proprie difese.
+image_subjects:
+  - it:Pianto
+  - en:Crying
+  - it:Vulnerabilità
+image_miss: "it:Pianto: immagine già usata da un'idea della stessa fonte · en:Crying: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Vulnerabilità"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.909Z

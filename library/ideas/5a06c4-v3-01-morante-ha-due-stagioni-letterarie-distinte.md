@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo Borghesi l'opera di Morante va letta in due stagioni distinte?
   a: Perché nei secondi due romanzi compare una tensione etica e civile, frutto della frequentazione della filosofia e dell'orientalistica, assente nei primi due.
+image_subjects:
+  - it:Elsa Morante
+  - it:Il mondo salvato dai ragazzini
+  - it:Aracoeli
+image_miss: "licenza non ammessa (Public domain): Elsa_morante_gatti.jpg · voce senza immagine libera: it:Il mondo salvato dai ragazzini · pagina di disambiguazione: it:Aracoeli"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.440Z

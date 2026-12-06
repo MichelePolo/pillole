@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la quiete dei paesaggi fotografati non redime l'abiezione raccontata dalla scrittura?
   a: Perché il paesaggio non è un altrove incontaminato, immune dalle proiezioni e dalle ossessioni umane, e la sua liricità non coincide con una verità rispetto al grottesco.
+image_subjects:
+  - it:Gerhard Richter
+  - en:Lake Garda
+  - it:Ernst Haeckel
+image:
+  key: 12f33350f88660229cddfd38.webp
+  w: 800
+  h: 1000
+  credit: Jindřich Nosek (NoJin)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Gerhard_Richter,_Prague_(2017).jpg
+  article: it:Gerhard Richter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.122Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il rifiuto da solo non può dare vita a un movimento duraturo?
   a: Perché il rifiuto definisce soltanto ciò che si nega e non crea una comunità positiva fondata su bisogni e legami condivisi.
+image_subjects:
+  - en:Protest
+  - en:Anarchism
+  - en:Occupy movement
+image:
+  key: 454d3cf7b205e5cc44de4527.webp
+  w: 800
+  h: 450
+  credit: roitberg
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Demonstration_against_Ahmadinejad_in_Rio.jpg
+  article: en:Protest
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.902Z

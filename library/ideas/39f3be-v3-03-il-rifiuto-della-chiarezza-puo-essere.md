@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché Ishiguro dice che The Unconsoled non è oscuro di proposito?
   a: Perché, secondo lui, il romanzo è chiaro quanto ha potuto renderlo, e il suo senso di blocco fa parte della forma voluta.
+image_subjects:
+  - en:The Unconsoled
+  - it:Kazuo Ishiguro
+image_miss: "voce senza immagine libera: en:The Unconsoled · it:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

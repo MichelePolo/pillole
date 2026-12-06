@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il lettore finisce per leggere il romanzo contro la sua trama?
   a: Perché il narratore promette importanza che non arriva, e il lettore cerca allora un nucleo stabile nel caos del racconto.
+image_subjects:
+  - en:The Adolescent (novel)
+  - it:Fëdor Dostoevskij
+image:
+  key: b09da17b6e3a26acc05d5e8e.webp
+  w: 800
+  h: 998
+  credit: Vasilij Grigor'evič Perov
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dostoevskij_1872.jpg
+  article: it:Fëdor Dostoevskij
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.979Z

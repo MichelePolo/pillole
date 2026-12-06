@@ -20,6 +20,17 @@ quiz:
   a: Perché tagliarli sul lato del consumo colpirebbe direttamente la popolazione, mentre tagliarli sulla produzione libera fondi per le rinnovabili.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Sussidio
+  - en:Fossil fuel subsidies
+image:
+  key: 46b0fb6815b95f6d9fb366fa.webp
+  w: 800
+  h: 523
+  credit: Data from multiple sources compiled by the UN (2023) – processed by Our World in Data
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
+  article: en:Fossil fuel subsidies
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.228Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Quali sono le due fasi del framework retriever-reader?
   a: Trovare il contesto rilevante in una base di conoscenza esterna, e poi elaborare quel contesto per estrarre la risposta.
+image_subjects:
+  - en:Question answering
+  - en:Information retrieval
+  - it:Motore di ricerca
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.902Z

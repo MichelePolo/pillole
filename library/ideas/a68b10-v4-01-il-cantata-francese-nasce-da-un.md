@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa cambiarono i compositori francesi nella cantata italiana?
   a: La adattarono al gusto nazionale, con testo più chiaro, melodie eleganti ed emozioni più trattenute.
+image_subjects:
+  - it:Louis-Nicolas Clérambault
+  - it:Cantata
+image:
+  key: aba65e04c476673d84479f54.webp
+  w: 800
+  h: 1048
+  credit: Louis Simon Lempereur
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Louis-Nicolas_Clerambault.jpg
+  article: it:Louis-Nicolas Clérambault
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.179Z

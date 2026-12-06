@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché due persone possono reagire in modo opposto allo stesso odore?
   a: Perché le differenze genetiche nei recettori olfattivi possono modificare l'intensità e la qualità dell'odore percepito.
+image_subjects:
+  - it:Coriandolo
+  - en:Coriander
+  - it:Olfatto
+image:
+  key: ad7a9b0a5d3d7fa9f2d46d10.webp
+  w: 470
+  h: 592
+  credit: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg
+  article: it:Coriandrum sativum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.461Z

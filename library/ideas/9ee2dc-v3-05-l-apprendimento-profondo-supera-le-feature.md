@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Cosa distingue il deep learning dal machine learning tradizionale nell'estrazione delle caratteristiche?
   a: Il deep learning apprende da solo le caratteristiche rilevanti, mentre il machine learning tradizionale richiede un feature engineering progettato da esperti.
+image_subjects:
+  - en:Deep learning
+image:
+  key: 339d68629ae323793bc25c7a.webp
+  w: 800
+  h: 653
+  credit: Sven Behnke
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
+  article: en:Deep learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

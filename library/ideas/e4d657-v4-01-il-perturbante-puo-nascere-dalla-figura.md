@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la figura materna può diventare fonte di paura nel film?
   a: Perché il figlio deve separarsi da lei per diventare autonomo, e questa separazione genera angoscia.
+image_subjects:
+  - en:Uncanny
+  - it:Il perturbante
+  - en:Sigmund Freud
+image:
+  key: bebdf384fc4a2b5d7e93cef2.webp
+  w: 800
+  h: 1393
+  credit: BradBeattie at the English-language Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg
+  article: en:Uncanny
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.222Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un suono può passare dall'essere identità a essere rumore?
   a: "Perché cambia chi ha l'autorità di definirlo: quando un ospite pretende di decidere quali suoni tollerare, rivendica un controllo sul paesaggio."
+image_subjects:
+  - en:Coquí
+  - en:Noise pollution
+image:
+  key: d4d9e71d5d4b62745a97ab92.webp
+  w: 800
+  h: 572
+  credit: Adrian Pingstone
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg
+  article: en:Noise pollution
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.639Z

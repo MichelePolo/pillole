@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice considera l'austerità una scelta politica e non un esito tecnico inevitabile?
   a: Perché decidere quali spese tagliare e chi debba sacrificarsi dipende da priorità e valori politici, non solo dai numeri del bilancio.
+image_subjects:
+  - en:Abe Beame
+  - en:Austerity
+image:
+  key: 415262a4892673ef8c79ffae.webp
+  w: 800
+  h: 1036
+  credit: Bernard Gotfryd
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:A_beame_in_1974.jpg
+  article: en:Abraham Beame
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.623Z

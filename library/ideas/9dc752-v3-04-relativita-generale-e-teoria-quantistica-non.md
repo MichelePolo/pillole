@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché manca ancora una teoria della gravità quantistica?
   a: Perché la relatività generale e la teoria quantistica dei campi non sono coerenti tra loro, quindi non esiste ancora una teoria unificata.
+image_subjects:
+  - en:Quantum gravity
+  - it:Relatività generale
+  - it:Teoria quantistica dei campi
+image:
+  key: db7a3a31e66049f55b61b1bc.webp
+  w: 800
+  h: 800
+  credit: Cmglee
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cube_of_theoretical_physics.svg
+  article: en:Quantum gravity
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

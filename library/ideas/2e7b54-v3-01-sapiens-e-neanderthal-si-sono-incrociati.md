@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la storia dell'evoluzione umana non è più considerata una successione lineare di specie?
   a: Perché i genomi attuali mostrano che Homo sapiens e Neanderthal si incrociarono, quindi le specie si mescolarono invece di succedersi in modo netto.
+image_subjects:
+  - it:Uomo di Neanderthal
+  - en:Neanderthal
+  - it:Homo sapiens
+image:
+  key: c20ec6e4acfddcbc6910e889.webp
+  w: 800
+  h: 663
+  credit: "120"
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Ferrassie_skull.jpg
+  article: it:Homo neanderthalensis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.118Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale domanda suggerisce l'autore per valutare uno sviluppo scientifico, invece di fermarsi ai titoli dei giornali?
   a: Se il programma di ricerca resta interessante anche qualora l'affermazione principale non si realizzi, cioè se è una porta verso un'area più ampia della scienza.
+image_subjects:
+  - it:Fusione fredda
+  - en:Cold fusion
+  - en:Martin Fleischmann
+image:
+  key: 0dafd7ea961fa0e7ffbea85c.webp
+  w: 800
+  h: 938
+  credit: Bpmcneilly
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cold-fusion-calorimeter-nhe-diagram.svg
+  article: en:Cold fusion
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

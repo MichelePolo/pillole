@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la teoria dei simboli amodali deve affrontare il problema del radicamento dei simboli?
   a: Perché deve spiegare come simboli privi di origine sensoriale possano riferirsi a oggetti, proprietà o eventi specifici.
+image_subjects:
+  - en:Embodied cognition
+  - en:Grounded cognition
+  - en:Concept
+image_miss: "en:Embodied cognition: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Grounded cognition · voce senza immagine libera: en:Concept, e voce senza immagine libera: it:Concetto"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.378Z

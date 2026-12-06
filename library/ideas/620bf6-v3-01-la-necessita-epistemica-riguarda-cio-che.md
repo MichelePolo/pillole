@@ -20,6 +20,10 @@ quiz:
   a: Quando le evidenze empiriche che l'agente possiede e il ragionamento ideale bastano a escludere che la proposizione sia falsa.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:A priori and a posteriori
+  - en:Epistemic modal logic
+image_miss: "voce senza immagine libera: en:A priori and a posteriori, e voce senza immagine libera: it:A priori e a posteriori · voce senza immagine libera: en:Epistemic modal logic, e voce senza immagine libera: it:Logica modale epistemica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.995Z

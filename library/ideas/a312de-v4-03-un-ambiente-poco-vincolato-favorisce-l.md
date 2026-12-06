@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Amirkhanian, la mancanza di una tradizione dominante era utile?
   a: Perché lasciava alle persone la libertà di inventare nuovi modi di fare musica.
+image_subjects:
+  - en:Terry Riley
+  - en:La Monte Young
+  - en:San Francisco Tape Music Center
+image:
+  key: 2bf67f8646f83d92ef0bace1.webp
+  w: 800
+  h: 1029
+  credit: Takahiro Kyono from Tokyo, Japan
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Terry_Riley,_Tokyo_8_Nov_2017_(cropped).jpg
+  article: en:Terry Riley
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

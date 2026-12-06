@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Quali fattori favoriscono la diffusione della dengue in nuove aree del mondo?
   a: Il cambiamento climatico e l'aumento dell'urbanizzazione, perché favoriscono la sopravvivenza delle zanzare e la trasmissione del virus.
+image_subjects:
+  - it:Dengue
+  - en:Aedes aegypti
+  - it:Zanzara
+image:
+  key: 3ff0f48b9098d455b0e2cc43.webp
+  w: 800
+  h: 634
+  credit: "Original author: US Department of Agriculture; then denoised rescaled, enhanced with adaptive denoising filters and m…"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg
+  article: it:Culicidae
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.383Z

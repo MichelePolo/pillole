@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché le tre sequenze lunghe del film vanno lette in relazione tra loro?
   a: Perché ciascuna riprende e varia il tema della coppia, e il significato nasce dal loro rapporto reciproco.
+image_subjects:
+  - it:Lou n'a pas dit non
+  - en:Lou n'a pas dit non
+image_miss: "voce inesistente: it:Lou n'a pas dit non · voce inesistente: en:Lou n'a pas dit non"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.675Z

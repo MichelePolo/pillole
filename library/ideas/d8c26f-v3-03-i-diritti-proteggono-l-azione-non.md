@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Un diritto, nella visione di Rand, obbliga gli altri a fornirci dei beni?
   a: No, i diritti sono pretese di non interferenza, non richieste di beni o risultati che gli altri devono garantire.
+image_subjects:
+  - it:Ayn Rand
+  - en:Individualism
+  - it:Diritti umani
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

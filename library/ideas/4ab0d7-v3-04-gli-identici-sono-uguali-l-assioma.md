@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma l'assioma di univalenza riguardo a tipi equivalenti?
   a: Che l'equivalenza tra due tipi coincide con la loro uguaglianza, generalizzando l'estensionalità.
+image_subjects:
+  - en:Univalent foundations
+  - en:Homotopy type theory
+  - en:Vladimir Voevodsky
+image_miss: "voce senza immagine libera: en:Univalent foundations · immagine troppo piccola (300 px): Hott_book_cover.png · immagine troppo piccola (260 px): VladimirVoevodsky.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.141Z

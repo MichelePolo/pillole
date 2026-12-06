@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Da quale struttura nasce, secondo la fonte, un getto di particelle emesso da un buco nero?
   a: Dal disco di accrescimento, il disco di materia che ruota attorno al buco nero e da cui il gas emette raggi X.
+image_subjects:
+  - it:Buco nero
+  - it:Getto relativistico
+  - en:Accretion disk
+image:
+  key: 6870b5a5b1c83ecc26b77b70.webp
+  w: 800
+  h: 843
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:ESO_Centaurus_A_LABOCA.jpg
+  article: it:Getto relativistico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.647Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le onde gravitazionali possono rivelare le proprietà degli oggetti che le hanno emesse?
   a: Perché la forma del segnale dipende dalle caratteristiche dei corpi in collisione, come un'impronta digitale dipende dalla persona che la lascia.
+image_subjects:
+  - it:Onda gravitazionale
+  - en:Gravitational wave
+  - en:LIGO
+image:
+  key: 7191602dd4f9a44c097f877b.webp
+  w: 660
+  h: 291
+  credit: "Johnstone di Wikipedia in inglese Testo originale : Created by User Johnstone using a 3D CAD software package and an…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Spacetime_curvature.png
+  article: it:Onda gravitazionale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.726Z

@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché l'argomento della regressione epistemica sostiene che alcune proposizioni etiche devono essere conosciute immediatamente?
   a: Perché non si possono dimostrare tutte le proposizioni etiche a partire da premesse non etiche, e i fatti morali non sono scopribili con la percezione sensoriale.
+image_subjects:
+  - en:Moral epistemology
+  - en:A priori and a posteriori
+image_miss: "voce senza immagine libera: en:Metaethics, e voce senza immagine libera: it:Metaetica · voce senza immagine libera: en:A priori and a posteriori, e voce senza immagine libera: it:A priori e a posteriori"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.918Z

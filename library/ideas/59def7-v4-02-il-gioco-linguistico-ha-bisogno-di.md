@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il gioco linguistico della poesia non è anarchico secondo Magrelli?
   a: Perché si muove dentro le norme del linguaggio, sfruttandone i margini di libertà senza rinunciare al significato.
+image_subjects:
+  - it:Ludwig Wittgenstein
+  - en:Language game (philosophy)
+image:
+  key: 06ac0377a79290e1406e48be.webp
+  w: 800
+  h: 1169
+  credit: Moritz Nähr
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg
+  article: it:Ludwig Wittgenstein
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.890Z

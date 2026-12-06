@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il qualunquismo di Giannini è considerato antipolitico e non semplicemente anti-partito?
   a: Perché individuava nel potere politico in sé un pericolo sociale, da qualsiasi direzione provenisse, e non solo in una fazione particolare.
+image_subjects:
+  - it:Guglielmo Giannini
+  - it:Fronte dell'Uomo Qualunque
+  - it:Qualunquismo
+image:
+  key: f143a0ae5fed81fd071a8fad.webp
+  w: 800
+  h: 1188
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:Guglielmogiannini.jpg
+  article: it:Guglielmo Giannini
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.718Z

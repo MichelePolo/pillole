@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché il feedback umano immediato non basta per addestrare un modello a sostenere il benessere di lungo periodo?
   a: Perché il feedback immediato riflette le preferenze del momento, mentre il benessere si misura su anni o decenni, quindi servono indicatori intermedi validati.
+image_subjects:
+  - en:Reinforcement learning from human feedback
+image:
+  key: 87a6c601fcba48b9c95a401b.webp
+  w: 800
+  h: 572
+  credit: PopoDameron
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg
+  article: en:Reinforcement learning from human feedback
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

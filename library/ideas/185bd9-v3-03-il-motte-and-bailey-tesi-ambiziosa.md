@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste la strategia motte-and-bailey secondo Shackel?
   a: Nel sostenere una tesi ambiziosa e poi, sotto critica, ritirarsi su una tesi modesta e quasi inattaccabile, che però non coincide con la prima.
+image_subjects:
+  - en:Motte-and-bailey fallacy
+  - en:Nicholas Shackel
+  - en:Mark Solms
+image_miss: "voce senza immagine libera: en:Motte-and-bailey fallacy · voce inesistente: en:Nicholas Shackel · immagine troppo piccola (300 px): Mark_Solms_2008.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.153Z

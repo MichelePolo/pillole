@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cos'è il "looping effect" e che cosa descrive?
   a: È il processo di retroazione in cui concetti clinici ed esperienza della malattia si modellano reciprocamente, cambiando nel tempo entrambi.
+image_subjects:
+  - en:Looping effect
+  - en:Ian Hacking
+  - en:Culture-bound syndrome
+image:
+  key: f623d205e4fa4186dd9ff499.webp
+  w: 800
+  h: 1023
+  credit: Ludvig Hertzberg
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ian_Hacking_(cropped).jpg
+  article: en:Ian Hacking
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.272Z

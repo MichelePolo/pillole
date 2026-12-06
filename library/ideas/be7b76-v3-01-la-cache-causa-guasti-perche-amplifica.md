@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, molti guasti della cache non dipendono da errori nella sua logica?
   a: Perché un'anomalia sottostante innesca un ciclo di retroazione positiva che non viene contenuto e diventa incontrollabile.
+image_subjects:
+  - en:Cache (computing)
+image:
+  key: abcabe1b88059bfebf7c37db.webp
+  w: 800
+  h: 350
+  credit: Traced by Stannered
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
+  article: en:Cache (computing)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.281Z

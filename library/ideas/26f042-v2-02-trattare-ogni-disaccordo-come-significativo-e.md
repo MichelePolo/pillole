@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio di considerare ogni disaccordo tra annotatori come variazione di prospettiva?
   a: Si confondono differenze reali di interpretazione con disaccordi causati da ambiguità, contesto mancante o incertezza, attribuendo significato al rumore.
+image_subjects:
+  - en:Disagreement among annotators
+  - it:Annotazione
+image_miss: "voce inesistente: en:Disagreement among annotators · pagina di disambiguazione: it:Annotazione"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:20.153Z

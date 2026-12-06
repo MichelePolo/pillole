@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale contributo storico è attribuito a Brunelleschi nella codificazione della prospettiva?
   a: Aver elaborato, con esperimenti ottici, un procedimento metodologico per rappresentare gli edifici in prospettiva.
+image_subjects:
+  - it:Filippo Brunelleschi
+  - it:De pictura
+  - it:Leon Battista Alberti
+image:
+  key: 502003f27878e614d9c05d33.webp
+  w: 800
+  h: 1130
+  credit: see filename or category
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg
+  article: it:Filippo Brunelleschi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

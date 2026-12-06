@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, chi sopravvive alla violenza sviluppa una forma particolare di conoscenza?
   a: Perché deve comprendere con precisione le logiche della violenza per sopravvivere e per resistere agli immaginari che la giustificano.
+image_subjects:
+  - en:Gloria Anzaldúa
+  - it:Gloria Anzaldúa
+  - it:Mestizaje
+image:
+  key: c91c7881e4c3609864e0a66f.webp
+  w: 800
+  h: 1067
+  credit: K. Kendall
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Gloria_Anzaldua.jpg
+  article: en:Gloria Anzaldúa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.350Z

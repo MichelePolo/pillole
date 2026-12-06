@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Stumpf, i principi della matematica non possono derivare dall'induzione?
   a: "Perché la loro necessità non può nascere da una somma di osservazioni: sono verità analitiche a priori ricavate deduttivamente dai concetti."
+image_subjects:
+  - en:Carl Stumpf
+  - it:Carl Stumpf
+  - en:Analytic–synthetic distinction
+image_miss: "en:Carl Stumpf: immagine già usata da un'idea della stessa fonte · it:Carl Stumpf: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Analytic–synthetic distinction, e voce senza immagine libera: it:Analisi e sintesi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.209Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali rischi comporta affidare i propri testi a una piattaforma altrui, secondo l'autore?
   a: Può chiudere o cambiare radicalmente, rompendo i link e peggiorando l'esperienza, e il valore prodotto va in gran parte a lei.
+image_subjects:
+  - it:Posterous
+  - en:Posterous
+  - en:Blogger
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.093Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa succede, nell'ancoraggio, quando si tratta un prezzo con un venditore?
   a: Il primo prezzo proposto diventa il riferimento e rende ragionevoli cifre successive che restano comunque superiori al valore reale.
+image_subjects:
+  - en:Anchoring (cognitive bias)
+  - it:Bias cognitivo
+  - it:Negoziazione
+image_miss: "voce senza immagine libera: en:Anchoring effect · it:Bias cognitivo: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Negoziazione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.666Z

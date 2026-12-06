@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché due modifiche chimiche piccole possono aumentare molto l'attività di un ribozima?
   a: Perché riducono la flessibilità del sito attivo, favorendo le configurazioni necessarie alla reazione, senza alterarne direttamente la chimica.
+image_subjects:
+  - en:Ribozyme
+  - it:RNA
+  - en:RNA world
+image:
+  key: 3eeb9533b16bdfadb8930a7a.webp
+  w: 402
+  h: 668
+  credit: I, Wgscott
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Full_length_hammerhead_ribozyme.png
+  article: en:Ribozyme
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.642Z

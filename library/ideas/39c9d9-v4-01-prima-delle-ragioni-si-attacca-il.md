@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché attaccare la vita privata di chi contesta un progetto può essere efficace?
   a: Perché sposta la discussione dalle ragioni della contestazione alla rispettabilità di chi la fa, così il suo diritto a parlare viene messo in dubbio prima di ogni argomento.
+image_subjects:
+  - it:Wangari Maathai
+  - en:Wangari Maathai
+image:
+  key: f500fd8834b906719c7f5cee.webp
+  w: 466
+  h: 751
+  credit: Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg
+  article: it:Wangari Maathai
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.218Z

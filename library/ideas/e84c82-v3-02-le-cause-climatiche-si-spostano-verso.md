@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i contenziosi climatici si concentrano ora sui data center?
   a: Perché i data center sono punti in cui l'energia viene consumata in quantità industriali, quindi diventano bersagli di responsabilità ambientale.
+image_subjects:
+  - it:Data center
+  - it:Cambiamento climatico
+  - it:Contenzioso climatico
+image:
+  key: 43d8d0026ccffa1bf6b1eaa1.webp
+  w: 800
+  h: 600
+  credit: Nessun autore leggibile automaticamente. Wilweterings presunto (secondo quanto affermano i diritti d'autore).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
+  article: it:Centro elaborazione dati
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

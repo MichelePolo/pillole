@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa rende un mercato un mercato dei limoni?
   a: Quando l'asimmetria informativa impedisce agli acquirenti di distinguere i prodotti buoni da quelli difettosi, e quindi di premiare la qualità.
+image_subjects:
+  - en:The Market for Lemons
+  - en:Information asymmetry
+image:
+  key: 4b16ed0005c354b34ad2cef0.webp
+  w: 640
+  h: 480
+  credit: Eric Jones
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Used_car_dealers_on_the_Industrial_Estate_-_geograph.org.uk_-_766208.jpg
+  article: en:The Market for Lemons
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.432Z

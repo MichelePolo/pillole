@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo il testo la deduzione sarebbe l'eccezione nel ragionamento quotidiano?
   a: Perché il ragionamento comune è probabilistico e defettibile, mentre la deduzione domina soprattutto in contesti scientifici e matematici specializzati.
+image_subjects:
+  - en:Defeasible reasoning
+  - en:Probabilistic logic
+image_miss: "voce senza immagine libera: en:Defeasible reasoning · voce senza immagine libera: en:Probabilistic logic, e voce senza immagine libera: it:Ragionamento probabilistico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.074Z

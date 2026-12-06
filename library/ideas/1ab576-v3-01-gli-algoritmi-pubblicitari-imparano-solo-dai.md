@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un algoritmo pubblicitario peggiora quando riceve poche conversioni?
   a: "Perché impara dagli esempi che riceve: con meno esempi il targeting è meno preciso e il costo per conversione sale."
+image_subjects:
+  - en:Google Ads
+  - it:Meta Platforms
+image:
+  key: c030f85ec629d1d663bd87c9.webp
+  w: 800
+  h: 998
+  credit: "Original: Google Vectorization: Wefk423"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Google_Ads_logo.svg
+  article: en:Google Ads
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.153Z

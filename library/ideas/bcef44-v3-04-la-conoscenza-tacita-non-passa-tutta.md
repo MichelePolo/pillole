@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro a distanza può ostacolare l'innovazione di rottura?
   a: Perché la conoscenza tacita, che sappiamo più di quanto riusciamo a dire, difficilmente si trasmette per intero attraverso uno schermo.
+image_subjects:
+  - en:Tacit knowledge
+  - en:Michael Polanyi
+  - it:Videoconferenza
+image_miss: "voce senza immagine libera: en:Tacit knowledge, e voce senza immagine libera: it:Conoscenza tacita · immagine troppo piccola (252 px): Michael_Polanyi.png · licenza non ammessa (Attribution): Tandberg_Image_Gallery_-_telepresence-t3-side-view-hires.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.378Z

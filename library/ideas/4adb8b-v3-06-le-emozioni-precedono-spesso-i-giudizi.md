@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il sentimentalismo morale considera il ragionamento morale spesso una giustificazione successiva?
   a: Perché le reazioni emotive viscerali arrivano prima e il ragionamento le razionalizza dopo averle prodotte.
+image_subjects:
+  - en:Moral sentimentalism
+  - en:Embodied cognition
+  - en:Ventromedial prefrontal cortex
+image:
+  key: da8eeb676259d580182364d9.webp
+  w: 400
+  h: 620
+  credit: "derivative work: finereach Brain_human_sagittal_section.svg : Patrick J. Lynch, medical illustrator Brain_human_crani…"
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ventromedial_prefrontal_cortex.png
+  article: en:Ventromedial prefrontal cortex
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.382Z

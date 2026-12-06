@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale strumento di base usano in genere i modellisti per capire come si diffonde una malattia?
   a: Un modello semplice che divide la popolazione in gruppi e descrive come le persone passano dall'uno all'altro.
+image_subjects:
+  - it:Modello SIR
+  - en:Compartmental models in epidemiology
+  - it:Epidemiologia
+image:
+  key: e377f356ad689bf65890c65d.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Epidemiology.png
+  article: en:Epidemiology
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.298Z

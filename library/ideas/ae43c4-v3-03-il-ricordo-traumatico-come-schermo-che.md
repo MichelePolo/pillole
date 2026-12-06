@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo la psicoanalisi, un ricordo di copertura?
   a: È un ricordo che rielabora o sostituisce un evento troppo doloroso, permettendo di avvicinarlo indirettamente.
+image_subjects:
+  - en:Screen memory
+  - it:Memoria di copertura
+  - en:Sigmund Freud
+image:
+  key: a7794db3e13f0ae49681cd89.webp
+  w: 800
+  h: 1088
+  credit: Max Halberstadt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg
+  article: en:Sigmund Freud
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.658Z

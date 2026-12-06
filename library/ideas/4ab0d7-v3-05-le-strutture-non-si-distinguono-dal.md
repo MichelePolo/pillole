@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché nella teoria dei tipi le proprietà di una struttura sono trasportabili lungo isomorfismi?
   a: Perché la teoria dei tipi non permette di riferirsi alla costruzione interna degli oggetti, a differenza della teoria degli insiemi basata sull'appartenenza.
+image_subjects:
+  - en:Type theory
+  - en:John C. Reynolds
+  - en:Set theory
+image:
+  key: ef78c4250bf7b5e8f90f5708.webp
+  w: 348
+  h: 387
+  credit: original picture taken by Andrej Bauer , cropped by romanm
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Reynolds_John_small.jpg
+  article: en:John C. Reynolds
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.142Z

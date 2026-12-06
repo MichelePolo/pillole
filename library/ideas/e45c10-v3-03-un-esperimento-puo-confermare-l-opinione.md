@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa bisogna chiedersi prima di accettare il risultato di un esperimento come quello del canale?
   a: Quali condizioni sono state scelte e se l'esperimento avrebbe potuto dare un esito diverso.
+image_subjects:
+  - en:Bedford Level Experiment
+  - en:Samuel Rowbotham
+  - en:Flat Earth
+image:
+  key: a3895c8a4f3153ab70371769.webp
+  w: 456
+  h: 640
+  credit: Bob Jones
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Old_Bedford_River_at_Welney_-_geograph.org.uk_-_688607.jpg
+  article: en:Bedford Level experiment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.456Z

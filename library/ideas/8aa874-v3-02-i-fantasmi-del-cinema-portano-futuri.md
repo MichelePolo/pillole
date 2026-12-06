@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: In che cosa i fantasmi di questi film differiscono da quelli della tradizione del fantasma urbano?
   a: Non rivelano un passato rimosso, ma futuri possibili che non si sono realizzati.
+image_subjects:
+  - en:All of Us Strangers
+  - it:Fantasma
+image_miss: "voce senza immagine libera: en:All of Us Strangers, e licenza non ammessa (Copyrighted): AllOfUsSrtrangers.webp · it:Fantasma: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.538Z

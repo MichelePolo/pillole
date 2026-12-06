@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che senso, secondo l'autrice, il virtuale può aiutare la crescita?
   a: Se funziona come spazio intermedio che integra la dimensione virtuale e quella reale, sostenendo esplorazione e costruzione di sé.
+image_subjects:
+  - en:Donald Winnicott
+  - it:Oggetto transizionale
+image:
+  key: 4436a8117ef225b42987d387.webp
+  w: 800
+  h: 800
+  credit: Nojhan
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Objet_transitionnel.svg
+  article: it:Oggetto transizionale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.317Z

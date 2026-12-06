@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché una città organizzata sulle esigenze dei turisti smette di essere adatta a chi ci vive?
   a: Perché l'abitare richiede continuità, punti di riferimento stabili e routine, mentre il turismo privilegia mobilità e ricambio.
+image_subjects:
+  - en:Overtourism
+image_miss: "en:Overtourism: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.171Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una nuova infrastruttura pubblica può restare inutilizzata anche se è stata costruita?
   a: Perché mancano le risorse per il personale, la gestione e la manutenzione necessarie a farla funzionare.
+image_subjects:
+  - it:Asilo nido
+  - it:Piano nazionale di ripresa e resilienza
+image:
+  key: 08955ebd08dbeb16e0ef31cd.webp
+  w: 800
+  h: 600
+  credit: Architetto Vincenzo Mainardi
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Asilo_Fontevivo_(5)_sez_blu_interno.jpg
+  article: it:Asilo nido
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.982Z

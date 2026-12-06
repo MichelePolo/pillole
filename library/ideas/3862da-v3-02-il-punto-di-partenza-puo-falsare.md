@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché cambiare il punto di partenza di un confronto può rendere un risultato più eclatante?
   a: Perché la scelta del momento da cui si misura una variazione può far apparire un cambiamento più grande di quanto i dati mostrino davvero.
+image_subjects:
+  - it:Statistica
+  - en:Misleading graph
+  - en:Cherry picking
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.304Z

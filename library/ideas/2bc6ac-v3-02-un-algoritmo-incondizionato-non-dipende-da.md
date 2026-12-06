@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che un algoritmo è incondizionato?
   a: Che la sua analisi di prestazione non dipende da alcuna ipotesi non dimostrata.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - it:Teoria dei numeri
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.068Z

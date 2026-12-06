@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il throttling può trasformarsi in una spirale che peggiora progressivamente?
   a: Perché le richieste accumulate durante la pausa, al risveglio, aumentano il consumo di CPU e portano a un nuovo throttling più rapido.
+image_subjects:
+  - en:Cgroups
+  - en:Metastability
+  - it:Container (informatica)
+image:
+  key: 416a59b58f3b6bd7bd460673.webp
+  w: 800
+  h: 464
+  credit: Georg Wiora ( Dr. Schorsch )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Meta-stability.svg
+  article: en:Metastability
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.256Z

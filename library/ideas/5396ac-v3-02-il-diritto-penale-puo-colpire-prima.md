@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue un diritto penale preventivo da quello tradizionale?
   a: Interviene prima che un fatto sia commesso, mentre il diritto tradizionale punisce un reato già compiuto.
+image_subjects:
+  - en:Habeas corpus
+  - it:Habeas corpus
+image_miss: "voce senza immagine libera: en:Habeas corpus, e voce senza immagine libera: it:Habeas corpus · voce senza immagine libera: it:Habeas corpus, e voce senza immagine libera: en:Habeas corpus"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.009Z

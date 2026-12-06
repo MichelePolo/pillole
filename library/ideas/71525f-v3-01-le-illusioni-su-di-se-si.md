@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la vita in comunità favorisce il cambiamento personale?
   a: Perché la prossimità quotidiana obbliga a essere onesti su chi si è, senza maschere, e il cambiamento richiede proprio questa onestà.
+image_subjects:
+  - it:Comunità intenzionale
+  - it:Convivenza
+  - it:Narcisismo
+image:
+  key: 2fd6a05d26cc2976799f67d0.webp
+  w: 800
+  h: 977
+  credit: Caravaggio
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_-_Narcissus_-_WGA04109.jpg
+  article: it:Narcisismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.705Z

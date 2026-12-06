@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché Mateus considera la luce naturale più adatta al suo lavoro rispetto a quella elettrica?
   a: Perché la sente più giusta per il suo modo di lavorare e la lega al ritmo naturale del mondo.
+image_subjects:
+  - en:Cinematography
+image:
+  key: 18fbfff1d0c8f87f43998d25.webp
+  w: 800
+  h: 533
+  credit: Sean P. Anderson
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg
+  article: en:Cinematography
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.378Z

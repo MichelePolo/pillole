@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché scrivere racconti non prepara automaticamente a scrivere romanzi?
   a: "Perché sono abilità diverse: ciò che serve per costruire un racconto non coincide con ciò che serve per costruire un romanzo."
+image_subjects:
+  - en:Short story
+  - en:Novel
+  - it:Romanzo
+image:
+  key: dfc8622ed586f32b32a715fe.webp
+  w: 800
+  h: 1026
+  credit: François Boucher
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg
+  article: en:Novel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

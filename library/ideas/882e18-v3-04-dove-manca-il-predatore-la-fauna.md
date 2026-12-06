@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa ha causato la crescita dei cinghiali a Cabañeros secondo l'esempio riportato?
   a: L'assenza di lupi insieme al divieto totale di caccia, che ha lasciato i cinghiali senza controllo naturale.
+image_subjects:
+  - en:Cabañeros National Park
+  - it:Cinghiale
+image:
+  key: e6d1d9277eea2963b91a76a2.webp
+  w: 534
+  h: 400
+  credit: No machine-readable author provided. Jeromo63 assumed (based on copyright claims).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dehesa_cabaneros.jpg
+  article: en:Cabañeros National Park
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.430Z

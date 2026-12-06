@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa indicava, nel Seicento, possedere oggetti naturali e opere d'arte?
   a: Il sapere che quegli oggetti rappresentavano, oltre alla ricchezza del collezionista.
+image_subjects:
+  - it:Collezionismo
+  - en:Cabinet of curiosities
+image:
+  key: 7846aef7b32c69d8e8d53ed3.webp
+  w: 800
+  h: 625
+  credit: Ole Worm
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Museum_Wormiani_Historia_1655_Wellcome_L0000128.jpg
+  article: en:Cabinet of curiosities
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.251Z

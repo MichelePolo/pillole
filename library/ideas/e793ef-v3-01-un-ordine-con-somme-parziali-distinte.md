@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Perché il problema diventa difficile nell'aritmetica dell'orologio rispetto ai numeri positivi?
   a: Perché nell'aritmetica modulare una somma può dare zero o ricominciare, quindi le somme parziali non crescono sempre e possono ripetersi.
+image_subjects:
+  - en:Graham's conjecture
+  - en:Modular arithmetic
+  - en:Prime number
+image:
+  key: 84f98c3c4da737c3fc43f732.webp
+  w: 800
+  h: 350
+  credit: Spindled
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Clock_group.svg
+  article: en:Modular arithmetic
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.627Z

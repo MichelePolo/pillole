@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'influenza delle arti non occidentali non va letta come semplice esotismo?
   a: Perché è un processo di selezione e trasformazione che va interpretato alla luce delle gerarchie e delle dinamiche coloniali.
+image_subjects:
+  - it:Henri Matisse
+  - it:Arte africana
+image:
+  key: 1df88fa36ea63ea838b5f2d5.webp
+  w: 800
+  h: 1235
+  credit: Gustav Mützel
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:African_culture.jpg
+  article: it:Arte africana
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

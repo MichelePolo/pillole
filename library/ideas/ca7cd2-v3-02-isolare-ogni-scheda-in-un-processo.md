@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale di eseguire ogni scheda in un processo separato?
   a: Il danno da una pagina malevola o instabile resta confinato al suo processo, senza compromettere l'intero browser.
+image_subjects:
+  - en:Ladybird (web browser)
+  - en:Web browser
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.346Z

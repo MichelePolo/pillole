@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il saggio, un delirio può svolgere una funzione concreta per chi ne soffre?
   a: Perché offre un linguaggio culturalmente riconoscibile per esprimere un disagio e sottrarsi a richieste insostenibili.
+image_subjects:
+  - en:Glass delusion
+  - en:Charles VI of France
+  - it:Carlo VI di Francia
+image:
+  key: 89b2c0dba6be140168659efb.webp
+  w: 800
+  h: 989
+  credit: Attributed to Mazarine Master
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Gen%C3%A8ve_MsFr165f4.jpg
+  article: en:Charles VI of France
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.572Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che immagine dà Rilke del torso antico nella sua poesia?
   a: Una statua spezzata che conserva una luce interiore, nonostante la rovina.
+image_subjects:
+  - en:Archaic Torso of Apollo
+  - en:Rainer Maria Rilke
+  - en:Torso
+image:
+  key: a5600ca224d9417c82e00833.webp
+  w: 800
+  h: 1222
+  credit: Marie-Lan Nguyen
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Torso_Miletus_Louvre_Ma2792.jpg
+  article: en:Archaic Torso of Apollo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.345Z

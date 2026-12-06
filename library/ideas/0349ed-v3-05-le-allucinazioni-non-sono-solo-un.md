@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che le critiche alle allucinazioni dell'IA vadano contestualizzate?
   a: Perché anche le persone e i sistemi di ricerca tradizionali producono errori sicuri di sé molto simili, quindi il problema non è esclusivo dell'IA.
+image_subjects:
+  - it:Allucinazione (intelligenza artificiale)
+  - it:Modello linguistico di grandi dimensioni
+  - it:Motore di ricerca
+image_miss: "formato non gestito (video/webm): Photoreal-train.webm · it:Modello linguistico di grandi dimensioni: immagine già usata da 15 idee · it:Motore di ricerca: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.437Z

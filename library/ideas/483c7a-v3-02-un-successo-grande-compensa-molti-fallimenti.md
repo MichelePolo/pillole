@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un elenco di fallimenti non basta a giudicare un dirigente di un grande portafoglio di investimenti?
   a: Perché un solo grande successo può compensare molti fallimenti, quindi conta il ritorno complessivo del portafoglio.
+image_subjects:
+  - en:Venture capital
+  - en:Steve Ballmer
+  - en:Microsoft
+image:
+  key: b5c18939db817364acf9570e.webp
+  w: 800
+  h: 533
+  credit: Jelson25
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg
+  article: en:Microsoft
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.372Z

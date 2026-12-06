@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché limitare i comandi che un client può eseguire riduce i rischi per i dati?
   a: Perché un processo che può fare solo operazioni necessarie non può causare danni con comandi distruttivi introdotti per errore.
+image_subjects:
+  - en:Redis
+  - it:Salvatore Sanfilippo
+  - en:Access control list
+image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · pagina di disambiguazione: it:Salvatore Sanfilippo · voce senza immagine libera: en:Access-control list, e voce senza immagine libera: it:Lista di controllo degli accessi"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.281Z

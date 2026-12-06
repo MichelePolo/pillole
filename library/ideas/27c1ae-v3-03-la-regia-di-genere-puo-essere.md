@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un regista artigiano di genere e un autore, secondo il testo?
   a: Il primo realizza con competenza film di genere senza trasformarli in opere personali, mentre l'autore imprime al materiale una visione propria.
+image_subjects:
+  - it:Kō Nakahira
+  - en:Seijun Suzuki
+image:
+  key: 69b52bd47b3cc0bff8dfc7b5.webp
+  w: 800
+  h: 1174
+  credit: キネマ旬報社
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1962-April-early-5.jpg
+  article: en:Seijun Suzuki
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z

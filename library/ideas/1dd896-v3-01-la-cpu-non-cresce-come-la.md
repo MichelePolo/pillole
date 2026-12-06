@@ -21,6 +21,18 @@ quiz:
   a: Perché il collo di bottiglia è la potenza di calcolo del processore, che è cresciuta molto meno della banda, e le pagine pesanti in CPU bloccano scroll e interazioni.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - en:Central processing unit
+  - en:Moore's law
+  - en:Web page
+image:
+  key: 00602703c8471284057dfedf.webp
+  w: 800
+  h: 896
+  credit: Pstrahl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg
+  article: en:Central processing unit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.473Z

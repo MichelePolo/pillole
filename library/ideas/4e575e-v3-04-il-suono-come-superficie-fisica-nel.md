@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che senso il suono è descritto come materia fisica nel film?
   a: Attraversa pareti e corpi, creando una sensazione di superficie, pressione e vicinanza.
+image_subjects:
+  - it:Fatherland (film)
+  - it:Paweł Pawlikowski
+  - it:Colonna sonora
+image:
+  key: 717c5ceb0ec376d5eae6621f.webp
+  w: 800
+  h: 701
+  credit: U. S. Navy. Photographed by Cmacd123 at en.wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:USN16mmSoundtrack.jpg
+  article: it:Colonna sonora
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.581Z

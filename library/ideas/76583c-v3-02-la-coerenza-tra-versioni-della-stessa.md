@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Su quale principio si basa la regolarizzazione di coerenza?
   a: Sul fatto che la casualità del modello o le trasformazioni dei dati non dovrebbero cambiare la previsione per lo stesso input.
+image_subjects:
+  - en:Data augmentation
+  - en:Dropout (neural networks)
+  - en:Semi-supervised learning
+image:
+  key: df7e4923a2348958795a530f.webp
+  w: 800
+  h: 328
+  credit: Daniel Voigt Godoy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Dropout_mechanism.png
+  article: en:Dropout (neural networks)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.185Z

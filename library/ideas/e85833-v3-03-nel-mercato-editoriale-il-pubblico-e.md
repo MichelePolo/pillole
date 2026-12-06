@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Qual è lo scompenso che rende difficile la carriera di scrittore secondo l'autore?
   a: L'enorme differenza tra le energie necessarie per produrre un'opera e il numero molto ridotto di lettori che la acquista.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.945Z

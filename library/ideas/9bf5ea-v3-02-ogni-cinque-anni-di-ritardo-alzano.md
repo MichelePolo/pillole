@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché ritardare la riduzione delle emissioni peggiora il picco di riscaldamento?
   a: Perché ogni cinque anni di emissioni ai livelli attuali alzano il picco di circa 0,1°C, quindi il massimo da riassorbire cresce.
+image_subjects:
+  - it:Emissioni di gas serra
+  - it:Riscaldamento globale
+image_miss: "voce inesistente: it:Emissioni di gas serra · it:Riscaldamento globale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.443Z

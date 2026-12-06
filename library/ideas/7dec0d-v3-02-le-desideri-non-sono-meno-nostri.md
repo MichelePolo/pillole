@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo Hayek, cosa conta più della provenienza dei nostri desideri?
   a: Conta soprattutto se la soddisfazione di quei desideri rende migliore la nostra vita.
+image_subjects:
+  - it:John Kenneth Galbraith
+  - it:Friedrich von Hayek
+  - en:Dependence effect
+image:
+  key: 1c210b7ce53c3273352fe747.webp
+  w: 576
+  h: 720
+  credit: L'utente che ha caricato in origine il file è stato DickClarkMises di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg
+  article: it:Friedrich von Hayek
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.324Z

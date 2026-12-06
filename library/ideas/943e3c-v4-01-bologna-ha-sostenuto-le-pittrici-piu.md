@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Bologna, secondo la fonte, si distingue tra le città europee della prima età moderna?
   a: Perché vi furono più artiste donne che in qualunque altra città europea, con un ampio riconoscimento pubblico.
+image_subjects:
+  - it:Bologna
+  - it:Pittura
+  - en:Elisabetta Sirani
+image:
+  key: d8f5590551ce157b3a0a2423.webp
+  w: 800
+  h: 409
+  credit: Ввласенко
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Bologna_Panorama.jpg
+  article: it:Bologna
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.843Z

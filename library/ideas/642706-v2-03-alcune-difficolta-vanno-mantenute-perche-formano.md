@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Quale criterio propone l'autore per decidere quali difficoltà eliminare?
   a: Distinguere la fatica inutile, da rimuovere, dalla fatica formativa, che va attraversata perché genera apprendimento.
+image_subjects:
+  - it:Apprendimento
+image:
+  key: 249ad7dbd7c66ff1cc508f8a.webp
+  w: 800
+  h: 533
+  credit: Sonia Sevilla
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:10th_students_Crescent_camp_of_University_of_Nishapur_09.jpg
+  article: it:Apprendimento
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.335Z

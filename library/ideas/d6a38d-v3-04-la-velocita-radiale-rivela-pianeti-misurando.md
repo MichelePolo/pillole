@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa indica un'oscillazione della velocità radiale molto ampia?
   a: Indica un compagno molto più massiccio di un pianeta, non un semplice pianeta.
+image_subjects:
+  - en:Radial-velocity method
+  - en:Doppler spectroscopy
+image_miss: "immagine troppo piccola (200 px): Orbit3.gif · immagine troppo piccola (200 px): Orbit3.gif"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.990Z

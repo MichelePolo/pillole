@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che modo le immagini cambiano l'ascolto di un brano musicale?
   a: Aggiungono strati di significato al suono, orientando l'interpretazione di chi ascolta.
+image_subjects:
+  - en:Fantasia (1940 film)
+  - en:Walt Disney
+image:
+  key: 5d9a1a2bdc073a5c4952a00a.webp
+  w: 450
+  h: 600
+  credit: Boy Scouts of America
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG
+  article: en:Walt Disney
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

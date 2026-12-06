@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore molti sviluppatori non provano a risolvere problemi che oggi sarebbero facili da risolvere?
   a: Perché ragionano ancora con un modello di costo precedente all'era degli agenti, in cui costruire un nuovo strumento era considerato troppo oneroso.
+image_subjects:
+  - en:Rust (programming language)
+  - en:Regular expression
+  - it:Compilatore
+image:
+  key: f134961f5186632995c462fe.webp
+  w: 800
+  h: 800
+  credit: Rust Foundation
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Rust_programming_language_black_logo.svg
+  article: en:Rust (programming language)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.613Z

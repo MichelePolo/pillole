@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, quale ordine di preferenza vale tra dati rumorosi abbondanti e pochi dati di alta qualità?
   a: Molti dati rumorosi valgono più di pochi dati di alta qualità, ma meno di molti dati di alta qualità.
+image_subjects:
+  - en:Training, validation, and test data sets
+  - en:Data annotation
+image_miss: "voce senza immagine libera: en:Training, validation, and test data sets, e voce senza immagine libera: it:Training e test set · voce senza immagine libera: en:Data annotation"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.690Z

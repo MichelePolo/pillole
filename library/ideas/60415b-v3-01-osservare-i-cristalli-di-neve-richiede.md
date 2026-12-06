@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, Doi Toshitsura evitava di espirare verso i suoi campioni?
   a: Perché il respiro avrebbe potuto far sciogliere i cristalli di neve che stava osservando.
+image_subjects:
+  - en:Sekka Zusetsu
+  - en:Snowflake
+image:
+  key: af3ce85be6b3cd70d7eac0f5.webp
+  w: 800
+  h: 600
+  credit: Doi Toshitsura
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sekka_zusetsu.jpg
+  article: en:Sekka Zusetsu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

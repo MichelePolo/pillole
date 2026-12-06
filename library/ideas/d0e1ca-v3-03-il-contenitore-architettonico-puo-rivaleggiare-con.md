@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che effetto ha avuto il Guggenheim di Bilbao sulla città?
   a: Ha ridefinito l'identità di una città portuale e industriale in declino, rendendola meta del turismo internazionale e innescando altre trasformazioni.
+image_subjects:
+  - en:Guggenheim Museum Bilbao
+  - it:Museo Guggenheim Bilbao
+  - it:Museo
+image:
+  key: 05c4527f74f8385693985832.webp
+  w: 800
+  h: 533
+  credit: Naotake Murayama
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg
+  article: en:Guggenheim Museum Bilbao
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

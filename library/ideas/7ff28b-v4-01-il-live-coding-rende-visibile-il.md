@@ -22,6 +22,16 @@ quiz:
   a: Il processo di composizione diventa visibile al pubblico, e il backstage diventa il centro dello spettacolo.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Live coding
+image:
+  key: 4a6ae86a98e0e30d0dd71a60.webp
+  w: 800
+  h: 600
+  credit: OdessaOdessa
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Live_Coding_performance_at_Miscellania.jpg
+  article: en:Live coding
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.171Z

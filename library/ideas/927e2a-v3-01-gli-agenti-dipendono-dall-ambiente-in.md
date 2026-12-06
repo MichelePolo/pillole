@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, migliorare l'ambiente aiuta gli agenti IA più che migliorare solo il modello?
   a: Perché le prestazioni di un agente dipendono sia dal modello sia dalla struttura e dalla ricchezza semantica dell'ambiente in cui opera.
+image_subjects:
+  - it:Luciano Floridi
+  - it:Intelligenza artificiale generativa
+  - it:Agente intelligente
+image:
+  key: 625689332d3616ffe37ca57d.webp
+  w: 800
+  h: 533
+  credit: Bigum12
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Luciano_Floridi_a_Milano.jpg
+  article: it:Luciano Floridi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.925Z

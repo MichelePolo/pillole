@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa hanno in comune i diversi tipi di necessità secondo la fonte?
   a: Ciascuno ha un grado di necessità superiore a una certa soglia; cambiano solo le soglie.
+image_subjects:
+  - en:Possible world
+  - en:Modal logic
+image_miss: "voce senza immagine libera: en:Possible world, e voce senza immagine libera: it:Mondo possibile · voce senza immagine libera: en:Modal logic, e voce senza immagine libera: it:Logica modale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.999Z

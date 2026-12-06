@@ -20,6 +20,18 @@ quiz:
   a: Soprattutto i primi strati, quelli più vicini all'ingresso, mentre reinizializzare gli strati superiori causa solo un calo trascurabile.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Residual neural network
+  - en:Deep learning
+  - en:Artificial neural network
+image:
+  key: 65682375d898be3e0054ed38.webp
+  w: 800
+  h: 1039
+  credit: Cosmia Nebula
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
+  article: en:Residual neural network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.258Z

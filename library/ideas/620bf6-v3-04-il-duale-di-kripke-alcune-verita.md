@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la verità «Julius ha inventato la cerniera» è a priori ma non necessaria?
   a: Perché il termine è stato introdotto con una descrizione che fissa il riferimento, e in altri mondi Julius avrebbe potuto non essere l'inventore.
+image_subjects:
+  - en:Zipper
+  - en:Saul Kripke
+image:
+  key: 6808d606c9d5f46e7eefcce9.webp
+  w: 800
+  h: 600
+  credit: Woodbine9
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg
+  article: en:Zipper
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.998Z

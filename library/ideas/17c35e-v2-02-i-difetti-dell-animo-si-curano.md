@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Come va trattato, secondo Seneca, un difetto dell'animo?
   a: "Come una malattia del corpo: va riconosciuto e curato con la stessa serietà."
+image_subjects:
+  - it:Lettere morali a Lucilio
+  - it:Lucio Anneo Seneca
+image:
+  key: 5870cadd04d8a66e90361be1.webp
+  w: 800
+  h: 1129
+  credit: Lucio Anneo Seneca
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Seneca_the_Younger,_Letters,_Florence,_Plut._45.33.jpg
+  article: it:Epistulae morales ad Lucilium
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.809Z

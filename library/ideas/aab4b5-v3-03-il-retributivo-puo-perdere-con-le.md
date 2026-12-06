@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il ricalcolo contributivo può superare il retributivo per le pensioni più alte?
   a: Perché l'aliquota di rendimento si applica solo fino al tetto e sugli scaglioni successivi scende, mentre le carriere lunghe beneficiano di coefficienti elevati.
+image_subjects:
+  - it:Pensione
+  - it:Sistema previdenziale italiano
+image_miss: "pagina di disambiguazione: it:Pensione · voce senza immagine libera: it:Sistema pensionistico italiano"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.112Z

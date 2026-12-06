@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera la reciproca promozione tra eccellenze un indizio di valore sostanziale?
   a: Perché suggerisce che quelle eccellenze fanno parte di un insieme organico e non sono semplici mezzi per altro, quindi il loro valore non è mera utilità.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.681Z

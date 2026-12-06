@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Peirce, la credenza sarebbe lo scopo dell'indagine?
   a: Perché la credenza elimina il fastidio del dubbio, chiudendo così l'indagine.
+image_subjects:
+  - it:Charles Sanders Peirce
+  - en:Charles Sanders Peirce
+image:
+  key: 6ccc6ac057cd0dadab61a6ce.webp
+  w: 800
+  h: 1093
+  credit: Napoleon Sarony
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce.jpg
+  article: it:Charles Sanders Peirce
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.921Z

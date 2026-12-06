@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la correlazione tra velocità del vento e luminosità è rilevante?
   a: Suggerisce che il vento è una parte stabile del sistema, legata alla crescita del buco nero, e non un evento occasionale.
+image_subjects:
+  - en:Ultra-fast outflow
+  - it:Buco nero
+  - en:Accretion disk
+image:
+  key: a182d327a1f73cf0b7615741.webp
+  w: 800
+  h: 800
+  credit: NASA’s Goddard Space Flight Center/Jeremy Schnittman
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:BlackHoleMovementsmoother.gif
+  article: en:Accretion disk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.803Z

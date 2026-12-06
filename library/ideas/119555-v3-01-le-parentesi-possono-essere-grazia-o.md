@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando una parentesi migliora un testo e quando lo danneggia?
   a: Quando è costruita con uno scopo e riporta il lettore al filo principale, migliora il testo; quando è inserita senza motivo, lo danneggia.
+image_subjects:
+  - en:Parenthesis
+  - it:Parentesi
+  - en:Philip Sidney
+image:
+  key: 6b9b3585021dcff4f1f72c9e.webp
+  w: 800
+  h: 400
+  credit: GJo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Parentesi.svg
+  article: it:Parentesi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.824Z

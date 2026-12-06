@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa misura l’aliquota marginale effettiva, rispetto a quella legale?
   a: Quanta imposta si paga sul reddito aggiuntivo, tenendo conto di detrazioni, agevolazioni e altre regole, e non solo dell’aliquota nominale.
+image_subjects:
+  - it:Aliquota marginale effettiva
+  - en:Marginal effective tax rate
+  - it:Imposta sul reddito delle persone fisiche
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.396Z

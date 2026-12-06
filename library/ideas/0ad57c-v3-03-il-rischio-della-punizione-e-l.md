@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Quale limite pratico solleva l'obiezione epistemica contro la punizione retributiva?
   a: Non sempre possiamo conoscere con sufficiente certezza i fatti che rendono una persona colpevole, quindi le punizioni nei singoli casi sono difficili da giustificare.
+image_subjects:
+  - it:Giustizia retributiva
+  - en:Retributive justice
+image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.980Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Su quali compiti la catena di pensiero offre il beneficio maggiore?
   a: Sui compiti di ragionamento complesso, soprattutto con modelli di grandi dimensioni.
+image_subjects:
+  - en:Chain-of-thought prompting
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.821Z

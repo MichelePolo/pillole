@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché l'argomento della composizionalità non basta, secondo l'autore, a respingere l'olismo?
   a: "Perché presuppone già la negazione dell'olismo: dovrebbe mostrare che il significato deve essere composizionale, non solo che sarebbe più comodo."
+image_subjects:
+  - it:Composizionalità
+  - it:Semantica formale
+  - it:Pesce domestico
+image_miss: "voce senza immagine libera: it:Composizionalità, e voce senza immagine libera: en:Principle of compositionality · voce senza immagine libera: it:Semantica formale, e voce senza immagine libera: en:Semantics (programming languages) · voce inesistente: it:Pesce domestico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.733Z

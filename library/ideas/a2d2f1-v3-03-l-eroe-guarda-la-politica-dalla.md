@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, Rocky finisce coinvolto nella politica internazionale?
   a: Perché le tensioni tra superpotenze invadono il suo mondo privato, fatto di amicizia e affetti, e non è lui a cercarle.
+image_subjects:
+  - en:Rocky IV
+  - it:Rocky IV
+  - en:Rocky Balboa
+image_miss: "voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Public domain): Rocky_vs._Thunderlips_(cropped_to_Rocky).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.960Z

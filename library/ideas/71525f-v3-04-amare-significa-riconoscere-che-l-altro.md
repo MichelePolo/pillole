@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo Murdoch, che cos'è l'amore?
   a: È la difficile presa di coscienza che qualcosa di diverso da noi stessi è reale.
+image_subjects:
+  - it:Iris Murdoch
+  - en:The Sovereignty of Good
+  - it:Amore
+image:
+  key: d6c688e35ab1c932980c0870.webp
+  w: 800
+  h: 1159
+  credit: Frank Dicksee
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg
+  article: it:Amore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.707Z

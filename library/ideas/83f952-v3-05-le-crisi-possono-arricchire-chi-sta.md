@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le crisi collettive non colpiscono tutti allo stesso modo?
   a: Perché chi dispone di grandi patrimoni può restare al sicuro e guadagnare, mentre i lavoratori essenziali corrono rischi senza ricompense.
+image_subjects:
+  - it:Pandemia di COVID-19
+  - it:Crisi finanziaria del 2008
+image:
+  key: 2ea1df10e065546f74dd4949.webp
+  w: 800
+  h: 411
+  credit: "Various Commons editors. See file history for latest ones. Older versions: Svenskbygderna (original author) ; Rathero…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
+  article: it:Pandemia di COVID-19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

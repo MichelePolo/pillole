@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che le aziende non si autoregolino da sole?
   a: Perché gli incentivi di mercato premiano la competizione e non uno sviluppo responsabile, quindi finché non cambiano le aziende difficilmente si autolimiteranno.
+image_subjects:
+  - en:OpenAI
+  - it:OpenAI
+image:
+  key: 7f695eca21c4310cbd461eb2.webp
+  w: 800
+  h: 533
+  credit: Coolcaesar
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg
+  article: en:OpenAI
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.114Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le descrizioni basate sulle quasiparticelle spesso non reggono vicino a un punto critico quantistico?
   a: Perché le fluttuazioni quantistiche sono correlate su distanze sempre più lunghe, quindi il sistema non può essere trattato come somma di componenti quasi indipendenti.
+image_subjects:
+  - en:Quantum critical point
+  - en:Quantum phase transition
+image:
+  key: 5d2b6b140c72034a3f344192.webp
+  w: 800
+  h: 577
+  credit: Vectorized version by AG Caesar, original by DG85
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:QuantumPhaseTransition.svg
+  article: en:Quantum critical point
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.965Z

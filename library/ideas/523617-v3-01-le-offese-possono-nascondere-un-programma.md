@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, gli Xenien di Goethe e Schiller non sono soltanto insulti?
   a: "Perché dichiarano anche un programma: onorare il bene e colpire filistei, bigotti e ipocriti."
+image_subjects:
+  - it:Xenien
+  - it:Johann Wolfgang von Goethe
+  - it:Friedrich Schiller
+image:
+  key: 6a118754e1eefbd458083957.webp
+  w: 800
+  h: 987
+  credit: Joseph Karl Stieler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg
+  article: it:Johann Wolfgang von Goethe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.653Z

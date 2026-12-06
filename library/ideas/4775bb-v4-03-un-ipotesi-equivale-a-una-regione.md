@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché basta dimostrare che non ci sono zeri a destra della retta centrale?
   a: Perché, per simmetria nella striscia critica, se non ci sono zeri a destra non ce ne sono nemmeno a sinistra.
+image_subjects:
+  - en:Riemann zeta function
+  - en:Complex plane
+  - en:Riemann hypothesis
+image:
+  key: b0e3375638bb638a8b2309b1.webp
+  w: 800
+  h: 754
+  credit: Nschloe
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Domain_coloring_of_the_Riemann_zeta_function.png
+  article: en:Riemann zeta function
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

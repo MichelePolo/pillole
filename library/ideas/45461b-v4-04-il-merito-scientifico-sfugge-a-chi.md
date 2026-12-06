@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale tipo di merito, secondo Montesarchio, viene trascurato nella storia della scoperta dell'HIV?
   a: Il lavoro di chi ha avuto l'intuizione decisiva e ha analizzato concretamente i campioni, spesso oscurato dalle dispute tra i protagonisti più noti.
+image_subjects:
+  - it:Françoise Barré-Sinoussi
+  - en:Discovery of HIV as the cause of AIDS
+  - it:Luc Montagnier
+image_miss: "licenza non ammessa (GFDL 1.2): Françoise_Barré-Sinoussi-press_conference_Dec_06th,_2008-1.jpg · voce inesistente: en:Discovery of HIV as the cause of AIDS · licenza non ammessa (GFDL 1.2): Luc_Montagnier-press_conference_Dec_06th,_2008-1_crop.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.387Z

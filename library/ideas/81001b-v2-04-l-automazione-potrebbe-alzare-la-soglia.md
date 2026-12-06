@@ -22,6 +22,11 @@ quiz:
   a: Che possa alzare la soglia di qualità delle nuove release e compensare in parte il codice scritto in fretta con la programmazione automatica.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Software quality
+  - it:Qualità del software
+  - en:Software testing
+image_miss: "voce senza immagine libera: en:Software quality, e voce senza immagine libera: it:Qualità del software · voce senza immagine libera: it:Qualità del software, e voce senza immagine libera: en:Software quality · en:Software testing: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.339Z

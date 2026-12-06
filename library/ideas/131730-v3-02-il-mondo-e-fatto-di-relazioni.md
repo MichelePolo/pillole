@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nella prospettiva dell'autore, dire che la relazione produce i propri termini?
   a: "Significa che le entità non preesistono alle loro relazioni: è dalla relazione che ciascuna cosa acquista la propria identità e il proprio significato."
+image_subjects:
+  - it:Relazione (filosofia)
+  - en:Relational ontology
+image:
+  key: 229976fbf7645603a36dc569.webp
+  w: 800
+  h: 714
+  credit: どうでもいい
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Occultistic-derivative-of-shield-of-the-Trinity-diagram.svg
+  article: it:Relazione (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.459Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché scienziati e comunità esposte spesso entrano in conflitto secondo Bianchi?
   a: Perché la scienza mira a minimizzare i falsi positivi, mentre le comunità temono soprattutto i falsi negativi.
+image_subjects:
+  - en:Epidemiology
+  - it:Epidemiologia
+image_miss: "en:Epidemiology: immagine già usata da un'idea della stessa fonte · it:Epidemiologia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.898Z

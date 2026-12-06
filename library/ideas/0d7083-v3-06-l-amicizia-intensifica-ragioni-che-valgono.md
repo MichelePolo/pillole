@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Secondo la teoria dell'intensificazione, che ruolo ha l'amicizia?
   a: L'amicizia rafforza ragioni già presenti per tutti, fino a trasformarle in un obbligo verso l'amico specifico.
+image_subjects:
+  - en:Friendship
+  - en:Egalitarianism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.826Z

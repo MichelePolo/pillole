@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Brodsky, una cultura degna di questo nome deve essere critica?
   a: Perché deve saper leggere e mettere in discussione le proprie contraddizioni, non limitarsi a celebrarsi.
+image_subjects:
+  - it:Toni Morrison
+  - en:Toni Morrison
+  - it:Scuola di Francoforte
+image:
+  key: 9b7e734583b25984f885ca02.webp
+  w: 800
+  h: 1140
+  credit: John Mathew Smith ( celebrity-photos.com )
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Toni_Morrison.jpg
+  article: it:Toni Morrison
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.103Z

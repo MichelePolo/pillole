@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Da dove dovrebbe attingere un horror per risultare credibile?
   a: Dal folklore, dai miti e dalle credenze popolari del luogo in cui è ambientato.
+image_subjects:
+  - en:Folklore
+  - en:Horror film
+  - en:Date palm
+image:
+  key: 01b3f4653d96694e028623b0.webp
+  w: 768
+  h: 1092
+  credit: Arthur Rackham
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg
+  article: en:Folklore
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.223Z

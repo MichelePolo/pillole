@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale rischio principale corre un classificatore di sicurezza usato su input e output?
   a: Troppi falsi positivi possono interrompere gravemente l'esperienza di conversazione.
+image_subjects:
+  - en:Chatbot
+  - en:Large language model
+  - en:Computer security
+image:
+  key: ad1f455c2b81670705861cbb.webp
+  w: 751
+  h: 487
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
+  article: en:Chatbot
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.377Z

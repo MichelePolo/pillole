@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quali sono i modi con cui un matematico verifica se una risposta che sembra ovvia è davvero corretta?
   a: Cercando controesempi, cambiando le condizioni del problema o assumendo il contrario per cercare una contraddizione.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.594Z

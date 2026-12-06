@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché due persone che non si parlano possono ritrovarsi nello stesso luogo?
   a: Perché scelgono indipendentemente un punto che appare ovvio a entrambe, cioè un punto di Schelling.
+image_subjects:
+  - en:Focal point (game theory)
+  - it:Piazza San Marco
+  - en:Game theory
+image:
+  key: e7d41573cbf6d752783ffdfa.webp
+  w: 800
+  h: 575
+  credit: Matthias Süßen
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg
+  article: it:Piazza San Marco
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

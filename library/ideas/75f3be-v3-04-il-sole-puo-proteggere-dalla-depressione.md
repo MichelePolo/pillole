@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che modo l'esposizione al sole potrebbe influire sull'umore?
   a: Il sole sulla pelle favorisce il rilascio di endorfine, che potrebbero contribuire a proteggere dalla depressione.
+image_subjects:
+  - it:Endorfina
+  - en:Endorphin
+  - en:Sunlight
+image_miss: "voce senza immagine libera: it:Endorfine, e voce senza immagine libera: en:Endorphins · voce senza immagine libera: en:Endorphins, e voce senza immagine libera: it:Endorfine · en:Sunlight: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.895Z

@@ -18,6 +18,18 @@ anchor_check: missing
 quiz:
   q: Perché conviene scegliere un ambiente pieno di esperti piuttosto che il progetto più interessante?
   a: Perché gli esperti trasmettono conoscenze difficili da codificare altrove, mentre i progetti più affascinanti spesso attirano ambienti disfunzionali.
+image_subjects:
+  - en:Mentorship
+  - en:Team
+  - en:Management
+image:
+  key: 6f76fcd272583fc2adca08ec.webp
+  w: 800
+  h: 600
+  credit: Courtesy photo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:US_Army_52782_Mentoring_the_next_generation.jpg
+  article: en:Mentorship
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: In che senso, secondo i teorici centrati, l'indeterminismo aumenta il controllo dell'agente?
   a: Perché rende possibili due alternative di scelta, mentre in un quadro deterministico il controllo si esprime in un solo modo.
+image_subjects:
+  - it:Libero arbitrio
+  - it:Indeterminismo
+  - it:Determinismo
+image_miss: "it:Libero arbitrio: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Indeterminismo, e voce senza immagine libera: en:Indeterminism · it:Determinismo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.976Z

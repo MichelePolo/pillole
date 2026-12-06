@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il referendum non esaurisce il diritto all'autodeterminazione?
   a: "Perché il referendum è solo il mezzo: il cuore del diritto è la possibilità reale di un popolo di scegliere il proprio futuro."
+image_subjects:
+  - en:Self-determination
+  - it:Referendum
+image:
+  key: b52f48b118a349a46f5ba17d.webp
+  w: 800
+  h: 528
+  credit: Rob Croes / Anefo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Zuid-Molukkers_demonstreren_bij_Indonesische_Ambassade_in_Den_Haag_tegen_schendi,_Bestanddeelnr_933-7169.jpg
+  article: en:Self-determination
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.159Z

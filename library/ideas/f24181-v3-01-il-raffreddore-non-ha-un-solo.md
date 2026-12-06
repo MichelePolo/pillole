@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché ci si può ammalare di raffreddore più volte nello stesso anno?
   a: Perché esistono moltissimi virus diversi che possono causarlo, e questi virus mutano nel tempo.
+image_subjects:
+  - it:Raffreddore
+  - en:Common cold
+  - en:Rhinovirus
+image:
+  key: 5f84a87dd0f3c68b2ad97834.webp
+  w: 800
+  h: 796
+  credit: Nessun autore leggibile automaticamente. Robin S presunto (secondo quanto affermano i diritti d'autore).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Rhinovirus.PNG
+  article: it:Raffreddore comune
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.593Z

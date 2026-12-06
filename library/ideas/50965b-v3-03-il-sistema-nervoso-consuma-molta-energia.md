@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il cervello, pur consumando molta energia, è considerato molto efficiente?
   a: Perché usa circa 20 watt, meno di una lampadina, per svolgere un lavoro cognitivo molto complesso.
+image_subjects:
+  - it:Cervello
+  - en:Human brain
+  - it:Sinapsi
+image:
+  key: c40f294f9d7b4fa3ddac1673.webp
+  w: 402
+  h: 466
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Human_brain.png
+  article: it:Cervello
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.091Z

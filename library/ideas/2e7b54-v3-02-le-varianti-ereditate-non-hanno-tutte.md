@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché alcune regioni del genoma contengono pochissimo DNA neandertaliano?
   a: Secondo Pfennig e Lachance potrebbero esserci combinazioni tra varianti sapiens e neandertaliane poco compatibili, che riducevano fertilità o sopravvivenza degli ibridi e venivano quindi eliminate.
+image_subjects:
+  - it:Uomo di Neanderthal
+  - en:Neanderthal
+  - it:Genoma umano
+image:
+  key: ff20d4f5238643c47fb41ed5.webp
+  w: 800
+  h: 477
+  credit: LoStrangolatore
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Human_genome_to_genes-it.png
+  article: it:Genoma umano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

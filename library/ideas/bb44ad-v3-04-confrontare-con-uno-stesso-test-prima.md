@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché servono molte esecuzioni ripetute prima di confrontare due configurazioni di un agente?
   a: Perché il rumore tra le esecuzioni è così alto che poche prove possono dare conclusioni false.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.807Z

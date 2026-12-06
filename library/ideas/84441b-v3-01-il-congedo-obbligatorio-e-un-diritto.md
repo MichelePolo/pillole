@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il congedo di maternità si chiama obbligatorio se è un diritto?
   a: Perché la legge obbliga il datore di lavoro a non adibire la lavoratrice alla mansione, e non la persona ad astenersi.
+image_subjects:
+  - it:Congedo di maternità
+  - it:Congedo parentale
+image:
+  key: 7011e7ef00e609d63e008dbe.webp
+  w: 800
+  h: 600
+  credit: Joep Zander
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Vaderschapsverlof.jpg
+  article: en:Parental leave
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.180Z

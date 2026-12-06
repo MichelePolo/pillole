@@ -22,6 +22,18 @@ quiz:
   a: "Perché offrono affidabilità costante: non si stancano né si distraggono, e questo conta più della prestazione di punta."
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Self-driving car
+  - en:Advanced driver-assistance system
+  - en:Cruise (company)
+image:
+  key: b68b1ec3cec31d8c13a5c947.webp
+  w: 800
+  h: 600
+  credit: Ian Maddox
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg
+  article: en:Advanced driver-assistance system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.432Z

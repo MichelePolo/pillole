@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Gil Hochberg, il tentativo di custodire tutto l'archivio è destinato a fallire?
   a: Perché ogni archivio ha una logica propria e non può essere completo, quindi conserva sempre più perdite che accumulo.
+image_subjects:
+  - it:Archivio
+  - en:Archive
+  - it:Carte
+image:
+  key: 7ada37fe3bf0ca6c62c12678.webp
+  w: 800
+  h: 600
+  credit: Archivo-FSP
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Fondos_archivo.jpg
+  article: it:Archivio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.210Z

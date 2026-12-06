@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un principiante scrive in modo casuale, secondo il paragone con gli scacchi?
   a: Perché non ha ancora un gusto né un criterio per valutare le proprie scelte, quindi tutte le opzioni gli sembrano equivalenti.
+image_subjects:
+  - it:Scacchi
+  - it:Giocatore di scacchi
+  - it:Scrittura creativa
+image:
+  key: 7d7992789fbf72b38ff26319.webp
+  w: 800
+  h: 736
+  credit: Alan Light
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
+  article: it:Scacchi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.941Z

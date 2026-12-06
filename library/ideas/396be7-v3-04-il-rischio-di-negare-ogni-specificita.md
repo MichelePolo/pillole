@@ -20,6 +20,17 @@ anchor_check: missing
 quiz:
   q: Qual è il rischio che l'autore individua nella critica all'eurocentrismo?
   a: Impedire di comprendere le specificità del progetto emancipatorio dei Lumi, semplificando la storia delle idee.
+image_subjects:
+  - it:Illuminismo
+  - en:Age of Enlightenment
+image:
+  key: f3765994bf64d79c41822d0d.webp
+  w: 800
+  h: 527
+  credit: Charles Gabriel Lemonnier
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Salon_de_Madame_Geoffrin.jpg
+  article: it:Illuminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.984Z

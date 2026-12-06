@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché gestire bene anche gli incidenti minori rende un'organizzazione più preparata a quelli gravi?
   a: Perché l'esperienza accumulata sugli eventi piccoli costruisce capacità di risposta che si rivelano decisive quando arriva un evento grave.
+image_subjects:
+  - en:Cruise (company)
+  - en:Safety-critical system
+image:
+  key: 0dc84d295f90a97291d57ef7.webp
+  w: 800
+  h: 525
+  credit: TSGT LANCE CHEUNG, USAF.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:C-141C_Glass_Cockpit_Upgrade.JPEG
+  article: en:Safety-critical system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.425Z

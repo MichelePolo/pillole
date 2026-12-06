@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Whitman, ragionare sull'immortalità finirebbe per negarla?
   a: Perché per lui l'immortalità è una visione che si coglie guardando, non una conclusione raggiungibile con argomenti logici.
+image_subjects:
+  - it:Foglie d'erba
+  - it:Walt Whitman
+  - en:Horace Traubel
+image:
+  key: 7a029dc2c2362a5e0394f33a.webp
+  w: 800
+  h: 1048
+  credit: Samuel Hollyer (1826-1919) of a daguerreotype by Gabriel Harrison (1818-1902)(original lost).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walt_Whitman,_steel_engraving,_July_1854.jpg
+  article: it:Foglie d'erba
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accade, secondo il testo, a un controllo che diventa totale?
   a: Perde direzione e gira a vuoto, perché non serve a nessun fine pratico diverso dal controllo stesso.
+image_subjects:
+  - en:Naked Lunch
+  - en:William S. Burroughs
+  - en:Maya calendar
+image:
+  key: 1df902e2771bce9909a2f7ca.webp
+  w: 570
+  h: 798
+  credit: "Re-cropped derivative work: Burn t Burroughs1983_cropped.jpg : Chuck Patch"
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Burroughs1983_crop_b.jpg
+  article: en:William S. Burroughs
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.753Z

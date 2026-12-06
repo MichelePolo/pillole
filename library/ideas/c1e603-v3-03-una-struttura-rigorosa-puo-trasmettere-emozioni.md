@@ -21,6 +21,9 @@ anchor_check: exact
 quiz:
   q: Quale scelta formale Honegger fa nella Seconda sinfonia per evitare la forma classica tradizionale?
   a: Rinuncia alla ripresa, cioè al ritorno del materiale iniziale tipico della forma classica, per creare un senso di rigore.
+image_subjects:
+  - it:Arthur Honegger
+image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.105Z

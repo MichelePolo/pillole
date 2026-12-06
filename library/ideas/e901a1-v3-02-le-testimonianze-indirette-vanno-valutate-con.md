@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quali domande, secondo il testo, bisogna porsi per valutare se credere a una testimonianza?
   a: Se chi racconta era presente sul luogo, quali rischi ha corso nel riferire i fatti e quante persone hanno assistito all'evento.
+image_subjects:
+  - en:Encyclopédie
+  - en:Vegetable Lamb of Tartary
+image:
+  key: ce770dbdd5e0f6d03af5fd9b.webp
+  w: 800
+  h: 1308
+  credit: Long List of Contributors to the Encyclopédie
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg
+  article: en:Encyclopédie
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.284Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, gli uomini restano emotivamente indifesi quando la relazione finisce?
   a: Perché la vicinanza emotiva è socialmente accettata per gli uomini solo dentro la coppia.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un bambino con una base sicura riesce a esplorare di più?
   a: Perché sa che la figura di riferimento resterà disponibile quando tornerà, quindi può allontanarsi senza restare in allerta.
+image_subjects:
+  - it:John Bowlby
+  - en:Attachment theory
+image_miss: "voce senza immagine libera: it:John Bowlby, e voce senza immagine libera: en:John Bowlby · licenza non ammessa (Public domain): Eskimo_Family_NGM-v31-p564-2.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.156Z

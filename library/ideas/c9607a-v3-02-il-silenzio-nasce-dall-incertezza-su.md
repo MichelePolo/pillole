@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il silenzio tra il tasso e il riccio diventa imbarazzante?
   a: Perché il tasso vive la visita come un fallimento se non ha argomenti pronti da proporre.
+image_subjects:
+  - it:Tasso (animale)
+  - it:Riccio (animale)
+  - it:Tè
+image:
+  key: 8b2876c75595855df60ed13f.webp
+  w: 800
+  h: 600
+  credit: patrick george from cochin, india
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Black_tea.jpg
+  article: it:Tè
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.780Z

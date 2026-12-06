@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, nella ricerca di segnali extraterrestri, conta anche il momento dell'ascolto?
   a: Perché una civiltà potrebbe trasmettere solo in istanti prevedibili, quindi bisogna ascoltare nel momento giusto oltre che puntare nella direzione giusta.
+image_subjects:
+  - en:Search for extraterrestrial intelligence
+  - en:Radio telescope
+  - en:Interstellar communication
+image:
+  key: fcdf7d958349ec626fc93a27.webp
+  w: 757
+  h: 600
+  credit: H. Schweiker/WIYN and NOAO/AURA/NSF
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg
+  article: en:Search for extraterrestrial intelligence
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la tesi di fondo della teologia razionale (kalām) sul rapporto tra rivelazione e ragione?
   a: Il contenuto della rivelazione coincide con il pensiero razionale, quindi la fede può essere sostenuta con argomenti logici.
+image_subjects:
+  - it:Kalām
+  - en:Saadia Gaon
+  - en:Kalam
+image:
+  key: 5dcacf781560364b0a530edd.webp
+  w: 800
+  h: 636
+  credit: Taşköprüzade
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ta%C5%9Fk%C3%B6pr%C3%BCzadepages.jpg
+  article: it:Kalām
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

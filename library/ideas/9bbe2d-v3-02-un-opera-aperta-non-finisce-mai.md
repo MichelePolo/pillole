@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un'opera aperta può essere letta in modi sempre nuovi?
   a: Perché non ha una struttura chiusa né un senso unico, e ogni lettura ne apre di nuove.
+image_subjects:
+  - it:Orlando furioso
+  - it:Italo Calvino
+image:
+  key: 412c9ee84853bf9589d29f71.webp
+  w: 800
+  h: 1229
+  credit: Johan Brun
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Italo-Calvino-i-Oslo_07-04-1961_Fotograf-Johan-Brun.jpg
+  article: it:Italo Calvino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.517Z

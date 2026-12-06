@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché uno strumento inefficace ma previsto dallo standard viene spesso usato comunque?
   a: Perché nei settori regolati conta la conformità allo standard, non la sua efficacia reale.
+image_subjects:
+  - en:Regulatory compliance
+  - en:Cruise (company)
+image_miss: "voce senza immagine libera: en:Regulatory compliance, e voce senza immagine libera: it:Compliance normativa · voce inesistente: en:Cruise (company)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.427Z

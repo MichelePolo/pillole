@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la conoscenza ottenuta per intuizione e deduzione si dice a priori?
   a: Perché la sua giustificazione non dipende dall'esperienza.
+image_subjects:
+  - it:Razionalismo
+  - it:Empirismo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.368Z

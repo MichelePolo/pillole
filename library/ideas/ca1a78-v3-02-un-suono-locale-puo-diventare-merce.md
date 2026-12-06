@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera il disco del 1959 un esempio significativo?
   a: Perché mostra come un suono legato a un luogo possa essere estratto dal suo contesto e usato per vendere una vacanza.
+image_subjects:
+  - en:Emory Cook
+  - en:Puerto Rico
+image_miss: "voce inesistente: en:Emory Cook · en:Puerto Rico: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.638Z

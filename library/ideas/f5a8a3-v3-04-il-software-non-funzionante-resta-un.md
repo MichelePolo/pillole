@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Quale differenza fa l'autore tra software personale imperfetto e software commerciale che non funziona?
   a: Il software personale è accettabile se chi lo usa conosce i suoi limiti; un prodotto commerciale o una dichiarazione che il problema è risolto, con software difettoso, non lo è.
+image_subjects:
+  - it:Bug (informatica)
+image:
+  key: 42f7759962b41ef232e1be90.webp
+  w: 800
+  h: 633
+  credit: Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg
+  article: it:Bug
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

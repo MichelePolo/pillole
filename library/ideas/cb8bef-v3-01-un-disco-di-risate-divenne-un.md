@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il disco delle risate ebbe così tanto successo in più paesi?
   a: Perché la risata sembrava spontanea e contagiosa, e il pubblico la trovò irresistibile, al punto da far nascere molte imitazioni.
+image_subjects:
+  - en:The Laughing Record
+  - it:Risata
+image:
+  key: 05b951165dd0c09fe3c60463.webp
+  w: 784
+  h: 520
+  credit: Emanuele Spies from São Leopoldo, RS, Brasil
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Two_people_laughing.jpg
+  article: it:Riso (espressione emotiva)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.763Z

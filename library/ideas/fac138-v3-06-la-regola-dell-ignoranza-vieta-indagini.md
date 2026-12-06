@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale condizione rende irrazionale indagare su una domanda, secondo la norma dell'ignoranza?
   a: Conoscere già la risposta a quella domanda.
+image_subjects:
+  - it:Charles Sanders Peirce
+  - en:Inquiry
+image_miss: "it:Charles Sanders Peirce: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Inquiry, e voce senza immagine libera: it:Inchiesta"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.924Z

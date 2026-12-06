@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale argomento usa Avempace per sostenere che il movimento nel vuoto è possibile?
   a: Il movimento delle sfere celesti, che avviene senza violenza né resistenza.
+image_subjects:
+  - en:Ibn Bajjah
+  - it:Vuoto
+  - en:Vacuum
+image:
+  key: ea599a2d76599bbf79f7dc3f.webp
+  w: 800
+  h: 668
+  credit: Hannes Grobe
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Kolbenluftpumpe_hg.jpg
+  article: en:Vacuum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.621Z

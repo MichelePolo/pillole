@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un risultato a tre sigma non viene considerato una scoperta in fisica?
   a: Perché la soglia richiesta per dichiarare una nuova scoperta è cinque sigma, e tre sigma indica solo un indizio.
+image_subjects:
+  - it:Energia oscura
+  - it:Sigma (statistica)
+  - it:Fisica delle particelle
+image:
+  key: 5510bfb22565f86957ab207c.webp
+  w: 800
+  h: 738
+  credit: Lucas Taylor / CERN
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
+  article: it:Fisica delle particelle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.383Z

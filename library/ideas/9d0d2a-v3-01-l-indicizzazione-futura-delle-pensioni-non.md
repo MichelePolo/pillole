@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la futura indicizzazione delle pensioni non può considerarsi un diritto acquisito?
   a: Perché riguarda scelte che il legislatore compie anno per anno, non norme consolidate già entrate nel patrimonio del pensionato.
+image_subjects:
+  - it:Pensione
+  - it:Corte costituzionale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.501Z

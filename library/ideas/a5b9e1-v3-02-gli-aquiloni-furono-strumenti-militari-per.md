@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'aquilone è stato usato in guerra?
   a: Perché permetteva di sorvegliare, comunicare a distanza e diffondere messaggi o paura tra i nemici.
+image_subjects:
+  - it:Aquilone
+  - en:Kite
+  - it:Propaganda
+image:
+  key: d35fba9c4a983353a0b63844.webp
+  w: 768
+  h: 1024
+  credit: Jon Sullivan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kitesflying.jpg
+  article: en:Kite
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.336Z

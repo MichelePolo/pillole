@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Qual è il compito principale del regista quando lavora con non professionisti, secondo Mateus?
   a: Preparare le regole del gioco e costruire la fiducia, lasciando che le persone si rappresentino da sé.
+image_subjects:
+  - it:Konstantin Stanislavskij
+image:
+  key: cc1ca9cd3d87037517d0ab41.webp
+  w: 491
+  h: 626
+  credit: Bundesarchiv, Bild 183-18073-0003 / CC-BY-SA 3.0
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-18073-0003,_Konstantin_Sergejewitsch_Stanislawski.jpg
+  article: it:Konstantin Sergeevič Stanislavskij
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

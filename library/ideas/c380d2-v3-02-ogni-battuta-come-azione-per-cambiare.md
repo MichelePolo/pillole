@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Come va intesa una battuta in un dialogo secondo questa prospettiva?
   a: Come un'azione deliberata che mira a modificare la rappresentazione del mondo dell'interlocutore.
+image_subjects:
+  - en:Speech act
+  - en:J. L. Austin
+image_miss: "voce senza immagine libera: en:Speech act, e voce senza immagine libera: it:Teoria degli atti linguistici · voce senza immagine libera: en:J. L. Austin, e voce senza immagine libera: it:John Langshaw Austin"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.575Z

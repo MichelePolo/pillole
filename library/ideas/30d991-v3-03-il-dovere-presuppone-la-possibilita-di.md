@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché il principio "dover fare implica poter fare" è importante per le regole sull'intelligenza artificiale?
   a: Perché una soluzione deve essere fattibile prima di poter essere imposta come obbligo, altrimenti la regola può ridursi a un divieto.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.940Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la distinzione tra malattia e malattia vissuta è meno netta in psichiatria che in medicina somatica?
   a: Perché i segni e i sintomi psichiatrici coinvolgono pensieri ed emozioni modellabili culturalmente, e per molti disturbi manca una patofisiologia chiara.
+image_subjects:
+  - en:Biomedical model
+  - en:Psychiatry
+  - en:Medical psychiatry
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.273Z

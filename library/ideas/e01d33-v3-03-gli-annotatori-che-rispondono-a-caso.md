@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come si può ridurre l'influenza degli annotatori che rispondono a caso?
   a: Assegnando meno peso alle loro risposte, in base al loro accordo con esperti o con gli altri annotatori.
+image_subjects:
+  - en:Crowdsourcing
+  - it:Crowdsourcing
+  - en:Amazon Mechanical Turk
+image:
+  key: 93ebfcb5e033b018b9db3058.webp
+  w: 800
+  h: 778
+  credit: Testbirds GmbH
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Crowdtesting.jpg
+  article: en:Crowdsourcing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la AGPL ha un vantaggio sulla SSPL oltre al testo della licenza?
   a: Perché è più compresa, testata e adottata, quindi gli utenti sanno valutarne le implicazioni.
+image_subjects:
+  - en:Affero General Public License
+  - en:Server Side Public License
+  - en:Free and open-source software licenses
+image:
+  key: 61d537f9df4f26c720468ff5.webp
+  w: 800
+  h: 332
+  credit: Free Software Foundation
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:AGPLv3_Logo.svg
+  article: en:GNU Affero General Public License
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.449Z

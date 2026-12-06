@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Shelly Knotts, il fallimento è importante nel live coding?
   a: Perché errori, crash e output inattesi fanno parte della performance, e il debugging diventa parte della narrazione.
+image_subjects:
+  - en:Algorave
+  - en:Live coding
+image:
+  key: eeb9da484a973d482f3a248c.webp
+  w: 607
+  h: 424
+  credit: Antonio Roberts from Birmingham, Britain
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Algorave_Club_Fierce_2014_1.png
+  article: en:Algorave
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.176Z

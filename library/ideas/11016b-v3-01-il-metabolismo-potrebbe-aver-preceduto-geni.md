@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la teoria del metabolismo primario, il metabolismo sarebbe venuto prima dei geni?
   a: Perché senza una reazione auto-sostenuta che fornisca energia non si spiegherebbe come si siano formate le molecole complesse necessarie alla vita cellulare.
+image_subjects:
+  - en:Origin of life
+  - it:Origine della vita
+  - en:Metabolism
+image:
+  key: 33aaebdee393c3c5e198bc4f.webp
+  w: 800
+  h: 450
+  credit: Chiswick Chap
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Origin_of_life_stages.svg
+  article: en:Abiogenesis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

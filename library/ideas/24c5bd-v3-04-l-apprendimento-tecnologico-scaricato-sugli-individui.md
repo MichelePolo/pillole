@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Di chi dovrebbe essere la responsabilità della formazione sulle nuove tecnologie, secondo l'articolo?
   a: Delle organizzazioni sanitarie, che invece la scaricano sull'iniziativa individuale dei professionisti.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.465Z

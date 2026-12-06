@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le immagini della cortigiana glamour e della vittima sfruttata sono entrambe insufficienti per capire il sesso commerciale a Shanghai?
   a: Perché entrambe trascurano le voci delle lavoratrici stesse, che restano in gran parte perdute nella storia.
+image_subjects:
+  - en:Gail Hershatter
+  - it:Shanghai
+  - en:Shanghai
+image:
+  key: 458abb14f1eb62db170ec8a1.webp
+  w: 800
+  h: 534
+  credit: xiquinhosilva
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg
+  article: en:Shanghai
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.440Z

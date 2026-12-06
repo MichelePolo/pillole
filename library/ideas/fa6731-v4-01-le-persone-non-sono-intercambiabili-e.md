@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Dan Luu, trattare le persone come intercambiabili è un errore nell'analisi?
   a: Perché chi svolge un lavoro cambia davvero l'esito, quindi un modello che ignora le persone produce previsioni sbagliate.
+image_subjects:
+  - en:Individuals matter
+  - it:Organizzazione aziendale
+  - it:Modello statistico
+image_miss: "voce inesistente: en:Individuals matter · voce inesistente: it:Organizzazione aziendale · voce senza immagine libera: it:Modello statistico, e voce senza immagine libera: en:Statistical model"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.924Z

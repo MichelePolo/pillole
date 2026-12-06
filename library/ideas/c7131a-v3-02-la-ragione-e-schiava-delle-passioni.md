@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Hume, la ragione da sola non può produrre un'azione?
   a: Perché la ragione conosce relazioni tra idee e cause, mentre l'impulso ad agire nasce da una passione come desiderio o avversione.
+image_subjects:
+  - en:A Treatise of Human Nature
+  - it:David Hume
+image:
+  key: 201956b591d2ea5334f3808b.webp
+  w: 800
+  h: 1413
+  credit: David Hume
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:A_Treatise_of_Human_Nature_by_David_Hume.jpg
+  article: en:A Treatise of Human Nature
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.599Z

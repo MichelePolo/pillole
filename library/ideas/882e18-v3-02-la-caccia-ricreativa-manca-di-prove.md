@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché il legame tra caccia ricreativa e tutela della biodiversità non può considerarsi dimostrato?
   a: Perché la letteratura scientifica disponibile è scarsa e i risultati sono contrastanti, con effetti positivi o negativi a seconda delle situazioni.
+image_subjects:
+  - it:Caccia
+image:
+  key: 687c24dd5fa8c3c1d7698e1f.webp
+  w: 800
+  h: 1200
+  credit: FieldsportsChannel.tv
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Roy_Lupton_macnab.jpg
+  article: it:Caccia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.425Z

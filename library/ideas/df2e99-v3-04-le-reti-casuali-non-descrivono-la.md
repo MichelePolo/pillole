@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il modello di rete casuale non basta a descrivere i sistemi reali?
   a: Perché nei sistemi reali il numero di connessioni per nodo varia enormemente, con pochi hub molto connessi, cosa che il modello casuale non prevede.
+image_subjects:
+  - en:Erdős–Rényi model
+  - en:Paul Erdős
+  - en:Steven Strogatz
+image:
+  key: ac708733370a71ad9e386af8.webp
+  w: 800
+  h: 800
+  credit: David Eppstein
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Critical_1000-vertex_Erd%C5%91s%E2%80%93R%C3%A9nyi%E2%80%93Gilbert_graph.svg
+  article: en:Erdős–Rényi model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

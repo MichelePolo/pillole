@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'articolo, la crescita della produttività non basta più a far salire i salari?
   a: Perché dopo l'inflazione del 2022-2023 i salari reali sono diminuiti anche dove la produttività è cresciuta, quindi serve che i benefici arrivino ai lavoratori.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.115Z

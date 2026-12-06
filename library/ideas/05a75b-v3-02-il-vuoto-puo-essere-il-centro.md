@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa, nella Pala Capponi, funziona come centro della composizione?
   a: Il vuoto nel grembo di Maria, che segna la separazione tra la Madre e il Figlio.
+image_subjects:
+  - it:Pala Capponi
+  - en:Capponi Altarpiece
+  - it:Jacopo da Pontormo
+image:
+  key: 2003b1c04e07146a69e810b0.webp
+  w: 800
+  h: 1312
+  credit: Sailko
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Alessandro_Allori,_santissima_trinit%C3%A0,_1567-1571_circa,_ritratto_dei_maestri,_pontormo.jpg
+  article: it:Pontormo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.243Z

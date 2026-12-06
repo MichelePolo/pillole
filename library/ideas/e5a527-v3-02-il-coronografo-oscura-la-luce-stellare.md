@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la funzione principale di un coronografo nell'osservazione dei pianeti?
   a: Oscurare la luce della stella, così da rendere visibili i pianeti deboli che le orbitano vicino.
+image_subjects:
+  - en:Coronagraph
+  - en:Roman Space Telescope
+  - en:Exoplanet
+image:
+  key: a0606970b199671df9fb064b.webp
+  w: 800
+  h: 618
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cp22liberationdaytransient.png
+  article: en:Coronagraph
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.468Z

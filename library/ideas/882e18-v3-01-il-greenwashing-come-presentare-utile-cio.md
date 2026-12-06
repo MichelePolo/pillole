@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa serve, secondo l'autore, per stabilire se un'attività è greenwashing?
   a: Verificare con i dati se l'attività ha davvero un impatto positivo sull'ambiente, senza fermarsi alle intenzioni dichiarate.
+image_subjects:
+  - it:Greenwashing
+  - en:Greenwashing
+image:
+  key: 9e76b5ac1039a3c0040302d1.webp
+  w: 800
+  h: 613
+  credit: Johan Eklund
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg
+  article: it:Greenwashing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.425Z

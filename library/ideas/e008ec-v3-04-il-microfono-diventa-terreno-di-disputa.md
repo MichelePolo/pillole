@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il microfono è stato centrale nei dibattiti sull'aborto?
   a: Perché serviva ad amplificare le voci a favore della legge e univa arte e attivismo femminista.
+image_subjects:
+  - it:Fazzoletto verde
+  - it:Aborto
+  - it:Microfono
+image:
+  key: c40b2b1e5f7efcb1eb7b201b.webp
+  w: 800
+  h: 1246
+  credit: Michielderoo
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Various-microphones.JPG
+  article: it:Microfono
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.109Z

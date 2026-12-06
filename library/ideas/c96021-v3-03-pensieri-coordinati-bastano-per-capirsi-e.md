@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra condividere un pensiero e coordinare pensieri diversi, secondo il relazionismo?
   a: Condividere significa avere lo stesso pensiero, mentre coordinare significa che i pensieri diversi sono in una relazione adeguata, come riferirsi alle stesse cose.
+image_subjects:
+  - it:Relazionismo
+  - it:Comunicazione
+  - it:Empatia
+image_miss: "voce inesistente: it:Relazionismo · it:Comunicazione: immagine già usata da un'idea della stessa fonte · it:Empatia: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.398Z

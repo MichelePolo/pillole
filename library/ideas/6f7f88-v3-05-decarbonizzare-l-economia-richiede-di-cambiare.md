@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo van Aken, la decarbonizzazione dell'economia non basta da sola?
   a: Perché va accompagnata da un cambiamento dell'immaginario collettivo, cioè del modo in cui pensiamo il mondo.
+image_subjects:
+  - it:Transizione ecologica
+  - it:Decarbonizzazione
+  - it:Sobrietà
+image:
+  key: b47ca1e566f7f404c602e571.webp
+  w: 770
+  h: 1500
+  credit: Piero del Pollaiolo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Piero_del_Pollaiolo_temperance.jpg
+  article: it:Temperanza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.892Z

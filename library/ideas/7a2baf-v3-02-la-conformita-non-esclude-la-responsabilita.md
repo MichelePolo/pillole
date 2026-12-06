@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Se un sistema di IA è conforme alle regole, si può escludere ogni responsabilità per il danno?
   a: "No: la conformità va distinta dal concreto utilizzo nel singolo caso, che resta da verificare."
+image_subjects:
+  - en:Artificial intelligence
+  - it:Regolamento sull'intelligenza artificiale
+  - en:Medical malpractice
+image_miss: "en:Artificial intelligence: immagine già usata da 7 idee · voce inesistente: it:Regolamento sull'intelligenza artificiale · en:Medical malpractice: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.735Z

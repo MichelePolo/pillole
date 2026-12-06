@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché gli skyrmioni vengono descritti come quasiparticelle e non come particelle vere e proprie?
   a: Perché sono schemi stabili e collettivi che emergono da campi di un mezzo, pur comportandosi in parte come particelle.
+image_subjects:
+  - it:Skyrmione
+  - en:Skyrmion
+  - it:Quasiparticella
+image_miss: "voce senza immagine libera: it:Skyrmione, e voce senza immagine libera: en:Skyrmion · voce senza immagine libera: en:Skyrmion, e voce senza immagine libera: it:Skyrmione · voce senza immagine libera: it:Quasiparticella, e voce senza immagine libera: en:Quasiparticle"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.475Z

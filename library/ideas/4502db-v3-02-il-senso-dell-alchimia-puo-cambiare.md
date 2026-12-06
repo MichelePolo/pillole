@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come interpretava Jung l'alchimia rispetto alla sua lettura tradizionale?
   a: Come ricerca della trasformazione interiore di sé, non della trasmutazione dei metalli.
+image_subjects:
+  - en:Mutus Liber
+  - it:Carl Gustav Jung
+  - it:Alchimia
+image:
+  key: c114215872214fe0e77f06a3.webp
+  w: 330
+  h: 430
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Alchimia.gif
+  article: it:Alchimia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

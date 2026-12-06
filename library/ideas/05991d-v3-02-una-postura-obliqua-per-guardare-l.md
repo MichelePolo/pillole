@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nel testo, una postura obliqua?
   a: Tentare corrispondenze non immediate tra opere e temi, con una logica da collage, invece di seguire l'attualità.
+image_subjects:
+  - it:Collage
+  - en:Collage
+  - it:Arte contemporanea
+image:
+  key: 01f6f18a6bcc7f044145370a.webp
+  w: 600
+  h: 968
+  credit: Majid Farahani
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nostalgia_110X70CM.jpg
+  article: it:Collage
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.648Z

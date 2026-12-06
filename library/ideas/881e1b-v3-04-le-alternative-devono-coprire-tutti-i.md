@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché le ipotesi usate nel teorema devono formare una partizione dello spazio degli eventi?
   a: Perché così le probabilità a posteriori sommano a uno e il calcolo resta coerente.
+image_subjects:
+  - en:Bayes' theorem
+image_miss: "en:Bayes' theorem: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.204Z

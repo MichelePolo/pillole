@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Perullo, il gusto va inteso come compito e non come riconoscimento?
   a: Perché stabilisce relazioni ogni volta diverse con le cose e con la comunità, facendo emergere la qualità nel contesto.
+image_subjects:
+  - it:Gusto (sensi)
+  - en:Taste
+  - it:Nicola Perullo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.134Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la sopravvivenza complessiva e la sopravvivenza libera da progressione possono dare segnali diversi?
   a: Perché la sopravvivenza complessiva può dipendere anche dalle terapie ricevute dopo la progressione, non solo dal farmaco.
+image_subjects:
+  - it:Tumore del pancreas
+  - it:Chemioterapia
+image:
+  key: 7ae6247a779d1271832a02dd.webp
+  w: 325
+  h: 306
+  credit: "Illu_pancrease.svg : training.seer.cancer.gov SVG: Cradel derivative work: Adert"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
+  article: it:Tumore del pancreas
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

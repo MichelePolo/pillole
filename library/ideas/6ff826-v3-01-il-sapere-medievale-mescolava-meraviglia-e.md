@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le enciclopedie medievali come quella di Bersuire vanno lette con criteri diversi dai nostri?
   a: Perché in quei testi fatti reali e leggende stavano sullo stesso piano, senza la distinzione rigorosa che oggi diamo per scontata.
+image_subjects:
+  - it:Roman d'Alexandre
+  - it:Odorico da Pordenone
+  - it:Alessandro Magno
+image:
+  key: 40dd91cee746c57c01b64035.webp
+  w: 800
+  h: 734
+  credit: The Talbot Master
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Alexander_in_a_submarine_-_British_Library_Royal_MS_15_E_vi_f20v_(detail).jpg
+  article: it:Romanzo di Alessandro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.896Z

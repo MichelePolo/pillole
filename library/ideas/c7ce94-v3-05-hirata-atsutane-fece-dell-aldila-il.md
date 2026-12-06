@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che modo Atsutane si distingueva da Norinaga riguardo al destino dei defunti?
   a: Mentre Norinaga credeva che tutti andassero nel mondo sotterraneo di Yomi, Atsutane sosteneva che le anime restassero in Giappone come kami nel mondo nascosto.
+image_subjects:
+  - en:Hirata Atsutane
+  - en:Motoori Norinaga
+  - en:Yomi
+image:
+  key: 8485c405277ecf2cf3eeb80c.webp
+  w: 800
+  h: 1053
+  credit: Hirata Atsutane
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg
+  article: en:Hirata Atsutane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.272Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un linguaggio di rivelazioni segrete può favorire visioni cospirazioniste?
   a: Perché promette verità nascoste accessibili solo agli iniziati, un meccanismo che facilmente diventa credenza in ordini segreti che controllano il mondo.
+image_subjects:
+  - it:Complottismo
+  - it:Esoterismo
+  - it:Fantascienza
+image:
+  key: 8a52a00f1144b278ddda37fa.webp
+  w: 720
+  h: 726
+  credit: de:Benutzer:Verwüstung
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
+  article: it:Teoria del complotto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.072Z

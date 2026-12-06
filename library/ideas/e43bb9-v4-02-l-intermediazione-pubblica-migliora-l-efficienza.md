@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'intermediazione del Servizio sanitario può migliorare l'efficienza?
   a: Perché riduce le prestazioni non necessarie e permette di stabilire chi ha più urgenza a fronte di risorse limitate.
+image_subjects:
+  - it:Servizio sanitario nazionale
+  - en:Health care in Italy
+  - it:Sanità
+image:
+  key: ff2104af1fbc8ab3fb79b684.webp
+  w: 523
+  h: 820
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000217_011_Dr._(Arno_%5E)_Schellenberg.jpg
+  article: it:Modello Beveridge
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.321Z

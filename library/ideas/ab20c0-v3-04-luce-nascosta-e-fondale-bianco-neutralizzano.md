@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché Avedon evita la luce diretta del sole durante gli scatti?
   a: Perché ombre e riflessi attirerebbero lo sguardo e distrarrebbero dal soggetto.
+image_subjects:
+  - en:In the American West
+  - it:Richard Avedon
+  - it:Fotografia in studio
+image_miss: "en:In the American West: immagine già usata da un'idea della stessa fonte · it:Richard Avedon: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Fotografia in studio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.743Z

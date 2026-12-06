@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce il fatto che il rapporto tra maschi e femmine resti tra 2 a 1 e 3 a 1?
   a: Che esiste un contributo biologico alla differenza, oltre ai bias diagnostici e comportamentali.
+image_subjects:
+  - it:Autismo
+  - en:Autism spectrum disorder
+image:
+  key: 046447dcff9482e49eb5adda.webp
+  w: 409
+  h: 559
+  credit: The original uploader was Andwhatsnext at English Wikipedia .
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
+  article: en:Autism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.381Z

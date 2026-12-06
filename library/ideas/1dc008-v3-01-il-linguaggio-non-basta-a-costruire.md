@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, descrivere il mondo con il linguaggio non basta per risolvere compiti fisici?
   a: Perché molti compiti fisici richiedono una comprensione del mondo che non si può ridurre a una descrizione verbale o alla manipolazione di simboli.
+image_subjects:
+  - en:Othello (game)
+  - en:Large language model
+image:
+  key: 0df6ccb21ca3d10f06b7af2f.webp
+  w: 800
+  h: 613
+  credit: Neuhaus
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Othello_Spielbrett.jpg
+  article: en:Reversi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.317Z

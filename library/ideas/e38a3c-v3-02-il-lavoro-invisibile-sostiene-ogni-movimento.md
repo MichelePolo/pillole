@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro organizzativo poco visibile è importante per i movimenti?
   a: Perché senza coordinamento, logistica e impegno quotidiano le organizzazioni non riescono a funzionare davvero.
+image_subjects:
+  - en:Alex Odeh
+image_miss: "voce senza immagine libera: en:Alex Odeh"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.742Z

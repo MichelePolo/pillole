@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa intende l'autore con la depoliticizzazione del potere democratico?
   a: Un modello in cui il potere è gestito come amministrazione tecnica, senza conflitti, compromessi e scelte politiche visibili.
+image_subjects:
+  - it:Tecnocrazia
+  - it:Meritocrazia
+  - it:Qualunquismo
+image_miss: "voce senza immagine libera: it:Tecnocrazia, e voce senza immagine libera: en:Technocracy · voce senza immagine libera: it:Meritocrazia, e voce senza immagine libera: en:Meritocracy · voce senza immagine libera: it:Qualunquismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.718Z

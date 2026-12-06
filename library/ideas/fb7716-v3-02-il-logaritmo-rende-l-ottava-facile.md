@@ -22,6 +22,17 @@ quiz:
   a: Perché la composizione di due intervalli diventa una somma di logaritmi, e così dividere l'ottava equivale a dividere per dodici il suo valore logaritmico.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Logaritmo
+  - en:Equal temperament
+image:
+  key: b43fed5f771a430acb4c40ba.webp
+  w: 800
+  h: 638
+  credit: Krishnavedala
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Binary_logarithm_plot_with_ticks.svg
+  article: it:Logaritmo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.961Z

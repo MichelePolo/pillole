@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, robots.txt non basta a proteggere un sito dagli agenti IA?
   a: Perché molte aziende di IA non lo rispettano e lo standard non ha forza vincolante, quindi servono controlli più efficaci.
+image_subjects:
+  - en:Robots exclusion standard
+  - it:Web scraping
+  - it:Motore di ricerca
+image:
+  key: fa95232342750860b1a47f61.webp
+  w: 800
+  h: 326
+  credit: Belbury
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Robots_txt.svg
+  article: en:Robots.txt
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

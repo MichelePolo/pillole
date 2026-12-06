@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che effetto ebbero le prime esecuzioni al Town Hall di Cage e Hovhaness?
   a: Resero quei compositori legittimi agli occhi del grande pubblico.
+image_subjects:
+  - en:Sonatas and Interludes
+  - en:Anahid Ajemian
+  - en:John Cage
+image:
+  key: 0c0b4f4efc82e8837b7eeab0.webp
+  w: 799
+  h: 1069
+  credit: Solopiano
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Anahid_Ajemian_in_1980s.png
+  article: en:Anahid Ajemian
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.177Z

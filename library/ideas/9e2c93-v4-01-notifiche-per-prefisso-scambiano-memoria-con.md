@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa si guadagna e che cosa si paga usando la modalità a diffusione della cache lato client?
   a: Si guadagna memoria sul server, ma arrivano più messaggi di invalidazione, perché i client ricevono avvisi per tutte le chiavi dei prefissi scelti.
+image_subjects:
+  - en:Redis
+  - en:Cache (computing)
+image:
+  key: abcabe1b88059bfebf7c37db.webp
+  w: 800
+  h: 350
+  credit: Traced by Stannered
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
+  article: en:Cache (computing)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.210Z

@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Quale cambiamento di domanda caratterizza la scienza galileiana rispetto al sapere antico?
   a: Si passa dal chiedersi che cosa sia una cosa a chiedersi come funzioni, cioè la sua funzione anziché la sua essenza.
+image_subjects:
+  - it:Il Saggiatore
+  - it:Galileo Galilei
+image_miss: "pagina di disambiguazione: it:Il Saggiatore · it:Galileo Galilei: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.904Z

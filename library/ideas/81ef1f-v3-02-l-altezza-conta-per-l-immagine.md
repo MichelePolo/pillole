@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la correlazione tra altezza e capacità mentali non basta a spiegare il successo professionale dei più alti?
   a: "Perché la correlazione è debole: anche con 0,3 spiegherebbe appena il 9% della varianza, quindi il successo dipende soprattutto da altri fattori, come l'effetto alone."
+image_subjects:
+  - en:Height
+  - en:Chess
+  - en:Halo effect
+image:
+  key: 7d7992789fbf72b38ff26319.webp
+  w: 800
+  h: 736
+  credit: Alan Light
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
+  article: en:Chess
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un modello che predice parole mascherate può usare il contesto in entrambe le direzioni?
   a: Perché la parola nascosta può essere predetta osservando le parole che la circondano a sinistra e a destra.
+image_subjects:
+  - en:BERT (language model)
+  - en:Cloze test
+  - en:Transformer (deep learning architecture)
+image:
+  key: 2cefb77c1862381b06bfcd88.webp
+  w: 800
+  h: 661
+  credit: Laurie Sullivan
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Student_matching_cloze_terms_on_smartboard.jpg
+  article: en:Cloze test
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.149Z

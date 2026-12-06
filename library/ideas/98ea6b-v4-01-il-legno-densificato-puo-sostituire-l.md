@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il legno densificato è considerato un possibile sostituto dell'alluminio nei satelliti?
   a: Perché potrebbe offrire una resistenza simile a quella dell'alluminio con un peso inferiore.
+image_subjects:
+  - it:Legno densificato
+  - it:Satellite artificiale
+  - it:Alluminio
+image:
+  key: cffa1f59c7566fafc5295a26.webp
+  w: 800
+  h: 655
+  credit: NSSDC, NASA [1]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg
+  article: it:Satellite artificiale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.140Z

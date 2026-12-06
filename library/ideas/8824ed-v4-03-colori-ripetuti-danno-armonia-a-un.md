@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un quadro con pochi colori può risultare equilibrato?
   a: Perché la ripetizione delle stesse tonalità collega le parti dell'immagine, così nessuna domina sulle altre.
+image_subjects:
+  - it:Gustave Caillebotte
+  - it:Impressionismo
+image:
+  key: 9c06bdceecdbc8af1618255e.webp
+  w: 800
+  h: 621
+  credit: Claude Monet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+  article: it:Impressionismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

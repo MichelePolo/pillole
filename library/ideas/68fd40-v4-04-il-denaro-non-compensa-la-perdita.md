@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il padre non si sente fortunato pur avendo mezzi economici?
   a: Perché ha perso l'autonomia e il controllo sulla propria vita, e il denaro non lo restituisce.
+image_subjects:
+  - en:Old age
+  - en:Home care
+  - en:Pension
+image:
+  key: 376118e55f0f3bbb9a6f6569.webp
+  w: 800
+  h: 600
+  credit: Diego Grez
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:My_Grandfather_Photo_from_January_17.JPG
+  article: en:Old age
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.344Z

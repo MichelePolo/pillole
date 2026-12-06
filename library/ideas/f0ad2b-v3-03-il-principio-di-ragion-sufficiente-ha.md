@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché non si possono mescolare i diversi tipi di spiegazione secondo Schopenhauer?
   a: Perché ogni tipo di spiegazione è legato a un suo specifico ambito di oggetti, e usarli insieme porta a ragionamenti scorretti.
+image_subjects:
+  - it:Arthur Schopenhauer
+  - en:Arthur Schopenhauer
+image:
+  key: d9fc2ee9b8c4ca246998c715.webp
+  w: 800
+  h: 1023
+  credit: Johann Schäfer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg
+  article: it:Arthur Schopenhauer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.372Z

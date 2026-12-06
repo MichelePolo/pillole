@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Quali sono i tre criteri che una scoperta matematica dell'IA deve soddisfare per superare il test?
   a: Essere generata interamente dall'IA, essere interpretabile e non essere banale.
+image_subjects:
+  - en:Turing test
+  - en:Automated theorem proving
+  - en:Mathematical proof
+image:
+  key: de795fe0b867434e145a3cc2.webp
+  w: 661
+  h: 504
+  credit: Juan Alberto Sánchez Margallo
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png
+  article: en:Turing test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.112Z

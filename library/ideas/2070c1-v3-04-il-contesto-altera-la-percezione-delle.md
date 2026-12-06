@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il contesto cambia l'interpretazione di un volto?
   a: Perché crea aspettative che orientano il modo in cui il pubblico legge le emozioni dell'attore.
+image_subjects:
+  - it:Effetto Kulešov
+  - en:Kuleshov effect
+  - it:Montaggio cinematografico
+image_miss: "formato non gestito (application/ogg): KuleshovEffectExample.ogv · formato non gestito (application/ogg): KuleshovEffectExample.ogv · it:Montaggio cinematografico: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.333Z

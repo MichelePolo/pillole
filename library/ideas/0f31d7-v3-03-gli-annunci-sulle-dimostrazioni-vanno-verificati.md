@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali condizioni deve soddisfare una dimostrazione prima di essere considerata accettata dalla comunità matematica?
   a: Deve superare i controlli formali, quelli sugli assiomi, le verifiche indipendenti e, per i premi, la pubblicazione in una sede qualificata con un periodo di attesa.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - en:Riemann hypothesis
+  - en:Proof of the Riemann hypothesis
+image:
+  key: 92e1199be12e80585353f371.webp
+  w: 800
+  h: 523
+  credit: Googolplexian1221
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PrimeDuality.svg
+  article: it:Ipotesi di Riemann
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.065Z

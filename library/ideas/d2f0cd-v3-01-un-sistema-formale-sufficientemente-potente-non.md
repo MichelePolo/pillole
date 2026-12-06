@@ -22,6 +22,17 @@ quiz:
   a: Perché il sistema allargato contiene sempre un altro enunciato costruibile con lo stesso meccanismo, che resta indecidibile.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Gödel's incompleteness theorems
+  - it:Kurt Gödel
+image:
+  key: 91986e9dad27a8330ec81226.webp
+  w: 674
+  h: 893
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Young_Kurt_G%C3%B6del_as_a_student_in_1925.jpg
+  article: it:Kurt Gödel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.319Z

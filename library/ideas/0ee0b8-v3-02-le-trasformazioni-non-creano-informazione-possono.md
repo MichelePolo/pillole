@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Se una rete neurale trasforma un input in più strati, può aumentare l'informazione contenuta nel risultato rispetto all'input?
   a: No, secondo il principio di elaborazione dei dati ogni trasformazione può solo mantenere o ridurre l'informazione presente nell'input.
+image_subjects:
+  - it:Teoria dell'informazione
+  - en:Data processing inequality
+  - en:Rectifier (neural networks)
+image:
+  key: bd1df5d2d13deb65daec0653.webp
+  w: 800
+  h: 666
+  credit: Ringdongdang
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:ReLU_and_GELU.svg
+  article: en:Rectified linear unit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.812Z

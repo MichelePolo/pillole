@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché M87 è stato fotografato prima di Sagittarius A*, pur essendo più lontano?
   a: Perché la sua massa molto maggiore rende i tempi di variazione molto più lunghi, quindi durante una notte di osservazione appare quasi immobile.
+image_subjects:
+  - en:Sagittarius A*
+  - en:Messier 87
+image:
+  key: c1b35d05f35f247a4fe02a33.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
+  article: en:Sagittarius A*
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

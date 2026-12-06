@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché, per Kant, il soggetto che attribuisce a sé le rappresentazioni non può essere un fascio di percezioni?
   a: Perché deve essere distinto dalle sue rappresentazioni per poter riconoscere la propria identità in tutti gli atti di autoattribuzione.
+image_subjects:
+  - it:Immanuel Kant
+  - it:David Hume
+image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · it:David Hume: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

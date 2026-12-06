@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le tre tendenze non vanno intese come programmi di ricerca rigidi?
   a: Perché sono piuttosto orientamenti di fondo che si mescolano nella pratica, e una stessa ricerca può attingere a più di uno di essi.
+image_subjects:
+  - en:Linguistics
+  - it:Linguistica
+image:
+  key: 99369bdaf236b67056fd5eda.webp
+  w: 800
+  h: 383
+  credit: "of the translation (English and French) : Eric Gaba ( Sting )"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Languages_world_map_actual.png
+  article: it:Linguistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.568Z

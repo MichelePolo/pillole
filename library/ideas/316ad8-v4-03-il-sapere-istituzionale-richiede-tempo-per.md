@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché spesso il cattivo software non impedisce il successo di un'azienda?
   a: Perché il product/market fit e gli effetti di rete sono abbastanza importanti da rendere spesso irrilevante la qualità del software.
+image_subjects:
+  - en:Software quality
+image_miss: "voce senza immagine libera: en:Software quality, e voce senza immagine libera: it:Qualità del software"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.193Z

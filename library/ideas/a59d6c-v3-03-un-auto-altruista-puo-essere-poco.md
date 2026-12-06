@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un'auto a guida autonoma altruista potrebbe non trovare acquirenti?
   a: Perché, come passeggeri, molte persone preferirebbero un veicolo che protegga chi è a bordo, anche se socialmente meno desiderabile.
+image_subjects:
+  - en:Moral Machine
+  - it:Automobile a guida autonoma
+image_miss: "voce senza immagine libera: en:Moral Machine · voce inesistente: it:Automobile a guida autonoma"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.964Z

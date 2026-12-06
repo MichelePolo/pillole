@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché Magrelli preferisce riflettere sulla propria poetica a posteriori?
   a: Perché un manifesto scritto prima dell'opera pre-scrive la poesia e ne limita la libertà, mentre le riflessioni successive nascono dal lavoro già compiuto.
+image_subjects:
+  - it:Valerio Magrelli
+image:
+  key: 85e82d2b95e0c07c59efa385.webp
+  w: 800
+  h: 1086
+  credit: Rodrigo Fernández
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Magrelli,_Valerio_FILSA_20171031_fRF01.jpg
+  article: it:Valerio Magrelli
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.890Z

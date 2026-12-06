@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che momento della lavorazione l'ikat definisce il disegno?
   a: Prima della tessitura, colorando i fasci di fili non ancora intrecciati.
+image_subjects:
+  - en:Ikat
+  - it:Tessitura
+image:
+  key: 7e4f3d3bead4af218ac84d29.webp
+  w: 800
+  h: 643
+  credit: anonimo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:%27Kain_endek%27_(ceremonial_ikat_hanging)_from_Buleleng,_Bali,_Indonesia.jpg
+  article: it:Ikat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.627Z

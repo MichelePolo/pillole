@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la soglia di deforestazione è considerata critica per l'Amazzonia?
   a: Perché oltre certi livelli parti della foresta potrebbero non riuscire più a mantenere il proprio ciclo delle piogge e trasformarsi in ecosistemi più secchi.
+image_subjects:
+  - en:Amazon rainforest
+  - it:Deforestazione
+image:
+  key: efabb83e96d8b520b57ab442.webp
+  w: 800
+  h: 532
+  credit: CIAT
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg
+  article: en:Amazon rainforest
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.323Z

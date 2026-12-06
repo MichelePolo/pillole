@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un modello che prevede bene una sequenza può non aver capito il mondo che ha generato quella sequenza?
   a: Perché può aver imparato euristiche particolari e più facili da apprendere che funzionano sui dati di addestramento senza cogliere il sistema reale.
+image_subjects:
+  - en:Next-token prediction
+  - en:Large language model
+image_miss: "voce inesistente: en:Next-token prediction · en:Large language model: immagine già usata da 64 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.321Z

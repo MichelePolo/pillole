@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la scelta del tasso di sconto è così importante nelle valutazioni climatiche?
   a: Perché determina quanto pesano oggi i danni che si manifesteranno nel lungo periodo, orientando così le decisioni presenti.
+image_subjects:
+  - en:Social discount rate
+  - en:Stern Review
+image_miss: "voce senza immagine libera: en:Social discount rate · voce senza immagine libera: en:Stern Review"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.883Z

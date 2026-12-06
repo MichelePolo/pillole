@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è il paradosso delle scelte collettive descritto nel testo?
   a: Maggioranze che approvano prestazioni pubbliche più generose possono poi opporsi alle misure che ne garantirebbero la sostenibilità.
+image_subjects:
+  - en:Old-age pension
+  - en:Referendum
+image:
+  key: 71dce52fb5e5aa3750e7865d.webp
+  w: 800
+  h: 618
+  credit: Seattle Municipal Archives from Seattle, WA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Initiative_flyer,_1971_(48880312513).jpg
+  article: en:Referendum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.508Z

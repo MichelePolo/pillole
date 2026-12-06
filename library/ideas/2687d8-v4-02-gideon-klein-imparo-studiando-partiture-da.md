@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Su che cosa si basò soprattutto Gideon Klein per imparare la composizione?
   a: Studiando da autodidatta le partiture musicali.
+image_subjects:
+  - en:Gideon Klein
+  - en:Alois Hába
+  - en:Theresienstadt Ghetto
+image:
+  key: b5e6a73d4292ff57fea04677.webp
+  w: 628
+  h: 660
+  credit: n/a ?
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:H%C3%A1ba.JPG
+  article: en:Alois Hába
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

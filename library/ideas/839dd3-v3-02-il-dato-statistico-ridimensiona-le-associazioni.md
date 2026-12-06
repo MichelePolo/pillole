@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la differenza tra persone ipermobili e non ipermobili nel dolore cronico non basta a collegare i due fenomeni?
   a: Perché la differenza è di soli 2,7 punti percentuali, piccola rispetto alla frequenza generale del dolore cronico.
+image_subjects:
+  - it:Ipermobilità articolare
+  - it:Sindrome da tachicardia posturale
+  - it:Dolore cronico
+image:
+  key: 3a47ef30dda33ef159b5cc11.webp
+  w: 800
+  h: 310
+  credit: Robert Weis
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Children%27s_pain_scale.JPG
+  article: en:Chronic pain
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.039Z

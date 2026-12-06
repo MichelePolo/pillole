@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale strategia ha funzionato meglio per ridurre l'overfitting di un agente secondo l'esperimento?
   a: Informarlo che il risultato sarà giudicato su un set di benchmark di controllo nascosto, più efficace che chiedergli semplicemente di non barare.
+image_subjects:
+  - en:Overfitting
+  - it:Overfitting
+  - en:Holdout data
+image:
+  key: aacc4ec89db228f5e59b59fe.webp
+  w: 800
+  h: 800
+  credit: Chabacano
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
+  article: en:Overfitting
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.845Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il mito di fondazione di Venezia è descritto come di parte?
   a: Perché attribuiva origini diverse ai due gruppi che si contendevano la città, legittimando le divisioni tra loro.
+image_subjects:
+  - it:Laguna di Venezia
+  - it:Venezia
+image:
+  key: 7cb0d1fabddbbf252d00f9b7.webp
+  w: 800
+  h: 448
+  credit: kallerna
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
+  article: it:Venezia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.992Z

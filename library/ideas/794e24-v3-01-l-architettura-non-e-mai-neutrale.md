@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un'opera architettonica non può essere considerata neutrale?
   a: Perché riflette gli obiettivi di chi la commissiona, la progetta, la costruisce e la usa.
+image_subjects:
+  - en:Eyal Weizman
+  - it:Architettura
+  - en:Forensic architecture
+image:
+  key: ccbef9811e7e2e8fdcc1c4a3.webp
+  w: 700
+  h: 467
+  credit: Ekaterina Izmestieva
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Eyal_Weizman.jpg
+  article: en:Eyal Weizman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.672Z

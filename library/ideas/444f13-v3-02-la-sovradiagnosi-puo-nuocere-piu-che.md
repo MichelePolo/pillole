@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché trovare più anomalie non sempre migliora la salute?
   a: Perché alcune anomalie non causerebbero mai danni, quindi trattarle espone a cure inutili.
+image_subjects:
+  - en:Overdiagnosis
+  - it:Tomografia computerizzata
+image:
+  key: 472c446597226f2cc34d45fe.webp
+  w: 800
+  h: 784
+  credit: Tomáš Vendiš
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Modern%C3%AD_v%C3%BDpo%C4%8Detn%C3%AD_tomografie_s_p%C5%99%C3%ADmo_digit%C3%A1ln%C3%AD_detekc%C3%AD_rentgenov%C3%A9ho_z%C3%A1%C5%99en%C3%AD.jpg
+  article: it:Tomografia computerizzata
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.437Z

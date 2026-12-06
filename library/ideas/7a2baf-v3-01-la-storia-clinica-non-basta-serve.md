@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la cartella clinica da sola può non bastare quando interviene un sistema di IA?
   a: Perché non documenta l'output del software, i dati su cui si è basato e i controlli che lo hanno accompagnato.
+image_subjects:
+  - it:Cartella clinica
+  - en:Medical record
+  - it:Intelligenza artificiale
+image:
+  key: e43eee9505a3eeab6a667c6c.webp
+  w: 800
+  h: 522
+  credit: U.S. Navy photo by Photographer's Mate 3rd Class Jason T. Poplin
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:US_Navy_041019-N-5821P-019_Airman_Lauren_Thurgood_of_Las_Vegas,_Nev.,_pulls_patient_medical_records_in_the_inpatient_ward_aboard_the_conventionally_powered_aircraft_carrier_USS_Kitty_Hawk.jpg
+  article: en:Medical record
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.735Z

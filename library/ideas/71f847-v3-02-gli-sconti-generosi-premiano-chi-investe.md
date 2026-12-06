@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un incentivo fiscale generoso tende a favorire chi già investe?
   a: Perché chi investe già è quello che ne trae vantaggio e spesso sposta soltanto denaro da un conto all'altro.
+image_subjects:
+  - it:Danimarca
+  - en:Tax incentive
+  - en:Raj Chetty
+image:
+  key: 8432e39491e34a0e76501453.webp
+  w: 800
+  h: 606
+  credit: Madden and others
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg
+  article: it:Danimarca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.806Z

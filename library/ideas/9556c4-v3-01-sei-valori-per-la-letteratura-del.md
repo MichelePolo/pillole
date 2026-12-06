@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Su quali valori Calvino costruisce la struttura delle Lezioni americane?
   a: Su leggerezza, rapidità, esattezza, visibilità, molteplicità e coerenza, con la coerenza rimasta incompiuta.
+image_subjects:
+  - it:Lezioni americane
+  - it:Italo Calvino
+image:
+  key: 412c9ee84853bf9589d29f71.webp
+  w: 800
+  h: 1229
+  credit: Johan Brun
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Italo-Calvino-i-Oslo_07-04-1961_Fotograf-Johan-Brun.jpg
+  article: it:Italo Calvino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:53.326Z

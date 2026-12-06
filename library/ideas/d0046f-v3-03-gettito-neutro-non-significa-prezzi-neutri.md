@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Se un riordino fiscale lascia invariato il gettito, cambiano comunque gli incentivi a scegliere tecnologie diverse?
   a: "Sì: il gettito può restare uguale, ma cambia il costo relativo delle diverse fonti, quindi cambia anche l'incentivo a usare tecnologie meno inquinanti."
+image_subjects:
+  - it:Imposta sul consumo
+  - en:Carbon tax
+  - it:Gettito fiscale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.649Z

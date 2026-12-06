@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quali problemi concreti, secondo l'autore, nascono dal caricamento dinamico su dispositivi lenti?
   a: Scroll imprevedibile, caricamenti involontari, blocchi della pagina, ricerca del browser non funzionante e peggior esperienza per gli screen reader.
+image_subjects:
+  - en:Infinite scrolling
+  - en:Screen reader
+  - en:Web browser
+image:
+  key: 19cbbc924825073a74674a56.webp
+  w: 800
+  h: 450
+  credit: Japanexperterna.se
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg
+  article: en:Infinite scrolling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.476Z

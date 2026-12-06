@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il consiglio «impara quello che ho imparato io» può essere poco utile?
   a: Perché ciò che funziona per una persona con certe attitudini o in un certo contesto non è detto che funzioni per gli altri.
+image_subjects:
+  - en:Forth (programming language)
+  - en:Haskell (programming language)
+  - en:Lisp (programming language)
+image:
+  key: f37d8c543046c7deced4abbb.webp
+  w: 800
+  h: 565
+  credit: Darrin A Thompson ; Jeffrey Wheeler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Haskell-Logo.svg
+  article: it:Haskell (linguaggio di programmazione)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

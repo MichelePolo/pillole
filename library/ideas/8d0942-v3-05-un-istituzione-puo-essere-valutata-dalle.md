@@ -20,6 +20,10 @@ quiz:
   a: "Perché così si rende responsabile chi sceglie: la discrezionalità si rende verificabile attraverso motivazioni, coerenza del bando e quota di interni."
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Reclutamento universitario
+  - en:Academic tenure
+image_miss: "voce inesistente: it:Reclutamento universitario · voce senza immagine libera: en:Academic tenure"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.625Z

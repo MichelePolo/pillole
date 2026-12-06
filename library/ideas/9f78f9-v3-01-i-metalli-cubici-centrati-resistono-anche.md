@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i metalli cubici centrati erano considerati un'eccezione alla regola che i metalli si rafforzano col freddo?
   a: Perché a basse temperature il movimento delle dislocazioni si blocca e il metallo tende a fratturarsi.
+image_subjects:
+  - en:Niobium
+  - en:Titanium
+  - it:Lega metallica
+image:
+  key: d259fdb6f73be02edfb4319d.webp
+  w: 800
+  h: 503
+  credit: Alchemist-hp ( pse-mendelejew.de )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG
+  article: en:Titanium
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.236Z

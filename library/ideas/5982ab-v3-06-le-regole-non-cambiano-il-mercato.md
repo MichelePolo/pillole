@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un rimedio antitrust arrivato anni dopo può risultare inefficace nei mercati con effetti di rete?
   a: Perché la posizione dominante si consolida nel frattempo, e la finestra per intervenire a costo ridotto si chiude.
+image_subjects:
+  - en:Network effect
+  - en:Antitrust law
+image:
+  key: 039875ff5783f0198f167278.webp
+  w: 800
+  h: 1839
+  credit: Woody993 at English Wikipedia
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg
+  article: en:Network effect
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.554Z

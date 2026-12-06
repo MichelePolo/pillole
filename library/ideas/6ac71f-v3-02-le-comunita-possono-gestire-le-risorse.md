@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali condizioni favoriscono la gestione comunitaria di una risorsa condivisa?
   a: Interessi simili tra gli utilizzatori, comunicazione facile, regole vincolanti e sanzioni credibili per chi non le rispetta.
+image_subjects:
+  - it:Elinor Ostrom
+  - it:Governare i beni collettivi
+  - en:Governing the Commons
+image:
+  key: d4a85ca17db06476f069d368.webp
+  w: 800
+  h: 1189
+  credit: © Holger Motzkau 2010, Wikipedia/Wikimedia Commons ( cc-by-sa-3.0 )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg
+  article: it:Elinor Ostrom
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.698Z

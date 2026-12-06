@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo la citazione, che rapporto c'è tra speranza radicale e vita sociale?
   a: La speranza radicale è desiderio di comunità e si fonda sulla dimensione sociale, poiché l'io esiste solo tramite l'altro.
+image_subjects:
+  - it:Speranza
+  - it:Comunità
+  - it:Psicoanalisi
+image:
+  key: bb47655b286a46f288c08bcf.webp
+  w: 800
+  h: 989
+  credit: Ludwik Stasiak
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludwik_Stasiak_-_Nadzieja.jpg
+  article: it:Speranza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

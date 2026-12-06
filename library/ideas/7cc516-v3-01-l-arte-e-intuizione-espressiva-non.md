@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Croce, la differenza tra arte e percezione ordinaria è solo quantitativa?
   a: Perché ogni intuizione contiene già in qualche misura le qualità espressive che nell'opera d'arte sono portate a un grado maggiore.
+image_subjects:
+  - it:Benedetto Croce
+  - it:Estetica
+  - it:Espressione artistica
+image:
+  key: f2c2905ce77828dc8df98adc.webp
+  w: 602
+  h: 800
+  credit: Mario Nunes Vais
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Benedetto_Croce_01.jpg
+  article: it:Benedetto Croce
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.251Z

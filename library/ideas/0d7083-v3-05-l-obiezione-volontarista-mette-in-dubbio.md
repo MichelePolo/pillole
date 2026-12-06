@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il volontarismo considera problematici gli obblighi verso familiari e concittadini?
   a: "Perché non li abbiamo scelti volontariamente: non scegliamo la famiglia né la cittadinanza in cui nasciamo."
+image_subjects:
+  - en:Promise
+  - en:Social contract
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.825Z

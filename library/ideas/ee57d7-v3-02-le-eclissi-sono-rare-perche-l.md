@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le eclissi solari sono relativamente rare sulla Terra?
   a: Perché l’orbita lunare è inclinata, quindi la Luna copre il Sole solo quando è esattamente allineata con la Terra.
+image_subjects:
+  - it:Eclissi solare
+  - en:Solar eclipse
+  - it:Luna
+image:
+  key: 26c64702ce3d06af8dda5014.webp
+  w: 800
+  h: 534
+  credit: ByB
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Eclipse20260812Leon.jpg
+  article: it:Eclissi solare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

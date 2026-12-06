@@ -20,6 +20,18 @@ quiz:
   a: Perché permettono di vedere da vicino perché gli animali sono usati, come vengono trattati e di parlare direttamente con i ricercatori.
 warnings:
   - corpo di 51 parole (60-120)
+image_subjects:
+  - it:Sperimentazione animale
+  - en:Animal testing
+  - it:Laboratorio
+image:
+  key: ea9f3b43c84df29fa0d9d68a.webp
+  w: 800
+  h: 522
+  credit: Maggie Bartlett, NHGRI.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Knockout_Mice5006-300.jpg
+  article: it:Sperimentazione animale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.690Z

@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché una coda molto profonda può essere dannosa in un sistema sotto carico?
   a: Perché ritarda il segnale di sovraccarico, così i client scadono, riprovano e peggiorano il problema.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.282Z

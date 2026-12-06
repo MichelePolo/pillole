@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che modo il dialogo con i pazienti può migliorare la ricerca, secondo l'autore?
   a: Aiuta i ricercatori a individuare quali aspetti della malattia sono davvero rilevanti e a orientare meglio studi e modelli animali.
+image_subjects:
+  - it:Sperimentazione animale
+  - en:Animal testing
+  - it:Ricerca scientifica
+image:
+  key: 6a3d1c56726d973b73d9de76.webp
+  w: 800
+  h: 533
+  credit: Janet Stephens (photographer)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Wistar_rat.jpg
+  article: en:Animal testing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.692Z

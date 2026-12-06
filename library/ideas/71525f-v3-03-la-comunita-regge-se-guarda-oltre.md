@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una comunità fondata solo su sé stessa, secondo l'autrice, rischia di fallire?
   a: Perché senza una visione del bene condivisa che vada oltre i membri, la convivenza non regge nei momenti difficili.
+image_subjects:
+  - it:Comunità intenzionale
+  - it:Comunità
+  - it:Utopia
+image:
+  key: 9f9428718e5980eded433108.webp
+  w: 800
+  h: 1117
+  credit: Utopia Thomas More (1516), Bibliothèque Nationale de France
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
+  article: it:Utopia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.706Z

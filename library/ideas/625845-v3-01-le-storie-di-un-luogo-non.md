@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché un nuovo stadio non può ereditare automaticamente la memoria del vecchio?
   a: Perché la memoria accumulata in un secolo vive nelle persone e nei ricordi, e non si trasferisce con gli spazi fisici né si ricostruisce con operazioni di marketing.
+image_subjects:
+  - it:Stadio Giuseppe Meazza
+image:
+  key: 518f696404603789ae1e8014.webp
+  w: 800
+  h: 599
+  credit: Arne Müseler
+  license: CC-BY-SA-3.0
+  page: https://it.wikipedia.org/wiki/File:Stadio_Meazza_2022.jpg
+  article: it:Stadio Giuseppe Meazza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.489Z

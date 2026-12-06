@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale problema teorico potrebbe risolvere l'assione?
   a: Il problema CP forte, cioè la mancata differenza prevista tra le cariche interne del neutrone.
+image_subjects:
+  - en:Axion
+  - it:Assione
+  - en:Strong CP problem
+image_miss: "voce senza immagine libera: en:Axion, e voce senza immagine libera: it:Assione · voce senza immagine libera: it:Assione, e voce senza immagine libera: en:Axion · voce senza immagine libera: en:Strong CP problem, e voce senza immagine libera: it:Problema della CP forte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.315Z

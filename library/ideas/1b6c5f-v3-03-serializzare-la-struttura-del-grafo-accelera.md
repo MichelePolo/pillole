@@ -21,6 +21,10 @@ quiz:
   a: Perché si evita di ripetere la ricerca dei vicini necessaria per ogni inserimento, ricostruendo solo i collegamenti salvati.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Hierarchical navigable small world
+  - en:Serialization
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

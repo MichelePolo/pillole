@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali furono, secondo Rondinone, le cause principali della chiusura dei manicomi statali?
   a: Farmaci antipsicotici a basso costo, esigenze di risparmio e crescente preoccupazione per il costo umano del ricovero involontario e degli abusi.
+image_subjects:
+  - it:Ospedale psichiatrico
+  - en:Deinstitutionalization
+  - it:Antipsicotico
+image:
+  key: 4c2699fc82f0f18447d6b79a.webp
+  w: 800
+  h: 482
+  credit: Tony Nardin,Francesco Turchetto,Laura Cacciolato,Provincia di Treviso
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sant%27Artemio3.jpg
+  article: it:Ospedale psichiatrico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

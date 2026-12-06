@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la privacy riguarda anche chi non ha segreti da nascondere?
   a: Perché la sorveglianza può condizionare il modo in cui le persone si formano le opinioni, cercando e discutendo, anche quando non hanno nulla da nascondere.
+image_subjects:
+  - it:Sorveglianza di massa
+  - it:Privacy
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.427Z

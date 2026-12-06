@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa resta nascosto dietro la facciata della vita familiare nei racconti di Jackson?
   a: Conflitti dissimulati, che emergono nonostante i copioni, perché la verità affiora sempre.
+image_subjects:
+  - it:Shirley Jackson
+  - en:We Have Always Lived in the Castle
+image:
+  key: aa27408070d96305892c3dfa.webp
+  w: 800
+  h: 1064
+  credit: Paul Bacon
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:We_Have_Always_Lived_in_the_Castle_first_edition_cover.jpg
+  article: en:We Have Always Lived in the Castle
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.313Z

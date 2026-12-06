@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché due osservatori in punti diversi vedono immagini prospettiche diverse della stessa stanza?
   a: Perché la prospettiva è una proiezione centrale, e il centro della proiezione è il punto di vista, che cambia da osservatore a osservatore.
+image_subjects:
+  - it:Prospettiva
+  - en:Perspective (graphical)
+  - it:Filippo Brunelleschi
+image:
+  key: 64e3cfa67ad414e2a7d01cee.webp
+  w: 800
+  h: 1086
+  credit: "autore: Vignola, Giacomo Borozzi da,"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Graverat_titelblad_-_Skoklosters_slott_-_93500.tif
+  article: it:Prospettiva
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.373Z

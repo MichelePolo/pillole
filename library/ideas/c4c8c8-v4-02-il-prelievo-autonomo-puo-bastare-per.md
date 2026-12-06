@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché il campione raccolto dalla paziente può sostituire il prelievo del medico?
   a: Perché un tampone prelevato da sole contiene abbastanza materiale per il test HPV, senza raschiare direttamente la cervice.
+image_subjects:
+  - en:Pap test
+  - en:Human papillomavirus infection
+image:
+  key: 131abd70e39d2e9dc3f27a4d.webp
+  w: 800
+  h: 638
+  credit: "Deposition authors: Bishop, B., Dasgupta, J., Chen, X.S.; visualization author: User:Astrojan"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:2r5k.jpg
+  article: en:Human papillomavirus infection
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.329Z

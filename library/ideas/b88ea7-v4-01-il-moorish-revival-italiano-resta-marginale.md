@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché in Italia lo stile moresco non divenne uno stile nazionale come in Spagna?
   a: Perché il Risorgimento cercò la continuità storica nella cultura greco-romana, non in quella araba.
+image_subjects:
+  - it:Castello di Sammezzano
+  - it:Cesare Mattei
+  - en:Mudéjar
+image:
+  key: ff3f23fbe66259570628e341.webp
+  w: 800
+  h: 533
+  credit: Paebi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Castello_di_Sammezzano01_(bearb_Sp_2).jpg
+  article: it:Castello di Sammezzano
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.950Z

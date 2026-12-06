@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché il montaggio, secondo Mateus, richiede tempo e pazienza?
   a: Perché il materiale si esprime lentamente e le scelte giuste emergono solo dopo tentativi e ripensamenti.
+image_subjects:
+  - en:Film editing
+image:
+  key: 6ed5b44defb36d494e5e931b.webp
+  w: 526
+  h: 799
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000165_012.jpg
+  article: en:Film editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

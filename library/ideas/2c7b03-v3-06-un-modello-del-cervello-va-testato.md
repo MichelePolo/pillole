@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il metodo proposto per trasformare un modello predittivo in uno strumento di comprensione?
   a: Usare il modello per fare previsioni nuove e verificarle sperimentalmente nel cervello reale.
+image_subjects:
+  - en:Pupillometry
+  - it:Pupilla
+  - en:Visual cortex
+image:
+  key: ef8cb15f34427ff6fd00cda7.webp
+  w: 800
+  h: 578
+  credit: Lizapopova143
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Green_iris.jpg
+  article: it:Pupilla
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.355Z

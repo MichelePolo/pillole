@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma, in sintesi, l'olismo semantico sul rapporto tra i significati delle parole?
   a: Afferma che i significati di tutte le parole di una lingua sono interdipendenti, così che il cambiamento di una sola parola altera anche le altre.
+image_subjects:
+  - it:Willard Van Orman Quine
+  - it:Olismo semantico
+  - it:Significato (linguistica)
+image:
+  key: e30180db037fa6eb8bcd5f53.webp
+  w: 649
+  h: 829
+  credit: Maryclaire Quine
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Willard_Van_Orman_Quine_on_Bluenose_II_in_Halifax_NS_harbor_1980.jpg
+  article: it:Willard Van Orman Quine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

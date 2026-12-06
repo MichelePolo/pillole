@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché automatizzare i compiti junior può danneggiare la formazione dei futuri esperti?
   a: Perché le attività di ingresso servivano anche ad addestrare chi le svolgeva, e automatizzandole si riduce questo meccanismo di formazione.
+image_subjects:
+  - it:Deskilling
+  - en:Deskilling
+  - it:Apprendistato
+image:
+  key: bd4a7dd3b505fe2e33e3f13b.webp
+  w: 800
+  h: 585
+  credit: Repro. of painting by (Louis-?)Emile Adan (1839-1937), copyrighted by Braun & Co., N.Y.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Apprenticeship.jpg
+  article: it:Apprendistato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.782Z

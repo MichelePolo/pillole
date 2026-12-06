@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Henriot, le cortigiane di Shanghai persero il loro prestigio alla fine dell'Ottocento?
   a: Perché la società basata sullo status fu sostituita da una società dominata dal denaro, che fece crescere la domanda di servizi sessuali commerciali.
+image_subjects:
+  - it:Shanghai
+  - en:Courtesans in China
+  - en:Shanghai
+image:
+  key: f7ece6560d2ba34060c691cd.webp
+  w: 800
+  h: 442
+  credit: xiquinhosilva
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg
+  article: it:Shanghai
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.436Z

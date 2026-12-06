@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'Artico può essere considerato un osservatorio utile per tutto il pianeta?
   a: Perché vi arrivano senza filtri gli effetti del collasso climatico e delle tensioni geopolitiche, rendendo visibili processi che riguardano l'intera Terra.
+image_subjects:
+  - it:Artico
+  - en:Arctic
+  - en:Anthropocene
+image:
+  key: 98761ea5f7d6ea9d6353b7dd.webp
+  w: 800
+  h: 400
+  credit: "Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
+  article: en:Anthropocene
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

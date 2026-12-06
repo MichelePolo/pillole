@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Dove colloca l'autore il rischio principale dell'intelligenza artificiale?
   a: Nell'aver integrato l'IA basata sui dati al centro di internet prima di comprenderne le conseguenze per privacy e autonomia, non in robot ostili.
+image_subjects:
+  - en:Internet
+  - it:Internet
+  - en:Privacy
+image:
+  key: 345d6897f3c9da85b2d7c3ea.webp
+  w: 800
+  h: 800
+  credit: The Opte Project
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png
+  article: en:Internet
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.767Z

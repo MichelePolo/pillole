@@ -22,6 +22,10 @@ quiz:
   a: Perché i parametri di normalizzazione dipendono anche dai dati del test, quindi il modello riceve indirettamente informazioni su di essi durante l'addestramento.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Leakage (machine learning)
+  - en:Overfitting
+image_miss: "voce senza immagine libera: en:Leakage (machine learning) · en:Overfitting: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.408Z

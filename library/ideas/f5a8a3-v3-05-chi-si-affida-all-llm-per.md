@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché farsi valutare il proprio lavoro da un LLM come eccellente è un segnale negativo, secondo l'autore?
   a: Perché i modelli non sono ancora abbastanza accurati da giudicare la qualità, quindi l'elogio automatico è spesso un'illusione che indica un ragionamento debole.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+image_miss: "en:Large language model: immagine già usata da 55 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 55 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

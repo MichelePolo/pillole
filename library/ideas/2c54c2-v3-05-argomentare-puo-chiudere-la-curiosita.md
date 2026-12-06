@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Gil Hochberg preferisce non sostenere tesi esplicite nel suo libro di memorie?
   a: Perché secondo lei l'argomentazione chiude la curiosità, mentre preferisce lasciare aperte le conclusioni al lettore.
+image_subjects:
+  - it:Argomentazione
+  - en:Argumentation
+  - it:Libro
+image:
+  key: 6839222dc49024dd15592a78.webp
+  w: 800
+  h: 959
+  credit: Sujai Thomman
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png
+  article: en:Argument
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.211Z

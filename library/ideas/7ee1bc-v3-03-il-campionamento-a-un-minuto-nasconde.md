@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa può fare una metrica raccolta ogni minuto quando la causa di un incidente dura pochi secondi?
   a: Può non mostrare la causa, perché l'evento breve viene mediato o perso nell'aggregazione.
+image_subjects:
+  - en:Cache (computing)
+  - en:Data center
+image:
+  key: abcabe1b88059bfebf7c37db.webp
+  w: 800
+  h: 350
+  credit: Traced by Stannered
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
+  article: en:Cache (computing)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.262Z

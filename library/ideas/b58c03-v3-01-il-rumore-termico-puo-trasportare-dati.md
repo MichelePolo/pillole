@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come fa il sistema a trasmettere bit senza generare un segnale radio attivo?
   a: Altera il rumore termico riflesso dall'antenna, passando tra circuito aperto e circuito chiuso, e il ricevitore legge queste variazioni.
+image_subjects:
+  - it:Rumore termico
+  - en:Johnson–Nyquist noise
+image:
+  key: 862af37b706e8a4a4b6520c8.webp
+  w: 800
+  h: 990
+  credit: Sbyrnes321
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:JohnsonNoiseEquivalentCircuits.svg
+  article: it:Rumore termico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.985Z

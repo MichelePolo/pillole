@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la stampa a caratteri mobili era più efficiente della xilografia?
   a: Perché i singoli caratteri potevano essere riutilizzati e ricomposti per testi diversi, invece di una matrice unica per ogni pagina.
+image_subjects:
+  - it:Stampa a caratteri mobili
+  - en:Movable type
+image:
+  key: 704c45b768dae1ec033c6f01.webp
+  w: 754
+  h: 972
+  credit: Jost Ammanl
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png
+  article: it:Stampa a caratteri mobili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.126Z

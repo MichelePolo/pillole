@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali fenomeni, secondo l'autore, sfuggono ai confini degli Stati-nazione?
   a: Eventi meteorologici estremi, innalzamento dei mari, scarsità d'acqua, migrazioni di massa, pandemie e questioni di riservatezza digitale.
+image_subjects:
+  - it:Cambiamento climatico
+  - it:Diplomazia
+  - en:Climate change
+image:
+  key: 57c331c3ff261d271f99360f.webp
+  w: 800
+  h: 801
+  credit: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+  article: it:Cambiamento climatico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.371Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un corpo celeste potrebbe catturare particelle di materia oscura che sfuggirebbero a un rivelatore terrestre?
   a: Perché le particelle lente, urtando la materia ordinaria, perdono energia e restano legate alla gravità del corpo celeste.
+image_subjects:
+  - en:Dark matter
+  - en:White dwarf
+  - en:Neutron star
+image:
+  key: d77cd9155c9940e3251ae771.webp
+  w: 800
+  h: 400
+  credit: NASA / WMAP Science Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
+  article: en:Dark matter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.924Z

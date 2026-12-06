@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, in che modo la ripetizione può portare a un'emancipazione diversa dalla fuga?
   a: Rivedendo ogni volta ciò che già si conosce, la protagonista può riconoscere il valore del luogo da cui proviene.
+image_subjects:
+  - en:Repetition (music)
+  - it:Ciclo temporale
+  - en:Time loop
+image:
+  key: 8dd55974d4e2da1a5a0ea476.webp
+  w: 800
+  h: 1224
+  credit: Traced by Stannered
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Repeatsign.svg
+  article: en:Repetition (music)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.935Z

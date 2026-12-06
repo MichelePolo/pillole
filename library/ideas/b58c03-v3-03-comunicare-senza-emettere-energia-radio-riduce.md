@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio principale offre la comunicazione basata sul rumore termico rispetto alle onde radio tradizionali?
   a: Richiede molta meno energia e non interferisce con apparecchi sensibili né occupa le bande radio già assegnate.
+image_subjects:
+  - it:Camera anecoica
+  - en:Anechoic chamber
+  - en:Radio telescope
+image:
+  key: 5f493980c4af67e68ed2eee6.webp
+  w: 800
+  h: 533
+  credit: Consumer Reports
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif
+  article: it:Camera anecoica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.986Z

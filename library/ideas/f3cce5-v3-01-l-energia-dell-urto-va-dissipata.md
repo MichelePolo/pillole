@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché in uno scontro tra due treni anche i passeggeri subiscono una parte dell'energia dell'urto?
   a: Perché l'energia cinetica deve essere dissipata, e parte di essa viene assorbita dai passeggeri quando sbattono contro sedili, tavolini e pareti.
+image_subjects:
+  - it:Energia cinetica
+  - it:Urto
+image:
+  key: f4aff7f4c8fe1b58866f225f.webp
+  w: 800
+  h: 511
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hawke_-_Olympic_collision.JPG
+  article: it:Urto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.389Z

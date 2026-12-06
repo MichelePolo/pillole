@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i neutrini sono utili per cercare violazioni dell'invarianza di Lorentz?
   a: Perché viaggiano per distanze enormi e hanno energie diverse, quindi un effetto piccolo può accumularsi e diventare misurabile.
+image_subjects:
+  - it:Neutrino
+  - it:Rivelatore di neutrini
+  - it:KM3NeT
+image:
+  key: f20674687e2c16ebd58dadc1.webp
+  w: 675
+  h: 506
+  credit: Argonne National Laboratory
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FirstNeutrinoEventAnnotated.jpg
+  article: it:Neutrino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

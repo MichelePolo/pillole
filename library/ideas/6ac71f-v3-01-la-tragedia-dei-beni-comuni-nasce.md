@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un utilizzatore razionale di un bene comune tende a sfruttarlo di più?
   a: Perché ottiene per sé tutto il beneficio di un uso in più, mentre il danno ricade in parte su tutti gli altri.
+image_subjects:
+  - it:La tragedia dei beni comuni
+  - en:Tragedy of the commons
+  - it:Garrett Hardin
+image:
+  key: 963f5b834c0315960ffe1fd2.webp
+  w: 800
+  h: 1222
+  credit: Frank John Aleksandrowicz
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:DARK_CLOUDS_OF_FACTORY_SMOKE_OBSCURE_CLARK_AVENUE_BRIDGE_-_NARA_-_550179.jpg
+  article: en:Tragedy of the commons
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.697Z

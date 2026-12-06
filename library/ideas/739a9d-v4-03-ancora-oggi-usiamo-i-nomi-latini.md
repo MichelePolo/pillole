@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende utile un sistema condiviso di nomi per i fenomeni naturali?
   a: Permette a persone e generazioni diverse di parlare dello stesso fenomeno con un linguaggio comune.
+image_subjects:
+  - it:Luke Howard
+  - it:Nube
+  - it:Cirro (nube)
+image_miss: "immagine troppo piccola (170 px): Luke_Howard.jpg · it:Nube: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Cirro (nube)"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.182Z

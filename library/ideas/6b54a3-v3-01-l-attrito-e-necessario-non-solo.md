@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice sostiene che un mondo senza attrito non sarebbe un mondo migliore?
   a: Perché senza attrito non potremmo muoverci, camminare, guidare né tenere oggetti, quindi la resistenza è necessaria al movimento.
+image_subjects:
+  - it:Attrito
+  - en:Friction
+image:
+  key: 45ddbe7cbc796ec66b0c0837.webp
+  w: 480
+  h: 360
+  credit: Casint
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Friction_Animation_2_Blocks.gif
+  article: en:Friction
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.771Z

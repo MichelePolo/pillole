@@ -22,6 +22,11 @@ quiz:
   a: Perché la qualità dei dati, con clip ben selezionate e didascalie accurate, pesa più della sola quantità.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Stable Video Diffusion
+  - en:Text-to-video model
+  - en:Diffusion model
+image_miss: "voce inesistente: en:Stable Video Diffusion · formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.474Z

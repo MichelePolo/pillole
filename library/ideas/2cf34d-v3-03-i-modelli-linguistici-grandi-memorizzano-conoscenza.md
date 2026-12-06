@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali limiti dei modelli che memorizzano fatti nei parametri sono indicati nel testo?
   a: Non possono modificare o espandere facilmente la memoria, non spiegano bene le previsioni e possono produrre affermazioni inesistenti.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+  - en:Language model
+image_miss: "en:Large language model: immagine già usata da 11 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 11 idee · voce senza immagine libera: en:Language model"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.902Z

@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché le emozioni religiose offrono poca prova di nuove verità teologiche?
   a: Perché le percezioni emotive sono già modellate dalle proposizioni che dovrebbero provare, quindi l'argomento diventa circolare.
+image_subjects:
+  - en:Religious experience
+image_miss: "voce senza immagine libera: en:Mystical or religious experience"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.338Z

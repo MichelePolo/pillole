@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la figura del capo della polizia è stata esclusa dalla memoria ufficiale?
   a: Perché le sue azioni di mediazione contraddicevano la versione ufficiale del conflitto, che presentava il paese come vittima innocente.
+image_subjects:
+  - it:Ivan Ramljak
+  - en:Collective memory
+  - en:Memory politics
+image_miss: "it:Ivan Ramljak: immagine già usata da un'idea della stessa fonte · en:Collective memory: immagine già usata da 6 idee · voce senza immagine libera: en:Politics of memory"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il riconoscimento del nemico, nel caso citato, non può più salvare nessuno?
   a: Perché avviene quando il soldato ucciso è già morto, cioè troppo tardi per evitare la violenza.
+image_subjects:
+  - it:Prima guerra mondiale
+  - it:Soldato
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.958Z

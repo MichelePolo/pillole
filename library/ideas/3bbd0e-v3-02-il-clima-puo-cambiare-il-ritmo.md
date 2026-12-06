@@ -22,6 +22,18 @@ quiz:
   a: Perché la presa dipende soprattutto dal ritmo con cui l'umidità sale e scende, che il clima sta alterando, più che dalla concentrazione di CO₂.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Umidità relativa
+  - en:Relative humidity
+  - en:Lime mortar
+image:
+  key: 1ff21f63264240418cdb46de.webp
+  w: 800
+  h: 762
+  credit: Daniele Pugliesi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Diagramma_psicrometrico.svg
+  article: it:Umidità relativa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.625Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i registi neorealisti usavano spesso attori non professionisti?
   a: Per rendere più autentica la rappresentazione, facendo interpretare la realtà da persone che la conoscevano davvero.
+image_subjects:
+  - it:La terra trema
+  - it:Luchino Visconti
+  - it:Aci Trezza
+image:
+  key: 6f3aabdbc9b1961287b8e382.webp
+  w: 752
+  h: 574
+  credit: Errix
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:TerraTrema-famiglia.jpg
+  article: it:La terra trema
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.239Z

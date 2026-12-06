@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il team Frame ha costruito le parti del meccanismo senza controllo numerico?
   a: Per studiare il metodo di realizzazione usato dagli antichi artigiani e verificare le ipotesi storiche.
+image_subjects:
+  - it:Meccanismo di Antikythera
+  - en:Antikythera mechanism
+  - it:Antikythera
+image:
+  key: b82d214dfb9ae111b1a9b00f.webp
+  w: 800
+  h: 800
+  credit: Logg Tandy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp
+  article: en:Antikythera mechanism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.829Z

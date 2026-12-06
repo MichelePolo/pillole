@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rischia un adolescente che cerca conforto solo in un chatbot?
   a: Rischia che la sua richiesta di aiuto o conforto resti senza l'ascolto reale di persone in famiglia e a scuola.
+image_subjects:
+  - en:Replika
+  - en:Chatbot
+  - it:Chatbot
+image:
+  key: ad1f455c2b81670705861cbb.webp
+  w: 751
+  h: 487
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
+  article: en:Chatbot
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.383Z

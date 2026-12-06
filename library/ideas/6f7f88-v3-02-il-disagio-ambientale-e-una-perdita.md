@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa descrive il concetto di solastalgia?
   a: Il disagio e il lutto provocati dalla perdita di un paesaggio o di un'identità legata a un luogo a causa dei cambiamenti ambientali.
+image_subjects:
+  - en:Solastalgia
+  - it:Nostalgia
+  - it:Ecologia
+image:
+  key: f2589cddd5eb75cacbbcad9c.webp
+  w: 800
+  h: 1369
+  credit: Sharp, engraver
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dies_Praeteritos.jpg
+  article: it:Nostalgia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

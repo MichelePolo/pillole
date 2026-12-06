@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'immagine della nuvola è fuorviante per descrivere i data center?
   a: Perché i data center sono impianti fisici e pesanti, con consumi di suolo, energia e acqua, non entità immateriali.
+image_subjects:
+  - it:Centro dati
+  - it:Data center
+image:
+  key: 43d8d0026ccffa1bf6b1eaa1.webp
+  w: 800
+  h: 600
+  credit: Nessun autore leggibile automaticamente. Wilweterings presunto (secondo quanto affermano i diritti d'autore).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
+  article: it:Centro elaborazione dati
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.572Z

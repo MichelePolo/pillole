@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché Crazed Fruit è considerato un film che ha avviato cambiamenti in più paesi?
   a: Perché ispirò il filone Sun Tribe in Giappone e il cinema d'autore di Truffaut in Francia.
+image_subjects:
+  - en:Crazed Fruit
+  - it:Kō Nakahira
+image_miss: "voce senza immagine libera: en:Crazed Fruit, e voce senza immagine libera: it:La stagione del sole · it:Kō Nakahira: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z

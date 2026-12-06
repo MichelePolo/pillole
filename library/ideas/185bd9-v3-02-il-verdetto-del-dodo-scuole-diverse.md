@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché l'efficacia di una psicoterapia non basta a convalidare la teoria da cui deriva?
   a: Perché gran parte dell'effetto può dipendere da fattori comuni a tutte le terapie, come l'alleanza e le aspettative, indipendenti dalla dottrina specifica.
+image_subjects:
+  - en:Dodo bird verdict
+  - en:Psychotherapy
+  - it:Psicoterapia
+image_miss: "voce senza immagine libera: en:Dodo bird verdict · en:Psychotherapy: immagine già usata da 3 idee · it:Psicoterapia: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.152Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le imprese sportive celebrate dalla memoria collettiva tendono a perdere complessità nel tempo?
   a: Perché il racconto mitico le semplifica in una sequenza ordinata con protagonisti leggendari, perdendo il legame con i contesti che le hanno rese possibili.
+image_subjects:
+  - it:Pasquale Palmieri
+  - it:Coppa Davis
+  - it:Tennis
+image:
+  key: 475ecf3d47172129fe405bb2.webp
+  w: 800
+  h: 859
+  credit: Flappiefh
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Davis_Cup_Trophy.svg
+  article: it:Coppa Davis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.093Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo il principio MDL un modello che memorizza l'intero training set non è considerato una buona soluzione?
   a: Perché la descrizione del modello, sommata a quella dei dati, diventa enorme, e un modello semplice che coglie le regolarità è preferibile.
+image_subjects:
+  - en:Occam's razor
+  - en:Minimum description length
+  - en:Overfitting
+image_miss: "immagine troppo piccola (271 px): William_of_Ockham.png · voce senza immagine libera: en:Minimum description length, e voce senza immagine libera: it:Minima lunghezza di descrizione · en:Overfitting: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.256Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa significava, nel nuovo modello di scuola per età, la divisione in classi?
   a: "Applicare la divisione del lavoro alla produzione del sapere: ogni classe con alunni della stessa età e un solo insegnante."
+image_subjects:
+  - en:Boston
+  - en:Division of labour
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.270Z

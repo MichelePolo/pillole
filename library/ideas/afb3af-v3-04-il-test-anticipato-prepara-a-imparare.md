@@ -20,6 +20,11 @@ quiz:
   a: Perché il tentativo, anche sbagliato, prepara l'apprendimento successivo, purché seguano le risposte corrette.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Testing effect
+  - en:Pretesting
+  - en:Learning
+image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Copy testing · en:Learning: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.066Z

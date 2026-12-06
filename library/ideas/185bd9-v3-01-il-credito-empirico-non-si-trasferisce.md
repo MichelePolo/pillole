@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il nome comune di due teorie non basta a trasferire le prove empiriche dall'una all'altra?
   a: Perché le prove valgono per i contenuti specifici di una teoria, e una teoria che ha cambiato significato dei suoi termini non eredita il sostegno raccolto per la versione originale.
+image_subjects:
+  - it:Neuropsicoanalisi
+  - it:Sigmund Freud
+  - en:Mark Solms
+image:
+  key: 3dacf3b26e6e6784ae660d46.webp
+  w: 800
+  h: 1126
+  credit: Max Halberstadt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg
+  article: it:Sigmund Freud
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.152Z

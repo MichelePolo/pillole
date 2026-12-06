@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il fatto che una rete abbia più parametri che dati di addestramento è sorprendente?
   a: Perché ci si aspetterebbe che un modello così flessibile memorizzi il rumore e generalizzi male, mentre in pratica spesso generalizza bene.
+image_subjects:
+  - en:Neural tangent kernel
+  - it:Rete neurale artificiale
+  - en:Overparameterization
+image:
+  key: 436e4886dd0257328fe7d292.webp
+  w: 800
+  h: 1067
+  credit: Wiso
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Neural_network_example_it.svg
+  article: it:Rete neurale artificiale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.362Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Cosa rappresenta, nel film, la contrapposizione tra uomo-natura e uomo-macchina?
   a: "Rappresenta due modelli culturali: gli Stati Uniti legati alla natura e al gioco, e l'Unione Sovietica che usa la tecnologia per controllare e trasformare l'atleta."
+image_subjects:
+  - en:Rocky IV
+  - it:Rocky IV
+  - en:Ivan Drago
+image_miss: "voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: en:Ivan Drago, e licenza non ammessa (Copyrighted): Ivan_Drago.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.960Z

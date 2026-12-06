@@ -18,6 +18,17 @@ anchor_check: near
 quiz:
   q: Perché la teoria retributiva considera giusta una punizione anche senza benefici ulteriori?
   a: Perché il torto colpevole di per sé rende meritata la punizione, indipendentemente dalle conseguenze.
+image_subjects:
+  - it:Giustizia retributiva
+  - en:Retributive justice
+image:
+  key: b3466d55f89ccca669c66a98.webp
+  w: 800
+  h: 461
+  credit: Joshua Jebb
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pentonvilleiso19.jpg
+  article: en:Retributive justice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.978Z

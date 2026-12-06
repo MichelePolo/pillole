@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo Spencer, il compito della scienza rispetto alle intuizioni morali?
   a: Interpretarle e renderle definite, analizzando le condizioni di vita da cui sono nate.
+image_subjects:
+  - it:Herbert Spencer
+  - en:Henry Sidgwick
+image:
+  key: d18db13df99dcb80b24c0a4b.webp
+  w: 800
+  h: 1201
+  credit: Elliott & Fry
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Henry_Sidgwick_Elliott_%26_Fry_1890s_(cropped).jpg
+  article: en:Henry Sidgwick
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.685Z

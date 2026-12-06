@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un esperto di un campo riesce a riconoscere una situazione prima di saperla spiegare?
   a: Perché la ripetizione intensiva fissa l'analisi nell'inconscio, che la esegue in una frazione di secondo.
+image_subjects:
+  - it:GeoGuessr
+  - en:GeoGuessr
+image_miss: "voce senza immagine libera: it:GeoGuessr, e voce senza immagine libera: en:GeoGuessr · voce senza immagine libera: en:GeoGuessr, e voce senza immagine libera: it:GeoGuessr"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.127Z

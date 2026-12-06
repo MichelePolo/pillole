@@ -22,6 +22,18 @@ quiz:
   a: Non fornisce una prova decisiva né che il determinismo sia falso né che sia vero, perché le sue interpretazioni restano controverse.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Meccanica quantistica
+  - it:Gatto di Schrödinger
+  - it:Libero arbitrio
+image:
+  key: a2269f9f56347e71d9b45559.webp
+  w: 800
+  h: 1123
+  credit: Autore sconosciuto , credited to Transocean Berlin (see imprint in the lower right corner)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg
+  article: it:Meccanica quantistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

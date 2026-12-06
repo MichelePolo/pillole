@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Cosa indica un alto errore di previsione di un modello dinamico?
   a: Che lo stato è poco familiare all'agente, quindi può generare un bonus di esplorazione.
+image_subjects:
+  - en:Intrinsic motivation
+  - en:Reinforcement learning
+  - en:Deepak Pathak
+image_miss: "en:Intrinsic motivation: immagine già usata da un'idea della stessa fonte · en:Reinforcement learning: immagine già usata da 10 idee · voce inesistente: en:Deepak Pathak"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.930Z

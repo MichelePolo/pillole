@@ -22,6 +22,18 @@ quiz:
   a: Un investimento creativo significativo, un miglior gusto nel game design e playtest e iterazioni fino alla qualità desiderata.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - en:Vibe coding
+  - en:Video game design
+  - it:Videogioco
+image:
+  key: 342fd6b2e762dbe7aa0fbb0d.webp
+  w: 800
+  h: 1041
+  credit: Wikideas1
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Microphone_to_chat_with_the_chat_bot.jpg
+  article: en:Vibe coding
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

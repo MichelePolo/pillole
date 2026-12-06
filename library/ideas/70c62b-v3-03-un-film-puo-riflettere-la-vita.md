@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che modo, secondo la recensione, il film riflette la condizione del suo autore?
   a: Il personaggio di Rocky, solo e malinconico, riflette la solitudine e il disincanto che lo stesso Stallone viveva nella sua carriera e nella sua età.
+image_subjects:
+  - it:Rocky Balboa
+  - it:Sylvester Stallone
+  - it:Rocky (film)
+image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · it:Sylvester Stallone: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Rocky (film)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.183Z

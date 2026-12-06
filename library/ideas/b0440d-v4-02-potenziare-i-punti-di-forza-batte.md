@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché potenziare i propri punti di forza può essere più efficace che correggere le debolezze?
   a: Perché migliorare un'area in cui si è deboli richiede molto sforzo per progressi minimi, mentre puntare sui punti di forza può portare a risultati molto maggiori.
+image_subjects:
+  - en:Strength training
+  - en:Competitive video game
+  - en:Judo
+image:
+  key: 5f8037bce9bc9e2444618266.webp
+  w: 640
+  h: 480
+  credit: Getmotivatedfitnes
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg
+  article: en:Strength training
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

@@ -22,6 +22,17 @@ quiz:
   a: Perché resta un monumento alla violenza, e la sua bellezza non cancella il contesto storico che lo ha generato.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - it:Palazzo della Civiltà Italiana
+  - it:Foro Italico
+image:
+  key: 5f4afa1d0b38d80b00f48b44.webp
+  w: 800
+  h: 1063
+  credit: indeciso42
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PALACIVILTA888.jpg
+  article: it:Palazzo della Civiltà Italiana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.579Z

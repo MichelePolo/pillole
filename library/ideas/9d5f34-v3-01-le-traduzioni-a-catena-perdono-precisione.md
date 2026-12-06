@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché De Acupunctura non funzionava bene come manuale pratico?
   a: Perché era passato attraverso una catena di traduzioni successive, e a ogni passaggio si era persa precisione.
+image_subjects:
+  - en:Willem ten Rhijne
+  - it:Agopuntura
+image:
+  key: 5ce42fcf4080919b1c3f667c.webp
+  w: 800
+  h: 1352
+  credit: John Sturt (1658–1730), englischer Kupferstecher
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WP_Willem_ten_Rhijne.jpg
+  article: en:Willem ten Rhijne
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.854Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste la cattura a debole stabilità?
   a: Consiste nell'entrare in orbita attorno a un pianeta arrivando con velocità inferiori a quelle tipiche delle missioni planetarie.
+image_subjects:
+  - en:BepiColombo
+  - it:BepiColombo
+image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_stack_cropped.jpg · licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_Insignia.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.325Z

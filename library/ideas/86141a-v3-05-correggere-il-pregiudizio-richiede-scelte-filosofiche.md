@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché non basta una correzione tecnica per risolvere il pregiudizio nei modelli?
   a: Perché bisogna prima decidere che cosa significhi davvero "correggere" il pregiudizio, che è una questione filosofica.
+image_subjects:
+  - en:Algorithmic bias
+image_miss: "en:Algorithmic bias: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.646Z

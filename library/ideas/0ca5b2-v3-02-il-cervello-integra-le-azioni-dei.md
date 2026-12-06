@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quali tipi di azioni attivano con maggiore intensità i neuroni del mesencefalo di questi pesci?
   a: Le azioni socialmente rilevanti dei compagni, come nuotare insieme e fuggire.
+image_subjects:
+  - en:Optic tectum
+  - en:Thalamus
+  - it:Mesencefalo
+image:
+  key: 54493abcbab392f91791a3cd.webp
+  w: 800
+  h: 624
+  credit: Svenskbygderna
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Superior_colliculus_of_the_human_midbrain.svg
+  article: en:Superior colliculus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.895Z

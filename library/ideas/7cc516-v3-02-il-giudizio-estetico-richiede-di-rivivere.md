@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale rapporto lega, secondo Croce, il gusto al genio?
   a: "Sono la stessa capacità, quella di realizzare intuizioni: trovare la bellezza e produrla coincidono."
+image_subjects:
+  - it:Benedetto Croce
+  - it:Critica letteraria
+  - it:Gusto estetico
+image_miss: "it:Benedetto Croce: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce inesistente: it:Gusto estetico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.254Z

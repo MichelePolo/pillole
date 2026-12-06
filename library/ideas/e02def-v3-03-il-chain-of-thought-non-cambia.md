@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa resta invariato nei modelli quando si usa il chain of thought?
   a: "L'architettura e l'obiettivo di predire il token successivo: il ragionamento a catena è generato nello stesso modo, token dopo token."
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Chain-of-thought prompting
+  - en:Large language model
+image_miss: "en:Transformer (deep learning architecture): immagine già usata da 8 idee · voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da 25 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

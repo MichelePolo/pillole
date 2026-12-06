@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa distingueva il metodo di Case da quello di molti predecessori?
   a: Il rigore e la disciplina, con lezioni strutturate e pratiche di meditazione invece di affermazioni spettacolari.
+image_subjects:
+  - it:Paul Foster Case
+  - it:Tarocco
+  - it:Cabala
+image_miss: "voce inesistente: it:Paul Foster Case · pagina di disambiguazione: it:Tarocco · pagina di disambiguazione: it:Cabala"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.070Z

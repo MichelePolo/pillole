@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la ragione strumentale da una ragione che riflette sui fini?
   a: La ragione strumentale si limita a scegliere i mezzi per uno scopo, senza interrogarsi sugli scopi in sé.
+image_subjects:
+  - it:Max Horkheimer
+  - it:Eclissi della ragione
+  - it:Scuola di Francoforte
+image_miss: "it:Max Horkheimer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Eclissi della ragione · it:Scuola di Francoforte: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.024Z

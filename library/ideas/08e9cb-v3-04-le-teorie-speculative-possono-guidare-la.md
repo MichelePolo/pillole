@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Qual è il valore di un'ipotesi teorica che probabilmente non descrive un oggetto reale?
   a: Serve da punto di partenza per individuare fenomeni che non si adattano ai modelli esistenti e per guidare la ricerca verso nuove scoperte.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.729Z

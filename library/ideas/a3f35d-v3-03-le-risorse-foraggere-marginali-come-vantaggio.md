@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste, secondo il testo, il vantaggio della podolica rispetto alle razze specializzate?
   a: Nel saper sfruttare pascoli cespugliati, stoppie e foglie arboree, risorse inaccessibili ad altri sistemi produttivi.
+image_subjects:
+  - it:Bovino podolico
+  - it:Pascolo
+  - en:Podolica
+image:
+  key: f51c391cbfd7f593129222f4.webp
+  w: 800
+  h: 600
+  credit: Kofler Jürgen
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Toscana_Schafe.jpg
+  article: it:Pascolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.033Z

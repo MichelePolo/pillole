@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'immagine di Soutine come pittore puramente istintivo è fuorviante?
   a: Perché Soutine rivendicava una concezione precisa dell'arte e studiava con metodo i maestri.
+image_subjects:
+  - it:Chaïm Soutine
+  - it:Waldemar George
+  - it:Espressionismo
+image:
+  key: cae57a43c2f7d15501c5237b.webp
+  w: 800
+  h: 903
+  credit: El Greco
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg
+  article: it:Espressionismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.363Z

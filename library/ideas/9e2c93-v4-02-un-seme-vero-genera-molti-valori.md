@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché conviene seminare il generatore una sola volta invece di leggere ogni volta la sorgente di casualità?
   a: Perché la sorgente di sistema è lenta, mentre espandere la semina con HMAC è veloce e produce valori ancora difficili da indovinare.
+image_subjects:
+  - en:Redis
+  - en:Cryptographically secure pseudorandom number generator
+image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · voce senza immagine libera: en:Cryptographically secure pseudorandom number generator, e voce senza immagine libera: it:Generatore di numeri pseudocasuali crittograficamente sicuro"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.211Z

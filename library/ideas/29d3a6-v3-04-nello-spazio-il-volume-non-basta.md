@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il cubo e il tetraedro regolare non possono essere trasformati l'uno nell'altro, pur avendo lo stesso volume?
   a: Perché hanno invarianti di Dehn diversi.
+image_subjects:
+  - en:Dehn invariant
+  - en:Scissors congruence
+  - en:Cube
+image:
+  key: f49bc41de5b1b55bf50612e3.webp
+  w: 800
+  h: 869
+  credit: MikeRun
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cube-h.svg
+  article: en:Cube
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

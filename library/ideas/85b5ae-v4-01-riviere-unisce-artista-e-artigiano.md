@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia Rivière nel rapporto tra artista e artigiano?
   a: Riunisce i due ruoli, seguendo lui stesso tutto il processo dal disegno alla stampa.
+image_subjects:
+  - en:Henri Rivière
+  - it:Xilografia
+image:
+  key: 59e13c5f8c91a29885c2d6ec.webp
+  w: 800
+  h: 986
+  credit: Emil Eugen Sachse
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:G%C3%B6tz_von_Berlichingen.jpeg
+  article: it:Xilografia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.352Z

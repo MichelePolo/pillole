@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Quali comportamenti richiede secondo l'autrice l'ascolto lento?
   a: Non interrompere né rispondere subito, restare attenti ai dettagli, lasciare spazio al silenzio e riconsiderare le proprie interpretazioni iniziali.
+image_subjects:
+  - it:Ascolto
+  - en:Active listening
+  - it:Attenzione
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.940Z

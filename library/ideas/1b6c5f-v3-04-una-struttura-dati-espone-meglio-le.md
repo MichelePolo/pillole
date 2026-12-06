@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché esporre gli HNSW come struttura dati offre più flessibilità di un indice?
   a: Perché permette di partizionare, combinare e scalare i dati in modi che un indice nascosto non consente.
+image_subjects:
+  - en:Vector database
+  - en:Hierarchical navigable small world
+image_miss: "voce senza immagine libera: en:Vector database · en:Hierarchical navigable small world: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.327Z

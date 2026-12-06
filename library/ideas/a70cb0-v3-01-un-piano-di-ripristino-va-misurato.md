@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché contare le misure di un piano di ripristino non basta a valutarne l'efficacia?
   a: Perché il numero di misure non dice quanto ripristino producono davvero, né se sono nei luoghi giusti e sufficienti agli obiettivi.
+image_subjects:
+  - it:Ripristino ecologico
+  - en:Ecological restoration
+  - it:Ecologia
+image:
+  key: ea80d32ceb78373cf31e4098.webp
+  w: 800
+  h: 600
+  credit: Nick carson di Wikipedia in inglese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Wetland_restoration_in_Australia.jpg
+  article: it:Ripristino ecologico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

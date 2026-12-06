@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, nella Poesia visiva, testo e immagine non si limitano a illustrarsi a vicenda?
   a: Perché ciascuno dei due applica una funzione critica sull'altro, producendo un significato nuovo.
+image_subjects:
+  - it:Poesia visiva
+  - it:Lamberto Pignotti
+image_miss: "voce senza immagine libera: it:Poesia visiva, e voce senza immagine libera: en:Visual poetry · voce senza immagine libera: it:Lamberto Pignotti, e voce senza immagine libera: en:Lamberto Pignotti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.933Z

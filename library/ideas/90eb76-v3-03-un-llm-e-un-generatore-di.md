@@ -29,6 +29,10 @@ quiz:
   a: "Perché non compie atti di asserzione né si assume responsabilità epistemica: l'interpretazione del suo output come affermazione è un atto umano."
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Large language model
+  - it:Luciano Floridi
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Luciano Floridi: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.005Z

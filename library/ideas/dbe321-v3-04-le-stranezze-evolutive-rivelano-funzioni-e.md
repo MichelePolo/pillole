@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le stranezze evolutive di un organismo sono utili per capire il suo funzionamento?
   a: Perché condividendo la storia evolutiva le stranezze rivelano sia il funzionamento normale sia le vulnerabilità patologiche della specie.
+image_subjects:
+  - en:Retina
+  - en:Blind spot (vision)
+image:
+  key: 0c74946746e3f99f0c942b31.webp
+  w: 350
+  h: 250
+  credit: NIH National Eye Institute
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png
+  article: en:Retina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.940Z

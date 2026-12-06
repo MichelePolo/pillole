@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché assumere stagisti può essere un modo efficace per trovare talenti sottovalutati?
   a: Perché i criteri di selezione per gli stage sono meno rigidi, e chi dimostra valore reale può poi essere assunto a tempo pieno.
+image_subjects:
+  - en:Internship
+  - en:Talent acquisition
+  - en:Baseball scout
+image_miss: "voce senza immagine libera: en:Internship, e voce senza immagine libera: it:Tirocinio · voce senza immagine libera: en:Acqui-hiring · en:Baseball scout: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.642Z

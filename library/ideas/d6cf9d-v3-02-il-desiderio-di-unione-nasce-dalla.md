@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale distanza, secondo il testo, alimenta il desiderio di unione nell'arte indiana?
   a: La distanza tra due corpi, sia quella tra il devoto e il divino sia quella tra amante e amato che non sono una cosa sola.
+image_subjects:
+  - it:Rādhā
+  - it:Krishna
+  - it:Roland Barthes
+image:
+  key: 472292d6739ba1d5130efec5.webp
+  w: 800
+  h: 1044
+  credit: Saisumanth532
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Prema_Mandir_5_(cropped).jpg
+  article: it:Rādhā
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.657Z

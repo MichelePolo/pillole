@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il successo economico di un rapper non dimostra che la scuola non funziona?
   a: "Perché è un sillogismo che ha poca coerenza logica: il fatto che una persona che non ha studiato sia diventata ricca non prova che la scuola sia inutile."
+image_subjects:
+  - it:Rap
+  - en:Hip hop music
+  - it:Scuola
+image:
+  key: b3d57b0e1a502ea91670b480.webp
+  w: 800
+  h: 600
+  credit: www.photosbyalyssa.com
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:50_cent_en_concierto.jpg
+  article: en:Rapping
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.176Z

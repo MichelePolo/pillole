@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, l'industria doveva usare anche arte e grafica nella comunicazione?
   a: Perché la sola presentazione di dati e vendite non crea un legame duraturo con il pubblico.
+image_subjects:
+  - it:Eni
+  - it:Architettura
+image:
+  key: 76f3e718034b9e9739a36a4f.webp
+  w: 800
+  h: 533
+  credit: Blackcat
+  license: CC-BY-SA-3.0
+  page: https://it.wikipedia.org/wiki/File:Roma_EUR_Palazzo_uffici_ENI.jpg
+  article: it:Eni
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.953Z

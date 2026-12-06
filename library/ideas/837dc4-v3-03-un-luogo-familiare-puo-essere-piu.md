@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che senso, secondo la fonte, l'esotico può trovarsi vicino a casa?
   a: Quando un luogo vicino e familiare sfugge alla possibilità di essere conosciuto, diventando così estraneo.
+image_subjects:
+  - it:Venezia
+  - it:Walter Siti
+  - it:Esotismo
+image:
+  key: 7cb0d1fabddbbf252d00f9b7.webp
+  w: 800
+  h: 448
+  credit: kallerna
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
+  article: it:Venezia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.341Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché massimizzare la probabilità di ogni token non basta a generare testo di qualità?
   a: Perché le scelte umane hanno probabilità più variabile e sorprendente, e il testo più probabile tende a essere meno naturale.
+image_subjects:
+  - en:Beam search
+  - it:Ricerca a fascio
+  - en:Language model
+image:
+  key: f94f7f28f56847bc46fc3624.webp
+  w: 349
+  h: 231
+  credit: BogdanShevchenko
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Beam_search.gif
+  article: en:Beam search
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

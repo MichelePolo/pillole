@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene importante il livello di harness oltre al modello base?
   a: Perché quel livello determina come il modello pensa, agisce, usa strumenti e gestisce il contesto, influendo quanto l'intelligenza grezza sul risultato reale.
+image_subjects:
+  - it:Intelligenza artificiale
+  - en:Large language model
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.589Z

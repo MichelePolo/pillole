@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché un paese produttore di fossili e un paese consumatore affrontano dipendenze diverse?
   a: Il produttore dipende dalle esportazioni anche per ripagare il debito, mentre il consumatore dipende dalla sicurezza energetica delle importazioni e ha margini fiscali ridotti.
+image_subjects:
+  - it:Combustibile fossile
+  - en:Fossil fuel
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.228Z

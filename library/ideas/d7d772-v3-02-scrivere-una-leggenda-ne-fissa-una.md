@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che effetto ha la scrittura sulla trasmissione di una leggenda orale?
   a: Fissa una versione precisa del racconto, rendendo più difficile vedere quanto esso si sia allontanato dai fatti originari.
+image_subjects:
+  - en:Brahan Seer
+  - it:Tradizione orale
+  - it:Coinneach Odhar
+image:
+  key: 5fbcc07269ec21f8db7ed867.webp
+  w: 394
+  h: 523
+  credit: No machine-readable author provided. SiGarb assumed (based on copyright claims).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kyrgyz_Manaschi,_Karakol.jpg
+  article: en:Oral tradition
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

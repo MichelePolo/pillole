@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un import pigro può ridurre il tempo di avvio di un programma?
   a: Perché il modulo viene caricato solo quando un suo simbolo viene usato per la prima volta, e non all'avvio.
+image_subjects:
+  - en:Python (programming language)
+  - it:Python (linguaggio di programmazione)
+  - it:Libreria (informatica)
+image:
+  key: 7f4fd1355d02024c3ad5d0e7.webp
+  w: 800
+  h: 800
+  credit: www.python.org
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg
+  article: en:Python (programming language)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.392Z

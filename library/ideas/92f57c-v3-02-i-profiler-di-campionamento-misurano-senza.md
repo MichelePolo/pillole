@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale di un profiler di campionamento rispetto a uno basato su tracciamento?
   a: Ha un overhead molto basso e permette di analizzare sistemi in esecuzione senza modificarli prima.
+image_subjects:
+  - it:Profilazione (informatica)
+  - it:Python (linguaggio di programmazione)
+  - it:Stack (informatica)
+image:
+  key: 00191ae21407efa8141c4063.webp
+  w: 800
+  h: 576
+  credit: User:Boivie
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Data_stack.svg
+  article: it:Pila (informatica)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.392Z

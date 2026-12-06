@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce la nuova analisi sul gas interstellare rispetto al modello classico?
   a: Che una grande parte del gas si trova in uno stato instabile intermedio, non previsto dal modello a due stati stabili.
+image_subjects:
+  - en:Interstellar medium
+  - en:Milky Way
+image_miss: "licenza non ammessa (Attribution): WHAM_survey.png · en:Milky Way: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.453Z

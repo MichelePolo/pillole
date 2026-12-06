@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio ha la condivisione aperta di un modello scientifico?
   a: Permette a molti ricercatori di verificarlo, estenderlo e criticarlo, migliorandolo nel tempo.
+image_subjects:
+  - en:William Nordhaus
+  - en:Open-source software
+image:
+  key: 8a7bc02621eb21101c7ee706.webp
+  w: 800
+  h: 1200
+  credit: Bengt Nyman
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:William_Nordhaus_EM1B6043_(46234132921).jpg
+  article: en:William Nordhaus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.886Z

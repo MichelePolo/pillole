@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende selettivo un modello a spazio di stati?
   a: Le matrici che regolano cosa memorizzare e dimenticare dipendono dall'input, quindi variano a seconda del contesto.
+image_subjects:
+  - en:Mamba (deep learning architecture)
+  - en:State-space model
+  - en:Selective attention
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.917Z

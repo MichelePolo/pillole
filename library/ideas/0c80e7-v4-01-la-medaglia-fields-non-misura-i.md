@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cambiò nel 1966 nei criteri della medaglia Fields?
   a: Il comitato adottò un limite d'età di quarant'anni, che favorì chi era già affermato da giovane.
+image_subjects:
+  - it:Medaglia Fields
+  - en:Fields Medal
+  - it:John Charles Fields
+image:
+  key: f8686b42113134dc326c183b.webp
+  w: 800
+  h: 769
+  credit: Stefan Zachow for the International Mathematical Union ; retouched by King of Hearts
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
+  article: it:Medaglia Fields
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

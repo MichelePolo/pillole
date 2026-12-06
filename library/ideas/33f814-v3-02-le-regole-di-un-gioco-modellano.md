@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma implicitamente il sistema di regole di un gioco?
   a: Afferma una tesi su come funziona la porzione di realtà che il gioco modella, stabilendo cosa ne fa parte e cosa no.
+image_subjects:
+  - en:Game
+  - it:Gioco
+  - en:Simulation game
+image:
+  key: 6841aceb66eb3c091a777bb2.webp
+  w: 800
+  h: 526
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Blind_mans_bluff_1803.PNG
+  article: it:Gioco
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

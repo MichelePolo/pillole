@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Dove si trovano gli zeri banali della funzione zeta, e perché non contraddicono l'ipotesi di Riemann?
   a: Si trovano sugli interi pari negativi, cioè fuori dalla striscia critica dove vale la congettura.
+image_subjects:
+  - en:Riemann hypothesis
+  - en:Riemann zeta function
+  - en:Bernhard Riemann
+image:
+  key: edf451d5d54d030ff41ed557.webp
+  w: 800
+  h: 800
+  credit: No machine-readable author provided. Conscious assumed (based on copyright claims).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
+  article: en:Riemann hypothesis
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.873Z

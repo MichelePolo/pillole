@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la Finlandia e il Benin hanno entrambi ottenuto punteggi alti nel nuovo indice?
   a: "Per ragioni diverse: la Finlandia per la qualità di aria e acqua e gli habitat conservati, il Benin per il molto territorio protetto da parchi e riserve."
+image_subjects:
+  - it:Finlandia
+  - it:Benin
+image:
+  key: 5688c7f9f8c3804da111d467.webp
+  w: 800
+  h: 489
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg
+  article: it:Finlandia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.188Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa si perde quando il reinforcement learning massimizza il successo degli attacchi?
   a: La diversità dei prompt, perché il sistema tende a sfruttare un unico schema di attacco efficace.
+image_subjects:
+  - en:Red team
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Red team, e voce senza immagine libera: it:Red team · en:Large language model: immagine già usata da 27 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.879Z

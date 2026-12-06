@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa lasciò Donizetti alla storia dell'opera italiana?
   a: Circa settanta opere che influenzarono profondamente l'opera italiana, compreso Verdi.
+image_subjects:
+  - it:Gaetano Donizetti
+  - it:L'elisir d'amore
+  - it:Teatro Donizetti
+image:
+  key: 418a8ee34f6a4006990ccc2f.webp
+  w: 784
+  h: 1024
+  credit: Giuseppe Rillosi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gaetano_Donizetti_(portrait_by_Giuseppe_Rillosi).jpg
+  article: it:Gaetano Donizetti
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.201Z

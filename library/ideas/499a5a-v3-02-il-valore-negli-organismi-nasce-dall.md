@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza fondamentale, secondo l'autore, tra il criterio di valore di un organismo e quello di un sistema artificiale?
   a: Nell'organismo il criterio di valore deriva dalla propria persistenza e organizzazione, mentre nel sistema artificiale viene imposto dall'esterno attraverso funzioni di perdita, ricompense o benchmark.
+image_subjects:
+  - it:Omeostasi
+  - en:Samuel Butler (novelist)
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.365Z

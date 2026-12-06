@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale esempio mostra come l'attrito possa essere usato come risorsa anziché eliminato?
   a: La frenata rigenerativa nelle auto elettriche e ibride, che trasforma il calore dell'attrito in elettricità.
+image_subjects:
+  - it:Frenata rigenerativa
+  - en:Regenerative braking
+  - it:Auto elettrica
+image:
+  key: a90f30bad94f798dba36f839.webp
+  w: 800
+  h: 1067
+  credit: Michal Maňas
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Skoda_03_T_roof.jpg
+  article: it:Freno rigenerativo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.772Z

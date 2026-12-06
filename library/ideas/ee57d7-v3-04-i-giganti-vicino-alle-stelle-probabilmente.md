@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l’inclinazione delle orbite di Toi-2535 b suggerisce interazioni tra i pianeti durante la loro formazione?
   a: Perché uno scenario di migrazione dolce produrrebbe sistemi piatti, senza orbite inclinate tra loro, mentre qui le orbite sono inclinate.
+image_subjects:
+  - en:Hot Jupiter
+  - en:Planetary migration
+  - en:Protoplanetary disk
+image:
+  key: ec9ffd83f2d8420adae9ee95.webp
+  w: 800
+  h: 495
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_an_ultra-hot_Jupiter_transiting_its_star.jpg
+  article: en:Hot Jupiter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

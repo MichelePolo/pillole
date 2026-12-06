@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Che cosa fanno le oscillazioni di Kozai-Lidov all'orbita di una coppia interna?
   a: Ne modificano ciclicamente l'eccentricità, rendendola più allungata e poi più circolare.
+image_subjects:
+  - en:Kozai mechanism
+image_miss: "voce senza immagine libera: en:Kozai mechanism, e voce senza immagine libera: it:Meccanismo di Kozai"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.990Z

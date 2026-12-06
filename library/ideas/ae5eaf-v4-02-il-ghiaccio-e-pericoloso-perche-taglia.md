@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la formazione di cristalli di ghiaccio è così pericolosa per un organismo?
   a: Perché i cristalli grandi e affilati lacerano le membrane e rompono le cellule.
+image_subjects:
+  - en:Ice nucleation
+  - en:Frost
+  - en:Freezing
+image:
+  key: 5279706de48989ce05ab39ee.webp
+  w: 800
+  h: 560
+  credit: Pre2grk
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ice_Nucleation_Mechanisms.png
+  article: en:Ice nucleus
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.340Z

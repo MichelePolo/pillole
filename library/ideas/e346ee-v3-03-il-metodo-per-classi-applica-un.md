@@ -20,6 +20,9 @@ quiz:
   a: Il metodo per classi applica un'unica percentuale a tutto l'importo, mentre quello per scaglioni riduce la percentuale solo sulla parte eccedente le soglie.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Previdenza sociale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.596Z

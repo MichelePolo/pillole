@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rappresenta la matematica nell'immagine del canarino proposta dall'autrice?
   a: "Un segnale d'allarme precoce: è la prima disciplina colpita dai modelli linguistici e anticipa ciò che potrebbe accadere in altri campi."
+image_subjects:
+  - en:Leiden Declaration
+  - it:Matematica
+  - en:Mathematics
+image:
+  key: 876ddbbbab5c244ce85df319.webp
+  w: 800
+  h: 884
+  credit: Attributed to Meliacin Master
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg
+  article: en:Mathematics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.531Z

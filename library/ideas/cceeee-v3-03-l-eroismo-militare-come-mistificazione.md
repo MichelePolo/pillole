@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano i soldati nelle opere di Graf rispetto all'ideale di eroismo?
   a: Mostrano una realtà fatta di debolezze, contraddizioni e cattiveria, distante dall'ideale eroico.
+image_subjects:
+  - en:Urs Graf
+  - it:Urs Graf
+image:
+  key: 2d0913bf4662362bc5183fd3.webp
+  w: 800
+  h: 1167
+  credit: Urs Graf senior
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Urs_Graf_Basler_Narr_und_Fiedlerin_1523.jpg
+  article: en:Urs Graf
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

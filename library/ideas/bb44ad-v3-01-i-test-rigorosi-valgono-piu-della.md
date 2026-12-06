@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la revisione del codice aggiunge poca affidabilità in un processo con test solidi?
   a: Perché i test solidi già catturano la maggior parte dei bug, quindi la revisione aggiunge poco.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.806Z

@@ -20,6 +20,18 @@ anchor_check: near
 quiz:
   q: Perché un gioco inventato in un romanzo spesso non è pensato per essere giocato?
   a: Perché serve a stimolare l'immaginazione del lettore, e spesso non potrebbe comunque essere giocato per via di descrizioni incomplete o tecnologie inesistenti.
+image_subjects:
+  - en:Dungeons & Dragons
+  - it:Gioco di ruolo
+  - en:Board game
+image:
+  key: 8c504ac3ac4f7a7b66100cfc.webp
+  w: 800
+  h: 533
+  credit: Philip Mitchell
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg
+  article: en:Dungeons & Dragons
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

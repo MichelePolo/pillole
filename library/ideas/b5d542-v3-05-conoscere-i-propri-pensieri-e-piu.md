@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo le teorie dell'autointerpretazione, un pensiero che ci passa per la mente non basta a rivelare un nostro desiderio?
   a: Perché bisogna interpretarlo, spiegandolo come manifestazione di un certo stato mentale alla luce di ciò che ci fa sentire.
+image_subjects:
+  - it:Gilbert Ryle
+  - en:Gilbert Ryle
+image_miss: "voce senza immagine libera: it:Gilbert Ryle, e voce senza immagine libera: en:Gilbert Ryle · voce senza immagine libera: en:Gilbert Ryle, e voce senza immagine libera: it:Gilbert Ryle"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.367Z

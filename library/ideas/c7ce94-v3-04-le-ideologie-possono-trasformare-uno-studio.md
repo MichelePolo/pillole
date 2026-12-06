@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accadde al kokugaku dopo la Restaurazione Meiji?
   a: Divenne un campo accademico ideologico, messo al servizio della costruzione dell'impero e della formazione dei sudditi.
+image_subjects:
+  - en:Kokugaku
+  - en:Meiji Restoration
+  - en:Nihonjinron
+image:
+  key: 2eda9717cb6559add2cc9e24.webp
+  w: 800
+  h: 1012
+  credit: Takahashi Yuichi (1828-1894)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Emperor_Meiji_by_Takahashi_Yuichi.jpg
+  article: en:Meiji Restoration
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.271Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Secondo il progetto ArAl, che cosa va privilegiato nell'insegnamento precoce dell'algebra?
   a: Le relazioni tra numeri e la costruzione condivisa dei significati, più che le procedure.
+image_subjects:
+  - it:Algebra
+  - it:Matematica
+  - it:Insegnamento della matematica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.263Z

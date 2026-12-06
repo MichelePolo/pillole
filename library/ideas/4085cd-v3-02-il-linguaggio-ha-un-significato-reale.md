@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i neoconfuciani davano tanta importanza al significato delle parole?
   a: Perché ritenevano che le parole trasmettano un significato reale, necessario per capire i saggi, governare bene e costruire un ordine sociale giusto.
+image_subjects:
+  - en:Hayashi Razan
+  - it:Neoconfucianesimo
+image:
+  key: da7bb109b79ba090b7cb7fac.webp
+  w: 800
+  h: 819
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:%E6%9E%97%E7%BE%85%E5%B1%B1_%E5%83%8F.jpg
+  article: en:Hayashi Razan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

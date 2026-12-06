@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa ha dimostrato Bell riguardo alle due ipotesi di Einstein?
   a: Almeno una delle due ipotesi, realtà delle proprietà o località, deve essere falsa.
+image_subjects:
+  - it:Disuguaglianza di Bell
+  - en:Bell's theorem
+  - it:John Stewart Bell
+image:
+  key: 9cce58cae8abb04d885704c6.webp
+  w: 800
+  h: 810
+  credit: CERN
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:John_bell_2.png
+  article: it:John Stewart Bell
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.378Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché è riduttivo considerare la dopamina come un sistema unico?
   a: Perché diverse popolazioni di neuroni dopaminergici proiettano in aree distinte e svolgono compiti specifici.
+image_subjects:
+  - it:Dopamina
+  - en:Nucleus accumbens
+  - en:Ventral tegmental area
+image:
+  key: c1ffec9604bee8e3c847e1c3.webp
+  w: 800
+  h: 564
+  credit: Ben Mills
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dopamine-based-on-xtal-3D-bs-17.png
+  article: it:Dopamina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.336Z

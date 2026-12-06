@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che l'animismo non sia un ideale pacifico e armonioso?
   a: Perché nelle pratiche reali comporta rapporti con spiriti pericolosi, dilemmi morali e tensioni, come la questione del cibo.
+image_subjects:
+  - en:Animism
+  - it:Animismo
+image:
+  key: 9f6beefa57d47632abd808e7.webp
+  w: 800
+  h: 1067
+  credit: Cash2013
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Totem_Africa.JPG
+  article: it:Animismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.967Z

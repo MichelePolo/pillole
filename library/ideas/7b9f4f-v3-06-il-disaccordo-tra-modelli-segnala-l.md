@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il disaccordo tra più modelli predittivi può guidare l'esplorazione?
   a: Perché indica bassa confidenza nelle previsioni, quindi richiede più esplorazione.
+image_subjects:
+  - en:Ensemble learning
+  - en:Uncertainty quantification
+  - en:Variance
+image:
+  key: a07a39bbddd447fb369d9654.webp
+  w: 800
+  h: 592
+  credit: JRBrown
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Comparison_standard_deviations.svg
+  article: en:Variance
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.931Z

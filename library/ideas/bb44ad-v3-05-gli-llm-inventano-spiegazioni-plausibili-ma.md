@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa riduce in modo più efficace le spiegazioni errate di un agente AI sul bug?
   a: Chiedergli di verificare l'ipotesi eseguendo effettivamente il codice, invece di limitarsi a spiegare.
+image_subjects:
+  - en:Large language model
+  - it:Intelligenza artificiale
+  - en:Software bug
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 11 idee · en:Software bug: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.808Z

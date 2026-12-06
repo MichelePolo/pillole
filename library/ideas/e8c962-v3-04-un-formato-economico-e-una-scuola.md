@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un formato amatoriale economico può favorire la crescita di nuovi registi?
   a: Perché offre a chi non ha risorse la possibilità di acquisire esperienza pratica dietro la macchina da presa a basso costo.
+image_subjects:
+  - en:Super 8 film
+  - en:Home movie
+  - en:Film school
+image_miss: "en:Super 8 film: immagine già usata da un'idea della stessa fonte · formato non gestito (application/ogg): Ny-worldfair1939-noaudio.ogv · voce senza immagine libera: en:Film school"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

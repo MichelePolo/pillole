@@ -22,6 +22,17 @@ quiz:
   a: A scegliere, giustificarsi, assumersi responsabilità e rendere visibili i compromessi.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Dilemma del carrello
+  - it:Dilemma morale
+image:
+  key: ae00d2ccd58c2d48bd3b9724.webp
+  w: 800
+  h: 273
+  credit: "Original: McGeddon Vector: Zapyon"
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg
+  article: en:Ethical dilemma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.965Z

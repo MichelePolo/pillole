@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: In che cosa il flusso di coscienza si differenzia dal monologo interiore secondo la distinzione di Chatman?
   a: Per la casualità del discorso mentale e per la presenza di sensazioni e oggetti legati alla sfera sensoriale.
+image_subjects:
+  - it:Flusso di coscienza
+  - it:Monologo interiore
+  - en:Interior monologue
+image_miss: "voce senza immagine libera: it:Flusso di coscienza, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: it:Monologo interiore, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: en:Stream of consciousness, e voce senza immagine libera: it:Flusso di coscienza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.956Z

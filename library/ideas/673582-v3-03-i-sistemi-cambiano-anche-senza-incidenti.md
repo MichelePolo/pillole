@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché piccoli adattamenti ragionevoli possono aumentare il rischio nel tempo?
   a: Perché il sistema che li assorbe cambia progressivamente e perde capacità di reggere le perturbazioni.
+image_subjects:
+  - en:Jens Rasmussen
+  - en:Systems theory
+  - en:Complex system
+image_miss: "pagina di disambiguazione: en:Jens Rasmussen · voce senza immagine libera: en:Systems theory, e voce senza immagine libera: it:Teoria dei sistemi · voce senza immagine libera: en:Complex system, e voce senza immagine libera: it:Sistema complesso"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.886Z

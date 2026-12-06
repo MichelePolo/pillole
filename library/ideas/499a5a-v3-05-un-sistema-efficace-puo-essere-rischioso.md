@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché un sistema ottimizzato può essere pericoloso anche senza avere intenzioni ostili?
   a: Perché la sua efficacia nel perseguire un criterio di prestazione in ambienti aperti può diventare essa stessa una fonte di rischio.
+image_subjects:
+  - en:Paperclip maximizer
+  - en:Existential risk from artificial intelligence
+image_miss: "voce senza immagine libera: en:Instrumental convergence · voce senza immagine libera: en:Existential risk from artificial intelligence"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.366Z

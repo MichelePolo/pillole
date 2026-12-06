@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Il butirrato ha aumentato la sensibilità ai farmaci in tutti i modelli cellulari studiati?
   a: No, solo in alcuni dei modelli resistenti esaminati, e lo studio è stato condotto su cellule in coltura.
+image_subjects:
+  - it:Butirrato
+  - en:Butyric acid
+image:
+  key: f19232654eddd236aebff674.webp
+  w: 800
+  h: 444
+  credit: Ben Mills
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Butyric-acid-3D-balls.png
+  article: it:Acido butirrico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

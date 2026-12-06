@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Cosa resta costante nelle lotte dei lavoratori secondo Kopple, e cosa cambia?
   a: Restano costanti le richieste di sicurezza, rispetto e salario dignitoso, mentre cambiano le strategie di organizzazione sindacale.
+image_subjects:
+  - it:Barbara Kopple
+  - en:Barbara Kopple
+image:
+  key: 49fa14ff3d15e806db2c55c7.webp
+  w: 800
+  h: 1029
+  credit: LaShawnda Jones / WikiPortraits
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Barbara_Kopple_at_the_2026_Sundance_Film_Festival_012326.jpg
+  article: it:Barbara Kopple
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.351Z

@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché due gruppi con tratti molto diversi tendono a competere meno tra loro?
   a: Perché usano risorse diverse, quindi la competizione diminuisce quando i tratti sono sufficientemente distanti.
+image_subjects:
+  - en:Sympatric speciation
+image:
+  key: 49a659548cac7d87cbe2e3f8.webp
+  w: 800
+  h: 344
+  credit: Andrew Z. Colvin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sympatric_Speciation_Schematic.svg
+  article: en:Sympatric speciation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.274Z

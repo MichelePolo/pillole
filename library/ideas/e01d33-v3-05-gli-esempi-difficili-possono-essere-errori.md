@@ -20,6 +20,18 @@ quiz:
   a: Perché gli esempi difficili possono essere ambigui o informativi, e aiutare il modello a generalizzare, invece di essere solo etichette errate.
 warnings:
   - corpo di 54 parole (60-120)
+image_subjects:
+  - en:Overfitting
+  - it:Apprendimento automatico
+  - en:Out-of-distribution generalization
+image:
+  key: aacc4ec89db228f5e59b59fe.webp
+  w: 800
+  h: 800
+  credit: Chabacano
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
+  article: en:Overfitting
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.785Z

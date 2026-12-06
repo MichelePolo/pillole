@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale beneficio psicologico della falsa identità indigena suggerisce l'autrice?
   a: Permette di prendere le distanze dalla violenza del passato coloniale americano e di sentirsi assolti dalle sue responsabilità.
+image_subjects:
+  - en:Settler colonialism
+  - en:Colonialism
+image:
+  key: bf6b1a5b66e7cb068b66bc4a.webp
+  w: 800
+  h: 596
+  credit: John Gast
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:American_Progress_(John_Gast_painting).jpg
+  article: en:Settler colonialism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.141Z

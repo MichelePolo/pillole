@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale condizione dei bambini mettono in luce i film neorealisti?
   a: Mettono in luce la perdita della leggerezza dell'infanzia, costretti a crescere in fretta per necessità.
+image_subjects:
+  - it:Sciuscià
+  - it:Germania, anno zero
+  - it:Infanzia
+image:
+  key: f9cad6b74712ccd540c90155.webp
+  w: 800
+  h: 627
+  credit: Ralph Hedley
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ralph_Hedley_The_tournament_1898.jpg
+  article: it:Infanzia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.245Z

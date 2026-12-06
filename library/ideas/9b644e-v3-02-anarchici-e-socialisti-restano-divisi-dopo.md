@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché gli anarchici, già esclusi dalla Seconda Internazionale, riuscirono comunque a partecipare al congresso?
   a: Alcuni rientrarono presentandosi come sindacalisti, aggirando l'esclusione formale decisa in precedenza.
+image_subjects:
+  - en:Peter Kropotkin
+  - it:Seconda Internazionale
+  - it:Anarchismo
+image:
+  key: 6287d06940d7080190a09ce1.webp
+  w: 800
+  h: 1153
+  credit: Nadar
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg
+  article: en:Peter Kropotkin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.113Z

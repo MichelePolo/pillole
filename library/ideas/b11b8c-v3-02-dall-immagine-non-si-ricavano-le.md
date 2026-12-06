@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un'immagine prospettica da sola non permette di conoscere la dimensione reale di un oggetto?
   a: Perché oggetti di dimensioni diverse, a distanze diverse, possono produrre immagini simili di dimensioni uguali, quindi servono riferimenti metrici ausiliari.
+image_subjects:
+  - en:Perspective (graphical)
+  - it:Prospettiva
+  - it:Leon Battista Alberti
+image:
+  key: 7aeaf4415460bafdefb78cd3.webp
+  w: 800
+  h: 915
+  credit: Cmglee
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Comparison_of_graphical_projections.svg
+  article: en:Perspective (graphical)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

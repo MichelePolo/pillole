@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il filtro applicato durante la ricerca può essere efficiente anche senza esplorare tutto il grafo?
   a: Perché interessano solo i risultati vicini alla query, quindi la ricerca può fermarsi quando trova abbastanza candidati vicini che rispettano il filtro.
+image_subjects:
+  - en:Hierarchical navigable small world
+  - en:Nearest neighbor search
+image_miss: "en:Hierarchical navigable small world: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Nearest neighbor search"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.327Z

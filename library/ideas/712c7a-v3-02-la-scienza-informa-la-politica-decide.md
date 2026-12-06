@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la scienza dovrebbe fornire evidenze senza decidere al posto della politica?
   a: Perché le decisioni operative richiedono anche valutazioni sociali, economiche ed educative che vanno oltre le conoscenze scientifiche, e la responsabilità spetta a chi governa.
+image_subjects:
+  - it:Scienza
+  - it:Politica
+  - it:Consulenza scientifica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.162Z

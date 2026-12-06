@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, l'impunità per un omicidio riguarda lo Stato nel suo insieme?
   a: Perché la giustizia per i cittadini uccisi fa parte del patto sociale che giustifica l'esistenza stessa dello Stato.
+image_subjects:
+  - it:Contratto sociale
+image_miss: "voce senza immagine libera: it:Contratto sociale, e immagine troppo pesante anche in WebP (446328 byte): https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/960px-Leviathan_frontispiece_cropped_British_Library.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.742Z

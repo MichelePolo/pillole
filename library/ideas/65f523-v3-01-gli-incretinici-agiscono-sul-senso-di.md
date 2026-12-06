@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Perché chi assume gli incretinici tende a mangiare di meno?
   a: Perché le incretine, rilasciate dopo i pasti, aumentano il senso di sazietà.
+image_subjects:
+  - it:Semaglutide
+  - en:Semaglutide
+  - en:Incretin
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.786Z

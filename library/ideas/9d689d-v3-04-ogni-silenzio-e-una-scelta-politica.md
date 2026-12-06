@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, anche il silenzio ha un valore politico?
   a: Perché ogni omissione contribuisce al momento storico in cui si vive, e quindi ha conseguenze politiche.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

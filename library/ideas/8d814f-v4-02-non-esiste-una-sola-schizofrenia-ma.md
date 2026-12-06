@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cambiò nel modo di intendere la schizofrenia con il lavoro di Bleuler?
   a: Bleuler mostrò che la schizofrenia ha decorsi diversi e che non porta sempre al declino.
+image_subjects:
+  - en:Eugen Bleuler
+  - en:Burghölzli
+  - it:Schizofrenia
+image:
+  key: be4f6588aab541eef6b91133.webp
+  w: 437
+  h: 600
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Eugen_Bleuler.png
+  article: en:Eugen Bleuler
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

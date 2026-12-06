@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lo stile di Yiyun Li cambia nel raccontare Vincent e James?
   a: Perché la scrittura si adatta al carattere di ciascun figlio e ne imita il tono.
+image_subjects:
+  - en:Yiyun Li
+  - it:Arte giapponese
+  - it:Calligrafia
+image:
+  key: 213dcf20f9f35de1a103e648.webp
+  w: 800
+  h: 548
+  credit: After Katsushika Hokusai
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
+  article: en:Japanese art
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.403Z

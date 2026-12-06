@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa ha mostrato la crisi di replicazione sul priming sociale?
   a: Molti risultati non si sono replicati, e solo una piccola parte è stata confermata in un rapporto citato.
+image_subjects:
+  - en:Priming (psychology)
+  - it:Psicologia sociale
+  - en:Social psychology
+image:
+  key: 9e4fdcc19c8d9662c8c36bb6.webp
+  w: 800
+  h: 558
+  credit: Noahrob
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Priming_Web_Diagram.svg
+  article: it:Priming (psicologia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

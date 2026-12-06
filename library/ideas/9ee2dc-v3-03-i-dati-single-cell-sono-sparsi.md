@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché non tutti gli zeri nei dati scRNA-seq vanno trattati come valori mancanti?
   a: Perché molti zeri derivano da limiti tecnici e non riflettono il vero livello di espressione, quindi vanno distinti quelli veri da quelli falsi.
+image_subjects:
+  - en:Single-cell sequencing
+image_miss: "voce senza immagine libera: en:Single-cell sequencing"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

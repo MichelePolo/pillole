@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Da che cosa dipendeva la vita musicale della Dresda barocca?
   a: Dal sostegno finanziario e politico della corte dei sovrani.
+image_subjects:
+  - it:Dresda
+  - en:Dresden Court
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.376Z

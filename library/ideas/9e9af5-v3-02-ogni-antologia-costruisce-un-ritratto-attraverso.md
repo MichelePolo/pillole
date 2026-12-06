@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Che cosa rischia di produrre una selezione editoriale fatta con affetto verso un autore?
   a: Un ritratto idealizzato, che nasconde gli aspetti fragili e conflittuali dell'autore.
+image_subjects:
+  - it:Walt Whitman
+image:
+  key: 4713f5270161246fde18a5b1.webp
+  w: 800
+  h: 991
+  credit: George C. Cox / Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg
+  article: it:Walt Whitman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, una credenza magica può essere mantenuta anche senza una base astronomica reale?
   a: "Perché conta l'efficacia pratica: se il gesto rende il viaggio più sicuro, la sua giustificazione teorica passa in secondo piano."
+image_subjects:
+  - en:Deccan Plateau
+  - it:Astrologia
+  - en:Qanoon-e-Islam
+image:
+  key: 9075715980676ddaba711e8c.webp
+  w: 800
+  h: 840
+  credit: PadFoot2008
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Deccan,_India.png
+  article: en:Deccan Plateau
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

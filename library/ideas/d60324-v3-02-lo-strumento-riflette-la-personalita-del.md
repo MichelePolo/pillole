@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Evans, lo strumento fotografico non è mai neutro?
   a: Perché la mente di chi scatta agisce sulla macchina e ne imprime il carattere nell'immagine.
+image_subjects:
+  - en:Walker Evans
+  - en:Dorothea Lange
+image:
+  key: 999dd35ad85acc28e740c951.webp
+  w: 800
+  h: 533
+  credit: Edwin Locke
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walker_Evans_1937-02.jpg
+  article: en:Walker Evans
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.134Z

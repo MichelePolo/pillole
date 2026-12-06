@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore sostiene che la guerra sia il contrario del conflitto?
   a: Perché in periodi di eccezione lo spazio del potere arbitrario si espande mentre quello del dissenso e del conflitto sociale si restringe.
+image_subjects:
+  - it:Democrazia
+  - en:Democracy
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.007Z

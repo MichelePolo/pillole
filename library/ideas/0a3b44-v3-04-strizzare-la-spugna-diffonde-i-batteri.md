@@ -19,6 +19,10 @@ quiz:
   a: Perché una pressione anche lieve fa passare i microrganismi trattenuti alle superfici e alle stoviglie a contatto.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Spugna (utensile)
+  - en:Sponge (tool)
+image_miss: "voce inesistente: it:Spugna (utensile) · en:Sponge (tool): immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.081Z

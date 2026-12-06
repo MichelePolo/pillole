@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale quantità di energia servirebbe per attaccare un sistema da 128 bit?
   a: Quella necessaria a far bollire tutta l'acqua della Terra.
+image_subjects:
+  - en:Key size
+  - en:Brute-force attack
+image_miss: "voce senza immagine libera: en:Key size, e voce senza immagine libera: it:Dimensione della chiave · voce senza immagine libera: en:Brute-force attack"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.324Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Come si può misurare l'efficacia di un servizio di formazione professionale, secondo l'autore?
   a: Osservando il grado di coerenza tra la formazione impartita e i percorsi professionali che ne seguono.
+image_subjects:
+  - it:Formazione professionale
+  - it:Mercato del lavoro
+image:
+  key: 216ed435d413325bb0c92cc2.webp
+  w: 800
+  h: 600
+  credit: Aimaimyi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Job_Advertisement_Board_in_Shenzhen_-01.jpg
+  article: it:Mercato del lavoro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.192Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché osservare oggetti sempre più lontani aiuta a studiare la storia dell'universo?
   a: Perché la luce impiega tempo a raggiungerci, quindi oggetti più distanti mostrano il cosmo com'era in epoche più remote.
+image_subjects:
+  - en:Euclid (spacecraft)
+  - en:Quasar
+image:
+  key: b22e35a0e7c12ce619eb05e7.webp
+  w: 800
+  h: 474
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg
+  article: en:Quasar
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.340Z

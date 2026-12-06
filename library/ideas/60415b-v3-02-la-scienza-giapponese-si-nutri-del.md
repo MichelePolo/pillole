@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché il rangaku arrivava in Giappone soprattutto attraverso Dejima?
   a: Perché Dejima era l'unico luogo dove i mercanti olandesi potevano commerciare, e quindi l'unico canale permesso con il sapere occidentale durante gran parte del periodo Edo.
+image_subjects:
+  - en:Rangaku
+  - en:Dejima
+image:
+  key: 84e9830b9d5607a0dee24746.webp
+  w: 800
+  h: 932
+  credit: Shiba Kōkan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Shiba_Kokan_A_meeting_of_Japan_China_and_the_West_late_18th_century.jpg
+  article: en:Rangaku
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

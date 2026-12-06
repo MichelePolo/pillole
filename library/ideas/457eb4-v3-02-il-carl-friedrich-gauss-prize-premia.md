@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa premia il Carl Friedrich Gauss Prize?
   a: Gli scienziati la cui ricerca matematica ha avuto un impatto fuori dalla matematica.
+image_subjects:
+  - en:Carl Friedrich Gauss Prize
+  - en:Carl Friedrich Gauss
+  - en:International Congress of Mathematicians
+image:
+  key: 874613a4f05634033425f5cc.webp
+  w: 800
+  h: 1019
+  credit: Christian Albrecht Jensen
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg
+  article: en:Carl Friedrich Gauss
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

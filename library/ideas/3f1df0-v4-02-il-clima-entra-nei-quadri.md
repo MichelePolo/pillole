@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il clima può influenzare i soggetti scelti dai pittori?
   a: Perché le condizioni materiali di un'epoca, come un inverno molto freddo, entrano nella vita quotidiana e nel gusto del pubblico, orientando ciò che viene dipinto.
+image_subjects:
+  - en:Little Ice Age
+  - it:Piccola era glaciale
+  - en:Hendrick Avercamp
+image:
+  key: 5d4c4dc5a30af22c6c90e334.webp
+  w: 800
+  h: 835
+  credit: Thomas Wyke
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Wyke-_Thames_frost_fair.JPG
+  article: it:Piccola era glaciale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.324Z

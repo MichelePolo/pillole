@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue un designatore rigido da uno non rigido?
   a: Il designatore rigido indica la stessa cosa in tutti i mondi possibili, mentre quello non rigido può indicare oggetti diversi in mondi diversi.
+image_subjects:
+  - en:Rigid designator
+  - it:Saul Kripke
+image:
+  key: 3f278aeb5c4fae255fb62cb9.webp
+  w: 366
+  h: 349
+  credit: Oursipan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kripke.JPG
+  article: it:Saul Kripke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.997Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permise a San Francisco di sviluppare una scena musicale sperimentale?
   a: Una radio che trasmetteva musica contemporanea, creando un pubblico che la conosceva e sosteneva gli ensemble.
+image_subjects:
+  - en:KPFA
+  - en:San Francisco Tape Music Center
+  - en:Charles Amirkhanian
+image:
+  key: 4e45db1a4c4fbf42b30aea21.webp
+  w: 800
+  h: 610
+  credit: Allan J. Cronin
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Raysender.JPG
+  article: en:San Francisco Tape Music Center
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

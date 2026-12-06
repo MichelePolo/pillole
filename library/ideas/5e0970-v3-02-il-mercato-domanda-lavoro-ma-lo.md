@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Che cosa teneva insieme, secondo l'articolo, la vecchia industria e oggi si è separato?
   a: Produttività, occupazione di massa e salari dignitosi, che nella vecchia industria andavano insieme e oggi si sono separati.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.116Z

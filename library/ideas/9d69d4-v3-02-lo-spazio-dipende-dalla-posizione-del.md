@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Kant, lo spazio non può essere definito soltanto dalle relazioni tra le cose?
   a: Perché due guanti, destro e sinistro, hanno le stesse relazioni tra le parti ma restano diversi, e la loro distinzione dipende dall'orientamento di un soggetto incarnato.
+image_subjects:
+  - en:Incongruent counterparts
+  - it:Immanuel Kant
+image_miss: "immagine troppo piccola (265 px): 2_parallel_footprints.png · it:Immanuel Kant: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.130Z

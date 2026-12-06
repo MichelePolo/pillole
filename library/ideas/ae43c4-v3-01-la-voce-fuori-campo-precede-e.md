@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una voce fuori campo che non viene mai associata a un corpo acquista un ruolo di autorità nel film?
   a: Perché lo spettatore se ne aspetta la comparsa visiva e, se non avviene, la voce appare come proveniente da una posizione di potere o di sapere superiore.
+image_subjects:
+  - en:Acousmatic sound
+  - it:Suono acusmatico
+  - en:Voice-over
+image:
+  key: 7919769879788d16c4e613f2.webp
+  w: 800
+  h: 1067
+  credit: psubhashish
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Christ_University_student_giving_voiceover_for_Hindi_Wikipeia_tutorial.jpg
+  article: en:Voice-over
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.657Z

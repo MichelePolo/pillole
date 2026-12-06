@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che senso il disbelonging è diverso dal semplice rifiuto di appartenere a una comunità?
   a: È un attaccamento espansivo che crea nuovi spazi di appartenenza, sottraendosi alle norme imposte dalla comunità.
+image_subjects:
+  - it:Rafiki (film)
+  - it:Diaspora africana
+  - en:Nigerian art
+image:
+  key: a521aa3183312b5bbd8093b1.webp
+  w: 800
+  h: 415
+  credit: Linus Hagenbach
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:African_People_Map.svg
+  article: it:Diaspora africana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

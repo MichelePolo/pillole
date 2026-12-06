@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore vuole ancorare l'AI benefica al benessere invece che a principi astratti come la democrazia?
   a: Perché principi come democrazia o PIL valgono solo per come migliorano l'esperienza vissuta delle persone, quindi è quella esperienza il vero punto di riferimento.
+image_subjects:
+  - en:Well-being
+  - en:Artificial intelligence
+image:
+  key: 33780499722f51afdbbc0d0c.webp
+  w: 800
+  h: 533
+  credit: Fowosire Damilola
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Village_Kids_from_Nigeria.jpg
+  article: en:Well-being
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.838Z

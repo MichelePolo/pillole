@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa Berlin definisce come l'essenza del fanatismo?
   a: Subordinare la realtà della felicità e dell'infelicità delle persone presenti a sogni futuri o ideali astratti.
+image_subjects:
+  - it:Isaiah Berlin
+  - en:Alexander Herzen
+  - it:Fanatismo
+image:
+  key: 45e585ad0a2043eb35c21125.webp
+  w: 800
+  h: 1046
+  credit: Nikolai Ge
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nikolai_Ge,_Alexander_Herzen,_1867,_Tretyakov_Gallery_2615;_from_goskatalog.ru.jpg
+  article: en:Alexander Herzen
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.721Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra cercare precursori di un evento e osservare una traiettoria?
   a: Cercare precursori guarda il presente dal futuro noto, osservare una traiettoria confronta lo stato attuale con la storia recente del sistema.
+image_subjects:
+  - en:Early warning system
+  - en:Signal (information theory)
+  - en:Trend line (technical analysis)
+image:
+  key: 3e3e8c17e2be7acc7119b5e8.webp
+  w: 800
+  h: 1067
+  credit: Hssengineering
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg
+  article: en:Early warning system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.886Z

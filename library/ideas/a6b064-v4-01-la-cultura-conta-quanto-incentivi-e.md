@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali sono le tre leve che un'azienda ha per influenzare il comportamento delle persone?
   a: Incentivi, processi e cultura.
+image_subjects:
+  - it:Cultura d'impresa
+  - en:Organizational culture
+  - it:Azienda
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.391Z

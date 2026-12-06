@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché i rimedi inefficaci potevano conservare la loro reputazione?
   a: Perché non esistevano metodi per dimostrare che fossero inutili.
+image_subjects:
+  - en:Evidence-based medicine
+  - it:Medicina basata sulle prove
+  - it:Medicina
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.418Z

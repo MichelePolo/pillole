@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché Suhanova evita di chiamare le tre sonate War Sonatas?
   a: Perché l'etichetta può limitare il modo in cui il pubblico ascolta le opere, e Prokofiev non le chiamava così.
+image_subjects:
+  - en:Sergei Prokofiev
+image_miss: "en:Sergei Prokofiev: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.838Z

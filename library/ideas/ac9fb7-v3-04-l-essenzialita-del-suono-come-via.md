@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un suono ridotto all'essenziale può generare un ascolto più profondo, secondo l'autore?
   a: Perché concentra l'attenzione su eventi sonori minimi e sulla materia stessa della musica, favorendo un'esperienza immersiva.
+image_subjects:
+  - en:Éliane Radigue
+  - en:Sunn O)))
+  - en:Drone music
+image:
+  key: 8764adbc2b77f6247490f257.webp
+  w: 420
+  h: 280
+  credit: Delphine Migueres
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:%C3%89liane_Radigue_and_Cat.jpg
+  article: en:Éliane Radigue
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.401Z

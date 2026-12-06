@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue il lutto dalla semplice delusione per una perdita?
   a: Il lutto coinvolge l'identità e le possibilità future intrecciate con la vita di una persona, non solo il valore dell'oggetto perso.
+image_subjects:
+  - it:Lutto
+  - en:Grief
+image_miss: "it:Lutto: immagine già usata da un'idea della stessa fonte · en:Grief: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.602Z

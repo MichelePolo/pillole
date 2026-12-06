@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo la traduttrice l'autonomia di Antigone non va confusa con la libertà?
   a: Perché l'autonomia di Antigone è una fedeltà rigorosa alla norma che ha riconosciuto come propria, cioè un dovere, non una scelta libera e comoda.
+image_subjects:
+  - it:Antigone (Sofocle)
+  - it:Sofocle
+  - it:Autonomia
+image:
+  key: f28adcd234ebc335fe042518.webp
+  w: 779
+  h: 1058
+  credit: user:shakko
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sophocles_pushkin.jpg
+  article: it:Sofocle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.358Z

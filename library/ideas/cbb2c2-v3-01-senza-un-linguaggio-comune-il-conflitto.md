@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, un conflitto senza vocabolario condiviso diventa difficile da gestire?
   a: Perché le sfumature delle parole si perdono e le dichiarazioni possono essere travisate, senza che nessuno possa garantire una comprensione reciproca.
+image_subjects:
+  - it:Fjord (film)
+  - it:Cristian Mungiu
+  - en:Fjord (film)
+image:
+  key: 2115c9c0b9fd05f85795d6d3.webp
+  w: 800
+  h: 1068
+  credit: LucaFazPhoto
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_(1_of_1)_(cropped).jpg
+  article: it:Cristian Mungiu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.115Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché le teorie utilitaristiche possono portare a punizioni intuitivamente eccessive?
   a: Perché una pena severa per un reato minore può essere giustificata se massimizza la deterrenza, senza un limite legato alla gravità del torto.
+image_subjects:
+  - it:Giustizia retributiva
+  - en:Retributive justice
+image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.981Z

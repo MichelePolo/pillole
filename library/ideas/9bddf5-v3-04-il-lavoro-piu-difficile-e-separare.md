@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché Euclid acquisisce ogni spettro in quattro direzioni diverse?
   a: Per distinguere meglio la luce delle sorgenti sovrapposte, perché le diverse direzioni forniscono informazioni aggiuntive per la ricostruzione.
+image_subjects:
+  - en:Euclid (spacecraft)
+  - it:Spettroscopia
+image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): Euclid_looking_into_the_Universe_ESA24697255.jpeg · it:Spettroscopia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.377Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché Burroughs paragona la parola a un virus?
   a: Perché si replica attraverso frasi e immagini e agisce direttamente su nervi e desideri, senza bisogno di costrizioni materiali.
+image_subjects:
+  - en:Naked Lunch
+  - en:William S. Burroughs
+  - en:Word virus
+image_miss: "voce senza immagine libera: en:Naked Lunch, e voce senza immagine libera: it:Pasto nudo · en:William S. Burroughs: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:The Electronic Revolution, e voce senza immagine libera: it:La rivoluzione elettronica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.753Z

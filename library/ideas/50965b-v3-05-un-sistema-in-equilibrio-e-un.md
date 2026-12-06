@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un modello lineare della memoria sinaptica non regge secondo gli autori?
   a: Perché porta la sinapsi verso l'equilibrio, condizione che nei sistemi viventi coincide con la perdita di organizzazione e la morte.
+image_subjects:
+  - en:Schrödinger's What Is Life?
+  - it:Erwin Schrödinger
+  - en:Thermodynamic equilibrium
+image_miss: "voce inesistente: en:Schrödinger's What Is Life? · immagine troppo piccola (280 px): Erwin_Schrödinger_(1933).jpg · voce senza immagine libera: en:Thermodynamic equilibrium, e voce senza immagine libera: it:Equilibrio termodinamico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.093Z

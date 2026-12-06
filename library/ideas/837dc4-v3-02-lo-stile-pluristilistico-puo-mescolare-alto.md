@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende, secondo la fonte, la lingua di Siti vicina a quella di Gadda?
   a: La capacità di fondere l'alto e il basso, il dialetto e il linguaggio specialistico, in un pluristilismo espressionista.
+image_subjects:
+  - it:Carlo Emilio Gadda
+  - it:Il pasticciaccio brutto de via Merulana
+  - it:Walter Siti
+image_miss: "immagine troppo piccola (288 px): Gadda_1921.jpg · voce inesistente: it:Il pasticciaccio brutto de via Merulana · it:Walter Siti: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.340Z

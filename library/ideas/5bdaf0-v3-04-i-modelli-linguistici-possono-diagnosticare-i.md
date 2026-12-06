@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa serve a un modello per fare autodiagnosi dei propri output secondo questo metodo?
   a: Basta un template di prompt con la descrizione dell'attributo indesiderato, senza un dataset etichettato.
+image_subjects:
+  - en:Language model
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Language model · en:Large language model: immagine già usata da 18 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.377Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la teoria dell'autodomesticazione, i lupi più docili avrebbero avuto un vantaggio evolutivo?
   a: Perché potevano nutrirsi degli avanzi umani, una fonte di cibo più affidabile delle prede selvatiche.
+image_subjects:
+  - it:Lupo
+  - en:Wolf
+  - en:Dog
+image:
+  key: 14f397724104e33dfa2439ba.webp
+  w: 800
+  h: 863
+  credit: "[1]"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:European_grey_wolf_in_Prague_zoo_2.jpg
+  article: it:Canis lupus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.273Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, i versamenti automatici funzionano meglio degli incentivi per i risparmiatori passivi?
   a: Perché riducono il timore di sbagliare il momento e rendono l'investimento un gesto abituale, senza bisogno di decidere ogni volta.
+image_subjects:
+  - en:Dollar cost averaging
+  - en:Nudge theory
+  - en:Savings account
+image:
+  key: 12d6f88e94f9912e8f5ceb87.webp
+  w: 800
+  h: 600
+  credit: WissensDürster di Wikipedia in tedesco
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Nudge_Toilet_1.jpg
+  article: it:Teoria dei nudge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.807Z

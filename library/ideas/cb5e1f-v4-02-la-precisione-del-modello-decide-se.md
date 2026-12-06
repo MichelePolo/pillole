@@ -21,6 +21,16 @@ quiz:
   a: Perché i pianeti sono milioni di volte più deboli della stella, quindi anche piccoli errori nel modello lasciano residui che li nascondono.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Exoplanet
+image:
+  key: ba372e1d5b275a36ae88a2b2.webp
+  w: 800
+  h: 800
+  credit: Jason Wang (Caltech)/Christian Marois (NRC Herzberg)
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hr8799_orbit_hd.gif
+  article: en:Exoplanet
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.882Z

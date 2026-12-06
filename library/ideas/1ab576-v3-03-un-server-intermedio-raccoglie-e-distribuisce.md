@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa fa il server intermedio nel tracciamento server-side?
   a: Riceve i dati dal sito, li verifica e li arricchisce, poi li distribuisce alle piattaforme di analisi e pubblicità.
+image_subjects:
+  - en:Web analytics
+  - en:Web server
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.154Z

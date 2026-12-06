@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché per Schopenhauer l'esperienza estetica offre una tregua soltanto temporanea?
   a: Perché la contemplazione estetica dura poco e non elimina la volontà che resta alla base della vita umana.
+image_subjects:
+  - it:Arthur Schopenhauer
+  - it:Il mondo come volontà e rappresentazione
+image:
+  key: af993eeef5dff87260522d77.webp
+  w: 485
+  h: 777
+  credit: "Originally uploaded by User: (Transferred by Esculapio )"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Schop_welt_2ed.jpg
+  article: it:Il mondo come volontà e rappresentazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.372Z

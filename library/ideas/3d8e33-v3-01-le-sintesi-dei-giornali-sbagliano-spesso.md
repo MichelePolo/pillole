@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore consiglia di leggere il rapporto originale invece dei riassunti giornalistici?
   a: Perché i riassunti tendono a distorcere il contenuto, spesso in modo sistematico, anche quando la fonte è breve e chiara.
+image_subjects:
+  - en:Cruise (company)
+  - en:Self-driving car
+image:
+  key: c7403c70a8047d284ccc533d.webp
+  w: 800
+  h: 600
+  credit: Phillip Pessar
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
+  article: en:Self-driving car
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.413Z

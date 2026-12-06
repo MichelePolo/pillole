@@ -22,6 +22,11 @@ quiz:
   a: Perché le frequenze grezze riflettono soprattutto il linguaggio medio, mentre gli scarti mettono in evidenza le parole che un autore usa più o meno del normale.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Stilometria
+  - en:Stylometry
+  - en:Burrows's Delta
+image_miss: "voce senza immagine libera: it:Stilometria, e voce senza immagine libera: en:Stylometry · voce senza immagine libera: en:Stylometry, e voce senza immagine libera: it:Stilometria · voce inesistente: en:Burrows's Delta"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.051Z

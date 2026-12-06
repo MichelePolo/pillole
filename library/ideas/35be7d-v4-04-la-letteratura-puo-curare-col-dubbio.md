@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che senso, secondo l'autore, la letteratura può essere insieme veleno e rimedio?
   a: Il dubbio che la letteratura porta può curare le tassonomie rigide e le semplificazioni del presente.
+image_subjects:
+  - it:Milan Kundera
+  - en:Milan Kundera
+  - it:Il libro del riso e dell'oblio
+image:
+  key: ecc30f924d1788c9ef18e18d.webp
+  w: 800
+  h: 849
+  credit: Elisa Cabot
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Milan_Kundera_redux.jpg
+  article: it:Milan Kundera
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.870Z

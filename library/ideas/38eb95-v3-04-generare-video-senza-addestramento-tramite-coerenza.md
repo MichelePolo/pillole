@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché campionare latenti casuali indipendenti per ogni fotogramma non basta a generare un video coerente?
   a: Perché non c'è alcuna garanzia che oggetti e semantica restino consistenti nel tempo.
+image_subjects:
+  - en:Text-to-video model
+  - en:Diffusion model
+  - en:Stable Video Diffusion
+image_miss: "formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · voce inesistente: en:Stable Video Diffusion"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.475Z

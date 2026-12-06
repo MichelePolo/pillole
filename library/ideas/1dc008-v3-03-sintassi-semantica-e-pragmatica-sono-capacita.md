@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la buona abilità linguistica di un modello non basta a dedurre la sua intelligenza generale?
   a: Perché la competenza linguistica umana deriva dalla fusione di capacità sintattiche, semantiche e pragmatiche che nei modelli potrebbero essere separate.
+image_subjects:
+  - en:Colorless green ideas sleep furiously
+  - it:Noam Chomsky
+  - en:Noam Chomsky
+image:
+  key: bba77e1280514a9bdd918406.webp
+  w: 800
+  h: 686
+  credit: Aaron Rotenberg
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Syntax_tree.svg
+  article: en:Colorless green ideas sleep furiously
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.321Z

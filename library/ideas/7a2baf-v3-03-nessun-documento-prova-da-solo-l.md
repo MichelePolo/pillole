@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un singolo registro del sistema non basta a dimostrare l'errore in un caso clinico?
   a: Perché il suo valore dipende dal confronto con il resto delle risultanze della vicenda clinica.
+image_subjects:
+  - en:Log file
+  - en:Medical malpractice
+  - en:Evidence (law)
+image:
+  key: cd25e998f959c4aaf69d06ad.webp
+  w: 800
+  h: 817
+  credit: Thomas Shafee 991joseph Talpedia
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Made-up-medical-law-symbol-rod-plus-scales.svg
+  article: en:Medical malpractice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

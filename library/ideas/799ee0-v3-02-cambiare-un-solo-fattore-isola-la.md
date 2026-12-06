@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché far variare un solo fattore alla volta aiuta a misurare una discriminazione?
   a: Perché, con tutto il resto uguale, le differenze nelle risposte si possono attribuire con più fiducia a quel fattore.
+image_subjects:
+  - en:Experiment
+  - it:Esperimento
+image:
+  key: 768059a74ad509c2a4f25af0.webp
+  w: 800
+  h: 600
+  credit: SuSanA Secretariat
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Faeces_after_drying_in_the_oven_(in_the_lab)_(3111466920).jpg
+  article: it:Esperimento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

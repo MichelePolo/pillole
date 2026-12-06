@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché Kant ritiene che dobbiamo considerare la nostra libertà come un'eccezione alle leggi naturali?
   a: Perché l'agire umano non è un fenomeno esterno soggetto alla causalità, e perché la morale resti genuinamente vincolante anche se la libertà non può essere dimostrata.
+image_subjects:
+  - it:Critica della ragion pratica
+  - it:Immanuel Kant
+image:
+  key: 03ef2ab3a705918e0733a958.webp
+  w: 800
+  h: 1413
+  credit: Immanuel Kant
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Critique_of_Practical_Reason_(German_edition).jpg
+  article: it:Critica della ragion pratica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

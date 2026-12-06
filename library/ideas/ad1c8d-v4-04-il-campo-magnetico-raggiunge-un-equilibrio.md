@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa compensa la produzione di energia magnetica della dinamo?
   a: La riconnessione magnetica, che trasferisce energia dal campo alle particelle del plasma.
+image_subjects:
+  - en:Magnetic reconnection
+  - en:Plasma (physics)
+image:
+  key: b29c67084e7f3d633b778830.webp
+  w: 550
+  h: 400
+  credit: ChamouJacoN
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Reconnection.gif
+  article: en:Magnetic reconnection
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.444Z

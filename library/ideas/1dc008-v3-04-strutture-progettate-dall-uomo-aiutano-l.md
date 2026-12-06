@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'intuizione umana sulla struttura dei problemi resta utile nello sviluppo delle architetture neurali?
   a: Perché le ipotesi strutturali fatte dagli esseri umani, come l'invarianza alla traslazione o le relazioni a lunga distanza, hanno generato progressi significativi.
+image_subjects:
+  - en:Convolutional neural network
+  - en:Attention (machine learning)
+  - en:The Bitter Lesson
+image:
+  key: e2c0558ad5c8aae475584485.webp
+  w: 800
+  h: 596
+  credit: Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J.
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
+  article: en:Attention (machine learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.322Z

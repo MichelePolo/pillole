@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Fisher, il fantasma può essere letto come un lutto fallito?
   a: Perché rifiutiamo di abbandonare ciò che non si è realizzato, e questo rifiuto ci impedisce di accontentarci del presente.
+image_subjects:
+  - it:Fantasma
+  - it:Mark Fisher
+image:
+  key: 9e0f97e7ef48ac68cb19f72d.webp
+  w: 800
+  h: 1158
+  credit: The National Archives UK
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Image_of_a_ghost,_produced_by_double_exposure_in_1899.jpg
+  article: it:Fantasma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.537Z

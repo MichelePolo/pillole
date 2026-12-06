@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il riscaldamento a biomassa può inquinare più del traffico stradale?
   a: Perché gran parte delle stufe e dei caminetti è di classe ambientale bassa e produce molte polveri sottili.
+image_subjects:
+  - it:Biomassa
+  - it:Particolato atmosferico
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.374Z

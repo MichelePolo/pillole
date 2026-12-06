@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo il testo, mediare in modo onesto?
   a: Tenere insieme la consapevolezza della distanza dagli altri e la necessità di farsi delegare, lavorando perché diventino autonomi.
+image_subjects:
+  - en:Antonio Gramsci
+  - it:Meridione
+  - it:Contadino
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.680Z

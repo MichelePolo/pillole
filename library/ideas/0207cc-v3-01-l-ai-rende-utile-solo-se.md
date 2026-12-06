@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un'applicazione di AI integrata nei processi esistenti ha più probabilità di durare?
   a: Perché diventa parte naturale del lavoro quotidiano, senza costringere gli utenti a cambiare ambiente o modalità operative.
+image_subjects:
+  - it:Intelligenza artificiale generativa
+  - it:Pubblica amministrazione
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.510Z

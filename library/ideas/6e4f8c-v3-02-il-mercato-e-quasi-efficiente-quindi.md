@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché i prezzi di mercato sono difficili da prevedere secondo il testo?
   a: Perché molti concorrenti intelligenti eliminano continuamente i segnali prevedibili, rendendo il mercato quasi efficiente.
+image_subjects:
+  - en:Efficient-market hypothesis
+  - en:Stock market
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.746Z

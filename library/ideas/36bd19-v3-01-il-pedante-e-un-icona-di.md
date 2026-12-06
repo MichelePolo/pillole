@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accomuna, secondo l'autore, i pedanti di epoche diverse?
   a: La tendenza a suscitare antipatia verso il comportamento da so-tutto-io.
+image_subjects:
+  - en:Pedant
+  - it:Pedanteria
+  - en:Pedantry
+image:
+  key: 08fe2352ee027fb6d6bcea9c.webp
+  w: 512
+  h: 631
+  credit: Thomas Rowlandson
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Pedant_by_Thomas_Rowlandson.jpg
+  article: en:Pedantry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.589Z

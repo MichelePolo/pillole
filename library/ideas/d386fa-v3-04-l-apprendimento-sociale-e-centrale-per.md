@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la soluzione proposta al paradosso di Rogers?
   a: Che l'apprendimento sociale sia selettivo, cioè che gli individui scelgano strategicamente quando, da chi e in quali ambiti imparare.
+image_subjects:
+  - en:Social learning
+  - it:Apprendimento
+  - en:Social learning theory
+image:
+  key: 249ad7dbd7c66ff1cc508f8a.webp
+  w: 800
+  h: 533
+  credit: Sonia Sevilla
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:10th_students_Crescent_camp_of_University_of_Nishapur_09.jpg
+  article: it:Apprendimento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.112Z

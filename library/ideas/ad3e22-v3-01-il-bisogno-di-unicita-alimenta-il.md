@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché una smentita può essere percepita come un attacco personale da chi crede in una teoria alternativa?
   a: Perché la credenza è legata al bisogno di sentirsi speciali, e dirgli che la spiegazione è banale equivale a dirgli che è ordinario.
+image_subjects:
+  - it:Teoria del complotto
+  - en:Conspiracy theory
+image:
+  key: 8a52a00f1144b278ddda37fa.webp
+  w: 720
+  h: 726
+  credit: de:Benutzer:Verwüstung
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
+  article: it:Teoria del complotto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.098Z

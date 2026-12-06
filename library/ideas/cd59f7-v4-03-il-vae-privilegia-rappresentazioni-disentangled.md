@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che effetto ha aumentare il coefficiente β nel β-VAE?
   a: Aumenta il vincolo sul collo di bottiglia latente, favorendo rappresentazioni in cui ogni variabile corrisponde a un fattore indipendente, a costo di una possibile perdita di qualità nella ricostruzione.
+image_subjects:
+  - en:Variational autoencoder
+  - en:Autoencoder
+image_miss: "en:Variational autoencoder: immagine già usata da un'idea della stessa fonte · en:Autoencoder: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.277Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché è nato il movimento della birra artigianale negli anni Settanta?
   a: Come protesta contro le bevande uniformi e poco caratterizzate prodotte dai grandi birrifici.
+image_subjects:
+  - en:Craft beer
+  - it:Birra artigianale
+  - it:Birra
+image:
+  key: 353fd8620722368e13b04a5d.webp
+  w: 500
+  h: 777
+  credit: Hans Wastlhuber User:Cointel
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Export_hell_seidel_steiner.png
+  article: it:Birra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.408Z

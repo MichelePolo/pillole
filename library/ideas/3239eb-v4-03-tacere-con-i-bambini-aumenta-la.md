@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il silenzio con un bambino malato può essere dannoso?
   a: Perché gli impedisce di esprimere la sua angoscia e lo lascia solo con paure senza nome.
+image_subjects:
+  - it:Consenso informato
+  - it:Cure palliative
+image_miss: "voce senza immagine libera: it:Consenso informato, e formato non gestito (image/vnd.djvu): PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu · voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.902Z

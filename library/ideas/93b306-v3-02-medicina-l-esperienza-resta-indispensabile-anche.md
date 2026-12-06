@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Avempace, la medicina resta un'arte basata sull'esperienza anche quando usa i sillogismi?
   a: Perché i dati particolari su cui si costruiscono le premesse si apprendono solo con l'esperienza, che resta essenziale.
+image_subjects:
+  - en:Avicenna
+  - it:Medicina
+  - en:Ibn Bajjah
+image:
+  key: 64537cf2a9be902921d6c47d.webp
+  w: 800
+  h: 1140
+  credit: Josie Kemp, U.S. Air Force
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Physical_examination.jpg
+  article: it:Medicina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.613Z

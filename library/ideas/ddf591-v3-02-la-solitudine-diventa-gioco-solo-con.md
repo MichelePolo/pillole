@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Da cosa dipende, secondo Winnicott, la capacità di stare da soli?
   a: Dall'esperienza di essere stati accompagnati in modo sicuro da qualcuno di cui ci si fida.
+image_subjects:
+  - it:Donald Winnicott
+  - en:Donald Winnicott
+image_miss: "voce senza immagine libera: it:Donald Winnicott, e voce senza immagine libera: en:Donald Winnicott · voce senza immagine libera: en:Donald Winnicott, e voce senza immagine libera: it:Donald Winnicott"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.157Z

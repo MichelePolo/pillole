@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché l'abbondanza di argon-40 nell'atmosfera non basta, da sola, a dire quanta roccia c'è dentro Urano e Nettuno?
   a: Perché in atmosfera l'argon-40 ha due origini, primordiale e radiogenica, e se prevale quella primordiale riflette soprattutto le condizioni della nebulosa in cui il pianeta si è formato.
+image_subjects:
+  - it:Urano (pianeta)
+  - en:Uranus
+  - it:Nettuno (pianeta)
+image:
+  key: 4791cef76e3d7aa7aa83ff0f.webp
+  w: 800
+  h: 800
+  credit: Ardenau4
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png
+  article: it:Urano (astronomia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

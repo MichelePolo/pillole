@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il tempo geologico può ridimensionare un'angoscia personale?
   a: Perché mettendo la propria vita su scale temporali enormi, la preoccupazione individuale appare piccola e meno urgente.
+image_subjects:
+  - en:Alice Munro
+  - it:Alice Munro
+image:
+  key: 2a2399e85f2c7b27978ec2a5.webp
+  w: 557
+  h: 688
+  credit: MacDowell
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Alice_Munro_2006_(cropped).jpg
+  article: en:Alice Munro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.074Z

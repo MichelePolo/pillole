@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Perché un buco nero può essere fotografato anche se non emette luce propria?
   a: Perché il gas caldo che lo circonda emette luce, e la gravità del buco nero la curva formando un anello attorno alla sua ombra.
+image_subjects:
+  - en:Messier 87
+  - en:Event Horizon Telescope
+  - en:Black hole
+image:
+  key: 85af21769715625812cf62f7.webp
+  w: 800
+  h: 800
+  credit: en:NASA , en:STScI , en:WikiSky
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
+  article: en:Messier 87
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.408Z

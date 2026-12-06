@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che effetto produce l'inserimento di immagini reali di distruzione in un film di finzione?
   a: Secondo l'autore, il documento reale entra nella finzione e le dà un peso di realtà diverso da una scena ricostruita.
+image_subjects:
+  - en:Noto Peninsula
+  - en:Tōhoku earthquake and tsunami
+image:
+  key: 26ea948e30765ebfc3fe5db7.webp
+  w: 614
+  h: 760
+  credit: っ
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Noto_Peninsula_Ishikawa_Japan_SRTM.jpg
+  article: en:Noto Peninsula
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.480Z

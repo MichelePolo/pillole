@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa suggeriscono le ricerche sugli aggettivi sensoriali come "dolce" o "fragrante" riguardo al linguaggio?
   a: Che questi aggettivi attivano simulazioni cognitive dell'atto di mangiare, quindi il linguaggio può evocare esperienze quasi corporee.
+image_subjects:
+  - it:Gusto
+  - it:Cibo
+image:
+  key: ccd083e4f06314719570410d.webp
+  w: 800
+  h: 662
+  credit: Annibale Carracci
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Annibale_Carracci_The_Beaneater.jpg
+  article: it:Gusto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

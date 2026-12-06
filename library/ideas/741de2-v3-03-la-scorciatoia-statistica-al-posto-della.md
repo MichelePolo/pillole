@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché i ricercatori hanno scelto i modelli statistici invece di codificare le regole del linguaggio?
   a: Perché codificare le regole era un tentativo fallito, mentre i dati statistici permettevano di ottenere risultati senza capire davvero il fenomeno.
+image_subjects:
+  - it:Modello linguistico di grandi dimensioni
+  - it:Intelligenza artificiale
+  - it:Tastiera predittiva
+image_miss: "it:Modello linguistico di grandi dimensioni: immagine già usata da 53 idee · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Tastiera predittiva"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.577Z

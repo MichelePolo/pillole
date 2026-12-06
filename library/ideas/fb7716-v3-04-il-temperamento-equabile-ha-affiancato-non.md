@@ -22,6 +22,18 @@ quiz:
   a: Perché solo i temperamenti inequabili permettono di evidenziare i contrasti tra tonalità, che l'equabile renderebbe uniformi.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Pianoforte
+  - it:Clavicembalo
+  - it:Organo (strumento musicale)
+image:
+  key: 6463b0e07d3c5e088e4ba8e0.webp
+  w: 800
+  h: 438
+  credit: '"Photo: © Copyright Steinway & Sons"'
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Two_pianos_-_grand_piano_and_upright_piano.jpg
+  article: it:Pianoforte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

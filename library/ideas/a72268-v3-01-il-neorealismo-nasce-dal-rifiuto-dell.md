@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rifiuta il cinema neorealista nella rappresentazione della vita quotidiana?
   a: Rifiuta l'idealizzazione, mostrando la realtà anche nei suoi aspetti più duri.
+image_subjects:
+  - it:Neorealismo (cinema)
+  - it:Ladri di biciclette
+  - it:Roberto Rossellini
+image:
+  key: 8a0cac506031803077774077.webp
+  w: 400
+  h: 303
+  credit: Luchino Visconti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ossessione2.jpg
+  article: it:Neorealismo (cinema)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.238Z

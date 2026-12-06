@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa indica il termine overshoot nel contesto del riscaldamento globale?
   a: Indica il periodo in cui la temperatura media supera temporaneamente 1,5°C prima di tornare a scendere.
+image_subjects:
+  - it:Accordo di Parigi
+  - it:Riscaldamento globale
+image:
+  key: fda3848cc34917a1292f36c3.webp
+  w: 800
+  h: 680
+  credit: NASA’s Scientific Visualization Studio, Key and Title by uploader (Eric Fisk)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature.svg
+  article: it:Riscaldamento globale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.442Z

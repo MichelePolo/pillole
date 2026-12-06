@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa intende l'autore con il concetto di salario giusto?
   a: L'insieme di beni, servizi e status che le persone ritengono dovuti, non soltanto il reddito in denaro.
+image_subjects:
+  - en:Living wage
+  - it:Salario minimo
+image:
+  key: 096017aff5f888581ac2b539.webp
+  w: 618
+  h: 338
+  credit: Guest2625
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cost_of_Basic_but_Decent_Living.jpg
+  article: en:Living wage
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.762Z

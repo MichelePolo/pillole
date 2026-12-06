@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i ricchi eludono meno le tasse quando il gettito va ai poveri?
   a: Perché l'elusione ha un costo morale che cresce quando qualcun altro subisce le conseguenze, anche se il guadagno personale resta uguale.
+image_subjects:
+  - en:Tax evasion
+  - it:Evasione fiscale
+  - en:Tax avoidance
+image:
+  key: 2ed13d7ae3232fe3c8b27736.webp
+  w: 640
+  h: 480
+  credit: I, Julien Jorge
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Paiement_euros.jpg
+  article: it:Evasione fiscale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.810Z

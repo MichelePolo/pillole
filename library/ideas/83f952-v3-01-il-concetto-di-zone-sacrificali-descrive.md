@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa indica il concetto di zone sacrificali?
   a: Aree lasciate deliberatamente improduttive o degradate in nome di un presunto bene superiore, spesso economico.
+image_subjects:
+  - en:Sacrifice zone
+  - it:Cambiamento climatico
+image:
+  key: d0616f9da2ee0621f5f42c84.webp
+  w: 640
+  h: 971
+  credit: D. Hardesty, USGS Columbia Environmental Research Center. [2]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Iron_hydroxide_precipitate_in_stream.jpg
+  article: en:Sacrifice zone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.661Z

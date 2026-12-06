@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, un'utopia resta utile anche se non si raggiunge mai?
   a: Perché dà una direzione e spinge a continuare a camminare.
+image_subjects:
+  - it:Eduardo Galeano
+  - it:Utopia
+  - it:Punk
+image:
+  key: bb43404fe3db20f9ac229a72.webp
+  w: 548
+  h: 752
+  credit: Donostia Kultura
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Eduardo_Galeano_ltk_(cropped).jpg
+  article: it:Eduardo Galeano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.483Z

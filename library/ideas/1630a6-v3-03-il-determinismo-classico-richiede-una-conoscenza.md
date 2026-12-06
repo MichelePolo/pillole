@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'indeterminazione quantistica mette in crisi la prevedibilità del futuro?
   a: Perché senza la conoscenza esatta delle condizioni iniziali non è possibile determinare con certezza l'evoluzione del sistema.
+image_subjects:
+  - en:Laplace's demon
+  - en:Determinism
+image:
+  key: ddd1184fa7355b2bc8ec6865.webp
+  w: 661
+  h: 844
+  credit: Johann Ernst Heinsius
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pierre-Simon_de_Laplace_by_Johann_Ernst_Heinsius_(1775).jpg
+  article: en:Laplace's demon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.126Z

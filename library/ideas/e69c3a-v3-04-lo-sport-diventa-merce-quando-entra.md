@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa spinse molti campioni a preferire le esibizioni ai tornei più prestigiosi?
   a: Il guadagno economico offerto dalle esibizioni organizzate dalle grandi aziende, che prevaleva sulle ragioni sportive.
+image_subjects:
+  - it:Tennis
+  - it:Open (tennis)
+  - it:Circuito ATP
+image:
+  key: 996e97644e033b1c116f9a1c.webp
+  w: 800
+  h: 600
+  credit: L'utente che ha caricato in origine il file è stato Razzle-dazzle di Wikipedia in inglese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Centre_Court.jpg
+  article: it:Tennis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autore, che la cultura può plasmare i meccanismi interni di un disturbo?
   a: Significa che la cultura può modificare sia la manifestazione sia i meccanismi neurali e informazionali sottostanti, creando forme locali del disturbo che differiscono anche nella loro base.
+image_subjects:
+  - en:Anorexia nervosa
+  - en:Culture
+  - en:Neuroplasticity
+image:
+  key: b50cb09e8875f23e910f1a05.webp
+  w: 582
+  h: 1049
+  credit: William Withey Gull, Bart, M.D., F.R.S.; edited by Theodore Dyke Acland, M.D.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gull_-_Anorexia_Miss_A.jpg
+  article: en:Anorexia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.270Z

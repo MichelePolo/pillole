@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa intende l'autore quando dice che i sistemi devono saper scalare verso il basso?
   a: Che anche i compiti semplici devono restare semplici da svolgere, in qualunque sistema.
+image_subjects:
+  - en:Scalability
+  - en:Software architecture
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.956Z

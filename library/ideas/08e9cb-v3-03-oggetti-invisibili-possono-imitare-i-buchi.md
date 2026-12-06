@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un oggetto diverso da un buco nero potrebbe essere scambiato per uno?
   a: Perché potrebbe produrre un anello di luce simile a quello dei buchi neri, che è la principale prova osservativa di cui disponiamo.
+image_subjects:
+  - en:Boson star
+  - it:Buco nero
+  - en:Black hole
+image:
+  key: c1b35d05f35f247a4fe02a33.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
+  article: it:Buco nero
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.728Z

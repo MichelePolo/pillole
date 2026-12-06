@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, lo scaling non è più limitato dalla quantità di token disponibili?
   a: Perché il reinforcement learning con ricompense verificabili permette al modello di continuare a migliorare su compiti con un segnale di ricompensa chiaro.
+image_subjects:
+  - en:Reinforcement learning
+  - en:AlphaGo
+  - en:Large language model
+image:
+  key: 8c10b588fc490d5fa9a878b0.webp
+  w: 800
+  h: 773
+  credit: Megajuice
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
+  article: en:Reinforcement learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

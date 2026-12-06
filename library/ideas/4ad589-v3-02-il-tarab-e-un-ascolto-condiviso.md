@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa caratterizza lo stato di tarab descritto nel testo?
   a: È un'estasi collettiva del pubblico, che si abbandona alla musica con applausi, grida e commozione.
+image_subjects:
+  - it:Musica araba
+  - en:Tarab
+  - en:Umm Kulthum
+image:
+  key: dac890a03fbf9fadbbf7dde1.webp
+  w: 800
+  h: 556
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aleppomusic.jpg
+  article: it:Musica araba
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.196Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Cosa resta del punk quando diventa soprattutto estetica, secondo il testo?
   a: Un'iconoclastia di facciata che non mette realmente in pericolo il sistema.
+image_subjects:
+  - it:Punk
+  - en:Punk ideology
+  - it:Subcultura punk
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.485Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Zappino, la subordinazione economica non si spiega con i meriti individuali?
   a: Perché è il prodotto di un'organizzazione sociale e di rapporti di forza, non di sfortuna o di colpe personali.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra il modello dell'albero e quello del rizoma?
   a: L'albero procede per discendenza e gerarchia, mentre il rizoma procede per alleanze e connessioni, senza un inizio né una fine.
+image_subjects:
+  - en:Rhizome (philosophy)
+  - en:A Thousand Plateaus
+  - en:Gilles Deleuze
+image:
+  key: 5c22e56941463866859be477.webp
+  w: 800
+  h: 450
+  credit: Mk2010
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg
+  article: it:Rizoma (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.446Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché per Kim abbandonare la giustificazione è un problema per l'epistemologia?
   a: Perché la giustificazione distingue la vera credenza dalla conoscenza e dà all'epistemologia la sua dimensione normativa.
+image_subjects:
+  - it:Jaegwon Kim
+  - it:Epistemologia naturalizzata
+image_miss: "voce inesistente: it:Jaegwon Kim · voce inesistente: it:Epistemologia naturalizzata"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

@@ -22,6 +22,17 @@ quiz:
   a: Perché molti programmatori sono in grado di scrivere un kernel, mentre il suo talento distintivo è stato guidare il progetto e gestirne la struttura e le idee in modo coerente.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - it:Linus Torvalds
+  - en:Linux kernel
+image:
+  key: 7c2866939c8f589b161e235e.webp
+  w: 800
+  h: 1113
+  credit: Krd (photo) Von Sprat (crop/extraction)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg
+  article: it:Linus Torvalds
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.569Z

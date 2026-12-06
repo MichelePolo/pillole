@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: In che cosa il machine unlearning si distingue dal semplice blocco delle risposte di un modello?
   a: Il machine unlearning mira a far sì che il modello non conosca più l'informazione, mentre il blocco lascia che la conosca ma le impedisce di fornirla.
+image_subjects:
+  - en:Machine unlearning
+  - en:Right to be forgotten
+image_miss: "voce senza immagine libera: en:Machine unlearning · voce senza immagine libera: en:Right to be forgotten, e voce senza immagine libera: it:Diritto all'oblio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.940Z

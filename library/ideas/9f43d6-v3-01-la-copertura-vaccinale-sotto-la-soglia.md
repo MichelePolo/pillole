@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché la copertura vaccinale deve superare una certa soglia anche per proteggere chi non può vaccinarsi?
   a: Perché solo con una quota molto alta di persone vaccinate il virus non riesce più a circolare, e così si protegge indirettamente anche chi non può ricevere il vaccino.
+image_subjects:
+  - it:Vaccinazione
+  - en:Herd immunity
+image:
+  key: 19fc7d04cb0525d1b699d5b4.webp
+  w: 800
+  h: 1160
+  credit: Centers for Disease Control and Prevention
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg
+  article: it:Vaccinazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.897Z

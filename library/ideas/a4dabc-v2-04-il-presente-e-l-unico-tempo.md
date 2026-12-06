@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, la lunghezza della vita pesa meno di quanto si pensi?
   a: Perché possiamo perdere solo il presente, l'unica cosa che possediamo, mentre passato e futuro non ci appartengono.
+image_subjects:
+  - it:Meditazioni (Marco Aurelio)
+  - it:Marco Aurelio
+  - en:Clock
+image:
+  key: 714e16b633d628bb8a0841d9.webp
+  w: 800
+  h: 1095
+  credit: Christoph Braun
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg
+  article: en:Clock
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

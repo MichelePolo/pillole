@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché usare triangoli di antenne invece di coppie elimina gli errori delle singole stazioni?
   a: Perché combinando le misure su triangoli gli errori di ogni stazione si annullano a vicenda nel risultato.
+image_subjects:
+  - en:Very-long-baseline interferometry
+  - it:Event Horizon Telescope
+  - en:Radio telescope
+image:
+  key: 0fd6aefb5dbcf4cb076c01af.webp
+  w: 800
+  h: 533
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:The_Southern_Milky_Way_Above_ALMA.jpg
+  article: en:Very-long-baseline interferometry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

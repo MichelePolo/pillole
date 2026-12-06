@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché a volte conviene riscrivere da zero un pezzo di codice generato da un LLM invece di modificarlo?
   a: Perché il contesto accumulato può intrappolare il modello in una soluzione sbagliata, che la semplice modifica non corregge.
+image_subjects:
+  - en:Large language model
+  - en:Software development
+  - it:Programmazione
+image_miss: "en:Large language model: immagine già usata da 33 idee · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software · pagina di disambiguazione: it:Programmazione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.840Z

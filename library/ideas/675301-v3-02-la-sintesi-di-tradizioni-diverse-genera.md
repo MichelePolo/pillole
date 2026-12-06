@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permise a Britten di sviluppare un linguaggio originale, secondo l'autore?
   a: L'incontro tra la tradizione musicale inglese, trasmessa da Bridge, e le idee radicali della Scuola di Vienna.
+image_subjects:
+  - en:Frank Bridge
+  - en:Second Viennese School
+  - en:Arnold Schoenberg
+image:
+  key: 886aacbaa7bec6f64581d26a.webp
+  w: 611
+  h: 483
+  credit: Österreichische MUSIKZEITschrift
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Wienerschule.jpg
+  article: en:Second Viennese School
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

@@ -20,6 +20,11 @@ quiz:
   a: Nell'open-domain al modello non viene fornito il contesto che contiene la risposta, mentre nella reading comprehension il contesto è dato insieme alla domanda.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Question answering
+  - it:Question answering
+  - en:Open-domain question answering
+image_miss: "voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering · voce senza immagine libera: it:Question answering, e voce senza immagine libera: en:Question answering · voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.901Z

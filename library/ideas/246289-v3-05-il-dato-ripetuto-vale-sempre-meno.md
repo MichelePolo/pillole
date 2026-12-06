@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa succede al valore di un token quando viene ripetuto più volte durante l'addestramento?
   a: Il suo valore decade in modo esponenziale, quindi ogni ripetizione aggiunge meno di quella precedente.
+image_subjects:
+  - en:Scaling law
+  - en:Deep learning
+  - en:Machine learning
+image_miss: "voce senza immagine libera: en:Power law, e voce senza immagine libera: it:Legge di potenza · en:Deep learning: immagine già usata da un'idea della stessa fonte · en:Machine learning: immagine già usata da 14 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le piccole comunità isolate sviluppano differenze genetiche più marcate rispetto alle grandi popolazioni?
   a: Perché in popolazioni piccole e senza nuovi arrivi il caso decide quali tratti restano, cioè agisce la deriva genetica.
+image_subjects:
+  - en:Luigi Luca Cavalli-Sforza
+  - en:Genetic drift
+  - en:Val di Parma
+image:
+  key: eaf0207bf8d6771121ac3f99.webp
+  w: 785
+  h: 768
+  credit: Luca Giarelli
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Luigi_Luca_Cavalli-Sforza_-_Capo_di_Ponte_(Foto_Luca_Giarelli).jpg
+  article: en:Luigi Luca Cavalli-Sforza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.531Z

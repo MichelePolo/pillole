@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Di che cosa siamo grati, prima ancora che per gli incontri e le carezze?
   a: Della possibilità stessa, perché fuori da essa non siamo nulla.
+image_subjects:
+  - it:Gratitudine
+  - it:Friedrich Hölderlin
+  - it:Mauro Sambi
+image:
+  key: 8889b5588cd895d1be0904df.webp
+  w: 800
+  h: 922
+  credit: t holder of this work, hereby release it into the public domain.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:American_Flag_and_Cross_in_Normandy_American_Cemetery_and_Memorial.jpg
+  article: it:Gratitudine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.081Z

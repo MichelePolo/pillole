@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il concetto di uguaglianza genera spesso incomprensioni nelle discussioni pubbliche?
   a: Perché la parola ha accumulato nel tempo molti significati diversi, spesso in tensione tra loro, e chi discute può usarli senza accorgersene.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.391Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: A cosa serve il chirp emesso da uno dei dispositivi?
   a: A allineare tra loro i clip registrati dai diversi ascoltatori, passaggio cruciale per localizzare il suono.
+image_subjects:
+  - en:Acoustic location
+  - it:Sonar
+  - en:Sound localization
+image_miss: "licenza non ammessa (Attribution): Antiaircraft_defence_Sweden_1940.jpg · immagine troppo pesante (11531658 byte): https://upload.wikimedia.org/wikipedia/commons/4/41/Sottomarinodtcx.gif · voce senza immagine libera: en:Sound localization"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.486Z

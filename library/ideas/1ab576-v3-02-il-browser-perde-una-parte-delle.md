@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quali meccanismi impediscono al tracciamento nel browser di registrare tutte le conversioni?
   a: Il blocco degli script da parte di adblocker e browser, i limiti alla durata dei cookie e il rifiuto del consenso.
+image_subjects:
+  - en:Ad blocking
+  - en:HTTP cookie
+  - en:Safari (web browser)
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.153Z

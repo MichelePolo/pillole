@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue il riprocidio dal genocidio, secondo il testo?
   a: Il riprocidio si concentra sulla distruzione deliberata della capacità di un gruppo di riprodursi, biologica e sociale, mentre il genocidio è la categoria giuridica più ampia.
+image_subjects:
+  - en:Reproductive rights
+  - it:Genocidio
+  - en:Forced sterilization
+image_miss: "voce senza immagine libera: en:Reproductive rights, e voce senza immagine libera: it:Diritti riproduttivi · licenza non ammessa (No restrictions): Raphael_Lemkin,_Photograph_6_(cropped).jpg · voce senza immagine libera: en:Compulsory sterilization, e voce senza immagine libera: it:Sterilizzazione obbligatoria"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.925Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore invita a non concludere che il codice sorgente sia destinato a scomparire?
   a: Perché, secondo lui, ciò che il modello fa con i pesi è comprensibile in linea di principio da un esperto umano, e le conclusioni del momento sono esagerate.
+image_subjects:
+  - en:Source code
+  - en:Hype cycle
+  - en:Artificial intelligence
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.713Z

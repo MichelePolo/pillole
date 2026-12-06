@@ -22,6 +22,18 @@ quiz:
 warnings:
   - titolo di 12 parole (avviso oltre 10)
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Hans-Georg Gadamer
+  - it:Verità e metodo
+  - it:Linguaggio
+image:
+  key: 4339e408da8089395b8ca556.webp
+  w: 800
+  h: 539
+  credit: Daniel Lobo (Daquella manera)
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
+  article: it:Linguaggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.926Z

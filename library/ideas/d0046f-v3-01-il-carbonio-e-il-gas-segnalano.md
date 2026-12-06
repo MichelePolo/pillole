@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il prezzo della CO₂ non va confuso con il prezzo del gas?
   a: Perché il gas riflette la scarsità del combustibile, mentre il prezzo della CO₂ penalizza le emissioni qualunque sia il combustibile usato.
+image_subjects:
+  - it:Mercato del carbonio
+  - en:European Union Emissions Trading System
+  - it:Gas naturale
+image:
+  key: 0d0aae0d073952dd77c7da99.webp
+  w: 448
+  h: 364
+  credit: Allavion
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:EUA_prices_from_ICAP_secondary_market_2010_to_2024_verysmall.png
+  article: en:European Union Emissions Trading System
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.647Z

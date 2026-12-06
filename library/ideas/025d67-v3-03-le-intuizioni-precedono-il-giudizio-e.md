@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il rapporto tra intuizione e applicazione di un concetto secondo il testo?
   a: L'intuizione precede il giudizio e lo rende ragionevole, quindi non è in competizione con l'applicazione del concetto ma ne è il presupposto.
+image_subjects:
+  - it:Intuizione (filosofia)
+  - it:Giudizio
+image_miss: "voce inesistente: it:Intuizione (filosofia) · pagina di disambiguazione: it:Giudizio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.897Z

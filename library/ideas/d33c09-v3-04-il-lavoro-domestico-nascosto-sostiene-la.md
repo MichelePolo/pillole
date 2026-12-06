@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il contributo di mogli, madri e figlie dattilografe è stato spesso trascurato?
   a: Perché il loro lavoro era svolto gratuitamente in ambito familiare e raramente veniva registrato negli archivi e nei cataloghi.
+image_subjects:
+  - en:Typing for Love or Money
+  - it:Macchina da scrivere
+  - en:Typewriter
+image_miss: "voce inesistente: en:Typing for Love or Money · it:Macchina da scrivere: immagine già usata da un'idea della stessa fonte · en:Typewriter: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.146Z

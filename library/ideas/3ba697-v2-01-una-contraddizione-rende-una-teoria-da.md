@@ -20,6 +20,11 @@ quiz:
   a: Perché i suoi stessi principi generano una contraddizione, e una teoria contraddittoria è un motivo sufficiente per rifiutarla.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - en:Third man argument
+  - en:Theory of forms
+  - en:Infinite regress
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.252Z

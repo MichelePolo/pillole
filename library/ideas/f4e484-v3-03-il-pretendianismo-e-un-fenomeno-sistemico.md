@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il pretendianismo non è solo una questione individuale?
   a: Perché affonda le radici nella storia coloniale e nelle politiche statunitensi verso i nativi, che hanno reso l'identità indigena una risorsa economica.
+image_subjects:
+  - en:Native Americans in the United States
+  - en:Indian boarding school
+image:
+  key: c560442ed195b689fa915853.webp
+  w: 800
+  h: 427
+  credit: Abbasi786786
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Indigenous_Americans_by_county.png
+  article: en:Native Americans in the United States
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.139Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le origini della teoria della computazione sono legate alla logica?
   a: Perché le questioni di logica del primo ordine portarono Turing a sviluppare la teoria della computazione.
+image_subjects:
+  - en:Löwenheim–Skolem theorem
+  - it:Alan Turing
+  - en:Alan Turing
+image:
+  key: 93524624441c8d77ee239797.webp
+  w: 800
+  h: 632
+  credit: Fschwarzentruber
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Lowenheim-skolem.svg
+  article: it:Teorema di Löwenheim-Skolem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

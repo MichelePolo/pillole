@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice considera il senso di smarrimento civico una forma di lutto?
   a: Perché nasce dalla perdita di una fiducia che si aveva nei concittadini e nei valori condivisi di decenza e giustizia.
+image_subjects:
+  - it:Libertà
+  - it:Democrazia
+image:
+  key: 3de48e8cd30f067715b41df3.webp
+  w: 800
+  h: 1200
+  credit: Coyau / Wikimedia Commons
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_-_Libert%C3%A9.jpg
+  article: it:Libertà
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.326Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra il disastro come evento unico e il disastro graduale secondo il testo?
   a: L'evento unico rinvia l'azione a un momento futuro, mentre il disastro graduale è già in corso e richiede di agire nel presente.
+image_subjects:
+  - it:Epicureismo
+  - en:Doomsday prepping
+  - it:Apocalisse
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.119Z

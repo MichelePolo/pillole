@@ -20,6 +20,17 @@ quiz:
   a: Perché il fallimento e l'abbandono possono rivelare capacità, limiti e passioni che prima non si conoscevano.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Fallimento
+  - en:Failure
+image:
+  key: 46cd45d5db1d4ee8012e5fe4.webp
+  w: 768
+  h: 1007
+  credit: John Hill
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Failure_is_not_a_crime._Sign_on_Leh-Nubra_road.2010.jpg
+  article: en:Failure
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.855Z

@@ -20,6 +20,17 @@ anchor_check: missing
 quiz:
   q: In che cosa differisce l'arraigo dalle sanatorie straordinarie?
   a: L'arraigo è una regolarizzazione permanente basata su criteri di integrazione, mentre le sanatorie sono interventi straordinari e una tantum.
+image_subjects:
+  - en:Immigration to Spain
+  - it:Spagna
+image:
+  key: e963c53b94d3c1a0067a3e26.webp
+  w: 800
+  h: 369
+  credit: Preckthi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Immigration_to_Spain_by_country_of_birth_at_1_January_2025.png
+  article: en:Immigration to Spain
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.152Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa indica la dottrina delle segnature?
   a: Una logica secondo cui somiglianze e affinità tra le cose permettono di curare o influenzare l'una agendo sull'altra.
+image_subjects:
+  - it:Magia simpatetica
+  - en:Sympathetic magic
+  - en:Doctrine of signatures
+image:
+  key: b0d9b4fd30df119beaf73b78.webp
+  w: 800
+  h: 1199
+  credit: © Marie-Lan Nguyen / Wikimedia Commons
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Voodoo_doll_Louvre_E27145a.jpg
+  article: it:Magia simpatica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.874Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Qual è la priorità di chi scrive enigmi per un pubblico generale?
   a: Far capire l'enunciato e la spiegazione della soluzione, più che il problema in sé.
+image_subjects:
+  - en:Alex Bellos
+  - en:The Guardian
+  - it:Enigma
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.037Z

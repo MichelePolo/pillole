@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una perdita sui titoli di Stato può indebolire anche le banche?
   a: Perché le banche detengono molti titoli del proprio Stato, quindi il loro calo di valore le indebolisce.
+image_subjects:
+  - it:Area euro
+  - en:European sovereign debt crisis
+image:
+  key: 7c1e1d73991f4220cb854c18.webp
+  w: 800
+  h: 800
+  credit: Diplomat3030
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Eurozone_map_2026.png
+  article: it:Zona euro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.669Z

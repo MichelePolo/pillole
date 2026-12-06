@@ -20,6 +20,17 @@ anchor_check: missing
 quiz:
   q: Perché secondo Wendy Gray le opere di Dix degli anni venti vanno lette come uno specchio piuttosto che come arte degenerata?
   a: Perché mostrano con precisione una società in crisi che molti preferirebbero non vedere.
+image_subjects:
+  - it:Otto Dix
+  - en:Otto Dix
+image:
+  key: 1cd53192167651bf0cc18c65.webp
+  w: 800
+  h: 1069
+  credit: Hans-Joachim Koch
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg
+  article: it:Otto Dix
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

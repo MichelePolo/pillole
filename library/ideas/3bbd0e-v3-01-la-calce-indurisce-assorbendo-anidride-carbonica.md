@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Perché una malta di calce si indurisce col tempo?
   a: Perché riassorbe dall'aria l'anidride carbonica che era stata eliminata durante la cottura, tornando a essere calcare.
+image_subjects:
+  - en:Lime mortar
+  - en:Lime (material)
+  - en:Phenolphthalein
+image:
+  key: 249a1a83bfd939b3167d6cbd.webp
+  w: 800
+  h: 533
+  credit: Berrucomons
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Enduit_chaux.JPG
+  article: en:Lime mortar
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.624Z

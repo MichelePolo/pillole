@@ -20,6 +20,18 @@ quiz:
   a: Perché permette di mantenere personale e competenze nel tempo, evitando che le capacità si disperdano tra un finanziamento e l'altro.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Conservation finance
+  - en:Protected area
+  - en:Biodiversity
+image:
+  key: c3d5eefb59d0794b717d5bd1.webp
+  w: 800
+  h: 533
+  credit: Alexander Gerst
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg
+  article: en:Conservation finance
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.370Z

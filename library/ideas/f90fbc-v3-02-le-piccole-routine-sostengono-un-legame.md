@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché scambi quotidiani banali possono essere importanti in un rapporto a distanza?
   a: Perché la ripetizione di piccoli scambi crea un ritmo condiviso che mantiene vivo il legame.
+image_subjects:
+  - it:Videochiamata
+  - it:Telefonata
+  - it:Famiglia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.014Z

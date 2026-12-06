@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, il diritto del relitto non coincideva con il semplice principio 'chi trova tiene'?
   a: Perché i beni recuperati spesso passavano al signore locale invece che a chi li trovava.
+image_subjects:
+  - it:Naufragio
+  - en:Shipwreck
+image:
+  key: 8946a8942f3bff52937801ad.webp
+  w: 800
+  h: 532
+  credit: Rvongher
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Collision_of_Costa_Concordia_35.jpg
+  article: it:Naufragio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.030Z

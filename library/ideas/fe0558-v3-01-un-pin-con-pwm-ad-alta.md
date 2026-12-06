@@ -22,6 +22,17 @@ quiz:
   a: Perché la tensione media del segnale dipende dalla quota di tempo in cui il pin resta alto rispetto al tempo in cui resta basso.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Raspberry Pi Pico
+  - it:Modulazione di larghezza di impulso
+image:
+  key: 2eb94548367e2265b39909b4.webp
+  w: 800
+  h: 478
+  credit: SimonWaldherr
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_5,_Pi_400,_Pico_and_Zero_2_(cropped).jpg
+  article: en:Raspberry Pi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.084Z

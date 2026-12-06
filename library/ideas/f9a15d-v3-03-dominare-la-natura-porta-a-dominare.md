@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che modo il dominio sulla natura esterna si collega, secondo la fonte, al dominio sugli esseri umani?
   a: Trattando la natura come semplice mezzo si finisce per trattare allo stesso modo gli impulsi interiori e le persone.
+image_subjects:
+  - it:Dialettica dell'Illuminismo
+  - it:Theodor W. Adorno
+  - it:Max Horkheimer
+image:
+  key: 317cfc4a0bdb2eb0ebe0f314.webp
+  w: 800
+  h: 1296
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Max_Horkheimer_Theodor_W._Adorno_Dialektik_der_Aufkl%C3%A4rung_1947_Titel.jpg
+  article: it:Dialettica dell'illuminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.025Z

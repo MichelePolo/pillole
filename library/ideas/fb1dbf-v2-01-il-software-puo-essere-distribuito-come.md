@@ -22,6 +22,10 @@ quiz:
   a: Perché può funzionare come modello da adattare a problemi specifici, anche da parte di chi lo usa.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - it:Salvatore Sanfilippo
+  - en:Open-source software
+image_miss: "pagina di disambiguazione: it:Salvatore Sanfilippo · licenza non ammessa (GPL): Debian_13_with_FOSS_software_open.png"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.811Z

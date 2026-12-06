@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché il fatto che un modello ragioni a lungo non basta a garantire che la sua risposta sia corretta?
   a: Perché un ragionamento lungo può produrre conclusioni plausibili ma errate, quindi le risposte vanno verificate.
+image_subjects:
+  - en:Large language model
+  - en:Chain-of-thought prompting
+  - en:Token (natural language processing)
+image_miss: "en:Large language model: immagine già usata da 65 idee · voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · voce inesistente: en:Token (natural language processing)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.706Z

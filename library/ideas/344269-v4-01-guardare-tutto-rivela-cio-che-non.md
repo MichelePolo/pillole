@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un approccio che osserva l'intero cervello può rivelare sorprese anche in aree già studiate?
   a: Perché non si limita alle regioni e ai percorsi già ipotizzati, e quindi può trovare connessioni inattese.
+image_subjects:
+  - en:Drosophila melanogaster
+  - en:Larva
+  - en:Connectome
+image:
+  key: f6f15069232292b681839661.webp
+  w: 800
+  h: 533
+  credit: Sanjay Acharya
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg
+  article: en:Drosophila melanogaster
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come si è trasformata, secondo l'autore, la notizia originale sul cotone?
   a: La descrizione della lana bianca sugli alberi si è esagerata fino a diventare l'idea che sugli alberi crescessero agnelli.
+image_subjects:
+  - en:Vegetable Lamb of Tartary
+  - en:Cotton
+image:
+  key: 442a0525b6920d7514417c6f.webp
+  w: 800
+  h: 1117
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Borametz,_or_the_Vegetable_Lamb_of_Tartary_(cropped).jpg
+  article: en:Vegetable Lamb of Tartary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.284Z

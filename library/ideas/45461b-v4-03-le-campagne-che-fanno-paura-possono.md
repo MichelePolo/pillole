@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza che Montesarchio traccia tra una campagna che usa la paura e una che stigmatizza?
   a: Una campagna può generare paura e urgenza senza colpevolizzare; diventa stigma ingiusto quando accusa chi vive con l'HIV di essere un untore.
+image_subjects:
+  - it:HIV
+  - it:AIDS
+  - en:HIV/AIDS
+image:
+  key: f09825d641035661b67936ef.webp
+  w: 800
+  h: 557
+  credit: US National Institute of Health (redrawn by en:User:Carl Henderson)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:HI-Virion-en-2.png
+  article: it:HIV
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.386Z

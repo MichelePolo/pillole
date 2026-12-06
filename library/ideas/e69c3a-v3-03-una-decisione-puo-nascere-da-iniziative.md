@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale effetto temeva un boicottaggio della finale in Cile, secondo il diplomatico citato?
   a: Avrebbe offerto a Pinochet un facile strumento di propaganda e un'occasione per inasprire la repressione.
+image_subjects:
+  - it:Augusto Pinochet
+  - it:Ambasciata d'Italia a Santiago del Cile
+  - it:Coppa Davis
+image:
+  key: 4558bbc2ffc27d3b85536557.webp
+  w: 800
+  h: 1036
+  credit: Ministerio de Relaciones Exteriores de Chile.
+  license: CC BY 2.0 cl
+  page: https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial.jpg
+  article: it:Augusto Pinochet
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende forte una conferma ottenuta con un metodo indipendente?
   a: Che la stessa conclusione emerge da percorsi diversi, che non condividono le stesse ipotesi di partenza.
+image_subjects:
+  - it:Messier 87*
+  - en:Messier 87
+  - it:Event Horizon Telescope
+image:
+  key: 85af21769715625812cf62f7.webp
+  w: 800
+  h: 800
+  credit: en:NASA , en:STScI , en:WikiSky
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
+  article: en:Messier 87
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.269Z

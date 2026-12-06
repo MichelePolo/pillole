@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le voci dei subordinati sono difficili da ricostruire nelle fonti antiche?
   a: Perché sono state trasmesse da autori che scrivevano secondo le idee dei ceti dominanti su come dovesse comportarsi un subordinato.
+image_subjects:
+  - it:Plebe (storia romana)
+  - en:Plebs
+  - it:Archivio
+image:
+  key: a0bba31eec1f8e56aac66169.webp
+  w: 800
+  h: 633
+  credit: Ssolbergj
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Roman_SPQR_banner.svg
+  article: en:Plebeians
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.346Z

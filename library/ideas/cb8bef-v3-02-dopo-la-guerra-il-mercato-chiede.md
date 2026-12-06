@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, nel dopoguerra crebbero i dischi comici?
   a: Perché dopo la guerra e l'epidemia le persone cercavano svago accessibile da godersi a casa.
+image_subjects:
+  - en:The Laughing Record
+  - it:Influenza spagnola
+  - it:Disco
+image:
+  key: 306b5cba7e7afe7cebfd2c12.webp
+  w: 800
+  h: 493
+  credit: "Photo Credit: Cynthia Goldsmith Content Providers(s): CDC/ Dr. Terrence Tumpey/ Cynthia Goldsmith"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Reconstructed_Spanish_Flu_Virus.jpg
+  article: it:Influenza spagnola
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.764Z

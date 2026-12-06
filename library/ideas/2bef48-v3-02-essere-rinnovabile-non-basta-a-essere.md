@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la classificazione di un combustibile come rinnovabile non basta a valutarne l'impatto?
   a: Perché contano anche l'apparecchio con cui viene bruciato, il luogo in cui viene usato e il danno sanitario locale.
+image_subjects:
+  - it:Biomassa
+  - it:Legno
+image:
+  key: 5eaa294446b09ed29cd526f0.webp
+  w: 800
+  h: 532
+  credit: KoS
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bois.JPG
+  article: it:Legno
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.376Z

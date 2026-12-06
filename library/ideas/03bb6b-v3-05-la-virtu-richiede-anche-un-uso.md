@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché, per Locke, trascurare l'esame delle proprie credenze è una colpa morale?
   a: Perché la ragione è un dono divino e usarla bene per conoscere il proprio dovere è un obbligo, non solo una scelta prudente.
+image_subjects:
+  - it:John Locke
+  - en:John Locke
+image:
+  key: 978ec6ade5f3883d70a78451.webp
+  w: 800
+  h: 975
+  credit: Godfrey Kneller
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg
+  article: en:John Locke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le previsioni a livello locale sono più difficili di quelle di sistema?
   a: Perché l'aggregazione non attenua più le variazioni individuali, che su una singola sezione di rete dominano.
+image_subjects:
+  - en:Smart meter
+  - en:Electricity meter
+image:
+  key: 55be14c591efd4f3edf5403f.webp
+  w: 591
+  h: 863
+  credit: EVB Energy Ltd (no mention of the photographer required)
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Intelligenter_zaehler-_Smart_meter.jpg
+  article: en:Smart meter
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.933Z

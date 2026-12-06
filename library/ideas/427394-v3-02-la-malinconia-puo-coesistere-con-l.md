@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che senso la malinconia si distingue dalle altre emozioni?
   a: Si manifesta in emozioni opposte come euforia e tristezza, e per questo l'autore la considera più di una semplice emozione.
+image_subjects:
+  - it:Malinconia
+  - en:Melancholia (painting)
+image:
+  key: f6c1fb3bd66261af72bf671d.webp
+  w: 800
+  h: 1109
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Francesco_Hayez_025.jpg
+  article: it:Malinconia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.989Z

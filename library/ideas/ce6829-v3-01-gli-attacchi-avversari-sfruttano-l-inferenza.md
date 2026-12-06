@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quando, secondo questo quadro, avvengono gli attacchi avversari a un LLM?
   a: Solo al momento dell'inferenza, senza modificare i pesi del modello.
+image_subjects:
+  - en:Adversarial machine learning
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.877Z

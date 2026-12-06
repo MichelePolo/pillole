@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché gli autori propongono di riappropriarsi dei termini zulu per le identità queer?
   a: Perché così si toglie potere a chi usa quei termini per umiliare, e si collocano le identità in una cornice decoloniale.
+image_subjects:
+  - it:Lingua zulu
+  - it:Zulu
+image:
+  key: 2e49f8ac2b333eb97659852c.webp
+  w: 800
+  h: 697
+  credit: Htonl
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:South_Africa_2001_Zulu_speakers_proportion_map.svg
+  article: it:Lingua zulu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.913Z

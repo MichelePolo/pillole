@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la potenza di calcolo non basta a vincere nella ricerca di bug come nel proof of work?
   a: Perché lo spazio dei percorsi possibili nel codice si satura, quindi oltre un certo punto più tentativi non aggiungono nulla.
+image_subjects:
+  - en:Proof of work
+  - it:Bitcoin
+  - en:Fuzzing
+image:
+  key: 3240c81b1c7c12cd1bf2ceb2.webp
+  w: 800
+  h: 800
+  credit: Grayliptrot
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bitcoin.svg
+  article: it:Bitcoin
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.459Z

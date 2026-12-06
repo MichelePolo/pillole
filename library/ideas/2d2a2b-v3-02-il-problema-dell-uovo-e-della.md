@@ -20,6 +20,18 @@ quiz:
   a: Perché le proteine servono a produrre e usare il DNA, ma le proteine utili non si possono fare senza DNA.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:DNA
+  - en:DNA
+  - it:Proteina
+image:
+  key: 8b4d8a82da6c47ace37c9799.webp
+  w: 800
+  h: 793
+  credit: Zephyris
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png
+  article: en:DNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.584Z

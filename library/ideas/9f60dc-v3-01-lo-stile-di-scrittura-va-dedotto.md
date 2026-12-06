@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che lo stile di scrittura debba derivare dagli obiettivi?
   a: Perché gli obiettivi sono una preferenza personale e lo stile giusto è quello che serve a raggiungerli, non un modello da copiare.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.086Z

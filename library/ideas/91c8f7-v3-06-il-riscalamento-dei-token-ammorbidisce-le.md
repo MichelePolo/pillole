@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'addestramento standard può portare a ripetizioni e a un eccesso di sicurezza nelle previsioni?
   a: Perché la massima verosimiglianza distribuisce male le frequenze dei token, rendendo il modello troppo sicuro e incline a ripetere parole frequenti.
+image_subjects:
+  - en:Language model
+  - en:Large language model
+  - en:Natural language processing
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.872Z

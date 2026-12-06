@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la memoria a breve termine di un agente basato su un modello linguistico è limitata?
   a: Perché è legata alla finestra di contesto del modello, che ha una lunghezza finita.
+image_subjects:
+  - it:Memoria a breve termine
+  - en:Working memory
+  - en:Large language model
+image_miss: "voce senza immagine libera: it:Memoria a breve termine, e voce senza immagine libera: en:Short-term memory · voce senza immagine libera: en:Working memory · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.718Z

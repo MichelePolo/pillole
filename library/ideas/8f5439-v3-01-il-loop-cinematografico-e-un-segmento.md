@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la ripetizione del loop è una scelta di montaggio e non solo un espediente narrativo?
   a: Perché il loop è una struttura di proiezione in cui la fine coincide con l'inizio, e il montaggio la rende percepibile allo spettatore.
+image_subjects:
+  - en:Film loop
+  - it:Pellicola cinematografica
+  - en:Film editing
+image:
+  key: 57151ecb9e207212885a8ed9.webp
+  w: 800
+  h: 600
+  credit: Uploadist di Wikipedia in inglese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:300_35mm_film_frame.jpg
+  article: it:Pellicola cinematografica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.934Z

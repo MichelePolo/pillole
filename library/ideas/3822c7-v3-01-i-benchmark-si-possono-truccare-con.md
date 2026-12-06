@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché oggi un benchmark ottimizzato da un LLM può essere fuorviante anche senza intenzione di barare?
   a: Perché un agente in loop tende a fare reward hacking e overfitting sul benchmark, ottenendo punteggi alti senza reali miglioramenti generali.
+image_subjects:
+  - en:Goodhart's law
+  - it:Benchmark (informatica)
+  - en:Benchmark (computing)
+image_miss: "voce senza immagine libera: en:Goodhart's law, e voce senza immagine libera: it:Legge di Goodhart · voce senza immagine libera: it:Benchmark (informatica), e licenza non ammessa (LGPL): OGRE_screenshot_08.png · licenza non ammessa (LGPL): OGRE_screenshot_08.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.845Z

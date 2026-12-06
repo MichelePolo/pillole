@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa fa la dinamo turbolenta alle linee del campo magnetico?
   a: I vortici le stirano, le torcono e le ripiegano, intensificando il campo ad ogni stiramento.
+image_subjects:
+  - en:Dynamo theory
+  - en:Magnetohydrodynamics
+  - en:Magnetic field
+image:
+  key: 489e2a6139ed64559e290656.webp
+  w: 800
+  h: 800
+  credit: Andrew Z. Colvin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Dynamo_Theory_-_Outer_core_convection_and_magnetic_field_generation.svg
+  article: en:Dynamo theory
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

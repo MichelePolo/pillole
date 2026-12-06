@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il fine-tuning su conoscenza nuova può aumentare le allucinazioni?
   a: Perché quando il modello apprende la maggior parte degli esempi sconosciuti tende a inventare risposte, mentre quelli già noti migliorano le prestazioni.
+image_subjects:
+  - en:Fine-tuning (deep learning)
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Fine-tuning (deep learning), e voce senza immagine libera: it:Fine-tuning (deep learning) · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.636Z

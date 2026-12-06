@@ -22,6 +22,18 @@ quiz:
   a: Perché mantiene una struttura compatibile con l'hardware e le moltiplicazioni dense, quindi produce accelerazioni reali.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Pruning (artificial neural network)
+  - en:Artificial neural network
+  - it:Rete neurale artificiale
+image:
+  key: 0400834b9e12cdcaeb7cb9d3.webp
+  w: 800
+  h: 963
+  credit: Glosser.ca
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
+  article: en:Neural network (machine learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.322Z

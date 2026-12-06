@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una tassa sugli extraprofitti di banche ed energia incontra meno resistenze morali?
   a: Perché queste imprese sono guardate con sospetto dall'opinione pubblica, quindi colpirle appare più accettabile.
+image_subjects:
+  - it:Extraprofitto
+  - it:Banca
+  - it:Imposta sugli extraprofitti
+image:
+  key: 3d6492d5882009137ee4363c.webp
+  w: 800
+  h: 788
+  credit: Paolo Monti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Serie_fotografica_-_BEIC_6336964.jpg
+  article: it:Banca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.422Z

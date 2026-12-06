@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra un segnale che può essere decodificato e un segnale che il cervello usa?
   a: Il primo è un'informazione leggibile dall'esterno, il secondo è un'informazione letta e utilizzata da un'altra area cerebrale come rappresentazione.
+image_subjects:
+  - it:Ippocampo
+  - en:Hippocampus
+image_miss: "pagina di disambiguazione: it:Ippocampo · en:Hippocampus: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.794Z

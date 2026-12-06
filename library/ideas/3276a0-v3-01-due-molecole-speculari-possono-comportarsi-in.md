@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché due molecole con la stessa formula possono avere effetti molto diversi?
   a: Perché sono immagini speculari non sovrapponibili, quindi la disposizione spaziale dei loro atomi è diversa.
+image_subjects:
+  - it:Enantiomero
+  - it:Chiralità (chimica)
+image:
+  key: 15308bd6bae842ce91bec138.webp
+  w: 569
+  h: 317
+  credit: Paginazero
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Chiralit%C3%A0_acido_lattico_enantiomeri.png
+  article: it:Enantiomero
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.956Z

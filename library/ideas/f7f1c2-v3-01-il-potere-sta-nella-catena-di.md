@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché l'appartenenza geografica di un'antenna non basta a garantire la sovranità di un sistema spaziale?
   a: Perché il controllo dipende da chi amministra software, credenziali, chiavi e procedure, che possono trovarsi altrove.
+image_subjects:
+  - it:Galileo (sistema di navigazione)
+image_miss: "voce inesistente: it:Galileo (sistema di navigazione)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.445Z

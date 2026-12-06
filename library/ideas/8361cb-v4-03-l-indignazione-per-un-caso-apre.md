@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro di Ida B. Wells in Gran Bretagna fu più efficace?
   a: Perché il pubblico britannico era già stato sensibilizzato dal caso di New Orleans, e lei poté estendere quella preoccupazione alle vittime afroamericane.
+image_subjects:
+  - it:Ida B. Wells
+  - it:Linciaggio
+  - it:Linciaggio di New Orleans del 1891
+image:
+  key: 81d84e0b780d1c915e8a9909.webp
+  w: 800
+  h: 1137
+  credit: Mary Garrity
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_crop.jpg
+  article: it:Ida B. Wells
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.306Z

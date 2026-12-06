@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa rende autocatalitica la reazione di Soai?
   a: Il prodotto chirale favorisce la formazione di altro prodotto con la stessa configurazione, rinforzando l'eccesso di una forma.
+image_subjects:
+  - en:Soai reaction
+  - it:Kenso Soai
+image:
+  key: 2d32fdc6fcf5812a1181dc64.webp
+  w: 800
+  h: 395
+  credit: Yongrenjie
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Soai_reaction_scheme.png
+  article: en:Soai reaction
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.958Z

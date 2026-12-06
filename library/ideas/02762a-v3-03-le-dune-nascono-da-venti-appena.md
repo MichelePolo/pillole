@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale condizione del vento rende più efficace il trasporto della sabbia nelle dune studiate?
   a: La velocità che sposta più sabbia nel tempo supera di poco la soglia necessaria a mettere in moto i granelli.
+image_subjects:
+  - it:Duna
+  - en:Sand dune
+  - it:Vento
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.941Z

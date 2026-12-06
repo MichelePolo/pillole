@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la critica valutò Otello con cautela, nonostante il successo del pubblico?
   a: Perché l'opera rappresentava un cambiamento della forma stessa del melodramma, non solo un nuovo lavoro di Verdi, e i critici ne misurarono con prudenza le novità.
+image_subjects:
+  - it:Otello (opera)
+  - it:Giuseppe Verdi
+  - it:Otello
+image:
+  key: 40b22f566c22bcca7211fc80.webp
+  w: 800
+  h: 972
+  credit: Giovanni Boldini
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Boldini_-_Ritratto_di_Giuseppe_Verdi_(1886)_Google_Art_Project.jpg
+  article: it:Giuseppe Verdi
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

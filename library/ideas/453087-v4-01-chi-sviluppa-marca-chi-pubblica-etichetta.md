@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Chi è responsabile della marcatura tecnica di un contenuto generato dall'IA?
   a: Il fornitore del sistema, cioè chi lo sviluppa e lo immette sul mercato, attraverso una marcatura leggibile dalle macchine.
+image_subjects:
+  - en:Artificial Intelligence Act
+  - en:Digital watermarking
+image_miss: "en:Artificial Intelligence Act: immagine già usata da 3 idee · en:Digital watermarking: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.250Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale alternativa alla costruzione immediata di nuove linee offre la flessibilità?
   a: Acquistare una variazione temporanea di generazione o consumo dalle risorse distribuite, per alleviare la congestione della rete.
+image_subjects:
+  - en:Smart grid
+  - en:Electricity distribution
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.931Z

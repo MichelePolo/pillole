@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa indica, secondo l'autore, la progettazione di uno spazio abitativo come un appartamento con poche camere?
   a: Che lo spazio è considerato condiviso e non di proprietà individuale, e che i membri della famiglia possono adattarsi a dormire in comune.
+image_subjects:
+  - it:Casa
+  - en:House
+  - it:Cultura
+image:
+  key: b9fe3ac40a7a064bdb39f091.webp
+  w: 800
+  h: 600
+  credit: Pacific1688 at English Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg
+  article: en:House
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.989Z

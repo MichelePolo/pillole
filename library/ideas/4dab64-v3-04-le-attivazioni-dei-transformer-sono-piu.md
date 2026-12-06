@@ -23,6 +23,18 @@ quiz:
 warnings:
   - titolo di 11 parole (avviso oltre 10)
   - corpo di 53 parole (60-120)
+image_subjects:
+  - en:Quantization (signal processing)
+  - en:Transformer (deep learning architecture)
+  - it:Rete neurale artificiale
+image:
+  key: 7cbbdfc990dc740a46a6fe81.webp
+  w: 800
+  h: 271
+  credit: Gregory Maxwell
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Quantization_error.png
+  article: en:Quantization (signal processing)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.321Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la scelta degli esempi in un prompt few-shot è importante?
   a: Perché formato, esempi e ordine possono cambiare drasticamente le prestazioni del modello.
+image_subjects:
+  - en:Few-shot learning
+  - en:Prompt engineering
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.820Z

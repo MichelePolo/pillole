@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la telepatia veniva considerata un campo di ricerca plausibile per gran parte del Novecento?
   a: Perché si pensava che la scienza moderna avrebbe potuto un giorno scoprirne i meccanismi, in un clima di forte fiducia nel progresso scientifico.
+image_subjects:
+  - it:Telepatia
+  - it:Unione Sovietica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.586Z

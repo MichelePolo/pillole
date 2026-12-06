@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché ricostruire con prestiti può essere rischioso per un paese colpito da una catastrofe?
   a: Perché può aggravare la situazione economica di un paese già in difficoltà, secondo l'autrice.
+image_subjects:
+  - en:Climate change adaptation
+  - en:Sovereign debt
+  - en:Disaster risk reduction
+image:
+  key: 83c5057cacded533b2256ee1.webp
+  w: 800
+  h: 536
+  credit: USAID U.S. Agency for International Development
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FrontLines-EGAT_2011_Environment_Photo_Contest_Top_Entry_(5842818280).jpg
+  article: en:Climate change adaptation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.427Z

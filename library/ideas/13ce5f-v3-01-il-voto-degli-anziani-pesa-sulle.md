@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le politiche con benefici immediati per i pensionati hanno un vantaggio elettorale?
   a: Perché gli elettori anziani votano più spesso e il loro peso cresce con l'invecchiamento della popolazione.
+image_subjects:
+  - en:Population ageing
+  - en:Pensione
+image:
+  key: 93f3e015ac3c96653813ec37.webp
+  w: 800
+  h: 555
+  credit: Max Roser from OurWorldinData.org
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Global_Population-Pyramid-1950-to-2100.jpg
+  article: en:Population ageing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.507Z

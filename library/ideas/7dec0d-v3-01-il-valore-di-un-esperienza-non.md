@@ -20,6 +20,18 @@ quiz:
   a: Sì, secondo l'autore il valore dell'esperienza non richiede intenzioni pure da parte di chi la crea.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Walt Disney World Resort
+  - en:Walt Disney World Resort
+  - it:Parchi a tema
+image:
+  key: 5a955668b3670680b4fbde88.webp
+  w: 800
+  h: 533
+  credit: Anthony Quintano from Westminster, United States
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Walt_Disney_World_Epcot_Spaceship_Earth_(50099802977).jpg
+  article: it:Walt Disney World Resort
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.318Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la distinzione tra forma piccola e forma grande non riguarda solo il tipo di azione?
   a: Perché riguarda anche il modo di concepire e vedere il soggetto, la storia e la sceneggiatura.
+image_subjects:
+  - it:Gilles Deleuze
+  - en:Into the Forest (film)
+  - en:Post-apocalyptic fiction
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.662Z

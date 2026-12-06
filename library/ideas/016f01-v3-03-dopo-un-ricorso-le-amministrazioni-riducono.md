@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quali spiegazioni vengono proposte per la riduzione di attività dopo un ricorso?
   a: Una risposta difensiva delle amministrazioni oppure un vincolo di risorse, perché il personale impegnato nel ricorso ha meno tempo per nuove gare.
+image_subjects:
+  - it:Pubblica amministrazione
+  - it:Appalto
+image_miss: "it:Pubblica amministrazione: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Appalto"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

@@ -21,6 +21,18 @@ quiz:
   a: Perché i compositori del primo Novecento usano la tradizione in modi diversi e molteplici, senza un unico fronte di innovazione contro un fronte di conservazione.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Arnold Schönberg
+  - it:Claude Debussy
+  - it:Igor Stravinsky
+image:
+  key: 04a103c284f241f05a393a87.webp
+  w: 800
+  h: 1118
+  credit: Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg
+  article: it:Claude Debussy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.111Z

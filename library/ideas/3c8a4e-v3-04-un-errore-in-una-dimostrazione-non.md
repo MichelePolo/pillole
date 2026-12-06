@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un passaggio problematico in una dimostrazione non implica che il risultato finale sia falso?
   a: Perché un difetto in un argomento specifico non equivale necessariamente alla confutazione della conclusione, che può reggere con altre dimostrazioni.
+image_subjects:
+  - en:Classification of finite simple groups
+  - en:Formal verification
+image_miss: "en:Classification of finite simple groups: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Formal verification, e voce senza immagine libera: it:Verifica formale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.729Z

@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Perché la ripresa del sanguinamento mestruale non basta a dire che una donna è di nuovo fertile?
   a: Perché il sanguinamento può verificarsi senza ovulazione, e senza ovulazione non è possibile concepire naturalmente.
+image_subjects:
+  - it:Ovulazione
+  - en:Ovulation
+  - it:Mestruazione
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.385Z

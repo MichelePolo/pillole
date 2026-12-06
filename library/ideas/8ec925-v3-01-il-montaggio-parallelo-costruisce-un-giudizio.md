@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permette il montaggio parallelo allo spettatore?
   a: Collegare situazioni lontane tra loro e ricavarne un giudizio morale senza spiegazioni esplicite.
+image_subjects:
+  - en:A Corner in Wheat
+  - en:D. W. Griffith
+  - en:Parallel action
+image:
+  key: 10f237837ce3bdf9140ffa98.webp
+  w: 789
+  h: 994
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:David_Wark_Griffith_portrait.jpg
+  article: en:D. W. Griffith
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.136Z

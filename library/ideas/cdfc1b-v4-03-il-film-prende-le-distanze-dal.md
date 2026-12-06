@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché Visconti, in Bellissima, si distacca dagli ideali del neorealismo?
   a: Perché per lui il cinema è per natura illusorio e artificiale, quindi non può limitarsi a copiare il reale.
+image_subjects:
+  - it:Bellissima (film)
+  - it:Neorealismo
+image_miss: "voce inesistente: it:Bellissima (film) · pagina di disambiguazione: it:Neorealismo"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.856Z

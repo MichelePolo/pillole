@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché possedere informazioni non basta, secondo l'alfabetizzazione epistemica?
   a: Perché bisogna anche sapere su quali basi quelle informazioni possono essere considerate conoscenza affidabile.
+image_subjects:
+  - en:Epistemology
+  - en:Scientific method
+  - en:Scientific literacy
+image:
+  key: 94cd4340d7e558ad04985fac.webp
+  w: 711
+  h: 1280
+  credit: User:JoJan
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Galileo_Galilei01.jpg
+  article: it:Metodo scientifico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.618Z

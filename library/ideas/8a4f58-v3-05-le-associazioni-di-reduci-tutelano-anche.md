@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Oltre all'assistenza ai reduci, quale altra funzione svolgeva la Grand Army of the Republic?
   a: Protestava contro la nomina di ex ribelli a cariche pubbliche che sarebbero potute andare a ex soldati dell'Unione.
+image_subjects:
+  - en:Grand Army of the Republic
+  - it:Guerra di secessione americana
+image:
+  key: 54ad677a67c2bdfb7b58d00d.webp
+  w: 800
+  h: 1562
+  credit: Parsa
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Grand_Army_of_the_Republic_medal.svg
+  article: en:Grand Army of the Republic
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.005Z

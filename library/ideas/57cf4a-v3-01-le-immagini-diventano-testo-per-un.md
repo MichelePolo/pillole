@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché si possono trattare le patch di un'immagine come token di testo?
   a: Perché suddividendo l'immagine in patch, ciascuna può essere inserita nella sequenza come un token, permettendo al modello di elaborare testo e immagini insieme.
+image_subjects:
+  - en:Vision transformer
+  - en:Transformer (deep learning architecture)
+  - en:Multimodal learning
+image:
+  key: 6c7a52d64d892d36263d0138.webp
+  w: 800
+  h: 442
+  credit: Daniel Voigt Godoy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Vision_Transformer.png
+  article: en:Vision transformer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.724Z

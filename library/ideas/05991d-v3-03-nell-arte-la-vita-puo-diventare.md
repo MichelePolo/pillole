@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Bruno, l'opera di Schneemann supera la separazione tra vita e arte?
   a: Perché fa della propria esistenza quotidiana e del proprio corpo il materiale stesso dell'opera.
+image_subjects:
+  - en:Carolee Schneemann
+  - en:Interior Scroll
+  - it:Body art
+image:
+  key: 1bc599a17b4a02e6aae5233f.webp
+  w: 800
+  h: 595
+  credit: George Quasha
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Carolee_Schneemann_circa_2003.jpg
+  article: en:Carolee Schneemann
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.649Z

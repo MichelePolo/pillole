@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che ruolo potrebbero avere i moti convettivi nell'esplosione di una stella?
   a: Potrebbero aiutare l'onda d'urto a ripartire, grazie all'energia dei neutrini, secondo alcuni studi teorici.
+image_subjects:
+  - en:Core-collapse supernova
+  - en:Neutrino
+  - en:Supernova
+image:
+  key: e39df953548adee55c7d2875.webp
+  w: 652
+  h: 652
+  credit: NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SN1994D.jpg
+  article: en:Supernova
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.917Z

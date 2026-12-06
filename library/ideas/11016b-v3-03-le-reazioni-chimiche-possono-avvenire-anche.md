@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché alcuni studi suggeriscono che il metabolismo potrebbe essere nato in una pozza tiepida?
   a: Perché alcune reazioni chiave si verificano anche in acqua a temperature moderate e senza catalizzatori metallici, quindi non servono necessariamente le condizioni estreme dei vulcani sottomarini.
+image_subjects:
+  - en:Acetyl-CoA
+  - en:Citric acid cycle
+  - en:Hydrothermal vent
+image:
+  key: f9750188feb8e764d17cd06e.webp
+  w: 800
+  h: 292
+  credit: DMacks
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Acetyl-CoA-2D_colored.svg
+  article: en:Acetyl-CoA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

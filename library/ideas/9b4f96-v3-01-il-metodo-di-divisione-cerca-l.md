@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cos'è la divisione dicotomica nel metodo platonico?
   a: È la ripetuta suddivisione di un genere generale in due sottogeneri, scegliendo a ogni passo il ramo che conduce alla meta.
+image_subjects:
+  - it:Sofista (dialogo)
+  - it:Platone
+  - it:Dialettica
+image:
+  key: 0f10fae8320bf2a5d83baad1.webp
+  w: 800
+  h: 1200
+  credit: © Marie-Lan Nguyen / Wikimedia Commons
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg
+  article: it:Sofista (dialogo)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.542Z

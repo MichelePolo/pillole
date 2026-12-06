@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la storia antiquaria dell'Ottocento si concentrava su sovrani e figure illustri?
   a: Perché rifletteva la scuola dei «grandi uomini», che vedeva la storia fatta soprattutto da individui eccezionali.
+image_subjects:
+  - en:Great man theory
+  - en:Oliver Cromwell
+image:
+  key: 24cc62df84fd92873995d2da.webp
+  w: 800
+  h: 1334
+  credit: Jacques-Louis David
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg
+  article: en:Great man theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.207Z

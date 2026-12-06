@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa aggiunge la posizione spaziale alla classificazione delle cellule?
   a: Mostra una logica organizzativa dei tipi cellulari nel tessuto e può correggere distinzioni basate solo sui geni.
+image_subjects:
+  - en:Spatial transcriptomics
+  - it:Cellula
+  - en:Cell (biology)
+image:
+  key: d3fe5d376b2f18ff515e883f.webp
+  w: 800
+  h: 800
+  credit: Rademacher, Anne ( ); Huseynov, Alik ( ); Bortolomeazzi, Michele ( ); Wille, Sina Jasmin ( ); Schumacher, Sabrina ( )…
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:NFDI4BIOIMAGE_Calendar_Cover_2025.png
+  article: en:Spatial transcriptomics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.049Z

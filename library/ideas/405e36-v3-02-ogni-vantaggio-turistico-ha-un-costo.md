@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cos'è un'esternalità negativa e come si applica al turismo?
   a: È un costo che un'attività economica scarica su chi non ne trae profitto, come traffico e carovita per i residenti.
+image_subjects:
+  - it:Esternalità
+  - en:Overtourism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.575Z

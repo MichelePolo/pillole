@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, perché un impianto non dovrebbe trasformarsi in un centro commerciale?
   a: Perché può essere efficiente e offrire servizi moderni senza rendere marginale il tifoso e senza perdere il rapporto con la città.
+image_subjects:
+  - it:Stadio Giuseppe Meazza
+  - en:San Siro
+image:
+  key: f61a5e908cddd4f0e4d3ad1c.webp
+  w: 800
+  h: 533
+  credit: Prelvini
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg
+  article: en:San Siro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.492Z

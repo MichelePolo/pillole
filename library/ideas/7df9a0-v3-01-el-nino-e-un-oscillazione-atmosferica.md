@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché El Niño va considerato un fenomeno atmosferico oltre che oceanico?
   a: Perché è l'espressione oceanica di un'oscillazione della pressione atmosferica sul Pacifico, che regola gli alisei e lo spostamento delle acque calde.
+image_subjects:
+  - it:El Niño
+  - it:Oscillazione meridionale
+  - en:Southern Oscillation
+image:
+  key: 2f6b1b9b7f19e032672b287a.webp
+  w: 800
+  h: 799
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:1997_El_Nino_TOPEX.jpg
+  article: it:El Niño
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.185Z

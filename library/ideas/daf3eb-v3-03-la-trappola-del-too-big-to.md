@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un sostegno pensato come eccezionale rischia di diventare una garanzia implicita?
   a: Perché, se i mercati si aspettano l'intervento qualunque scelta faccia il governo, il sostegno smette di essere condizionato e diventa una garanzia sul debito.
+image_subjects:
+  - en:Too big to fail
+  - it:Banca centrale europea
+image:
+  key: deac02fe9bce91c352841cc2.webp
+  w: 800
+  h: 1200
+  credit: Marc Bryan-Brown
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:AIG_Headquarters.jpg
+  article: en:Too big to fail
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.670Z

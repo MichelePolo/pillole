@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste, nella visione di Porfirio, il rapporto tra un livello superiore e quello inferiore della realtà?
   a: Ogni livello superiore possiede una potenza interna che produce una potenza esterna costitutiva del livello inferiore, con un moto di discesa e di ritorno.
+image_subjects:
+  - en:Plotinus
+  - it:Porfirio
+  - en:Porphyry (philosopher)
+image:
+  key: 56d2c0b0f5853053b7122203.webp
+  w: 569
+  h: 681
+  credit: Anonymous Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Plotinos.jpg
+  article: en:Plotinus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

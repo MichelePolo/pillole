@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché per un artista indigeno esporre in un museo può essere un peso difficile da sostenere?
   a: Perché deve soddisfare contemporaneamente molte categorie diverse, come artista, tradizionalista, innovatore e rappresentante della comunità.
+image_subjects:
+  - en:Jeremy Frey
+  - en:Museum
+  - en:Indigenous art
+image:
+  key: b51bfe2e47e8d5b775bb3662.webp
+  w: 800
+  h: 600
+  credit: LuisCG11
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg
+  article: en:Museum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.301Z

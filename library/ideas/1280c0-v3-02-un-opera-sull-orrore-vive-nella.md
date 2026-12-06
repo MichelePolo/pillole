@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, la fonte principale dell'orrore nei romanzi di King?
   a: Un orrore che fermenta dentro un'intera comunità, nutrito dalle sue pulsioni e dai suoi desideri.
+image_subjects:
+  - it:Carrie - Lo sguardo di Satana
+  - en:Carrie (novel)
+  - en:Stephen King
+image:
+  key: 687a56e45b72fb1b42bee105.webp
+  w: 800
+  h: 1152
+  credit: Jacket by Alex Gotfryd Photo by Alex Gotfryd
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carrie_(1974)_front_cover,_first_edition.jpg
+  article: en:Carrie (novel)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.963Z

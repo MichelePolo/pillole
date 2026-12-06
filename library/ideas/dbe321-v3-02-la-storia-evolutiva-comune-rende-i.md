@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché la somiglianza di soluzioni tra specie diverse non basta a garantire che i risultati si trasferiscano?
   a: Perché le soluzioni simili possono nascere per evoluzione convergente, senza una storia comune, e quindi non predicono allo stesso modo.
+image_subjects:
+  - en:Homology (biology)
+image:
+  key: d87ffe2fc0c04f35bb6c99e4.webp
+  w: 800
+  h: 574
+  credit: Волков Владислав Петрович
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg
+  article: en:Homology (biology)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

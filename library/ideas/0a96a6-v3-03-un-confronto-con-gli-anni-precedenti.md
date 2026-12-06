@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché i ricercatori hanno confrontato gli anni precedenti al 2022?
   a: Per verificare che la relazione tra vicinanza e crisi economica fosse dovuta alla guerra e non alle conseguenze della pandemia.
+image_subjects:
+  - it:Invasione russa dell'Ucraina
+  - en:Russian invasion of Ukraine
+image_miss: "it:Invasione russa dell'Ucraina: immagine già usata da un'idea della stessa fonte · en:Russian invasion of Ukraine: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.978Z

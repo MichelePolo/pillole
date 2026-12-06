@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un disaccordo distribuito su più insiemi di dati indipendenti è più significativo di un'anomalia isolata?
   a: Perché è improbabile che sia un errore casuale o uno strumento difettoso, e più probabilmente riflette un reale disaccordo tra teoria e universo.
+image_subjects:
+  - it:Tensione di Hubble
+  - it:Fondo cosmico a microonde
+  - it:Supernova
+image:
+  key: 5f0b3f2b7ee240c362d62300.webp
+  w: 800
+  h: 400
+  credit: NASA/WMAP Science Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Baby_Universe.jpg
+  article: it:Radiazione cosmica di fondo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.383Z

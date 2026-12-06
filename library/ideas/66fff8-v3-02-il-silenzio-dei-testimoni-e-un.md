@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il mancato intervento dei testimoni è considerato un fallimento morale anche senza obblighi di legge?
   a: Perché la responsabilità morale di fermare un abuso va oltre ciò che impone la legge, e l'appartenenza al gruppo può indebolirla.
+image_subjects:
+  - en:Cornell University
+  - it:Università Cornell
+  - en:Fraternity
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.637Z

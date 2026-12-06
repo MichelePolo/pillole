@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: In che cosa differisce il fantasy di tipo orientale da quello di tipo occidentale?
   a: Il tipo orientale fa a meno delle creature nordeuropee e propone protagonisti solitari, spesso emarginati, simili ai rōnin.
+image_subjects:
+  - en:Light novel
+  - it:Rōnin
+image:
+  key: ec9fb0348daaf1eb8b363f47.webp
+  w: 800
+  h: 600
+  credit: Jacklamf1d14
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Light_Novel_Bookstore_in_Macau.jpg
+  article: it:Light novel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.187Z

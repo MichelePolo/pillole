@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Quale rischio comporta la revisione sequenziale rispetto al campionamento parallelo?
   a: Può trasformare risposte corrette in errate o introdurre allucinazioni, oltre a essere più lenta.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

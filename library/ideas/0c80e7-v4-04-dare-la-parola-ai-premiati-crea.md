@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché le opinioni di un vincitore della medaglia Fields non rappresentano l'intera matematica?
   a: Perché nascono da competenze specialistiche in un'area ristretta, ma vengono prese come voce generale di tutta la disciplina.
+image_subjects:
+  - en:Ursula Martin
+  - it:Medaglia Fields
+image_miss: "voce senza immagine libera: en:Ursula Martin · it:Medaglia Fields: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.898Z

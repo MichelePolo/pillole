@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può prevedere da sola una mappa delle connessioni sinaptiche, secondo questo studio?
   a: Quali neuroni rispondono allo stimolo di minaccia, con una buona corrispondenza rispetto ai dati di attività misurati.
+image_subjects:
+  - en:Connectome
+  - en:Drosophila melanogaster
+  - en:Synapse
+image:
+  key: 49732362ad29faf1b57ba1ca.webp
+  w: 336
+  h: 463
+  credit: Xavier Gigandet et. al.
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:White_Matter_Connections_Obtained_with_MRI_Tractography.png
+  article: en:Connectome
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.386Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende l'omaggio di Stanford alla Francia allo stesso tempo francese e britannico?
   a: L'inno francese viene usato in modo massiccio, ma trattato con una scrittura sinfonica dal suono britannico.
+image_subjects:
+  - en:La Marseillaise
+  - en:Charles Villiers Stanford
+  - en:Symphony
+image:
+  key: 61fa8255830f18413cedd9b4.webp
+  w: 800
+  h: 1072
+  credit: "François Rude sculpteur; photographe: Alvesgaspar"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Paris_July_2011-16a.jpg
+  article: en:La Marseillaise
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la rete rende più difficile distinguere tra devozione e ironia?
   a: Perché la parodia circola come audio riutilizzabile in contesti diversi, così il significato originale si perde e può essere letto in modi opposti.
+image_subjects:
+  - en:Internet meme
+  - en:Remix
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.660Z

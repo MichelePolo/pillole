@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Privacy e ricerca scientifica sono obiettivi incompatibili?
   a: No, esistono procedure protette che permettono ai ricercatori qualificati di accedere ai dati senza esporre le identità.
+image_subjects:
+  - it:Privacy
+  - en:Privacy
+  - it:Microdati
+image:
+  key: 857655a63d156b2560c667a0.webp
+  w: 800
+  h: 1015
+  credit: Antonello da Messina
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg
+  article: it:Privacy
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

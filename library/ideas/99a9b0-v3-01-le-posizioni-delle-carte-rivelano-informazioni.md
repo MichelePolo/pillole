@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la disposizione fisica delle parole può far capire quale parola scegliere in Codenames?
   a: Perché le carte di configurazione sono in numero limitato, quindi certi schemi di parole compaiono raramente e chi li conosce può dedurre la squadra di appartenenza di una parola dalla sua posizione.
+image_subjects:
+  - en:Codenames (board game)
+  - en:Codenames
+image:
+  key: f9636aacd31050ff4845f02a.webp
+  w: 800
+  h: 600
+  credit: JIP
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg
+  article: en:Codenames (board game)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.401Z

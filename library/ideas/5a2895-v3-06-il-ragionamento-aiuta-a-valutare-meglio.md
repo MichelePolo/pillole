@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce l'asimmetria tra valutare e formulare argomenti?
   a: Suggerisce che il confronto con altri sia un modo efficace per correggere i propri errori di ragionamento.
+image_subjects:
+  - en:The Enigma of Reason
+  - en:Hugo Mercier
+  - en:Dan Sperber
+image:
+  key: 82e8e211e82dfdcbdafa9787.webp
+  w: 800
+  h: 495
+  credit: Jean-Luc Jucker
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Dan_Sperber_Paris_December_2012.jpg
+  article: en:Dan Sperber
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.075Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Se la pubertà si anticipa, perché l'autonomia sociale non si anticipa allo stesso modo?
   a: Perché tra sviluppo fisico e sviluppo psicosociale si crea un disallineamento che rallenta l'adultizzazione sociale.
+image_subjects:
+  - it:Pubertà
+  - en:Puberty
+  - en:Emerging adulthood
+image:
+  key: 2f5a14165ff923b9f463c558.webp
+  w: 800
+  h: 1109
+  credit: Edvard Munch
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Puberty_(1894-95)_by_Edvard_Munch.jpg
+  article: it:Pubertà
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

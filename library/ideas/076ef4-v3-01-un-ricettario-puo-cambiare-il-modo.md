@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché Glasse scrisse il suo ricettario in un linguaggio semplice?
   a: Perché voleva che chiunque sapesse leggere potesse imparare a cucinare bene, anche senza una formazione specifica.
+image_subjects:
+  - en:The Art of Cookery Made Plain and Easy
+  - en:Hannah Glasse
+image:
+  key: 13a820774a6fe72b2fd154ea.webp
+  w: 800
+  h: 613
+  credit: "Scan: Contributor. Original: W.Wangford c.1777"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Art_of_Cookery_frontispiece.jpg
+  article: en:The Art of Cookery Made Plain and Easy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.215Z

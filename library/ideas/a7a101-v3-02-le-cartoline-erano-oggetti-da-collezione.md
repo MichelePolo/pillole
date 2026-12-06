@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché molte cartoline del Wiener Werkstätte non furono mai spedite?
   a: Perché venivano prodotte come oggetti da collezione più che come strumenti di corrispondenza.
+image_subjects:
+  - it:Wiener Werkstätte
+  - en:Wiener Werkstätte
+  - en:Postcard
+image:
+  key: db804cb8dccb5c81304fb421.webp
+  w: 637
+  h: 480
+  credit: Autore sconosciutoauthor.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg
+  article: en:Postcard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.622Z

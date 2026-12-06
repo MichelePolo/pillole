@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché è difficile per un'azienda finanziare nuove scommesse con i profitti del suo business storico?
   a: Perché il business storico sembra ancora redditizio e le nuove scommesse sembrano rischiose, e si deve sopportare l'ostilità dei critici per anni.
+image_subjects:
+  - en:Microsoft Windows
+  - en:Steve Ballmer
+  - en:Microsoft
+image:
+  key: daaa0d931c438401f5c849fd.webp
+  w: 800
+  h: 518
+  credit: © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Microsoft_Windows_7_(5127).jpg
+  article: it:Microsoft Windows
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.374Z

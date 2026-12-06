@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che cosa l'etica delle virtù si differenzia dal consequenzialismo, secondo il testo?
   a: L'etica delle virtù attribuisce valore intrinseco ad alcune attività, mentre il consequenzialismo giudica le scelte in base alle loro conseguenze.
+image_subjects:
+  - en:Computer programming
+  - en:Craftsmanship
+  - it:Programmazione
+image:
+  key: b383689e589ed0f1b7497875.webp
+  w: 800
+  h: 545
+  credit: User:K.lee
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
+  article: it:Programmazione (informatica)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.342Z

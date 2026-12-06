@@ -22,6 +22,10 @@ quiz:
   a: Perché venivano stampati invece di essere ottenuti legando e tingendo i fili prima della tessitura.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Rivoluzione russa
+  - en:Ikat
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.629Z

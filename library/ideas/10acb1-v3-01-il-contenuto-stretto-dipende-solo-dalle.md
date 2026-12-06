@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue un contenuto mentale stretto da uno largo?
   a: Il contenuto stretto è determinato solo dalle proprietà intrinseche dell'individuo, quello largo dipende anche dall'ambiente.
+image_subjects:
+  - en:Narrow content
+  - it:Contenuto mentale
+  - en:Mental content
+image_miss: "voce inesistente: en:Narrow content · voce inesistente: it:Contenuto mentale · voce senza immagine libera: en:Mental world"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.692Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Serve conoscere la storia della poesia per leggerla con piacere?
   a: "Secondo l'autore no: come per una città, si può entrare senza conoscerne la storia, anche se aiuta a capirne il ruolo."
+image_subjects:
+  - it:Poesia italiana
+  - en:Italian poetry
+image_miss: "voce inesistente: it:Poesia italiana · voce senza immagine libera: en:Italian poetry"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.447Z

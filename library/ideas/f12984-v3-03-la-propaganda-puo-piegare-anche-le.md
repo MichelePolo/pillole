@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa cercarono di fare le forze giapponesi con gli spettacoli di wayang kulit?
   a: Cercarono di inserirvi messaggi propagandistici, dando più rilievo al dio del sole Surya.
+image_subjects:
+  - en:Surya
+  - en:Wayang kulit
+image:
+  key: 077acb6f38dc3b2e1651270e.webp
+  w: 800
+  h: 1203
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg
+  article: en:Surya
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

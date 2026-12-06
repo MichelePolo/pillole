@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra il ritocco di alcune immagini di artisti afroamericani?
   a: Che anche le fotografie d'epoca possono alterare la realtà, facendo apparire bianchi artisti che non lo erano.
+image_subjects:
+  - en:Atlantic City, New Jersey
+  - en:Postcard
+image:
+  key: b975a6cb71caf2c9f4396d4a.webp
+  w: 800
+  h: 472
+  credit: Bruce Emmerling
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:A_sunset_view_of_the_beach_in_Atlantic_City,_NJ.jpg
+  article: en:Atlantic City, New Jersey
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.732Z

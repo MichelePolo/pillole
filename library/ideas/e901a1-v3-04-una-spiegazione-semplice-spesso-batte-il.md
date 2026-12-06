@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale spiegazione materiale propose Sloane per l'agnello vegetale?
   a: Che fosse una radice di felce modellata con arte per imitare un agnello.
+image_subjects:
+  - en:Vegetable Lamb of Tartary
+  - en:Hans Sloane
+image:
+  key: ee1f64d00960b1515b34e905.webp
+  w: 642
+  h: 800
+  credit: Stephen Slaughter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Stephen_Slaughter_(1697-1765)_-_Sir_Hans_Sloane,_Bt_-_NPG_569_-_National_Portrait_Gallery.jpg
+  article: en:Hans Sloane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.285Z

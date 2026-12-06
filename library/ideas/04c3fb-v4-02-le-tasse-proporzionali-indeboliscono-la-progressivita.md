@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che la frammentazione delle aliquote indebolisce la progressività fiscale?
   a: Significa che le aliquote non crescono più in modo uniforme con il reddito, perché variano secondo la fonte del reddito o altri criteri, riducendo il carico su alcuni redditi.
+image_subjects:
+  - it:Imposta progressiva
+  - it:Irpef
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

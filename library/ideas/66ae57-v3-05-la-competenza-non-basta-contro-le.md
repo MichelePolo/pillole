@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra il risultato delle donne alla gara di Boston del 1886?
   a: Che alcune concorrenti superarono molti uomini, ma gli organizzatori rifiutarono di riconoscere i loro risultati.
+image_subjects:
+  - en:Typesetting
+  - en:Boston
+  - en:Trade union
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.852Z

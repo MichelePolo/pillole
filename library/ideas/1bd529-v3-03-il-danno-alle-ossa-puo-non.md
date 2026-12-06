@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Qual è la conseguenza più grave a lungo termine della mancanza prolungata di estrogeni nelle atlete?
   a: La riduzione della densità ossea, che potrebbe non essere recuperabile.
+image_subjects:
+  - it:Osteoporosi
+  - en:Osteoporosis
+  - it:Estrogeni
+image:
+  key: ecdd38819b62f0d390cc7c99.webp
+  w: 800
+  h: 1302
+  credit: James Heilman, MD
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:OsteoCutout.png
+  article: it:Osteoporosi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.384Z

@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché ottimizzare ogni agente di un sistema multi-agente non garantisce un risultato migliore?
   a: Perché le prestazioni del sistema dipendono dalle interazioni tra i componenti, non solo dalla bravura di ciascuno preso da solo.
+image_subjects:
+  - en:Multi-agent system
+image:
+  key: da4fd68aa36d48d4858a4f58.webp
+  w: 480
+  h: 354
+  credit: Utkarshraj Atmaram
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
+  article: en:Multi-agent system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.026Z

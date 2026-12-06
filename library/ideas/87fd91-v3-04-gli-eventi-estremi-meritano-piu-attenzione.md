@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Weitzman, un evento catastrofico improbabile deve comunque orientare le politiche climatiche?
   a: Perché se gli eventi estremi sono più frequenti di quanto si pensi, i loro effetti possono dominare la decisione.
+image_subjects:
+  - en:Martin Weitzman
+  - en:Fat tail
+image:
+  key: 0b3292c8374245088b3e57fa.webp
+  w: 800
+  h: 532
+  credit: European University Institute from Italy
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Max_Weber_Lecture_Martin_Weitzman_on_21_October_2015_-_Badia_Fiesolana_(6)_(22194060719).jpg
+  article: en:Martin Weitzman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.885Z

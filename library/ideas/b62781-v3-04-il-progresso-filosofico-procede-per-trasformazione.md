@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Spaventa, il progresso filosofico non è cumulativo come quello scientifico?
   a: Perché l'oggetto della filosofia è una verità assoluta e infinita, che non può consistere in un aggregato di parti.
+image_subjects:
+  - it:Bertrando Spaventa
+  - en:Georg Wilhelm Friedrich Hegel
+image:
+  key: 640c4340b51b177d00004d57.webp
+  w: 800
+  h: 1008
+  credit: Jakob Schlesinger
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg
+  article: en:Georg Wilhelm Friedrich Hegel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.330Z

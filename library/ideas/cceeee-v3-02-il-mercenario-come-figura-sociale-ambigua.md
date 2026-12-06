@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore definisce il mercenario una figura sociale duplice?
   a: Perché incarnava insieme il cercatore di gloria affascinante e l'individuo pericoloso e dissoluto, con costi concreti per la società.
+image_subjects:
+  - it:Urs Graf
+  - it:Mercenario
+  - it:Guardie svizzere
+image:
+  key: 371e7336e33950031d5c38dd.webp
+  w: 730
+  h: 1010
+  credit: Leonardo da Vinci
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Il_Condottiere.jpg
+  article: it:Mercenario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

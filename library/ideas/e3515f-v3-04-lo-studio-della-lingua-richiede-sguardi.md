@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la storia della lingua ha bisogno di strumenti presi da altre discipline?
   a: Perché il fenomeno linguistico si lascia analizzare con concetti di chimica, geografia, psicanalisi e iconologia, che ne illuminano aspetti diversi.
+image_subjects:
+  - it:Isoglossa
+  - it:Linguistica
+image:
+  key: d9995c12cb1e14a28d6a240c.webp
+  w: 600
+  h: 800
+  credit: Arne List di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Faroe_islands_isoglosses.png
+  article: it:Isoglossa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.243Z

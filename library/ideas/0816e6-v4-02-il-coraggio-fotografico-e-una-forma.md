@@ -20,6 +20,18 @@ quiz:
   a: Significa che la fotografia è lo strumento con cui la fotografa sceglie di esporsi e di entrare nella realtà, anche a rischio personale.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Letizia Battaglia
+  - en:Letizia Battaglia
+  - it:Fotogiornalismo
+image:
+  key: 93f2e5305a5ee40537e12a02.webp
+  w: 800
+  h: 1040
+  credit: Dorothea Lange
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg
+  article: it:Fotogiornalismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

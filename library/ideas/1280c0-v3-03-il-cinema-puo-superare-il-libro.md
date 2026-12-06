@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il film di De Palma può considerarsi superiore al romanzo?
   a: Perché riesce a dare forma a una gamma ampia di sensazioni e paure attraverso soluzioni visive innovative.
+image_subjects:
+  - it:Carrie - Lo sguardo di Satana
+  - en:Carrie (1976 film)
+  - en:Brian De Palma
+image:
+  key: 6bdb43a5d9aab6cf325678ea.webp
+  w: 752
+  h: 819
+  credit: gdcgraphics
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:BrianDePalma09TIFF.jpg
+  article: en:Brian De Palma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.964Z

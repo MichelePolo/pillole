@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quale bisogno umano di base, secondo il testo, dipende dal sostegno emotivo ricevuto?
   a: Il bisogno innato di intimità.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

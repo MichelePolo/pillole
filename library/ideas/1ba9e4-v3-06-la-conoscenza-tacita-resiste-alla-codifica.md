@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la conoscenza tacita collettiva non può essere ricavata dal solo testo scritto?
   a: Perché si forma con l'immersione in una comunità nel tempo, e le parole dipendono da chi le pronuncia e dalla storia condivisa.
+image_subjects:
+  - it:Michael Polanyi
+  - en:Tacit knowledge
+  - en:Michael Polanyi
+image_miss: "immagine troppo piccola (252 px): Michael_Polanyi.png · voce senza immagine libera: en:Tacit knowledge, e voce senza immagine libera: it:Conoscenza tacita · immagine troppo piccola (252 px): Michael_Polanyi.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.987Z

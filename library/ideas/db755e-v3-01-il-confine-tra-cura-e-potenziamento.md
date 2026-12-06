@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, non esistono tecnologie di potenziamento in sé?
   a: Perché lo stesso intervento biomedico può essere una cura o un potenziamento a seconda di come viene usato.
+image_subjects:
+  - en:Human enhancement
+image:
+  key: e16d9e53ef856af74ee97134.webp
+  w: 800
+  h: 531
+  credit: LBM1948
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg
+  article: en:Human enhancement
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.296Z

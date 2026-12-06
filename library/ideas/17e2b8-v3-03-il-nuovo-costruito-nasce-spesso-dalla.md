@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la lezione principale che il saggio trae dalle critiche incrociate tra le chiese nel dialogo?
   a: Che le critiche architettoniche riflettono spesso rivalità, paure e interessi dei gruppi coinvolti più che criteri oggettivi sull'edificio.
+image_subjects:
+  - en:Little Metropolis
+  - en:Athens Cathedral
+  - en:Church of Saint Eleftherios
+image:
+  key: a79dd37ffe7302bb227ee057.webp
+  w: 800
+  h: 670
+  credit: Jebulon
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Church_Theotokos_Gorgoepikoos_and_Agios_Eleytherios_Athens,_Greece.jpg
+  article: en:Little Metropolis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.048Z

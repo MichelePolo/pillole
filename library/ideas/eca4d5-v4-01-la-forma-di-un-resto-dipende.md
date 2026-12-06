@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Da che cosa dipende la forma di un resto di supernova?
   a: Dalle caratteristiche dell'esplosione e dalle proprietà dell'ambiente in cui il resto si espande.
+image_subjects:
+  - en:Supernova remnant
+  - en:Interstellar medium
+image:
+  key: d5cc0473433469f3422029f3.webp
+  w: 800
+  h: 800
+  credit: NASA , ESA , J. Hester and A. Loll (Arizona State University)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
+  article: en:Supernova remnant
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.232Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che ruolo assume il computer alla fine di molte commedie come The Desk Set?
   a: Viene assimilato nella coppia come terzo termine, modificando la natura stessa del legame.
+image_subjects:
+  - en:Her (film)
+  - it:Her (film)
+  - en:Queer theory
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

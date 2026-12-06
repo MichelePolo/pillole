@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché un output simile non rende una rete neurale un buon modello del cervello umano?
   a: Perché la rete può arrivare allo stesso risultato con meccanismi causali diversi da quelli umani.
+image_subjects:
+  - en:Convolutional neural network
+image_miss: "voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

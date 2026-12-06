@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Chi è, secondo l'autrice, il principale titolare del diritto nel congedo obbligatorio?
   a: Il figlio nascituro, perché il diritto alla salute, alla cura e all'accudimento giustifica l'astensione.
+image_subjects:
+  - it:Neonato
+  - it:Congedo di maternità
+image_miss: "immagine non adatta a tutti (Category:Nude female babies): HumanNewborn.JPG · voce inesistente: it:Congedo di maternità"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.181Z

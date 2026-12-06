@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Come si sceglie la risposta finale con l'auto-consistenza?
   a: Si generano più risposte campionate e si sceglie la migliore, di solito per voto di maggioranza.
+image_subjects:
+  - en:Self-consistency
+  - en:Majority voting
+image_miss: "pagina di disambiguazione: en:Self-consistency · voce senza immagine libera: en:Majority rule"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.821Z

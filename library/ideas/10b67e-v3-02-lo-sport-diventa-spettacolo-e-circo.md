@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale segnale indica, secondo l'autore, che lo sport è entrato nella logica dello spettacolo?
   a: La mescolanza di competizione fisica e teatralizzazione, come nei combattimenti di wrestling e nella palestra aperta a pubblico e giornalisti.
+image_subjects:
+  - it:Rocky III
+  - en:Rocky III
+  - it:Rocky (film)
+image_miss: "licenza non ammessa (Copyrighted): Rocky3.JPG · voce senza immagine libera: en:Rocky III, e licenza non ammessa (Copyrighted): Rocky3.JPG · voce inesistente: it:Rocky (film)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.122Z

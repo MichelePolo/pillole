@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale fattore ambientale marziano risulta più dannoso per i tardigradi disidratati secondo gli esperimenti?
   a: "Le radiazioni: all'aumentare della dose assorbita diminuisce il numero di tardigradi che riprendono l'attività."
+image_subjects:
+  - it:Tardigrado
+  - it:Marte (pianeta)
+image_miss: "it:Tardigrado: immagine già usata da un'idea della stessa fonte · licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.245Z

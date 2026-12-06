@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo gli stoici, l'errore alla base di una passione come il dolore?
   a: Attribuire valore di bene o di male a qualcosa che è indifferente per la felicità.
+image_subjects:
+  - en:Stoicism
+  - en:Epictetus
+  - en:Seneca
+image:
+  key: 115320c5a3898c2e63bbe5e4.webp
+  w: 800
+  h: 1174
+  credit: William Sonmans / Michael Burghers
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg
+  article: en:Epictetus
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.730Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice ritiene che la combinazione di autismo e ADHD possa avere effetti positivi?
   a: Perché unisce la cura del dettaglio dell'autismo alla creatività e all'impulsività dell'ADHD, rendendo la vita varia e interessante.
+image_subjects:
+  - en:Attention deficit hyperactivity disorder
+  - en:Autism
+image_miss: "voce senza immagine libera: en:Attention deficit hyperactivity disorder, e voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività · en:Autism: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.669Z

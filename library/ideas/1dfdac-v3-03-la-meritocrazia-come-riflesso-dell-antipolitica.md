@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore la meritocrazia può essere letta come una forma di antipolitica?
   a: Perché promette un governo di competenti che eviti conflitti e rappresentanza, come nel sogno qualunquista di un potere professionale e spoliticizzato.
+image_subjects:
+  - en:The Rise of the Meritocracy
+  - en:Michael Young (sociologist)
+  - it:Meritocrazia
+image_miss: "voce senza immagine libera: en:The Rise of the Meritocracy, e voce senza immagine libera: it:L'avvento della meritocrazia · voce inesistente: en:Michael Young (sociologist) · voce senza immagine libera: it:Meritocrazia, e voce senza immagine libera: en:Meritocracy"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.719Z

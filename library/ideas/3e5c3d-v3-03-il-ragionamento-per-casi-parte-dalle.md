@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la casuistica può favorire l'accordo tra persone con teorie morali diverse?
   a: Perché si concentra sui giudizi condivisi sui casi concreti, invece che sull'applicazione di una teoria comune.
+image_subjects:
+  - it:Casuistica
+  - en:Casuistry
+  - en:Clinical ethics
+image:
+  key: d9af0c3ef953911954e57b0c.webp
+  w: 800
+  h: 725
+  credit: Albert Robida
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Le_grand_docteur_sophiste,_maistre_Thubal_Holoferne.jpg
+  article: en:Casuistry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.934Z

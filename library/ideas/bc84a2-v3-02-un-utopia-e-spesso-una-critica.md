@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che rapporto c'è tra l'utopia di Herland e la società che Gilman conosceva?
   a: L'utopia nasce come reazione alla maternità vittoriana, che Gilman voleva superare.
+image_subjects:
+  - en:Herland
+  - en:Charlotte Perkins Gilman
+  - en:The Yellow Wallpaper
+image:
+  key: f42626cdbea81a5630b87f6e.webp
+  w: 800
+  h: 971
+  credit: Charles Fletcher Lummis / Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charlotte_Perkins_Gilman_c._1900.jpg
+  article: en:Charlotte Perkins Gilman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.140Z

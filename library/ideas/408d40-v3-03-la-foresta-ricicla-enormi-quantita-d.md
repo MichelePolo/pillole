@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la perdita di foresta amazzonica può influire sulle piogge di regioni molto lontane?
   a: Perché la foresta restituisce all'atmosfera grandi quantità d'acqua che alimentano i fiumi volanti, correnti di umidità che portano pioggia fino al Brasile meridionale, al Paraguay e all'Argentina.
+image_subjects:
+  - it:Amazzonia
+  - en:Amazon rainforest
+image:
+  key: db02a8a65249bde342eb3bc9.webp
+  w: 800
+  h: 491
+  credit: lubasi
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg
+  article: it:Amazzonia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.322Z

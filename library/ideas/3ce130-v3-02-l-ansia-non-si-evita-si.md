@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Rollo May, l'ansia normale può essere utile?
   a: Perché, ridotta a livelli normali, stimola attenzione, vigilanza e voglia di vivere.
+image_subjects:
+  - en:Rollo May
+  - en:The Meaning of Anxiety
+  - en:Anxiety
+image:
+  key: f70836fe13d79c4928171bbf.webp
+  w: 800
+  h: 993
+  credit: Edvard Munch
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+  article: en:Anxiety
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

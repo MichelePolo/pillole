@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il risultato sulle distanze unitarie fa cadere la congettura di Erdős?
   a: Perché esistono insiemi di punti con un numero di coppie a distanza uno che cresce come n^(1+δ) con δ positivo, dunque più che quasi linearmente.
+image_subjects:
+  - en:Erdős unit distance problem
+  - it:Paul Erdős
+  - en:Unit distance graph
+image:
+  key: cc423c480c3b5a50234527f0.webp
+  w: 800
+  h: 800
+  credit: David Eppstein
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Unit_distance_16_40.svg
+  article: en:Unit distance graph
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.341Z

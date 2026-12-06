@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Dove si è registrata la diminuzione più forte della neve sulle Alpi e perché?
   a: Alle quote basse e intermedie, dove l'aumento delle temperature rende più difficile l'accumulo e la permanenza della neve al suolo.
+image_subjects:
+  - it:Alpi
+  - en:Snow cover
+  - en:Alps
+image:
+  key: dec2e9567fa7ab5ed7b0760a.webp
+  w: 800
+  h: 623
+  credit: Terra (EOS AM-1) satellite
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg
+  article: it:Alpi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.114Z

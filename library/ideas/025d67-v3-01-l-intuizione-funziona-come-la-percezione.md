@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un'intuizione può giustificare una credenza senza passare da un ragionamento?
   a: Perché, come una percezione, si presenta come un fatto reale e la credenza corrispondente è la risposta naturale a questa presentazione.
+image_subjects:
+  - it:Intuizione (filosofia)
+  - it:Percezione
+image:
+  key: 901571e0815f9bc57d2e3794.webp
+  w: 800
+  h: 460
+  credit: Deutsche Fotothek
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006291_Geometrie_%5E_Mathematik_%5E_Vermessung_%5E_Jakobsstab.jpg
+  article: it:Percezione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.896Z

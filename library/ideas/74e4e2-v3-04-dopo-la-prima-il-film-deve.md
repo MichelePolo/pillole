@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un film dovrebbe circolare liberamente dopo la prima?
   a: Perché la circolazione ampia fa parte del suo valore, e trattenerlo per premiere regionali è dannoso.
+image_subjects:
+  - en:Karlovy Vary International Film Festival
+  - en:Film festival
+  - it:Cinema
+image:
+  key: 11bc7fae4d7cf7a476fdee8e.webp
+  w: 800
+  h: 600
+  credit: Helena Melezínková
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Karlovy_Vary_International_Film_Festival_2024.jpg
+  article: en:Karlovy Vary International Film Festival
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.478Z

@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché due fonti possono indicare valutazioni molto diverse per la stessa azienda?
   a: Perché una include tutti i titoli convertibili nel calcolo e l'altra no.
+image_subjects:
+  - en:Stock option
+image_miss: "voce senza immagine libera: en:Option (finance), e voce senza immagine libera: it:Opzione (finanza)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.971Z

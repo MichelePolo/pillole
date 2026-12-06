@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'argomento trascendentale contro lo scettico del mondo esterno, secondo Stroud, non dimostra l'esistenza del mondo esterno?
   a: Perché l'esistenza del mondo esterno non è una condizione necessaria dell'esperienza, dato che una credenza basterebbe.
+image_subjects:
+  - it:Immanuel Kant
+  - en:Transcendental argument
+image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Transcendental argument"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

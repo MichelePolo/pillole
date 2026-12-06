@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa dimostra il caso del recettore GHR sul DNA ereditato dai Neanderthal?
   a: Che varianti entrate nel genoma decine di migliaia di anni fa possono ancora produrre effetti molecolari e fisici nelle persone attuali.
+image_subjects:
+  - en:Growth hormone receptor
+  - it:Uomo di Neanderthal
+image:
+  key: c60f2c58c6f581943fae7fa6.webp
+  w: 800
+  h: 710
+  credit: Emw
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Protein_GHR_PDB_1a22.png
+  article: en:Growth hormone receptor
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i libri con lembi mobili erano considerati efficaci per l'apprendimento?
   a: Perché portavano elementi di gioco e coinvolgimento fisico dentro l'atto di imparare.
+image_subjects:
+  - it:Libro animato
+  - en:Movable book
+image:
+  key: 1a2b22198567ff303c6d3722.webp
+  w: 800
+  h: 519
+  credit: Thuwirawat
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Popup_book_%E0%B9%80%E0%B8%9E%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%9E%E0%B9%88%E0%B8%AD.jpg
+  article: it:Libro animato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.807Z

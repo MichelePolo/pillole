@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Un curriculum di addestramento garantisce sempre un modello migliore alla fine?
   a: "No: può accelerare la convergenza senza migliorare necessariamente la prestazione finale, e un curriculum mal progettato può perfino peggiorare l'apprendimento."
+image_subjects:
+  - en:Curriculum learning
+  - it:Jeffrey Elman
+  - en:Recurrent neural network
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.466Z

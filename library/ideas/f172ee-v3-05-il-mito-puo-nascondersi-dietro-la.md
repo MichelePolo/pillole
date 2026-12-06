@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale tradizione mitica sembra influenzare la descrizione del dinosauro nel romanzo?
   a: Il mito del serpente dell'Eden e dei draghi, che si riflette nella coda serpentina della creatura.
+image_subjects:
+  - en:Tyrannosaurus
+  - it:Tyrannosaurus
+image:
+  key: 635ada77d2fc3fc5d325f659.webp
+  w: 800
+  h: 534
+  credit: Evolutionnumber9
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:FMNH_SUE_Trex.jpg
+  article: it:Tyrannosaurus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.390Z

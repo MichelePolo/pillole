@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Benjamin, leggere una poesia come un messaggio ne nega la poeticità?
   a: Perché così la si tratta come un contenitore di informazioni, mentre il suo senso non è separabile dalla forma sonora e ritmica.
+image_subjects:
+  - it:Poesia
+  - en:Walter Benjamin
+  - it:Lettura
+image:
+  key: 9118d0f5f5ad561e81fc0023.webp
+  w: 800
+  h: 739
+  credit: Raphael
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Poesia_-_Numine_Afflatur_-_Raffaello.jpg
+  article: it:Poesia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.067Z

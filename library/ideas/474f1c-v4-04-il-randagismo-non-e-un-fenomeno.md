@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quante categorie di cani vaganti distinguono Boitani e Fabbri, e su quale criterio si basano?
   a: Quattro categorie, fondate sul legame con gli esseri umani e sul grado di dipendenza ecologica da essi.
+image_subjects:
+  - en:Feral dog
+  - it:Randagismo
+  - it:Cane
+image:
+  key: 2aee653a8f44a032ce2bb936.webp
+  w: 800
+  h: 600
+  credit: Savrose
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:1saved_by_Ravi_Gill.jpg
+  article: en:Free-ranging dog
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

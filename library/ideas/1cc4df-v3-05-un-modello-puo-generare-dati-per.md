@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Come si possono usare i grandi modelli linguistici quando mancano dati di addestramento?
   a: Generando esempi sintetici con few-shot prompting e usandoli per addestrare un modello dedicato, filtrando quelli di scarsa qualità.
+image_subjects:
+  - en:Large language model
+  - en:Synthetic data
+image_miss: "en:Large language model: immagine già usata da 21 idee · voce senza immagine libera: en:Synthetic data"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.691Z

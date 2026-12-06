@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa fa il processo di diffusione in avanti sui dati?
   a: Aggiunge gradualmente piccole quantità di rumore gaussiano fino a trasformare il dato in rumore quasi puro.
+image_subjects:
+  - en:Diffusion model
+  - it:Rumore gaussiano
+  - en:Gaussian noise
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.327Z

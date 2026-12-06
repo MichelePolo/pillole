@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché le idee che sembrano stupide possono rivelarsi preziose?
   a: Perché spesso sono semplici e ad alto rendimento, ma nessuno le ha esplorate perché sono state scartate in partenza.
+image_subjects:
+  - en:Brainstorming
+  - en:Lateral thinking
+  - en:Creativity
+image:
+  key: 9613e8e77b286ff0832831a9.webp
+  w: 800
+  h: 600
+  credit: Steveonmz
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg
+  article: en:Brainstorming
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

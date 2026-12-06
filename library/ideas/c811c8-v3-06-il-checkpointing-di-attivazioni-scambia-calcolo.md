@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Qual è il costo del ricalcolo delle attivazioni in cambio del risparmio di memoria?
   a: Un passaggio in avanti aggiuntivo per batch, cioè più tempo di calcolo.
+image_subjects:
+  - en:Backpropagation
+  - en:Deep learning
+image:
+  key: 339d68629ae323793bc25c7a.webp
+  w: 800
+  h: 653
+  credit: Sven Behnke
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
+  article: en:Deep learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.097Z

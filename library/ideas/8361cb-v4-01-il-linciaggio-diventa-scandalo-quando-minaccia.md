@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il linciaggio di New Orleans del 1891 ebbe un peso politico maggiore di altri linciaggi?
   a: Perché le vittime erano italiane e l'ambasciata italiana fece pressione sul governo americano, trasformando il caso in una crisi diplomatica.
+image_subjects:
+  - it:Linciaggio di New Orleans del 1891
+  - it:Linciaggio
+  - it:New Orleans
+image:
+  key: 990e830d2a47d65adf7ccc55.webp
+  w: 800
+  h: 1169
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_7_Oct_1906.jpg
+  article: it:Linciaggio
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.304Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il linguaggio è un terreno di contesa secondo le due studiose?
   a: Perché contribuisce a costruire ciò che appare reale, normale o pensabile, e quindi può essere usato in modi diversi.
+image_subjects:
+  - it:Toni Morrison
+  - en:Toni Morrison
+  - it:Linguaggio
+image:
+  key: 4339e408da8089395b8ca556.webp
+  w: 800
+  h: 539
+  credit: Daniel Lobo (Daquella manera)
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
+  article: it:Linguaggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

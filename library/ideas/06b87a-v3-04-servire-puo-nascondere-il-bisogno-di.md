@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa rivela il rimprovero di Seung Sahn?
   a: Che Halifax teneva il conto delle proprie buone azioni, e il bisogno di approvazione stava guastando il suo servire.
+image_subjects:
+  - en:Seung Sahn
+  - en:Bodhisattva
+image:
+  key: d5cc2f1defe422ed40e53669.webp
+  w: 800
+  h: 1200
+  credit: Gunawan Kartapranata
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Plaosan_Bodhisattva_02.jpg
+  article: en:Bodhisattva
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

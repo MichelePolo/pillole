@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nel buddhismo, che l'io è privo di sostanza?
   a: Significa che l'io non è un'entità autonoma e stabile, ma il risultato provvisorio di processi multipli e di relazioni tra le cose.
+image_subjects:
+  - en:Anattā
+  - it:Buddhismo
+  - it:Taoismo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

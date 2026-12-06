@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la rigida clean room non rappresenti la realtà dello sviluppo software?
   a: Perché gli sviluppatori umani studiano e si ispirano a implementazioni esistenti, e questa contaminazione reciproca ha favorito l'evoluzione dell'informatica.
+image_subjects:
+  - en:Clean room design
+  - en:Reverse engineering
+  - en:ZX Spectrum
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.948Z

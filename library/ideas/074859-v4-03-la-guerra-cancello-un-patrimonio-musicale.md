@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa andò distrutto nell'incendio del 1760 a Dresda?
   a: La maggior parte dei manoscritti musicali personali di Johann Adolf Hasse.
+image_subjects:
+  - en:Siege of Dresden (1760)
+  - en:Johann Adolf Hasse
+image:
+  key: 82859f5c8cf7d15940e23d43.webp
+  w: 800
+  h: 1147
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Johann_Adolf_Hasse_(1699-1783).jpg
+  article: en:Johann Adolph Hasse
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

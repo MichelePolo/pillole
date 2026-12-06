@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un film di processo tende a mostrare solo la sequenza riuscita di una produzione?
   a: Perché presenta il processo come una sequenza idealizzata, senza errori, che fa apparire l'oggetto come la sua versione più vera.
+image_subjects:
+  - en:Jeremy Frey
+  - en:Process film
+  - en:Ash (film)
+image:
+  key: 52c7d98a82548dc8bb81a1bc.webp
+  w: 800
+  h: 1138
+  credit: John D. and Catherine T. MacArthur Foundation
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Jeremy_Frey_(cropped).jpg
+  article: en:Jeremy Frey
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.299Z

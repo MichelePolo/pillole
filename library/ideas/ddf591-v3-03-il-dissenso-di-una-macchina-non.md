@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un'IA programmata per contraddire non basta a sostituire una relazione umana, secondo l'autore?
   a: Perché non è una mente separata che può essere modificata dal bambino e che ha desideri propri.
+image_subjects:
+  - en:Turing test
+  - en:Artificial intelligence
+image:
+  key: de795fe0b867434e145a3cc2.webp
+  w: 661
+  h: 504
+  credit: Juan Alberto Sánchez Margallo
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png
+  article: en:Turing test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.157Z

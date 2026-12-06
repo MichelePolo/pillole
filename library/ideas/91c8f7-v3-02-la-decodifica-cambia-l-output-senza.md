@@ -20,6 +20,11 @@ quiz:
   a: Perché sceglie sempre il token più probabile, e così può ricadere in ripetizioni di frasi anche con modelli ben addestrati.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Generazione del linguaggio naturale
+  - en:Neural text generation
+  - en:Language model
+image_miss: "voce inesistente: it:Generazione del linguaggio naturale · voce inesistente: en:Neural text generation · voce senza immagine libera: en:Language model"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.870Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera le priorità della ricerca astronomica una scelta e non un dato di fatto?
   a: Perché sono il risultato di contingenze storiche e forze umane, e si rafforzano attraverso finanziamenti, progetti e copertura mediatica.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.467Z

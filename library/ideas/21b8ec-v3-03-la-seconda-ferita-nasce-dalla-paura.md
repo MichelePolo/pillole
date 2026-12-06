@@ -18,6 +18,11 @@ anchor_check: near
 quiz:
   q: Che cosa produce, secondo Cancrini, la mancata accoglienza nella seconda ferita?
   a: Una persecutorietà di base e una sospettosità che rendono insopportabili le nuove situazioni di vita.
+image_subjects:
+  - it:Paranoia
+  - it:Luigi Cancrini
+  - it:Schizofrenia
+image_miss: "voce senza immagine libera: it:Paranoia, e voce senza immagine libera: en:Paranoia · immagine troppo piccola (165 px): Luigi_Cancrini.jpg · it:Schizofrenia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.857Z

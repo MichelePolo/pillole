@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa indica il rango di una curva ellittica sulle sue soluzioni razionali?
   a: Se il rango è zero le soluzioni razionali sono finite, se è uno sono infinite.
+image_subjects:
+  - en:Elliptic curve
+  - en:Birch and Swinnerton-Dyer conjecture
+  - en:Rank of an elliptic curve
+image:
+  key: 146f8f35e70021df1b1d8687.webp
+  w: 800
+  h: 774
+  credit: Tos
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:EllipticCurveCatalog.svg
+  article: en:Elliptic curve
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.118Z

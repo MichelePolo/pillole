@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera il dialogo mirato più utile di una risposta singola?
   a: Perché permette di scambiare solo le informazioni importanti e di avvicinarsi gradualmente all'obiettivo condiviso.
+image_subjects:
+  - it:Chatbot
+  - en:Chatbot
+image:
+  key: ad1f455c2b81670705861cbb.webp
+  w: 751
+  h: 487
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
+  article: en:Chatbot
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.575Z

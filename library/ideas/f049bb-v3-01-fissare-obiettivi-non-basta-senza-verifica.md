@@ -18,6 +18,17 @@ anchor_check: near
 quiz:
   q: Perché, secondo gli autori, la proliferazione di nuovi target può essere controproducente?
   a: Perché distoglie l'attenzione dalle azioni immediate che i governi dovrebbero compiere subito.
+image_subjects:
+  - en:United Nations Climate Change Conference
+  - en:Paris Agreement
+image:
+  key: 1f78f888f8c75ad0909c773f.webp
+  w: 800
+  h: 428
+  credit: Presidencia de la República Mexicana
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:COP21_participants_-_30_Nov_2015_(23430273715).jpg
+  article: en:United Nations Climate Change Conference
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.980Z

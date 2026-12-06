@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra il ricorso al lavoro carcerario nelle piantagioni dopo il 1869?
   a: Che lo sfruttamento del lavoro forzato è continuato in una forma diversa dopo la schiavitù.
+image_subjects:
+  - en:Varner–Hogg Plantation State Historic Site
+  - it:Lavoro carcerario
+  - it:Piantagione
+image:
+  key: a0c41576f923cd26ba85aac3.webp
+  w: 755
+  h: 800
+  credit: Bryson Jack, Ministry of Information Photo Division Photographer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Wakefield_Training_Prison_and_Camp-_Everyday_Life_in_a_British_Prison,_Wakefield,_Yorkshire,_England,_1944_D19200.jpg
+  article: it:Lavoro carcerario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.072Z

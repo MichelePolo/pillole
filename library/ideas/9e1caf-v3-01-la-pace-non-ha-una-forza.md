@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la guerra sembra più persuasiva della pace sul piano narrativo?
   a: Perché la guerra ha un principio, un nemico, un obiettivo e promette una soluzione, mentre la pace è un processo lento e contraddittorio.
+image_subjects:
+  - it:Teatro
+  - it:Pace
+image:
+  key: a5362cbd74d2accb21f9f5b1.webp
+  w: 800
+  h: 600
+  credit: Autore sconosciutoAutore sconosciutoartist
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tragic_comic_masks_-_roman_mosaic.jpg
+  article: it:Teatro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.956Z

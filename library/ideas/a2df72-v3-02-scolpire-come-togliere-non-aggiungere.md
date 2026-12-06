@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice associa l'attesa alla scultura e non alla pittura?
   a: Perché la scultura procede per sottrazione, liberando una forma già racchiusa nella materia, mentre la pittura aggiunge colore su una superficie vuota.
+image_subjects:
+  - it:Michelangelo Buonarroti
+  - en:Michelangelo
+  - en:Sculpture
+image:
+  key: 1a6a27be6e00add73e0ecdbd.webp
+  w: 800
+  h: 926
+  credit: Attribuito a Daniele da Volterra
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg
+  article: it:Michelangelo Buonarroti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.743Z

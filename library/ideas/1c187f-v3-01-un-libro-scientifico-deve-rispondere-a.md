@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'approccio giornalistico può rendere interessante un argomento già trattato da molti altri?
   a: Perché il punto di vista di chi racconta, cioè il modo di esplorare e tradurre una materia per un pubblico lontano, dà al libro una ragione d'essere distinta.
+image_subjects:
+  - en:Alex Bellos
+  - it:Libro
+  - en:Popular science
+image:
+  key: 6f3425b6f830612c793572a0.webp
+  w: 800
+  h: 1200
+  credit: Fronteiras do Pensamento
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Alex_Bellos_no_Fronteiras_Di%C3%A1logos_com_Professores_2011_(5658924252).jpg
+  article: en:Alex Bellos
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.035Z

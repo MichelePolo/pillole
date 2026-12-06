@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Cosa distingue il fallimento politico di una COP dal fallimento dell'Accordo di Parigi?
   a: Il primo riguarda la leadership e la capacità dei governi di decidere come attuare gli impegni; il secondo riguarda l'architettura giuridica, che resta in vigore.
+image_subjects:
+  - en:Paris Agreement
+  - it:Accordo di Parigi
+image_miss: "en:Paris Agreement: immagine già usata da 3 idee · pagina di disambiguazione: it:Accordo di Parigi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.619Z

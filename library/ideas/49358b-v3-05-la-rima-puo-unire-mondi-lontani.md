@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che funzione ha la rima nelle canzoni di Conte secondo l'autore?
   a: Collega registri distanti, come l'allegoria solenne e l'ambientazione umile, senza essere un semplice ornamento.
+image_subjects:
+  - it:Paolo Conte
+  - it:Rima
+image_miss: "it:Paolo Conte: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Rima, e voce senza immagine libera: en:Rhyme"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.061Z
