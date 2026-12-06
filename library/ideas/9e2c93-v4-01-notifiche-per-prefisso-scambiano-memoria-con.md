@@ -11,6 +11,7 @@ source:
   id: 9e2c9359861c
   lang: en
   title: Redis 6.0.0 GA is out!
+  author: Salvatore Sanfilippo (antirez)
   site: antirez.com
   url: http://antirez.com/news/132
 anchor: When broadcasting is used, the server no longer try to remember what keys each client requested.

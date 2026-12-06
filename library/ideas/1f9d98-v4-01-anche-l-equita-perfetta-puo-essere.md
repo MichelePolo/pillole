@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.253Z
 ---
 
-# Anche l'equità perfetta può essere impossibile da garantire
+# Anche un'equità quasi perfetta può essere impossibile da garantire
 
-Erica Klarreich racconta che per anni i matematici hanno cercato di dimostrare che una divisione EFX, in cui l'invidia resta al massimo per un solo oggetto, esiste sempre. Un team tedesco ha invece costruito casi in cui una divisione così non è possibile. ==Anche il criterio di equità più forte può fallire in alcuni scenari==, anche se non è chiaro quanto questi scenari siano diffusi nella vita reale. Il risultato chiude una strada che sembrava promettente e costringe a ripensare cosa significhi dividere equamente.
+Erica Klarreich racconta che per anni i matematici hanno cercato di dimostrare che una divisione EFX, in cui l'invidia di ciascuno svanirebbe togliendo un qualsiasi oggetto dalla parte altrui, esiste sempre. Un team tedesco ha invece costruito casi in cui una divisione così non è possibile. ==Anche un criterio di equità molto esigente può fallire in alcuni scenari==, anche se non è chiaro quanto questi scenari siano diffusi nella vita reale. Il risultato chiude una strada che sembrava promettente e costringe a ripensare cosa significhi dividere equamente.

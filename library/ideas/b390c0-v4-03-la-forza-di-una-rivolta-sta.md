@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.193Z
 
 # La forza di una rivolta sta nel gruppo, non nell'eroe
 
-Secondo l'articolo, il film rifiuta l'idea del singolo eroe invincibile e racconta la lotta come rete di piccoli protagonisti, uomini e donne la cui gloria dura il tempo di un'azione. Pontecorvo dà alle masse popolari il ruolo decisivo. ==Solo un'azione collettiva può ottenere la libertà dagli oppressori.== Anche la figura di Ali La Pointe, umile e dimessa, conferma questa scelta: il combattente è un uomo venuto dal basso, non un condottiero fuori misura.
+Secondo Massimiliano Schiavoni, La battaglia di Algeri rifiuta l'idea del singolo eroe invincibile e racconta la lotta come rete di piccoli protagonisti, uomini e donne la cui gloria dura il tempo di un'azione. Pontecorvo dà alle masse popolari il ruolo decisivo. ==Per il film, solo un'azione collettiva può ottenere la libertà dagli oppressori.== Anche la figura di Ali La Pointe, umile e dimessa, conferma questa scelta: il combattente è un uomo venuto dal basso, non un condottiero fuori misura.

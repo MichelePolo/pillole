@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.156Z
 
 # Una trasformazione utile deve essere facile da invertire
 
-Perché un flusso sia praticabile, ogni trasformazione deve avere due proprietà: deve essere facilmente invertibile e il suo determinante jacobiano deve essere facile da calcolare. Senza queste due condizioni non è possibile valutare la log-verosimiglianza in modo efficiente. Le trasformazioni a accoppiamento affine di RealNVP soddisfano entrambe, e il loro jacobiano è triangolare, quindi il determinante è il prodotto della diagonale.
+Perché un flusso sia praticabile, ogni trasformazione deve avere due proprietà: deve essere facilmente invertibile e il suo determinante jacobiano deve essere facile da calcolare. Senza queste due condizioni non è possibile valutare la log-verosimiglianza in modo efficiente. Le trasformazioni ad accoppiamento affine di RealNVP soddisfano entrambe, e il loro jacobiano è triangolare, quindi il determinante è il prodotto della diagonale.

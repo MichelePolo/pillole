@@ -10,7 +10,7 @@ source:
   id: 0b29fbf4fe63
   lang: en
   title: Prepper Cryptography
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/
 anchor: Cryptography is a mixture of mathematics and muddle

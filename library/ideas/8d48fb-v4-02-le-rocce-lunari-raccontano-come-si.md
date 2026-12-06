@@ -10,7 +10,6 @@ source:
   id: 8d48fbcd0117
   lang: en
   title: "Fear and terror: how Japan’s MMX mission will explore the origins of Mars’s moons"
-  author: No Author
   site: Physics World
   url: https://physicsworld.com/a/fear-and-terror-how-japans-mmx-mission-will-explore-the-origins-of-marss-moons/
 anchor: a giant impact could have melted material and turned it into glass.
@@ -23,6 +22,6 @@ model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z
 ---
 
-# Le rocce lunari raccontano come si sono formate
+# Le rocce di Fobos raccontano come si sono formate
 
-I campioni riportati a Terra conservano tracce delle condizioni in cui si sono formati i minerali e dei cambiamenti subiti in seguito. Un asteroide catturato potrebbe conservare minerali con acqua e composti organici, mentre un grande impatto potrebbe aver fuso il materiale trasformandolo in vetro. Analizzando la composizione chimica e la proporzione degli isotopi, i ricercatori possono distinguere le due possibilità. Un solo minerale o una sola misura non bastano: conta la combinazione di provenienza e storia del materiale.
+I campioni di Fobos che la missione MMX porterà a Terra conserveranno tracce delle condizioni in cui si sono formati i minerali e dei cambiamenti subiti in seguito. Un asteroide catturato potrebbe conservare minerali con acqua e composti organici, mentre un grande impatto potrebbe aver fuso il materiale trasformandolo in vetro. Analizzando la composizione chimica e la proporzione degli isotopi, i ricercatori possono distinguere le due possibilità. Un solo minerale o una sola misura non bastano: conta la combinazione di provenienza e storia del materiale.

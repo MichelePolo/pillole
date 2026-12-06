@@ -18,7 +18,7 @@ source:
 anchor: la convivenza comporta necessariamente la cessione di una parte della propria identità
 anchor_check: exact
 quiz:
-  q: Che cosa richiede, secondo Mungiu, la convivenza tra culture diverse?
+  q: Che cosa richiede, nel film Fjord di Mungiu, la convivenza tra culture diverse?
   a: Richiede di cedere una parte della propria identità, e pochi sono disposti a farlo.
 prompt_version: v4
 model: claude-haiku-5-5

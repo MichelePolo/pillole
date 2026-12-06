@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.162Z
 
 # Dix come specchio di una società ferita
 
-Wendy Gray propone di leggere le opere di Otto Dix degli anni venti non come arte degenerata, ma come uno specchio. Le sue figure, prostitute, reduci di guerra e borghesi in cerca di piacere, mostrano una società che sta crollando e preferisce non guardarsi. Il pittore non inventa la decadenza: la registra con precisione. Per questo la sua pittura risulta scomoda, perché chi la osserva vi riconosce il proprio paese. ==Un'opera che disturba può essere la più fedele al proprio tempo==, anche quando il potere la considera pericolosa.
+Wendy Gray propone di leggere le opere di Otto Dix degli anni venti non come arte degenerata, ma come uno specchio. Le sue figure, reduci di guerra, emarginati e borghesi in cerca di svago, mostrano una società che sta crollando e preferisce non guardarsi. Il pittore non inventa la decadenza: la registra con precisione. Per questo la sua pittura risulta scomoda, perché chi la osserva vi riconosce il proprio paese. ==Un'opera che disturba può essere la più fedele al proprio tempo==, anche quando il potere la considera pericolosa.

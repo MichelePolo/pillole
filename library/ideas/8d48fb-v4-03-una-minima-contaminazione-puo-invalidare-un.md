@@ -10,7 +10,6 @@ source:
   id: 8d48fbcd0117
   lang: en
   title: "Fear and terror: how Japan’s MMX mission will explore the origins of Mars’s moons"
-  author: No Author
   site: Physics World
   url: https://physicsworld.com/a/fear-and-terror-how-japans-mmx-mission-will-explore-the-origins-of-marss-moons/
 anchor: even a minute amount of contamination will have a huge bearing on the validity of any scientific claim
@@ -25,4 +24,4 @@ created: 2026-12-03T00:37:50.200Z
 
 # Una minima contaminazione può invalidare un risultato
 
-Nell'analisi di campioni extraterrestri, anche una quantità minuscola di materiale estraneo può cambiare il valore di una conclusione scientifica. Per questo i materiali usati nella missione vengono registrati e conservati, così che un segnale inatteso possa essere verificato prima di essere attribuito allo spazio. Il controllo della contaminazione inizia molto prima dell'apertura della capsula. È una parte essenziale del lavoro scientifico, non un dettaglio tecnico.
+Nell'analisi di campioni extraterrestri, anche una quantità minuscola di materiale estraneo può compromettere la validità di una conclusione scientifica. Per questo i materiali usati nella missione vengono registrati e conservati, così che un segnale inatteso possa essere verificato prima di essere attribuito allo spazio. Il controllo della contaminazione inizia molto prima dell'apertura della capsula. È una parte essenziale del lavoro scientifico, non un dettaglio tecnico.

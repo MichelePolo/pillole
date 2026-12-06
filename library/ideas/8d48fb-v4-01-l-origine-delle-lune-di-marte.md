@@ -10,7 +10,6 @@ source:
   id: 8d48fbcd0117
   lang: en
   title: "Fear and terror: how Japan’s MMX mission will explore the origins of Mars’s moons"
-  author: No Author
   site: Physics World
   url: https://physicsworld.com/a/fear-and-terror-how-japans-mmx-mission-will-explore-the-origins-of-marss-moons/
 anchor: First, any incoming object has to lose enough energy to remain gravitationally bound or else it will fly off again.

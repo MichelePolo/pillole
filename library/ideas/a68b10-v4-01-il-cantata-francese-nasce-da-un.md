@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.179Z
 ---
 
-# Il cantata francese nasce da un adattamento sobrio
+# La cantata francese nasce da un adattamento sobrio
 
 Intorno al 1700 i compositori francesi adattarono la cantata italiana al gusto nazionale. Il risultato privilegiava la chiarezza del testo, linee melodiche eleganti e una gamma emotiva più trattenuta rispetto alla drammaticità dei modelli italiani. ==La forma italiana veniva piegata alla sensibilità francese==, più raffinata e meno spettacolare. Nelle cantate di Clérambault questo equilibrio si riflette nell'alternanza tra recitativi narrativi e arie più liriche, pensate per esecuzioni intime nei salotti parigini.

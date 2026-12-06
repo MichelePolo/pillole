@@ -25,4 +25,4 @@ created: 2026-12-03T00:37:50.176Z
 
 # Un ambiente poco vincolato favorisce l'invenzione
 
-Secondo Charles Amirkhanian, a San Francisco la libertà di inventare nacque in parte dal fatto che non c'era una tradizione dominante che imponesse un modello. Compositori come Terry Riley e La Monte Young poterono sperimentare senza doversi conformare a un percorso già tracciato. Da questo clima, sostiene, è nato un cambiamento stilistico che non sarebbe potuto accadere in nessun altro luogo. ==Assenza di un canone rigido lascia spazio a idee nuove==, e questa libertà si ritrova anche in molti materiali dell'archivio.
+Secondo Charles Amirkhanian, a San Francisco la libertà di inventare nacque in parte dal fatto che non c'era una tradizione dominante che imponesse un modello. Compositori come Terry Riley e La Monte Young poterono sperimentare senza doversi conformare a un percorso già tracciato. Da questo clima, sostiene, è nato un cambiamento stilistico che non sarebbe potuto accadere in nessun altro luogo. ==L'assenza di un canone rigido lascia spazio a idee nuove==, e questa libertà si ritrova anche in molti materiali dell'archivio.

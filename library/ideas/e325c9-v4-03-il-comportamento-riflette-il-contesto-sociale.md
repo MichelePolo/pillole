@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.167Z
 
 # Il comportamento riflette il contesto sociale specifico
 
-Un modello addestrato sulla gerarchia di una colonia perde gran parte della sua capacità di prevedere il rango quando viene applicato a un'altra colonia. Questo suggerisce, secondo lo studio, che le espressioni comportamentali del rango sono in gran parte specifiche di ogni colonia. Ciò significa che il significato di un gesto dipende dal gruppo in cui avviene, e che nessun modello generale del dominio può essere trasferito senza adattamenti.
+Un modello addestrato sulla gerarchia di una colonia di ratti talpa nudi perde gran parte della sua capacità di prevedere il rango quando viene applicato a un'altra colonia. Questo suggerisce, secondo lo studio, che le espressioni comportamentali del rango sono in gran parte specifiche di ogni colonia. Ciò significa che il significato di un gesto dipende dal gruppo in cui avviene, e che nessun modello generale della dominanza può essere trasferito senza adattamenti.

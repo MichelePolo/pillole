@@ -10,6 +10,7 @@ source:
   id: 7a2fd3d1ecbf
   lang: en
   title: Willingness to look stupid
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/look-stupid/
 anchor: people who are willing to ask dumb questions and think "stupid thoughts" end up understanding things much more deeply over time

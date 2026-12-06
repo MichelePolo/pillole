@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.192Z
 
 # Il cinema militante come intervento diretto nella storia
 
-Il film di Pontecorvo non vuole solo raccontare una rivolta, ma intervenire nel presente, prendendo posizione sulle grandi questioni del suo tempo. Secondo l'articolo, è un cinema che si schiera apertamente con gli oppressi e fa della propria opera uno strumento di lotta. ==Il film non si limita a osservare la storia, vuole incidere su di essa.== Questo approccio, dove forma e impegno politico coincidono, distingue l'opera da un semplice racconto storico e ne spiega sia la forza sia la durezza.
+La battaglia di Algeri di Pontecorvo non vuole solo raccontare una rivolta, ma intervenire nel presente, prendendo posizione sulle grandi questioni del suo tempo. Secondo l'articolo, è un cinema che si schiera apertamente con gli oppressi e fa della propria opera uno strumento di lotta. ==Il film non si limita a osservare la storia, vuole incidere su di essa.== Questo approccio, dove forma e impegno politico coincidono, distingue l'opera da un semplice racconto storico e ne spiega sia la forza sia la durezza.

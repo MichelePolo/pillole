@@ -11,6 +11,7 @@ source:
   id: 7a2fd3d1ecbf
   lang: en
   title: Willingness to look stupid
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/look-stupid/
 anchor: most people would choose to do the wrong thing to avoid potentially looking stupid to people who are incompetent

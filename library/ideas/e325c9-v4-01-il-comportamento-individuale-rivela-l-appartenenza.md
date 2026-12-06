@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.166Z
 
 # Il comportamento individuale rivela l'appartenenza al gruppo
 
-Anche animali osservati da soli, fuori dalla colonia, mostrano nei loro gesti abituali segni precisi del gruppo sociale a cui appartengono e del loro rango. Un modello di apprendimento automatico, addestrato sui movimenti di ciascun animale, riesce a riconoscere la colonia di provenienza e persino la posizione gerarchica. Secondo i ricercatori, il modo in cui un individuo si muove porta con sé le tracce della sua vita sociale, anche quando non c'è nessun altro intorno.
+Anche gli eterocefali glabri, o ratti talpa nudi, osservati da soli, fuori dalla colonia, mostrano nei loro gesti abituali segni precisi del gruppo sociale a cui appartengono e del loro rango. Un modello di apprendimento automatico, addestrato sui movimenti di ciascun animale, riesce a riconoscere la colonia di provenienza e persino la posizione gerarchica. Secondo i ricercatori, il modo in cui un individuo si muove porta con sé le tracce della sua vita sociale, anche quando non c'è nessun altro intorno.

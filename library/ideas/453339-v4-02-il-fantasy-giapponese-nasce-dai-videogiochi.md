@@ -19,7 +19,7 @@ anchor: ciò che ne ha permesso la nascita sono stati indubbiamente i videogioch
 anchor_check: exact
 quiz:
   q: Che ruolo hanno avuto i videogiochi nella nascita del fantasy giapponese?
-  a: Hanno reso possibile la nascita di numerose opere autoctone e hanno diffuso il genere presso il grande pubblico.
+  a: Hanno aperto la strada alle opere fantasy autoctone, più delle traduzioni di opere occidentali.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.186Z

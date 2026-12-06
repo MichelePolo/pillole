@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.140Z
 ---
 
-# Il legno densificato può sostituire l'alluminio nei satelliti
+# Il legno densificato potrebbe sostituire l'alluminio nei satelliti
 
 Il legno densificato, ottenuto comprimendo il legno naturale, potrebbe avere una resistenza simile a quella dell'alluminio pur pesando meno. Lo studio ArboSat del Politecnico federale di Zurigo lo sta verificando nello spazio. ==Il vantaggio principale è la minore massa a parità di resistenza==, che potrebbe rendere i satelliti più leggeri e sostenibili. Resta da verificare se il materiale conserverà le sue proprietà dopo l'esposizione alle condizioni orbitali.

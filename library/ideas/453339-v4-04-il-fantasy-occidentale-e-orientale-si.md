@@ -18,12 +18,12 @@ anchor: si sono anche "sviluppate idee e strutture che non sono esattamente quel
 anchor_check: exact
 quiz:
   q: In che cosa differisce il fantasy di tipo orientale da quello di tipo occidentale?
-  a: Il tipo orientale ha creature del folclore asiatico e protagonisti solitari ed emarginati, invece di compagnie d'avventura.
+  a: Il tipo orientale fa a meno delle creature nordeuropee e propone protagonisti solitari, spesso emarginati, simili ai rōnin.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.187Z
 ---
 
-# Il fantasy occidentale e orientale si distinguono
+# Il fantasy giapponese ha un filone occidentale e uno orientale
 
 Secondo Massimo Soumaré, il fantasy giapponese si divide in un filone di tipo occidentale e uno di tipo orientale. Il primo ricalca in parte i canoni europei ma sviluppa strutture diverse, soprattutto con le light novel. Il secondo fa a meno delle creature nordeuropee e propone protagonisti solitari, spesso emarginati, che ricordano i rōnin o i cavalieri erranti cinesi. In questo contrasto il genere riflette una cultura a cavallo tra Oriente e Occidente.

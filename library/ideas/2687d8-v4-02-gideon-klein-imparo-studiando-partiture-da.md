@@ -18,7 +18,7 @@ source:
 anchor: He received little formal composition training, largely teaching himself by studying musical scores
 anchor_check: exact
 quiz:
-  q: Come riuscì Gideon Klein a imparare la composizione senza una formazione formale?
+  q: Su che cosa si basò soprattutto Gideon Klein per imparare la composizione?
   a: Studiando da autodidatta le partiture musicali.
 prompt_version: v4
 model: claude-haiku-5-5
@@ -27,4 +27,4 @@ created: 2026-12-03T00:37:50.202Z
 
 # Gideon Klein imparò studiando partiture da solo
 
-Gideon Klein, imprigionato a Terezín, non ricevette una formazione formale in composizione. Da ragazzo, racconta la sorella, passava le notti a leggere partiture a letto, e da quello studio autodidatta nacque un linguaggio solido. ==Lo studio diretto dei testi musicali può sostituire, in parte, un percorso accademico.== Il caso va letto con cautela: Klein era già un pianista molto preparato, e la sua storia non dimostra che basti la sola lettura. Resta però un esempio di come si possa imparare un mestiere complesso partendo dai modelli veri, senza intermediari.
+Gideon Klein, imprigionato a Terezín, ebbe in composizione solo una breve formazione formale, con Alois Hába. Da ragazzo, racconta la sorella, passava le notti a leggere partiture a letto, e da quello studio autodidatta nacque un linguaggio solido. ==Lo studio diretto dei testi musicali può sostituire, in parte, un percorso accademico.== Va detto che Klein era già un pianista molto preparato. Resta però un esempio di come si possa imparare un mestiere complesso partendo dai modelli veri, senza intermediari.

@@ -16,7 +16,7 @@ source:
 anchor: Il trasferimento all'inquilino di una parte o della totalità del beneficio fiscale dipende esclusivamente dalla volontà del proprietario.
 anchor_check: exact
 quiz:
-  q: Perché una riduzione della cedolare secca sui canoni concordati non garantisce affitti più bassi per gli inquilini?
+  q: Perché ridurre la tassa sugli affitti a canone concordato non garantisce affitti più bassi per gli inquilini?
   a: Perché il proprietario non è obbligato a trasferire il risparmio d'imposta sul canone, e in un mercato con molta domanda può scegliere di non farlo.
 prompt_version: v4
 model: claude-haiku-5-5

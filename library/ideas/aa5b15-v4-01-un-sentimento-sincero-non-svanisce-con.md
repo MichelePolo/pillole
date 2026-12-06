@@ -3,11 +3,11 @@ id: aa5b15-v4-01-un-sentimento-sincero-non-svanisce-con
 lang: it
 kind: concetto
 topics:
+  - cinema
   - psicologia
-  - letteratura
 subtopics:
+  - regia
   - psicologia-sociale
-  - narrativa
 source:
   id: aa5b15430265
   lang: it
@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.265Z
 ---
 
-# Un sentimento sincero non svanisce con la volontà
+# Nel film di Moretti i sentimenti sinceri non passano
 
-Nel film di Moretti, "passerà" è il mantra con cui alcuni personaggi cercano di convincersi che i sentimenti scomodi si dissolvano da soli. Matteo, invece, sostiene il contrario: i sentimenti vanno affrontati e nominati, perché se sono sinceri e importanti ==non passano da soli==. Il ragionamento vale anche fuori dal cinema: rimandare o ignorare ciò che proviamo non lo cancella, e spesso lo lascia intatto.
+Nel film di Moretti, "passerà" è il mantra con cui alcuni personaggi cercano di convincersi che i sentimenti scomodi si dissolvano da soli. Matteo, invece, sostiene il contrario: i sentimenti vanno affrontati e nominati, perché se sono sinceri e importanti ==non passano da soli==.

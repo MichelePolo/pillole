@@ -17,7 +17,7 @@ anchor: the war-wounded struggling to live
 anchor_check: exact
 quiz:
   q: Che cosa mostrano le ali del trittico Metropolis in contrasto con il pannello centrale?
-  a: Reduci di guerra, prostitute e persone emarginate, che il centro festoso non mostra.
+  a: Reduci di guerra e persone emarginate, che il centro festoso non mostra.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.163Z
@@ -25,4 +25,4 @@ created: 2026-12-03T00:37:50.163Z
 
 # Il fasto ignora chi soffre ai margini
 
-Nel trittico Metropolis, completato nel 1928, Otto Dix mette al centro la festa della Berlino degli anni venti, con il jazz, i vestiti scintillanti e la danza. Sulle ali del trittico, però, compaiono i reduci di guerra che faticano a vivere e le prostitute lungo il vicolo. Il contrasto tra i due livelli dice che la vita brillante delle città si regge su una sofferenza che nessuno guarda davvero. ==Il piacere dei privilegiati non cancella chi è rimasto ai margini==.
+Nel trittico Metropolis, completato nel 1928, Otto Dix mette al centro la festa della Berlino degli anni venti, con il jazz, i vestiti scintillanti e la danza. Sulle ali del trittico, però, compaiono i reduci di guerra che faticano a vivere e le figure emarginate lungo il vicolo. Il contrasto tra i due livelli dice che la vita brillante delle città si regge su una sofferenza che nessuno guarda davvero. ==Il piacere dei privilegiati non cancella chi è rimasto ai margini==.

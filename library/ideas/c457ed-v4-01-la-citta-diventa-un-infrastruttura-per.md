@@ -19,7 +19,7 @@ anchor: Una città può così continuare ad avere, sulla carta, lo stesso numero
 anchor_check: near
 quiz:
   q: Che cosa significa, secondo Granata, che una città può perdere capacità di ospitare abitanti pur avendo lo stesso numero di case?
-  a: Perché le case diventano alloggi turistici sottratti all'abitare stabile, quindi restano sulla carta ma non ospitano più residenti.
+  a: Significa che le case diventano alloggi turistici sottratti all'abitare stabile, quindi restano sulla carta ma non ospitano più residenti.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.170Z

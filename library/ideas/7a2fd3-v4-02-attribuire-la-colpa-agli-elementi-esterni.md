@@ -10,6 +10,7 @@ source:
   id: 7a2fd3d1ecbf
   lang: en
   title: Willingness to look stupid
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/look-stupid/
 anchor: most people would blame external factors (lag, luck, a glitch, teammates, unfairness, etc.) when they "died" in the game
