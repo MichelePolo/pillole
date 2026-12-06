@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/MichelePolo/pillole/compare/v0.2.3...v0.2.4) (2026-12-06)
+
+
+### Features
+
+* **immagini:** punto di fuoco e colore di fondo per ritagliare bene le immagini ([#103](https://github.com/MichelePolo/pillole/issues/103)) ([ea19320](https://github.com/MichelePolo/pillole/commit/ea193208fda9745b73927527b4d9dd37972f3b1c))
+
 ## [0.2.3](https://github.com/MichelePolo/pillole/compare/v0.2.2...v0.2.3) (2026-12-06)
 
 
