@@ -28,7 +28,7 @@ image:
   key: d4a85ca17db06476f069d368.webp
   w: 800
   h: 1189
-  credit: © Holger Motzkau 2010, Wikipedia/Wikimedia Commons ( cc-by-sa-3.0 )
+  credit: © Holger Motzkau 2010, Wikipedia/Wikimedia Commons (cc-by-sa-3.0)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg
   article: it:Elinor Ostrom

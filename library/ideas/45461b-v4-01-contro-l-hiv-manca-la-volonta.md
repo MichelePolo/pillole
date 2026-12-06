@@ -26,7 +26,7 @@ image:
   key: a3b6f3a8c731a42893890a65.webp
   w: 800
   h: 728
-  credit: Thomas Splettstoesser ( www.scistyle.com )
+  credit: Thomas Splettstoesser (www.scistyle.com)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:HIV-SIV-phylogenetic-tree_straight.svg
   article: en:Subtypes of HIV

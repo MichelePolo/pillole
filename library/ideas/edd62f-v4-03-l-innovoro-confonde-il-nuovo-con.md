@@ -27,7 +27,7 @@ image:
   key: df46dafea664e1641b4f352c.webp
   w: 800
   h: 1008
-  credit: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )
+  credit: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg
   article: en:Innovation

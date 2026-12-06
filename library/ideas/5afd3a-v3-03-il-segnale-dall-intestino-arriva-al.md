@@ -28,7 +28,7 @@ image:
   key: b14e7bfc613e9bc2593e8555.webp
   w: 800
   h: 588
-  credit: "File:BrainCaudatePutamen.svg : User:Leevanjackson Derivative work: User:SUM1"
+  credit: "File:BrainCaudatePutamen.svg: Leevanjackson Derivative work: SUM1"
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Nucleus_accumbens.svg
   article: en:Nucleus accumbens

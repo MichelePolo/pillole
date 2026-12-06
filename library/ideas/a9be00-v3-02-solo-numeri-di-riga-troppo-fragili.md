@@ -25,7 +25,7 @@ image:
   key: 707607a7e3ed85b842f8d82d.webp
   w: 800
   h: 795
-  credit: Original by Helix84 , adapted by Jorge Stolfi
+  credit: Original by Helix84, adapted by Jorge Stolfi
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Checksum.svg
   article: en:Checksum

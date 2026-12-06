@@ -27,7 +27,7 @@ image:
   key: 70010c0a49406ef41c77d532.webp
   w: 800
   h: 513
-  credit: mattbuck ( category )
+  credit: mattbuck (category)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bayes%27_Theorem_MMB_01.jpg
   article: it:Teorema di Bayes

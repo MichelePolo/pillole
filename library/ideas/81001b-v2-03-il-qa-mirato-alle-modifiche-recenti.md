@@ -28,7 +28,7 @@ image:
   key: c60cb969f7f7f4dcd84953fb.webp
   w: 800
   h: 1964
-  credit: "Revision_controlled_project_visualization.svg : * Subversion_project_visualization.svg : Traced by User:Stannered , o…"
+  credit: "Revision_controlled_project_visualization.svg: * Subversion_project_visualization.svg: Traced by Stannered, o…"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
   article: it:Controllo versione

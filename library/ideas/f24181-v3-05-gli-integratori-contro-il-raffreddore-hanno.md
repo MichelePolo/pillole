@@ -26,7 +26,7 @@ image:
   key: f1dba528377575c47fb29483.webp
   w: 800
   h: 773
-  credit: Thomas Splettstoesser ( www.scistyle.com )
+  credit: Thomas Splettstoesser (www.scistyle.com)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Rhinovirus_isosurface.png
   article: en:Common cold

@@ -26,7 +26,7 @@ image:
   key: f09825d641035661b67936ef.webp
   w: 800
   h: 557
-  credit: US National Institute of Health (redrawn by en:User:Carl Henderson)
+  credit: US National Institute of Health (redrawn by Carl Henderson)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:HI-Virion-en-2.png
   article: it:HIV

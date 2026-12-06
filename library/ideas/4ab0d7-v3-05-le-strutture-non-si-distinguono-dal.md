@@ -28,7 +28,7 @@ image:
   key: ef78c4250bf7b5e8f90f5708.webp
   w: 348
   h: 387
-  credit: original picture taken by Andrej Bauer , cropped by romanm
+  credit: Andrej Bauer, cropped by romanm
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Reynolds_John_small.jpg
   article: en:John C. Reynolds

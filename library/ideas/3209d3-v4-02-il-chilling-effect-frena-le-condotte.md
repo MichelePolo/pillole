@@ -27,7 +27,7 @@ image:
   key: 018a22b1d6a6b7094eb7f1c6.webp
   w: 800
   h: 731
-  credit: Version 1 by Nohat (concept by Paullusmagnus ); Wikimedia.
+  credit: Version 1 by Nohat (concept by Paullusmagnus); Wikimedia.
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
   article: it:Wikipedia

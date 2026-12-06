@@ -27,7 +27,7 @@ image:
   key: 0739e931d0a49b2847ed7242.webp
   w: 800
   h: 600
-  credit: User:IlyaHaykinson
+  credit: IlyaHaykinson
   license: CC BY-SA 1.0
   page: https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Tierra_del_Fuego.jpg
   article: it:Costruzione di nicchia

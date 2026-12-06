@@ -27,7 +27,7 @@ image:
   key: 1086af1e5777da39d066503b.webp
   w: 800
   h: 640
-  credit: "File:Difference DNA RNA-DE.svg : Sponk / *translation: Sponk"
+  credit: "File:Difference DNA RNA-DE.svg: Sponk / *translation: Sponk"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world

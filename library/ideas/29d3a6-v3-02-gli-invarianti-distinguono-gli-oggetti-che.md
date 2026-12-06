@@ -26,7 +26,7 @@ image:
   key: ea77fd00640cbb7a5aa9b4f6.webp
   w: 800
   h: 793
-  credit: Owen Jones , uploaded to the English Wikipedia by w:en:User:Dmharvey
+  credit: Owen Jones, uploaded to the English Wikipedia by w:en:User:Dmharvey
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wallpaper_group-p2-3.jpg
   article: en:Invariant (mathematics)

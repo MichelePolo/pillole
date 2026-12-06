@@ -28,7 +28,7 @@ image:
   key: 50dbcc220adfdd6a5b2b81b4.webp
   w: 800
   h: 1120
-  credit: William Byrd ( ca. 1540-4 - 1623), composer
+  credit: William Byrd (ca. 1540-4 - 1623), composer
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:William_Byrd_Mass_for_4_Voices_Kyrie_score.png
   article: en:Mass for Four Voices

@@ -27,7 +27,7 @@ image:
   key: 08860284b3515d0f002ec1e7.webp
   w: 800
   h: 1109
-  credit: en:User:Pealco
+  credit: Pealco
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jerry_Fodor.jpg
   article: en:Jerry Fodor

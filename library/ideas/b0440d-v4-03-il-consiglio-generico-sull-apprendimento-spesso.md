@@ -28,7 +28,7 @@ image:
   key: f37d8c543046c7deced4abbb.webp
   w: 800
   h: 565
-  credit: Darrin A Thompson ; Jeffrey Wheeler
+  credit: Darrin A Thompson; Jeffrey Wheeler
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Haskell-Logo.svg
   article: it:Haskell (linguaggio di programmazione)

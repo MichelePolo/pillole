@@ -28,7 +28,7 @@ image:
   key: b91bacd9308617eacb3f579c.webp
   w: 800
   h: 889
-  credit: "derivative work: Pbroks13 Elliptic_curve_simple.png : Created by Sean κ . + 23:33, 27 May 2005 (UTC)"
+  credit: "derivative work: Pbroks13 Elliptic_curve_simple.png: Created by Sean κ. + 23:33, 27 May 2005 (UTC)"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.svg
   article: en:Elliptic-curve cryptography

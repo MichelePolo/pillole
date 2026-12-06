@@ -28,7 +28,7 @@ image:
   key: c88e564448d2ae5d40bad4c1.webp
   w: 800
   h: 1253
-  credit: Friedrich Engels , Karl Marx
+  credit: Friedrich Engels, Karl Marx
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Communist-manifesto.png
   article: it:Manifesto del Partito Comunista

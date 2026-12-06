@@ -26,7 +26,7 @@ image:
   key: 2e4d1cc03377b71c0564fa96.webp
   w: 800
   h: 970
-  credit: Photo portrait credited to "Talbot" (though not on original dust jacket). Published by the Bobbs-Merrill Company .
+  credit: Photo portrait credited to "Talbot" (though not on original dust jacket). Published by the Bobbs-Merrill Company.
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg
   article: it:Ayn Rand

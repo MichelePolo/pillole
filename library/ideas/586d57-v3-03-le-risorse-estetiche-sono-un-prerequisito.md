@@ -27,7 +27,7 @@ image:
   key: 88c6bd9eb2577d9cb8e6ce31.webp
   w: 800
   h: 833
-  credit: Lars Klintwall Malmqvist ( Larsklintwallmalmqvist )
+  credit: Lars Klintwall Malmqvist (Larsklintwallmalmqvist)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg
   article: en:Hygiene

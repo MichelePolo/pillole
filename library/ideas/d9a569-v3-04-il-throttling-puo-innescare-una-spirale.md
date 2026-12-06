@@ -26,7 +26,7 @@ image:
   key: 416a59b58f3b6bd7bd460673.webp
   w: 800
   h: 464
-  credit: Georg Wiora ( Dr. Schorsch )
+  credit: Georg Wiora (Dr. Schorsch)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Meta-stability.svg
   article: en:Metastability

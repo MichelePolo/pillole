@@ -26,7 +26,7 @@ image:
   key: 5fbcc07269ec21f8db7ed867.webp
   w: 394
   h: 523
-  credit: No machine-readable author provided. SiGarb assumed (based on copyright claims).
+  credit: SiGarb
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kyrgyz_Manaschi,_Karakol.jpg
   article: en:Oral tradition

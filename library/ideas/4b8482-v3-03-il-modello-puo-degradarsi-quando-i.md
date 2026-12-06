@@ -27,7 +27,7 @@ image:
   key: 4b8c67fa76dbc2341d0e9713.webp
   w: 800
   h: 800
-  credit: L'utente che ha caricato in origine il file è stato Thetawave di Wikipedia in tedesco
+  credit: Thetawave di Wikipedia in tedesco
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Klassierung.svg
   article: it:Classificazione statistica

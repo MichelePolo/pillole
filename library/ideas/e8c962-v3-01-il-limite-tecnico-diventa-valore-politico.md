@@ -28,7 +28,7 @@ image:
   key: d624c4c4b0443f15d485941f.webp
   w: 800
   h: 581
-  credit: Myself (Max Smith) (Error fix & Mag stripes by User:Janke )
+  credit: Myself (Max Smith) (Error fix & Mag stripes by Janke)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:8mm_and_super8.png
   article: en:Super 8 film

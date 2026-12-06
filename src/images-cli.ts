@@ -8,7 +8,7 @@ import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { costUsd, IDEAS_DIR, MODEL } from './config.js';
 import { analyzeImage, type ImageHints } from './images-focus.js';
-import { resolveImage, UA, type ImageMeta } from './images.js';
+import { cleanCredit, resolveImage, UA, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
 import { IMAGES_CACHE, imageUrl, uploadImages } from './images-upload.js';
 import { loadIdeas, setFrontKeys, type IdeaFile } from './markdown.js';
@@ -29,6 +29,7 @@ const { values } = parseArgs({
     model: { type: 'string', default: MODEL },
     reject: { type: 'string' }, // id separati da virgole: immagini tolte in revisione
     hints: { type: 'boolean', default: false }, // calcola focus e bg per le immagini che non li hanno
+    credits: { type: 'boolean', default: false }, // ripulisce i crediti già salvati con le regole attuali di cleanCredit
     reason: { type: 'string', default: 'tolta in revisione' },
   },
 });
@@ -45,6 +46,26 @@ if (values.reject) {
   const missing = [...ids].filter((id) => !found.some((i) => i.meta.id === id));
   console.log(`${found.length} immagini tolte${missing.length ? ` · id non trovati: ${missing.join(', ')}` : ''}`);
   process.exit(missing.length ? 1 : 0);
+}
+// Con --credits: le regole di cleanCredit cambiano (dicembre 2026: «This image was created by me,
+// X», «User:X», email): si riapplicano ai crediti già salvati, senza riscaricare nulla da Commons.
+// Un credito già pulito resta uguale, quindi si può ripetere.
+if (values.credits) {
+  let changed = 0;
+  for (const idea of await loadIdeas()) {
+    const img = idea.meta.image;
+    if (!img) continue;
+    const credit = cleanCredit(img.credit);
+    if (credit === img.credit || !credit) continue;
+    changed++;
+    if (values['dry-run']) console.log(`${img.credit}\n  → ${credit}`);
+    else {
+      const file = path.join(IDEAS_DIR, idea.path);
+      await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image: { ...img, credit } }));
+    }
+  }
+  console.log(`${changed} crediti ripuliti${values['dry-run'] ? ' (prova a secco)' : ''}`);
+  process.exit(0);
 }
 const dryHints = values['dry-run'];
 // Con --hints: il punto di fuoco e il colore di fondo (images-focus.ts) per le immagini scelte

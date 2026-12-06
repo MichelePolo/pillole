@@ -27,7 +27,7 @@ image:
   key: 6d4a1f25ac8c9509f2f22411.webp
   w: 420
   h: 565
-  credit: L'utente che ha caricato in origine il file è stato Tobia Gorrio di Wikipedia in italiano
+  credit: Tobia Gorrio di Wikipedia in italiano
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Arrigo_Boito_anziano.jpg
   article: it:Arrigo Boito

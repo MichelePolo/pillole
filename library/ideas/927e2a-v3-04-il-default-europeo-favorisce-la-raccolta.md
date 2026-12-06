@@ -25,7 +25,7 @@ image:
   key: b31b81d6ca7bd3effbd512b3.webp
   w: 800
   h: 533
-  credit: User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zsco…
+  credit: Verdy p, -xfi-, Paddu, Nightstallion, Funakoshi, Jeltz, Dbenbenn, Zsco…
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
   article: en:Directive on Copyright in the Digital Single Market

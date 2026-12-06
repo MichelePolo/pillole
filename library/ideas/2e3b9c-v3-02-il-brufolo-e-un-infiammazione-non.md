@@ -26,7 +26,7 @@ image:
   key: c58bcf03055a93aafe2cc3c4.webp
   w: 666
   h: 454
-  credit: Nessun autore leggibile automaticamente. Ellywa presunto (secondo quanto affermano i diritti d'autore).
+  credit: Ellywa
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Akne-jugend.jpg
   article: it:Acne

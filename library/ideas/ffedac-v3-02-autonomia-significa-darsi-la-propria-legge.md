@@ -28,7 +28,7 @@ image:
   key: f28adcd234ebc335fe042518.webp
   w: 779
   h: 1058
-  credit: user:shakko
+  credit: shakko
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Sophocles_pushkin.jpg
   article: it:Sofocle

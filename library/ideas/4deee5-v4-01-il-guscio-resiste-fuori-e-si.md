@@ -26,7 +26,7 @@ image:
   key: 33eaaf0a91fa78499766cee6.webp
   w: 800
   h: 640
-  credit: JJ Harrison ( https://www.jjharrison.com.au/ )
+  credit: JJ Harrison (https://www.jjharrison.com.au/)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg
   article: it:Dromaius novaehollandiae

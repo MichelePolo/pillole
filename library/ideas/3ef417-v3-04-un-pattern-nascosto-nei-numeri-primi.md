@@ -25,7 +25,7 @@ image:
   key: da419e09bddab218d36eef84.webp
   w: 800
   h: 1021
-  credit: "Lamprotornis hildebrandti -Tanzania-8.jpg : Noel Feans derivative work: Snowmanradio"
+  credit: "Lamprotornis hildebrandti -Tanzania-8.jpg: Noel Feans derivative work: Snowmanradio"
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Lamprotornis_hildebrandti_-Tanzania-8-2c.jpg
   article: en:Starling

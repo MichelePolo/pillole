@@ -26,7 +26,7 @@ image:
   key: d2c3c5a29b1d52ef67a68ef6.webp
   w: 700
   h: 669
-  credit: User:Mattes
+  credit: Mattes
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Notiz.JPG
   article: it:Appunto

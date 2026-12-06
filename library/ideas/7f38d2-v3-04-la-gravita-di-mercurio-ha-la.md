@@ -24,7 +24,7 @@ image:
   key: badbc290b3ea72b639f26140.webp
   w: 800
   h: 327
-  credit: "Terrestrial_planet_size_comparisons.jpg : wikipedia user Brian0918 derivative work: Weirdoinventor"
+  credit: "Terrestrial_planet_size_comparisons.jpg: wikipedia user Brian0918 derivative work: Weirdoinventor"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:5_Terrestrial_planets_size_comparison.png
   article: en:Geology of solar terrestrial planets

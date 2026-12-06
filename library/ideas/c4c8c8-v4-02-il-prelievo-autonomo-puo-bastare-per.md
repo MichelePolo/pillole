@@ -24,7 +24,7 @@ image:
   key: 131abd70e39d2e9dc3f27a4d.webp
   w: 800
   h: 638
-  credit: "Deposition authors: Bishop, B., Dasgupta, J., Chen, X.S.; visualization author: User:Astrojan"
+  credit: "Deposition authors: Bishop, B., Dasgupta, J., Chen, X.S.; visualization author: Astrojan"
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:2r5k.jpg
   article: en:Human papillomavirus infection

@@ -28,7 +28,7 @@ image:
   key: 3d9c065ffcf3605127d20a15.webp
   w: 800
   h: 800
-  credit: Wikimol , Dschwen
+  credit: Wikimol, Dschwen
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lorenz_attractor_yb.svg
   article: en:Chaos theory

@@ -27,7 +27,7 @@ image:
   key: 6f4283c2723dc78ac5fd8bb9.webp
   w: 800
   h: 494
-  credit: Kabelleger / David Gubler ( http://www.bahnbilder.ch ).
+  credit: Kabelleger / David Gubler (http://www.bahnbilder.ch).
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg
   article: en:Snow

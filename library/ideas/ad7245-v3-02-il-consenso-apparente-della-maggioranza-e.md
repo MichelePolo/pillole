@@ -28,7 +28,7 @@ image:
   key: 85ec1d321e041ad6ac74b92d.webp
   w: 800
   h: 1039
-  credit: User:RadioFan
+  credit: RadioFan
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Voter_poll.jpg
   article: en:Opinion poll

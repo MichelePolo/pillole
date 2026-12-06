@@ -28,7 +28,7 @@ image:
   key: 5b44ee3997944535eda038d3.webp
   w: 800
   h: 400
-  credit: Orionist , previous versions by Makaristos , Mysid , etc.
+  credit: Orionist, previous versions by Makaristos, Mysid, etc.
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg
   article: it:Stato di Palestina

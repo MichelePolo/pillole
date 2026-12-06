@@ -28,7 +28,7 @@ image:
   key: 1c210b7ce53c3273352fe747.webp
   w: 576
   h: 720
-  credit: The original uploader was DickClarkMises at English Wikipedia .
+  credit: DickClarkMises (English Wikipedia)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg
   article: en:Friedrich Hayek

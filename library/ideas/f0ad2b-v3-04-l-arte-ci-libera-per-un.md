@@ -27,7 +27,7 @@ image:
   key: af993eeef5dff87260522d77.webp
   w: 485
   h: 777
-  credit: "Originally uploaded by User: (Transferred by Esculapio )"
+  credit: Originally uploaded by (Transferred by Esculapio)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Schop_welt_2ed.jpg
   article: it:Il mondo come volontà e rappresentazione

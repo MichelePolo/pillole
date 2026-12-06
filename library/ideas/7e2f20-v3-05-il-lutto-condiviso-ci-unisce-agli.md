@@ -25,7 +25,7 @@ image:
   key: 19bd0c28d39164e209f1fcde.webp
   w: 600
   h: 800
-  credit: Ion Chibzii from Chisinau. , Moldova.
+  credit: Ion Chibzii from Chisinau., Moldova.
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Grief_-_old_woman_(70-ies).jpg
   article: en:Grief

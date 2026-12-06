@@ -27,7 +27,7 @@ image:
   key: 66090713d12a1c896ad384c6.webp
   w: 800
   h: 263
-  credit: "The original uploader was Kbradnam at English Wikipedia . ( Original text: Zeynep F. Altun, Editor of www.wormatlas.o…"
+  credit: "The original uploader was Kbradnam at English Wikipedia. (Original text: Zeynep F. Altun, Editor of www.wormatlas.o…"
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg
   article: en:Caenorhabditis elegans

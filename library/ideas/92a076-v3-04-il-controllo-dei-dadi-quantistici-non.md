@@ -30,7 +30,7 @@ image:
   key: a2269f9f56347e71d9b45559.webp
   w: 800
   h: 1123
-  credit: Autore sconosciuto , credited to Transocean Berlin (see imprint in the lower right corner)
+  credit: Autore sconosciuto, credited to Transocean Berlin (see imprint in the lower right corner)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg
   article: it:Meccanica quantistica

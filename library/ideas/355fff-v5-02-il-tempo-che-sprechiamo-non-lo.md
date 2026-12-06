@@ -27,7 +27,7 @@ image:
   key: 18ed77831a7e9dc410235d77.webp
   w: 800
   h: 833
-  credit: This image was created by me, Booyabazooka
+  credit: Booyabazooka
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
   article: it:Cubo di Rubik

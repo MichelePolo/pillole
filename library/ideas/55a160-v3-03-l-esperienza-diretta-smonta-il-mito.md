@@ -26,7 +26,7 @@ image:
   key: fc250d4febd0603ab1d8d065.webp
   w: 800
   h: 1314
-  credit: The original uploader was Chick Bowen at English Wikipedia .
+  credit: Chick Bowen (English Wikipedia)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Moby-Dick_FE_title_page.jpg
   article: en:Moby-Dick

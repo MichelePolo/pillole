@@ -26,7 +26,7 @@ image:
   key: a02de05c1c7ce6b23a51e900.webp
   w: 800
   h: 579
-  credit: "© 2005 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]"
+  credit: © 2005 by Tomasz Sienicki
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Ognisko_ubt_0126.jpeg
   article: en:Smoke

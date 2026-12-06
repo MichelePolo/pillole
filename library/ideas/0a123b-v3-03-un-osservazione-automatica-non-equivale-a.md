@@ -27,7 +27,7 @@ image:
   key: 065f83e36bff4e59265ede97.webp
   w: 800
   h: 698
-  credit: Thomas Splettstoesser ( www.scistyle.com )
+  credit: Thomas Splettstoesser (www.scistyle.com)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Reverse_transcriptase_3KLF_labels.png
   article: en:Reverse transcriptase

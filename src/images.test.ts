@@ -37,6 +37,32 @@ test('crediti ripuliti', () => {
   assert.equal(cleanCredit('This work is licensed under the Government of Japan Standard Terms'), '');
 });
 
+test('crediti: le formule fisse di Commons lasciano solo il nome', () => {
+  const cases: [string, string][] = [
+    ['This image was created by me, Booyabazooka', 'Booyabazooka'],
+    ['Photo taken by User:ZeroOne', 'ZeroOne'],
+    ['photography taken by Christophe.Finot', 'Christophe.Finot'],
+    ['This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me', 'Timothy A. Gonsalves.'],
+    ['No machine-readable author provided. SiGarb assumed (based on copyright claims).', 'SiGarb'],
+    ["Nessun autore leggibile automaticamente. Robin S presunto (secondo quanto affermano i diritti d'autore).", 'Robin S'],
+    ['The original uploader was Andwhatsnext at English Wikipedia .', 'Andwhatsnext (English Wikipedia)'],
+    ["L'utente che ha caricato in origine il file è stato Adriano di Wikipedia in italiano", 'Adriano di Wikipedia in italiano'],
+    ['en:User:Pealco', 'Pealco'],
+    ['File:BrainCaudatePutamen.svg : User:Leevanjackson Derivative work: User:SUM1', 'File:BrainCaudatePutamen.svg: Leevanjackson Derivative work: SUM1'],
+    ['Wykis ( discussione · contributi )', 'Wykis'],
+    ['NASA , ESA , J. Hester ( ASU )', 'NASA, ESA, J. Hester (ASU)'],
+    ['Rademacher, Anne ( ); Huseynov, Alik ( )', 'Rademacher, Anne; Huseynov, Alik'],
+    ['https://wellcomeimages.org/a/b.jpg Gallery: https://wellcomeimages.org/x', 'wellcomeimages.org'],
+  ];
+  for (const [raw, want] of cases) assert.equal(cleanCredit(raw), want, raw);
+});
+
+test('crediti: niente indirizzi email, e riapplicare la pulizia non cambia nulla', () => {
+  assert.equal(cleanCredit('© 2010 by Tomasz Sienicki [user: tsca , mail: nome at esempio.com]'), '© 2010 by Tomasz Sienicki');
+  for (const t of ['Autore sconosciuto', 'Bundesarchiv, Bild 183 / Autore sconosciuto / CC-BY-SA 3.0', 'Fotografo Autore sconosciuto', 'Booyabazooka'])
+    assert.equal(cleanCredit(t), t, t);
+});
+
 test('soggetti', () => {
   assert.deepEqual(parseSubject('it:Otto Dix'), { lang: 'it', title: 'Otto Dix' });
   assert.deepEqual(parseSubject(' en:Metropolis (Dix) '), { lang: 'en', title: 'Metropolis (Dix)' });

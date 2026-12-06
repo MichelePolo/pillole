@@ -26,7 +26,7 @@ image:
   key: c5a36e4a0eae49aad5b8b28a.webp
   w: 800
   h: 510
-  credit: Justin Liu ( JJLiu112 )
+  credit: Justin Liu (JJLiu112)
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:World_inflation_rate.png
   article: en:Inflation

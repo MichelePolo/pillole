@@ -26,7 +26,7 @@ image:
   key: 3ea7d1efc39ac8c5859eef80.webp
   w: 800
   h: 533
-  credit: "Д.Ильин : vectorization"
+  credit: "Д.Ильин: vectorization"
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Bragg_Curve_for_Alphas_in_Air-PT-en.svg
   article: en:Bragg peak

@@ -27,7 +27,7 @@ image:
   key: e10117aaab813da5c07cd438.webp
   w: 800
   h: 1125
-  credit: Autore sconosciuto ; Restored by Yann Forget and Adam Cuerden
+  credit: Autore sconosciuto; Restored by Yann Forget and Adam Cuerden
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg
   article: it:Edgar Allan Poe

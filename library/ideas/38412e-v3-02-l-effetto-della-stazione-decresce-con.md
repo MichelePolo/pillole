@@ -27,7 +27,7 @@ image:
   key: 9d0306a76f576790a308ab0b.webp
   w: 800
   h: 643
-  credit: "Original PNG : User:Bernese media , User:BIL 2011 SVG version: User:Akwa and others (see the history & the source file)"
+  credit: "Original PNG: Bernese media, BIL 2011 SVG version: Akwa and others (see the history & the source file)"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:High_Speed_Railroad_Map_of_Europe.svg
   article: it:Alta velocità ferroviaria

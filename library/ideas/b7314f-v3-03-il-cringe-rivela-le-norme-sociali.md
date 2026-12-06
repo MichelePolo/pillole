@@ -27,7 +27,7 @@ image:
   key: 63403ed6c7bc3faa1ede5332.webp
   w: 800
   h: 623
-  credit: Nessun autore leggibile automaticamente. Xqno presunto (secondo quanto affermano i diritti d'autore).
+  credit: Xqno
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Normas.JPG
   article: it:Norma (scienze sociali)

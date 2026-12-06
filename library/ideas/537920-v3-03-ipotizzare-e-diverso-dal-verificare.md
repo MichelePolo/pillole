@@ -25,7 +25,7 @@ image:
   key: 94cd4340d7e558ad04985fac.webp
   w: 711
   h: 1280
-  credit: User:JoJan
+  credit: JoJan
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Galileo_Galilei01.jpg
   article: it:Metodo scientifico

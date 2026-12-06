@@ -26,7 +26,7 @@ image:
   key: 046447dcff9482e49eb5adda.webp
   w: 409
   h: 559
-  credit: The original uploader was Andwhatsnext at English Wikipedia .
+  credit: Andwhatsnext (English Wikipedia)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
   article: en:Autism

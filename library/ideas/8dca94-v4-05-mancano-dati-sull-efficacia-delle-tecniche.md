@@ -26,7 +26,7 @@ image:
   key: 881a80b34b7a2acf8591e696.webp
   w: 800
   h: 619
-  credit: User:Mas3cf
+  credit: Mas3cf
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg
   article: en:Wolf

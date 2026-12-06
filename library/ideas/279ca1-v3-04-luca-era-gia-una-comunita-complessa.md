@@ -26,7 +26,7 @@ image:
   key: 049db40030bfb28e112f0297.webp
   w: 800
   h: 458
-  credit: User:Crion
+  credit: Crion
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Phylogenetic_Tree_of_Life.png
   article: en:Last universal common ancestor

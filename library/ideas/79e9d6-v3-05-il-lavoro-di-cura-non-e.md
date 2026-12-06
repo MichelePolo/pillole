@@ -25,7 +25,7 @@ image:
   key: e83fd60dbe17ef562f503faa.webp
   w: 800
   h: 1055
-  credit: "https://wellcomeimages.org/indexplus/obf_images/ce/f5/b53448d2565ed09020c3628ff448.jpg Gallery: https://wellcomeimage…"
+  credit: wellcomeimages.org
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:A_female_servant_holds_a_small_child_whilst_its_fashionably_Wellcome_V0015091.jpg
   article: it:Lavoro di cura

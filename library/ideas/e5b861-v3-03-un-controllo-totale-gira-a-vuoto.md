@@ -26,7 +26,7 @@ image:
   key: 1df902e2771bce9909a2f7ca.webp
   w: 570
   h: 798
-  credit: "Re-cropped derivative work: Burn t Burroughs1983_cropped.jpg : Chuck Patch"
+  credit: "Re-cropped derivative work: Burn t Burroughs1983_cropped.jpg: Chuck Patch"
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Burroughs1983_crop_b.jpg
   article: en:William S. Burroughs

@@ -25,7 +25,7 @@ image:
   key: edf451d5d54d030ff41ed557.webp
   w: 800
   h: 800
-  credit: No machine-readable author provided. Conscious assumed (based on copyright claims).
+  credit: Conscious
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis

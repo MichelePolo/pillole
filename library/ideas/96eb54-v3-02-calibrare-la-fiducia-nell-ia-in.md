@@ -30,7 +30,7 @@ image:
   key: 58d65d46862fe58e30d98c72.webp
   w: 800
   h: 1011
-  credit: "https://wellcomeimages.org/indexplus/obf_images/bf/07/51bd4493d65a58cc88f0b9c66376.jpg Gallery: https://wellcomeimage…"
+  credit: wellcomeimages.org
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:The_eye_of_God,_the_hand_of_God_and_the_Sacred_Heart._Stippl_Wellcome_V0035661.jpg
   article: it:Fiducia

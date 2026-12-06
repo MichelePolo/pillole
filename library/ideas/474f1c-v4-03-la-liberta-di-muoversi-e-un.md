@@ -26,7 +26,7 @@ image:
   key: 048901b5e94263443e0eb039.webp
   w: 800
   h: 600
-  credit: Federico Espiño ( federicogabriel92 )
+  credit: Federico Espiño (federicogabriel92)
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Stray_Dog_Pixabay.jpg
   article: it:Randagismo

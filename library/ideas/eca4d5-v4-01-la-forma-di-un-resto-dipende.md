@@ -25,7 +25,7 @@ image:
   key: d5cc0473433469f3422029f3.webp
   w: 800
   h: 800
-  credit: NASA , ESA , J. Hester and A. Loll (Arizona State University)
+  credit: NASA, ESA, J. Hester and A. Loll (Arizona State University)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
   article: en:Supernova remnant

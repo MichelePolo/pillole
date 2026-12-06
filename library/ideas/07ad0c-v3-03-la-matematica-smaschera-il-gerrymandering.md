@@ -26,7 +26,7 @@ image:
   key: 74e19a4a8a813ca1e2d4ba42.webp
   w: 800
   h: 491
-  credit: Vale93b (original by Steve Nass )
+  credit: Vale93b (original by Steve Nass)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Schema_di_Gerrymandering.svg
   article: it:Gerrymandering

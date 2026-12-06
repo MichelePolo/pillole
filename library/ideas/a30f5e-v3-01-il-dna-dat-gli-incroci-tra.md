@@ -26,7 +26,7 @@ image:
   key: 9b33fcb948613e3b38c0bec4.webp
   w: 800
   h: 533
-  credit: This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I wou…
+  credit: Timothy A. Gonsalves.
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg
   article: en:Ladakh

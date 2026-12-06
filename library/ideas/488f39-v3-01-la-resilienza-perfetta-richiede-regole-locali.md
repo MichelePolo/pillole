@@ -26,7 +26,7 @@ image:
   key: e0fb04cc6297484f2e832882.webp
   w: 800
   h: 600
-  credit: The original uploader was Redfox hq at Romanian Wikipedia .
+  credit: Redfox hq (Romanian Wikipedia)
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:ASR9006.jpg
   article: en:Router (computing)

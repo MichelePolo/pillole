@@ -27,7 +27,7 @@ image:
   key: 98c41db2fa262ef7c6727f24.webp
   w: 800
   h: 903
-  credit: Italian translation by user LoStrangolatore . Original diagram, namely File:Compiler.svg , by user Surachit . That is…
+  credit: Italian translation by user LoStrangolatore. Original diagram, namely File:Compiler.svg, by user Surachit. That is…
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Compiler-it.svg
   article: it:Compilatore

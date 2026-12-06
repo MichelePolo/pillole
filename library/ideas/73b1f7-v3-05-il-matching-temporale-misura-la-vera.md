@@ -28,7 +28,7 @@ image:
   key: 2422799000cbfad48e846b55.webp
   w: 625
   h: 510
-  credit: "top left: File:Tauernwindpark.jpg : Kwerdenker top right: File:NesjavellirPowerPlant edit2.jpg : Gretar Ívarsson – Ed…"
+  credit: "top left: File:Tauernwindpark.jpg: Kwerdenker top right: File:NesjavellirPowerPlant edit2.jpg: Gretar Ívarsson – Ed…"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Energiaberriztagarriak.jpg
   article: it:Fonti di energia rinnovabili

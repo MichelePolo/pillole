@@ -25,7 +25,7 @@ image:
   key: a8e4f290fc4a88180e19083a.webp
   w: 800
   h: 800
-  credit: User:Thiagovscoelho
+  credit: Thiagovscoelho
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Logical_positivists_collage_free.png
   article: en:Carl Gustav Hempel

@@ -27,7 +27,7 @@ image:
   key: 0ee1bf84760c680ff292f000.webp
   w: 800
   h: 600
-  credit: WhisperToMe ( WhisperToMe )
+  credit: WhisperToMe (WhisperToMe)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:HarrisCoJuvenileDetentionCenter.JPG
   article: en:Youth detention center
