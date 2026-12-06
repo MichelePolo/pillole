@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/MichelePolo/pillole/compare/v0.2.4...v0.2.5) (2026-12-06)
+
+
+### Features
+
+* **immagini:** crediti delle immagini senza formule fisse né email ([#105](https://github.com/MichelePolo/pillole/issues/105)) ([c3b9d1d](https://github.com/MichelePolo/pillole/commit/c3b9d1d5bb24b6093655db7bf09135a856eeaed3))
+
 ## [0.2.4](https://github.com/MichelePolo/pillole/compare/v0.2.3...v0.2.4) (2026-12-06)
 
 
