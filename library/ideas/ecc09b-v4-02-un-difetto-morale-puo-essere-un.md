@@ -1,0 +1,29 @@
+---
+id: ecc09b-v4-02-un-difetto-morale-puo-essere-un
+lang: it
+kind: concetto
+topics:
+  - filosofia
+  - arte
+subtopics:
+  - etica
+source:
+  id: ecc09b41bb25
+  lang: en
+  title: Art and Ethical Value
+  author: Stear, Nils-Hennes
+  site: plato.stanford.edu
+  url: https://plato.stanford.edu/entries/art-ethical-value/
+anchor: Failing to secure uptake, then, is an aesthetic defect in an artwork
+anchor_check: exact
+quiz:
+  q: Perché un difetto morale può diventare anche un difetto estetico?
+  a: Perché può impedire al pubblico di rispondere come l'opera richiede, facendola fallire sul suo stesso terreno.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.310Z
+---
+
+# Un difetto morale può essere un difetto estetico
+
+Il filosofo Noël Carroll osserva che molte opere cercano di suscitare una risposta nel pubblico: una tragedia vuole commuovere, una commedia vuole far ridere. Se il pubblico non si lascia coinvolgere, l'opera fallisce sul proprio terreno. Quando la causa del fallimento è morale, perché l'opera chiede di condividere una prospettiva sbagliata, il difetto etico diventa anche un difetto artistico. ==Il valore morale può quindi incidere sulla qualità estetica== di un'opera, senza che essa debba essere moralistica.

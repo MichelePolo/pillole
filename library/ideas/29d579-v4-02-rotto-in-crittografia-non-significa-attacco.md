@@ -1,0 +1,28 @@
+---
+id: 29d579-v4-02-rotto-in-crittografia-non-significa-attacco
+lang: it
+kind: concetto
+topics:
+  - tecnologia
+subtopics:
+  - privacy-sicurezza
+source:
+  id: 29d579945f5f
+  lang: en
+  title: Cryptography rumors are getting more specific
+  author: John
+  site: John D. Cook | Applied Mathematics Consulting
+  url: https://www.johndcook.com/blog/2026/12/05/dlp-attack/
+anchor: they mean that it doesn’t provide as much security as initially believed
+anchor_check: exact
+quiz:
+  q: Cosa significa, per i crittografi, dire che un sistema è rotto?
+  a: Che offre meno sicurezza di quanto si credeva, non che esista un attacco senza sforzo.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.324Z
+---
+
+# “Rotto” in crittografia non significa attacco immediato
+
+In crittografia dire che un sistema è “rotto” non vuol dire che qualcuno possa violarlo senza sforzo. Significa piuttosto che il sistema offre meno sicurezza di quanto si credesse in precedenza. ==Il termine va letto con questa precisione==, perché i crittografi sono una categoria molto prudente nel linguaggio. Per valutare una notizia di questo tipo bisogna chiedersi quanto costerebbe davvero un attacco, non fermarsi alla parola “rotto”.

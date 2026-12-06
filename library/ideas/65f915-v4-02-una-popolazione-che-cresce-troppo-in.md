@@ -1,0 +1,30 @@
+---
+id: 65f915-v4-02-una-popolazione-che-cresce-troppo-in
+lang: it
+kind: dato
+topics:
+  - storia
+  - matematica
+subtopics:
+  - storia-della-scienza
+  - probabilita-statistica
+source:
+  id: 65f915ab9fa2
+  lang: it
+  title: "La fine dell’uomo sapiens: il saggio di Pino Aprile sull’IA"
+  author: Michele Ciavarella
+  site: Scienza in rete
+  url: https://www.scienzainrete.it/articoli/fine-uomo-sapiens-pino-aprile/
+anchor: la popolazione mondiale era cresciuta più in fretta di una curva esponenziale
+anchor_check: exact
+quiz:
+  q: Che cosa resta quasi costante nell'equazione di von Foerster e dei suoi colleghi?
+  a: Il prodotto tra la popolazione e il tempo che manca al giorno del giudizio, intorno ai cento miliardi.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.421Z
+---
+
+# Una popolazione che cresce troppo in fretta ha un limite
+
+Nel 1960 Heinz von Foerster, Patricia Mora e Lawrence Amiot pubblicarono su Science un articolo che interpolava i dati storici sulla popolazione mondiale. Mostravano una crescita più rapida di una curva esponenziale, tanto da rendere la popolazione infinita in una data futura. Nella loro equazione, il prodotto tra popolazione e tempo che manca al giorno del giudizio resta quasi costante, intorno ai cento miliardi. Il risultato è provocatorio, e i demografi ne discutono le ipotesi.

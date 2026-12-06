@@ -1,0 +1,30 @@
+---
+id: a0daaa-v4-03-gli-stati-alterati-rivelano-la-struttura
+lang: it
+kind: metodo
+topics:
+  - filosofia
+  - psicologia
+subtopics:
+  - epistemologia
+  - neuroscienze
+source:
+  id: a0daaa8b0a63
+  lang: en
+  title: What altered states reveal about the shape of the mind
+  author: Webb Wright
+  site: Aeon
+  url: https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
+anchor: Through the study of altered states, one discovers the fine structure of the human phenomenal self-model
+anchor_check: missing
+quiz:
+  q: Perché gli stati alterati sono utili allo studio della mente, secondo Metzinger?
+  a: Perché permettono di scoprire la struttura del modello fenomenico del sé e di integrare i resoconti in prima persona.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.398Z
+---
+
+# Gli stati alterati rivelano la struttura dell'io
+
+Secondo Metzinger, lo studio degli stati alterati di coscienza permette di scoprire la struttura fine del modello fenomenico del sé, cioè quanti strati lo compongono. Per lui, la ricerca scientifica dovrebbe quindi trattare i resoconti in prima persona come dati almeno pari alle misurazioni oggettive. ==Gli stati insoliti diventano così uno strumento per capire la mente, non solo un guasto da correggere.== Questo approccio punta a una visione più completa della coscienza umana.

@@ -1,0 +1,30 @@
+---
+id: a0daaa-v4-01-l-io-e-una-rappresentazione-costruita
+lang: it
+kind: concetto
+topics:
+  - filosofia
+  - psicologia
+subtopics:
+  - filosofia-della-mente
+  - neuroscienze
+source:
+  id: a0daaa8b0a63
+  lang: en
+  title: What altered states reveal about the shape of the mind
+  author: Webb Wright
+  site: Aeon
+  url: https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
+anchor: the ego is not an intrinsic fact of reality, like gravity or the speed of light
+anchor_check: near
+quiz:
+  q: Perché, secondo Metzinger, il senso dell'io non è un dato fisso della realtà?
+  a: Perché è una rappresentazione costruita dal cervello nel corso dell'evoluzione, utile a orientarsi nell'ambiente.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.397Z
+---
+
+# L'io è una rappresentazione costruita dal cervello
+
+Secondo il filosofo Thomas Metzinger, il senso di essere un io stabile e unitario non è un dato fisso della realtà, come la gravità. È piuttosto un modello che il cervello ha costruito nel corso dell'evoluzione per orientarsi nell'ambiente fisico e sociale. ==L'esperienza cosciente è quindi un tunnel attraverso la realtà, non un'immagine fedele di essa.== Capire questo significa vedere l'io come una costruzione e non come un'essenza.

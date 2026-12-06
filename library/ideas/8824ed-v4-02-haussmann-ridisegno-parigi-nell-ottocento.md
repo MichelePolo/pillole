@@ -1,0 +1,28 @@
+---
+id: 8824ed-v4-02-haussmann-ridisegno-parigi-nell-ottocento
+lang: it
+kind: storia
+topics:
+  - storia
+subtopics:
+  - storia-moderna
+source:
+  id: 8824ed81fe98
+  lang: en
+  title: "Masterpiece Story: Rooftops in the Snow by Gustave Caillebotte"
+  author: James W Singer
+  site: DailyArt Magazine
+  url: https://www.dailyartmagazine.com/winter-in-paris-gustave-caillebotte-rooftops-in-the-snow/
+anchor: The Paris we know today was created during the Second Empire by Baron Haussmann
+anchor_check: exact
+quiz:
+  q: Che cosa significa dire che la Parigi odierna è nata nel Secondo Impero?
+  a: Significa che gran parte della sua forma attuale deriva dalle demolizioni e ricostruzioni fatte in quel periodo.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.350Z
+---
+
+# Haussmann ridisegnò Parigi nell'Ottocento
+
+Tra il 1853 e il 1870, durante il Secondo Impero di Napoleone III, il prefetto della Senna Haussmann demolì quartieri sovraffollati e insalubri e ne costruì di nuovi, più ampi e igienici. Gran parte della Parigi che conosciamo oggi nasce da quella trasformazione. ==Le strade e i palazzi che attraversiamo oggi derivano da quel piano di demolizioni e ricostruzioni==. Anche nel dipinto Rooftops in the Snow di Caillebotte si riconoscono i tetti mansardati e le finestre a timpano tipici di quello stile architettonico.

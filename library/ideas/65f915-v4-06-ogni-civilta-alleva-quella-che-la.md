@@ -1,0 +1,32 @@
+---
+id: 65f915-v4-06-ogni-civilta-alleva-quella-che-la
+lang: it
+kind: concetto
+topics:
+  - storia
+  - filosofia
+subtopics:
+  - storia-moderna
+  - filosofia-della-tecnica
+source:
+  id: 65f915ab9fa2
+  lang: it
+  title: "La fine dell’uomo sapiens: il saggio di Pino Aprile sull’IA"
+  author: Michele Ciavarella
+  site: Scienza in rete
+  url: https://www.scienzainrete.it/articoli/fine-uomo-sapiens-pino-aprile/
+anchor: ogni epoca allevi al suo interno quella che la supererà
+anchor_check: exact
+quiz:
+  q: Quale esempio storico usa Marx per illustrare l'idea che una classe cresca dentro la società che la supererà?
+  a: La borghesia, cresciuta dentro la società feudale prima di rovesciarla.
+warnings:
+  - corpo di 57 parole (60-120)
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.424Z
+---
+
+# Ogni civiltà alleva quella che la supererà
+
+Aprile riprende l'intuizione secondo cui ogni epoca cresce al proprio interno la forza che la supererà. Marx la applicava alla borghesia, nata dentro la società feudale prima di rovesciarla. Nel libro questa idea si applica alla possibile civiltà delle macchine intelligenti, un ramo nuovo che potrebbe prendere il posto degli esseri umani. È un'ipotesi, non una certezza.

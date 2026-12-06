@@ -1,0 +1,30 @@
+---
+id: 518e97-v4-01-il-natale-domestico-deve-molto-a
+lang: it
+kind: storia
+topics:
+  - storia
+  - letteratura
+subtopics:
+  - storia-contemporanea
+  - classici
+source:
+  id: 518e971e0b87
+  lang: en
+  title: The Curious World of Winter Holidays
+  author: The Editors
+  site: JSTOR Daily
+  url: https://daily.jstor.org/editors-picks-winter-holidays/
+anchor: How did a religious celebration turn into a holiday that is all about home, family, and Christmas dinner?
+anchor_check: exact
+quiz:
+  q: Quale ruolo attribuisce l'articolo a Dickens nella trasformazione del Natale?
+  a: Lo collega al passaggio da celebrazione religiosa a festa centrata su casa, famiglia e cenone.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.190Z
+---
+
+# Il Natale domestico deve molto a Dickens
+
+Il Natale nasce come celebrazione religiosa, ma nel tempo è diventato soprattutto una festa della casa, della famiglia e della tavola imbandita. Secondo l'articolo, in questo passaggio Charles Dickens ha un ruolo importante. Le sue pagine hanno contribuito a dare alla festa un'immagine fatta di affetti domestici e di cene in famiglia. ==Il Natale come lo conosciamo deve molto alla letteratura==, non soltanto alla religione.

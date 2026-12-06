@@ -1,0 +1,30 @@
+---
+id: 85b5ae-v4-03-il-lavoro-manuale-dietro-le-grandi
+lang: it
+kind: concetto
+topics:
+  - arte
+  - storia
+subtopics:
+  - pittura-scultura
+  - storia-contemporanea
+source:
+  id: 85b5ae7e02b9
+  lang: en
+  title: Henri Rivière’s Thirty-Six Views of the Eiffel Tower (1888–1902)
+  author: Daisy Sainsbury
+  site: The Public Domain Review
+  url: https://publicdomainreview.org/collection/36-views-of-the-eiffel-tower
+anchor: the many hands that made the rapid-fire construction project possible
+anchor_check: exact
+quiz:
+  q: Chi sostituisce i pescatori di Hokusai nelle stampe di Rivière, e perché?
+  a: Gli operai e i lavoratori industriali, perché sono loro ad aver reso possibile la costruzione della torre.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.354Z
+---
+
+# Il lavoro manuale dietro le grandi opere
+
+Nelle stampe di Rivière non compaiono pescatori né raccoglitori di riso come in Hokusai, ma operai che trascinano merci, caricano battelli o lavorano appesi alle travi di ferro. Il soggetto è la fatica collettiva che ha reso possibile la costruzione della torre in poco più di due anni. Il monumento appare così come il risultato di molte mani, più che di un solo autore. ==Un'opera celebre nasce sempre dal lavoro di molte persone rimaste anonime==. Lo sguardo si sposta dall'oggetto celebrato a chi lo ha costruito, e questo vale ancora oggi per ogni grande opera pubblica.

@@ -1,0 +1,30 @@
+---
+id: 65f915-v4-05-la-tecnica-puo-indebolire-la-memoria
+lang: it
+kind: storia
+topics:
+  - filosofia
+  - psicologia
+subtopics:
+  - filosofia-della-tecnica
+  - apprendimento-memoria
+source:
+  id: 65f915ab9fa2
+  lang: it
+  title: "La fine dell’uomo sapiens: il saggio di Pino Aprile sull’IA"
+  author: Michele Ciavarella
+  site: Scienza in rete
+  url: https://www.scienzainrete.it/articoli/fine-uomo-sapiens-pino-aprile/
+anchor: la scrittura, invece di rafforzare la memoria, produrrà oblio
+anchor_check: exact
+quiz:
+  q: Che cosa temeva Thamus della scrittura secondo il Fedro?
+  a: Che la scrittura producesse oblio, indebolendo la memoria invece di rafforzarla.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.422Z
+---
+
+# La tecnica può indebolire la memoria
+
+Il timore che una tecnologia fiacchi la mente è antico. Nel Fedro di Platone il re egizio Thamus avverte il dio Theuth che la scrittura, invece di rafforzare la memoria, produrrà oblio. Lo stesso timore ritorna oggi davanti a strumenti che sollevano dalla fatica di pensare. ==La domanda decisiva è se la tecnica libera tempo per pensare o erode la capacità stessa di farlo.==

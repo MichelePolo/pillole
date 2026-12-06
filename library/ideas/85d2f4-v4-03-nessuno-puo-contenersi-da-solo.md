@@ -1,0 +1,28 @@
+---
+id: 85d2f4-v4-03-nessuno-puo-contenersi-da-solo
+lang: it
+kind: concetto
+topics:
+  - psicologia
+subtopics:
+  - psicologia-sociale
+source:
+  id: 85d2f44dc499
+  lang: it
+  title: "Tra trauma e thauma: contenere l’incontenibile, di Ugo Morelli"
+  author: Ugo Morelli
+  site: Le parole e le cose²
+  url: https://www.leparoleelecose.it/tra-trauma-e-thauma/
+anchor: Ognuno necessita di un contenitore soprattutto quando esercita una funzione di contenimento
+anchor_check: exact
+quiz:
+  q: Che cosa offre il terzo analitico a un terapeuta secondo il libro di Tatti?
+  a: Offre uno spazio mentale condiviso, nella supervisione e nel confronto tra colleghi, in cui vedere ciò che da solo non si vedrebbe.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.185Z
+---
+
+# Nessuno può contenersi da solo
+
+Secondo Ugo Morelli, nel libro di Giovanna Tatti la supervisione e il confronto tra colleghi introducono il concetto di terzo analitico: uno spazio mentale condiviso in cui il terapeuta può vedere ciò che da solo non riuscirebbe a vedere. Chi esercita una funzione di contenimento ha a sua volta bisogno di un contenitore. Le istituzioni professionali svolgono questo ruolo, aiutando a elaborare ansie e angosce.

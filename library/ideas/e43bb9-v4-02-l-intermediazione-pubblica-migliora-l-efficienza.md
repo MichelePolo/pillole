@@ -1,0 +1,28 @@
+---
+id: e43bb9-v4-02-l-intermediazione-pubblica-migliora-l-efficienza
+lang: it
+kind: concetto
+topics:
+  - economia
+subtopics:
+  - macroeconomia
+source:
+  id: e43bb9862d27
+  lang: it
+  title: "Anziani nella legge di bilancio: più risorse, risposte peggiori | C. Gori e L. Pelliccia"
+  author: Cristiano Gori
+  site: Lavoce.info
+  url: https://lavoce.info/archives/116415/anziani-nella-legge-di-bilancio-piu-risorse-risposte-peggiori/
+anchor: L’intermediazione del Ssn può invece migliorare l’efficienza
+anchor_check: exact
+quiz:
+  q: Perché l'intermediazione del Servizio sanitario può migliorare l'efficienza?
+  a: Perché riduce le prestazioni non necessarie e permette di stabilire chi ha più urgenza a fronte di risorse limitate.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.321Z
+---
+
+# L'intermediazione pubblica migliora l'efficienza sanitaria
+
+Secondo l'autore, il Servizio sanitario nazionale che filtra l'accesso alle prestazioni può aumentare l'efficienza. Questa intermediazione riduce il consumo di prestazioni non necessarie e permette, con risorse limitate, di decidere chi ha più urgenza. Non conta tanto massimizzare i volumi di prestazioni erogate, quanto governare insieme produzione e committenza per rispondere davvero ai bisogni. ==Una sanità che regola la domanda è più efficiente di una che si limita a pagare le prestazioni==. Il sistema di rimborsi privati, invece, non garantisce questa regia.

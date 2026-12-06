@@ -1,0 +1,28 @@
+---
+id: 344269-v4-01-guardare-tutto-rivela-cio-che-non
+lang: it
+kind: concetto
+topics:
+  - biologia
+subtopics:
+  - neuroscienze
+source:
+  id: 34426960e04e
+  lang: en
+  title: New imaging combo uncovers expanded threat-processing network
+  author: Sarah Thau
+  site: "The Transmitter: Neuroscience News and Perspectives"
+  url: https://www.thetransmitter.org/brain-imaging/new-imaging-combo-uncovers-expanded-threat-processing-network-in-drosophila/
+anchor: you discover new things, even about brain areas that you thought you knew so much about
+anchor_check: exact
+quiz:
+  q: Perché un approccio che osserva l'intero cervello può rivelare sorprese anche in aree già studiate?
+  a: Perché non si limita alle regioni e ai percorsi già ipotizzati, e quindi può trovare connessioni inattese.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.385Z
+---
+
+# Guardare tutto rivela ciò che non cercavamo
+
+La ricercatrice Marta Zlatic sostiene che un approccio senza ipotesi preconcette, che osserva l'intero cervello, fa emergere cose nuove anche in aree che si credevano già ben conosciute. ==Chi osserva tutto trova ciò che non sapeva di cercare==, anche dove pensava di sapere già molto. Nello studio sulle larve di Drosophila, la microscopia applicata a tutto l'encefalo ha mostrato una rete di risposta alla minaccia più ampia del previsto. Il vantaggio sta nel non limitarsi a ciò che è facile da seguire, come chi cerca le chiavi sotto il lampione.

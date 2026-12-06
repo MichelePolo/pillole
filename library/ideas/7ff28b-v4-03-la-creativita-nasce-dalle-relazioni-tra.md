@@ -1,0 +1,30 @@
+---
+id: 7ff28b-v4-03-la-creativita-nasce-dalle-relazioni-tra
+lang: it
+kind: concetto
+topics:
+  - musica
+  - filosofia
+subtopics:
+  - ascolto-interpretazione
+  - filosofia-della-tecnica
+source:
+  id: 7ff28bc89f17
+  lang: en
+  title: "When the Music Stopped: Rethinking Creativity Through Live Coding"
+  author: Wenshi Chen
+  site: Musicology Now
+  url: https://musicologynow.org/when-the-music-stopped-rethinking-creativity-through-live-coding/
+anchor: creativity no longer appeared to reside solely in the musicians at their keyboards
+anchor_check: exact
+quiz:
+  q: Da quali elementi nasce, secondo il testo, la creatività in una performance di live coding?
+  a: Da una negoziazione continua tra esecutori, software, linguaggi di programmazione e pubblico.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.177Z
+---
+
+# La creatività nasce dalle relazioni tra esseri umani e macchine
+
+Un crash del software durante una performance ha mostrato che la creatività non risiede solo nel musicista davanti alla tastiera. Essa emerge da una negoziazione continua tra esecutori, software, linguaggi di programmazione e pubblico. Il pensiero si richiama a Bruno Latour, secondo cui l'agency nasce dalle relazioni tra attori umani e non umani. Quando la tecnologia funziona senza intoppi, questa rete resta invisibile.

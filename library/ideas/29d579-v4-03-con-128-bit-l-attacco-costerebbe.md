@@ -1,0 +1,28 @@
+---
+id: 29d579-v4-03-con-128-bit-l-attacco-costerebbe
+lang: it
+kind: dato
+topics:
+  - tecnologia
+subtopics:
+  - privacy-sicurezza
+source:
+  id: 29d579945f5f
+  lang: en
+  title: Cryptography rumors are getting more specific
+  author: John
+  site: John D. Cook | Applied Mathematics Consulting
+  url: https://www.johndcook.com/blog/2026/12/05/dlp-attack/
+anchor: The energy required to mount a brute force attack on a system with 128 bits of security would boil all the water on earth.
+anchor_check: exact
+quiz:
+  q: Quale quantità di energia servirebbe per attaccare un sistema da 128 bit?
+  a: Quella necessaria a far bollire tutta l'acqua della Terra.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.324Z
+---
+
+# Con 128 bit, l'attacco costerebbe tutta l'acqua terrestre
+
+Secondo l'autore, l'energia necessaria per un attacco di forza bruta contro un sistema con 128 bit di sicurezza basterebbe a far bollire tutta l'acqua della Terra. ==Il confronto rende visibile una scala altrimenti astratta==, perché permette di immaginare in modo concreto quanto sia grande lo sforzo richiesto. Usare l'energia come unità di misura aiuta a confrontare livelli di sicurezza diversi e a capire quanto siano lontani dalla portata di chi tenta un attacco.
