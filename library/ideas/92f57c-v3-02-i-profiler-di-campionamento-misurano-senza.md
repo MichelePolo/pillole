@@ -26,7 +26,7 @@ image:
   key: 00191ae21407efa8141c4063.webp
   w: 800
   h: 576
-  credit: User:Boivie
+  credit: Boivie
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Data_stack.svg
   article: it:Pila (informatica)

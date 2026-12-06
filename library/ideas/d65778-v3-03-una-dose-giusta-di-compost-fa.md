@@ -25,7 +25,7 @@ image:
   key: 71c3e038e8c3955be7e0c742.webp
   w: 800
   h: 557
-  credit: photography taken by Christophe.Finot
+  credit: Christophe.Finot
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lombri-compostage.JPG
   article: en:Vermicompost

@@ -28,7 +28,7 @@ image:
   key: ff184fe9d3b93775b2e77071.webp
   w: 800
   h: 1176
-  credit: "[1] Originally from en.wikipedia ; description page is/was here ."
+  credit: "[1] Originally from en.wikipedia; description page is/was here."
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:John_Snow.jpg
   article: it:John Snow (medico)

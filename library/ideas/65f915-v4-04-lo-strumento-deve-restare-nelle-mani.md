@@ -27,7 +27,7 @@ image:
   key: c6b74d46765c1894c7d2bd19.webp
   w: 507
   h: 557
-  credit: Max Planck Gesellschaft ( Eurobas )
+  credit: Max Planck Gesellschaft (Eurobas)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Konrad_Lorenz.JPG
   article: it:Konrad Lorenz

@@ -27,7 +27,7 @@ image:
   key: cbb354f09084a0ee89cbd8d7.webp
   w: 800
   h: 638
-  credit: "Д.Ильин : vectorization"
+  credit: "Д.Ильин: vectorization"
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Metabolism-en.svg
   article: en:Metabolism

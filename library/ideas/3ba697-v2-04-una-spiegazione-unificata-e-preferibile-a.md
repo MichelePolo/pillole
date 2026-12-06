@@ -28,7 +28,7 @@ image:
   key: 29cf41ab779a6c03a90433ba.webp
   w: 800
   h: 417
-  credit: "Original work: Jennifer Garcia ( User:Reverie ) Derivative work: User:Pbroks13 Derivative work of derivative work: Us…"
+  credit: "Original work: Jennifer Garcia (Reverie) Derivative work: Pbroks13 Derivative work of derivative work: Us…"
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Infinite_regress_of_homunculus.svg
   article: en:Infinite regress

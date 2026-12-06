@@ -26,7 +26,7 @@ image:
   key: 6f687e936a88c7a364d71c9f.webp
   w: 800
   h: 528
-  credit: User:TimVickers , SVG conversion by User:User_A1
+  credit: TimVickers, SVG conversion by User_A1
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:CollapsedtreeLabels-simplified.svg
   article: it:Evoluzione

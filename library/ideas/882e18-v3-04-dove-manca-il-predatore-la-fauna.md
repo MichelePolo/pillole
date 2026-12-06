@@ -25,7 +25,7 @@ image:
   key: e6d1d9277eea2963b91a76a2.webp
   w: 534
   h: 400
-  credit: No machine-readable author provided. Jeromo63 assumed (based on copyright claims).
+  credit: Jeromo63
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dehesa_cabaneros.jpg
   article: en:Cabañeros National Park

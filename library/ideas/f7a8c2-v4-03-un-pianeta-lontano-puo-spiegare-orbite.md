@@ -27,7 +27,7 @@ image:
   key: 82d16481ddf2ffeb056bdbe9.webp
   w: 800
   h: 533
-  credit: nagualdesign ; Tom Ruen , background taken from File:ESO - Milky Way.jpg
+  credit: nagualdesign; Tom Ruen, background taken from File:ESO - Milky Way.jpg
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Planet_nine_artistic_plain.png
   article: en:Planet Nine

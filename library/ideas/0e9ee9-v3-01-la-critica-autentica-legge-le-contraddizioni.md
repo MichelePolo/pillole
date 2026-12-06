@@ -28,7 +28,7 @@ image:
   key: 9b7e734583b25984f885ca02.webp
   w: 800
   h: 1140
-  credit: John Mathew Smith ( celebrity-photos.com )
+  credit: John Mathew Smith (celebrity-photos.com)
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Toni_Morrison.jpg
   article: it:Toni Morrison

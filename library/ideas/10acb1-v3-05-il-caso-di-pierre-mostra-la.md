@@ -28,7 +28,7 @@ image:
   key: 00b6d463997de6d5e1d71775.webp
   w: 800
   h: 1120
-  credit: AlexTref871 , Carlos Delgado , Jey Han , Diliff , Colin
+  credit: AlexTref871, Carlos Delgado, Jey Han, Diliff, Colin
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:London_Montage_2016.png
   article: it:Londra

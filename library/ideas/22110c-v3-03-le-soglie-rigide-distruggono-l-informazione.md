@@ -28,7 +28,7 @@ image:
   key: 3496187aed773282f3fd33fb.webp
   w: 355
   h: 381
-  credit: No machine-readable author provided. דוד שי assumed (based on copyright claims).
+  credit: דוד שי
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:StepFunctionExample.png
   article: en:Step function

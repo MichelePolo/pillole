@@ -26,7 +26,7 @@ image:
   key: a403c80d997e63a150ef5dea.webp
   w: 800
   h: 1067
-  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and…
+  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and…
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Angel_of_the_Annunciation_MET_DP167921.jpg
   article: en:Angel

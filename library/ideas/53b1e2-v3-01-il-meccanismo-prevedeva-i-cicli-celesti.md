@@ -28,7 +28,7 @@ image:
   key: 322f53b915bece8175370ef0.webp
   w: 800
   h: 1442
-  credit: Nessun autore leggibile automaticamente. Marsyas presunto (secondo quanto affermano i diritti d'autore).
+  credit: Marsyas
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg
   article: it:Macchina di Anticitera

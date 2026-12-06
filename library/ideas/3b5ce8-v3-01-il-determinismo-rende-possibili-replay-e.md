@@ -25,7 +25,7 @@ image:
   key: 25ee967bd9d7bce0384e2914.webp
   w: 800
   h: 511
-  credit: Nessun autore leggibile automaticamente. Jonnylinuxnerd presunto (secondo quanto affermano i diritti d'autore).
+  credit: Jonnylinuxnerd
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:KBattleship_Screenshot.png
   article: it:Multigiocatore

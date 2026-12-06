@@ -28,7 +28,7 @@ image:
   key: 787dab0d3a501c8754662569.webp
   w: 800
   h: 598
-  credit: User:LucaLindholm
+  credit: LucaLindholm
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Casa_gialla_in_Sicilia_-_2010.jpg
   article: it:Casa

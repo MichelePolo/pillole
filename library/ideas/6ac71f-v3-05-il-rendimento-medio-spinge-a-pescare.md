@@ -28,7 +28,7 @@ image:
   key: fe69a8a9827a8e0ae4157983.webp
   w: 376
   h: 295
-  credit: The original uploader was Mydogategodshat at English Wikipedia .
+  credit: Mydogategodshat (English Wikipedia)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Average_and_marginal_product_curves_small.png
   article: en:Marginal product

@@ -25,7 +25,7 @@ image:
   key: d0dc840f26a6f7fd06d0ed9b.webp
   w: 800
   h: 1067
-  credit: L'utente che ha caricato in origine il file è stato Scheggia.agm di Wikipedia in italiano
+  credit: Scheggia.agm di Wikipedia in italiano
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Stufa.jpg
   article: it:Stufa

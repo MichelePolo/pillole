@@ -26,7 +26,7 @@ image:
   key: c5142609415ce3e9895ea7c2.webp
   w: 638
   h: 735
-  credit: "Formella_21,_platone_e_aristotele_o_la_filosofia,_luca_della_robbia,_1437-1439dettaglio.JPG : sailko derivative work:…"
+  credit: "Formella_21,_platone_e_aristotele_o_la_filosofia,_luca_della_robbia,_1437-1439dettaglio.JPG: sailko derivative work:…"
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Platon_et_Aristote_par_Della_Robbia_d%C3%A9tail.jpg
   article: it:Dialettica

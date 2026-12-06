@@ -28,7 +28,7 @@ image:
   key: 43d8d0026ccffa1bf6b1eaa1.webp
   w: 800
   h: 600
-  credit: Nessun autore leggibile automaticamente. Wilweterings presunto (secondo quanto affermano i diritti d'autore).
+  credit: Wilweterings
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati

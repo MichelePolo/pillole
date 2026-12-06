@@ -26,7 +26,7 @@ image:
   key: b383689e589ed0f1b7497875.webp
   w: 800
   h: 545
-  credit: User:K.lee
+  credit: K.lee
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
   article: it:Programmazione (informatica)

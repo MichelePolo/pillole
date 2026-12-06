@@ -26,7 +26,7 @@ image:
   key: 3d10b90da35be78ebbbf89dd.webp
   w: 800
   h: 1056
-  credit: Orville Wright and Wilbur Wright (credited as photographers) [1] , [2]
+  credit: Orville Wright and Wilbur Wright (credited as photographers) [1], [2]
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wilbur_Wright.jpg
   article: it:Fratelli Wright

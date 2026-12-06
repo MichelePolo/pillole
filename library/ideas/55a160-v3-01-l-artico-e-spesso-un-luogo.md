@@ -28,7 +28,7 @@ image:
   key: a0a68a72c79ea31fb43c49a5.webp
   w: 800
   h: 800
-  credit: Heraldry , Isochrone
+  credit: Heraldry, Isochrone
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Arctic_(orthographic_projection_with_highlights).svg
   article: en:Arctic

@@ -27,7 +27,7 @@ image:
   key: 71b85276ba6f42adb35d0c2d.webp
   w: 800
   h: 411
-  credit: "File:NPT Participation.svg : Allstar86 , L.tak , Danlaycock derivative work: Danlaycock"
+  credit: "File:NPT Participation.svg: Allstar86, L.tak, Danlaycock derivative work: Danlaycock"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:NPT_parties.svg
   article: en:Treaty on the Non-Proliferation of Nuclear Weapons

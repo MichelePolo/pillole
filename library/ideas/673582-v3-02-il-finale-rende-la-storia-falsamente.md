@@ -28,7 +28,7 @@ image:
   key: f2ae0c5f61512dc8c3d2b47c.webp
   w: 445
   h: 700
-  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and…
+  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and…
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg
   article: en:Hourglass

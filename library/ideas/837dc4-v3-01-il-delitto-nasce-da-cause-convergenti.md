@@ -27,7 +27,7 @@ image:
   key: 0063a5bcc3a59cb80d522d07.webp
   w: 416
   h: 412
-  credit: . [d] oppia. [d] i.
+  credit: "[d] oppia. [d] i."
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Walter_Siti.jpg
   article: it:Walter Siti

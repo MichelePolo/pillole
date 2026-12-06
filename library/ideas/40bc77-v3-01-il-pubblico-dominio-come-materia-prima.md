@@ -27,7 +27,7 @@ image:
   key: efb280f09aca09957402199d.webp
   w: 800
   h: 800
-  credit: Various. See log. (Original SVG was based on File:PD-icon.png by Duesentrieb , which was based on Image:Red copyright…
+  credit: Various. See log. (Original SVG was based on File:PD-icon.png by Duesentrieb, which was based on Image:Red copyright…
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:PD-icon.svg
   article: it:Pubblico dominio

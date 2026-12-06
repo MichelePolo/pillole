@@ -28,7 +28,7 @@ image:
   key: 75184dc1aac79e456fe88f6e.webp
   w: 770
   h: 1025
-  credit: The original uploader was Sethwoodworth at English Wikipedia .
+  credit: Sethwoodworth (English Wikipedia)
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg
   article: en:Marvin Minsky

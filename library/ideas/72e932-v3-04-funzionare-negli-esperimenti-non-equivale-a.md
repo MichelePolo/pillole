@@ -28,7 +28,7 @@ image:
   key: afb36e1c5dfe1aaa765f7ebe.webp
   w: 800
   h: 500
-  credit: Joel Holdsworth ( Joelholdsworth )
+  credit: Joel Holdsworth (Joelholdsworth)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Feynman_Diagram_Gluon_Radiation.svg
   article: en:Yang–Mills theory

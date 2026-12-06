@@ -76,15 +76,34 @@ const plain = (html: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
-// I crediti come li scrivono su Commons, ripuliti dal rumore delle firme wiki.
+// I crediti come li scrivono su Commons, ripuliti dal rumore delle firme wiki e delle formule fisse
+// («This image was created by me, X», «Photo taken by User:X», «No machine-readable author
+// provided. X assumed…»): resta il nome dell'autore, che le licenze CC BY e CC BY-SA chiedono di
+// citare. Dal dicembre 2026 i crediti stanno anche nell'immagine che si condivide dall'app.
+// Si può riapplicare a un credito già pulito senza cambiarlo (npm run images -- --credits).
+const ROLE = '(?:talk|discussione|contribs|uploads|contributi|contributions)';
 export function cleanCredit(raw: string): string {
-  const t = plain(raw)
-    .replace(/\(\s*(talk|discussione|contribs|uploads|contributi)\s*\)/gi, '')
-    .replace(/\b(Sconosciuto|Unknown)\b\s*(Unknown author|autore sconosciuto)?/gi, 'Autore sconosciuto')
+  let t = plain(raw)
+    .replace(new RegExp(`\\(\\s*${ROLE}(?:\\s*[·|]\\s*${ROLE})*\\s*\\)`, 'gi'), '')
+    .replace(/\s*\[[^\]]*\bmail\s*:[^\]]*\]/gi, '') // «[user: x, mail: nome at dominio]»: niente indirizzi
+    .replace(/(?<!Autore\s)\b(Sconosciuto|Unknown)\b\s*(Unknown author|autore sconosciuto)?/gi, 'Autore sconosciuto')
+    .replace(/^No machine-readable author provided\.\s*(.+?)\s+assumed \(based on copyright claims\)\.?$/i, '$1')
+    .replace(/^Nessun autore leggibile automaticamente\.\s*(.+?)\s+presunto \(secondo quanto affermano i diritti d'autore\)\.?$/i, '$1')
+    .replace(/^The original uploader was (.+?) at (\S+ Wikipedia)\s*\.?$/i, '$1 ($2)')
+    .replace(/^L'utente che ha caricato in origine il file è stato /i, '')
+    .replace(/^this (?:image|file|photo|picture|work|drawing|graphic) (?:was|has been) (?:created|made|taken|drawn|photographed) by (?:me,?\s*)?/i, '')
+    .replace(/^(?:original |own )?(?:photo(?:graph)?|photography|picture|image|foto) (?:was )?(?:taken|made|created|shot) by /i, '')
+    .replace(/\.\s+(?:Feel free|Please|If you|You (?:may|can)|Permission)\b.*$/i, '.') // le istruzioni di chi ha caricato
+    .replace(/(^|[\s(,;])(?:[a-z]{2,3}:)?User\s*:\s*(?=\S)/gi, '$1') // «User:Mario», «en:User:Mario» → «Mario»
+    .replace(/\(\s+/g, '(')
+    .replace(/\s*\(\s*\)/g, '') // parentesi rimaste vuote
+    .replace(/\s+([,;:.)])/g, '$1') // gli spazi lasciati dai link prima della punteggiatura
     .replace(/\s+/g, ' ')
     .trim();
+  t = t.replace(/^[,;:.\s]+/, '');
   if (/^this (work|file|image) is (licensed|in the public domain)/i.test(t)) return ''; // è il testo della licenza, non l'autore
-  if (/^https?:\/\/\S+$/.test(t)) return new URL(t).hostname.replace(/^www\./, ''); // solo la fonte: basta il sito
+  const url = /^https?:\/\/[^\s/]+/.exec(t); // solo la fonte (con eventuali altri link): basta il sito
+  if (url && (/^https?:\/\/\S+$/.test(t) || /^https?:\/\/\S+\s+(Gallery|Source|Fonte)\s*:/i.test(t))) return new URL(url[0]).hostname.replace(/^www\./, '');
   return t.length > 120 ? `${t.slice(0, 117).trimEnd()}…` : t;
 }
 

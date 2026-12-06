@@ -27,7 +27,7 @@ image:
   key: d8884a56c3863373fdb4bfaa.webp
   w: 800
   h: 1008
-  credit: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )
+  credit: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg
   article: en:Phonograph

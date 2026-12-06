@@ -27,7 +27,7 @@ image:
   key: d3fe5d376b2f18ff515e883f.webp
   w: 800
   h: 800
-  credit: Rademacher, Anne ( ); Huseynov, Alik ( ); Bortolomeazzi, Michele ( ); Wille, Sina Jasmin ( ); Schumacher, Sabrina ( )…
+  credit: Rademacher, Anne; Huseynov, Alik; Bortolomeazzi, Michele; Wille, Sina Jasmin; Schumacher, Sabrina…
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:NFDI4BIOIMAGE_Calendar_Cover_2025.png
   article: en:Spatial transcriptomics

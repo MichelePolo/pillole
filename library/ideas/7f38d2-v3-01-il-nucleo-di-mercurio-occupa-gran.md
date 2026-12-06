@@ -24,7 +24,7 @@ image:
   key: 46fa3950298ad23a08ec8315.webp
   w: 800
   h: 793
-  credit: NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of I…
+  credit: NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington. Edited version of I…
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg
   article: it:Mercurio (astronomia)

@@ -25,7 +25,7 @@ image:
   key: 5f84a87dd0f3c68b2ad97834.webp
   w: 800
   h: 796
-  credit: Nessun autore leggibile automaticamente. Robin S presunto (secondo quanto affermano i diritti d'autore).
+  credit: Robin S
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Rhinovirus.PNG
   article: it:Raffreddore comune

@@ -26,7 +26,7 @@ image:
   key: 7191602dd4f9a44c097f877b.webp
   w: 660
   h: 291
-  credit: "Johnstone di Wikipedia in inglese Testo originale : Created by User Johnstone using a 3D CAD software package and an…"
+  credit: "Johnstone di Wikipedia in inglese Testo originale: Created by User Johnstone using a 3D CAD software package and an…"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Spacetime_curvature.png
   article: it:Onda gravitazionale

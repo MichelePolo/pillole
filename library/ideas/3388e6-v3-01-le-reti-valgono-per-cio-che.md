@@ -27,7 +27,7 @@ image:
   key: e1bc36fb42c58cea6c382524.webp
   w: 800
   h: 492
-  credit: "© 2010 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]"
+  credit: © 2010 by Tomasz Sienicki
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Telefonbog_ubt-0.JPG
   article: it:Elenco telefonico

@@ -25,7 +25,7 @@ image:
   key: 7bb7de3ca4b29e249754202b.webp
   w: 800
   h: 600
-  credit: User:Darwinek
+  credit: Darwinek
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Czciesz_podstawowka_565.jpg
   article: it:Scuola primaria

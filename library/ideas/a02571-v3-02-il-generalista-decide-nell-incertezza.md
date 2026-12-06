@@ -28,7 +28,7 @@ image:
   key: a691d6ae7f3efab6aee74602.webp
   w: 800
   h: 857
-  credit: "https://wellcomeimages.org/indexplus/obf_images/9d/75/ab69e5212965a2a9ee08e8c5a907.jpg Gallery: https://wellcomeimage…"
+  credit: wellcomeimages.org
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Physicians_attending_at_the_death_of_Albert,_Prince_Consort._Wellcome_V0006743.jpg
   article: it:Medicina generale

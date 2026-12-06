@@ -27,7 +27,7 @@ image:
   key: 520497e751305c72d8db61c8.webp
   w: 800
   h: 1125
-  credit: The American Institute of Physics credits the photo [1] to AB Lagrelius & Westphal , which is the Swedish company use…
+  credit: The American Institute of Physics credits the photo [1] to AB Lagrelius & Westphal, which is the Swedish company use…
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg
   article: it:Interpretazione di Copenaghen

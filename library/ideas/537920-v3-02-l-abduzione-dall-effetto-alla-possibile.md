@@ -24,7 +24,7 @@ image:
   key: 7a8e1e0962585b7b4fd45ca3.webp
   w: 600
   h: 637
-  credit: Photo taken by User:ZeroOne
+  credit: ZeroOne
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Mastermind.jpg
   article: en:Abductive reasoning

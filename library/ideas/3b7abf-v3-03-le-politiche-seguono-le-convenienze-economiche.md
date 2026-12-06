@@ -25,7 +25,7 @@ image:
   key: f1d5bf72665fb943b62fd41a.webp
   w: 800
   h: 533
-  credit: "Model S charging at a Tesla station.jpg : Jakob Härter derivative work: Mariordo (Mario Roberto Durán Ortiz)"
+  credit: "Model S charging at a Tesla station.jpg: Jakob Härter derivative work: Mariordo (Mario Roberto Durán Ortiz)"
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg
   article: en:Electric vehicle

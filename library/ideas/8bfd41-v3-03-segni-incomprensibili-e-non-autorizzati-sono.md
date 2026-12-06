@@ -26,7 +26,7 @@ image:
   key: e1672c0f47d8db76f5202c60.webp
   w: 800
   h: 1243
-  credit: "Tommaso : d'Aquino"
+  credit: "Tommaso: d'Aquino"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tommaso_-_Summa_theologica,_1596_-_4593718.tif
   article: it:Summa Theologiae

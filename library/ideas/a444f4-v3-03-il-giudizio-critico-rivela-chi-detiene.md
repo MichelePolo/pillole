@@ -26,7 +26,7 @@ image:
   key: f2ad9d3b1d5652a1cafccdf6.webp
   w: 800
   h: 845
-  credit: The original uploader was Rebert at English Wikipedia . Later versions were uploaded by Entheta , Mazurka , BlueMint…
+  credit: The original uploader was Rebert at English Wikipedia. Later versions were uploaded by Entheta, Mazurka, BlueMint…
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Russ_Meyer_and_Roger_Ebert_by_Roger_Ebert.jpg
   article: en:Film criticism

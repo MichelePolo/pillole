@@ -28,7 +28,7 @@ image:
   key: d259fdb6f73be02edfb4319d.webp
   w: 800
   h: 503
-  credit: Alchemist-hp ( pse-mendelejew.de )
+  credit: Alchemist-hp (pse-mendelejew.de)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG
   article: en:Titanium

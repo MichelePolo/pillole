@@ -26,7 +26,7 @@ image:
   key: 55628086a09678021e3e7698.webp
   w: 800
   h: 703
-  credit: "YellowLabradorLooking_new.jpg : *derivative work: Djmirko YellowLabradorLooking.jpg : User:Habj Golden_Retriever_Samm…"
+  credit: "YellowLabradorLooking_new.jpg: *derivative work: Djmirko YellowLabradorLooking.jpg: Habj Golden_Retriever_Samm…"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Collage_of_Nine_Dogs.jpg
   article: it:Canis lupus familiaris

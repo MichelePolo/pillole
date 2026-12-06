@@ -26,7 +26,7 @@ image:
   key: b74b5d3f1f23946d9b491b07.webp
   w: 800
   h: 566
-  credit: "File:Misophonie Abgrenzung.jpg : Nico Remmert derivative work: Sebastian Wallroth"
+  credit: "File:Misophonie Abgrenzung.jpg: Nico Remmert derivative work: Sebastian Wallroth"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Misophonie_Abgrenzung.svg
   article: it:Misofonia

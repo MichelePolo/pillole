@@ -28,7 +28,7 @@ image:
   key: efd444718060436c10e57ee8.webp
   w: 800
   h: 623
-  credit: Per questo file non è stato specificato nessun autore . Per favore fornisci le informazioni relative all'autore.
+  credit: Per questo file non è stato specificato nessun autore. Per favore fornisci le informazioni relative all'autore.
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:Tele.JPG
   article: it:Televisione

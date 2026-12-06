@@ -28,7 +28,7 @@ image:
   key: 6b5566667f47b2bd50071661.webp
   w: 800
   h: 1001
-  credit: "https://wellcomeimages.org/indexplus/obf_images/d0/4a/0a2701da097f008a910223f086fc.jpg Gallery: https://wellcomeimage…"
+  credit: wellcomeimages.org
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Histoires_prodigieuses;_Histoire_d%27un_prestre..._WMS_136_Wellcome_L0025557.jpg
   article: en:Pierre Boaistuau

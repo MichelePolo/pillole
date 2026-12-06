@@ -24,7 +24,7 @@ image:
   key: 8adf7219be68ee90d433e3b1.webp
   w: 800
   h: 533
-  credit: Osvaldo Gago ( OsvaldoGago )
+  credit: Osvaldo Gago (OsvaldoGago)
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_Bridge_03.JPG
   article: it:Ponte

@@ -26,7 +26,7 @@ image:
   key: 4b97902cb82c0ccc8f24737b.webp
   w: 404
   h: 848
-  credit: User:Schutz . The stained glass was designed by Maria McClafferty and installed in 1989.
+  credit: Schutz. The stained glass was designed by Maria McClafferty and installed in 1989.
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Fisher-stainedglass-gonville-caius.jpg
   article: en:Latin square

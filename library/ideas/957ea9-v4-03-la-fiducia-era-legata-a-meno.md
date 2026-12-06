@@ -25,7 +25,7 @@ image:
   key: 2ea1df10e065546f74dd4949.webp
   w: 800
   h: 411
-  credit: "Various Commons editors. See file history for latest ones. Older versions: Svenskbygderna (original author) ; Rathero…"
+  credit: "Various Commons editors. See file history for latest ones. Older versions: Svenskbygderna (original author); Rathero…"
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
   article: it:Pandemia di COVID-19

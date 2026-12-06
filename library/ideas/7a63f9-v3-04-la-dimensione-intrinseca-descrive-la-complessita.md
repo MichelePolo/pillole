@@ -28,7 +28,7 @@ image:
   key: cfce21643ffba41581b13c56.webp
   w: 800
   h: 400
-  credit: User:RokerHRO
+  credit: RokerHRO
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Polar_stereographic_projections.jpg
   article: en:Manifold

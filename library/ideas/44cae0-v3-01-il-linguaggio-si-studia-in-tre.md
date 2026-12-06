@@ -27,7 +27,7 @@ image:
   key: 99369bdaf236b67056fd5eda.webp
   w: 800
   h: 383
-  credit: "of the translation (English and French) : Eric Gaba ( Sting )"
+  credit: "of the translation (English and French): Eric Gaba (Sting)"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Languages_world_map_actual.png
   article: it:Linguistica

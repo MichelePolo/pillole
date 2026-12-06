@@ -26,7 +26,7 @@ image:
   key: 3349473377721d873ff620ba.webp
   w: 800
   h: 800
-  credit: Linuxerist , Froztbyte , Arcy
+  credit: Linuxerist, Froztbyte, Arcy
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Anarchy-symbol.svg
   article: it:Anarchismo

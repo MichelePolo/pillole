@@ -28,7 +28,7 @@ image:
   key: 8d20e9c1e02f59c342a7be92.webp
   w: 800
   h: 842
-  credit: "Д.Ильин : vectorization, translation"
+  credit: "Д.Ильин: vectorization, translation"
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Diagram_of_natural_resource_flows-en.svg
   article: en:Ecological economics

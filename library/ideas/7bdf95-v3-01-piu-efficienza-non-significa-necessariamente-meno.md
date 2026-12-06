@@ -28,7 +28,7 @@ image:
   key: 028673c5f7237f5694761a95.webp
   w: 448
   h: 320
-  credit: "Cottonopolis1.jpg : Original uploader was Mapmark at en.wikipedia derivative work: LK"
+  credit: "Cottonopolis1.jpg: Original uploader was Mapmark at en.wikipedia derivative work: LK"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg
   article: en:Jevons paradox

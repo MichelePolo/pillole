@@ -25,7 +25,7 @@ image:
   key: dd72f95a54cc7abd1efcbee6.webp
   w: 746
   h: 463
-  credit: L'utente che ha caricato in origine il file è stato Adriano di Wikipedia in italiano
+  credit: Adriano di Wikipedia in italiano
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_4_novembre_2001_(Venice).JPG
   article: it:Turismo

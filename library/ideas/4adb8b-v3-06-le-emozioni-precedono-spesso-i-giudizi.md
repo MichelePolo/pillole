@@ -28,7 +28,7 @@ image:
   key: da8eeb676259d580182364d9.webp
   w: 400
   h: 620
-  credit: "derivative work: finereach Brain_human_sagittal_section.svg : Patrick J. Lynch, medical illustrator Brain_human_crani…"
+  credit: "derivative work: finereach Brain_human_sagittal_section.svg: Patrick J. Lynch, medical illustrator Brain_human_crani…"
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Ventromedial_prefrontal_cortex.png
   article: en:Ventromedial prefrontal cortex

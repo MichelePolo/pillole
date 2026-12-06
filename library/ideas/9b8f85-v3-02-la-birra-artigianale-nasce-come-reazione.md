@@ -28,7 +28,7 @@ image:
   key: 353fd8620722368e13b04a5d.webp
   w: 500
   h: 777
-  credit: Hans Wastlhuber User:Cointel
+  credit: Hans Wastlhuber Cointel
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Export_hell_seidel_steiner.png
   article: it:Birra

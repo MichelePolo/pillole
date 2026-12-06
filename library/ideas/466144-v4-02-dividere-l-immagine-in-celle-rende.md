@@ -26,7 +26,7 @@ image:
   key: 574d7abc567431d0abe0bca0.webp
   w: 800
   h: 514
-  credit: ( MTheiler )
+  credit: (MTheiler)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg
   article: en:You Only Look Once

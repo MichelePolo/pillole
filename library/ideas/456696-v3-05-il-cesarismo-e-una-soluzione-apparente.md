@@ -27,7 +27,7 @@ image:
   key: d3ba6a2bd23c72d620113149.webp
   w: 800
   h: 1067
-  credit: Georges Jansoone ( JoJan )
+  credit: Georges Jansoone (JoJan)
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Rimini083.jpg
   article: en:Caesarism

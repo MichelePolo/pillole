@@ -26,7 +26,7 @@ image:
   key: 70a68dd3c50c43e21f5d9fa5.webp
   w: 800
   h: 960
-  credit: Wykis ( discussione · contributi )
+  credit: Wykis
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Deuterium-tritium_fusion.svg
   article: it:Fusione nucleare

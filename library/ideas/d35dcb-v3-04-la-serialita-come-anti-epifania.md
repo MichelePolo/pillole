@@ -28,7 +28,7 @@ image:
   key: ff1c15406731c329573211f0.webp
   w: 800
   h: 1214
-  credit: "James_Joyce_by_Alex_Ehrenzweig,_1915_restored.jpg : * James_Joyce_by_Alex_Ehrenzweig,_1915.jpg : Alex Ehrenzweig deri…"
+  credit: "James_Joyce_by_Alex_Ehrenzweig,_1915_restored.jpg: * James_Joyce_by_Alex_Ehrenzweig,_1915.jpg: Alex Ehrenzweig deri…"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:James_Joyce_by_Alex_Ehrenzweig,_1915_cropped.jpg
   article: it:James Joyce

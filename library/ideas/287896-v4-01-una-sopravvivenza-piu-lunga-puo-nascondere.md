@@ -25,7 +25,7 @@ image:
   key: 7ae6247a779d1271832a02dd.webp
   w: 325
   h: 306
-  credit: "Illu_pancrease.svg : training.seer.cancer.gov SVG: Cradel derivative work: Adert"
+  credit: "Illu_pancrease.svg: training.seer.cancer.gov SVG: Cradel derivative work: Adert"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
   article: it:Tumore del pancreas
