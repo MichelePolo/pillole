@@ -10,7 +10,7 @@ source:
   id: ecc09b41bb25
   lang: en
   title: Art and Ethical Value
-  author: Stear, Nils-Hennes
+  author: Nils-Hennes Stear
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/art-ethical-value/
 anchor: amounts to what Jacobson and Justin D’Arms call the moralistic fallacy

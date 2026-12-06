@@ -11,6 +11,7 @@ source:
   id: a870d5c4fd20
   lang: en
   title: Redis 6 RC1 is out today
+  author: Salvatore Sanfilippo (antirez)
   site: antirez.com
   url: http://antirez.com/news/131
 anchor: If your worker can only do BRPOPLPUSH, the chance of the new developer adding for debugging a FLUSHALL that ends in production code for error and creates a nightmare for 5 hours, is lower.
@@ -25,4 +26,4 @@ created: 2026-12-06T08:01:51.281Z
 
 # Gli ACL proteggono i dati dagli errori dei programmatori
 
-Gli ACL di Redis servono a limitare le operazioni che ogni client può eseguire. L'antirez, creatore di Redis, sottolinea che l'isolamento serve soprattutto a difendere i dati dai bug delle applicazioni: se un processo può usare solo alcuni comandi, è molto meno probabile che un comando distruttivo, aggiunto per errore durante il debug, finisca in produzione. ==La sicurezza migliore è togliere ai programmi i poteri che non servono==. Il principio vale ben oltre Redis.
+Gli ACL di Redis servono a limitare le operazioni che ogni client può eseguire. Salvatore Sanfilippo, detto antirez, creatore di Redis, sottolinea che l'isolamento serve soprattutto a difendere i dati dai bug delle applicazioni: se un processo può usare solo alcuni comandi, è molto meno probabile che un comando distruttivo, aggiunto per errore durante il debug, finisca in produzione. ==La sicurezza migliore è togliere ai programmi i poteri che non servono==. Il principio vale ben oltre Redis.

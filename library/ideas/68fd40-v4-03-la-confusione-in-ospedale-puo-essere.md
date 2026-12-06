@@ -25,4 +25,4 @@ created: 2026-12-06T08:01:51.344Z
 
 # La confusione in ospedale può essere passeggera
 
-Il padre, lucido al momento del ricovero, nei giorni seguenti racconta feste sul tetto, isole dei mari del Sud e congressi che lo riguardano. Questo stato, chiamato psicosi da ospedale, è frequente tra gli anziani ricoverati. Non è un segno di una demenza permanente: una volta tornato a casa, nel suo ambiente, l'uomo riprende il suo modo di essere abituale. Sapere che l'episodio può sparire aiuta i familiari a non interpretarlo come una perdita definitiva delle capacità mentali.
+Il padre, lucido al momento del ricovero, nei giorni seguenti racconta feste sul tetto, isole dei mari del Sud e congressi che lo riguardano. Questo stato, chiamato psicosi da ospedale, è frequente tra gli anziani ricoverati. Non è necessariamente il segno di una demenza permanente: una volta tornato a casa, nel suo ambiente, l'uomo riprende il suo modo di essere abituale. Sapere che l'episodio può sparire aiuta i familiari a non interpretarlo come una perdita definitiva delle capacità mentali.

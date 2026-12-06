@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z
 ---
 
-# La conoscenza è un fenomeno naturale
+# Per Kornblith il metodo è empirico, le domande filosofiche
 
 Kornblith sostiene che l'epistemologia debba trattare la conoscenza come un fenomeno del mondo, allo stesso modo in cui un metallurgo studia i metalli: osservando casi chiari e cercando ciò che hanno in comune. Il risultato è una visione affidabilista, in cui conoscere significa avere credenze vere prodotte in modo affidabile e utili a soddisfare bisogni biologici. Il concetto di conoscenza in sé interessa poco; ciò che conta è il fenomeno che quel concetto indica. Anche così la filosofia resta autonoma, perché si occupa di domande su giustificazione ed evidenza. ==Il metodo è empirico, ma le domande restano filosofiche.==

@@ -17,7 +17,7 @@ anchor: le due curve si incrociano dopo circa 11,5 mesi, mentre quelle della sop
 anchor_check: exact
 quiz:
   q: Perché la sopravvivenza complessiva e la sopravvivenza libera da progressione possono dare segnali diversi?
-  a: Perché il tempo prima della ripresa della crescita tumorale può dipendere anche da terapie successive ricevute dai pazienti, non solo dal farmaco.
+  a: Perché la sopravvivenza complessiva può dipendere anche dalle terapie ricevute dopo la progressione, non solo dal farmaco.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

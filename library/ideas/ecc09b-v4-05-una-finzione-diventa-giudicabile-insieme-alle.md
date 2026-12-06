@@ -12,7 +12,7 @@ source:
   id: ecc09b41bb25
   lang: en
   title: Art and Ethical Value
-  author: Stear, Nils-Hennes
+  author: Nils-Hennes Stear
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/art-ethical-value/
 anchor: fictions may, nonetheless, become ethically amenable in virtue of forming part of a pattern of fictions

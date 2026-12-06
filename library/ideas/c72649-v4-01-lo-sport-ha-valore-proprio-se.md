@@ -26,4 +26,4 @@ created: 2026-12-06T08:01:51.211Z
 
 # Lo sport ha valore proprio se ha regole inefficienti
 
-Secondo Bernard Suits, un gioco si definisce per i mezzi che proibisce: ogni gioco vieta i modi più efficienti di raggiungere il suo obiettivo, così la pugilistica proibisce le armi e il calcio vieta di portare la palla con le mani. Questi vincoli inutili creano la sfida, ==che è ciò che rende il gioco degno di essere giocato==. Suits lo riassume così: giocare è tentare volontariamente di superare ostacoli non necessari.
+Secondo Bernard Suits, un gioco si definisce per i mezzi che proibisce: ogni gioco vieta i modi più efficienti di raggiungere il suo obiettivo, così il pugilato proibisce le armi e il calcio vieta di portare la palla con le mani. Questi vincoli inutili creano la sfida, ==che è ciò che rende il gioco degno di essere giocato==. Suits lo riassume così: giocare è tentare volontariamente di superare ostacoli non necessari.

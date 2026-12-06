@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z
 ---
 
-# L'arte non occidentale va letta con spirito critico
+# Gli influssi non occidentali su Matisse vanno letti criticamente
 
 Secondo l'autrice, l'influenza di arte africana, islamica o del Pacifico su Matisse non va confusa con una semplice raccolta di suggestioni esotiche. Si tratta di un processo di selezione, assimilazione e trasformazione guidato dall'artista. Questo processo però va letto alla luce delle gerarchie culturali e delle dinamiche coloniali della modernità europea. ==Celebrare la contaminazione senza guardare al potere che la rende possibile è una lettura incompleta.== Restituire a ciascuna tradizione la sua specificità storica e culturale è il modo più fedele di capire queste opere.

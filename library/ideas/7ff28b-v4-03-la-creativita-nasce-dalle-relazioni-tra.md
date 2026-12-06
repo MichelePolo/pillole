@@ -27,4 +27,4 @@ created: 2026-12-06T08:01:51.177Z
 
 # La creatività nasce dalle relazioni tra esseri umani e macchine
 
-Un crash del software durante una performance ha mostrato che la creatività non risiede solo nel musicista davanti alla tastiera. Essa emerge da una negoziazione continua tra esecutori, software, linguaggi di programmazione e pubblico. Il pensiero si richiama a Bruno Latour, secondo cui l'agency nasce dalle relazioni tra attori umani e non umani. Quando la tecnologia funziona senza intoppi, questa rete resta invisibile.
+Un crash del software durante una performance ha mostrato che la creatività non risiede solo nel musicista davanti alla tastiera. Essa emerge da una negoziazione continua tra esecutori, software, linguaggi di programmazione e pubblico. Il pensiero si richiama a Bruno Latour, secondo cui la capacità di agire nasce dalle relazioni tra attori umani e non umani. Quando la tecnologia funziona senza intoppi, questa rete resta invisibile.

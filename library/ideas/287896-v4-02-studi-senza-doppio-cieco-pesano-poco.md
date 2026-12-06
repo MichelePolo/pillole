@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z
 ---
 
-# Studi senza doppio cieco pesano poco sulla sopravvivenza
+# Senza doppio cieco la sopravvivenza resta un dato solido
 
-Quando medici e pazienti sanno quale cura viene somministrata, il giudizio soggettivo può essere influenzato dalle aspettative. Nello studio RASolute 302 questo accade senza il doppio cieco, ma la sopravvivenza è un dato difficile da distorcere: un decesso si registra comunque, e quindi la mancanza di cecità pesa poco. La qualità di vita riferita dai pazienti è invece più esposta. ==Per valutare un risultato conviene chiedersi quale misura è stata usata e quanto è facile da falsare.== Lo stesso studio può essere solido su un punto e debole su un altro.
+Quando medici e pazienti sanno quale cura viene somministrata, il giudizio soggettivo può essere influenzato dalle aspettative. Lo studio RASolute 302 non è in doppio cieco, ma la sopravvivenza è un dato difficile da distorcere: un decesso si registra comunque, e quindi la mancanza di cecità pesa poco. La qualità di vita riferita dai pazienti è invece più esposta. ==Per valutare un risultato conviene chiedersi quale misura è stata usata e quanto è facile da falsare.== Lo stesso studio può essere solido su un punto e debole su un altro.

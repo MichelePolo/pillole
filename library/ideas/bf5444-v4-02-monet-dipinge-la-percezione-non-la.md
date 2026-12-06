@@ -25,4 +25,4 @@ created: 2026-12-06T08:01:51.270Z
 
 # Monet dipinge la percezione, non la fotografia
 
-Secondo James W. Singer, il dipinto Magpie non descrive la scena come farebbe una fotografia, ma esplora la percezione dell'artista. Monet presenta una visione soggettiva invece di una visione oggettiva e collettiva. Lo stesso principio regge l'Impressionismo francese, che cattura la luce nel suo mutare con pennellate rapide e istantanee. Il quadro diventa così il racconto di come una persona vede un momento, non un inventario di ciò che è davanti a lei, e questa differenza è ciò che rende la pittura diversa da una foto.
+Secondo James W. Singer, il dipinto La gazza non descrive la scena come farebbe una fotografia, ma esplora la percezione dell'artista. Monet presenta una visione soggettiva invece di una visione oggettiva e collettiva. Lo stesso principio regge l'Impressionismo francese, che cattura la luce nel suo mutare con pennellate rapide e istantanee. Il quadro diventa così il racconto di come una persona vede un momento, non un inventario di ciò che è davanti a lei, e questa differenza è ciò che rende la pittura diversa da una foto.

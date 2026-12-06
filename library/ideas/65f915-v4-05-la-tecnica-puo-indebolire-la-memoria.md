@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z
 ---
 
-# La tecnica può indebolire la memoria
+# Il timore che la tecnica indebolisca la mente risale a Platone
 
 Il timore che una tecnologia fiacchi la mente è antico. Nel Fedro di Platone il re egizio Thamus avverte il dio Theuth che la scrittura, invece di rafforzare la memoria, produrrà oblio. Lo stesso timore ritorna oggi davanti a strumenti che sollevano dalla fatica di pensare. ==La domanda decisiva è se la tecnica libera tempo per pensare o erode la capacità stessa di farlo.==

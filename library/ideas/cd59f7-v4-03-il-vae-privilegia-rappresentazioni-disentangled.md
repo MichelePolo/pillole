@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.277Z
 ---
 
-# Il β-VAE privilegia rappresentazioni disentangled
+# Il β-VAE spinge ogni variabile latente verso un solo fattore
 
 Nel β-VAE il termine di divergenza KL viene moltiplicato per un coefficiente β. Con β maggiore di 1 il vincolo sul collo di bottiglia latente si fa più forte e limita la capacità della rappresentazione. Questo spinge ogni variabile latente a rispondere a un solo fattore generativo indipendente, per esempio il colore dei capelli o la presenza di occhiali in un volto. Il prezzo è un possibile compromesso con la qualità della ricostruzione.

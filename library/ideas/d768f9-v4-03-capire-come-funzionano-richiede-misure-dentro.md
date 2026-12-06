@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.377Z
 ---
 
-# Capire come funzionano richiede misure dentro il cilindro
+# Capire come agiscono gli additivi richiede misure dentro il cilindro
 
 Secondo Jong Boon Ooi, il punto meno chiaro è spiegare perché questi additivi funzionano. Molti meccanismi proposti in letteratura, come la generazione di radicali o il trasferimento di carica, sono dedotti dai dati dello scarico oppure da studi di fotocatalisi, dove è la luce a guidare la chimica: condizioni che non si verificano dentro un cilindro. ==Per chiarire il dubbio servono misure risolte nel tempo direttamente nel cilindro==, cioè strumenti diagnostici che seguano la combustione mentre avviene. Solo così si potrà passare da ipotesi plausibili a spiegazioni verificate, utili per progettare additivi più efficaci.

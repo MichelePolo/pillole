@@ -19,7 +19,7 @@ anchor: a work that is thoroughly imbued with their national anthem, but which h
 anchor_check: exact
 quiz:
   q: Che cosa rende l'omaggio di Stanford alla Francia allo stesso tempo francese e britannico?
-  a: L'inno francese viene citato quasi per intero, ma trattato con una scrittura sinfonica dal suono britannico.
+  a: L'inno francese viene usato in modo massiccio, ma trattato con una scrittura sinfonica dal suono britannico.
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

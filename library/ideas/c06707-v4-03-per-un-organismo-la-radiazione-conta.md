@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.245Z
 ---
 
-# Per un organismo, la radiazione conta più dell'ossigeno
+# Per i tardigradi su Marte, la radiazione conta più dell'ossigeno
 
 Su Marte l'atmosfera contiene appena lo 0,15 per cento di ossigeno, ma questa scarsità non sembra compromettere i tardigradi disidratati nelle quattro settimane di esperimento. Anzi, avere poco ossigeno potrebbe limitare i danni dell'ossidazione alle strutture cellulari. Ad essere davvero dannose sono invece le radiazioni: più dose assorbita significa meno animali capaci di tornare attivi. Il rischio maggiore, quindi, viene dalle radiazioni.

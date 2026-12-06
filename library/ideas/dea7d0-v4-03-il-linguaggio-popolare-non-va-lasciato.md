@@ -23,6 +23,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z
 ---
 
-# Il linguaggio popolare non va lasciato ai volgari
+# La volgarità non va lasciata a chi insulta i deboli
 
 Amber A’Lee Frost, che ha coniato il termine dirtbag left, sostiene che la sinistra debba riprendere la volgarità come linguaggio del popolo. Secondo lei il registro del profano serve a sfidare chi ha il potere e a scuotere una borghesia abituata al galateo, che rischia di paralizzare ogni azione politica. ==La volgarità non può restare nelle mani di chi la usa per insultare i deboli.== Frost chiede di usarla con giustizia contro i corrotti e i potenti. Le riviste e gli scritti accademici restano utili, ma da soli non bastano a cambiare i rapporti di forza.

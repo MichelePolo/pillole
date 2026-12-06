@@ -10,7 +10,7 @@ source:
   id: 29d579945f5f
   lang: en
   title: Cryptography rumors are getting more specific
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/05/dlp-attack/
 anchor: Attacking a key with x + 1 bits takes twice as much effort as attacking a key with x bits

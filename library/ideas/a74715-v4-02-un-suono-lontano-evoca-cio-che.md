@@ -25,4 +25,4 @@ created: 2026-12-06T08:01:51.254Z
 
 # Un suono lontano evoca ciò che non si vede
 
-Nella terza parte delle Musikalische Exequien, la messa funebre che Schütz scrisse nel 1635-1636 per il conte Heinrich II di Reuss-Gera, un trio di solisti canta una controMelodia celeste sopra il coro principale. ==La distanza sonora, cioè la collocazione dei cantanti rispetto all'ascoltatore, costruisce un'immagine==: chi ascolta crede di sentire angeli lontani. Il compositore non descrive l'aldilà con parole: lo suggerisce con la disposizione delle voci nello spazio.
+Nella terza parte delle Musikalische Exequien, la messa funebre che Schütz scrisse nel 1635-1636 per il conte Heinrich II di Reuss-Gera, un trio di solisti canta una contromelodia celeste sopra il coro principale. ==La distanza sonora, cioè la collocazione dei cantanti rispetto all'ascoltatore, costruisce un'immagine==: chi ascolta crede di sentire angeli lontani. Il compositore non descrive l'aldilà con parole: lo suggerisce con la disposizione delle voci nello spazio.

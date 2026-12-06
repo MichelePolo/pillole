@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.195Z
 ---
 
-# Una parola contesa diventa ciò che prevale nella storia
+# Il senso di una parola contesa lo decide chi prevale
 
 Già nel 1926, durante uno scandalo in un cabaret, i sostenitori di Yvan Goll e quelli di André Breton si contendevano il diritto di definire il surrealismo. Alla fine a prevalere nella narrazione storica fu la definizione di Breton, anche se Goll voleva conservare il significato originario di Apollinaire. Questo episodio mostra che i concetti non hanno un significato fisso: li decide chi riesce a imporre la propria interpretazione nel racconto collettivo.

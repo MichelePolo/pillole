@@ -10,7 +10,7 @@ source:
   id: 82051b6e541f
   lang: it
   title: Algoritmo a chi? Una riflessione di Pierluigi Contucci - Maddmaths!
-  author: admin
+  author: Pierluigi Contucci
   site: maddmaths.simai.eu
   url: https://maddmaths.simai.eu/ricerca/mathai/algoritmo-contucci/
 anchor: La termodinamica dovette inventarsi il calore e l’entropia, grandezze che nella meccanica non comparivano

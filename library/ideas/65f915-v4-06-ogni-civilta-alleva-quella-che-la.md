@@ -29,4 +29,4 @@ created: 2026-12-06T08:01:51.424Z
 
 # Ogni civiltà alleva quella che la supererà
 
-Aprile riprende l'intuizione secondo cui ogni epoca cresce al proprio interno la forza che la supererà. Marx la applicava alla borghesia, nata dentro la società feudale prima di rovesciarla. Nel libro questa idea si applica alla possibile civiltà delle macchine intelligenti, un ramo nuovo che potrebbe prendere il posto degli esseri umani. È un'ipotesi, non una certezza.
+Aprile riprende l'intuizione secondo cui ogni epoca cresce al proprio interno la forza che la supererà. Marx la applicava alla borghesia, nata dentro la società feudale prima di rovesciarla. Nel libro questa idea si applica alla possibile civiltà delle macchine intelligenti, un ramo nuovo che potrebbe prendere il posto degli esseri umani. Il libro la presenta come un'ipotesi, non come una certezza.

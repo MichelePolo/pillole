@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.276Z
 ---
 
-# Il riparametrizzazione rende addestrabile il campionamento casuale
+# La riparametrizzazione rende addestrabile il campionamento casuale
 
 Campionare un valore da una distribuzione è un processo casuale, quindi il gradiente non può attraversarlo. Il trucco della riparametrizzazione ==sposta la casualità in una variabile ausiliaria indipendente==: z viene calcolato come media più deviazione standard moltiplicata per un rumore gaussiano standard. In questo modo la rete impara media e varianza con la discesa del gradiente, mentre la casualità resta confinata nel rumore. Il metodo vale anche per distribuzioni diverse dalla gaussiana.

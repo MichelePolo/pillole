@@ -25,4 +25,4 @@ created: 2026-12-06T08:01:51.290Z
 
 # Jago compie il male senza un vero movente
 
-Secondo l'autore, il Jago di Verdi non è un cattivo che agisce per vendetta o per un fine preciso. Il suo è una vera e propria banalità del male: un progetto distruttivo fine a sé stesso, portato avanti con un'indifferenza totale. Verdi e Boito volevano un personaggio gioviale e apparentemente onesto, che seduce proprio perché non sembra malvagio. Questa psicologia, osserva l'autore, resta attuale, perché il male quotidiano spesso non ha una motivazione chiara.
+Secondo l'autore, il Jago di Verdi non è un cattivo che agisce per vendetta o per un fine preciso. La sua è una vera e propria banalità del male: un progetto distruttivo fine a sé stesso, portato avanti con un'indifferenza totale. Verdi e Boito volevano un personaggio gioviale e apparentemente onesto, che seduce proprio perché non sembra malvagio. Questa psicologia, osserva l'autore, resta attuale, perché il male quotidiano spesso non ha una motivazione chiara.

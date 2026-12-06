@@ -25,6 +25,6 @@ model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.228Z
 ---
 
-# Dare la colpa al contesto non basta a capire lo sport
+# Anche lo sport ha principi oltre le regole scritte
 
-Secondo Ronald Dworkin, la legge non è fatta solo di regole ma anche di principi, e nei casi difficili i giudici devono appellarsi a questi principi. Il caso Riggs v Palmer lo mostra: un nipote che aveva ucciso il nonno non poté ereditare, pur senza una norma esplicita che lo vietasse. Allo stesso modo, John Russell e Simon sostengono che anche lo sport ha principi intrinseci che guidano l'interpretazione delle regole, come nel caso del 1887 in cui un arbitro fermò un corridore che interferiva con il difensore.
+Secondo Ronald Dworkin, la legge non è fatta solo di regole ma anche di principi, e nei casi difficili i giudici devono appellarsi a questi principi. Il caso Riggs v Palmer lo mostra: un nipote che aveva ucciso il nonno non poté ereditare, pur senza una norma esplicita che lo vietasse. Allo stesso modo, John Russell e Robert L. Simon sostengono che anche lo sport ha principi intrinseci che guidano l'interpretazione delle regole, come nel caso di una partita di baseball del 1887, in cui un arbitro punì l'ostruzione di un difensore anche se nessuna regola la vietava, perché altrimenti la partita sarebbe diventata un incontro di lotta.

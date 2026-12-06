@@ -26,4 +26,4 @@ created: 2026-12-06T08:01:51.422Z
 
 # Lo strumento deve restare nelle mani di tutti
 
-Il premio Nobel Konrad Lorenz, intervistato nel 1981 da Aprile, parlava del rischio che la specializzazione renda ciascuno dipendente dagli esperti altrui. Ivan Illich, nella Convivialità del 1973, sosteneva invece che gli strumenti debbano essere alla portata di tutti, usabili e governabili senza dipendere dai tecnici. ==Una tecnologia è buona quando le persone la sanno governare.== È un'idea che attraversa la filosofia della tecnica da decenni.
+Il premio Nobel Konrad Lorenz, intervistato nel 1981 da Aprile, parlava del rischio che la specializzazione renda ciascuno dipendente dagli esperti altrui. Ivan Illich, nella Convivialità del 1973, sosteneva invece che gli strumenti debbano essere alla portata di tutti, usabili e governabili senza dipendere dai tecnici. ==Una tecnologia è buona quando le persone la sanno governare.==

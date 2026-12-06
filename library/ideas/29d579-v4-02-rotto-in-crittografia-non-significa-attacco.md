@@ -10,7 +10,7 @@ source:
   id: 29d579945f5f
   lang: en
   title: Cryptography rumors are getting more specific
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/05/dlp-attack/
 anchor: they mean that it doesn’t provide as much security as initially believed

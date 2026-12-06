@@ -10,7 +10,7 @@ source:
   id: 82051b6e541f
   lang: it
   title: Algoritmo a chi? Una riflessione di Pierluigi Contucci - Maddmaths!
-  author: admin
+  author: Pierluigi Contucci
   site: maddmaths.simai.eu
   url: https://maddmaths.simai.eu/ricerca/mathai/algoritmo-contucci/
 anchor: conoscere i componenti e le leggi che li governano non basta a ricostruire l’insieme
@@ -25,4 +25,4 @@ created: 2026-12-06T08:01:51.261Z
 
 # Più componenti possono produrre comportamenti nuovi
 
-Nel saggio More Is Different, pubblicato nel 1972 su Science, il fisico Philip Anderson sostiene che a certi salti di scala compaiono comportamenti collettivi. Quando il numero dei componenti diventa enorme, la loro descrizione richiede concetti che al livello inferiore non esistono. Conoscere le singole parti e le leggi che le governano non basta a ricostruire l’insieme. È lo stesso rapporto che esiste tra meccanica e termodinamica. Il principio vale anche per i sistemi di intelligenza artificiale: capire i singoli componenti non chiarisce ancora il comportamento complessivo.
+Nel saggio More Is Different, pubblicato nel 1972 su Science, il fisico Philip Anderson sostiene che a certi salti di scala compaiono comportamenti collettivi. Quando il numero dei componenti diventa enorme, la loro descrizione richiede concetti che al livello inferiore non esistono. Conoscere le singole parti e le leggi che le governano non basta a ricostruire l’insieme. È lo stesso rapporto che esiste tra meccanica e termodinamica.

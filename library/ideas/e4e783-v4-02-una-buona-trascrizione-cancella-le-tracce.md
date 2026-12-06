@@ -16,7 +16,7 @@ source:
 anchor: with all traces of its organ antecedent gone
 anchor_check: exact
 quiz:
-  q: Perché la Verdun di Stanford sembra scritta direttamente per orchestra?
+  q: Perché il brano che Stanford ricavò dalla sua sonata per organo sembra scritto direttamente per orchestra?
   a: Perché Stanford ripensò il materiale secondo le possibilità dell'orchestra, eliminando ogni traccia dell'originale per organo.
 prompt_version: v4
 model: claude-haiku-5-5

@@ -10,6 +10,7 @@ source:
   id: a870d5c4fd20
   lang: en
   title: Redis 6 RC1 is out today
+  author: Salvatore Sanfilippo (antirez)
   site: antirez.com
   url: http://antirez.com/news/131
 anchor: SSL support was written in a few iterations in order to finally pick the idea that was the most sounding
