@@ -243,6 +243,9 @@ async function main(): Promise<void> {
     } catch (err) {
       totals.failed += queued.length;
       console.error(`  ✗ ${err instanceof Error ? err.message : String(err)}`);
+      // Il batch intero non è partito (chiave API, credito, rete): la notte deve fallire, così
+      // il workflow non salva in feeds.json come «visti» articoli mai distillati.
+      process.exitCode = 1;
     }
   }
 
