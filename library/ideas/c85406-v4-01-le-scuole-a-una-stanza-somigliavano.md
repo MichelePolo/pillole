@@ -1,0 +1,30 @@
+---
+id: c85406-v4-01-le-scuole-a-una-stanza-somigliavano
+lang: it
+kind: concetto
+topics:
+  - storia
+  - arte
+subtopics:
+  - storia-moderna
+  - architettura
+source:
+  id: c85406de8083
+  lang: en
+  title: Why American Schools Always Look Like Something Else
+  author: Alex Houston
+  site: JSTOR Daily
+  url: https://daily.jstor.org/why-american-schools-always-look-like-something-else/
+anchor: the one-room schoolhouses that appeared across the still largely rural country in the nineteenth century looked remarkably alike, and remarkably churchlike
+anchor_check: exact
+quiz:
+  q: Perché le prime scuole a una sola aula avevano l'aspetto di una chiesa?
+  a: Perché riflettevano le motivazioni religiose di chi le costruiva, cioè il desiderio di formare persone che lavorassero duro per essere premiate in terra e in cielo.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.269Z
+---
+
+# Le scuole a una stanza somigliavano a chiese
+
+Nell'Ottocento, nelle campagne americane, le scuole a una sola aula erano quasi tutte uguali e somigliavano molto alle chiese. Spesso avevano un campanile che ricordava un campanile di chiesa, e lo stesso edificio ospitava il culto la domenica. Erano spesso fondate e gestite da cittadini con altri mestieri, tra cui i pastori e le loro mogli. La forma rifletteva le motivazioni religiose di chi le costruiva: il desiderio che i bambini imparassero a lavorare duramente, nello spirito protestante, per essere ricompensati in terra e in cielo.

@@ -1,0 +1,29 @@
+---
+id: 7a2fd3-v4-04-le-idee-scartate-come-stupide-possono
+lang: it
+kind: concetto
+topics:
+  - economia
+  - tecnologia
+subtopics:
+  - economia-comportamentale
+source:
+  id: 7a2fd3d1ecbf
+  lang: en
+  title: Willingness to look stupid
+  author: Dan Luu
+  site: danluu.com
+  url: https://danluu.com/look-stupid/
+anchor: if you're thinking about ideas that most people consider too stupid to consider, you'll often run into ideas that are both very high ROI as well as simple and easy
+anchor_check: exact
+quiz:
+  q: Perché le idee che sembrano stupide possono rivelarsi preziose?
+  a: Perché spesso sono semplici e ad alto rendimento, ma nessuno le ha esplorate perché sono state scartate in partenza.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.134Z
+---
+
+# Le idee scartate come stupide possono valere molto
+
+Quando si cercano soluzioni trendy o ragionevoli, si compete con moltissime persone brave e impegnate. Le idee che la maggior parte scarta come troppo stupide, invece, spesso sono semplici e ad alto rendimento, ma nessuno le ha provate perché sono state liquidate subito. Il problema resta non risolto perché nessuno era disposto a pensare quel pensiero sciocco. ==Anche le idee considerate stupide possono essere molto promettenti.==

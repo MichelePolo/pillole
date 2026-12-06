@@ -1,0 +1,28 @@
+---
+id: 453087-v4-05-la-marcatura-deve-sopravvivere-alla-ripubblicazione
+lang: it
+kind: concetto
+topics:
+  - ai
+subtopics:
+  - normativa-ai
+source:
+  id: 453087a770a1
+  lang: it
+  title: Contenuti generati con l’IA, quando scatta l’obbligo di segnalarli
+  author: Marco Catalano, Alfredo Zallone
+  site: Agenda Digitale
+  url: https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/contenuti-generati-con-lia-quando-scatta-lobbligo-di-segnalarli/
+anchor: i contenuti generati artificialmente devono poter essere riconosciuti come tali anche a valle di normali attività di reposting
+anchor_check: exact
+quiz:
+  q: Perché la marcatura tecnica deve resistere alla ripubblicazione dei contenuti?
+  a: Perché il contenuto deve restare riconoscibile come generato anche dopo essere stato condiviso o rielaborato.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.252Z
+---
+
+# La marcatura deve sopravvivere alla ripubblicazione
+
+Un'etichetta visibile si perde facilmente quando un'immagine viene salvata, ritagliata o condivisa altrove. Per questo la marcatura tecnica, come un watermark o dei metadati, dovrebbe resistere alle normali operazioni di ripubblicazione e modifica, nei limiti di ciò che la tecnica permette. Il criterio è pratico: il contenuto deve restare riconoscibile come artificiale anche lontano dal punto in cui è stato creato. ==La tracciabilità ha senso solo se sopravvive al viaggio dei contenuti in rete.==

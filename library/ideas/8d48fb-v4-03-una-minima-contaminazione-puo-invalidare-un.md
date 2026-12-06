@@ -1,0 +1,27 @@
+---
+id: 8d48fb-v4-03-una-minima-contaminazione-puo-invalidare-un
+lang: it
+kind: metodo
+topics:
+  - filosofia
+subtopics:
+  - epistemologia
+source:
+  id: 8d48fbcd0117
+  lang: en
+  title: "Fear and terror: how Japan’s MMX mission will explore the origins of Mars’s moons"
+  site: Physics World
+  url: https://physicsworld.com/a/fear-and-terror-how-japans-mmx-mission-will-explore-the-origins-of-marss-moons/
+anchor: even a minute amount of contamination will have a huge bearing on the validity of any scientific claim
+anchor_check: exact
+quiz:
+  q: Perché i materiali impiegati nella missione vengono registrati e conservati?
+  a: Per poter verificare se un segnale inatteso deriva davvero dallo spazio o da una contaminazione avvenuta sulla Terra.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.200Z
+---
+
+# Una minima contaminazione può invalidare un risultato
+
+Nell'analisi di campioni extraterrestri, anche una quantità minuscola di materiale estraneo può compromettere la validità di una conclusione scientifica. Per questo i materiali usati nella missione vengono registrati e conservati, così che un segnale inatteso possa essere verificato prima di essere attribuito allo spazio. Il controllo della contaminazione inizia molto prima dell'apertura della capsula. È una parte essenziale del lavoro scientifico, non un dettaglio tecnico.

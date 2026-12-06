@@ -1,0 +1,30 @@
+---
+id: e325c9-v4-03-il-comportamento-riflette-il-contesto-sociale
+lang: it
+kind: concetto
+topics:
+  - biologia
+  - psicologia
+subtopics:
+  - psicologia-sociale
+  - ecologia
+source:
+  id: e325c9e246ee
+  lang: en
+  title: In naked mole rats, solitary behavior yields social data
+  author: Madeline Shaw
+  site: "The Transmitter: Neuroscience News and Perspectives"
+  url: https://www.thetransmitter.org/social-cognition/in-naked-mole-rats-solitary-behavior-yields-social-data/
+anchor: behavioral expressions of rank are largely colony-specific
+anchor_check: exact
+quiz:
+  q: Perché un modello addestrato su una colonia non funziona bene su un'altra?
+  a: Perché il modo in cui il rango si esprime nel comportamento è in gran parte specifico di ciascuna colonia.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-03T00:37:50.167Z
+---
+
+# Il comportamento riflette il contesto sociale specifico
+
+Un modello addestrato sulla gerarchia di una colonia di ratti talpa nudi perde gran parte della sua capacità di prevedere il rango quando viene applicato a un'altra colonia. Questo suggerisce, secondo lo studio, che le espressioni comportamentali del rango sono in gran parte specifiche di ogni colonia. Ciò significa che il significato di un gesto dipende dal gruppo in cui avviene, e che nessun modello generale della dominanza può essere trasferito senza adattamenti.
