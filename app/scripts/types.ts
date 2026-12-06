@@ -2,6 +2,7 @@
 // 0.1.x) e lo script di sincronizzazione di nous-mobile, che lo copia in D1 (passo 5).
 export interface StoredIdea {
   id: string;
+  context?: string; // occhiello, solo per le idee dal prompt v5
   title: string;
   body: string;
   kind: string;

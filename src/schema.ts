@@ -18,6 +18,7 @@ export const OUTPUT_JSON_SCHEMA = {
       items: {
         type: 'object',
         properties: {
+          context: { type: 'string', description: "Occhiello di 2-7 parole: il soggetto concreto dell'idea (opera, persona, studio, sistema, luogo)" },
           title: { type: 'string', description: 'Affermazione in italiano di massimo 8 parole' },
           body: { type: 'string', description: 'Prosa in italiano di 60-120 parole, un solo concetto' },
           kind: { type: 'string', enum: [...KINDS] },
@@ -27,7 +28,7 @@ export const OUTPUT_JSON_SCHEMA = {
           quiz_question: { type: 'string' },
           quiz_answer: { type: 'string' },
         },
-        required: ['title', 'body', 'kind', 'anchor', 'topics', 'subtopics', 'quiz_question', 'quiz_answer'],
+        required: ['context', 'title', 'body', 'kind', 'anchor', 'topics', 'subtopics', 'quiz_question', 'quiz_answer'],
         additionalProperties: false,
       },
     },
@@ -38,6 +39,7 @@ export const OUTPUT_JSON_SCHEMA = {
 
 // Validazione locale con Zod: ultima linea di difesa dopo il vincolo dello schema.
 const IdeaDraft = z.object({
+  context: z.string().min(1),
   title: z.string().min(1),
   body: z.string().min(1),
   kind: z.enum(KINDS),
@@ -77,6 +79,7 @@ export function normalizeRaw(raw: unknown): unknown {
 }
 
 const TITLE_WARN_WORDS = 10;
+const CONTEXT_WARN_WORDS = 8; // il prompt chiede 2-7 parole
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 
@@ -88,6 +91,8 @@ export function softWarnings(idea: IdeaDraft): string[] {
   // Il prompt chiede al massimo 8 parole; l'avviso scatta oltre 10, perché in revisione
   // i titoli di 9-10 parole vengono tenuti (19 su 19 con il prompt v2).
   if (t > TITLE_WARN_WORDS) w.push(`titolo di ${t} parole (avviso oltre ${TITLE_WARN_WORDS})`);
+  const k = words(idea.context);
+  if (k > CONTEXT_WARN_WORDS) w.push(`occhiello di ${k} parole (avviso oltre ${CONTEXT_WARN_WORDS})`);
   if (b < 60 || b > 120) w.push(`corpo di ${b} parole (60-120)`);
   if (idea.topics.length > 2) w.push(`${idea.topics.length} argomenti (max 2)`);
   if (idea.subtopics.length > 3) w.push(`${idea.subtopics.length} sotto-argomenti (max 3)`);
