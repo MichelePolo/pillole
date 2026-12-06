@@ -36,7 +36,7 @@ function show(idea: IdeaFile, i: number, n: number, review?: Review): void {
   console.log('\n' + dim('─'.repeat(60)));
   console.log(dim(`${i}/${n} · ${m.prompt_version} · ${m.source.lang && m.source.lang !== m.lang ? `${m.source.lang}→${m.lang}` : m.lang} · ${m.kind} · ${m.topics.join('+')} / ${m.subtopics.join(', ')}`));
   console.log(dim(`fonte: ${c(m.source.title)}${m.source.url ? ` — ${c(m.source.url)}` : ''}`));
-  console.log('\n' + b(c(idea.title)) + '\n');
+  console.log('\n' + (m.context ? dim(c(m.context)) + '\n' : '') + b(c(idea.title)) + '\n');
   console.log(c(idea.body).replace(/==(.+?)==/g, (_, s: string) => b(s)));
   console.log('\n' + dim(`anchor ${anchorMark}: "${c(m.anchor)}"`));
   console.log(dim(`quiz: ${c(m.quiz.q)} → ${c(m.quiz.a)}`));

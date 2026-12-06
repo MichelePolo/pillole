@@ -12,6 +12,7 @@ export interface IdeaMeta {
   id: string;
   lang: Lang; // lingua dell'idea: sempre 'it' dal prompt v2
   kind: Kind;
+  context?: string; // l'occhiello, dal prompt v5: il soggetto concreto dell'idea
   topics: Topic[];
   subtopics: Subtopic[];
   source: { id: string; lang?: Lang; title: string; author?: string; site?: string; url?: string };
@@ -56,6 +57,7 @@ export async function writeIdea(
     id,
     lang: 'it',
     kind: draft.kind,
+    context: draft.context.trim().replace(/\.$/, ''),
     topics: draft.topics.slice(0, 2),
     subtopics: draft.subtopics.slice(0, 3),
     source: {
