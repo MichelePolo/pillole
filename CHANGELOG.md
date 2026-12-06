@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/MichelePolo/pillole/compare/v0.2.1...v0.2.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **nightly:** la notte fallisce se il batch di distillazione non parte ([#96](https://github.com/MichelePolo/pillole/issues/96)) ([8dad1f0](https://github.com/MichelePolo/pillole/commit/8dad1f08427ba1fd6f4fc788b00d30500c028d78))
+
 ## [0.2.1](https://github.com/MichelePolo/pillole/compare/v0.2.0...v0.2.1) (2026-11-29)
 
 
