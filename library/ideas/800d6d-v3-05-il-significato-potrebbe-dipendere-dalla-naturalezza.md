@@ -27,7 +27,7 @@ image:
   key: 845180533e64367e1189ecfa.webp
   w: 563
   h: 784
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:David_Lewis_(1962)_(cropped).webp
   article: en:David Lewis (philosopher)

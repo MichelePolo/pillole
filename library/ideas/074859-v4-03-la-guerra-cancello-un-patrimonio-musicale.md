@@ -27,7 +27,7 @@ image:
   key: 82859f5c8cf7d15940e23d43.webp
   w: 800
   h: 1147
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Johann_Adolf_Hasse_(1699-1783).jpg
   article: en:Johann Adolph Hasse

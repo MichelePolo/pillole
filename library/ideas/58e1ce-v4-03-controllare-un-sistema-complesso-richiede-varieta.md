@@ -25,7 +25,7 @@ image:
   key: 058f881bdb168600553fb369.webp
   w: 760
   h: 800
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:W._Ross_Ashby_(1948).jpg
   article: en:W. Ross Ashby

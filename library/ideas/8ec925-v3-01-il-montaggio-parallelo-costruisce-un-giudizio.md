@@ -26,7 +26,7 @@ image:
   key: 10f237837ce3bdf9140ffa98.webp
   w: 789
   h: 994
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:David_Wark_Griffith_portrait.jpg
   article: en:D. W. Griffith

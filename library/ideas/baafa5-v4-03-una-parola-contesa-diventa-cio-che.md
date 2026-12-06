@@ -27,7 +27,7 @@ image:
   key: 94e5c4ebfe35f7ee69ad1dca.webp
   w: 475
   h: 777
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ivan_Goll,_1932.jpg
   article: en:Yvan Goll

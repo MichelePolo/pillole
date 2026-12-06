@@ -27,7 +27,7 @@ image:
   key: 56d2c0b0f5853053b7122203.webp
   w: 569
   h: 681
-  credit: Anonymous Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Plotinos.jpg
   article: en:Plotinus

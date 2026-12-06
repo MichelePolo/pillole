@@ -27,7 +27,7 @@ image:
   key: f1f75599df14263e335ba369.webp
   w: 800
   h: 442
-  credit: Autore sconosciutophotographer, 1906
+  credit: Autore sconosciuto, 1906
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:MissJulie1906.jpg
   article: en:Naturalism (theatre)

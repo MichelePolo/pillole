@@ -86,7 +86,14 @@ export function cleanCredit(raw: string): string {
   let t = plain(raw)
     .replace(new RegExp(`\\(\\s*${ROLE}(?:\\s*[·|]\\s*${ROLE})*\\s*\\)`, 'gi'), '')
     .replace(/\s*\[[^\]]*\bmail\s*:[^\]]*\]/gi, '') // «[user: x, mail: nome at dominio]»: niente indirizzi
+    .replace(/(?:\bUnknown\s*(?:author|artist|photographer|illustrator|engraver)s?(?=[^A-Za-z]|$|Unknown)\s*)+/gi, 'Unknown ') // il modello {{Unknown|author}} di Commons, anche ripetuto
     .replace(/(?<!Autore\s)\b(Sconosciuto|Unknown)\b\s*(Unknown author|autore sconosciuto)?/gi, 'Autore sconosciuto')
+    // Le parole del modello restate incollate («Autore sconosciutoauthor»), ripetute o con aggiunte.
+    .replace(/Autore sconosciuto(?:author|artist|photographer|illustrator|engraver)s?/gi, 'Autore sconosciuto')
+    .replace(/(Autore sconosciuto)(?:[\s.]*Autore sconosciuto)+/gi, '$1')
+    .replace(/^(?:Anonymous|Anonimo)\s+(?=Autore sconosciuto)/i, '')
+    .replace(/(Autore sconosciuto) or not provided/gi, '$1')
+    .replace(/^(Autore sconosciuto)\.$/i, '$1')
     .replace(/^No machine-readable author provided\.\s*(.+?)\s+assumed \(based on copyright claims\)\.?$/i, '$1')
     .replace(/^Nessun autore leggibile automaticamente\.\s*(.+?)\s+presunto \(secondo quanto affermano i diritti d'autore\)\.?$/i, '$1')
     .replace(/^The original uploader was (.+?) at (\S+ Wikipedia)\s*\.?$/i, '$1 ($2)')

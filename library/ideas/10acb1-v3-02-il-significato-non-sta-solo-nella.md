@@ -27,7 +27,7 @@ image:
   key: cf8ebdafc6cfbf8020ea80c5.webp
   w: 800
   h: 1145
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Hilary_Putnam.jpg
   article: en:Hilary Putnam

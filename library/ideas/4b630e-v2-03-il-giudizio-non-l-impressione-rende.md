@@ -28,7 +28,7 @@ image:
   key: c26b231c4fddd93ea1d5d42d.webp
   w: 800
   h: 1000
-  credit: Autore sconosciutoartist Autore sconosciutoartist
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chrysippos_BM_1846.jpg
   article: en:Chrysippus

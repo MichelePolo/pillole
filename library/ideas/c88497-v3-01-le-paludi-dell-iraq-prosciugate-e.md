@@ -26,7 +26,7 @@ image:
   key: 23c050965af2d5a9f34cd229.webp
   w: 800
   h: 463
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Chibaish_Marches,_Iraq_-_An_Nasiriyah.jpg
   article: en:Mesopotamian Marshes

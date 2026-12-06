@@ -25,7 +25,7 @@ image:
   key: f4c4b4507913329c662ca572.webp
   w: 800
   h: 628
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FR_schloss_kinsky.jpg
   article: en:Cadastre

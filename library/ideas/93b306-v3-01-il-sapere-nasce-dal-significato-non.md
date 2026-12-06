@@ -26,7 +26,7 @@ image:
   key: 1c74a05e47c369421510a239.webp
   w: 656
   h: 711
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ibn_B%C4%81jja,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png
   article: en:Avempace

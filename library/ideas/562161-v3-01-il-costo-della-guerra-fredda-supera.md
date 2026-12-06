@@ -26,7 +26,7 @@ image:
   key: 0ece0a74ed42a32bb105be18.webp
   w: 800
   h: 434
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor or not provided
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Time,_3-22_p.m,_December_2,_1942._Place,_Racquets_Court_under_West_Stands_of_Stagg_Field,_University_of_Chicago...._-_NARA_-_542144.tif
   article: en:Manhattan Project
