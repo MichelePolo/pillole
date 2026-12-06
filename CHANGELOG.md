@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.3](https://github.com/MichelePolo/pillole/compare/v0.2.2...v0.2.3) (2026-12-06)
+
+
+### Features
+
+* **immagini:** un'immagine per idea da Wikimedia Commons ([#102](https://github.com/MichelePolo/pillole/issues/102)) ([e557ee0](https://github.com/MichelePolo/pillole/commit/e557ee06bea8e2159af90eb27f53df51a78eda67))
+* **prompt:** v5, occhiello con il soggetto dell'idea e domande che reggono da sole ([#99](https://github.com/MichelePolo/pillole/issues/99)) ([737d4e3](https://github.com/MichelePolo/pillole/commit/737d4e3f5ba35a883a8b1518fac8d955dc42ecb9))
+
 ## [0.2.2](https://github.com/MichelePolo/pillole/compare/v0.2.1...v0.2.2) (2026-12-06)
 
 
