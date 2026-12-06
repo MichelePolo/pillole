@@ -53,10 +53,15 @@ export function licenseOk(code: string, categories: readonly string[]): boolean 
 // scartare una foto prima di scaricarla. Il resto lo guarda la revisione delle immagini.
 // Le opere d'arte no: dipinti, sculture e affreschi noti non si censurano per nudo o violenza
 // (decisione di Michele del 6 dicembre 2026, a proposito della Venere di Botticelli).
+// L'esenzione vale solo per nudo e violenza: i contenuti sessuali restano esclusi anche nelle
+// opere, e il body painting (foto di persone dipinte) non è un'opera d'arte in questo senso.
 const ARTWORK = /PD-Art|\bpaintings?\b|sculptures?\b|statues?\b|fresco(e?s)?\b|artworks?\b|drawings by|engravings|mosaics?\b|altarpieces?|Google Art Project/i;
-export const isArtwork = (categories: readonly string[]) => categories.some((c) => ARTWORK.test(c));
-const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|erotic|\bsexual\b|pornograph|\bcorpses?\b|dead bodies|cadaver|\bgore\b|wounds?\b|injur(ed|ies|y)\b|execution|massacre|atrocit|lynching|autops/i;
-export const unsafeCategory = (categories: readonly string[]) => (isArtwork(categories) ? undefined : categories.find((c) => UNSAFE.test(c)));
+const NOT_ARTWORK = /body ?paint|bodypaint|photograph(s|y)? of (nude|naked)|nude (models?|photography)/i;
+export const isArtwork = (categories: readonly string[]) => categories.some((c) => ARTWORK.test(c)) && !categories.some((c) => NOT_ARTWORK.test(c));
+const SEXUAL = /erotic|\bsexual\b|pornograph|sex acts?|\bfetish/i; // sempre esclusi
+const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|\bcorpses?\b|dead bodies|cadaver|\bgore\b|wounds?\b|injur(ed|ies|y)\b|execution|massacre|atrocit|lynching|autops/i;
+export const unsafeCategory = (categories: readonly string[]) =>
+  categories.find((c) => SEXUAL.test(c)) ?? (isArtwork(categories) ? undefined : categories.find((c) => UNSAFE.test(c)));
 
 const plain = (html: string) =>
   html

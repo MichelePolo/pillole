@@ -25,6 +25,9 @@ test('PEGI: le categorie di Commons su nudi e violenza scartano l’immagine', (
   // le opere d'arte non si censurano: la Venere di Botticelli resta
   assert.equal(unsafeCategory(['Category:The Birth of Venus (Botticelli)', 'Category:Nude women in paintings', 'Category:PD-Art (PD-old-100)']), undefined);
   assert.equal(unsafeCategory(['Category:Nude sculptures in Florence']), undefined);
+  // ma l'esenzione non copre i contenuti sessuali né il body painting
+  assert.ok(unsafeCategory(['Category:Erotic paintings', 'Category:PD-Art (PD-old-100)']));
+  assert.ok(unsafeCategory(['Category:Body painting', 'Category:Nude women']));
 });
 
 test('crediti ripuliti', () => {
