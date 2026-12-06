@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_0401929889_03770_crop.png
   article: it:65803 Didymos
+  bg: "#000000"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.149Z

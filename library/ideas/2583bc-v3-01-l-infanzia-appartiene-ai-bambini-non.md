@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg
   article: it:Hayao Miyazaki
+  focus:
+    x: 0.61
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.150Z

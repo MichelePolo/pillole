@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Boys_Playing_Capture_the_Flag_(14980437786).jpg
   article: en:Capture the flag
+  focus:
+    x: 0.86
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.877Z

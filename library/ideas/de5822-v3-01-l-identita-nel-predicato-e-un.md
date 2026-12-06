@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Emily_Elizabeth_Constance_Jones_-_John_Lavery_1916.jpg
   article: en:Constance Jones
+  focus:
+    x: 0.52
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.162Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Platon_et_Aristote_par_Della_Robbia_d%C3%A9tail.jpg
   article: it:Dialettica
+  focus:
+    x: 0.78
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.551Z

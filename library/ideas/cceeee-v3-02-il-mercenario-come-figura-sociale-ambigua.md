@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Il_Condottiere.jpg
   article: it:Mercenario
+  focus:
+    x: 0.42
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

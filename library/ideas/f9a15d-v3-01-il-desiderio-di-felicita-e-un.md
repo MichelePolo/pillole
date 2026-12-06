@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:AdornoHorkheimerHabermasbyJeremyJShapiro2.png
   article: it:Max Horkheimer
+  focus:
+    x: 0.35
+    y: 0.19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.020Z

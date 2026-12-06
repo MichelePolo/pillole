@@ -33,6 +33,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Young_Kurt_G%C3%B6del_as_a_student_in_1925.jpg
   article: it:Kurt Gödel
+  focus:
+    x: 0.47
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.319Z

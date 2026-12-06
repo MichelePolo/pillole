@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Antalya_Museum_-_Sarkophag_5a_Achilles_schl%C3%A4gt_Thersites.jpg
   article: it:Tersite
+  focus:
+    x: 0.34
+    y: 0.17
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

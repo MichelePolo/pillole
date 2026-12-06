@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.5 it
   page: https://commons.wikimedia.org/wiki/File:%C2%A7Bellezza,_Dario_(1944-1996)_mentre_legge_--Invettive_e_licenze--_Foto_di_Massimo_Consoli.jpg
   article: it:Dario Bellezza
+  focus:
+    x: 0.5
+    y: 0.19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.886Z

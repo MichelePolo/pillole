@@ -30,6 +30,9 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg
   article: it:Sofista (dialogo)
+  focus:
+    x: 0.48
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.542Z

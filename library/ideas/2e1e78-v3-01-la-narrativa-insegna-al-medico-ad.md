@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:John_Berger-2009_(6).jpg
   article: en:John Berger
+  focus:
+    x: 0.55
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.749Z

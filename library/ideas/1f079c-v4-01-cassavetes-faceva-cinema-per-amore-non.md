@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:John_Cassavetes_Johnny_Staccato_1959.jpg
   article: en:John Cassavetes
+  focus:
+    x: 0.5
+    y: 0.31
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.153Z

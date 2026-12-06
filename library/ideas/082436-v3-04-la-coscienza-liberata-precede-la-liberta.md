@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp
   article: en:Frantz Fanon
+  focus:
+    x: 0.52
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.349Z

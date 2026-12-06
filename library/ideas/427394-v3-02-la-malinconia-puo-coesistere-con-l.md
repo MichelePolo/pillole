@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Francesco_Hayez_025.jpg
   article: it:Malinconia
+  focus:
+    x: 0.52
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.989Z

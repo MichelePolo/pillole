@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kyrgyz_Manaschi,_Karakol.jpg
   article: en:Oral tradition
+  focus:
+    x: 0.63
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:David_Hume.jpg
   article: en:Is–ought problem
+  focus:
+    x: 0.5
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.921Z

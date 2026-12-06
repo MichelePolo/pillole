@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:W._Hoogstraaten_%26_Co._Fijne_groenten,_Huishoudgroenten_Soepen_en_Sausen2.jpg
   article: it:Pubblicità
+  focus:
+    x: 0.49
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.543Z

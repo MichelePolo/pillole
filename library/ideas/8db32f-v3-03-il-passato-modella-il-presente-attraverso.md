@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Alice_Munro_2006_(cropped).jpg
   article: en:Alice Munro
+  focus:
+    x: 0.56
+    y: 0.46
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.074Z

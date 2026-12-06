@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Walker_Evans_1937-02.jpg
   article: en:Walker Evans
+  focus:
+    x: 0.5
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.134Z

@@ -32,6 +32,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Medicine_aryballos_Louvre_CA1989-2183_n2.jpg
   article: en:Ancient Greek medicine
+  focus:
+    x: 0.75
+    y: 0.11
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.417Z

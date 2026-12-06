@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Toni_Morrison_(The_Bluest_Eye_author_portrait).jpg
   article: en:The Bluest Eye
+  focus:
+    x: 0.59
+    y: 0.58
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.105Z

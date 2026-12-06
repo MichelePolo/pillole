@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Lunch_at_DC_Public_Schools_on_2012-10-09.jpg
   article: en:School meal
+  focus:
+    x: 0.42
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.008Z

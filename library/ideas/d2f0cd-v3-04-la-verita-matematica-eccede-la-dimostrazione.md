@@ -32,6 +32,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg
   article: en:Marvin Minsky
+  focus:
+    x: 0.5
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.322Z

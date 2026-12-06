@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000217_011_Dr._(Arno_%5E)_Schellenberg.jpg
   article: it:Modello Beveridge
+  focus:
+    x: 0.5
+    y: 0.32
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.321Z

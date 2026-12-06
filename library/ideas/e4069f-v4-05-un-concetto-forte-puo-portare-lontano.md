@@ -30,6 +30,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Emily_St_John_Mandel_-_2017.jpg
   article: en:Emily St. John Mandel
+  focus:
+    x: 0.48
+    y: 0.37
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

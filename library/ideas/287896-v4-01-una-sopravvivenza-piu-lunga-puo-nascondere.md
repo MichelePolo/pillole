@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
   article: it:Tumore del pancreas
+  bg: "#ffffff"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

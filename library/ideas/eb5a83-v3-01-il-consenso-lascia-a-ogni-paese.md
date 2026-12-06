@@ -28,6 +28,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:COP21_participants_-_30_Nov_2015_(23430273715).jpg
   article: en:United Nations Climate Change Conference
+  focus:
+    x: 0.81
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.475Z

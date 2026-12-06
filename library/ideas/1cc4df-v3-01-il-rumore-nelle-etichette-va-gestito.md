@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Regularization.svg
   article: en:Regularization (mathematics)
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.689Z

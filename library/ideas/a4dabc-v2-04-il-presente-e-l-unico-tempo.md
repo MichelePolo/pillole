@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg
   article: en:Clock
+  focus:
+    x: 0.49
+    y: 0.39
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

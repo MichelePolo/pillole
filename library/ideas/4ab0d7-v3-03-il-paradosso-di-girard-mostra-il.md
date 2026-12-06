@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Girard.jpg
   article: en:Jean-Yves Girard
+  focus:
+    x: 0.56
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.141Z

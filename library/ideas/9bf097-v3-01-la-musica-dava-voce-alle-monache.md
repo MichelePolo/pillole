@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0292_-Rosal%C3%ADa_Vila_Tobella_(cropped).jpg
   article: it:Rosalía (cantante)
+  focus:
+    x: 0.45
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

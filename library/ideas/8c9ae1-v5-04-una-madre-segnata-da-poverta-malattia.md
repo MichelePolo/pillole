@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
   article: en:Ludwig van Beethoven
+  focus:
+    x: 0.54
+    y: 0.31
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z

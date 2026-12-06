@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Jury_by_John_Morgan.jpg
   article: it:Giuria
+  focus:
+    x: 0.54
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.393Z

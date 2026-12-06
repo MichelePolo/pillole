@@ -29,6 +29,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Stanislas_Dehaene_2014.jpg
   article: en:Stanislas Dehaene
+  focus:
+    x: 0.54
+    y: 0.25
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.652Z

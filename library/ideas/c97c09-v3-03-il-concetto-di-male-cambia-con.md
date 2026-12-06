@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Luther95theses.jpg
   article: it:Riforma protestante
+  focus:
+    x: 0.65
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.768Z

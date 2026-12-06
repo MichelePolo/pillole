@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Portrait_of_Porphyry_of_Tyre_from_Les_vrais_pourtraits_et_vies_des_hommes_illustres_grecz,_latins_et_payens.jpg
   article: en:Porphyry of Tyre
+  focus:
+    x: 0.49
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.567Z

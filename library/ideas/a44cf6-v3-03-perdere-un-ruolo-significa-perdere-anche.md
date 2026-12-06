@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:IIHF_Ice_Hockey_Women_20170405_08.jpg
   article: en:Team sport
+  focus:
+    x: 0.57
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.921Z

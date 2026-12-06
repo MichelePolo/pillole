@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Acido_S-lattico_struttura.svg
   article: it:Acido lattico
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

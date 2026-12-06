@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:William_Byrd.jpg
   article: it:William Byrd
+  focus:
+    x: 0.46
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.215Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Saccaggi_Ave_Natura.jpg
   article: it:Paganesimo
+  focus:
+    x: 0.48
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.725Z

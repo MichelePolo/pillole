@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg
   article: en:The Doctor (painting)
+  focus:
+    x: 0.38
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.939Z

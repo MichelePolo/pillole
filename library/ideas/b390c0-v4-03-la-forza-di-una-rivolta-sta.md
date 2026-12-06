@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ali_la_pointe.jpg
   article: it:Ali Ammar
+  focus:
+    x: 0.51
+    y: 0.49
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.193Z

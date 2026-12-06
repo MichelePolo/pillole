@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:BrianDePalma09TIFF.jpg
   article: en:Brian De Palma
+  focus:
+    x: 0.56
+    y: 0.53
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.964Z

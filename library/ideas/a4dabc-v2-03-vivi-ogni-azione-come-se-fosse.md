@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_(Museo_del_Prado)_01.jpg
   article: it:Marco Aurelio
+  focus:
+    x: 0.52
+    y: 0.22
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

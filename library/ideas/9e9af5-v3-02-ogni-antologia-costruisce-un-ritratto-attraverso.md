@@ -28,6 +28,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg
   article: it:Walt Whitman
+  focus:
+    x: 0.52
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

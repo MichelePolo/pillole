@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Odanobunaga.jpg
   article: it:Oda Nobunaga
+  focus:
+    x: 0.44
+    y: 0.3
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.407Z

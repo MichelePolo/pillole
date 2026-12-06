@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Na_Hong-jin_at_the_2026_Cannes_Film_Festival_(cropped).jpg
   article: en:Na Hong-jin
+  focus:
+    x: 0.54
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.521Z

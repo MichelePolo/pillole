@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg
   article: it:Johann Sebastian Bach
+  focus:
+    x: 0.5
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.581Z

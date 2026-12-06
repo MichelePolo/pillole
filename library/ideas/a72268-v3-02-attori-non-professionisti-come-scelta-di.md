@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:TerraTrema-famiglia.jpg
   article: it:La terra trema
+  focus:
+    x: 0.82
+    y: 0.18
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.239Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg
   article: it:Fotografia
+  focus:
+    x: 0.46
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

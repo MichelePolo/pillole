@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Nagisa_Oshima_at_Cannes_in_2000.jpg
   article: it:Nagisa Ōshima
+  focus:
+    x: 0.49
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.523Z

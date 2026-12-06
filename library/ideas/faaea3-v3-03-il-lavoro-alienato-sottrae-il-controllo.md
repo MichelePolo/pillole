@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png
   article: it:Karl Marx
+  focus:
+    x: 0.58
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

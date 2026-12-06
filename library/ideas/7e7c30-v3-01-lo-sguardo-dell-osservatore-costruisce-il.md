@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_-_BEIC_6361586.jpg
   article: it:Goffredo Parise
+  focus:
+    x: 0.38
+    y: 0.57
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.422Z

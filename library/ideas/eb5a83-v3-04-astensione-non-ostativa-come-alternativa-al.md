@@ -28,6 +28,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG
   article: en:Consensus decision-making
+  focus:
+    x: 0.71
+    y: 0.53
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.477Z

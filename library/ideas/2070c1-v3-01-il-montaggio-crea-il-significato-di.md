@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000165_012.jpg
   article: en:Film editing
+  focus:
+    x: 0.41
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.330Z

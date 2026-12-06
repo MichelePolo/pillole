@@ -33,6 +33,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg
   article: it:Linus Torvalds
+  focus:
+    x: 0.49
+    y: 0.41
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.569Z

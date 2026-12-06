@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Wienerschule.jpg
   article: en:Second Viennese School
+  focus:
+    x: 0.57
+    y: 0.16
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

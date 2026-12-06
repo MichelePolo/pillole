@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:David_Lewis_(1962)_(cropped).webp
   article: en:David Lewis (philosopher)
+  focus:
+    x: 0.52
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.025Z

@@ -33,6 +33,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Peter_Diamond_(economist).jpg
   article: en:Peter Diamond
+  focus:
+    x: 0.51
+    y: 0.39
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.540Z

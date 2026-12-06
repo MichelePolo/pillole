@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:2009_Herat_Afghanistan_4112231650.jpg
   article: it:Chador
+  focus:
+    x: 0.51
+    y: 0.2
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.891Z

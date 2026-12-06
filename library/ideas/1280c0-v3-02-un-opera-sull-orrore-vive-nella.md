@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carrie_(1974)_front_cover,_first_edition.jpg
   article: en:Carrie (novel)
+  focus:
+    x: 0.36
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.963Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jakub_Schikaneder_-_Murder_in_the_House.JPG
   article: en:Crime
+  focus:
+    x: 0.24
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

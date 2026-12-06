@@ -28,6 +28,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg
   article: it:Mercurio (astronomia)
+  focus:
+    x: 0.52
+    y: 0.55
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.996Z

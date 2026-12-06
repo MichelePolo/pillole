@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Schema_Deduzione_Induzione.png
   article: it:Induzione
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.071Z

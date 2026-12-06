@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Le_tre_Grazie.jpg
   article: it:Estetica
+  focus:
+    x: 0.45
+    y: 0.09
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.950Z

@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Living_Laudato_Si%27_Philippines_intervention_at_COP27_Catholic_Actors_meeting_with_the_Holy_See_delegation.jpg
   article: en:United Nations Framework Convention on Climate Change
+  focus:
+    x: 0.81
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.616Z

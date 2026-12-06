@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Galit_Atlas.jpg
   article: en:Galit Atlas
+  focus:
+    x: 0.47
+    y: 0.32
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.412Z

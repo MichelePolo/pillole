@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Plotinos.jpg
   article: en:Plotinus
+  focus:
+    x: 0.49
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

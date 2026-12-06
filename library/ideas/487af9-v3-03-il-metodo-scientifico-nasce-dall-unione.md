@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg
   article: it:Galileo Galilei
+  focus:
+    x: 0.46
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.902Z

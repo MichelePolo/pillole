@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Caroline_Criado-Perez_2019.jpg
   article: en:Caroline Criado Perez
+  focus:
+    x: 0.41
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.183Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Fnbeh-08-00171-g002.jpg
   article: en:Salience network
+  focus:
+    x: 0.49
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.349Z

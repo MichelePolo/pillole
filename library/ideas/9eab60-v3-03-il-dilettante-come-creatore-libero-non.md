@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg
   article: it:Johann Wolfgang von Goethe
+  focus:
+    x: 0.5
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

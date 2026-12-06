@@ -29,6 +29,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg
   article: en:Canon (basic principle)
+  focus:
+    x: 0.47
+    y: 0.11
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.678Z

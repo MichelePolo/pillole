@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Max_Weber_Lecture_Martin_Weitzman_on_21_October_2015_-_Badia_Fiesolana_(6)_(22194060719).jpg
   article: en:Martin Weitzman
+  focus:
+    x: 0.44
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.885Z

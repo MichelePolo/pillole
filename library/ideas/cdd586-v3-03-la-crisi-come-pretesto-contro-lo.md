@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:US_Supreme_Court_Justice_Lewis_Powell_-_1976_official_portrait.jpg
   article: en:Lewis F. Powell Jr.
+  focus:
+    x: 0.49
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

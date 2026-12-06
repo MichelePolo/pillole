@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg
   article: it:Satyajit Ray
+  focus:
+    x: 0.47
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.246Z

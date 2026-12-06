@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Phil_Holliger.jpg
   article: en:Philipp Holliger
+  focus:
+    x: 0.62
+    y: 0.51
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg
   article: en:Postcard
+  focus:
+    x: 0.41
+    y: 0.33
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.622Z

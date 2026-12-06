@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Ausstellung_entartete_kunst_1937.jpg
   article: en:Degenerate art
+  focus:
+    x: 0.5
+    y: 0.47
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

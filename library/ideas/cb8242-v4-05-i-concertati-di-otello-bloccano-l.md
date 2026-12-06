@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg
   article: it:Wolfgang Amadeus Mozart
+  focus:
+    x: 0.53
+    y: 0.37
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.291Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Alchimia.gif
   article: it:Alchimia
+  focus:
+    x: 0.85
+    y: 0.09
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

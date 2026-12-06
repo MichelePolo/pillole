@@ -28,6 +28,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Todd_Graham_-_Bustin%27_Loose_cover.jpg
   article: en:Digital watermarking
+  focus:
+    x: 0.46
+    y: 0.53
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.252Z

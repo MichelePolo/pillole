@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg
   article: it:Interpretazione di Copenaghen
+  focus:
+    x: 0.54
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Seneca-berlinantikensammlung-2_copy.jpg
   article: it:Lucio Anneo Seneca
+  focus:
+    x: 0.47
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.880Z

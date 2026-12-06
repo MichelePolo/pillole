@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg
   article: en:Caenorhabditis elegans
+  bg: "#747474"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.107Z

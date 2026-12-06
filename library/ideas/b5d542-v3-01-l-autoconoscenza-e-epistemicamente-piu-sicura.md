@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Svetlana_at_fortune-telling_by_K.Brullov_(1836,_Nizhniy_Novgorod_museum).jpg
   article: it:Io (filosofia)
+  focus:
+    x: 0.24
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.364Z

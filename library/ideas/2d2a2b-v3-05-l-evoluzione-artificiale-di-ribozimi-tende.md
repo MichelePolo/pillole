@@ -34,6 +34,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Full_length_hammerhead_ribozyme.png
   article: en:Ribozyme
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

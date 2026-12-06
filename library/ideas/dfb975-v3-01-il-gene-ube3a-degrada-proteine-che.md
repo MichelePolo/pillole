@@ -30,6 +30,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:5-year-old_Mexican_girl_with_Angelman_syndrome_(cropped).png
   article: en:Angelman syndrome
+  focus:
+    x: 0.55
+    y: 0.52
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.972Z

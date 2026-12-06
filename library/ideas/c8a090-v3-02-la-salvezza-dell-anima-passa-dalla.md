@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Iamblichus_Chalcidensis.png
   article: en:Iamblichus
+  focus:
+    x: 0.44
+    y: 0.17
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

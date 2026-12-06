@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss.jpg
   article: it:Carl Friedrich Gauss
+  focus:
+    x: 0.56
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

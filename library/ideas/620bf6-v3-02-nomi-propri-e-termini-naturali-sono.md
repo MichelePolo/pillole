@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kripke.JPG
   article: it:Saul Kripke
+  focus:
+    x: 0.42
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.997Z

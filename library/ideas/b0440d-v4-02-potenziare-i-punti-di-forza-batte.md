@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg
   article: en:Strength training
+  focus:
+    x: 0.29
+    y: 0.38
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

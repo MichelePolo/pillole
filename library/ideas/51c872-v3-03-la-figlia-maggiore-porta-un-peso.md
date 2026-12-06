@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Igbo_family_in_traditional_attire.jpg
   article: it:Igbo
+  focus:
+    x: 0.52
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

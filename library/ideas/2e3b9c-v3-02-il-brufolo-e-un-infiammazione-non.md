@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Akne-jugend.jpg
   article: it:Acne
+  focus:
+    x: 0.52
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.638Z

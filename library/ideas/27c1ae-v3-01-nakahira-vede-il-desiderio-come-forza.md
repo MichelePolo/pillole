@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:K%C5%8D_Nakahira01.jpg
   article: it:Kō Nakahira
+  focus:
+    x: 0.56
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.806Z

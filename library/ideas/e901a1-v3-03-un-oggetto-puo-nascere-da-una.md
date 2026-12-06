@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Borametz,_or_the_Vegetable_Lamb_of_Tartary_(cropped).jpg
   article: en:Vegetable Lamb of Tartary
+  bg: "#f6edd4"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.284Z

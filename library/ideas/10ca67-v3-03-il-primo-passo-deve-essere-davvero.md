@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg
   article: en:Procrastination
+  bg: "#a3673c"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.846Z

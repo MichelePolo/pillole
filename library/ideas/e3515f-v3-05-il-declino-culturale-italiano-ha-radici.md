@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Pasquale_Villari.jpg
   article: it:Pasquale Villari
+  focus:
+    x: 0.48
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.245Z

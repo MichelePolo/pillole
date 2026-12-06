@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Inupiat_Family_from_Noatak,_Alaska,_1929,_Edward_S._Curtis_(restored).jpg
   article: it:Famiglia
+  focus:
+    x: 0.53
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.198Z

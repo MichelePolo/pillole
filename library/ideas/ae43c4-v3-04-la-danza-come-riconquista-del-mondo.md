@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
   article: en:Symphony No. 5 (Mahler)
+  focus:
+    x: 0.57
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.659Z

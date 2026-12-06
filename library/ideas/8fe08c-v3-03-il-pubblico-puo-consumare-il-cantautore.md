@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:De_Andr%C3%A9_backstage.jpg
   article: it:Fabrizio De André
+  focus:
+    x: 0.62
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.269Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:A_female_demonstrator_offers_a_flower_to_military_police_on_guard_at_the_Pentagon_during_an_anti-Vietnam_demonstration._Arlington,_Virginia,_USA.jpg
   article: en:Counterculture
+  focus:
+    x: 0.42
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

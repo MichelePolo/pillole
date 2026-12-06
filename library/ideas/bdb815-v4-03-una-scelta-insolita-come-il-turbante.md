@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Elisabetta_Sirani_Autorretrato_Museo_Pushkin_Moscu.jpg
   article: en:Elisabetta Sirani
+  focus:
+    x: 0.45
+    y: 0.28
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.887Z

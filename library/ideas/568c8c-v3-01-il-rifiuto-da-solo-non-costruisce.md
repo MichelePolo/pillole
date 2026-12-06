@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Demonstration_against_Ahmadinejad_in_Rio.jpg
   article: en:Protest
+  focus:
+    x: 0.42
+    y: 0.52
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.902Z

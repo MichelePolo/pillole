@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Salon_de_Madame_Geoffrin.jpg
   article: it:Illuminismo
+  focus:
+    x: 0.08
+    y: 0.55
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.984Z

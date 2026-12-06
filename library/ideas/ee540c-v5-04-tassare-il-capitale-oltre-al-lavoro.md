@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz,_2019_(cropped).jpg
   article: en:Joseph Stiglitz
+  focus:
+    x: 0.49
+    y: 0.45
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.538Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lars_Jacob_as_Comedy_%26_Tragedy_1972.JPG
   article: it:Mimica facciale
+  focus:
+    x: 0.49
+    y: 0.54
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.331Z

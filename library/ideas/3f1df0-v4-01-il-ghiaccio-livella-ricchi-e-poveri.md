@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Simon_Schama_FT_Business_Book_of_the_Year_2013.jpg
   article: en:Simon Schama
+  focus:
+    x: 0.5
+    y: 0.26
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.323Z

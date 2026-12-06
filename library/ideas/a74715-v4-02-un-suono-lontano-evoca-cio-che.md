@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Heinrich_Posthumus_Reu%C3%9F.jpg
   article: en:Musikalische Exequien
+  focus:
+    x: 0.51
+    y: 0.22
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

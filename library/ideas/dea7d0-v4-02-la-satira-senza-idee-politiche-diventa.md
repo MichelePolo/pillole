@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_El_Buf%C3%B3n_Calabacillas_(Museo_del_Prado,_1636-37).jpg
   article: it:Giullare
+  focus:
+    x: 0.44
+    y: 0.17
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

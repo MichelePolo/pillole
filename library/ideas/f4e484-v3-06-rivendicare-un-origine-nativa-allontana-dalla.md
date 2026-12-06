@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:American_Progress_(John_Gast_painting).jpg
   article: en:Settler colonialism
+  focus:
+    x: 0.46
+    y: 0.19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.141Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Gull_-_Anorexia_Miss_A.jpg
   article: en:Anorexia
+  focus:
+    x: 0.44
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.270Z

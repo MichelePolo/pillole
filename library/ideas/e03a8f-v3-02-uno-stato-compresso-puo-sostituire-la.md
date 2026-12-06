@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg
   article: it:Rete neurale ricorrente
+  focus:
+    x: 0.81
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

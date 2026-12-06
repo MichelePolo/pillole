@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Henry_James_by_John_Singer_Sargent_cleaned.jpg
   article: en:Henry James
+  focus:
+    x: 0.48
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.146Z

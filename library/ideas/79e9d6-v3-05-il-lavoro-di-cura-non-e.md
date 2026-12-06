@@ -29,6 +29,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:A_female_servant_holds_a_small_child_whilst_its_fashionably_Wellcome_V0015091.jpg
   article: it:Lavoro di cura
+  focus:
+    x: 0.48
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.121Z

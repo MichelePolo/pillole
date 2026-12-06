@@ -30,6 +30,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Michael_Levin_2024.jpg
   article: en:Michael Levin (biologist)
+  focus:
+    x: 0.5
+    y: 0.31
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.396Z

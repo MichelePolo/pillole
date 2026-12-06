@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Inspecting_a_Drug_Manufacturer_(FDA034)_(6982162417).jpg
   article: en:Pharmaceutical industry
+  focus:
+    x: 0.39
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.145Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg
   article: it:Psicoanalisi
+  focus:
+    x: 0.47
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.209Z

@@ -33,6 +33,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Spin_glass_by_Zureks.svg
   article: en:Spin glass
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.264Z

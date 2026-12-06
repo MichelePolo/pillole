@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Biljana_Srbljanovi%C4%87.jpg
   article: en:Biljana Srbljanović
+  focus:
+    x: 0.53
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.201Z

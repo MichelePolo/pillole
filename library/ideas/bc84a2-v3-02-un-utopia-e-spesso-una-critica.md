@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Charlotte_Perkins_Gilman_c._1900.jpg
   article: en:Charlotte Perkins Gilman
+  focus:
+    x: 0.44
+    y: 0.41
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.140Z

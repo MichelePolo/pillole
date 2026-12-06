@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Mark_fisher.jpg
   article: it:Mark Fisher
+  focus:
+    x: 0.48
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.538Z

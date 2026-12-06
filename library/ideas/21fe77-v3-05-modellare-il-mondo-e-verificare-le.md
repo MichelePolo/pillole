@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:John_Snow.jpg
   article: it:John Snow (medico)
+  focus:
+    x: 0.57
+    y: 0.2
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

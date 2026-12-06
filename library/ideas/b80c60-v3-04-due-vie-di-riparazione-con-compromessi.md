@@ -29,6 +29,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Non-Homologous_End_Joining_(NHEJ).png
   article: en:Non-homologous end joining
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.237Z

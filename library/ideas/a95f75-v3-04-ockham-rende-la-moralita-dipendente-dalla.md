@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg
   article: en:Divine command theory
+  focus:
+    x: 0.58
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.587Z

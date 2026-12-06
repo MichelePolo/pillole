@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Blind_mans_bluff_1803.PNG
   article: it:Gioco
+  focus:
+    x: 0.29
+    y: 0.18
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

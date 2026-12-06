@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Zdenka_Badovinac_-_%D0%97%D0%B4%D0%B5%D0%BD%D0%BA%D0%B0_%D0%91%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%D1%86_(21290896303).jpg
   article: en:Zdenka Badovinac
+  focus:
+    x: 0.52
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.846Z

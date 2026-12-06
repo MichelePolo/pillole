@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0 at
   page: https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg
   article: it:Sus scrofa
+  focus:
+    x: 0.77
+    y: 0.12
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.428Z

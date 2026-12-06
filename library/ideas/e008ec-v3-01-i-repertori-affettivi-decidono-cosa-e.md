@@ -30,6 +30,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_(cropped).jpg
   article: it:Emozione
+  focus:
+    x: 0.51
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

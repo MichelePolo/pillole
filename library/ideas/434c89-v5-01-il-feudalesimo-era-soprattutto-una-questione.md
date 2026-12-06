@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cerit3.jpg
   article: it:Feudalesimo
+  focus:
+    x: 0.7
+    y: 0.35
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.604Z

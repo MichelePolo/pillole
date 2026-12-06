@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Benjamin_Britten_(1).jpg
   article: en:A Boy Was Born
+  focus:
+    x: 0.49
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

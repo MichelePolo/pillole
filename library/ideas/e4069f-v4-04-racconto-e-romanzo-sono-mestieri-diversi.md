@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg
   article: en:Novel
+  focus:
+    x: 0.69
+    y: 0.32
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

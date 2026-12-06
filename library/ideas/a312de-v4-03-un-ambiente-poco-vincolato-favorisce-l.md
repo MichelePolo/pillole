@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Terry_Riley,_Tokyo_8_Nov_2017_(cropped).jpg
   article: en:Terry Riley
+  focus:
+    x: 0.5
+    y: 0.27
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
   article: en:Directive on Copyright in the Digital Single Market
+  bg: "#00339b"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.931Z

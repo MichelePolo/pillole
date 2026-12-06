@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg
   article: it:Edgar Allan Poe
+  focus:
+    x: 0.55
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.001Z

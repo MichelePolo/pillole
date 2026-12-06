@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:(Portrait_of_Charlie_Parker,_Carnegie_Hall,_New_York,_N.Y.,_ca._1947)_(LOC)_(5105150496).jpg
   article: it:Charlie Parker
+  focus:
+    x: 0.5
+    y: 0.33
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.959Z

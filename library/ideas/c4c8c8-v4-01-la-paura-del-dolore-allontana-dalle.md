@@ -28,6 +28,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:High-grade_squamous_intraepithelial_lesion.jpg
   article: en:Pap test
+  focus:
+    x: 0.17
+    y: 0.54
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.326Z

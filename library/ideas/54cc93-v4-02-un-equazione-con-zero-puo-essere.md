@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:First_Equation_Ever_(without_modulus).svg
   article: it:Equazione
+  bg: "#ffffff"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.226Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg
   article: it:Debugging
+  focus:
+    x: 0.33
+    y: 0.11
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg
   article: en:Deimos (moon)
+  bg: "#020201"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

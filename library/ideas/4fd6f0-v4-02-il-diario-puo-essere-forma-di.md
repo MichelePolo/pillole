@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Sofia_Coppola-3275_(cropped).jpg
   article: it:Sofia Coppola
+  focus:
+    x: 0.51
+    y: 0.43
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.299Z

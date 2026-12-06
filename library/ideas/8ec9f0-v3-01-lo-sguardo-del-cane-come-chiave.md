@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008_-_selfportrait.jpg
   article: it:Paolo Veronese
+  focus:
+    x: 0.44
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.697Z

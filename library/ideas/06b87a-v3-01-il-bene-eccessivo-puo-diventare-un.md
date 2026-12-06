@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Joan_Halifax_(cropped).jpg
   article: en:Joan Halifax
+  focus:
+    x: 0.49
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.212Z

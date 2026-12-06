@@ -31,6 +31,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Laura_Mulvey_Fot_Mariusz_Kubik_July_24_2010_06.JPG
   article: it:Laura Mulvey
+  focus:
+    x: 0.54
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.525Z

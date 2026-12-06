@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg
   article: it:Rivoluzione americana
+  focus:
+    x: 0.31
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

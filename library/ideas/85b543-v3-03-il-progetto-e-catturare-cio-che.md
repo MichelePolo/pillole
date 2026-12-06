@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat,_Portrait_of_Charles_Baudelaire,_circa_1862.jpg
   article: it:Charles Baudelaire
+  focus:
+    x: 0.46
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.980Z

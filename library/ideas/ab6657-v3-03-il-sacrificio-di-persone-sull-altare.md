@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Nikolai_Ge,_Alexander_Herzen,_1867,_Tretyakov_Gallery_2615;_from_goskatalog.ru.jpg
   article: en:Alexander Herzen
+  focus:
+    x: 0.52
+    y: 0.33
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.721Z

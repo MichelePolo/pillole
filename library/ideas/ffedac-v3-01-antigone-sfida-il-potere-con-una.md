@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Antigoneleigh.jpg
   article: it:Antigone (Sofocle)
+  focus:
+    x: 0.39
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.352Z

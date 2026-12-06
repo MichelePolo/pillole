@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Dan_Sperber_Paris_December_2012.jpg
   article: en:Dan Sperber
+  focus:
+    x: 0.82
+    y: 0.62
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.075Z

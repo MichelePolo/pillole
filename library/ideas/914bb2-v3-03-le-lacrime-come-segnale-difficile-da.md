@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Crying-girl.jpg
   article: en:Crying
+  focus:
+    x: 0.43
+    y: 0.52
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg
   article: it:Sigmund Freud
+  focus:
+    x: 0.47
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.152Z

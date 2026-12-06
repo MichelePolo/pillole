@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Emperor_Meiji_by_Takahashi_Yuichi.jpg
   article: en:Meiji Restoration
+  focus:
+    x: 0.48
+    y: 0.17
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.271Z

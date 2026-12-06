@@ -32,6 +32,9 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Makak_neonatal_imitation.png
   article: it:Imitazione
+  focus:
+    x: 0.63
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.113Z

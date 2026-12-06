@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:JavaScript_code.png
   article: en:Computer program
+  bg: "#222222"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.723Z

@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Andrea_Camilleri,_portrait,_Premio_Chiara_2010.jpg
   article: it:Andrea Camilleri
+  focus:
+    x: 0.5
+    y: 0.53
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.888Z

@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg
   article: it:Stoicismo
+  focus:
+    x: 0.49
+    y: 0.45
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.723Z

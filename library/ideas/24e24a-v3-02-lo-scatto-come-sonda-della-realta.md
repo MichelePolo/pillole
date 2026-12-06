@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg
   article: it:Henri Bergson
+  focus:
+    x: 0.49
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.945Z

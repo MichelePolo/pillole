@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chrysippos_BM_1846.jpg
   article: en:Chrysippus
+  focus:
+    x: 0.47
+    y: 0.42
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.729Z

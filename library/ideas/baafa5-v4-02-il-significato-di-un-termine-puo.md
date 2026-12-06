@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg
   article: en:André Breton
+  focus:
+    x: 0.42
+    y: 0.42
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.194Z

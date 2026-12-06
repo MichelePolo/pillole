@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg
   article: it:Arthur Schopenhauer
+  focus:
+    x: 0.47
+    y: 0.33
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.372Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chiralit%C3%A0_acido_lattico_enantiomeri.png
   article: it:Enantiomero
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.956Z

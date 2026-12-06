@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Amazzone_ferita_-_Musei_Capitolini.jpg
   article: it:Amazzoni
+  focus:
+    x: 0.49
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.139Z

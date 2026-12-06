@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Gen%C3%A8ve_MsFr165f4.jpg
   article: en:Charles VI of France
+  focus:
+    x: 0.55
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.572Z

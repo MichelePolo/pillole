@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg
   article: en:Phonograph
+  focus:
+    x: 0.72
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

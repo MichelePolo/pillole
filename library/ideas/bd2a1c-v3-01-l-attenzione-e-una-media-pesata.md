@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:The-Transformer-model-architecture_(2017,_color).png
   article: en:Attention Is All You Need
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

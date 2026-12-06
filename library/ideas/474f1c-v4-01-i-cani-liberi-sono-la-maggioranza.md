@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Collage_of_Nine_Dogs.jpg
   article: it:Canis lupus familiaris
+  focus:
+    x: 0.17
+    y: 0.17
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.911Z

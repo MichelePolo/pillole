@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg
   article: en:Great man theory
+  focus:
+    x: 0.5
+    y: 0.16
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.207Z

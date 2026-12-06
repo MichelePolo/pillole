@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Boldini_-_Ritratto_di_Giuseppe_Verdi_(1886)_Google_Art_Project.jpg
   article: it:Giuseppe Verdi
+  focus:
+    x: 0.45
+    y: 0.49
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

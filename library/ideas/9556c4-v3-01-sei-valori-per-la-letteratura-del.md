@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Italo-Calvino-i-Oslo_07-04-1961_Fotograf-Johan-Brun.jpg
   article: it:Italo Calvino
+  focus:
+    x: 0.52
+    y: 0.52
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:53.326Z

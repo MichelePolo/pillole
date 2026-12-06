@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Letizia_Battaglia_e_Franco_Zecchin.jpg
   article: it:Letizia Battaglia
+  focus:
+    x: 0.63
+    y: 0.39
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

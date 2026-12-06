@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Georges-Eug%C3%A8ne_Haussmann_-_BNF_Gallica.jpg
   article: it:Barone Haussmann
+  focus:
+    x: 0.48
+    y: 0.27
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

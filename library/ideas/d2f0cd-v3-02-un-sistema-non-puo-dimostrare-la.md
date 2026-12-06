@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hilbert.jpg
   article: it:David Hilbert
+  focus:
+    x: 0.53
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.320Z

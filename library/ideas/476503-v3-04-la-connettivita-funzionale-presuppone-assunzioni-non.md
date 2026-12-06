@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg
   article: en:Functional magnetic resonance imaging
+  focus:
+    x: 0.61
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

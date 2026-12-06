@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D1%81%D1%82_%D0%B8_%D0%BF%D0%B5%D1%81%D1%81%D0%B8%D0%BC%D0%B8%D1%81%D1%82.jpg
   article: en:Pessimism
+  focus:
+    x: 0.49
+    y: 0.27
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.863Z

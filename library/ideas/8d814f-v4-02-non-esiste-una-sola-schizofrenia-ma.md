@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Eugen_Bleuler.png
   article: en:Eugen Bleuler
+  focus:
+    x: 0.54
+    y: 0.36
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

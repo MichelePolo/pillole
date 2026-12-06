@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Dalang_cilik_di_Pasar_Malam_Semawis,_Semarang.jpg
   article: en:Wayang kulit
+  focus:
+    x: 0.69
+    y: 0.57
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

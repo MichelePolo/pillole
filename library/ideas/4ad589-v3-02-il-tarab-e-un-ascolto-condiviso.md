@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aleppomusic.jpg
   article: it:Musica araba
+  focus:
+    x: 0.82
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.196Z

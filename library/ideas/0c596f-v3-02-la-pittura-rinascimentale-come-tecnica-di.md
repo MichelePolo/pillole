@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Delle_vite_de%27_pi%C3%B9_eccellenti_pittori,_scultori,_et_architetti_(1648)_(14799608033).jpg
   article: en:Piero della Francesca
+  focus:
+    x: 0.5
+    y: 0.53
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.968Z

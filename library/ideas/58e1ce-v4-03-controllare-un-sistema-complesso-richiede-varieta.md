@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:W._Ross_Ashby_(1948).jpg
   article: en:W. Ross Ashby
+  focus:
+    x: 0.51
+    y: 0.37
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

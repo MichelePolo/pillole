@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Boycott_KFC.jpg
   article: en:Boycott
+  focus:
+    x: 0.61
+    y: 0.82
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.011Z

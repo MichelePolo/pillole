@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Johann_gottlieb_fichte.jpg
   article: it:Johann Gottlieb Fichte
+  focus:
+    x: 0.63
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.654Z

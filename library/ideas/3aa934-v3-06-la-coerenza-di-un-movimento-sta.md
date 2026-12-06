@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg
   article: it:Claude Monet
+  focus:
+    x: 0.51
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

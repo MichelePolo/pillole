@@ -30,6 +30,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Melanie_Klein_1952.jpg
   article: en:Melanie Klein
+  focus:
+    x: 0.48
+    y: 0.42
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

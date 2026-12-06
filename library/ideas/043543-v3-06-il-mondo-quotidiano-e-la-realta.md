@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg
   article: en:Lifeworld
+  focus:
+    x: 0.45
+    y: 0.47
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.143Z

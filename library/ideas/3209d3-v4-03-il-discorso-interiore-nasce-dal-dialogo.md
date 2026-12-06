@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lev-Semyonovich-Vygotsky-1896-1934.jpg
   article: it:Lev Semënovič Vygotskij
+  focus:
+    x: 0.45
+    y: 0.37
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.429Z

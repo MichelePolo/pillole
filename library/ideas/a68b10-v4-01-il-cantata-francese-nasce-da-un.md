@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Louis-Nicolas_Clerambault.jpg
   article: it:Louis-Nicolas Clérambault
+  focus:
+    x: 0.43
+    y: 0.21
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.179Z

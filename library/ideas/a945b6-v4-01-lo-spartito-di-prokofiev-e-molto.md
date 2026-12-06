@@ -28,6 +28,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
   article: en:Sergei Prokofiev
+  focus:
+    x: 0.43
+    y: 0.3
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.831Z

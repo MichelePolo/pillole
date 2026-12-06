@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140).jpg
   article: it:Empatia
+  focus:
+    x: 0.56
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.235Z

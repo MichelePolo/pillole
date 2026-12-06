@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Vaderschapsverlof.jpg
   article: en:Parental leave
+  focus:
+    x: 0.16
+    y: 0.72
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.180Z

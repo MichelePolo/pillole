@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg
   article: en:Arnold Schoenberg
+  focus:
+    x: 0.5
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.928Z

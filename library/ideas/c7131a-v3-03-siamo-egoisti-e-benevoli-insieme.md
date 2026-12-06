@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg
   article: it:David Hume
+  focus:
+    x: 0.49
+    y: 0.33
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.600Z

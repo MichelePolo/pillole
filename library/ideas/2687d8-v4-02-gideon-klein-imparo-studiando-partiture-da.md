@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:H%C3%A1ba.JPG
   article: en:Alois Hába
+  focus:
+    x: 0.45
+    y: 0.45
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

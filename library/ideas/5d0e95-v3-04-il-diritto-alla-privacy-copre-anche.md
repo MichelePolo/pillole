@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Deep_brain_stimulation.jpg
   article: en:Neuroethics
+  focus:
+    x: 0.43
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Uex_photo_full.jpg
   article: it:Jakob Johann von Uexküll
+  focus:
+    x: 0.51
+    y: 0.07
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.460Z

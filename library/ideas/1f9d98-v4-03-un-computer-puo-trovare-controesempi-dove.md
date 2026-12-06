@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 2.5 si
   page: https://commons.wikimedia.org/wiki/File:Kurt_Mehlhorn.jpg
   article: en:Kurt Mehlhorn
+  focus:
+    x: 0.46
+    y: 0.32
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.254Z

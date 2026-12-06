@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Didymos_Hera_1.png
   article: en:65803 Didymos
+  bg: "#000000"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.983Z

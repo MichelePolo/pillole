@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg
   article: en:Peter Kropotkin
+  focus:
+    x: 0.51
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.113Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Doctor_explains_x-ray_to_patient.jpg
   article: en:Doctor–patient relationship
+  focus:
+    x: 0.49
+    y: 0.25
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.326Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal,_Oklahoma_City,_Oklahoma_by_Russell_Lee.jpg
   article: en:Discrimination
+  focus:
+    x: 0.62
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.900Z

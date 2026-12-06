@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
   article: it:Medaglia Fields
+  bg: "#7b010b"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

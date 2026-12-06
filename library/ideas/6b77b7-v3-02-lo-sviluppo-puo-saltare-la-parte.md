@@ -32,6 +32,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Giuseppe_Lupo.jpg
   article: it:Giuseppe Lupo
+  focus:
+    x: 0.56
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.328Z

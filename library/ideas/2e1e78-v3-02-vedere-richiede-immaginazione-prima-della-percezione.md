@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0 nl
   page: https://commons.wikimedia.org/wiki/File:Gaston_Bachelard.jpg
   article: it:Gaston Bachelard
+  focus:
+    x: 0.48
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.750Z

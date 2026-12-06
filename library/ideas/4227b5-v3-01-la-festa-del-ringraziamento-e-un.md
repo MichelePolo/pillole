@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_First_Thanksgiving_cph.3g04961.jpg
   article: it:Giorno del ringraziamento
+  focus:
+    x: 0.36
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

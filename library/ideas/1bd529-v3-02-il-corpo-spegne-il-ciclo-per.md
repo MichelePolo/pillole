@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 2.1 jp
   page: https://commons.wikimedia.org/wiki/File:Pituitary_gland.gif
   article: it:Ipofisi
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.383Z

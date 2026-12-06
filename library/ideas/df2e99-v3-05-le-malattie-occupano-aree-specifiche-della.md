@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Albert-Laszlo_Barabasi_-_Annual_Meeting_of_the_New_Champions_2012.jpg
   article: en:Albert-László Barabási
+  focus:
+    x: 0.47
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

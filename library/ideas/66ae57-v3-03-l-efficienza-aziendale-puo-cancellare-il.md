@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Whitelaw_Reid_-_Brady-Handy.jpg
   article: en:Whitelaw Reid
+  focus:
+    x: 0.47
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.846Z

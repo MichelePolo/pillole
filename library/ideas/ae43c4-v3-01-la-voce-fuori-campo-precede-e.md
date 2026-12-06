@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Christ_University_student_giving_voiceover_for_Hindi_Wikipeia_tutorial.jpg
   article: en:Voice-over
+  focus:
+    x: 0.56
+    y: 0.17
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.657Z

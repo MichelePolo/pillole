@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_138.jpg
   article: it:Teresa d'Avila
+  focus:
+    x: 0.48
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.804Z

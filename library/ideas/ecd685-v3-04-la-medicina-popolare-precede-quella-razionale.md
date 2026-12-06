@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Market_Pharmacy_Tana_MS5179.jpg
   article: en:Traditional medicine
+  focus:
+    x: 0.76
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.419Z

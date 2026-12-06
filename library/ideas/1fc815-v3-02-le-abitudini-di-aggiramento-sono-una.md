@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Children_at_school_(8720604364).jpg
   article: en:Computer literacy
+  focus:
+    x: 0.51
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.541Z

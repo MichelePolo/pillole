@@ -28,6 +28,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg
   article: en:Homology (biology)
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

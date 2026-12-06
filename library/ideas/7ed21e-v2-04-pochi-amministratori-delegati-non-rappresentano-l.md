@@ -31,6 +31,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg
   article: en:Sam Altman
+  focus:
+    x: 0.49
+    y: 0.4
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

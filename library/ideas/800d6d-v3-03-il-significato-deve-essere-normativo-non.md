@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Should,_ought,_must.svg
   article: en:Normativity
+  focus:
+    x: 0.47
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

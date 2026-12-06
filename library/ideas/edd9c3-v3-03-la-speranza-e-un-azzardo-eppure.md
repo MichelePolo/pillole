@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ludwik_Stasiak_-_Nadzieja.jpg
   article: it:Speranza
+  focus:
+    x: 0.51
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.079Z

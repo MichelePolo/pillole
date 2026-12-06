@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Schutz.jpg
   article: it:Heinrich Schütz
+  focus:
+    x: 0.47
+    y: 0.29
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

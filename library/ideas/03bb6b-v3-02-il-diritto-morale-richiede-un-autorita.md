@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Locke_Essay_1690.jpg
   article: it:Saggio sull'intelletto umano
+  bg: "#fefefe"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.391Z

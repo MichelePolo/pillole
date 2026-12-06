@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_2023_free.jpg
   article: en:Thomas Metzinger
+  focus:
+    x: 0.44
+    y: 0.41
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

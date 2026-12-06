@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg
   article: en:Uncanny
+  focus:
+    x: 0.54
+    y: 0.2
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.222Z

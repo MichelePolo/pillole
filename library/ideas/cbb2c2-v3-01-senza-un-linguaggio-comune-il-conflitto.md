@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_(1_of_1)_(cropped).jpg
   article: it:Cristian Mungiu
+  focus:
+    x: 0.51
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.115Z

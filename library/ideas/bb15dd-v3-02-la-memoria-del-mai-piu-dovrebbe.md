@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Omri_Boehm.jpg
   article: en:Omri Boehm
+  focus:
+    x: 0.48
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.369Z

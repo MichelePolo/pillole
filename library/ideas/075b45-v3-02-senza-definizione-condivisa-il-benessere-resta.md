@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Das_Goldene_Zeitalter_(Nasjonalgalleriet,_Oslo).jpg
   article: it:Eudemonismo
+  focus:
+    x: 0.46
+    y: 0.55
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.839Z

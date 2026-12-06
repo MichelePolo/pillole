@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Georges_Simenon_(1965).jpg
   article: it:Georges Simenon
+  focus:
+    x: 0.52
+    y: 0.41
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.190Z

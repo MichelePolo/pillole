@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Measuring_a_qubit_leaves_no_room_for_error.jpg
   article: en:Superconducting quantum computing
+  focus:
+    x: 0.61
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.574Z

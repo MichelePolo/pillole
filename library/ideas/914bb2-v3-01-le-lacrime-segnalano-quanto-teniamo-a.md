@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Crying_boy.jpg
   article: it:Lacrima
+  focus:
+    x: 0.57
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.907Z

@@ -28,6 +28,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-18073-0003,_Konstantin_Sergejewitsch_Stanislawski.jpg
   article: it:Konstantin Sergeevič Stanislavskij
+  focus:
+    x: 0.46
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

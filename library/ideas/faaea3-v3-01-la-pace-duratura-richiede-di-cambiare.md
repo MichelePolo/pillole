@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Johan_Galtung_-_Trento.JPG
   article: it:Johan Galtung
+  focus:
+    x: 0.53
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.790Z

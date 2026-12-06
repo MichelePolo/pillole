@@ -35,6 +35,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Thomas_Nagel_(cropped).jpg
   article: en:Thomas Nagel
+  focus:
+    x: 0.51
+    y: 0.53
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.536Z

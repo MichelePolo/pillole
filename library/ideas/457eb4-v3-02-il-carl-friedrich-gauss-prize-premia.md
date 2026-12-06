@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg
   article: en:Carl Friedrich Gauss
+  focus:
+    x: 0.51
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

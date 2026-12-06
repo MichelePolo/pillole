@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg
   article: en:Annalee Newitz
+  focus:
+    x: 0.5
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

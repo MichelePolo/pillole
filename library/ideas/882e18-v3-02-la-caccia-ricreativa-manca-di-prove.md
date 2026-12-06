@@ -28,6 +28,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Roy_Lupton_macnab.jpg
   article: it:Caccia
+  focus:
+    x: 0.57
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.425Z

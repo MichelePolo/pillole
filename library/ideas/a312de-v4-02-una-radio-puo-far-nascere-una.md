@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Raysender.JPG
   article: en:San Francisco Tape Music Center
+  focus:
+    x: 0.53
+    y: 0.44
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

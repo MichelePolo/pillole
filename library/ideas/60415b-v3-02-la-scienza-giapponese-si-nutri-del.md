@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shiba_Kokan_A_meeting_of_Japan_China_and_the_West_late_18th_century.jpg
   article: en:Rangaku
+  focus:
+    x: 0.69
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

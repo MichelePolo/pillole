@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg
   article: it:Francesco d'Assisi
+  focus:
+    x: 0.53
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.978Z

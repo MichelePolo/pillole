@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg
   article: en:Mathematics education
+  focus:
+    x: 0.25
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.545Z

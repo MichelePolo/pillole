@@ -29,6 +29,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Margaret_Atwood_(52161564186)_(cropped).jpg
   article: it:Margaret Atwood
+  focus:
+    x: 0.52
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

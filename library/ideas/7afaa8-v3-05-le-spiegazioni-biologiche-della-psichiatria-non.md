@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thomas_Insel_NIMH_2011.JPG
   article: en:Thomas R. Insel
+  focus:
+    x: 0.52
+    y: 0.25
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

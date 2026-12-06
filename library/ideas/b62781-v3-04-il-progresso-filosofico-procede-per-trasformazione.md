@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg
   article: en:Georg Wilhelm Friedrich Hegel
+  focus:
+    x: 0.46
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.330Z

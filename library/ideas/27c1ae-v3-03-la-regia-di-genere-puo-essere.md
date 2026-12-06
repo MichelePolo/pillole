@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1962-April-early-5.jpg
   article: en:Seijun Suzuki
+  focus:
+    x: 0.45
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z

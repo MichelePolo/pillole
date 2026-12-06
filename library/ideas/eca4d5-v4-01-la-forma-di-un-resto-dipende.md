@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg
   article: en:Supernova remnant
+  bg: "#060101"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.232Z

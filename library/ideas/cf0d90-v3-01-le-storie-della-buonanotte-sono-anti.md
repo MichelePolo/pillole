@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bedtime_story_-_Madeline.JPG
   article: en:Bedtime story
+  focus:
+    x: 0.61
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

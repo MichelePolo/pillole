@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Popup_book_%E0%B9%80%E0%B8%9E%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%9E%E0%B9%88%E0%B8%AD.jpg
   article: it:Libro animato
+  focus:
+    x: 0.79
+    y: 0.17
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.807Z

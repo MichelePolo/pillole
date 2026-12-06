@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Identite-AlainResnais-1959-Sacem.png
   article: en:Alain Resnais
+  focus:
+    x: 0.52
+    y: 0.52
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

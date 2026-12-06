@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shirley_Jackson_1940s.png
   article: it:Shirley Jackson
+  focus:
+    x: 0.52
+    y: 0.54
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.310Z

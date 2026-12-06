@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Hercules_at_the_Crossroads,_brighter.jpg
   article: it:Libero arbitrio
+  focus:
+    x: 0.52
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.973Z

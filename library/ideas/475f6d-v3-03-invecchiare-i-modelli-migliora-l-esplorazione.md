@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Estimation_of_Distribution_Algorithm_animation.gif
   article: en:Evolutionary algorithm
+  bg: "#fdfdfd"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

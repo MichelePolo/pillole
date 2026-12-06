@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
+import { analyzeImage } from './images-focus.js';
 
 // Le immagini delle idee (dicembre 2026): una per idea, dalla voce di Wikipedia del suo soggetto.
 // Il distillatore indica la voce esatta (image_subject, "it:Titolo" o "en:Title"); qui si legge la
@@ -21,6 +22,8 @@ export interface ImageMeta {
   license: string; // "CC BY-SA 4.0", "Pubblico dominio"…
   page: string; // la pagina del file su Commons (o su Wikipedia)
   article: string; // la voce da cui viene, "en:Metropolis (Dix)"
+  focus?: { x: number; y: number }; // il centro dei volti, da tenere nel ritaglio (images-focus.ts)
+  bg?: string; // il colore del bordo uniforme (schemi, formule): l'app la mostra intera su di esso
 }
 
 export interface Resolved {
@@ -176,6 +179,13 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
   const bytes = new Uint8Array(data);
   if (bytes.length > MAX_BYTES) return { miss: `immagine troppo pesante anche in WebP (${bytes.length} byte): ${src}` };
 
+  // Dove tagliarla nelle card: senza indicazioni l'app usa la sua regola, quindi un errore qui
+  // (il modello dei volti non si scarica) non toglie l'immagine all'idea.
+  const hints = await analyzeImage(Buffer.from(bytes)).catch((err: unknown) => {
+    warnings.push(`punto di fuoco non calcolato: ${err instanceof Error ? err.message : String(err)}`);
+    return {};
+  });
+
   return {
     meta: {
       key: `${createHash('sha256').update(bytes).digest('hex').slice(0, 24)}.webp`,
@@ -185,6 +195,7 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
       license: code === 'pd' ? 'Pubblico dominio' : (md.LicenseShortName?.value ?? code),
       page: info.descriptionurl,
       article: `${s.lang}:${page.title}`,
+      ...hints,
     },
     bytes,
     warnings,

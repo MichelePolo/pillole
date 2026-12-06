@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Children%27s_pain_scale.JPG
   article: en:Chronic pain
+  focus:
+    x: 0.57
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.039Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Simon_Willison_(2929211382)_(cropped).jpg
   article: en:Simon Willison
+  focus:
+    x: 0.46
+    y: 0.52
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.267Z

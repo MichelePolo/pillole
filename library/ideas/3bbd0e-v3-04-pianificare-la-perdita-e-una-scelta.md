@@ -32,6 +32,9 @@ image:
   license: CC-BY-SA-3.0
   page: https://en.wikipedia.org/wiki/File:Conservation_at_the_Church_of_Sucevi%C5%A3a.jpg
   article: en:Conservation and restoration of cultural property
+  focus:
+    x: 0.49
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.629Z

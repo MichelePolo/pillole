@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg
   article: en:Raphael
+  focus:
+    x: 0.47
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.180Z

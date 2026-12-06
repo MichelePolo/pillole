@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:The_Smashing_Pumpkins_-_2019158213436_2019-06-07_Rock_am_Ring_-_2115_-_AK8I7465.jpg
   article: en:The Smashing Pumpkins
+  focus:
+    x: 0.53
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.041Z

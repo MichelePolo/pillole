@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Federico_Fellini_010.jpg
   article: it:Federico Fellini
+  focus:
+    x: 0.56
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.035Z

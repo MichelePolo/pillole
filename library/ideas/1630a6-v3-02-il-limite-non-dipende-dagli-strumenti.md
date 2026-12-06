@@ -33,6 +33,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild183-R57262,_Werner_Heisenberg.jpg
   article: en:Uncertainty principle
+  focus:
+    x: 0.54
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.125Z
