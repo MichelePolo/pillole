@@ -1,0 +1,29 @@
+---
+id: dedb74-v5-01-eulero-dimostro-l-infinita-dei-primi
+lang: it
+kind: metodo
+context: Eulero, la funzione zeta e i primi
+topics:
+  - matematica
+subtopics:
+  - teoria-dei-numeri
+source:
+  id: dedb747fae97
+  lang: it
+  title: L'IA dimostra la Congettura di Riemann - Maddmaths!
+  author: Alessandro Zaccagnini
+  site: maddmaths.simai.eu
+  url: https://maddmaths.simai.eu/divulgazione/ai-congettura-riemann-zaccagnini/
+anchor: Infatti Eulero ha dimostrato che vale l’identità
+anchor_check: exact
+quiz:
+  q: Nella dimostrazione di Eulero che i numeri primi sono infiniti, che cosa succede alla funzione zeta quando s tende a 1?
+  a: Tende a infinito, perché la serie armonica diverge, mentre un prodotto finito di fattori resterebbe finito.
+prompt_version: v5
+model: claude-haiku-5-5
+created: 2026-12-06T10:31:02.432Z
+---
+
+# Eulero dimostrò l'infinità dei primi con una serie
+
+Nel Settecento Eulero trovò una nuova prova che i numeri primi sono infiniti, usando la funzione zeta come serie per numeri reali maggiori di 1. Vale un'identità: la somma dei reciproci delle potenze coincide con il prodotto, esteso a tutti i primi, di termini del tipo (1 − 1/p^s)^−1. Quando s si avvicina a 1 la serie diverge, come la serie armonica, quindi anche il prodotto deve crescere senza limiti. Se però i primi fossero in numero finito, il prodotto sarebbe finito. La contraddizione mostra che i primi sono infiniti, e questo metodo ha aperto la strada alla teoria analitica dei numeri.

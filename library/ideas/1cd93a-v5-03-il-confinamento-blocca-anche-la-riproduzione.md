@@ -1,0 +1,28 @@
+---
+id: 1cd93a-v5-03-il-confinamento-blocca-anche-la-riproduzione
+lang: it
+kind: storia
+context: P-22, il puma di Griffith Park
+topics:
+  - biologia
+subtopics:
+  - ecologia
+source:
+  id: 1cd93a43ec9a
+  lang: it
+  title: È stato inaugurato il più grande cavalcavia per animali selvatici
+  site: Il Post
+  url: https://www.ilpost.it/2026/12/04/ponte-los-angeles-animali-selvatici-apertura/
+anchor: Lì però rimase confinato in un territorio molto angusto
+anchor_check: exact
+quiz:
+  q: Perché il puma P-22, pur avendo attraversato due grandi autostrade, non riuscì a riprodursi?
+  a: Perché rimase confinato in un territorio troppo angusto, dove era improbabile trovare una femmina con cui accoppiarsi.
+prompt_version: v5
+model: claude-haiku-5-5
+created: 2026-12-06T10:31:02.414Z
+---
+
+# Il confinamento blocca anche la riproduzione
+
+La storia di P-22, il puma nato nelle Santa Monica Mountains, mostra che attraversare una strada non basta. Il puma riuscì a superare due grandi autostrade fino a Griffith Park, ma restò confinato in un'area troppo piccola, con scarse probabilità di trovare una femmina. ==Un territorio isolato può essere raggiunto dall'animale senza che si realizzi lo scopo biologico dello spostamento.== Il suo caso divenne il simbolo delle campagne per la protezione dei puma nella città.
