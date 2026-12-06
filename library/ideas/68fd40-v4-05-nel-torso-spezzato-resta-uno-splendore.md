@@ -1,0 +1,28 @@
+---
+id: 68fd40-v4-05-nel-torso-spezzato-resta-uno-splendore
+lang: it
+kind: concetto
+topics:
+  - letteratura
+subtopics:
+  - poesia
+source:
+  id: 68fd40664e8c
+  lang: en
+  title: After his fall, I struggled to help my father face a new reality
+  author: Vicky Grut
+  site: Psyche
+  url: https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality
+anchor: still suffused with brilliance from inside
+anchor_check: exact
+quiz:
+  q: Che immagine dà Rilke del torso antico nella sua poesia?
+  a: Una statua spezzata che conserva una luce interiore, nonostante la rovina.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.345Z
+---
+
+# Nel torso spezzato resta uno splendore interiore
+
+Nella poesia di Rilke sul torso arcaico di Apollo, una statua senza testa e senza arti continua a irradiare luce dall'interno. La figlia legge questa immagine accostandola al corpo del padre, piegato e deformato dalla malattia. Il suo significato non sta nella perfezione perduta, ma nella presenza che sopravvive alla rovina. Il padre sembra trovare consolazione proprio in questa immagine, anche se resiste all'invito finale del poema a cambiare la propria vita.

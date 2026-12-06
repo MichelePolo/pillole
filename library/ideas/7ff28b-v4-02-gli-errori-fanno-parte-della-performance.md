@@ -1,0 +1,30 @@
+---
+id: 7ff28b-v4-02-gli-errori-fanno-parte-della-performance
+lang: it
+kind: concetto
+topics:
+  - musica
+  - tecnologia
+subtopics:
+  - ascolto-interpretazione
+  - architettura-software
+source:
+  id: 7ff28bc89f17
+  lang: en
+  title: "When the Music Stopped: Rethinking Creativity Through Live Coding"
+  author: Wenshi Chen
+  site: Musicology Now
+  url: https://musicologynow.org/when-the-music-stopped-rethinking-creativity-through-live-coding/
+anchor: Live coder Shelly Knotts argues that failure is a defining feature of live coding
+anchor_check: exact
+quiz:
+  q: Perché, secondo Shelly Knotts, il fallimento è importante nel live coding?
+  a: Perché errori, crash e output inattesi fanno parte della performance, e il debugging diventa parte della narrazione.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.176Z
+---
+
+# Gli errori fanno parte della performance
+
+Nel live coding, scrivere e correggere il codice in tempo reale significa che errori di sintassi, crash e output inattesi entrano nello svolgersi dello spettacolo. Secondo la live coder Shelly Knotts, il fallimento è una caratteristica che definisce questa pratica. Proiettare lo schermo permette al pubblico di vedere questi momenti direttamente, così il debugging diventa parte della narrazione della performance.

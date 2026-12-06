@@ -1,0 +1,28 @@
+---
+id: 245a19-v4-03-la-filologia-finta-puo-diventare-invenzione
+lang: it
+kind: metodo
+topics:
+  - letteratura
+subtopics:
+  - narrativa
+source:
+  id: 245a19ebaf2c
+  lang: it
+  title: Gabriele Baldini, fuoco sottile, di Andrea Cortellessa
+  author: Andrea Cortellessa
+  site: Le parole e le cose²
+  url: https://www.leparoleelecose.it/su-memorietta-sul-colore-del-vento/
+anchor: il procedimento consente alla «filologia» di diventare «invenzione narrativa» e «avventura fantastica»
+anchor_check: exact
+quiz:
+  q: Che cosa può diventare la filologia quando viene usata come finzione?
+  a: Invenzione narrativa e avventura fantastica, come accade nel racconto di Baldini.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.347Z
+---
+
+# La filologia finta può diventare invenzione narrativa
+
+Un vecchio espediente narrativo è quello del manoscritto ritrovato: un testo finge di essere stato scoperto e curato da qualcun altro. Nel racconto Memorietta sul colore del vento, Baldini lo complica fingendosi curatore di due manoscritti attribuiti a un capitano. Secondo Enrico Terrinoni, autore della postfazione, questo procedimento trasforma il lavoro filologico in qualcos'altro: il rigore del curatore diventa materiale per l'invenzione. Usata come finzione, la filologia produce una storia e un'avventura fantastica. ==Il rigore dell'edizione critica può diventare il motore di una narrazione==.

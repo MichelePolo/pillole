@@ -1,0 +1,28 @@
+---
+id: 4cfb49-v4-02-forza-persuasione-e-pazienza-per-governare
+lang: it
+kind: storia
+topics:
+  - storia
+subtopics:
+  - storia-moderna
+source:
+  id: 4cfb491f9990
+  lang: it
+  title: '"Kubi" e il nichilismo vitalista di Kitano'
+  author: Dario Ricci
+  site: Cinefilia Ritrovata
+  url: https://www.cinefiliaritrovata.it/kubi-e-il-nichilismo-vitalista-di-kitano/
+anchor: Nobunaga lo uccide, Hideyoshi lo convince, Ieyasu aspetta che canti.
+anchor_check: exact
+quiz:
+  q: Come reagiscono i tre unificatori al rifiuto dell'uccellino di cantare?
+  a: Nobunaga lo uccide, Hideyoshi lo convince e Ieyasu aspetta che canti.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.407Z
+---
+
+# Forza, persuasione e pazienza per governare
+
+Una filastrocca giapponese descrive la reazione dei tre unificatori del Giappone davanti a un uccellino che si rifiuta di cantare. Nobunaga lo uccide, Hideyoshi lo convince, Ieyasu aspetta che canti. Le tre risposte, pur in forma di favola, riassumono tre modi di esercitare il potere: la violenza, la persuasione e la pazienza. Nel film Kubi di Takeshi Kitano, ambientato alla fine dell'epoca Sengoku, questi atteggiamenti diventano i tratti dei protagonisti: il sadico Nobunaga, il machiavellico Hideyoshi e il paziente Ieyasu. Lo stesso potere può quindi essere esercitato con metodi diversi.

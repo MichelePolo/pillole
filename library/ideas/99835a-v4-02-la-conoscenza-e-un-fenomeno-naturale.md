@@ -1,0 +1,28 @@
+---
+id: 99835a-v4-02-la-conoscenza-e-un-fenomeno-naturale
+lang: it
+kind: concetto
+topics:
+  - filosofia
+subtopics:
+  - epistemologia
+source:
+  id: 99835a234b58
+  lang: en
+  title: Naturalism in Epistemology
+  author: Rysiew, Patrick
+  site: plato.stanford.edu
+  url: https://plato.stanford.edu/entries/epistemology-naturalized/
+anchor: the investigation of knowledge as a phenomenon in the world
+anchor_check: exact
+quiz:
+  q: Che cosa deve studiare l'epistemologia secondo Kornblith?
+  a: La conoscenza come fenomeno naturale, osservando i casi chiari e ciò che hanno in comune.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.372Z
+---
+
+# Per Kornblith il metodo è empirico, le domande filosofiche
+
+Kornblith sostiene che l'epistemologia debba trattare la conoscenza come un fenomeno del mondo, allo stesso modo in cui un metallurgo studia i metalli: osservando casi chiari e cercando ciò che hanno in comune. Il risultato è una visione affidabilista, in cui conoscere significa avere credenze vere prodotte in modo affidabile e utili a soddisfare bisogni biologici. Il concetto di conoscenza in sé interessa poco; ciò che conta è il fenomeno che quel concetto indica. Anche così la filosofia resta autonoma, perché si occupa di domande su giustificazione ed evidenza. ==Il metodo è empirico, ma le domande restano filosofiche.==

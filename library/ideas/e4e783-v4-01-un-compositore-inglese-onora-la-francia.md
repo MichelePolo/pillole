@@ -1,0 +1,30 @@
+---
+id: e4e783-v4-01-un-compositore-inglese-onora-la-francia
+lang: it
+kind: storia
+topics:
+  - musica
+  - storia
+subtopics:
+  - storia-della-musica
+  - storia-contemporanea
+source:
+  id: e4e7833b2848
+  lang: en
+  title: "Charles Villiers Stanford’s Verdun: England Honours the French"
+  author: Maureen Buja
+  site: interlude.hk
+  url: https://interlude.hk/charles-villiers-stanfords-verdun-england-honours-the-french/
+anchor: Sonata No. 2, however, was dedicated to the French organist Charles-Marie Widor
+anchor_check: exact
+quiz:
+  q: A chi dedicò Stanford la sua Sonata per organo n. 2, e con quale significato?
+  a: A Charles-Marie Widor, come riconoscimento del sacrificio dell'esercito e del paese francese durante la prima guerra mondiale.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.378Z
+---
+
+# Un compositore britannico onora la Francia in guerra
+
+Nel 1917-1918 Charles Villiers Stanford scrisse la sua Sonata per organo n. 2 dedicandola all'organista francese Charles-Marie Widor e «alla Grande Nazione a cui appartiene». Non era una cortesia qualunque: il brano ricordava la lotta titanica dell'esercito francese a Verdun nel 1916 e la distruzione della cattedrale di Reims. Stanford scelse così di riconoscere, con la propria musica, il sacrificio di un paese diverso dal suo. ==Un omaggio artistico può diventare un atto di riconoscenza verso una nazione intera.==

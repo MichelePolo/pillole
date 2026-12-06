@@ -1,0 +1,30 @@
+---
+id: b0440d-v4-03-il-consiglio-generico-sull-apprendimento-spesso
+lang: it
+kind: concetto
+topics:
+  - psicologia
+  - tecnologia
+subtopics:
+  - apprendimento-memoria
+  - architettura-software
+source:
+  id: b0440d2c4d2a
+  lang: en
+  title: What to learn
+  author: Dan Luu
+  site: danluu.com
+  url: https://danluu.com/learn-what/
+anchor: people tend to overestimate how much something working for them means that it works for other people
+anchor_check: exact
+quiz:
+  q: Perché il consiglio «impara quello che ho imparato io» può essere poco utile?
+  a: Perché ciò che funziona per una persona con certe attitudini o in un certo contesto non è detto che funzioni per gli altri.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.418Z
+---
+
+# Il consiglio generico sull'apprendimento spesso non funziona
+
+Molti consigli su quale linguaggio o strumento imparare nascono da chi li ha trovati efficaci per sé, senza considerare che la stessa scelta potrebbe non valere per persone con attitudini o contesti diversi. Dan Luu, che ha studiato a fondo Forth, Haskell e Lisp, ha scoperto che Forth non era affatto una macchina di produttività come sostenuto online. ==Chi dà consigli generali tende a sopravvalutare quanto la propria esperienza sia generalizzabile.== Per questo, secondo l'autore, seguire consigli di internet ha avuto un ritorno molto basso rispetto a quello che ha imparato per altre vie.

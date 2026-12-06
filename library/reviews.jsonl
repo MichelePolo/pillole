@@ -3776,3 +3776,165 @@
 {"id": "b390c0-v4-04-la-violenza-mostrata-senza-filtri-per", "prompt_version": "v4", "verdict": "discard", "reason": "classificazione", "note": "revisione di Claude: idea centrata sulla rappresentazione cruda di torture e pugnalate con richiamo a Salò di Pasolini, non adatta a PEGI 3; come «Il cinema può far sentire la violenza senza mostrarla» (bafbb5-v3-01), già scartata per classificazione.", "at": "2026-12-06T07:49:31.131Z"}
 {"id": "fd0d26-v4-01-il-rapporto-con-la-natura-non", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T07:49:31.131Z"}
 {"id": "fd0d26-v4-02-industria-e-natura-possono-convivere", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi della pubblicata «Crescita economica ed emissioni possono separarsi» e della gemella «Il rapporto con la natura non segue la ricchezza», senza dati propri.", "duplicate_of": "40abee-v3-01-crescita-economica-ed-emissioni-possono-separarsi", "at": "2026-12-06T07:49:31.131Z"}
+{"id":"287896-v4-04-ritardare-la-malattia-non-significa-guarirla","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Le proteine RAS si possono colpire con farmaci»: Distingue ritardare la malattia dal curarla, con la mediana di sopravvivenza; «Le proteine RAS si possono colpire con farmaci» dice che il farmaco rallenta la crescita senza curare, ma l'affermazione centrale è la stessa: il farmaco ritarda, non guarisce.","by":"auto","duplicate_of":"37a4d5-v4-01-le-proteine-ras-si-possono-colpire","at":"2026-12-06T08:02:15.915Z"}
+{"id":"65f915-v4-03-chi-controlla-le-domande-controlla-le","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Chi controlla la conoscenza decide chi ne beneficia»: Il potere concentrato in pochi soggetti privati che controllano dati e calcolo è già detto da «Chi controlla la conoscenza decide chi ne beneficia», che afferma che la conoscenza diffusa si concentra in poche mani con grande potere economico.","by":"auto","duplicate_of":"bd3104-v3-02-chi-controlla-la-conoscenza-decide-chi","at":"2026-12-06T08:02:45.760Z"}
+{"id":"7f7270-v4-02-il-sito-di-una-fonte-non","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Valutare una fonte guardando cosa dicono altri»: L'affermazione centrale, cioè che la descrizione che una fonte dà di sé è una prova debole e va confrontata con ciò che dicono altri, è già detta da «Valutare una fonte guardando cosa dicono altri»; l'aggiunta sulle fonti di parte che non dichiarano ciò che omettono è un dettaglio secondario.","by":"auto","duplicate_of":"7f7270-v4-01-valutare-una-fonte-guardando-cosa-dicono","at":"2026-12-06T08:02:56.950Z"}
+{"id":"a0daaa-v4-01-l-io-e-una-rappresentazione-costruita","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Un io privo di sostanza e sempre transitorio»: L'idea che l'io sia un modello costruito dal cervello e non un'essenza ripete l'affermazione centrale di «Un io privo di sostanza e sempre transitorio», cioè che l'io è un prodotto provvisorio e privo di sostanza propria; «Un io privo di sostanza e sempre transitorio» non parla di modelli cerebrali ma la tesi di fondo coincide.","by":"auto","duplicate_of":"5a06c4-v3-04-un-io-privo-di-sostanza-e","at":"2026-12-06T08:03:51.824Z"}
+{"id":"c912cb-v4-03-una-coalizione-di-volenterosi-puo-superare","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Il multilateralismo a geometria variabile ha un costo»: La coalizione di volenterosi che supera il veto ripete l'idea di «Il multilateralismo a geometria variabile ha un costo» (coalizioni che avanzano senza il consenso di tutti, con il rischio di escludere i vulnerabili); «Una coalizione di volenterosi può superare il veto» ne enfatizza il vantaggio di non aspettare i più lenti, già contenuto in «Il multilateralismo a geometria variabile ha un costo», senza aggiungere una tesi nuova.","by":"auto","duplicate_of":"13cae4-v3-05-il-multilateralismo-a-geometria-variabile-ha","at":"2026-12-06T08:04:44.594Z"}
+{"id":"e43bb9-v4-04-le-priorita-di-spesa-non-sono","prompt_version":"v4","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «L'austerità è sempre una scelta politica»: Le priorità di spesa politiche dietro la formula dei vincoli di bilancio ripetono «L'austerità è sempre una scelta politica» (l'austerità è sempre una scelta politica), applicata però a un caso italiano diverso, la riforma dell'assistenza; l'affermazione centrale è la stessa, senza aggiungere un principio nuovo.","by":"auto","duplicate_of":"cdd586-v3-01-l-austerita-e-sempre-una-scelta","at":"2026-12-06T08:05:15.135Z"}
+{"id": "245a19-v4-01-una-forma-che-si-intuisce-non", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: metafora del «fuoco sottile» che sfocia in una massima generica sullo stile; l'«adynaton» applicato al fuoco è poco chiaro.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "245a19-v4-02-la-vera-leggerezza-e-non-farsi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "245a19-v4-03-la-filologia-finta-puo-diventare-invenzione", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "82051b-v4-01-dire-solo-algoritmo-non-spiega-i", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "82051b-v4-02-piu-componenti-possono-produrre-comportamenti-nuovi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "82051b-v4-03-parametri-dei-chatbot-nessuno-li-scrive", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "82051b-v4-04-mancano-ancora-i-concetti-per-l", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "8824ed-v4-01-nell-arte-la-vita-e-fatta", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "8824ed-v4-02-haussmann-ridisegno-parigi-nell-ottocento", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "8824ed-v4-03-colori-ripetuti-danno-armonia-a-un", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "8824ed-v4-04-un-tocco-di-nero-evita-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "90d8d9-v4-01-il-potere-femminile-puo-replicare-il", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: dalla recensione di un film si ricava solo che conta come si comanda più di chi comanda, idea risaputa (criterio severo per la psicologia).", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "957ea9-v4-01-il-prestigio-e-una-via-alternativa", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "957ea9-v4-02-l-autorita-accumulata-nel-tempo-dipende", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "957ea9-v4-03-la-fiducia-era-legata-a-meno", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "957ea9-v4-04-la-guida-risponde-a-un-problema", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: dire che la leadership è la risposta di un gruppo ai propri problemi resta un'inquadratura generica, senza una tesi precisa (criterio severo per la psicologia).", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "957ea9-v4-05-l-esperienza-puo-superare-l-autorita", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a0daaa-v4-01-l-io-e-una-rappresentazione-costruita", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a0daaa-v4-02-la-nostra-percezione-e-una-proiezione", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a0daaa-v4-03-gli-stati-alterati-rivelano-la-struttura", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a0daaa-v4-04-gli-stati-alterati-possono-fare-bene", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: avvertenza generica («il valore di un'esperienza dipende dalle condizioni»), che allude senza dirlo a sostanze «assunte»: più consiglio che idea.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a870d5-v4-01-gli-acl-proteggono-i-dati-dagli", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a870d5-v4-02-le-funzioni-opzionali-non-devono-appesantire", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: mescola il design «personale» degli ACL e la riscrittura del supporto SSL, e il principio che ne ricava resta generico.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a870d5-v4-03-un-sistema-e-un-framework-se", "prompt_version": "v4", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: è soprattutto l'elenco delle novità dell'API dei moduli di Redis 6 (annuncio di rilascio); il titolo parla di «framework», il testo di «piattaforma».", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c06707-v4-01-la-criptobiosi-permette-di-sopravvivere-a", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c06707-v4-02-resistere-a-un-solo-stress-non", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c06707-v4-03-per-un-organismo-la-radiazione-conta", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c06707-v4-04-il-materiale-in-cui-si-vive", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c06707-v4-05-sopravvivere-non-equivale-ad-abitare-un", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cd59f7-v4-01-il-riparametrizzazione-rende-addestrabile-il-campionamento", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cd59f7-v4-02-l-elbo-e-un-limite-inferiore", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cd59f7-v4-03-il-vae-privilegia-rappresentazioni-disentangled", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cd59f7-v4-04-il-rumore-nei-dati-migliora-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d768f9-v4-01-meno-particolato-piu-ossidi-di-azoto", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d768f9-v4-02-molte-prove-non-isolano-l-effetto", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che miscele con etanolo o acqua non permettano di isolare l'effetto di un additivo è un'ovvietà di metodo; la rassegna è già coperta dalle idee 01 e 03.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d768f9-v4-03-capire-come-funzionano-richiede-misure-dentro", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4e783-v4-01-un-compositore-inglese-onora-la-francia", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4e783-v4-02-una-buona-trascrizione-cancella-le-tracce", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4e783-v4-03-si-puo-celebrare-una-nazione-con", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "1a918c-v4-01-le-crepe-sociali-tornano-anche-quando", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "1a918c-v4-02-il-passato-ritorna-quando-lo-si", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi di «Le crepe sociali tornano anche quando si cancellano» (ciò che si copre o non si elabora ritorna), meno concreta.", "duplicate_of": "1a918c-v4-01-le-crepe-sociali-tornano-anche-quando", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "287896-v4-01-una-sopravvivenza-piu-lunga-puo-nascondere", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "287896-v4-02-studi-senza-doppio-cieco-pesano-poco", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "287896-v4-03-chi-abbandona-lo-studio-puo-gonfiare", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "287896-v4-04-ritardare-la-malattia-non-significa-guarirla", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che rallentare un tumore non equivalga a guarirlo è ovvio, e «Le proteine RAS si possono colpire con farmaci» dice già che il daraxonrasib non cura.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "287896-v4-05-storie-visibili-possono-orientare-le-scelte", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "344269-v4-01-guardare-tutto-rivela-cio-che-non", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "344269-v4-02-gli-stimoli-sensoriali-attivano-reti-cerebrali", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "344269-v4-03-la-mappa-delle-connessioni-predice-l", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "4cfb49-v4-01-kitano-ridicolizza-il-potere-per-affermare", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "4cfb49-v4-02-forza-persuasione-e-pazienza-per-governare", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "68fd40-v4-01-negare-il-declino-non-cancella-la", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: considerazione generica sull'accettare i limiti, con un titolo che il testo non sviluppa; il nucleo sul controllo perduto è già in «Il denaro non compensa la perdita di autonomia».", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "68fd40-v4-02-proteggere-un-genitore-puo-richiedere-decisioni", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: consiglio pratico di assistenza tratto da un racconto personale, più che un'idea.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "68fd40-v4-03-la-confusione-in-ospedale-puo-essere", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "68fd40-v4-04-il-denaro-non-compensa-la-perdita", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "68fd40-v4-05-nel-torso-spezzato-resta-uno-splendore", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "846ee7-v4-01-nei-gabinetti-di-curiosita-natura-e", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "846ee7-v4-02-collezionare-significava-mostrare-il-proprio-sapere", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "846ee7-v4-03-selezionare-e-disporre-le-opere-e", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ae5eaf-v4-01-alcuni-insetti-restano-attivi-proprio-sotto", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ae5eaf-v4-02-il-ghiaccio-e-pericoloso-perche-taglia", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ae5eaf-v4-03-il-moscerino-antartico-sopravvive-perdendo-acqua", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ae5eaf-v4-04-pesci-e-insetti-hanno-inventato-antigelo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "be99ad-v4-01-i-manufatti-decorativi-sono-interlocutori-della", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "be99ad-v4-02-il-modernismo-nasce-dagli-scambi-tra", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "be99ad-v4-03-l-arte-non-occidentale-va-letta", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "bf5444-v4-01-la-neve-scintilla-perche-e-acqua", "prompt_version": "v4", "verdict": "discard", "reason": "forma", "note": "revisione di Claude: spiegazione fisica confusa («non si muove grazie alla sua massa») e titolo che attribuisce lo scintillio all'essere acqua solida invece che alle facce irregolari dei cristalli.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "bf5444-v4-02-monet-dipinge-la-percezione-non-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "bf5444-v4-03-il-valore-di-un-opera-puo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "bf5444-v4-04-un-dettaglio-piccolo-misura-tutto-il", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cb8242-v4-01-otello-non-e-un-ritorno-ma", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cb8242-v4-02-il-silenzio-di-otello-e-piu", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cb8242-v4-03-jago-compie-il-male-senza-un", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cb8242-v4-04-verdi-reinventa-il-recitativo-per-seguire", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "cb8242-v4-05-i-concertati-di-otello-bloccano-l", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d53b82-v4-01-gli-archivi-coloniali-registravano-beni-non", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d53b82-v4-02-la-storia-del-sudafrica-inizia-prima", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d53b82-v4-03-il-nome-imposto-resta-nei-cognomi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "29d579-v4-01-ogni-bit-in-piu-raddoppia-lo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "29d579-v4-02-rotto-in-crittografia-non-significa-attacco", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "29d579-v4-03-con-128-bit-l-attacco-costerebbe", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7ff28b-v4-01-il-live-coding-rende-visibile-il", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7ff28b-v4-02-gli-errori-fanno-parte-della-performance", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7ff28b-v4-03-la-creativita-nasce-dalle-relazioni-tra", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7ff28b-v4-04-il-pubblico-partecipa-alla-riuscita-del", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che il pubblico che applaude sostenga gli esecutori è ovvio; l'episodio del crash è già usato meglio in «La creatività nasce dalle relazioni tra esseri umani e macchine».", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85b5ae-v4-01-riviere-unisce-artista-e-artigiano", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85b5ae-v4-02-inquadrature-tagliate-raccontano-la-citta-moderna", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85b5ae-v4-03-il-lavoro-manuale-dietro-le-grandi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85d2f4-v4-01-il-trauma-come-architetto-del-carattere", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi di «Il trauma non si elimina, si lavora»: il trauma come parte costitutiva della persona e non solo danno da riparare.", "duplicate_of": "2c54c2-v3-02-il-trauma-non-si-elimina-si", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85d2f4-v4-02-il-se-e-multiplo-non-un", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: «le evidenze mostrano» senza dire quali, e la «dissociazione strutturale» resta inspiegata: in psicologia non basta.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85d2f4-v4-03-nessuno-puo-contenersi-da-solo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85d2f4-v4-04-la-vita-e-un-equilibrio-tra", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: formula astratta sull'«e…e» contro l'«o…o» senza un'affermazione concreta; il titolo parla di equilibrio tra «e» e «o» mentre il testo rifiuta l'«o».", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "85d2f4-v4-05-il-kintsugi-come-metafora-della-cura", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: il kintsugi come metafora delle ferite che diventano preziose è un luogo comune, e ripete «Il trauma non si elimina, si lavora».", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "99835a-v4-01-per-quine-l-epistemologia-diventa-un", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "99835a-v4-02-la-conoscenza-e-un-fenomeno-naturale", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "99835a-v4-03-senza-giustificazione-l-epistemologia-non-e", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "99835a-v4-04-il-normativo-e-tecnologia-della-ricerca", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "baafa5-v4-01-surrealismo-nacque-come-critica-radicale-della", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "baafa5-v4-02-il-significato-di-un-termine-puo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "baafa5-v4-03-una-parola-contesa-diventa-cio-che", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c4c8c8-v4-01-la-paura-del-dolore-allontana-dalle", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c4c8c8-v4-02-il-prelievo-autonomo-puo-bastare-per", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c4c8c8-v4-03-provare-che-un-design-e-migliore", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: che dimostrare la superiorità di un nuovo strumento sia difficile resta generico, e il «prototipo cambiato dopo i test» non viene spiegato.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c4c8c8-v4-04-i-simulatori-uniformi-nascondono-la-variabilita", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c72649-v4-01-lo-sport-ha-valore-proprio-se", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c72649-v4-02-competere-bene-e-una-ricerca-reciproca", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c72649-v4-03-il-doping-divide-chi-lo-considera", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: elenca tre posizioni sul doping senza un'idea propria, e il titolo «chi lo considera e chi lo vieta» non dice nulla.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c72649-v4-04-il-tifo-imparziale-e-quello-di", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c72649-v4-05-dare-la-colpa-al-contesto-non", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d6d212-v4-01-scrivere-offre-un-rifugio-non-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d6d212-v4-02-gesti-concreti-per-non-affondare-nel", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: consiglio di autoaiuto (curare il giardino, fare cose concrete) più che un'idea; il quiz chiama «l'autrice» Yiyun Li, che non firma l'articolo.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "d6d212-v4-03-la-forma-della-scrittura-segue-il", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ee4164-v4-01-la-dengue-aumenta-da-decenni-soprattutto", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ee4164-v4-02-la-dengue-si-protegge-con-la", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «la prevenzione funziona quando combina più strumenti» è ovvio, il resto sono dettagli sul vaccino Qdenga; il titolo «la dengue si protegge» dice il contrario di ciò che intende.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ee4164-v4-03-una-malattia-silenziosa-sfugge-spesso-alle", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "fa9655-v4-01-in-troismi-la-protagonista-sfugge-allo", "prompt_version": "v4", "verdict": "discard", "reason": "classificazione", "note": "revisione di Claude: il romanzo (Truismes) e la recensione ruotano sul desiderio sessuale della protagonista: «decidere cosa e quando toccare», il «grande seduttore»; non adatto a PEGI 3.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "fa9655-v4-02-il-romanzo-tiene-insieme-comicita-e", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: «il comico e il mito convivono» resta un giudizio critico generico, senza nulla che il lettore possa imparare.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "37183c-v4-01-ogni-comodita-tecnologica-ha-un-prezzo", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "37183c-v4-02-le-visioni-del-futuro-parlano-del", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "518e97-v4-01-il-natale-domestico-deve-molto-a", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "518e97-v4-02-il-cibo-natalizio-racconta-identita-e", "prompt_version": "v4", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: studioso senza nome, «paura della fame» non spiegata e conclusione generica: il cibo come segno sociale è detto senza contenuto.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "518e97-v4-03-le-decorazioni-natalizie-portano-un-segno", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "65f915-v4-01-la-civilta-cambia-sempre-piu-in", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "65f915-v4-02-una-popolazione-che-cresce-troppo-in", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "65f915-v4-04-lo-strumento-deve-restare-nelle-mani", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "65f915-v4-05-la-tecnica-puo-indebolire-la-memoria", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "65f915-v4-06-ogni-civilta-alleva-quella-che-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7f7270-v4-01-valutare-una-fonte-guardando-cosa-dicono", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "7f7270-v4-03-cercare-solo-conferme-porta-fuori-strada", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: è il bias di conferma, già pubblicato in «Il bias di conferma seleziona le prove che ci danno ragione».", "duplicate_of": "d5341a-v3-03-il-bias-di-conferma-seleziona-le", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a74715-v4-01-la-poverta-puo-rendere-la-musica", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a74715-v4-02-un-suono-lontano-evoca-cio-che", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "a74715-v4-03-una-crisi-puo-diventare-occasione-per", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "b0440d-v4-01-conviene-imparare-a-fondo-pochi-trucchi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "b0440d-v4-02-potenziare-i-punti-di-forza-batte", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "b0440d-v4-03-il-consiglio-generico-sull-apprendimento-spesso", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "b0440d-v4-04-l-ambiente-di-lavoro-conta-piu", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c912cb-v4-01-il-consenso-unanime-favorisce-il-minimo", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: l'unanimità che blocca o indebolisce i negoziati sul clima è già in «Il consenso unanime resta la regola dell'UNFCCC».", "duplicate_of": "13cae4-v3-01-il-consenso-unanime-resta-la-regola", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c912cb-v4-02-le-entrate-fossili-frenano-la-transizione", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: stessa tesi di «Le economie legate al carbone frenano la transizione» (5e0a21-v3-02), già scartata come banale.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "c912cb-v4-04-diplomazia-e-clima-viaggiano-a-ritmi", "prompt_version": "v4", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: il punto concreto (il metano dà risultati rapidi) è già in «Tagliare il metano rallenta il riscaldamento nel breve»; il resto è generico.", "duplicate_of": "498eac-v3-01-tagliare-il-metano-rallenta-il-riscaldamento", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "dea7d0-v4-01-insultare-il-potere-ne-svela-la", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "dea7d0-v4-02-la-satira-senza-idee-politiche-diventa", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "dea7d0-v4-03-il-linguaggio-popolare-non-va-lasciato", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4069f-v4-01-il-carattere-elegante-fa-sembrare-finito", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4069f-v4-02-il-saggio-pone-domande-non-offre", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4069f-v4-03-la-struttura-complessiva-guida-la-lettura", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4069f-v4-04-racconto-e-romanzo-sono-mestieri-diversi", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e4069f-v4-05-un-concetto-forte-puo-portare-lontano", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e43bb9-v4-01-la-carta-sanitaria-over-75-non", "prompt_version": "v4", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: descrive una misura della legge di bilancio in corso (carta da 300 euro, soglia 28mila euro) che sarà superata in un anno.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e43bb9-v4-02-l-intermediazione-pubblica-migliora-l-efficienza", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e43bb9-v4-03-aumentare-i-fondi-non-basta-senza", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «più soldi non bastano senza obiettivi e controlli» è un luogo comune, senza un meccanismo specifico.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "e43bb9-v4-05-le-politiche-pubbliche-arrivano-in-ritardo", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «quando le politiche tardano i problemi si aggravano» è un truismo; i dati sugli anziani non autosufficienti non lo rendono un'idea.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ecc09b-v4-01-le-opere-d-arte-possono-essere", "prompt_version": "v4", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che le opere si possano giudicare eticamente è ovvio per il lettore; è solo l'introduzione al dibattito, sviluppato meglio dalle altre idee della stessa fonte.", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ecc09b-v4-02-un-difetto-morale-puo-essere-un", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ecc09b-v4-03-confondere-ragioni-morali-ed-estetiche-e", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ecc09b-v4-04-l-arte-non-puo-confermare-cio", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}
+{"id": "ecc09b-v4-05-una-finzione-diventa-giudicabile-insieme-alle", "prompt_version": "v4", "verdict": "keep", "at": "2026-12-06T08:16:47.238Z"}

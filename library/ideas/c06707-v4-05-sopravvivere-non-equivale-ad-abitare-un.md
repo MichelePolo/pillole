@@ -1,0 +1,30 @@
+---
+id: c06707-v4-05-sopravvivere-non-equivale-ad-abitare-un
+lang: it
+kind: concetto
+topics:
+  - biologia
+  - filosofia
+subtopics:
+  - ecologia
+  - epistemologia
+source:
+  id: c06707c3a6e5
+  lang: it
+  title: Orsetti d’acqua alla conquista di Marte
+  author: Federica Duras
+  site: MEDIA INAF
+  url: https://www.media.inaf.it/2026/12/04/tardigradi-sopravvivenzai-marte/
+anchor: un conto è resistere per mille anni su Marte in uno stato di dormienza, un altro è trovare, al risveglio, le condizioni necessarie per viverci
+anchor_check: exact
+quiz:
+  q: Perché sopravvivere in dormienza per molto tempo non basta a rendere un ambiente abitabile per un organismo?
+  a: Perché al risveglio l'organismo deve trovare condizioni adatte a vivere, non solo a sopravvivere in latenza.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.246Z
+---
+
+# Sopravvivere non equivale ad abitare un pianeta
+
+I risultati di laboratorio suggeriscono che i tardigradi disidratati, se schermati dai raggi ultravioletti, potrebbero resistere su Marte per oltre mille anni. Ma questa è una stima basata solo su alcune condizioni marziane riprodotte in laboratorio. Anche se un organismo sopravvive in dormienza per secoli, al risveglio dovrebbe trovare condizioni adatte a vivere e a riprodursi. La sopravvivenza in stato di latenza è un requisito diverso dalla possibilità di colonizzare un ambiente.

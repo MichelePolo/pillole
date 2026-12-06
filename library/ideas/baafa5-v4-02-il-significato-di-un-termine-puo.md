@@ -1,0 +1,30 @@
+---
+id: baafa5-v4-02-il-significato-di-un-termine-puo
+lang: it
+kind: concetto
+topics:
+  - storia
+  - letteratura
+subtopics:
+  - storia-moderna
+  - saggistica
+source:
+  id: baafa5bbf6ab
+  lang: en
+  title: How the ‘surreal’ was drained of its radical potential
+  author: Brittany Rosemary Jones
+  site: Psyche
+  url: https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential
+anchor: Yet its meaning has drifted far from the theoretical underpinnings that once defined it
+anchor_check: exact
+quiz:
+  q: Perché oggi l'aggettivo «surreale» non ha più il senso che aveva all'origine?
+  a: Perché nel tempo il termine si è svuotato della sua carica politica e teorica, diventando un descrittore generico di ciò che è irrazionale o sconvolgente.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.194Z
+---
+
+# Il significato di un termine può capovolgersi nel tempo
+
+Secondo la storica dell'arte Brittany Rosemary Jones, la parola «surreale» ha cambiato significato nel corso di un secolo. Da critica radicale della realtà dominante è diventata un aggettivo generico per indicare ciò che appare incredibile, irreale o sconvolgente. Nell'uso di oggi la parola descrive spesso proprio la sensazione di estraniamento dalla realtà, mentre in origine serviva a superarla. Le parole non sono statiche: si riadattano continuamente ai cambiamenti culturali e politici.

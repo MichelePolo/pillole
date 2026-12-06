@@ -1,0 +1,28 @@
+---
+id: b0440d-v4-04-l-ambiente-di-lavoro-conta-piu
+lang: it
+kind: concetto
+topics:
+  - psicologia
+subtopics:
+  - apprendimento-memoria
+source:
+  id: b0440d2c4d2a
+  lang: en
+  title: What to learn
+  author: Dan Luu
+  site: danluu.com
+  url: https://danluu.com/learn-what/
+anchor: finding an environment that's full of experts
+anchor_check: missing
+quiz:
+  q: Perché conviene scegliere un ambiente pieno di esperti piuttosto che il progetto più interessante?
+  a: Perché gli esperti trasmettono conoscenze difficili da codificare altrove, mentre i progetti più affascinanti spesso attirano ambienti disfunzionali.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.418Z
+---
+
+# L'ambiente di lavoro conta più dei singoli contenuti
+
+Per imparare davvero, il fattore decisivo è spesso l'ambiente in cui si lavora: circondarsi di esperti che sanno trasmettere conoscenze difficili da scrivere nei libri. Dan Luu sostiene che i migliori manager, quelli che attraggono e trattengono persone di altissimo livello, creano i gruppi più ricchi di esperti. Al contrario, inseguire i problemi più interessanti o più stimolanti spesso porta ad ambienti disfunzionali, con turnover molto alto. ==Scegliere il team per la qualità delle persone da cui imparare batte scegliere il progetto più affascinante.==

@@ -1,0 +1,29 @@
+---
+id: 68fd40-v4-04-il-denaro-non-compensa-la-perdita
+lang: it
+kind: concetto
+topics:
+  - psicologia
+  - economia
+subtopics:
+  - abitudini-motivazione
+source:
+  id: 68fd40664e8c
+  lang: en
+  title: After his fall, I struggled to help my father face a new reality
+  author: Vicky Grut
+  site: Psyche
+  url: https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality
+anchor: To him, it was as if he had lost everything in an instant
+anchor_check: exact
+quiz:
+  q: Perché il padre non si sente fortunato pur avendo mezzi economici?
+  a: Perché ha perso l'autonomia e il controllo sulla propria vita, e il denaro non lo restituisce.
+prompt_version: v4
+model: claude-haiku-5-5
+created: 2026-12-06T08:01:51.344Z
+---
+
+# Il denaro non compensa la perdita di autonomia
+
+Il padre ha risparmi, una casa di proprietà e una pensione, quindi può permettersi un assistente tutto il giorno. Eppure non si sente fortunato. Ogni mattina deve farsi lavare, girare nel letto e curare la pelle come un bambino, e questa dipendenza pesa più delle risorse economiche. Le cure a pagamento sostituiscono le mani, non il senso di controllo sulla propria vita. Per chi perde l'autonomia, la perdita può sembrare totale anche quando le condizioni materiali restano buone.
