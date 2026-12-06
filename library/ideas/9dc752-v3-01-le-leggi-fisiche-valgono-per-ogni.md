@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Einstein_patentoffice.jpg
   article: it:Relatività ristretta
+  focus:
+    x: 0.48
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.098Z

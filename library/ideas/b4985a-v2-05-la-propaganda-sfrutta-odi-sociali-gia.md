@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Mr-prejudice-1943.jpg
   article: en:Prejudice
+  focus:
+    x: 0.54
+    y: 0.37
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.947Z

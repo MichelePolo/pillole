@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Example_of_SVG_code_and_SVG_rendering.svg
   article: it:Scalable Vector Graphics
+  bg: "#ffffff"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.160Z

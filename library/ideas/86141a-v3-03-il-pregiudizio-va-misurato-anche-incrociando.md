@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Customer_cleared_to_board_flight_(46092017161).jpg
   article: en:Facial recognition system
+  focus:
+    x: 0.6
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

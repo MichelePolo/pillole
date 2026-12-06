@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:F.H._Bradley.png
   article: en:F. H. Bradley
+  focus:
+    x: 0.4
+    y: 0.3
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.253Z

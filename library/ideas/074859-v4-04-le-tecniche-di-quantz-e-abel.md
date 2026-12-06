@@ -33,6 +33,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Quantz_by_Gerhard.jpg
   article: en:Johann Joachim Quantz
+  focus:
+    x: 0.38
+    y: 0.29
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

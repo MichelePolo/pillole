@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg
   article: it:Friedrich Nietzsche
+  focus:
+    x: 0.46
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.549Z

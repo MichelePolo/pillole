@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Soai_reaction_scheme.png
   article: en:Soai reaction
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.958Z

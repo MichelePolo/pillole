@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
   article: en:Entropy
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.131Z

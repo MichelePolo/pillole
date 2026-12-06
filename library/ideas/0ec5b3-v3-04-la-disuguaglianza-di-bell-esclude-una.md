@@ -30,6 +30,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:John_bell_2.png
   article: it:John Stewart Bell
+  focus:
+    x: 0.48
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.378Z

@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg
   article: en:Elizabeth Holmes
+  focus:
+    x: 0.52
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.185Z

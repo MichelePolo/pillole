@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Antonio_Prete.jpg
   article: it:Antonio Prete
+  focus:
+    x: 0.51
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.957Z

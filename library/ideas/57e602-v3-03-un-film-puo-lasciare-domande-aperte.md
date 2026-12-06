@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Robert_Flaherty_Nyla_1920.jpg
   article: it:Documentario
+  focus:
+    x: 0.56
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

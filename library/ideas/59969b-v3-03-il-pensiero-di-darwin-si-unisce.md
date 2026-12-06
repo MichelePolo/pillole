@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Charles_Darwin_1880.jpg
   article: it:Charles Darwin
+  focus:
+    x: 0.52
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

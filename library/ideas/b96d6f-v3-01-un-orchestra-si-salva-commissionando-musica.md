@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Louisville_Orchestra_Portrait.jpg
   article: en:Louisville Orchestra
+  focus:
+    x: 0.5
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.227Z

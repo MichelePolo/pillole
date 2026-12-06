@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Luminarias.jpg
   article: it:Luminaria
+  bg: "#0b0402"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.191Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Poesia_-_Numine_Afflatur_-_Raffaello.jpg
   article: it:Poesia
+  focus:
+    x: 0.48
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.067Z

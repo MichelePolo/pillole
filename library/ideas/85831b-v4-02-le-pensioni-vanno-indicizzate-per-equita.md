@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Tito_Boeri_-_Festival_Economia_2013.JPG
   article: it:Tito Boeri
+  focus:
+    x: 0.58
+    y: 0.54
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

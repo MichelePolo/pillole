@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WP_Willem_ten_Rhijne.jpg
   article: en:Willem ten Rhijne
+  focus:
+    x: 0.51
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.854Z

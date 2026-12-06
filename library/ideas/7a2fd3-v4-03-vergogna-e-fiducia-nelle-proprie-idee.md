@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:75_-_Mus%C3%A9e_Rodin_-_%C3%88ve_au_rocher,_grand_mod%C3%A8le_%E2%80%93_Auguste_Rodin.jpg
   article: en:Shame
+  bg: "#ffffff"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

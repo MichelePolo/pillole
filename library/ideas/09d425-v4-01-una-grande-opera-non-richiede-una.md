@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Georg_Brandes_by_L_Szacinski.jpg
   article: en:Georg Brandes
+  focus:
+    x: 0.54
+    y: 0.35
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.210Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg
   article: it:Imposta
+  focus:
+    x: 0.43
+    y: 0.31
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

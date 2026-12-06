@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Joe_Morgan_Reds_1972.jpg
   article: en:Joe Morgan
+  focus:
+    x: 0.49
+    y: 0.48
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.641Z

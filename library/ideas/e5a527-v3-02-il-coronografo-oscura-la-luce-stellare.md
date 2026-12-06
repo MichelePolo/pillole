@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cp22liberationdaytransient.png
   article: en:Coronagraph
+  bg: "#1f1f1f"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.468Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Voyager_probes_with_the_outer_worlds.jpg
   article: en:Voyager program
+  bg: "#010200"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

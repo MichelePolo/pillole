@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:A_Husband_Beating_his_Wife_with_a_Stick_-_Google_Art_Project.png
   article: it:Violenza domestica
+  focus:
+    x: 0.55
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.055Z

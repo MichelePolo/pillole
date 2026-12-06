@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SaturdayEveningPost30Aug1924.jpg
   article: en:Nostalgia
+  focus:
+    x: 0.33
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.040Z

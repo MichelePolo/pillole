@@ -33,6 +33,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Leibniz_Hannover.jpg
   article: it:Gottfried Wilhelm von Leibniz
+  focus:
+    x: 0.54
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Eduardo_Galeano_ltk_(cropped).jpg
   article: it:Eduardo Galeano
+  focus:
+    x: 0.49
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.483Z

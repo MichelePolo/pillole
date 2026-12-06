@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Confucius.jpg
   article: it:Confucio
+  focus:
+    x: 0.56
+    y: 0.53
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

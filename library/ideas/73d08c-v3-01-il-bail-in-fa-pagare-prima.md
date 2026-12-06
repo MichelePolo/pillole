@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Serie_fotografica_-_BEIC_6336964.jpg
   article: it:Banca
+  focus:
+    x: 0.54
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.332Z

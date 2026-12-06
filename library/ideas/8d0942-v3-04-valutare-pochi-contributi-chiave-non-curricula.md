@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:ScientificReview.jpg
   article: en:Peer review
+  focus:
+    x: 0.36
+    y: 0.14
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

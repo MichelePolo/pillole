@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Chaim_Soutine_(1917).jpg
   article: it:Chaïm Soutine
+  focus:
+    x: 0.47
+    y: 0.19
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.357Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bertrando-Spaventa.png
   article: en:Bertrando Spaventa
+  focus:
+    x: 0.48
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

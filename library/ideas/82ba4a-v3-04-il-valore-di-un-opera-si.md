@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Portrait_of_Giovanni_Verga.jpg
   article: it:Giovanni Verga
+  focus:
+    x: 0.57
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

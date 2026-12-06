@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg
   article: it:Ayn Rand
+  focus:
+    x: 0.49
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.494Z

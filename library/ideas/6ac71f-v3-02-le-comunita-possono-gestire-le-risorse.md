@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg
   article: it:Elinor Ostrom
+  focus:
+    x: 0.5
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.698Z

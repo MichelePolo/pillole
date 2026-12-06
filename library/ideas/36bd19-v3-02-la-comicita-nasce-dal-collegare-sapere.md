@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Allegory-comedy-van-loo-1752.jpg
   article: it:Commedia
+  focus:
+    x: 0.62
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.589Z

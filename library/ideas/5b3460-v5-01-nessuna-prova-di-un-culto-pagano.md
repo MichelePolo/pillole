@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Ronald_Hutton_2002.jpg
   article: en:Ronald Hutton
+  focus:
+    x: 0.53
+    y: 0.26
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.584Z

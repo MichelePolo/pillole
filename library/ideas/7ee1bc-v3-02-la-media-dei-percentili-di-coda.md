@@ -33,6 +33,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg
   article: en:Computer cluster
+  focus:
+    x: 0.49
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.261Z

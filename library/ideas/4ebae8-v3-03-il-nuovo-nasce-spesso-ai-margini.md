@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:50_cent_en_concierto.jpg
   article: en:Rapping
+  focus:
+    x: 0.53
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.608Z

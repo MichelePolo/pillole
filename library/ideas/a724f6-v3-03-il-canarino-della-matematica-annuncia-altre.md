@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg
   article: en:Mathematics
+  focus:
+    x: 0.34
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.531Z

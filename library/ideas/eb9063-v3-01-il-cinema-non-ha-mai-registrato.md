@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cinematograph_Lumiere_advertisement_1895.jpg
   article: en:L'Arrivée d'un train en gare de La Ciotat
+  focus:
+    x: 0.43
+    y: 0.7
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.947Z

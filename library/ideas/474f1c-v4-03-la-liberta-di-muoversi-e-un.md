@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Stray_Dog_Pixabay.jpg
   article: it:Randagismo
+  focus:
+    x: 0.34
+    y: 0.46
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg
   article: en:Romantic nationalism
+  focus:
+    x: 0.42
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.724Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus.jpg
   article: it:Niccolò Copernico
+  focus:
+    x: 0.48
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.898Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Alex_Bellos_no_Fronteiras_Di%C3%A1logos_com_Professores_2011_(5658924252).jpg
   article: en:Alex Bellos
+  focus:
+    x: 0.57
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.035Z

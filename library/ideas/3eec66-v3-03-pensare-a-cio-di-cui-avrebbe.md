@@ -32,6 +32,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Zilog_Z80.jpg
   article: en:Zilog Z80
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.947Z

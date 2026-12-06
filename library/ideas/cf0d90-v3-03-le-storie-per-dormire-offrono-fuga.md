@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Sleeping_animals_collage.png
   article: it:Sonno
+  focus:
+    x: 0.19
+    y: 0.15
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.342Z

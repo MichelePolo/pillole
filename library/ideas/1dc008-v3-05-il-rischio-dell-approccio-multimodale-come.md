@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:201803_Human_Male.png
   article: en:Embodied cognition
+  focus:
+    x: 0.46
+    y: 0.11
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.323Z

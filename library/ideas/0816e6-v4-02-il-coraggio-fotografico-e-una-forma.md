@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg
   article: it:Fotogiornalismo
+  focus:
+    x: 0.47
+    y: 0.3
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

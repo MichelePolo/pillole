@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:WLANL_-_legalizefreedom_-_De_kindermoord_te_Bethlehem.jpg
   article: en:Coventry Carol
+  focus:
+    x: 0.16
+    y: 0.58
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

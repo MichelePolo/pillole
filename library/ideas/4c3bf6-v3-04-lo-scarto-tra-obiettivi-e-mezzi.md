@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg
   article: it:Robert K. Merton
+  focus:
+    x: 0.5
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.705Z

@@ -34,6 +34,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Raymond_Williams_At_Saffron_Walden.jpg
   article: en:Raymond Williams
+  focus:
+    x: 0.53
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

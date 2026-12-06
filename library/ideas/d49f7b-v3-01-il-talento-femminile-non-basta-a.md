@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Joan_Baez_Bob_Dylan.jpg
   article: en:Singer-songwriter
+  focus:
+    x: 0.45
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.320Z

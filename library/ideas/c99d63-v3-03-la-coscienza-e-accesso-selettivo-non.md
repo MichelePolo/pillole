@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:RobertFuddBewusstsein17Jh.png
   article: en:Consciousness
+  focus:
+    x: 0.43
+    y: 0.51
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.030Z

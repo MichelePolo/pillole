@@ -34,6 +34,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg
   article: en:Photometry (astronomy)
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

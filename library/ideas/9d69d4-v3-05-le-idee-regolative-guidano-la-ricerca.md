@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Critique_of_Judgment,_German_title_page.jpg
   article: it:Critica del giudizio
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

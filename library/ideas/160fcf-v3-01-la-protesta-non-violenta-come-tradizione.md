@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg
   article: it:Mahatma Gandhi
+  focus:
+    x: 0.55
+    y: 0.18
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.124Z

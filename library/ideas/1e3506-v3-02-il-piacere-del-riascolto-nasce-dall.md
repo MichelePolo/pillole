@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:David_Huron.JPG
   article: en:David Huron
+  focus:
+    x: 0.56
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.178Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Angela_Davis_pic_(cropped).jpg
   article: it:Angela Davis
+  focus:
+    x: 0.57
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.296Z

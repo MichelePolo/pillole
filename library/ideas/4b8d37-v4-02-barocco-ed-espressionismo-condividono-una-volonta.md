@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Walter_Benjamin_vers_1928.jpg
   article: it:Walter Benjamin
+  focus:
+    x: 0.49
+    y: 0.41
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.359Z

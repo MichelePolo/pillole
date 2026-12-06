@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG
   article: en:Walt Disney
+  focus:
+    x: 0.51
+    y: 0.46
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

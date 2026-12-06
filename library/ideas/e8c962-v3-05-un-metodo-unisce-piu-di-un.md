@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://en.wikipedia.org/wiki/File:Palacio_festivais.jpg
   article: en:Cinema of Brazil
+  focus:
+    x: 0.92
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.421Z

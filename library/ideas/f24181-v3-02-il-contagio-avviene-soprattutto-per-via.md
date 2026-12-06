@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Aerosol_transmission.png
   article: en:Airborne transmission
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.593Z

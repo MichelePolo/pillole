@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg
   article: en:Socratic method
+  focus:
+    x: 0.5
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.126Z

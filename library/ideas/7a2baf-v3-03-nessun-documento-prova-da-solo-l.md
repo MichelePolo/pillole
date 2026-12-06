@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Made-up-medical-law-symbol-rod-plus-scales.svg
   article: en:Medical malpractice
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

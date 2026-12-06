@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Walt_Whitman,_steel_engraving,_July_1854.jpg
   article: it:Foglie d'erba
+  focus:
+    x: 0.53
+    y: 0.19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

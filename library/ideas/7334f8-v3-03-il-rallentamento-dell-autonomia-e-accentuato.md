@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Driving_licence_Poland_2013_recto.png
   article: en:Driver's license
+  focus:
+    x: 0.17
+    y: 0.55
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

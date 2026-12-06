@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hermes_Musei_Capitolini_MC60.jpg
   article: it:Ermeneutica
+  focus:
+    x: 0.5
+    y: 0.13
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.923Z

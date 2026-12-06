@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Grief_-_old_woman_(70-ies).jpg
   article: en:Grief
+  focus:
+    x: 0.39
+    y: 0.5
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.603Z

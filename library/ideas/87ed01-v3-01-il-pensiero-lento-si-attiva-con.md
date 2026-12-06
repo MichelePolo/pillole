@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg
   article: en:Daniel Kahneman
+  focus:
+    x: 0.36
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.416Z

@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:IsaiahBerlin1983.jpg
   article: it:Isaiah Berlin
+  focus:
+    x: 0.54
+    y: 0.46
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.719Z

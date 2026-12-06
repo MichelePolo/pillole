@@ -32,6 +32,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Maurits_Cornelis_Escher.jpg
   article: it:Maurits Cornelis Escher
+  focus:
+    x: 0.5
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.866Z

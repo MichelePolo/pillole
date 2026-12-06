@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Yiyun_Li.jpg
   article: en:Yiyun Li
+  focus:
+    x: 0.49
+    y: 0.51
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.402Z

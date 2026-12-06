@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Angel_of_the_Annunciation_MET_DP167921.jpg
   article: en:Angel
+  focus:
+    x: 0.48
+    y: 0.15
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

@@ -29,6 +29,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Tom_Segev_(2011).jpg
   article: en:Tom Segev
+  focus:
+    x: 0.51
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.370Z

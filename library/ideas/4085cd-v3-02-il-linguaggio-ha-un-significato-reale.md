@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%E6%9E%97%E7%BE%85%E5%B1%B1_%E5%83%8F.jpg
   article: en:Hayashi Razan
+  focus:
+    x: 0.52
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Annie_Ernaux_in_2022_(4_av_11).jpg
   article: en:Annie Ernaux
+  focus:
+    x: 0.52
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.456Z

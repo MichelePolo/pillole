@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Bell_hooks,_October_2014.jpg
   article: it:Bell hooks
+  focus:
+    x: 0.4
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

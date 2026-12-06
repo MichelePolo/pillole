@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Jean-Michel_Jarre_2019_DF1_2033_(49029287637).jpg
   article: it:Jean-Michel Jarre
+  focus:
+    x: 0.5
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.033Z

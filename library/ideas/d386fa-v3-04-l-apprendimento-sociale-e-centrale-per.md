@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:10th_students_Crescent_camp_of_University_of_Nishapur_09.jpg
   article: it:Apprendimento
+  focus:
+    x: 0.5
+    y: 0.51
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.112Z

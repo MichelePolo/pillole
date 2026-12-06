@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg
   article: it:Otto Dix
+  focus:
+    x: 0.46
+    y: 0.44
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.144Z

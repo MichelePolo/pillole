@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Immigration_to_Spain_by_country_of_birth_at_1_January_2025.png
   article: en:Immigration to Spain
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.152Z

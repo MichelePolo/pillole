@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Burroughs1983_crop_b.jpg
   article: en:William S. Burroughs
+  focus:
+    x: 0.6
+    y: 0.29
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.753Z

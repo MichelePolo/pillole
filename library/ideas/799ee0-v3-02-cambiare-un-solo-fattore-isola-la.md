@@ -29,6 +29,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Faeces_after_drying_in_the_oven_(in_the_lab)_(3111466920).jpg
   article: it:Esperimento
+  focus:
+    x: 0.71
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

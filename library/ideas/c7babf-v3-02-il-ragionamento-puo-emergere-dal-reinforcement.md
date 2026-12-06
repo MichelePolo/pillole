@@ -29,6 +29,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
   article: en:Reinforcement learning
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.910Z

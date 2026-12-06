@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:David_Revoy_ep_27.png
   article: it:Pappagallo stocastico
+  focus:
+    x: 0.5
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Richard_Avedon_2004.jpg
   article: en:Richard Avedon
+  focus:
+    x: 0.51
+    y: 0.51
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:PaoloConte_04.jpg
   article: it:Paolo Conte
+  focus:
+    x: 0.44
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.059Z

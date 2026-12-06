@@ -31,6 +31,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Two_people_laughing.jpg
   article: it:Riso (espressione emotiva)
+  focus:
+    x: 0.67
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.763Z

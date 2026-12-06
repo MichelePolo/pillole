@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg
   article: en:Donald Trump
+  focus:
+    x: 0.53
+    y: 0.46
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.761Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Julien_Offray_de_La_Mettrie.jpg
   article: en:Julien Offray de La Mettrie
+  focus:
+    x: 0.43
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.052Z

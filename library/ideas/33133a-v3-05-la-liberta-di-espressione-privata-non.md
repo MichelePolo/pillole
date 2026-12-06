@@ -33,6 +33,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR_(27758131387).jpg
   article: it:Libertà di parola
+  focus:
+    x: 0.23
+    y: 0.26
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.864Z

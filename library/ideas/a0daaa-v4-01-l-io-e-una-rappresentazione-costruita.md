@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_speaking.jpg
   article: it:Thomas Metzinger
+  focus:
+    x: 0.56
+    y: 0.24
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.397Z

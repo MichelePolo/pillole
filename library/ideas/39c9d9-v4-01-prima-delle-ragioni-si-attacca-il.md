@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg
   article: it:Wangari Maathai
+  focus:
+    x: 0.47
+    y: 0.5
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.218Z

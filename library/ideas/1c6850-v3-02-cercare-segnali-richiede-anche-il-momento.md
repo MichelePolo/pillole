@@ -30,6 +30,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg
   article: en:Search for extraterrestrial intelligence
+  focus:
+    x: 0.39
+    y: 0.57
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

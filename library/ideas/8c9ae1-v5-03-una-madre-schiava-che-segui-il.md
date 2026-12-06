@@ -34,6 +34,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mather_Brown,_William_Ward_-_Monsieur_de_St_George,_1788,_NPG_D4132,_London.png
   article: en:Chevalier de Saint-Georges
+  focus:
+    x: 0.49
+    y: 0.34
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z

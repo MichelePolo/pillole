@@ -33,6 +33,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Graph_with_Preferential_attachment.png
   article: en:Preferential attachment
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

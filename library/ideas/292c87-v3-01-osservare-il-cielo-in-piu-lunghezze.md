@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Swift_Observatory_spacecraft_model.png
   article: en:Neil Gehrels Swift Observatory
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.605Z

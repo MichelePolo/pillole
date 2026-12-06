@@ -31,6 +31,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Jeremy_Frey_(cropped).jpg
   article: en:Jeremy Frey
+  focus:
+    x: 0.58
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.299Z

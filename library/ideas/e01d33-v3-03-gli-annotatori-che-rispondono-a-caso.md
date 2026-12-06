@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Crowdtesting.jpg
   article: en:Crowdsourcing
+  focus:
+    x: 0.43
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

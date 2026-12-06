@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg
   article: en:Running
+  focus:
+    x: 0.45
+    y: 0.16
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.920Z

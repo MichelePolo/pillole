@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Johann_Adolf_Hasse_(1699-1783).jpg
   article: en:Johann Adolph Hasse
+  focus:
+    x: 0.49
+    y: 0.36
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

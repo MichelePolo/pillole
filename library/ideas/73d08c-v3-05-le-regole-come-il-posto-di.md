@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Letters_of_the_Law_%E2%80%93_%E2%80%98R%E2%80%99_for_Road_Policing.jpg
   article: it:Etilometro
+  focus:
+    x: 0.77
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.337Z

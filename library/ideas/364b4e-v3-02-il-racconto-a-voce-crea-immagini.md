@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tragic_comic_masks_-_roman_mosaic.jpg
   article: it:Teatro
+  focus:
+    x: 0.28
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.085Z

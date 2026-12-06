@@ -7,9 +7,10 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { costUsd, IDEAS_DIR, MODEL } from './config.js';
-import { resolveImage, type ImageMeta } from './images.js';
+import { analyzeImage, type ImageHints } from './images-focus.js';
+import { resolveImage, UA, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
-import { IMAGES_CACHE, uploadImages } from './images-upload.js';
+import { IMAGES_CACHE, imageUrl, uploadImages } from './images-upload.js';
 import { loadIdeas, setFrontKeys, type IdeaFile } from './markdown.js';
 import { loadReviews, publishedIdeas } from './reviews.js';
 
@@ -27,6 +28,7 @@ const { values } = parseArgs({
     report: { type: 'string' }, // file JSON con l'esito di ogni idea
     model: { type: 'string', default: MODEL },
     reject: { type: 'string' }, // id separati da virgole: immagini tolte in revisione
+    hints: { type: 'boolean', default: false }, // calcola focus e bg per le immagini che non li hanno
     reason: { type: 'string', default: 'tolta in revisione' },
   },
 });
@@ -43,6 +45,44 @@ if (values.reject) {
   const missing = [...ids].filter((id) => !found.some((i) => i.meta.id === id));
   console.log(`${found.length} immagini tolte${missing.length ? ` · id non trovati: ${missing.join(', ')}` : ''}`);
   process.exit(missing.length ? 1 : 0);
+}
+const dryHints = values['dry-run'];
+// Con --hints: il punto di fuoco e il colore di fondo (images-focus.ts) per le immagini scelte
+// prima che esistessero. Le immagini nuove li hanno già. Il file si prende da .cache/images o,
+// se non c'è (su GitHub), dall'archivio pubblico. Si può ripetere: le idee già fatte si saltano,
+// e un'immagine senza volti né fondo uniforme si riguarda (costa poco: circa 25 ms).
+if (values.hints) {
+  const list = (await loadIdeas()).filter((i) => i.meta.image && !i.meta.image.focus && !i.meta.image.bg && (!values.ids || values.ids.split(',').includes(i.meta.id)));
+  const cache = new Map<string, ImageHints>();
+  let focus = 0, bg = 0, failed = 0;
+  for (const idea of list) {
+    const key = idea.meta.image!.key;
+    let hints = cache.get(key);
+    if (!hints) {
+      try {
+        const bytes = await readFile(path.join(IMAGES_CACHE, key)).catch(async () => {
+          const res = await fetch(imageUrl(key), { headers: { 'User-Agent': UA } });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return Buffer.from(await res.arrayBuffer());
+        });
+        hints = await analyzeImage(bytes);
+      } catch (err) {
+        failed++;
+        console.error(`✗ ${idea.meta.id}: ${err instanceof Error ? err.message : String(err)}`);
+        continue;
+      }
+      cache.set(key, hints);
+    }
+    if (hints.focus) focus++;
+    else if (hints.bg) bg++;
+    else continue;
+    if (!dryHints) {
+      const file = path.join(IDEAS_DIR, idea.path);
+      await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image: { ...idea.meta.image!, ...hints } }));
+    }
+  }
+  console.log(`${list.length} immagini senza indicazioni · volti ${focus} · fondo uniforme ${bg} · nessuna ${list.length - focus - bg - failed}${failed ? ` · ${failed} non lette` : ''}${dryHints ? ' (prova a secco)' : ''}`);
+  process.exit(failed ? 1 : 0);
 }
 const model = values.model!;
 const dry = values['dry-run'];

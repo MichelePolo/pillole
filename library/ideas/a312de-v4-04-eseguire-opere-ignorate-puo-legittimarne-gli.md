@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Anahid_Ajemian_in_1980s.png
   article: en:Anahid Ajemian
+  focus:
+    x: 0.54
+    y: 0.56
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.177Z

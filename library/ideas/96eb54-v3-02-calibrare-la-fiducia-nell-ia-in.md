@@ -34,6 +34,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:The_eye_of_God,_the_hand_of_God_and_the_Sacred_Heart._Stippl_Wellcome_V0035661.jpg
   article: it:Fiducia
+  focus:
+    x: 0.51
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.781Z

@@ -34,6 +34,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Two_pianos_-_grand_piano_and_upright_piano.jpg
   article: it:Pianoforte
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

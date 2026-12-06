@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Stephen_Slaughter_(1697-1765)_-_Sir_Hans_Sloane,_Bt_-_NPG_569_-_National_Portrait_Gallery.jpg
   article: en:Hans Sloane
+  focus:
+    x: 0.51
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.285Z

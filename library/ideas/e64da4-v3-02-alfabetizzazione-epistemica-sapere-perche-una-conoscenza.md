@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Galileo_Galilei01.jpg
   article: it:Metodo scientifico
+  focus:
+    x: 0.65
+    y: 0.25
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.618Z

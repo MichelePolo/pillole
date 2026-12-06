@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sir_Francis_Galton_by_Gustav_Graef.jpg
   article: it:Francis Galton
+  focus:
+    x: 0.51
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

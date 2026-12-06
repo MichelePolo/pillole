@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg
   article: it:Cartesio
+  focus:
+    x: 0.52
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.370Z

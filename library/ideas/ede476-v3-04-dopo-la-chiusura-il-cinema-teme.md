@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg
   article: en:Ronald Reagan
+  focus:
+    x: 0.6
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.851Z

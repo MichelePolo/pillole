@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Gillo_Pontecorvo.jpg
   article: it:Gillo Pontecorvo
+  focus:
+    x: 0.51
+    y: 0.43
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.192Z

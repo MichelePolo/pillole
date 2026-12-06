@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg
   article: it:Filippo Brunelleschi
+  focus:
+    x: 0.34
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

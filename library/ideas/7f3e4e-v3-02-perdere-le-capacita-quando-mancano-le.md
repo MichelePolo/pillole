@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Nurse_in_geriatry.jpg
   article: en:Geriatrics
+  focus:
+    x: 0.3
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.861Z

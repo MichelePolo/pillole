@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_and_Malala_Yousafzai_(1)_(cropped).jpg
   article: en:Hijab
+  focus:
+    x: 0.54
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.885Z

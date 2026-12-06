@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Pro-ERA_March_during_1980_Republican_National_Convention_(Detroit,_Michigan).jpg
   article: it:Femminismo
+  focus:
+    x: 0.5
+    y: 0.59
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

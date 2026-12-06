@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg
   article: en:Sigmund Freud
+  focus:
+    x: 0.49
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.658Z

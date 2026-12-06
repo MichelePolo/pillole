@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Amirkhanian.JPG
   article: en:Charles Amirkhanian
+  focus:
+    x: 0.44
+    y: 0.47
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.175Z

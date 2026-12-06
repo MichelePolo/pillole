@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg
   article: en:Seneca the Younger
+  focus:
+    x: 0.5
+    y: 0.36
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.810Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Arthur_Honegger_b_Meurisse_1928.jpg
   article: it:Arthur Honegger
+  focus:
+    x: 0.44
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.102Z

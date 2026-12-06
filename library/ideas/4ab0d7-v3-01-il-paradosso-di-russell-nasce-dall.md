@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Honourable_Bertrand_Russell.jpg
   article: it:Paradosso di Russell
+  focus:
+    x: 0.49
+    y: 0.41
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.139Z

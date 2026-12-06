@@ -30,6 +30,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Kimberl%C3%A9_Crenshaw_Laura_Flanders_2017.png
   article: it:Kimberlé Crenshaw
+  focus:
+    x: 0.41
+    y: 0.36
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.294Z

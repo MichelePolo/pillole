@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:US_Army_52782_Mentoring_the_next_generation.jpg
   article: en:Mentorship
+  focus:
+    x: 0.38
+    y: 0.55
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Dirichlet_character_7_(corrected).png
   article: en:Dirichlet character
+  bg: "#ffffff"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.875Z

@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg
   article: it:Jean-Luc Godard
+  focus:
+    x: 0.53
+    y: 0.55
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

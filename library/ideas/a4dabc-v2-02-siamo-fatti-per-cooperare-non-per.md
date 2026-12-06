@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg
   article: en:Marcus Aurelius
+  focus:
+    x: 0.47
+    y: 0.24
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

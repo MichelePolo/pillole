@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0 cl
   page: https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial.jpg
   article: it:Augusto Pinochet
+  focus:
+    x: 0.51
+    y: 0.16
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

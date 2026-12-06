@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg
   article: en:Network effect
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.554Z

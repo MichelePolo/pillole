@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Leonhard_Euler_2.jpg
   article: it:Eulero
+  focus:
+    x: 0.44
+    y: 0.19
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.432Z

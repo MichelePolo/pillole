@@ -29,6 +29,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg
   article: en:Black hole
+  focus:
+    x: 0.48
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.068Z

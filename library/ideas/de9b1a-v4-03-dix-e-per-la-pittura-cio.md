@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg
   article: it:Erich Maria Remarque
+  focus:
+    x: 0.53
+    y: 0.18
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.145Z

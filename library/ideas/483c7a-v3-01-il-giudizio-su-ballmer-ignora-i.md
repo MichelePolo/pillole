@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Steve_ballmer_2007_outdoors2-2.jpg
   article: en:Steve Ballmer
+  focus:
+    x: 0.46
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.372Z

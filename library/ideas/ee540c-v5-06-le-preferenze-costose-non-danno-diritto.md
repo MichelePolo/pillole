@@ -35,6 +35,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Ronald_Dworkin_at_the_Brooklyn_Book_Festival.jpg
   article: it:Ronald Dworkin
+  focus:
+    x: 0.51
+    y: 0.33
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.541Z

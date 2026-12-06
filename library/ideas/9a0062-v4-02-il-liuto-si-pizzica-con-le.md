@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Oud_-_MIM_PHX.jpg
   article: it:Oud
+  focus:
+    x: 0.49
+    y: 0.71
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

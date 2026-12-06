@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:War_of_wealth_bank_run_poster.jpg
   article: it:Panico bancario
+  focus:
+    x: 0.91
+    y: 0.58
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.336Z

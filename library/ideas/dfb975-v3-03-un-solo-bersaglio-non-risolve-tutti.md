@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 1.0
   page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
   article: en:Mouse
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.974Z

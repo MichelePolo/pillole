@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Caspar_Schamberger_1706.jpg
   article: en:Caspar Schamberger
+  focus:
+    x: 0.49
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Woman_1.jpg
   article: it:Deepfake
+  focus:
+    x: 0.51
+    y: 0.53
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.251Z

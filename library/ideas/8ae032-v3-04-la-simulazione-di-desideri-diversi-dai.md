@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aristide_Maillol_-_D%C3%A9sir.jpg
   article: en:Desire
+  focus:
+    x: 0.44
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

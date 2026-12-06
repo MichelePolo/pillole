@@ -32,6 +32,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Hans-Georg_Gadamer.jpg
   article: it:Hans-Georg Gadamer
+  focus:
+    x: 0.57
+    y: 0.21
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.923Z

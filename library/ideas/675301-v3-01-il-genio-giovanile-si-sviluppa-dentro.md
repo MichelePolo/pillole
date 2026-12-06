@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Benjamin_Britten,_London_Records_1968_publicity_photo_for_Wikipedia.jpg
   article: it:Benjamin Britten
+  focus:
+    x: 0.53
+    y: 0.28
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.219Z

@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:John_searle2_(cropped).jpg
   article: it:Stanza cinese
+  focus:
+    x: 0.44
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.018Z

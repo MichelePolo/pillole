@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg
   article: it:Jules Verne
+  focus:
+    x: 0.5
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.483Z

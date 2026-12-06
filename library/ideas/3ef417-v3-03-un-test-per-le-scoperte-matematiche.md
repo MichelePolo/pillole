@@ -29,6 +29,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png
   article: en:Turing test
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.112Z

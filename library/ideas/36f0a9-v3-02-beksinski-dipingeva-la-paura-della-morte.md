@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Zdzis%C5%82aw_Beksi%C5%84ski_i_Piotr_Dmochowski_(28.06.2003)_(cropped).jpg
   article: en:Zdzisław Beksiński
+  focus:
+    x: 0.52
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

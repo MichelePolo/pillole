@@ -32,6 +32,9 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Scouts.jpg
   article: en:Scout (sport)
+  focus:
+    x: 0.72
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

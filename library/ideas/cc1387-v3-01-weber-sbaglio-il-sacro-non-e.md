@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg
   article: it:Max Weber
+  focus:
+    x: 0.52
+    y: 0.33
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.069Z

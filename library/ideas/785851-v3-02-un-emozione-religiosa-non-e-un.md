@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg
   article: it:William James
+  focus:
+    x: 0.53
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.336Z

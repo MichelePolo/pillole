@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jerry_Fodor.jpg
   article: en:Jerry Fodor
+  focus:
+    x: 0.51
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

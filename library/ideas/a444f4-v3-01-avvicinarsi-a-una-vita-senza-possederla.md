@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Musilhaus_-_Ingeborg_Bachmann.jpg
   article: it:Ingeborg Bachmann
+  focus:
+    x: 0.53
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.383Z

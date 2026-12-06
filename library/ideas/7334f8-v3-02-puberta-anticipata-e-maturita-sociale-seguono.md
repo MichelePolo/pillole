@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Puberty_(1894-95)_by_Edvard_Munch.jpg
   article: it:Pubertà
+  focus:
+    x: 0.47
+    y: 0.2
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

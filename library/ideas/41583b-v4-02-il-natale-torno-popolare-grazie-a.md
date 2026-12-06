@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Worship_of_the_shepherds_by_bronzino.jpg
   article: it:Natale
+  focus:
+    x: 0.39
+    y: 0.53
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

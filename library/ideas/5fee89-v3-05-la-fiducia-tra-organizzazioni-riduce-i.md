@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Trust_in_others_in_Europe,_OWID.svg
   article: en:Trust (sentiment)
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.445Z

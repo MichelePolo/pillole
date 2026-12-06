@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:Gianni_Rodari.jpeg
   article: it:Gianni Rodari
+  focus:
+    x: 0.55
+    y: 0.23
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.505Z

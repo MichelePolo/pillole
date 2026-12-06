@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Infobox_collage_for_Cold_War.png
   article: it:Guerra fredda
+  focus:
+    x: 0.67
+    y: 0.84
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

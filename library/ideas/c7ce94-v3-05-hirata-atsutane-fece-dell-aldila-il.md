@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hirata_Atsutane_Jigazo.jpg
   article: en:Hirata Atsutane
+  focus:
+    x: 0.53
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.272Z

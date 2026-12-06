@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Delsarte_1864.jpg
   article: en:François Delsarte
+  focus:
+    x: 0.48
+    y: 0.19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.133Z

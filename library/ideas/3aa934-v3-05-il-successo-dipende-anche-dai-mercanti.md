@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_113.jpg
   article: it:Paul Durand-Ruel
+  focus:
+    x: 0.45
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

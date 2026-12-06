@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg
   article: it:Ursula K. Le Guin
+  focus:
+    x: 0.62
+    y: 0.33
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

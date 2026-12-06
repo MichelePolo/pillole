@@ -32,6 +32,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Gloria_Anzaldua.jpg
   article: en:Gloria Anzaldúa
+  focus:
+    x: 0.47
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.350Z

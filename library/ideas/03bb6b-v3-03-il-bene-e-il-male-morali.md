@@ -32,6 +32,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:A_man_removing_a_plaster;_representing_the_sense_of_touch._Wellcome_L0076240.jpg
   article: it:Dolore
+  focus:
+    x: 0.44
+    y: 0.32
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

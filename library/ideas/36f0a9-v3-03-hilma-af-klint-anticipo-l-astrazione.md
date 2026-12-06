@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_portrait_photograph_published_in_1901.jpg
   article: en:Hilma af Klint
+  focus:
+    x: 0.48
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

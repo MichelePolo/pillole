@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thomas_Story_Kirkbride_001.jpg
   article: en:Thomas Story Kirkbride
+  focus:
+    x: 0.5
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.191Z

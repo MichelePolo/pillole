@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Italian_FACE_F51_telephone_2.jpg
   article: it:Telefono
+  bg: "#fdfdfd"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.667Z

@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cyber_support_to_1st_Cavalry_Division_at_National_Training_Center_(47019434371).jpg
   article: en:Cyberwarfare
+  focus:
+    x: 0.22
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.443Z

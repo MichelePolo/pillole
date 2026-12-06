@@ -31,6 +31,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Physical_examination.jpg
   article: it:Medicina
+  focus:
+    x: 0.28
+    y: 0.22
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.613Z

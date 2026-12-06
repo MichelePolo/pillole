@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg
   article: en:Anxiety disorder
+  focus:
+    x: 0.67
+    y: 0.74
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
   article: en:Fields Medal
+  bg: "#7b010b"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

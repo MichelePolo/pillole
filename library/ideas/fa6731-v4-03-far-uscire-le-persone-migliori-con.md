@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kitty_Joyner_-_Electrical_Engineer_-_GPN-2000-001933.jpg
   article: it:Ingegnere
+  focus:
+    x: 0.7
+    y: 0.42
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.926Z

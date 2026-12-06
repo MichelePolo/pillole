@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wilbur_Wright.jpg
   article: it:Fratelli Wright
+  focus:
+    x: 0.45
+    y: 0.31
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.337Z

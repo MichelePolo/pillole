@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:EUA_prices_from_ICAP_secondary_market_2010_to_2024_verysmall.png
   article: en:European Union Emissions Trading System
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.647Z

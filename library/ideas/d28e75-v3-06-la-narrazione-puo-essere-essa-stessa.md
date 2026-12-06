@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Arthur_Danto,_2012.jpg
   article: en:Arthur Danto
+  focus:
+    x: 0.55
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.845Z

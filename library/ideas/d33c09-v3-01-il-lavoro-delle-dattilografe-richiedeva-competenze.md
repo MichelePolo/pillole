@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg
   article: en:Typewriter
+  bg: "#eae7e6"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.145Z

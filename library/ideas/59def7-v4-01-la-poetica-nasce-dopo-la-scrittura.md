@@ -29,6 +29,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Magrelli,_Valerio_FILSA_20171031_fRF01.jpg
   article: it:Valerio Magrelli
+  focus:
+    x: 0.58
+    y: 0.4
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.890Z

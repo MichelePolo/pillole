@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_London_Blitz,_1940_MH26395_2.jpg
   article: it:Ospedale pediatrico
+  focus:
+    x: 0.51
+    y: 0.44
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.901Z

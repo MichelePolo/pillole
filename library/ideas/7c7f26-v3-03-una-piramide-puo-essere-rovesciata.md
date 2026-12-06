@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Logo_POB.jpg
   article: it:Partito Operaio Belga
+  focus:
+    x: 0.65
+    y: 0.09
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg
   article: it:John Stuart Mill
+  focus:
+    x: 0.45
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.685Z

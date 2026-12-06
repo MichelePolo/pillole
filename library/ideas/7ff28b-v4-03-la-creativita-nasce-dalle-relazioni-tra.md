@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Bruno_Latour_in_Taiwan_P1250394_(cropped).jpg
   article: en:Bruno Latour
+  focus:
+    x: 0.52
+    y: 0.46
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.177Z

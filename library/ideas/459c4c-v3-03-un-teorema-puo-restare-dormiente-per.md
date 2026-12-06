@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lattice_diagram_of_Q_adjoin_the_positive_square_roots_of_2_and_3,_its_subfields,_and_Galois_groups.svg
   article: en:Galois theory
+  bg: "#ffffff"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Dartmouth_Gospel_Choir_at_the_Gospel_Brunch_(3232282945).jpg
   article: en:Gospel music
+  focus:
+    x: 0.53
+    y: 0.34
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

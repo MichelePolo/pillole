@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006291_Geometrie_%5E_Mathematik_%5E_Vermessung_%5E_Jakobsstab.jpg
   article: it:Percezione
+  focus:
+    x: 0.74
+    y: 0.49
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.058Z

@@ -31,6 +31,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Village_Kids_from_Nigeria.jpg
   article: en:Well-being
+  focus:
+    x: 0.47
+    y: 0.27
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.838Z

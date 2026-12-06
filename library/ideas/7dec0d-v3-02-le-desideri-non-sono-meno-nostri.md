@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg
   article: it:Friedrich von Hayek
+  focus:
+    x: 0.54
+    y: 0.39
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.324Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Moby-Dick_FE_title_page.jpg
   article: en:Moby-Dick
+  bg: "#f9f9f9"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

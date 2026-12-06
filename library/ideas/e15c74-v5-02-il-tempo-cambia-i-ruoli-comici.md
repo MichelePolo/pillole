@@ -34,6 +34,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:JayRoach-byPhilipRomano.jpg
   article: en:Jay Roach
+  focus:
+    x: 0.48
+    y: 0.34
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.550Z

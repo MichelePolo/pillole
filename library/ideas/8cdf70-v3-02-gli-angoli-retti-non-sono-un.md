@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sanzio_01_Euclid.jpg
   article: en:Euclidean geometry
+  focus:
+    x: 0.67
+    y: 0.3
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

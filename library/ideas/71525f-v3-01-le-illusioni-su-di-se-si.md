@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_-_Narcissus_-_WGA04109.jpg
   article: it:Narcisismo
+  bg: "#141514"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.705Z

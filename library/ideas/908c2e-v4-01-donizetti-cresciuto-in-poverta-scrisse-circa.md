@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Gaetano_Donizetti_(portrait_by_Giuseppe_Rillosi).jpg
   article: it:Gaetano Donizetti
+  focus:
+    x: 0.6
+    y: 0.24
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.201Z

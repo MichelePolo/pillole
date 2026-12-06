@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid.jpg
   article: it:Cinema
+  focus:
+    x: 0.51
+    y: 0.35
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

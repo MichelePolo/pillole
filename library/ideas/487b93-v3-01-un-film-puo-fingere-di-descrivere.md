@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Marcel_Carn%C3%A9_1950.jpg
   article: en:Marcel Carné
+  focus:
+    x: 0.49
+    y: 0.43
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.433Z

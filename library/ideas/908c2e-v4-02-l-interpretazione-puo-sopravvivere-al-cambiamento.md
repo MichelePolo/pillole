@@ -30,6 +30,9 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg
   article: it:Luciano Pavarotti
+  focus:
+    x: 0.43
+    y: 0.51
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.202Z

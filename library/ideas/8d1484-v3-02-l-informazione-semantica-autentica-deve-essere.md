@@ -30,6 +30,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Luciano_Floridi_a_Milano.jpg
   article: en:Luciano Floridi
+  focus:
+    x: 0.41
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sir_Kenelm_Digby_by_Sir_Anthony_Van_Dyck.jpg
   article: en:Kenelm Digby
+  focus:
+    x: 0.48
+    y: 0.24
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.872Z

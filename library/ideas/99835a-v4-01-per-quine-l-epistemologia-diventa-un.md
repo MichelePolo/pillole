@@ -29,6 +29,9 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Willard_Van_Orman_Quine_on_Bluenose_II_in_Halifax_NS_harbor_1980.jpg
   article: it:Willard Van Orman Quine
+  focus:
+    x: 0.38
+    y: 0.57
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.371Z

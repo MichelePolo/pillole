@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FEMA_-_18213_-_Photograph_by_Robert_Kaufmann_taken_on_10-25-2005_in_Louisiana.jpg
   article: en:Emergency department
+  focus:
+    x: 0.26
+    y: 0.42
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.578Z

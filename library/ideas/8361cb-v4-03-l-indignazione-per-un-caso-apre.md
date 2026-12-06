@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_crop.jpg
   article: it:Ida B. Wells
+  focus:
+    x: 0.47
+    y: 0.34
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.306Z

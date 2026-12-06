@@ -30,6 +30,9 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Takeshi_Kitano_2017.jpg
   article: it:Takeshi Kitano
+  focus:
+    x: 0.47
+    y: 0.3
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.406Z

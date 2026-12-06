@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Lynn_Margulis.jpg
   article: it:Lynn Margulis
+  focus:
+    x: 0.47
+    y: 0.46
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.662Z

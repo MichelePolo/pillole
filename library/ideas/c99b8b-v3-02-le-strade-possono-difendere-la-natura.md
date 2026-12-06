@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:J.D._Rockefeller_Jr._in_Tokyo_LCCN2014713524_(cropped).jpg
   article: it:John Davison Rockefeller Jr.
+  focus:
+    x: 0.5
+    y: 0.37
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.689Z

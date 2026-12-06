@@ -31,6 +31,9 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Zuid-Molukkers_demonstreren_bij_Indonesische_Ambassade_in_Den_Haag_tegen_schendi,_Bestanddeelnr_933-7169.jpg
   article: en:Self-determination
+  focus:
+    x: 0.39
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.159Z

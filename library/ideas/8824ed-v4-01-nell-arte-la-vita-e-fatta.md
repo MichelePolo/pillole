@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Caillebotteautoportrait.jpg
   article: it:Gustave Caillebotte
+  focus:
+    x: 0.43
+    y: 0.45
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.349Z

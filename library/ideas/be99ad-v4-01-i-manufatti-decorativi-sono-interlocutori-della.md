@@ -29,6 +29,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Matisse_1933_May_20.jpg
   article: it:Henri Matisse
+  focus:
+    x: 0.53
+    y: 0.29
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.258Z

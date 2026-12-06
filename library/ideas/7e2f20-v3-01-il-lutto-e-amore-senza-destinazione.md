@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Catherine_de_Medicis.jpg
   article: it:Lutto
+  focus:
+    x: 0.53
+    y: 0.38
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.601Z

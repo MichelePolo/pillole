@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Prof._Asef_Bayat_-_Persian-American_scholar_-_UvA_2023_(cropped).jpg
   article: en:Asef Bayat
+  focus:
+    x: 0.45
+    y: 0.44
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.884Z

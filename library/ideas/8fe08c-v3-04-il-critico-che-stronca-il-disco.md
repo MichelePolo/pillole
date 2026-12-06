@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Francesco_Guccini_-_Lucca_Comics_%26_Games_2016_01_(cropped).jpg
   article: en:Francesco Guccini
+  focus:
+    x: 0.55
+    y: 0.45
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

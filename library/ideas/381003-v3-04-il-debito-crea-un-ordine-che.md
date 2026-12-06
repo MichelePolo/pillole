@@ -32,6 +32,9 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Achille_Mbembe_2.JPG
   article: en:Achille Mbembe
+  focus:
+    x: 0.44
+    y: 0.56
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.964Z

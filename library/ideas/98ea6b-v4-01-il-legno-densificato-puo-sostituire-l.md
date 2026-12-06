@@ -30,6 +30,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg
   article: it:Satellite artificiale
+  focus:
+    x: 0.83
+    y: 0.19
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.140Z

@@ -32,6 +32,9 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Carlos_Mari%C3%A1tegui_in_1929.jpg
   article: it:José Carlos Mariátegui
+  focus:
+    x: 0.65
+    y: 0.4
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.220Z
