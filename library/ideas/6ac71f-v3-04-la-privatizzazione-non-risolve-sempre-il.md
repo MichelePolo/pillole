@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché assegnare diritti di proprietà non basta sempre a evitare il sovrasfruttamento?
   a: Perché restano le esternalità, i costi di transazione possono ostacolare accordi tra le parti e alcune risorse sono difficili da delimitare come proprietà.
+image_subjects:
+  - it:Diritto di proprietà
+  - en:Property rights
+  - it:Esternalità
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.699Z

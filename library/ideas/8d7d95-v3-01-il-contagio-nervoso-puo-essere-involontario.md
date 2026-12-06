@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Beard, i jumpers non riescono a fermare il movimento una volta scatenato?
   a: Perché la loro capacità di inibire le azioni involontarie è molto ridotta, quindi il riflesso si attiva senza controllo della volontà.
+image_subjects:
+  - en:Jumping Frenchmen of Maine
+  - en:George Miller Beard
+image:
+  key: ba1d7c782be6510450d8fea9.webp
+  w: 600
+  h: 824
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:George_Miller_Beard.jpg
+  article: en:George Miller Beard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.667Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Block, il significato ristretto non può essere analitico?
   a: Perché i contenuti ristretti non hanno valori di verità né condizioni di verità, quindi non possono essere veri in virtù del significato.
+image_subjects:
+  - it:Analiticità
+  - it:Verità
+  - it:Significato (linguistica)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.734Z

@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché i risultati parziali sugli zeri della funzione zeta non bastano a risolvere l'ipotesi di Riemann?
   a: Perché dimostrano che una frazione di zeri sta sulla retta critica, mentre l'ipotesi richiede di dimostrarlo per tutti gli zeri non banali.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - en:Riemann hypothesis
+  - en:G. H. Hardy
+image:
+  key: edf451d5d54d030ff41ed557.webp
+  w: 800
+  h: 800
+  credit: No machine-readable author provided. Conscious assumed (based on copyright claims).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
+  article: en:Riemann hypothesis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.472Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché una gamma di randomizzazione troppo ampia può peggiorare l'apprendimento?
   a: Perché può generare configurazioni irrealistiche o infattibili, rendendo difficile trovare una politica efficace.
+image_subjects:
+  - en:Domain randomization
+  - en:Reinforcement learning
+  - en:Sim-to-real transfer
+image_miss: "en:Domain randomization: immagine già usata da un'idea della stessa fonte · en:Reinforcement learning: immagine già usata da 3 idee · voce inesistente: en:Sim-to-real transfer"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.998Z

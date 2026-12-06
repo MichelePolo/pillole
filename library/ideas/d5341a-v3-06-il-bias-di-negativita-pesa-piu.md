@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa produce l'esposizione prolungata a contenuti violenti nei media, secondo la fonte?
   a: Fa percepire il mondo come più pericoloso di quanto sia in realtà.
+image_subjects:
+  - en:Negativity bias
+  - en:Mean world syndrome
+image:
+  key: 12b6470e267a084110a7fc54.webp
+  w: 800
+  h: 598
+  credit: Delphi234
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Homicide_in_the_United_States.svg
+  article: en:Mean world syndrome
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

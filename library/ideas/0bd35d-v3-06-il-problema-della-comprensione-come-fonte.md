@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché il disaccordo morale profondo è un problema per le teorie che fondano la giustificazione sulla comprensione?
   a: Perché capire una proposizione morale sembra compatibile con il disaccordo, quindi la comprensione da sola non sembra giustificare la credenza.
+image_subjects:
+  - en:Moral epistemology
+  - en:Understanding
+image_miss: "voce senza immagine libera: en:Metaethics, e voce senza immagine libera: it:Metaetica · voce senza immagine libera: en:Understanding, e voce senza immagine libera: it:Comprensione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.923Z

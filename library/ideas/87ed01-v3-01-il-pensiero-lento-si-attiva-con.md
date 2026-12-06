@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, dare più tempo di calcolo a un modello può migliorarne le risposte?
   a: Perché il calcolo extra permette di analizzare e riflettere prima di rispondere, come fa il pensiero lento umano, soprattutto sui problemi complessi.
+image_subjects:
+  - en:Thinking, Fast and Slow
+  - en:Daniel Kahneman
+image:
+  key: 957c0cbd777fee9a5c6b66d8.webp
+  w: 688
+  h: 818
+  credit: nrkbeta
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg
+  article: en:Daniel Kahneman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.416Z

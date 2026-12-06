@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché il montaggio è decisivo nel far sembrare continuo un viaggio girato a pezzi?
   a: Perché ricollega inquadrature separate in modo da creare la sensazione di una strada percorsa senza interruzioni.
+image_subjects:
+  - en:Film editing
+  - en:Long take
+image:
+  key: 6ed5b44defb36d494e5e931b.webp
+  w: 526
+  h: 799
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000165_012.jpg
+  article: en:Film editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.712Z

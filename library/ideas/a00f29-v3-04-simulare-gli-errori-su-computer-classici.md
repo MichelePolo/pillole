@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché conviene simulare il rumore su computer classici prima di costruire l'hardware?
   a: Perché permette di valutare gli schemi di correzione degli errori e scartare in anticipo quelli che non reggono al rumore reale.
+image_subjects:
+  - en:Quantum simulator
+  - it:Computer quantistico
+  - en:Qubit
+image:
+  key: c755889e985d038725a233d6.webp
+  w: 325
+  h: 325
+  credit: National Institute of Standards and Technology (Joe Britton)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Quantum_Simulator_Crystal.jpg
+  article: en:Quantum simulator
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.577Z

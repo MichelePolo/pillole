@@ -22,6 +22,18 @@ quiz:
   a: Perché dipendeva dalla sua sicurezza retorica e dalla difficoltà degli avversari, non dalla solidità delle prove.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Samuel Rowbotham
+  - en:Flat Earth
+  - en:Debate
+image:
+  key: f0397d620fe807beef35241c.webp
+  w: 800
+  h: 551
+  credit: Orlando Ferguson
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Orlando-Ferguson-flat-earth-map_edit.jpg
+  article: en:Flat Earth
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Su che cosa si fonda, secondo l'autore, l'affidabilità delle affermazioni scientifiche?
   a: Sui processi di produzione della conoscenza, aperti alla verifica e alla correzione, e non sull'autorità di chi le pronuncia.
+image_subjects:
+  - en:Philosophy of science
+  - en:Scientific method
+  - en:Peer review
+image:
+  key: 2b1fec9962e16b783a9c578d.webp
+  w: 800
+  h: 1379
+  credit: Ampère, André-Marie
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Amp%C3%A8re_-_Essai_sur_la_philosophie_des_sciences,_1838_-_3912601_323893_1_00011.tif
+  article: it:Filosofia della scienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.620Z

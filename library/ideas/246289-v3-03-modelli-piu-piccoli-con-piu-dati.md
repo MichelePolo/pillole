@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il modello Chinchilla ha superato Gopher pur essendo più piccolo?
   a: Perché a parità di calcolo è stato addestrato su circa quattro volte più token, il che lo ha reso più efficiente.
+image_subjects:
+  - en:Chinchilla (language model)
+  - en:Large language model
+  - en:Scaling law
+image_miss: "voce senza immagine libera: en:Chinchilla (language model) · en:Large language model: immagine già usata da 56 idee · voce senza immagine libera: en:Power law, e voce senza immagine libera: it:Legge di potenza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

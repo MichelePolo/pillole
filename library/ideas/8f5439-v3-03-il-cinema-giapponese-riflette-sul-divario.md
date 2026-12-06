@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il contrasto tra centro e periferia è un tema ricorrente nel cinema giapponese?
   a: Perché il grande inurbamento del dopoguerra ha fatto crescere Tokyo lasciando le campagne ferme nel tempo.
+image_subjects:
+  - it:Viaggio a Tokyo
+  - en:Tokyo Story
+  - it:Yasujirō Ozu
+image:
+  key: 9c29ede06496b1f1c4b74b7f.webp
+  w: 551
+  h: 788
+  credit: Shochiku Company, Limited (松竹株式会社, Shōchiku Kabushiki Gaisha) © 1953
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tokyo_monogatari_poster_2.jpg
+  article: it:Viaggio a Tokyo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.936Z

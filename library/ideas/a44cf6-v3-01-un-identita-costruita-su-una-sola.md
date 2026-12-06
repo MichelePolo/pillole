@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché perdere un'attività che definisce la propria identità può essere molto destabilizzante?
   a: Perché con essa si perdono anche le strutture personali e sociali su cui l'identità si regge, lasciando la persona vulnerabile.
+image_subjects:
+  - en:Running
+  - it:Corsa
+  - en:Athlete
+image:
+  key: 19b0aca8126ebebc1c6edd41.webp
+  w: 800
+  h: 533
+  credit: JULIAN MASON from London, UK
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg
+  article: en:Running
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.920Z

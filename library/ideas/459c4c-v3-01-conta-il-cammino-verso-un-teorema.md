@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, la dimostrazione finale conta meno del lavoro che porta a formulare un teorema?
   a: Perché il passaggio più difficile è porsi la domanda giusta e trovare la definizione adatta, mentre completare la prova è spesso meno impegnativo.
+image_subjects:
+  - en:Fermat's Last Theorem
+  - en:Andrew Wiles
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

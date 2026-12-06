@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo il pragmatismo descritto nel testo, quando un modello scientifico può considerarsi vero?
   a: Quando continua a funzionare alla luce di nuove esperienze, non solo al momento in cui è stato formulato.
+image_subjects:
+  - en:Pragmatism
+  - en:Atom
+  - en:Encyclopedia
+image:
+  key: c73d52374f6c6ba15ea267f3.webp
+  w: 762
+  h: 1040
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce_theb3558.jpg
+  article: en:Pragmatism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.889Z

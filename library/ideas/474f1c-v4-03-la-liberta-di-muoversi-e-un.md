@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la possibilità di cambiare ambiente è un vantaggio per i cani liberi?
   a: Perché consente di modificare la propria situazione quando il gruppo sociale non funziona più, opzione non disponibile ai cani di famiglia.
+image_subjects:
+  - it:Randagismo
+  - it:Cane
+  - en:Stray dog
+image:
+  key: 048901b5e94263443e0eb039.webp
+  w: 800
+  h: 600
+  credit: Federico Espiño ( federicogabriel92 )
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Stray_Dog_Pixabay.jpg
+  article: it:Randagismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

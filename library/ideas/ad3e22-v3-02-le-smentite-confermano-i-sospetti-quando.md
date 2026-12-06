@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché in un clima di sfiducia le smentite ufficiali rafforzano spesso i sospetti?
   a: Perché chi non si fida delle istituzioni interpreta ogni smentita come prova che qualcosa viene nascosto.
+image_subjects:
+  - en:Roswell incident
+  - it:Incidente di Roswell
+  - en:Roswell Army Air Field
+image:
+  key: 2b74b10a628cd7c40586288e.webp
+  w: 800
+  h: 427
+  credit: Roswell Daily Record.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg
+  article: en:Roswell incident
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.098Z

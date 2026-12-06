@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la ridondanza nei sistemi di una sonda non basta a garantirne la sopravvivenza?
   a: Perché anche i componenti di riserva possono guastarsi nel tempo, e la durata dipende anche dalla capacità di reagire agli imprevisti.
+image_subjects:
+  - en:Voyager 1
+  - en:Voyager program
+  - en:Redundancy (engineering)
+image:
+  key: a344a90b2953273a204ba492.webp
+  w: 757
+  h: 1200
+  credit: User Smial on de.wikipedia
+  license: CC BY-SA 2.0 de
+  page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
+  article: en:Redundancy (engineering)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.394Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le grandi piattaforme hanno più spam e truffe pur avendo più risorse?
   a: Perché essere un bersaglio più ricco e la complessità organizzativa pesano più dei vantaggi delle risorse, secondo l'autore.
+image_subjects:
+  - en:Spamming
+  - it:Spam
+  - en:Internet forum
+image_miss: "licenza non ammessa (GPL): Spammed-mail-folder.png · licenza non ammessa (GPL): Spammed-mail-folder.png · licenza non ammessa (GPL): Phpbb_3.0_prosilver.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.284Z

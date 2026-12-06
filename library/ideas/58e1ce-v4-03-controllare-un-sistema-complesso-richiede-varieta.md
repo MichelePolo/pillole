@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma la legge della varietà richiesta di Ashby?
   a: Un sistema che aumenta la propria varietà richiede meccanismi di controllo con varietà sufficiente.
+image_subjects:
+  - en:W. Ross Ashby
+  - en:Good regulator
+image:
+  key: 058f881bdb168600553fb369.webp
+  w: 760
+  h: 800
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:W._Ross_Ashby_(1948).jpg
+  article: en:W. Ross Ashby
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

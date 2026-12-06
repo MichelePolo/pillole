@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché un LLM tende a inventare una risposta invece di dire di non saperla?
   a: Perché rispondere con tono autorevole è statisticamente più probabile che ammettere ignoranza, dato che nei dati di addestramento quest'ultima formula è rara.
+image_subjects:
+  - en:Hallucination (artificial intelligence)
+image_miss: "formato non gestito (video/webm): Photoreal-train.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.018Z

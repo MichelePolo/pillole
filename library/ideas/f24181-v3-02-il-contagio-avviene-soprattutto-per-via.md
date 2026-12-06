@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un ambiente chiuso e poco ventilato favorisce il contagio del raffreddore?
   a: Perché in quegli ambienti le particelle virali sospese nell'aria si concentrano di più.
+image_subjects:
+  - en:Airborne transmission
+  - en:Common cold
+image:
+  key: 3b6198bb2fc892055a1bd1ef.webp
+  w: 800
+  h: 514
+  credit: Song Tang, modified by Almaty
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Aerosol_transmission.png
+  article: en:Airborne transmission
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.593Z

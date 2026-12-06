@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché anche una piena rivalutazione non compensa pienamente l'inflazione dello stesso anno?
   a: Perché l'indicizzazione applicata in un anno si basa sull'inflazione dell'anno precedente, con un ritardo di un anno.
+image_subjects:
+  - it:Inflazione
+  - it:Previdenza sociale
+image:
+  key: 36c64c33c70776c2de4ecec4.webp
+  w: 700
+  h: 432
+  credit: Lovepeacejoy404
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
+  article: it:Inflazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

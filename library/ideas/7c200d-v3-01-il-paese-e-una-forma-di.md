@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Vito Teti, la crisi dei paesi riguarda un mutamento più generale?
   a: Perché il paese è una forma culturale e simbolica di organizzazione del territorio, e la sua crisi riflette il rapporto più ampio tra società e ambiente.
+image_subjects:
+  - it:Antropocene
+  - it:Vito Teti
+  - it:Paese (insediamento)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.395Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo Belleri le Case della comunità rischiano di fallire se progettate come edifici?
   a: "Perché un edificio non produce assistenza: funziona solo se diventa una rete di professionisti che lavorano insieme con modelli condivisi."
+image_subjects:
+  - it:Casa della comunità
+  - it:Medicina generale
+  - it:Sistema sanitario nazionale
+image_miss: "voce inesistente: it:Casa della comunità · it:Medicina generale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Sistema sanitario, e voce senza immagine libera: en:Health system"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.149Z

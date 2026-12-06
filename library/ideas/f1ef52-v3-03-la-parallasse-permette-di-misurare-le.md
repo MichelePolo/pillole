@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un oggetto vicino sembra cambiare posizione più di uno lontano quando lo osserviamo da due punti diversi?
   a: Perché la differenza di angolazione apparente è maggiore per gli oggetti più vicini, ed è questo effetto della parallasse a permettere di misurarne la distanza.
+image_subjects:
+  - it:Parallasse
+  - en:Gaia (spacecraft)
+  - en:Parallax
+image:
+  key: 6bbfde61cb46553cb78da513.webp
+  w: 800
+  h: 577
+  credit: Sarang
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Parallax_Example.svg
+  article: it:Parallasse
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.454Z

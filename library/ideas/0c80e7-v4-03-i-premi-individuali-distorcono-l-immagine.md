@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i premi individuali possono dare un'immagine sbagliata della ricerca matematica?
   a: Perché presentano come opera di singoli un lavoro che è in realtà collettivo e collaborativo.
+image_subjects:
+  - it:Medaglia Fields
+  - it:Premio Nobel
+image:
+  key: 9e37371338b75847b9f27c8e.webp
+  w: 539
+  h: 542
+  credit: AlphaZeta
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NobelP2.png
+  article: it:Premio Nobel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.897Z

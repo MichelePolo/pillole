@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa permette ai tardigradi di resistere a condizioni letali per la maggior parte degli animali?
   a: La criptobiosi, uno stato in cui quasi tutta l'acqua corporea viene persa e il metabolismo viene sospeso quasi del tutto.
+image_subjects:
+  - it:Tardigrado
+  - en:Cryptobiosis
+image:
+  key: 6c50bce46995e034b181eee5.webp
+  w: 800
+  h: 699
+  credit: Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012)
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png
+  article: it:Tardigrada
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.244Z

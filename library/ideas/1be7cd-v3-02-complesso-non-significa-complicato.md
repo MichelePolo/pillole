@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un sistema complicato e un sistema complesso secondo Parisi?
   a: Un sistema complicato fa una cosa sola, mentre un sistema complesso può mostrare molti comportamenti diversi senza perdere la propria identità.
+image_subjects:
+  - it:Sistema complesso
+  - en:Complex system
+  - it:Giorgio Parisi
+image:
+  key: 440307537e2f7c570659d810.webp
+  w: 697
+  h: 470
+  credit: Lorenza Parisi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Parisi_giorgio.jpg
+  article: it:Giorgio Parisi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.263Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché migliorare nella classificazione delle immagini non rende necessariamente un modello più simile al cervello?
   a: Perché i modelli ottimizzati per il compito possono diventare meno precisi nel prevedere l'attività neurale, quindi somigliare al cervello non segue automaticamente.
+image_subjects:
+  - en:Convolutional neural network
+  - it:Rete neurale convoluzionale
+  - en:Visual cortex
+image_miss: "voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale · voce senza immagine libera: it:Rete neurale convoluzionale, e voce senza immagine libera: en:Convolutional neural network · immagine troppo piccola (256 px): Brodmann_areas_17_18_19.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.354Z

@@ -20,6 +20,11 @@ quiz:
   a: Perché nella pratica gli anglo non li consideravano bianchi e li trattavano come cittadini di seconda classe, indipendentemente dalla legge.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Guerra messicano-statunitense
+  - en:Mexican Americans
+  - en:Monica Varsanyi
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.354Z

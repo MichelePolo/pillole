@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché anche un giornalista che non inventa nulla può orientare il lettore verso una tesi?
   a: Perché il modo di presentare i dati e la scelta degli intervistati possono favorire un pregiudizio pur senza falsificare i fatti.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.099Z

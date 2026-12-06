@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quali elementi, oltre alla sicurezza fisica, deve garantire un trasferimento di una persona anziana?
   a: La continuità dell'accompagnamento e delle informazioni assistenziali, comprese le terapie e gli ausili.
+image_subjects:
+  - en:Evacuation
+  - en:Hearing aid
+image:
+  key: c69babd6f6124b256972b1ec.webp
+  w: 800
+  h: 600
+  credit: Jonas Bergsten
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg
+  article: en:Hearing aid
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.861Z

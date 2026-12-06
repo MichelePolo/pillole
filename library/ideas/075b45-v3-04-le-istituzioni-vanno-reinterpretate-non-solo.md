@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, limitarsi a mitigare i danni di una nuova tecnologia non è sufficiente?
   a: Perché una tecnologia nuova richiede di riapplicare i valori esistenti a una situazione inedita, e le istituzioni vanno adattate, non solo protette dai danni.
+image_subjects:
+  - en:School
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

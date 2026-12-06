@@ -18,6 +18,11 @@ anchor_check: missing
 quiz:
   q: Che cos'è il paradosso dello scommettitore richiamato nel testo?
   a: È la convinzione che, dopo una sfortuna, una seconda sia improbabile, che spinge a proseguire nelle scelte fallimentari.
+image_subjects:
+  - it:Paradosso dello scommettitore
+  - it:Autoinganno
+  - en:Self-deception
+image_miss: "voce inesistente: it:Paradosso dello scommettitore · voce senza immagine libera: it:Autoinganno, e voce senza immagine libera: en:Self-deception · voce senza immagine libera: en:Self-deception, e voce senza immagine libera: it:Autoinganno"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.607Z

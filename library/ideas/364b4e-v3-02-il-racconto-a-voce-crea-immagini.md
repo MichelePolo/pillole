@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un racconto recitato senza movimento può essere più coinvolgente di una scena visiva?
   a: Perché le parole costringono chi ascolta a costruire le immagini nella propria mente, rendendole più profonde di quelle già mostrate.
+image_subjects:
+  - it:Teatro
+  - en:Storytelling
+  - it:Narrazione
+image:
+  key: a5362cbd74d2accb21f9f5b1.webp
+  w: 800
+  h: 600
+  credit: Autore sconosciutoAutore sconosciutoartist
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tragic_comic_masks_-_roman_mosaic.jpg
+  article: it:Teatro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.085Z

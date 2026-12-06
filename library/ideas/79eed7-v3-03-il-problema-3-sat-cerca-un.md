@@ -20,6 +20,10 @@ anchor_check: near
 quiz:
   q: Che cosa rende un problema come 3-SAT difficile da risolvere ma facile da verificare?
   a: Trovare un assegnamento soddisfacente richiede in apparenza una ricerca estesa, mentre per controllare un assegnamento proposto basta verificare i vincoli uno per uno.
+image_subjects:
+  - en:Boolean satisfiability problem
+  - it:Problema di soddisfacibilità booleana
+image_miss: "voce senza immagine libera: en:Boolean satisfiability problem, e voce senza immagine libera: it:Soddisfacibilità booleana · voce senza immagine libera: it:Soddisfacibilità booleana, e voce senza immagine libera: en:Boolean satisfiability problem"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.262Z

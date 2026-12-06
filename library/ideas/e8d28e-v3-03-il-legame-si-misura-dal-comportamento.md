@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale criterio permette di distinguere un legame sociale selettivo da una semplice vicinanza?
   a: Il confronto tra frequenza e durata dei contatti affiliativi verso un individuo e quelli verso gli altri.
+image_subjects:
+  - en:Ethology
+  - en:Allogrooming
+image_miss: "en:Ethology: immagine già usata da un'idea della stessa fonte · licenza non ammessa (GFDL 1.2): Grooming_monkeys_PLW_edit.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.709Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, la forza forte non si estende oltre il nucleo?
   a: Perché i gluoni, legandosi tra loro, formano palline con massa che non possono diventare arbitrariamente leggere.
+image_subjects:
+  - en:Glueball
+  - en:Gluon
+  - en:Yang–Mills existence and mass gap
+image:
+  key: e7346c735cd4b0a892f7f4bc.webp
+  w: 800
+  h: 766
+  credit: Cush
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg
+  article: en:Glueball
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

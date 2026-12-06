@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quando la digitalizzazione può aumentare il carico di lavoro invece di ridurlo?
   a: Quando richiede inserimenti ripetuti su interfacce frammentate, che aumentano il tempo dedicato alla documentazione.
+image_subjects:
+  - en:Electronic health record
+  - en:Health informatics
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.464Z

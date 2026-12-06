@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché oggi l'aggettivo «surreale» non ha più il senso che aveva all'origine?
   a: Perché nel tempo il termine si è svuotato della sua carica politica e teorica, diventando un descrittore generico di ciò che è irrazionale o sconvolgente.
+image_subjects:
+  - en:Surrealism
+  - en:André Breton
+image:
+  key: 1cfed0198d24f6e629c0dfcf.webp
+  w: 626
+  h: 870
+  credit: Henri Manuel
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Breton_-_photo_Henri_Manuel.jpg
+  article: en:André Breton
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.194Z

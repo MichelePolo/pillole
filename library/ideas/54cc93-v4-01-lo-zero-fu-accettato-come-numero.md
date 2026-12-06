@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché lo zero ha impiegato così tanto tempo a essere accettato come numero in Europa?
   a: Perché era difficile da concepire, ma è diventato indispensabile con il sistema posizionale.
+image_subjects:
+  - en:0 (number)
+  - en:Positional notation
+image:
+  key: 45d717dc3b446d8f12d70951.webp
+  w: 800
+  h: 513
+  credit: Michel Bakni
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Positional_notation_glossary-en.svg
+  article: en:Positional notation
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.225Z

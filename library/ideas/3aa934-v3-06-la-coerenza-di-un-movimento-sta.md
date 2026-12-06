@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché sarebbe un errore considerare l'impressionismo un movimento monolitico?
   a: Perché ogni artista lo interpretò secondo la propria sensibilità, con soggetti e percorsi diversi.
+image_subjects:
+  - it:Claude Monet
+  - it:Impressionismo
+image:
+  key: d33c22b8d60614e9a63c5a88.webp
+  w: 800
+  h: 1067
+  credit: Nadar
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg
+  article: it:Claude Monet
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

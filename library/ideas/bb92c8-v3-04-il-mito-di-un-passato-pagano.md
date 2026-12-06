@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il meccanismo ricorrente che l'idea di un paradiso pagano perduto illustra?
   a: L'idealizzazione di un passato originario, visto come corrotto dalla storia successiva.
+image_subjects:
+  - en:Neopaganism
+  - it:Paganesimo
+  - en:Romantic nationalism
+image:
+  key: 4db149fd898ade99f6357e15.webp
+  w: 646
+  h: 393
+  credit: Cesare Saccaggi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Saccaggi_Ave_Natura.jpg
+  article: it:Paganesimo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.725Z

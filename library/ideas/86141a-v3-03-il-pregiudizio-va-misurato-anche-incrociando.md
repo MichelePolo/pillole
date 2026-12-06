@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché valutare il pregiudizio su più assi contemporaneamente può essere importante?
   a: Perché possono emergere disparità nascoste che colpiscono sottogruppi specifici, invisibili se si guarda un solo asse.
+image_subjects:
+  - en:Facial recognition system
+  - en:Algorithmic bias
+image:
+  key: dd51bfbd0c2e8d4b604afa69.webp
+  w: 800
+  h: 533
+  credit: Delta News Hub
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Customer_cleared_to_board_flight_(46092017161).jpg
+  article: en:Facial recognition system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

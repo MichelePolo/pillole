@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: In base alla classificazione zoroastriana, a quale principio è riconducibile il serpente?
   a: Ad Ahriman, origine di ogni male, ed è quindi classificato tra i khrafstar.
+image_subjects:
+  - en:Mar-Nameh
+  - it:Zoroastrismo
+  - en:Zahhak
+image_miss: "voce inesistente: en:Mar-Nameh · immagine troppo piccola (213 px): CIMRM_44-Mithraic_pater_(Dura_Europos).jpg · immagine troppo piccola (300 px): Mir_Musavvir_002_(Zahhak).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.459Z

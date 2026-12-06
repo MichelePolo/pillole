@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, prevedere i prezzi è più difficile che prevedere le parole?
   a: Perché i prezzi sono dominati dal rumore e cambiano con nuove informazioni, mentre il linguaggio ha una struttura grammaticale stabile e cambia lentamente.
+image_subjects:
+  - en:GPT-3
+  - en:Stock market
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.746Z

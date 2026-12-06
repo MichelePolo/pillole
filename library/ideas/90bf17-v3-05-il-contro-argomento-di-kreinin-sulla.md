@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio principale che Kreinin attribuisce all'uso ingenuo dell'IA nello sviluppo software?
   a: Che la maggior parte delle persone, senza criteri di successo chiari e senza capire il codice generato, ottenga risultati fragili e non manutenibili.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+image_miss: "en:Large language model: immagine già usata da 69 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 69 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.617Z

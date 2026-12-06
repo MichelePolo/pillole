@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali due poli estetici alternano le due parti del film, secondo l'autore della recensione?
   a: Un realismo umanistico e intimo nella prima parte, e un iperrealismo da spettacolo televisivo di pugilato nel combattimento finale.
+image_subjects:
+  - it:Rocky Balboa
+  - it:Pay-per-view
+  - it:Sylvester Stallone
+image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: it:Pay-per-view, e licenza non ammessa (Public domain): Foreman_tira_golpe_a_clay.jpg · it:Sylvester Stallone: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.182Z

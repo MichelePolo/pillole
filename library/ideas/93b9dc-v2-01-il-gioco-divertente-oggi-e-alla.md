@@ -22,6 +22,11 @@ quiz:
   a: Nell'ideare concetti di gioco nuovi, originali e piacevoli, perché far funzionare un gioco è ormai facile.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Large language model
+  - en:Video game design
+  - it:Videogioco
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.334Z

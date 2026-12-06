@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il paradosso della securitizzazione del clima secondo l'autore?
   a: Trattare il clima come minaccia alla sicurezza porta a rispondere con più strumenti militari, che però aggravano le stesse cause ambientali.
+image_subjects:
+  - en:Climate change
+  - en:Securitization
+  - en:Border control
+image:
+  key: 1ca5b1c3574b4779485ab249.webp
+  w: 800
+  h: 720
+  credit: NASA’s Scientific Visualization Studio, Key and Title by uploader (Eric Fisk)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature_With_Fahrenheit.svg
+  article: en:Climate change
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.259Z

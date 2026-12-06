@@ -22,6 +22,17 @@ quiz:
   a: Entrambi offrivano uno spazio di pubblicazione e circolazione di idee sottratto al controllo statale.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - it:Samizdat
+  - it:Internet
+image:
+  key: ac8485b9013a8a2528871aad.webp
+  w: 800
+  h: 1067
+  credit: Nkrita
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Samizdat_Pavel_Litvinov_Trial_of_The_Four_Cover.jpg
+  article: it:Samizdat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.590Z

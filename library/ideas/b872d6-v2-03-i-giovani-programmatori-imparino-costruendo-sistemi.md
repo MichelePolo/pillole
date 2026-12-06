@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale percorso di apprendimento suggerisce l'autore ai giovani programmatori invece di far loro revisionare l'output dell'IA?
   a: Imparare un linguaggio di programmazione e implementare piccoli progetti come un interprete, un piccolo database o una tabella hash.
+image_subjects:
+  - en:Computer programming
+  - en:Interpreter (computing)
+  - en:Hash table
+image:
+  key: b383689e589ed0f1b7497875.webp
+  w: 800
+  h: 545
+  credit: User:K.lee
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
+  article: it:Programmazione (informatica)
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.116Z

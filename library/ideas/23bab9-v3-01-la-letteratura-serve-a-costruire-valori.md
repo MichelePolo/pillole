@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale funzione attribuisce Affinati alla letteratura rispetto alla natura umana?
   a: Aiuta a costruire valori che permettono di dominare una natura umana non buona per istinto, cioè a sviluppare la civiltà sociale.
+image_subjects:
+  - it:Lev Tolstoj
+  - it:Beppe Fenoglio
+  - it:Albert Camus
+image:
+  key: d1f5fc383148ec3fc75ccfb9.webp
+  w: 800
+  h: 1108
+  credit: Sergej Michajlovič Prokudin-Gorskij
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg
+  article: it:Lev Tolstoj
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.541Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permette al guscio di resistere alla pressione esterna senza collassare?
   a: La forma a cupola del guscio, insieme ai coni che collegano il guscio alla membrana interna, disperde la pressione.
+image_subjects:
+  - it:Uovo
+  - it:Guscio d'uovo
+  - it:Emù
+image:
+  key: 33eaaf0a91fa78499766cee6.webp
+  w: 800
+  h: 640
+  credit: JJ Harrison ( https://www.jjharrison.com.au/ )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg
+  article: it:Dromaius novaehollandiae
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

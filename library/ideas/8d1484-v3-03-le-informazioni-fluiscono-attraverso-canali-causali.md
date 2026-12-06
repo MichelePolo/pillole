@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è il problema della disgiunzione nelle teorie causali del significato?
   a: Un simbolo causato di solito da gatti può anche essere causato da altri oggetti, come piccoli cani, e questo rende difficile dire perché significhi gatto e non gatto o cane.
+image_subjects:
+  - en:Semantic externalism
+  - en:Jerry Fodor
+image:
+  key: 08860284b3515d0f002ec1e7.webp
+  w: 800
+  h: 1109
+  credit: en:User:Pealco
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jerry_Fodor.jpg
+  article: en:Jerry Fodor
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

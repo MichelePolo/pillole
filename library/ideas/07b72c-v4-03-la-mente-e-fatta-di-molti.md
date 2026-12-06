@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è la capacità che Bromberg considera importante nel rapporto con sé stessi?
   a: Sentirsi uno in molti, riconoscendo di essere fatti di più parti senza eleggerne una sola a vero referente.
+image_subjects:
+  - en:Philip M. Bromberg
+  - en:Galit Atlas
+image:
+  key: e1b17c77bf4fe56b6b15d057.webp
+  w: 800
+  h: 594
+  credit: Woil Serna
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Galit_Atlas.jpg
+  article: en:Galit Atlas
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.412Z

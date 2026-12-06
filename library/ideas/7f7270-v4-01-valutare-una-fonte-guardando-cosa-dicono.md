@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa si fa, nella lettura laterale, per valutare una fonte?
   a: Si apre una nuova scheda e si cerca che cosa dicono altri della fonte o del suo autore.
+image_subjects:
+  - en:Lateral reading
+  - en:Sam Wineburg
+image_miss: "voce inesistente: en:Lateral reading · voce senza immagine libera: en:Sam Wineburg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.285Z

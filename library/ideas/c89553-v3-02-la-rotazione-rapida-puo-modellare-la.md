@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli esperti, Didymos potrebbe avere una cresta equatoriale così pronunciata?
   a: Perché la sua rapida rotazione sposta il materiale superficiale dalle latitudini alte verso l'equatore.
+image_subjects:
+  - en:65803 Didymos
+  - en:Dimorphos
+  - en:Asteroid
+image:
+  key: 3b180c4aea62781cae9e0b17.webp
+  w: 725
+  h: 564
+  credit: European Space Agency (ESA)
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Didymos_Hera_1.png
+  article: en:65803 Didymos
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.983Z

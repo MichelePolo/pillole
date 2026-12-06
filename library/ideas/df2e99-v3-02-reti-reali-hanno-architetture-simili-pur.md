@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Qual è la scoperta centrale della network science secondo Barabási?
   a: Sistemi molto diversi tra loro hanno caratteristiche architettoniche comuni, non spiegabili dalla natura dei loro componenti.
+image_subjects:
+  - en:Scale-free network
+  - en:Network science
+  - en:Albert-László Barabási
+image:
+  key: 6b8b2a7d9794749b570e1900.webp
+  w: 800
+  h: 381
+  credit: Rsoaresp
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Degree_distribution_for_a_network_with_150000_vertices_and_mean_degree_%3D_6_created_using_the_Barabasi-Albert_model..png
+  article: en:Scale-free network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.063Z

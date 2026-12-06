@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Quale rischio comporta una sessione di database condivisa per tutta la richiesta, senza confini chiari?
   a: Si perde il controllo su quando avvengono gli aggiornamenti, aumentando i bug di integrità dei dati e rendendo difficili le migrazioni.
+image_subjects:
+  - en:Database transaction
+image_miss: "voce senza immagine libera: en:Database transaction, e voce senza immagine libera: it:Transazione (basi di dati)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.906Z

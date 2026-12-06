@@ -20,6 +20,17 @@ quiz:
   a: Perché seguire la lettera della regola avrebbe trasformato la partita in una lotta, contraddicendo lo scopo dello sport.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Riggs v. Palmer
+  - en:Ronald Dworkin
+image:
+  key: c25eeddc5d0acf6652b09e7f.webp
+  w: 800
+  h: 1067
+  credit: David Shankbone
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ronald_Dworkin_at_the_Brooklyn_Book_Festival.jpg
+  article: en:Ronald Dworkin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.228Z

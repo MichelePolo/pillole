@@ -22,6 +22,18 @@ quiz:
   a: Il suo giudizio visivo resta centrale e va affinato, senza essere eliminato dallo strumento.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Zöllner photometer
+  - en:Photometry (astronomy)
+  - en:Magic lantern
+image:
+  key: ac920873c2ee3d5a572e1a47.webp
+  w: 320
+  h: 483
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg
+  article: en:Photometry (astronomy)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

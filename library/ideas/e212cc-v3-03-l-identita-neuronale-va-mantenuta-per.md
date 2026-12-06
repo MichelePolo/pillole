@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché i fattori di trascrizione sono necessari anche dopo la nascita del neurone?
   a: Perché servono a mantenere l'identità della cellula per tutta la sua vita, non solo a stabilirla.
+image_subjects:
+  - en:Neuron
+  - en:Transcription factor
+  - en:Cellular differentiation
+image:
+  key: f59b273558dbfecf1fb873ff.webp
+  w: 800
+  h: 566
+  credit: Haileyfournier
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Final_stem_cell_differentiation_(1).svg
+  article: en:Cellular differentiation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.106Z

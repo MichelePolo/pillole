@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Da quale strumento discende il liuto europeo?
   a: Dall'oud, uno strumento a corde pizzicate di origine araba.
+image_subjects:
+  - it:Liuto
+  - it:Oud
+  - en:Oud
+image:
+  key: 3f218d2b3603de41a8afa8cc.webp
+  w: 336
+  h: 640
+  credit: blackbiird
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Renaissance_laute,_Lautenbau_(by_blackbiird,_2006-08-08).jpg
+  article: it:Liuto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

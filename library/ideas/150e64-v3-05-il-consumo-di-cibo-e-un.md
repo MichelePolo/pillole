@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autrice il cibo va trattato come questione collettiva?
   a: Perché prezzi, salari e regole che determinano cosa si mangia sono decisioni collettive che superano le scelte individuali.
+image_subjects:
+  - en:School meal
+  - en:Food policy
+image:
+  key: aac5060735822663f072816e.webp
+  w: 800
+  h: 572
+  credit: DC Central Kitchen
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Lunch_at_DC_Public_Schools_on_2012-10-09.jpg
+  article: en:School meal
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.008Z

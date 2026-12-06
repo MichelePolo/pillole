@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale residuo può lasciare nell'atmosfera la combustione di un satellite di alluminio?
   a: Particelle di ossido di alluminio, che si disperdono nell'atmosfera.
+image_subjects:
+  - it:Satellite artificiale
+  - it:Ossido di alluminio
+  - it:Strato di ozono
+image:
+  key: dda6a27cd1c128b3fbd50ab4.webp
+  w: 800
+  h: 553
+  credit: Benjah-bmm27
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Corundum-unit-cell-3D-balls.png
+  article: it:Ossido di alluminio
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.141Z

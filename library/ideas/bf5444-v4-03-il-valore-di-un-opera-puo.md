@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il Salon del 1869 respinse La gazza di Monet?
   a: Perché sembrava troppo pallido e poco finito rispetto agli standard accademici.
+image_subjects:
+  - it:Museo d'Orsay
+  - en:The Magpie (Monet)
+image:
+  key: 318ab48535e10403cdc120a3.webp
+  w: 800
+  h: 533
+  credit: Cheng-en Cheng from Taichung City, Taiwan
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Gare_d%27Orsay_(49570190081).jpg
+  article: it:Museo d'Orsay
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.271Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'IA è una scorciatoia così allettante?
   a: Perché la natura umana è refrattaria alla fatica e gli incentivi sociali spingono a fare di più pensando di meno, quindi usarla bene richiede autocontrollo.
+image_subjects:
+  - it:Principio del minimo sforzo
+  - en:Principle of least effort
+image:
+  key: 9bce84b412c7613932d15d4f.webp
+  w: 800
+  h: 600
+  credit: Henrik Ishihara
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Path_of_least_resistance.jpg
+  article: en:Principle of least effort
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.113Z

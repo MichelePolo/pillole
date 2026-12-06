@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autrice, la manipolazione originaria del film?
   a: Non fornire informazioni pertinenti, note e accertate sulla storia che racconta, pur parlando di manipolazione.
+image_subjects:
+  - en:Elizabeth Holmes
+  - en:Theranos
+  - en:Nathan Fielder
+image:
+  key: 83a268e409fce43ef2c30d11.webp
+  w: 593
+  h: 791
+  credit: Photo by Max Morse for TechCrunch TechCrunch
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg
+  article: en:Elizabeth Holmes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.185Z

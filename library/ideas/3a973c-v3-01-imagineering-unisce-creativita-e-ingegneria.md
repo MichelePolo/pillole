@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa indica il termine imagineering oltre il singolo parco a tema?
   a: Un modo di lavorare che unisce creatività e ingegneria, diventato un paradigma di gestione per l'intera azienda.
+image_subjects:
+  - en:Imagineering
+  - en:Fantasia (1940 film)
+image:
+  key: ddf1587ec1ce7060ae2521fd.webp
+  w: 800
+  h: 569
+  credit: Coolcaesar
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:1401_Flower_Street.jpg
+  article: en:Walt Disney Imagineering
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

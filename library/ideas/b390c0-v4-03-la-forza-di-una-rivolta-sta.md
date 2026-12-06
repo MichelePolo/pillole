@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il film di Pontecorvo rifiuta la figura dell'eroe singolo?
   a: Perché la liberazione dall'oppressione, secondo il film, nasce da un'ampia azione collettiva e non dal gesto di un singolo.
+image_subjects:
+  - it:Ali La Pointe
+  - it:La battaglia di Algeri
+  - it:Gillo Pontecorvo
+image:
+  key: 2969dcb67ac0b4cb86677290.webp
+  w: 800
+  h: 1084
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ali_la_pointe.jpg
+  article: it:Ali Ammar
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.193Z

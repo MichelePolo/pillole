@@ -17,6 +17,8 @@ anchor_check: exact
 quiz:
   q: Perché una scelta rischiosa apparentemente irragionevole può avere senso per chi la compie?
   a: Perché chi la compie deve confrontare il rischio con altri rischi concreti della propria vita, come la mancanza di cibo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.683Z

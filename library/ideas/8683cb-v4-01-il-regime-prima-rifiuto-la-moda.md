@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le autorità sovietiche guardavano inizialmente con sospetto alla moda?
   a: Perché la consideravano un vezzo borghese, in contrasto con l'ideologia comunista.
+image_subjects:
+  - it:Unione Sovietica
+  - en:Soviet Union
+image:
+  key: e4adf0d851c67b0d62aba644.webp
+  w: 800
+  h: 400
+  credit: СССР
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg
+  article: it:Unione Sovietica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.379Z

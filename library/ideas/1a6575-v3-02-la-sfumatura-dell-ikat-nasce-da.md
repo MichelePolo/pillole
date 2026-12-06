@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i tessuti ikat hanno contorni sfumati?
   a: Perché i legacci non bloccano perfettamente il colorante, che filtra oltre i bordi previsti.
+image_subjects:
+  - en:Ikat
+  - it:Tessitura
+image:
+  key: f51e74afbd8cd8c4f3ef9e6b.webp
+  w: 800
+  h: 600
+  credit: Dani4P di Wikipedia in italiano
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Tessitura.jpg
+  article: it:Tessitura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.627Z

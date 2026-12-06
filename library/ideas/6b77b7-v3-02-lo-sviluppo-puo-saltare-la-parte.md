@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale fase del Novecento, secondo Giuseppe Lupo, è stata saltata nelle aree interne del Sud?
   a: La fase moderna che aveva portato benessere, passando direttamente dalla civiltà contadina a quella postindustriale.
+image_subjects:
+  - it:Giuseppe Lupo
+  - it:Mezzogiorno d'Italia
+  - it:Civiltà contadina
+image:
+  key: fd0c3e0692d60a610058df15.webp
+  w: 644
+  h: 714
+  credit: YouCrp
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Giuseppe_Lupo.jpg
+  article: it:Giuseppe Lupo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.328Z

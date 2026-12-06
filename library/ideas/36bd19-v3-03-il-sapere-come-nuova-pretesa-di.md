@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la pretesa intellettuale degli umanisti suscitava ostilità sociale?
   a: Perché affermava che il merito intellettuale, non la nascita, desse dignità, mettendo in discussione la gerarchia sociale.
+image_subjects:
+  - en:Renaissance humanism
+  - it:Umanesimo
+  - en:Pedant
+image:
+  key: 00a3732f494756877114ebad.webp
+  w: 800
+  h: 1088
+  credit: Leonardo da Vinci
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg
+  article: en:Renaissance humanism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.590Z

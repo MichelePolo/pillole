@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la congettura, un sistema che tratta dati reali e non strutturati non può garantire correttezza perfetta?
   a: Perché ampliare l'ambito di dati non strutturati lascia meno spazio a garanzie deduttive complete, quindi resta un'incertezza irriducibile sugli esiti.
+image_subjects:
+  - en:Formal verification
+  - en:Symbolic artificial intelligence
+image_miss: "voce senza immagine libera: en:Formal verification, e voce senza immagine libera: it:Verifica formale · voce senza immagine libera: en:Symbolic artificial intelligence, e voce senza immagine libera: it:Intelligenza artificiale simbolica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.946Z

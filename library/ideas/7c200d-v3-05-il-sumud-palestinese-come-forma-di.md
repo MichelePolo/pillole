@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Vito Teti collega la scelta palestinese di restare alla restanza?
   a: Perché in entrambi i casi restare è una forma di resistenza a un potere che sradica, pur nella diversità radicale delle esperienze.
+image_subjects:
+  - it:Resistenza palestinese
+  - it:Territori palestinesi
+  - it:Intifada
+image:
+  key: 5b44ee3997944535eda038d3.webp
+  w: 800
+  h: 400
+  credit: Orionist , previous versions by Makaristos , Mysid , etc.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg
+  article: it:Stato di Palestina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.397Z

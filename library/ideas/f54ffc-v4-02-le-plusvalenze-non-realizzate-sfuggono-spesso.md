@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché chi non vende mai i propri titoli può evitare l'imposta sulle plusvalenze?
   a: Perché in Italia il maggior valore delle azioni si tassa solo quando si vendono, quindi chi non vende rinvia l'imposta.
+image_subjects:
+  - it:Plusvalenza
+  - it:Azione (finanza)
+image:
+  key: 7c722948a552805a649979b3.webp
+  w: 800
+  h: 533
+  credit: kschneider2991
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg
+  article: en:Capital gain
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.849Z

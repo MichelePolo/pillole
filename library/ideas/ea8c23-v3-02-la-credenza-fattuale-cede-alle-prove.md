@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la credenza fattuale da quella religiosa di fronte alle prove?
   a: La credenza fattuale cambia quando arrivano prove contrarie, mentre la credenza religiosa tende a resistere anche in assenza di prove o contro di esse.
+image_subjects:
+  - en:Evidentialism
+  - en:Cognitive science of religion
+image_miss: "voce senza immagine libera: en:Evidentialism · voce senza immagine libera: en:Cognitive science of religion"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.601Z

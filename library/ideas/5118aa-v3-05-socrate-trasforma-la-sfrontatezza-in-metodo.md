@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che modo il metodo socratico usa l'ironia per confutare un interlocutore?
   a: Fingendo di ignorare ciò che l'interlocutore crede di sapere, lo spinge a spiegarsi finché le sue risposte rivelano le contraddizioni.
+image_subjects:
+  - it:Socrate
+  - it:Ironia socratica
+  - it:Odisseo
+image:
+  key: 4b7c2977ce858019998a7511.webp
+  w: 800
+  h: 1067
+  credit: Copy of Lysippos (?)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg
+  article: it:Socrate
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

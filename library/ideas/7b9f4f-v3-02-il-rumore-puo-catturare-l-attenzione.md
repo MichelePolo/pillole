@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un agente premiato per la novità può restare bloccato davanti a un rumore casuale?
   a: Perché ogni output imprevedibile gli fornisce una nuova ricompensa, senza che l'agente faccia reali progressi.
+image_subjects:
+  - en:Noisy TV problem
+  - en:Reinforcement learning
+  - en:Curiosity (disambiguation)
+image_miss: "voce inesistente: en:Noisy TV problem · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Curiosity (disambiguation)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.928Z

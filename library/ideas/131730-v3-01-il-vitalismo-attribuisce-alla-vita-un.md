@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore la distinzione netta tra vivente e non vivente non è giustificata?
   a: Perché, da una prospettiva naturalistica e materiale, il confine tra vita e materia inerte appare arbitrario e non fondato.
+image_subjects:
+  - it:Vitalismo
+  - en:Vitalism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.458Z

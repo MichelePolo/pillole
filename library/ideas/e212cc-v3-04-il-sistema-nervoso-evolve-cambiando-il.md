@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può cambiare nell'evoluzione del sistema nervoso anche quando i tipi cellulari restano uguali?
   a: Il cablaggio, cioè le connessioni tra neuroni e i recettori che determinano chi ascolta chi.
+image_subjects:
+  - en:Caenorhabditis elegans
+  - en:Pristionchus pacificus
+  - en:Nervous system
+image:
+  key: 66090713d12a1c896ad384c6.webp
+  w: 800
+  h: 263
+  credit: "The original uploader was Kbradnam at English Wikipedia . ( Original text: Zeynep F. Altun, Editor of www.wormatlas.o…"
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg
+  article: en:Caenorhabditis elegans
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.107Z

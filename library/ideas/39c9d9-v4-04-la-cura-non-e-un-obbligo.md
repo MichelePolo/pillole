@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'idea di una cura naturale per le donne è problematica?
   a: Perché trasforma una responsabilità collettiva in un obbligo biologico, scaricato sulle donne e sottratto alla loro libertà di scelta.
+image_subjects:
+  - it:Laura Conti
+  - en:Laura Conti
+image_miss: "immagine troppo piccola (202 px): Laura_Conti_daticamera.jpg · immagine troppo piccola (202 px): Laura_Conti_daticamera.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.219Z

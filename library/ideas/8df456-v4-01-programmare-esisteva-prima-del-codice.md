@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché si può dire che la programmazione esisteva prima del codice testuale?
   a: Perché le prime istruzioni alle macchine avvenivano con interventi fisici come interruttori, cavi e schede perforate.
+image_subjects:
+  - en:ENIAC
+  - it:ENIAC
+  - en:Punched card
+image:
+  key: bb1450607cb98a377a968968.webp
+  w: 800
+  h: 591
+  credit: Logg Tandy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp
+  article: en:ENIAC
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.340Z

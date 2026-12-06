@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché trovare associazioni nei dati non basta a produrre conoscenza?
   a: Perché le associazioni vanno formulate come ipotesi e verificate con critica teorica e verifica empirica, altrimenti restano correlazioni selezionate a posteriori.
+image_subjects:
+  - en:Data dredging
+  - en:Scientific method
+  - en:Big data
+image:
+  key: 48deb9af0a6a292b397dddc9.webp
+  w: 800
+  h: 316
+  credit: Tyler Vigen
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Spurious_correlations_-_spelling_bee_spiders.svg
+  article: en:Data dredging
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

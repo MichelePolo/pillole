@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché una somma promessa da un donatore non equivale subito a fondi utilizzabili?
   a: Perché le promesse possono essere versate a rate nel tempo, quindi il denaro effettivamente disponibile in un dato momento può essere molto inferiore.
+image_subjects:
+  - en:Loss and damage
+  - it:Accordo di Parigi
+  - en:Paris Agreement
+image:
+  key: ad8e5cd684b458ea3e1deedd.webp
+  w: 800
+  h: 407
+  credit: L.tak
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
+  article: en:Paris Agreement
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.449Z

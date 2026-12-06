@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Come si propone di usare i dati sintetici nel trading?
   a: Per addestrare e ottimizzare grossolanamente le strategie in simulazione, usando poi i dati reali solo per la calibrazione finale.
+image_subjects:
+  - en:Synthetic data
+  - en:Algorithmic trading
+image_miss: "voce senza immagine libera: en:Synthetic data · voce senza immagine libera: en:Algorithmic trading"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.747Z

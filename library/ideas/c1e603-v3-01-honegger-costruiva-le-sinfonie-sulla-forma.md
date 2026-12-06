@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché Honegger considerava i titoli dei suoi primi movimenti solo uno spunto musicale?
   a: Perché per lui il vero interesse era la costruzione formale della musica, e i titoli non erano programmi da seguire alla lettera.
+image_subjects:
+  - it:Arthur Honegger
+  - en:Pacific 231
+image:
+  key: 3dc675c0512e09cd86f08ad2.webp
+  w: 800
+  h: 1137
+  credit: Agence de presse Meurisse
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arthur_Honegger_b_Meurisse_1928.jpg
+  article: it:Arthur Honegger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.102Z

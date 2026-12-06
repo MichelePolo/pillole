@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una regola che conta solo i vicini conserva le simmetrie?
   a: Perché non dipende dalla disposizione dei vicini, quindi le simmetrie di partenza si ripresentano in ogni generazione.
+image_subjects:
+  - en:Cellular automaton
+  - en:Symmetry
+  - en:Conway's Game of Life
+image:
+  key: 8f072f660b58162087900bd9.webp
+  w: 800
+  h: 496
+  credit: Scott Foresman - publishing company specializing in educational material
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Asymmetric_(PSF).svg
+  article: en:Symmetry
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.990Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale fine rende normative le regole dell'epistemologia secondo Quine?
   a: "La verità o la previsione: le regole si valutano per la loro efficacia nel raggiungerle."
+image_subjects:
+  - it:Willard Van Orman Quine
+  - it:Epistemologia naturalizzata
+image_miss: "it:Willard Van Orman Quine: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Epistemologia naturalizzata"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

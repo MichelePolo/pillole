@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Dove conviene concentrare gli incentivi secondo gli autori?
   a: Sulla sostituzione degli apparecchi più vecchi e inquinanti con modelli più puliti, legandola alla dismissione di quelli precedenti.
+image_subjects:
+  - it:Stufa
+  - it:Caminetto
+image:
+  key: d0dc840f26a6f7fd06d0ed9b.webp
+  w: 800
+  h: 1067
+  credit: L'utente che ha caricato in origine il file è stato Scheggia.agm di Wikipedia in italiano
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Stufa.jpg
+  article: it:Stufa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.377Z

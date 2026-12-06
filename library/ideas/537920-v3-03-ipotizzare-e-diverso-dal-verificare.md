@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra il contesto della scoperta e quello della giustificazione?
   a: Nel contesto della scoperta si generano ipotesi; nel contesto della giustificazione si verificano, di solito con l'inferenza statistica.
+image_subjects:
+  - en:Scientific method
+image:
+  key: 94cd4340d7e558ad04985fac.webp
+  w: 711
+  h: 1280
+  credit: User:JoJan
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Galileo_Galilei01.jpg
+  article: it:Metodo scientifico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.017Z

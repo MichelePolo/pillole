@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la compassione, secondo l'autrice, non si attiva davanti a milioni di morti?
   a: Perché si attiva nella prossimità di un volto specifico e di una ferita in cui ci riconosciamo, non davanti ai fatti in sé.
+image_subjects:
+  - it:Compassione
+  - it:Antonio Prete
+image:
+  key: 8d7e9cee90f46f3615c8b89b.webp
+  w: 400
+  h: 400
+  credit: Antonio Prete
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Antonio_Prete.jpg
+  article: it:Antonio Prete
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.957Z

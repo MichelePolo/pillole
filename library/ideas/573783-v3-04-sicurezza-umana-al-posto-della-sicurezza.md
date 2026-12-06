@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa misura la sicurezza umana, a differenza del paradigma securitario?
   a: Misura la sicurezza in termini di accesso a cibo, acqua, salute, ambiente vivibile e istituzioni giuste, invece che in termini di confini e apparati militari.
+image_subjects:
+  - en:Human security
+  - it:Sicurezza umana
+  - en:Climate change
+image_miss: "voce senza immagine libera: en:Human security, e voce senza immagine libera: it:Sicurezza umanitaria · voce inesistente: it:Sicurezza umana · en:Climate change: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.260Z

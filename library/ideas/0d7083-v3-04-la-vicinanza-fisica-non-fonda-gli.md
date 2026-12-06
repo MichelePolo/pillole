@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la vicinanza fisica non basta a fondare un obbligo speciale?
   a: Perché la vicinanza conta solo come effetto sulla capacità causale di aiutare, mentre le relazioni come l'amicizia generano doveri che non dipendono dalla posizione causale.
+image_subjects:
+  - en:Duty to rescue
+  - en:Good Samaritan law
+image_miss: "voce senza immagine libera: en:Duty to rescue, e voce senza immagine libera: it:Omissione di soccorso · voce senza immagine libera: en:Good Samaritan law"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.825Z

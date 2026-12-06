@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il calo dei prelievi d'acqua potabile non va letto come un miglioramento dell'efficienza?
   a: Perché deriva soprattutto dalla scarsità di pioggia e di acqua disponibile, non da una migliore gestione delle reti.
+image_subjects:
+  - it:Acqua potabile
+  - it:Siccità
+image:
+  key: 327ae2879073920b8e6ece31.webp
+  w: 656
+  h: 519
+  credit: Autore sconosciuto
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Mappa_siccit%C3%A0_gennaio_2024.jpg
+  article: it:Siccità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.358Z

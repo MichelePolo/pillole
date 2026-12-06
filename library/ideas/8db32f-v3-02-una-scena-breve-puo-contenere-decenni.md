@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Come riesce Paley a rappresentare decenni di vita in una sola scena?
   a: Usando frasi che elencano eventi in successione con «poi», in modo che il passare degli anni si senta dentro un unico momento presente.
+image_subjects:
+  - en:Grace Paley
+  - it:Grace Paley
+image_miss: "voce senza immagine libera: en:Grace Paley, e voce senza immagine libera: it:Grace Paley · voce senza immagine libera: it:Grace Paley, e voce senza immagine libera: en:Grace Paley"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.073Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la struttura complessiva di un romanzo conta per il lettore?
   a: Perché offre pause e parti in cui il lettore può fermarsi e assimilare ciò che ha letto, come i movimenti di un brano musicale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

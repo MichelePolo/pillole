@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'energia limitata non impedisce la divergenza della velocità in questa costruzione?
   a: Perché la regione in cui il moto è più veloce si restringe sempre di più, quindi la velocità può crescere senza che l'energia complessiva diventi illimitata.
+image_subjects:
+  - it:Equazioni di Navier-Stokes
+  - en:Navier–Stokes existence and smoothness
+  - it:Fluidodinamica
+image:
+  key: 81c3dd3b1f2e141d31340789.webp
+  w: 496
+  h: 502
+  credit: C. Fukushima and J. Westerweel, Technical University of Delft, The Netherlands
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg
+  article: en:Navier–Stokes existence and smoothness
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.342Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché aggiungere fondi a chi ne ha già molti può non aumentare in proporzione l'impatto scientifico?
   a: "Perché i rendimenti marginali sono decrescenti: ogni risorsa in più produce un ritorno sempre minore."
+image_subjects:
+  - it:Ricerca scientifica
+  - en:Research funding
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.880Z

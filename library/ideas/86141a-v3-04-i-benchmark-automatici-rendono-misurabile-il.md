@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio di ottimizzare i modelli solo sui benchmark esistenti?
   a: I modelli vengono corretti solo per i pregiudizi misurati dai benchmark, lasciando scoperti tutti gli altri.
+image_subjects:
+  - en:Benchmark (computing)
+image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Rockefeller Jr. riteneva che le strade fossero compatibili con la tutela della natura?
   a: Credeva che le strade, usate per mostrare i paesaggi, avrebbero preservato la natura invece di sfigurarla.
+image_subjects:
+  - it:John D. Rockefeller Jr.
+  - it:Palisades Interstate Park
+  - it:Automobile
+image:
+  key: 3d13311f4fc69558c286a565.webp
+  w: 800
+  h: 987
+  credit: Bain News Service, publisher
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:J.D._Rockefeller_Jr._in_Tokyo_LCCN2014713524_(cropped).jpg
+  article: it:John Davison Rockefeller Jr.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.689Z

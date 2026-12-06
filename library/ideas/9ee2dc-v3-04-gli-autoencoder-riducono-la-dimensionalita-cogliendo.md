@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio degli autoencoder rispetto alla PCA?
   a: Possono cogliere relazioni non lineari, mentre la PCA è limitata a trasformazioni lineari.
+image_subjects:
+  - en:Autoencoder
+image:
+  key: 978f58afb96a6763152c2482.webp
+  w: 800
+  h: 728
+  credit: Michela Massi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png
+  article: en:Autoencoder
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

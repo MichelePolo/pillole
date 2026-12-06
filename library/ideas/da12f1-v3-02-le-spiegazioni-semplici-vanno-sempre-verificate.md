@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché i ricercatori hanno deciso di studiare separatamente le due domande dell'esperimento?
   a: Perché sospettavano che la descrizione del concetto iniettato potesse dipendere dalla semplice spinta del modello, non dall'introspezione, e volevano verificarlo a parte.
+image_subjects:
+  - it:Rasoio di Occam
+image_miss: "immagine troppo piccola (271 px): William_of_Ockham.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.662Z

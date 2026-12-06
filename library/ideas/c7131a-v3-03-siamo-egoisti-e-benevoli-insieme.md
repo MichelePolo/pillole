@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Hume, gli esseri umani senza regole non riescono a cooperare su larga scala?
   a: Perché la generosità è rivolta soprattutto a parenti e amici, e l'interesse personale impedisce una cooperazione più ampia.
+image_subjects:
+  - en:Egoism
+  - it:David Hume
+image:
+  key: 888f7a0fc9b1f491f027dd39.webp
+  w: 800
+  h: 968
+  credit: Allan Ramsay
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg
+  article: it:David Hume
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.600Z

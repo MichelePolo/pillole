@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende la scienza diversa dalla conoscenza occulta secondo questo testo?
   a: La scienza espone i propri metodi e risultati a verifica pubblica, mentre il sapere occulto resta segreto in una cerchia ristretta.
+image_subjects:
+  - en:Peer review
+  - it:Metodo scientifico
+  - it:Rivoluzione scientifica
+image:
+  key: 670b333d2bd87cc0495237a8.webp
+  w: 800
+  h: 451
+  credit: Center for Scientific Review [2]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ScientificReview.jpg
+  article: en:Peer review
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.903Z

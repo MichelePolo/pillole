@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quali sono le due modalità di fallimento della sicurezza individuate per progettare i jailbreak?
   a: Il conflitto tra obiettivi di capacità e sicurezza, e la mancata generalizzazione della sicurezza a domini di capacità diversi.
+image_subjects:
+  - en:Large language model
+  - en:Adversarial machine learning
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.878Z

@@ -18,6 +18,10 @@ anchor_check: near
 quiz:
   q: Che cosa indica la negazione "non grande" secondo la soluzione proposta?
   a: Indica qualcosa di diverso dal grande all'interno di un genere più ampio, come una dimensione diversa, non il suo opposto.
+image_subjects:
+  - it:Sofista (dialogo)
+  - it:Platone
+image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.554Z

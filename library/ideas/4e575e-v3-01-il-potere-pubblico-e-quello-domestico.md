@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore l'autorità del padre nel film va letta sia in pubblico sia in famiglia?
   a: Perché il potere pubblico e quello domestico si sostengono e si rispecchiano a vicenda.
+image_subjects:
+  - it:Fatherland (film)
+  - it:Thomas Mann
+  - it:Paweł Pawlikowski
+image:
+  key: 033a2ddc10af13a9eb170ef2.webp
+  w: 800
+  h: 1107
+  credit: Kevin Payravi / WikiPortraits
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Pawe%C5%82_Pawlikowski_at_the_2026_Cannes_Film_Festival_1.jpg
+  article: it:Paweł Pawlikowski
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

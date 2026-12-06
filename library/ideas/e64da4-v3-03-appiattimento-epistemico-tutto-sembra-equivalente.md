@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa si intende per appiattimento epistemico?
   a: La tendenza a considerare equivalenti affermazioni che nascono da processi di costruzione della conoscenza molto diversi.
+image_subjects:
+  - en:Epistemology
+  - en:Misinformation
+  - en:Pseudoscience
+image:
+  key: bd59c1e7def0d2e7a9f175fc.webp
+  w: 640
+  h: 480
+  credit: Kenneth Allen
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Vote_Leave_poster,_Omagh.jpg
+  article: en:Misinformation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.618Z

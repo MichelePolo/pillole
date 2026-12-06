@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Cosa serve davvero perché il body doubling funzioni?
   a: Basta la presenza di un'altra persona concentrata sul proprio lavoro, senza controllo né interazione.
+image_subjects:
+  - en:Body doubling
+  - en:Coworking
+  - en:Telecommuting
+image:
+  key: fddf4b0d75d808929b731c02.webp
+  w: 800
+  h: 410
+  credit: 21st Innovator
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Coworking_space_S2M_Utrecht,_the_Netherlands.jpg
+  article: en:Coworking
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.847Z

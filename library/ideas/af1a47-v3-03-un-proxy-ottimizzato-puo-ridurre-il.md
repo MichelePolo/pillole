@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che effetto ha, di solito, una maggiore capacità del modello sulle ricompense proxy e su quelle reali?
   a: Aumenta o mantiene le ricompense proxy, ma riduce quelle reali.
+image_subjects:
+  - en:Goodhart's law
+  - en:Reinforcement learning
+  - en:Reward hacking
+image_miss: "voce senza immagine libera: en:Goodhart's law, e voce senza immagine libera: it:Legge di Goodhart · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Reward hacking"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.400Z

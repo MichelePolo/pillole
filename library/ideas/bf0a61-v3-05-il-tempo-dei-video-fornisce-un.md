@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché l'ordine dei fotogrammi di un video è un segnale utile per l'apprendimento auto-supervisionato?
   a: Perché l'ordine dei fotogrammi codifica regole fisiche e il movimento degli oggetti, che il modello deve capire per riconoscere la sequenza corretta.
+image_subjects:
+  - en:Arrow of time
+image_miss: "licenza non ammessa (Public domain): Arthur_Stanley_Eddington.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.173Z

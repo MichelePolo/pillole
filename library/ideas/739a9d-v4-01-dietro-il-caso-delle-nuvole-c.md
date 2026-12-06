@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permise a Howard di classificare forme di nuvole che sembravano casuali?
   a: Un'osservazione paziente e ripetuta nel tempo, che rivela regolarità nascoste nel caso apparente.
+image_subjects:
+  - it:Luke Howard
+  - it:Nube
+  - en:Cloud atlas
+image:
+  key: fbd805257d28672f3de70bcc.webp
+  w: 800
+  h: 500
+  credit: Gianfranco
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Nuvola503.jpg
+  article: it:Nuvola
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.181Z

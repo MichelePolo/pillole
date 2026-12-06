@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Da cosa dipende, secondo l'autore, il successo di un modello linguistico nella programmazione?
   a: Dal tipo di programmazione (isolata e testualmente rappresentabile) e dalla capacità di chi guida di descrivere bene il problema.
+image_subjects:
+  - en:Large language model
+  - en:Software development
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.734Z

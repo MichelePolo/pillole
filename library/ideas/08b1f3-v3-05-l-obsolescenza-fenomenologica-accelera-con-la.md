@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cos'è, secondo Mangrum, l'obsolescenza fenomenologica?
   a: È il rapido invecchiamento delle categorie con cui interpretiamo la nostra esperienza quotidiana, accelerato dal ritmo del cambiamento tecnologico.
+image_subjects:
+  - en:Modernity
+  - it:Modernità
+  - en:Obsolescence
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.456Z

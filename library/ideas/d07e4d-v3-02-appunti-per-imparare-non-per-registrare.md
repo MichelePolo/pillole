@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra prendere appunti per registrare e per imparare?
   a: Registrare serve a non perdere nulla da rivedere dopo, mentre imparare richiede di riformulare e organizzare le informazioni con parole proprie.
+image_subjects:
+  - it:Appunti
+  - en:Note-taking
+  - it:Apprendimento
+image:
+  key: a4f58566d13d215aa1407993.webp
+  w: 800
+  h: 1134
+  credit: Jimmy Carter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg
+  article: en:Note-taking
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.693Z

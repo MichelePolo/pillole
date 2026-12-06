@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la selezione naturale non è un processo casuale, pur partendo da mutazioni casuali?
   a: Perché l'ambiente favorisce le mutazioni che aumentano sopravvivenza e riproduzione, e queste si diffondono nelle generazioni successive.
+image_subjects:
+  - it:Selezione naturale
+  - en:Natural selection
+image:
+  key: 6f687e936a88c7a364d71c9f.webp
+  w: 800
+  h: 528
+  credit: User:TimVickers , SVG conversion by User:User_A1
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:CollapsedtreeLabels-simplified.svg
+  article: it:Selezione naturale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.194Z

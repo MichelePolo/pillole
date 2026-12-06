@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché una spiegazione ben scritta può ingannare chi la legge?
   a: Perché la forma tipica delle spiegazioni, con connettivi e tono sicuro, dà un'impressione di ragionamento anche quando il contenuto è errato.
+image_subjects:
+  - en:Chinese room
+image:
+  key: 6edc508bc33459abe5d19249.webp
+  w: 800
+  h: 1123
+  credit: Matthew Breindel uploader Matro at en.wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:John_searle2_(cropped).jpg
+  article: it:Stanza cinese
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.018Z

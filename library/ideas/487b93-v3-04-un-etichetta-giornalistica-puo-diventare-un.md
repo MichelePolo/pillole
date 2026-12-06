@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Come un termine nato nel giornalismo sociale è diventato l'etichetta di un movimento?
   a: I critici dei Cahiers lo adottarono per definire il proprio cinema, trasformandolo in un nome storico.
+image_subjects:
+  - it:Nouvelle Vague
+  - it:Cahiers du cinéma
+image_miss: "voce senza immagine libera: it:Nouvelle Vague, e licenza non ammessa (Public domain): Three_by_Truffaut_poster.jpg · it:Cahiers du cinéma: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.435Z

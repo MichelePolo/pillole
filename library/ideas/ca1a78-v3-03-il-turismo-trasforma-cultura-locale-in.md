@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quali sono, secondo l'autore, i due effetti del turismo sulla cultura e sull'economia locale?
   a: La cultura diventa un'immagine da consumare e il controllo economico si sposta lontano dalle comunità locali.
+image_subjects:
+  - en:Overtourism
+  - it:Puerto Rico
+image:
+  key: 950660e8e38dd44507c27611.webp
+  w: 800
+  h: 600
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
+  article: en:Overtourism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.638Z

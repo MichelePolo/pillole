@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale alternativa all'idea dell'istante decisivo propone la lettura della fonte?
   a: Lo scatto come colpo di sonda che rivela la realtà, in linea con la filosofia di Bergson.
+image_subjects:
+  - it:Ugo Mulas
+  - it:Henri Bergson
+  - en:The Decisive Moment
+image:
+  key: 98005d048541c58d0ddd8e21.webp
+  w: 800
+  h: 1020
+  credit: Henri Manuel
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg
+  article: it:Henri Bergson
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.945Z

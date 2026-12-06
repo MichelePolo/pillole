@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un bias induttivo più forte può accelerare l'apprendimento?
   a: Perché restringe il numero di ipotesi plausibili, rendendo l'apprendimento più efficiente in termini di campioni, a costo di una gamma di casi più ristretta.
+image_subjects:
+  - en:Inductive bias
+  - en:Reinforcement learning
+  - en:Matthew Botvinick
+image_miss: "voce senza immagine libera: en:Inductive bias, e voce senza immagine libera: it:Bias induttivo · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Matthew Botvinick"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.226Z

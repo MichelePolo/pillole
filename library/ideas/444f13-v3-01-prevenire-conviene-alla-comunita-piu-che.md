@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una misura utile alla collettività può sembrare poco utile al singolo?
   a: Perché i suoi benefici si distribuiscono sulla comunità, mentre ogni individuo ne ottiene una quota piccola.
+image_subjects:
+  - it:Cintura di sicurezza
+  - en:Seat belt
+image:
+  key: 2cafcd88de6391f9cae03d18.webp
+  w: 800
+  h: 1200
+  credit: State Farm
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg
+  article: it:Cintura di sicurezza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.436Z

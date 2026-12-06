@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'ipotesi che le sinapsi elettriche fossero solo una fase dello sviluppo è stata messa in discussione?
   a: Perché i dati mostrano che queste sinapsi restano presenti anche nel cervello adulto, mentre per lungo tempo si era data per scontata la loro scomparsa.
+image_subjects:
+  - en:Electrical synapse
+  - en:Thalamus
+image_miss: "en:Electrical synapse: immagine già usata da un'idea della stessa fonte · licenza con attribuzione ma senza autore: Brain_chrischan_thalamus.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.481Z

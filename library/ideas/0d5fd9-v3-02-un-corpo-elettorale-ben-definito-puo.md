@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un problema tecnicamente risolvibile può trasformarsi in uno stallo politico?
   a: Perché revisioni e richieste ripetute, usate da una parte per non concludere, possono bloccare indefinitamente un processo già ben definito.
+image_subjects:
+  - it:Sahara occidentale
+  - en:Western Sahara
+  - en:MINURSO
+image:
+  key: 0c5f154ebf4e43b5d858ebee.webp
+  w: 800
+  h: 800
+  credit: Flad
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sahrawi_Arab_Democratic_Republic_(orthographic_projection).svg
+  article: it:Sahara Occidentale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.160Z

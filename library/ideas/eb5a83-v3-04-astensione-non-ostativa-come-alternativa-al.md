@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste l'astensione non ostativa?
   a: Un paese esprime le proprie obiezioni, che vengono registrate, ma accetta che la decisione proceda comunque.
+image_subjects:
+  - en:Consensus decision-making
+  - en:United Nations Climate Change Conference
+image:
+  key: f5b0b4813aafeea185cb5cbc.webp
+  w: 800
+  h: 532
+  credit: David Shankbone
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG
+  article: en:Consensus decision-making
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.477Z

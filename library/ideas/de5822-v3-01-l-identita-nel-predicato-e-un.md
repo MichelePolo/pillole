@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Jones, un'affermazione come «S è P» non si riduce a una tautologia?
   a: Perché i due termini hanno la stessa denotazione ma intensioni diverse, quindi l'identità comunica un'informazione reale.
+image_subjects:
+  - en:Emily Elizabeth Constance Jones
+  - it:Socrate
+image:
+  key: fc7abfdbff0666eac007e961.webp
+  w: 733
+  h: 944
+  credit: John Lavery
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Emily_Elizabeth_Constance_Jones_-_John_Lavery_1916.jpg
+  article: en:Constance Jones
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.162Z

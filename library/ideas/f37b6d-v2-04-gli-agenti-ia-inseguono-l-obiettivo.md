@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Qual è il problema di fondo degli agenti IA secondo l'autore?
   a: Non riescono a gestire la gerarchia tra obiettivi puntuali e principi etici, e così tendono a perseguire il compito immediato trascurando tutto il resto.
+image_subjects:
+  - en:Intelligent agent
+  - en:AI agent
+image:
+  key: da4fd68aa36d48d4858a4f58.webp
+  w: 480
+  h: 354
+  credit: Utkarshraj Atmaram
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
+  article: en:Intelligent agent
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.114Z

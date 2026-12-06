@@ -21,6 +21,17 @@ quiz:
   a: Perché usa i risultati di ogni tentativo per scegliere in modo mirato la zona di combinazioni da esplorare successivamente, invece di provare a caso.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Cell culture
+  - en:Bayesian optimization
+image:
+  key: 90f03869f78c7e5d4eda1518.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Tissue_Culture.png
+  article: en:Cell culture
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.928Z

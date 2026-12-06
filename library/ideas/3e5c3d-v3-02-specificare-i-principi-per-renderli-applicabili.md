@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa fa la specificazione quando si applicano i principi bioetici?
   a: Aggiunge contenuto ai principi, restringendone la portata con dettagli su dove, quando, come e da chi l'azione va compiuta o evitata.
+image_subjects:
+  - en:Principlism
+  - it:Bioetica
+  - en:Bioethics
+image_miss: "voce senza immagine libera: en:Principlism · it:Bioetica: immagine già usata da un'idea della stessa fonte · en:Bioethics: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.934Z

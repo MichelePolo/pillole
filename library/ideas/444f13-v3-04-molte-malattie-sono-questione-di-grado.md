@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che un difetto è quantitativo e non qualitativo?
   a: Significa che la condizione si colloca su una scala continua, come la pressione, e non in una categoria netta di presenza o assenza.
+image_subjects:
+  - it:Ipertensione arteriosa
+  - en:Hypertension
+image:
+  key: 685acec66a7019273a5c6cfb.webp
+  w: 542
+  h: 491
+  credit: Caremate
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:CM-3410-3420.jpg
+  article: it:Ipertensione arteriosa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.438Z

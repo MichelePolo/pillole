@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché alterazioni genetiche diverse possono produrre effetti simili nell'autismo?
   a: Perché convergono su reti di regolatori condivise, che si trovano a valle dei geni alterati.
+image_subjects:
+  - it:Autismo
+  - en:Autism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.380Z

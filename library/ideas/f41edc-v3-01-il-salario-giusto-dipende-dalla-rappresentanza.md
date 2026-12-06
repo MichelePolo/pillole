@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la firma di quasi tutte le associazioni datoriali sia importante per le regole sui salari?
   a: Perché le regole funzionano solo se sono accettate da quasi tutti i soggetti coinvolti, riducendo così le contestazioni.
+image_subjects:
+  - it:Salario minimo
+  - en:Collective bargaining
+image:
+  key: ae5e2b4eea11e42cf245e430.webp
+  w: 600
+  h: 799
+  credit: Catherine Courtauld
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Waiting_for_a_Living_Wage_Poster_Catherine_Courtauld_1913.jpg
+  article: it:Salario minimo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.177Z

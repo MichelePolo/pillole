@@ -20,6 +20,18 @@ anchor_check: near
 quiz:
   q: Qual è la differenza tra avere accesso a un sapere e possederlo davvero, secondo questo episodio?
   a: Avere accesso a un sapere altrui non significa averlo interiorizzato né acquisire saggezza.
+image_subjects:
+  - it:Seneca
+  - it:Schiavitù nell'antica Roma
+  - it:Biblioteca
+image:
+  key: 0f947153d78986a0dd49438e.webp
+  w: 800
+  h: 993
+  credit: I, Calidius
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Seneca-berlinantikensammlung-2_copy.jpg
+  article: it:Lucio Anneo Seneca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.880Z

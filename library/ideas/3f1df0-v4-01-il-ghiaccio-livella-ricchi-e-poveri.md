@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i pittori olandesi del Seicento mostrano fianco a fianco persone di classi sociali diverse sul ghiaccio?
   a: Perché il ghiaccio dei canali è uno spazio pubblico su cui ricchi e poveri hanno uguale diritto di stare.
+image_subjects:
+  - en:Hendrick Avercamp
+  - en:Simon Schama
+  - en:Dutch Golden Age painting
+image:
+  key: cbf1192fbf0881650ae71500.webp
+  w: 800
+  h: 1200
+  credit: Financial Times
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Simon_Schama_FT_Business_Book_of_the_Year_2013.jpg
+  article: en:Simon Schama
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.323Z

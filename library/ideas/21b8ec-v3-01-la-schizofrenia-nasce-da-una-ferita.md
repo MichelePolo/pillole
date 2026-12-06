@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Secondo Cancrini, da cosa derivano principalmente i sintomi schizofrenici?
   a: Da una ferita relazionale risalente alle prime fasi dell'infanzia, più che da una predisposizione biologica.
+image_subjects:
+  - it:Luigi Cancrini
+  - it:Schizofrenia
+image:
+  key: 05b159239f11fc7f342b39f4.webp
+  w: 800
+  h: 600
+  credit: cometstarmoon
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Cloth_embroidered_by_a_schizophrenia_sufferer.jpg
+  article: it:Schizofrenia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.856Z

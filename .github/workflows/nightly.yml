@@ -110,6 +110,20 @@ jobs:
           npm run -s distill -- --batch "$RUNNER_TEMP/queue.txt" 2>&1 | tee "$RUNNER_TEMP/distill.log"
           echo "::$token::"
 
+      # Le immagini delle idee nuove (src/images-cli.ts): soggetto scelto dal modello, immagine da
+      # Wikimedia Commons, caricata nell'archivio di Nòus prima di finire nell'idea. Un errore qui non
+      # ferma la notte: le idee rimaste senza immagine si riprovano la notte dopo.
+      - name: Immagini
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IMAGES_UPLOAD_TOKEN: ${{ secrets.IMAGES_UPLOAD_TOKEN }}
+        run: |
+          set -o pipefail # senza, l'esito sarebbe quello di tee e il messaggio d'errore non comparirebbe
+          token=$(openssl rand -hex 16)
+          echo "::stop-commands::$token"
+          npm run -s images 2>&1 | tee "$RUNNER_TEMP/images.log" || echo "Immagini: errore, si riprova la notte dopo." | tee -a "$RUNNER_TEMP/images.log"
+          echo "::$token::"
+
       - name: PR con le idee della notte
         env:
           BRANCH: ${{ steps.open.outputs.branch }}
@@ -154,7 +168,7 @@ jobs:
             echo
             echo '```text'
             # Titoli e messaggi vengono da pagine web: niente backtick che chiudano il blocco.
-            cat "$RUNNER_TEMP/feeds.log" "$RUNNER_TEMP/distill.log" | tr -d '`' | tail -c 60000
+            cat "$RUNNER_TEMP/feeds.log" "$RUNNER_TEMP/distill.log" "$RUNNER_TEMP/images.log" | tr -d '`' | tail -c 60000
             echo '```'
             echo '</details>'
           } > "$RUNNER_TEMP/body.md"

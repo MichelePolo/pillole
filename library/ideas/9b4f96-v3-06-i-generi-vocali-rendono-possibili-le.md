@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che ruolo hanno i generi strutturali come essere, identico e diverso?
   a: Stabiliscono come gli altri generi si combinano e si relazionano tra loro, senza avere un contenuto categoriale proprio.
+image_subjects:
+  - it:Sofista (dialogo)
+  - it:Platone
+image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.561Z

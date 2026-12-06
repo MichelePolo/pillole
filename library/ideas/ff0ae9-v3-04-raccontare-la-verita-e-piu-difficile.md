@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Simenon, le verità reali sono difficili da raccontare?
   a: Perché la complessità umana non si lascia ridurre a una spiegazione ordinata, e il vero appare meno verosimile della finzione.
+image_subjects:
+  - it:Georges Simenon
+image_miss: "it:Georges Simenon: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.191Z

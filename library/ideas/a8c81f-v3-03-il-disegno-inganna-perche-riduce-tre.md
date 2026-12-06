@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un disegno bidimensionale può rappresentare oggetti impossibili?
   a: Perché rappresentare tre dimensioni su due permette di manipolare le regole della proiezione, creando figure che nello spazio reale non potrebbero esistere.
+image_subjects:
+  - en:Perpetual motion
+  - it:M. C. Escher
+  - en:Perspective (graphical)
+image:
+  key: ec95aba556cbb179be25836e.webp
+  w: 535
+  h: 692
+  credit: George A. Bockler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WaterScrewPerpetualMotion.png
+  article: en:Perpetual motion
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.868Z

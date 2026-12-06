@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'alta mortalità intorno alle aree protette favorisce l'ibridazione?
   a: Mantiene bassa la densità dei lupi orientali, rendendo più probabile che si accoppino con coyote e ibridi.
+image_subjects:
+  - it:Parco provinciale Algonquin
+  - en:Algonquin Provincial Park
+  - en:Eastern wolf
+image:
+  key: 8c249a4883cb16d1028408f6.webp
+  w: 800
+  h: 600
+  credit: Original uploader was Ptrbnsn at en.wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Algonquin_Cache_Lake_Lookout.JPG
+  article: en:Algonquin Provincial Park
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.149Z

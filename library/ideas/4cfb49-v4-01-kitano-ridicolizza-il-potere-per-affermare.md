@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma, secondo la lettura proposta, il nichilismo vitalista di Kitano?
   a: Nega il valore delle istituzioni di potere per affermare il valore della vita.
+image_subjects:
+  - it:Takeshi Kitano
+  - it:Kubi (film)
+  - it:Nichilismo
+image:
+  key: acd2d1636e7faf2d84d90812.webp
+  w: 800
+  h: 1018
+  credit: Dick Thomas Johnson from Tokyo, Japan
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Takeshi_Kitano_2017.jpg
+  article: it:Takeshi Kitano
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.406Z

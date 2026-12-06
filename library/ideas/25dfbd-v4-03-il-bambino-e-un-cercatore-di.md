@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa spinge il bambino, secondo Paquot?
   a: "La ricerca di sé fuori dai recinti: la curiosità verso tutto ciò che sta oltre il corpo della madre, la culla, la casa e la città."
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

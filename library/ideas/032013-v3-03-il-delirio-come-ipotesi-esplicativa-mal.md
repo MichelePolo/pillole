@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, nel modello a due fattori, si adotta un'ipotesi delirante come la sostituzione di una persona cara?
   a: Perché l'ipotesi spiega bene l'esperienza insolita, anche se è poco plausibile nel complesso.
+image_subjects:
+  - it:Delirio (psichiatria)
+  - it:Lisa Bortolotti
+  - it:Percezione
+image:
+  key: 901571e0815f9bc57d2e3794.webp
+  w: 800
+  h: 460
+  credit: Deutsche Fotothek
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006291_Geometrie_%5E_Mathematik_%5E_Vermessung_%5E_Jakobsstab.jpg
+  article: it:Percezione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.058Z

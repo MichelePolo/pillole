@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual era lo scopo politico dell'etichetta di arte degenerata?
   a: Portare le idee e i concetti degli artisti sotto il controllo dello Stato.
+image_subjects:
+  - en:Degenerate art
+  - en:Entartete Kunst
+  - it:Otto Dix
+image:
+  key: 2d8a2768ec88ebd057932d27.webp
+  w: 776
+  h: 561
+  credit: Bundesarchiv, Bild 183-H02648 / CC BY-SA 3.0 DE
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Ausstellung_entartete_kunst_1937.jpg
+  article: en:Degenerate art
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

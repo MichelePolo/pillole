@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Gli integratori per rafforzare le difese immunitarie proteggono davvero dal raffreddore?
   a: "Secondo la fonte no: non ci sono prove solide che aiutino a prevenirlo o ad accorciarlo."
+image_subjects:
+  - it:Zinco
+  - en:Zinc
+  - en:Common cold
+image:
+  key: f1dba528377575c47fb29483.webp
+  w: 800
+  h: 773
+  credit: Thomas Splettstoesser ( www.scistyle.com )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Rhinovirus_isosurface.png
+  article: en:Common cold
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.595Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene difficile valutare la plausibilità delle previsioni a lungo termine?
   a: Perché pochissimi previsori hanno una storia verificabile, dato che le previsioni riguardano orizzonti molto lontani.
+image_subjects:
+  - it:Futurologia
+  - en:Futurology
+image:
+  key: 48b7ef65911ad67131213503.webp
+  w: 800
+  h: 805
+  credit: Courtesy of Ray Kurzweil and Kurzweil Technologies, Inc.
+  license: CC BY 1.0
+  page: https://commons.wikimedia.org/wiki/File:PPTMooresLawai.jpg
+  article: en:Futures studies
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.042Z

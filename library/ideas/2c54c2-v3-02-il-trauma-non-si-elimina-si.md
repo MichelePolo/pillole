@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo Gil Hochberg, la domanda più utile da porsi davanti a un trauma?
   a: Non come eliminarlo, ma cosa fare con esso, cioè come elaborarlo.
+image_subjects:
+  - it:Trauma psicologico
+  - en:Psychological trauma
+  - it:Psicoanalisi
+image:
+  key: 3dacf3b26e6e6784ae660d46.webp
+  w: 800
+  h: 1126
+  credit: Max Halberstadt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg
+  article: it:Psicoanalisi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.209Z

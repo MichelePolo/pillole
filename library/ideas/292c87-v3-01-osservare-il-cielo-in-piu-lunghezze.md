@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché osservare un evento cosmico in diverse bande dello spettro elettromagnetico è più utile che usarne una sola?
   a: Perché ogni banda rivela aspetti diversi del fenomeno, e insieme danno un quadro più completo.
+image_subjects:
+  - en:Neil Gehrels Swift Observatory
+  - en:X-ray astronomy
+  - en:Gamma-ray burst
+image:
+  key: c56d9852dbc109878b316473.webp
+  w: 800
+  h: 572
+  credit: NASA E/PO, Sonoma State University/Aurore Simonnet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Swift_Observatory_spacecraft_model.png
+  article: en:Neil Gehrels Swift Observatory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.605Z

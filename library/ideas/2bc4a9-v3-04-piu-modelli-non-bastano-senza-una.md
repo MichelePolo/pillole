@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Cosa mostra l'esperimento STOP con modelli diversi?
   a: Che il miglioramento ricorsivo funziona solo se il modello di base è abbastanza capace; con modelli più deboli peggiora le prestazioni.
+image_subjects:
+  - en:GPT-4
+  - it:Intelligenza artificiale
+image_miss: "voce senza immagine libera: en:GPT-4, e voce senza immagine libera: it:GPT-4 · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.592Z

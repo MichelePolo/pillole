@@ -21,6 +21,11 @@ quiz:
   a: Perché se il tempo fosse infinito il momento presente non sarebbe mai potuto arrivare, quindi il mondo ha un inizio.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Creatio ex nihilo
+  - en:Saadia Gaon
+  - en:The Book of Beliefs and Opinions
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

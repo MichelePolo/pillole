@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i due registi hanno scelto di non imitare il cinema professionale?
   a: Perché non avrebbero potuto competere con le grandi produzioni sul loro stesso terreno, quindi hanno puntato su un'altra strada espressiva.
+image_subjects:
+  - en:The Fall of the House of Usher (1928 film)
+  - it:Edgar Allan Poe
+image:
+  key: e10117aaab813da5c07cd438.webp
+  w: 800
+  h: 1125
+  credit: Autore sconosciuto ; Restored by Yann Forget and Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg
+  article: it:Edgar Allan Poe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.001Z

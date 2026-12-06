@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un tensioattivo efficace nei dentifrici può essere problematico per la pelle?
   a: Perché può alterare l'organizzazione dei lipidi della barriera cutanea, rendendo la pelle più vulnerabile a irritazioni e infiammazioni.
+image_subjects:
+  - it:Tensioattivo
+  - en:Sodium lauryl sulfate
+  - it:Dentifricio
+image:
+  key: 32bc9ab7fac466ce8df0dd69.webp
+  w: 800
+  h: 800
+  credit: "Originale: Paginazero Vettoriale: Giorgio136"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sapone_micella.svg
+  article: it:Tensioattivo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.639Z

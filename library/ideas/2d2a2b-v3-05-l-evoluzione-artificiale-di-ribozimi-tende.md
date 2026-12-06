@@ -22,6 +22,18 @@ quiz:
   a: Che un'evoluzione autosostenuta dell'RNA appare difficile, perché le mutazioni tendono a eliminare l'attività catalitica.
 warnings:
   - corpo di 51 parole (60-120)
+image_subjects:
+  - en:Ribozyme
+  - en:Gerald Joyce
+  - en:Directed evolution
+image:
+  key: 3eeb9533b16bdfadb8930a7a.webp
+  w: 402
+  h: 668
+  credit: I, Wgscott
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Full_length_hammerhead_ribozyme.png
+  article: en:Ribozyme
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

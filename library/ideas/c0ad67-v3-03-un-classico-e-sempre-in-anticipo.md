@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un'opera classica può risultare incompresa dal suo pubblico contemporaneo?
   a: Perché è in anticipo sui tempi e la sua ricezione critica resta sempre un passo indietro rispetto alle sue potenzialità.
+image_subjects:
+  - it:Orlando furioso
+  - it:Ludovico Ariosto
+image:
+  key: a057e994d50fea0a9d6fc239.webp
+  w: 800
+  h: 1164
+  credit: Ariosto, Ludovico
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ariosto_-_Orlando_Furioso,_1551_-_5918999_FERE001606_00005.tif
+  article: it:Orlando furioso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.506Z

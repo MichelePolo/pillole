@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa studia la metascienza?
   a: Il modo in cui si fa scienza, cioè chi produce e chi condivide la conoscenza.
+image_subjects:
+  - en:Metascience
+  - it:Scienza
+image_miss: "voce senza immagine libera: en:Metascience · it:Scienza: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.119Z

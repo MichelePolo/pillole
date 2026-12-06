@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene superata l'idea dei modelli come pappagalli stocastici?
   a: Perché le evidenze funzionali e scientifiche accumulate mostrano che gli LLM hanno rappresentazioni del significato del prompt e di ciò che diranno.
+image_subjects:
+  - en:Stochastic parrot
+  - en:Large language model
+  - en:Semantics
+image:
+  key: a7d4f4652624e79ae0c0d7cc.webp
+  w: 517
+  h: 1017
+  credit: David Revoy
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:David_Revoy_ep_27.png
+  article: it:Pappagallo stocastico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

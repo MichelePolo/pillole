@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo il modernismo di Sibley Watson, rende grande un'opera pittorica?
   a: La sua costruzione ben riuscita e la forza delle forme, più che la somiglianza con la realtà.
+image_subjects:
+  - it:Rembrandt
+  - en:Modernism
+  - it:Modernismo
+image:
+  key: 2ec200520020a8e3bde165c6.webp
+  w: 800
+  h: 967
+  credit: Rembrandt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Self-portrait_at_34_by_Rembrandt.jpg
+  article: it:Rembrandt
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.002Z

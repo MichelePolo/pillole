@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i falsi negativi sono un problema nell'apprendimento contrastivo non supervisionato?
   a: Perché esempi della stessa classe vengono trattati come negativi, causando un forte calo delle prestazioni.
+image_subjects:
+  - en:Contrastive learning
+  - en:Hard negative mining
+  - it:Apprendimento automatico
+image:
+  key: b38b09b181cc7cd2ff9febd0.webp
+  w: 800
+  h: 563
+  credit: Cerlonghish
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hard_negative_selection_schema.png
+  article: en:Hard negative mining
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.148Z

@@ -19,6 +19,17 @@ anchor_check: near
 quiz:
   q: Perché gli esperimenti mentali filosofici sono, secondo l'autore, paragonabili alle intuizioni quotidiane?
   a: Perché usano la stessa capacità di apprensione presentazionale, solo in una forma costruita per isolare una singola risposta intuitiva.
+image_subjects:
+  - it:Esperimento mentale
+  - it:Dilemma del carrello
+image:
+  key: 30d6f5e21488fc87e81114c9.webp
+  w: 800
+  h: 426
+  credit: Dhatfield
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg
+  article: en:Thought experiment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.898Z

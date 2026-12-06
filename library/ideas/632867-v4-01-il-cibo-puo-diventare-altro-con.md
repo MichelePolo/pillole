@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano i dessert di Collins sul cibo?
   a: Che il cibo può essere riorganizzato in forme nuove con poco lavoro, senza restare quello che è.
+image_subjects:
+  - en:American Homes and Gardens
+  - it:Dessert
+image:
+  key: 9bcd861f95104a301051a6fb.webp
+  w: 800
+  h: 1215
+  credit: Peggy Greb, USDA ARS
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Desserts.jpg
+  article: it:Dessert
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.195Z

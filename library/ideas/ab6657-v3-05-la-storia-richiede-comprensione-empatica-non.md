@@ -18,6 +18,11 @@ anchor_check: near
 quiz:
   q: Su quale base, secondo Berlin, lo storico comprende il passato?
   a: Sulla capacità di immaginare e comprendere motivi, pensieri e sentimenti di altre persone, ricostruendo come gli eventi apparivano ai loro protagonisti.
+image_subjects:
+  - it:Isaiah Berlin
+  - it:Storiografia
+  - it:Empatia
+image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Storiografia, e voce senza immagine libera: en:Historiography · it:Empatia: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.722Z

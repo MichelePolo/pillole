@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché bisogna essere prudenti nell'attribuire un segnale cerebrale a una sola patologia?
   a: Perché la rete della salienza risulta coinvolta in molte condizioni diverse, quindi lo stesso segnale può comparire in più patologie.
+image_subjects:
+  - en:Salience network
+  - it:Insula
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.350Z

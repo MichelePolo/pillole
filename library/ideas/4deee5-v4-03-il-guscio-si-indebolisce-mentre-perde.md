@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il legame tra coni e membrana si indebolisce durante lo sviluppo dell'uovo?
   a: Perché il guscio perde calcio man mano che si sviluppa, e questo degrada il collegamento con la membrana.
+image_subjects:
+  - it:Guscio d'uovo
+  - it:Uovo
+  - it:Calcio
+image_miss: "licenza con attribuzione ma senza autore: Egg-rmh.jpg · pagina di disambiguazione: it:Uovo · pagina di disambiguazione: it:Calcio"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.261Z

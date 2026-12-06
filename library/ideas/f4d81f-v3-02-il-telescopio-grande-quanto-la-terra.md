@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Come fanno telescopi lontani tra loro a comportarsi come un unico strumento?
   a: Registrano le onde radio con orologi atomici sincronizzati e poi combinano i dati allineandone le creste e i ventri, come se fossero stati ricevuti da un solo telescopio.
+image_subjects:
+  - en:Event Horizon Telescope
+  - en:Very-long-baseline interferometry
+image:
+  key: 835e5b1d984c1d48a02bf6f1.webp
+  w: 800
+  h: 598
+  credit: D. Marrone/UofA
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Event_Horizon_Telescope_Collaboration_(testing-general-relativity-with-the-event-horizon).jpg
+  article: en:Event Horizon Telescope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

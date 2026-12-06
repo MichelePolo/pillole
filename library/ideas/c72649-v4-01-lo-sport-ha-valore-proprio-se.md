@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Suits, i giochi vietano i mezzi più efficienti per raggiungere il loro obiettivo?
   a: Perché quei divieti creano gli ostacoli non necessari che rendono la sfida e il gioco possibili.
+image_subjects:
+  - "en:The Grasshopper: Games, Life and Utopia"
+  - en:Bernard Suits
+image_miss: "voce inesistente: en:The Grasshopper: Games, Life and Utopia · voce senza immagine libera: en:Bernard Suits"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.211Z

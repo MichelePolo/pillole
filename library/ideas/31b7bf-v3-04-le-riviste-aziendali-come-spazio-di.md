@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale obiettivo aveva la rivista Il Gatto Selvatico oltre alla promozione?
   a: Favorire il dialogo tra umanisti e mondo scientifico e tecnologico, superando l'incomunicabilità.
+image_subjects:
+  - it:Il Gatto Selvatico
+  - it:Eni
+image_miss: "voce inesistente: it:Il Gatto Selvatico · it:Eni: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.954Z

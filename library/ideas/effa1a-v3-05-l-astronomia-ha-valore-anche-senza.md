@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale valore dell'astronomia l'autore mette in primo piano, oltre alla scoperta di leggi fisiche?
   a: Il contributo alla comprensione del posto dell'umanità nel cosmo e del significato di essere umani.
+image_subjects:
+  - en:Copernican principle
+  - it:Niccolò Copernico
+image:
+  key: d77cd9155c9940e3251ae771.webp
+  w: 800
+  h: 400
+  credit: NASA / WMAP Science Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
+  article: en:Copernican principle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un condensato è utile rispetto a una struttura solida?
   a: Concentra le molecole in un ambiente flessibile senza bloccarle, quindi può essere rimodellato.
+image_subjects:
+  - en:Biomolecular condensate
+  - en:Liquid–liquid phase separation
+  - en:Spider silk
+image:
+  key: c3ac4e332ca106df91dc84b4.webp
+  w: 800
+  h: 625
+  credit: Lucarelli
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_Cornacchiaia_1.jpg
+  article: en:Spider silk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.737Z

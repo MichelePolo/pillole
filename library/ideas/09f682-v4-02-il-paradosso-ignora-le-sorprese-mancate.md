@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Che cosa lascia fuori dal conto il ragionamento che porta a non essere mai sorpresi?
   a: La sorpresa provata nei giorni in cui ci si aspettava la festa e questa non arrivava.
+image_subjects:
+  - en:Surprise examination paradox
+image_miss: "voce senza immagine libera: en:Unexpected hanging paradox, e voce senza immagine libera: it:Paradosso dell'impiccagione imprevedibile"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.165Z

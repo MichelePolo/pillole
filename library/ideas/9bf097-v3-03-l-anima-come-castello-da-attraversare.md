@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale immagine usa Teresa d'Ávila per descrivere il cammino verso l'unione con Dio?
   a: Un castello con molte stanze, da attraversare dall'esterno verso la più interna.
+image_subjects:
+  - en:The Interior Castle
+  - it:Teresa d'Ávila
+image:
+  key: 35c33aa84f6b77d12f94a66f.webp
+  w: 800
+  h: 793
+  credit: Peter Paul Rubens
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_138.jpg
+  article: it:Teresa d'Avila
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.804Z

@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché definire i confini di un cluster dopo aver visto i casi porta a errori?
   a: Perché si disegna il perimetro attorno ai casi già osservati, aumentando la probabilità di trovare eccessi apparenti che non esistono.
+image_subjects:
+  - en:Texas sharpshooter fallacy
+image:
+  key: c25e36dc03b9f4e92230aac0.webp
+  w: 800
+  h: 873
+  credit: Tonydanzacutsinline
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:GlowShot_10%22_Heavy_Card_Reactive_Splatter_Paper_Target.jpg
+  article: en:Texas sharpshooter fallacy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.155Z

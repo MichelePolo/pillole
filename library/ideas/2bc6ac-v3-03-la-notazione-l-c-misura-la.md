@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Nella notazione L_N[α, c], che cosa controlla il parametro α e che cosa il parametro c?
   a: α determina la classe di complessità, c il fattore costante nell'esponente.
+image_subjects:
+  - it:Fattorizzazione
+  - it:Teoria dei numeri
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.069Z

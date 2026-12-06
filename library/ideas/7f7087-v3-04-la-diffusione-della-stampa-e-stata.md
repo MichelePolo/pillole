@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la stampa a caratteri mobili si diffuse così rapidamente in Europa?
   a: Perché era nettamente superiore ai procedimenti tradizionali per rapidità, costo e quantità di copie producibili.
+image_subjects:
+  - en:Printing press
+  - en:Incunabula
+image:
+  key: 62faf4415a2948a42332a3a5.webp
+  w: 800
+  h: 1067
+  credit: International Printing Museum
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Gutenberg_press.png
+  article: en:Printing press
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.128Z

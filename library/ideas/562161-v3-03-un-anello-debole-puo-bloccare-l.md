@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il guasto di Rocky Flats aveva conseguenze sull'intera rete nucleare?
   a: Perché era l'unico impianto capace di produrre in linea i dispositivi al plutonio, quindi un suo problema bloccava tutta la catena.
+image_subjects:
+  - en:Rocky Flats Plant
+  - en:Plutonium pit
+  - en:Nuclear weapon
+image:
+  key: d0c8432fdf3ad835ff2af823.webp
+  w: 800
+  h: 628
+  credit: US government DOD and/or DOE photograph
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:W87_MIRV.jpg
+  article: en:Nuclear weapon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.332Z

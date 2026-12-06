@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché l'introduzione di un software può rafforzare le gerarchie tra professioni?
   a: "Perché i benefici si distribuiscono in modo diseguale: chi controlla le informazioni ne trae vantaggio, mentre chi ne resta escluso subisce una nuova subordinazione."
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.465Z

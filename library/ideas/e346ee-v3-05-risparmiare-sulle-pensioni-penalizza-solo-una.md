@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, una misura che riduce la spesa pensionistica produce iniquità?
   a: Perché il costo ricade solo sui pensionati, anche su quelli con pensioni non elevate, invece di essere distribuito sull'intera platea dei cittadini.
+image_subjects:
+  - it:Previdenza sociale
+image_miss: "it:Previdenza sociale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.598Z

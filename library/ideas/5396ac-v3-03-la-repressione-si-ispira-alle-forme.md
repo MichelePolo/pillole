@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autore, che la repressione agisce in modo sartoriale?
   a: Che le norme repressive vengono cucite sulle forme di protesta già esistenti, copiandone le caratteristiche.
+image_subjects:
+  - en:Protest
+image:
+  key: 454d3cf7b205e5cc44de4527.webp
+  w: 800
+  h: 450
+  credit: roitberg
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Demonstration_against_Ahmadinejad_in_Rio.jpg
+  article: en:Protest
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.009Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, nel caso della rete elettrica, la concorrenza non può avvenire duplicando le infrastrutture?
   a: Perché duplicare le reti sarebbe uno spreco, quindi la concorrenza va spostata al momento della scelta del gestore.
+image_subjects:
+  - it:Monopolio naturale
+  - it:Rete elettrica
+  - it:Distribuzione dell'energia elettrica
+image:
+  key: fea5fad82485bbbc40aaf2b3.webp
+  w: 800
+  h: 533
+  credit: Kent Murrell
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:NIGU_transmision_line_near_Te_Kauwhata.JPG
+  article: en:Natural monopoly
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

@@ -20,6 +20,11 @@ quiz:
   a: Perché scegliere solo i campioni più incerti può dare esempi molto simili tra loro, mentre la rappresentatività assicura diversità nel lotto.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Active learning (machine learning)
+  - it:Apprendimento automatico
+  - it:Campionamento
+image_miss: "voce senza immagine libera: en:Active learning (machine learning), e voce senza immagine libera: it:Apprendimento attivo · it:Apprendimento automatico: immagine già usata da 8 idee · pagina di disambiguazione: it:Campionamento"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.412Z

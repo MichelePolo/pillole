@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, nell'equilibrio, chi organizza la festa deve scegliere il giorno a caso?
   a: Perché così chi attende non può prevedere il giorno, e nessuna delle due parti può migliorare il proprio risultato cambiando strategia.
+image_subjects:
+  - it:Equilibrio di Nash
+  - it:Teoria dei giochi
+image_miss: "voce senza immagine libera: it:Equilibrio di Nash, e voce senza immagine libera: en:Nash equilibrium · voce senza immagine libera: it:Teoria dei giochi, e voce senza immagine libera: en:Game theory"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.166Z

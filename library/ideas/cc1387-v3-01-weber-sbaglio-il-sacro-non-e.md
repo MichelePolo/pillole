@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, perché la critica di Weber alla modernità era fuorviante?
   a: Perché la modernità non ha eliminato la pratica spirituale, l'ha solo separata dalla sua cornice comunitaria e tradizionale.
+image_subjects:
+  - it:Max Weber
+  - it:Secolarizzazione
+  - it:Disincanto del mondo
+image:
+  key: 588ba9ea0d01d597dcf07c10.webp
+  w: 800
+  h: 1095
+  credit: Ernst Gottmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg
+  article: it:Max Weber
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.069Z

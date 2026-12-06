@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mette al centro il genere ukiyo-e?
   a: La transitorietà della vita umana e l'effimera natura del mondo materiale.
+image_subjects:
+  - it:Utagawa Hiroshige
+  - it:Ukiyo-e
+image:
+  key: c077d7aa0cdf8850f88c8724.webp
+  w: 800
+  h: 1168
+  credit: Utagawa Kunisada
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Memorial_Portrait_of_Hiroshige,_by_Kunisada.jpg
+  article: it:Utagawa Hiroshige
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.082Z

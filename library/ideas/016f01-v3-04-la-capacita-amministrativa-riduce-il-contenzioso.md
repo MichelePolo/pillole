@@ -20,6 +20,8 @@ quiz:
   a: Riduce la probabilità di ricorsi e permette di gestirli senza rallentare le procedure competitive.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.100Z

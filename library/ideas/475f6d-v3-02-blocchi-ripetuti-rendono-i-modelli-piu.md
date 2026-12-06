@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché conviene costruire una rete come ripetizione di una stessa cella?
   a: Perché una cella ben progettata si trasferisce facilmente tra dataset diversi e la dimensione del modello si regola cambiando il numero di ripetizioni.
+image_subjects:
+  - en:Residual neural network
+  - en:Inception (deep learning architecture)
+  - en:Neural architecture search
+image:
+  key: 65682375d898be3e0054ed38.webp
+  w: 800
+  h: 1039
+  credit: Cosmia Nebula
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
+  article: en:Residual neural network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

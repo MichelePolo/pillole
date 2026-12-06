@@ -22,6 +22,18 @@ quiz:
   a: Perché serve come riferimento per verificare l'accuratezza del sistema automatico e per correggerne le deviazioni nel tempo.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Salmon
+  - en:Hydroelectric dam
+  - en:Fish counting
+image:
+  key: 3590446dc3c47fedfd59574f.webp
+  w: 800
+  h: 261
+  credit: Knepp, Timothy
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg
+  article: en:Salmon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.301Z

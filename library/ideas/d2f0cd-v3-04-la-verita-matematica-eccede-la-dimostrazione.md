@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa separa, secondo il teorema, ciò che è vero da ciò che è dimostrabile in un sistema formale?
   a: Esistono affermazioni vere che, pur essendo sintatticamente formulabili nel sistema, non possono esservi dimostrate.
+image_subjects:
+  - en:Kurt Gödel
+  - en:Marvin Minsky
+  - en:Gödel's incompleteness theorems
+image:
+  key: 75184dc1aac79e456fe88f6e.webp
+  w: 770
+  h: 1025
+  credit: The original uploader was Sethwoodworth at English Wikipedia .
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg
+  article: en:Marvin Minsky
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.322Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un atto illecito non basta, da solo, a meritare la punizione retributiva?
   a: Serve che l'agente sia responsabile e che l'atto sia colpevole, cioè collegato alle sue capacità e al modo in cui ha trattato le ragioni rilevanti.
+image_subjects:
+  - it:Responsabilità morale
+  - en:Moral responsibility
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.980Z

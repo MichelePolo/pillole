@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un'immagine definita da codice è più facile da correggere di una bitmap generata da un modello?
   a: Perché ogni elemento è descritto in codice e può essere modificato direttamente, invece di dover rigenerare l'immagine per intero.
+image_subjects:
+  - en:Scalable Vector Graphics
+  - it:Scalable Vector Graphics
+image:
+  key: 36a7055934cc1adc021af16c.webp
+  w: 800
+  h: 296
+  credit: "Logo: ™/®WEP PROJECT Screenshot: VulcanSphere"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Example_of_SVG_code_and_SVG_rendering.svg
+  article: it:Scalable Vector Graphics
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.160Z

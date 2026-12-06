@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa temeva Thamus della scrittura secondo il Fedro?
   a: Che la scrittura producesse oblio, indebolendo la memoria invece di rafforzarla.
+image_subjects:
+  - it:Fedro
+  - en:Phaedrus (dialogue)
+  - en:Plato
+image:
+  key: bc3c1513d266dbec7e323a3b.webp
+  w: 486
+  h: 790
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Phaedrus_Fabulist_1745_engraving.jpg
+  article: it:Fedro
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z

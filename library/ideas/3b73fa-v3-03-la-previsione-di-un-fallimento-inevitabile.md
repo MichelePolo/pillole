@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché una previsione del tipo "l'azienda coprirà i costi o non li coprirà" non ha valore?
   a: Perché è vera per definizione e non può essere smentita dai fatti, quindi non dice nulla sul futuro.
+image_subjects:
+  - en:Tautology (logic)
+image_miss: "voce senza immagine libera: en:Tautology (logic), e voce senza immagine libera: it:Tautologia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.519Z

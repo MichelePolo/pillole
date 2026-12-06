@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quali sono le tre fasi con cui, secondo Granata, il capitalismo trasforma il turismo?
   a: Allargare il mercato, differenziarlo e segmentarlo, infine alzare di fascia l'offerta fino all'esclusività.
+image_subjects:
+  - en:Mass tourism
+  - it:Resort
+image:
+  key: b1f639a97b8074d758ff642e.webp
+  w: 800
+  h: 533
+  credit: Terabass
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg
+  article: en:Tourism
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.172Z

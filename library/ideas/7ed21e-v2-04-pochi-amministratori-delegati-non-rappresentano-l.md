@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che i CEO delle aziende di IA non abbiano legittimità per decidere sul futuro dell'umanità?
   a: Perché non sono stati selezionati per questo ruolo e il loro potere deriva solo da risorse economiche e hardware.
+image_subjects:
+  - en:Sam Altman
+  - en:OpenAI
+image:
+  key: 8188cbf5d14705fe8f88c0f7.webp
+  w: 390
+  h: 520
+  credit: 首相官邸ホームページ
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg
+  article: en:Sam Altman
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

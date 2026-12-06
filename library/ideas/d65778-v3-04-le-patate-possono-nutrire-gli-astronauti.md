@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le patate coltivate sulla Luna simulata sono considerate sicure da mangiare?
   a: Perché mantengono i valori nutrizionali e non mostrano un aumento significativo di glicoalcaloidi tossici.
+image_subjects:
+  - it:Patata
+  - en:Potato
+image:
+  key: 4580d3704a913573c4d22480.webp
+  w: 800
+  h: 1067
+  credit: 4028mdk09
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Mannheim.jpg
+  article: it:Solanum tuberosum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.116Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può diventare la filologia quando viene usata come finzione?
   a: Invenzione narrativa e avventura fantastica, come accade nel racconto di Baldini.
+image_subjects:
+  - it:Manoscritto ritrovato
+  - en:Found manuscript
+  - it:Filologia
+image:
+  key: 78fd63bb3a5de5dfee35ceee.webp
+  w: 532
+  h: 768
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aveu_Ren%C3%A9_3.jpg
+  article: it:Filologia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

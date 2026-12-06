@@ -22,6 +22,17 @@ quiz:
   a: Perché la media attenua l'effetto di pochi shard lenti, che invece determinano la coda complessiva del cluster.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Computer cluster
+  - en:Data center
+image:
+  key: 2beaa4f90b52cbe6f92e7150.webp
+  w: 800
+  h: 543
+  credit: MEGWARE Computer GmbH
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:MEGWARE.CLIC.jpg
+  article: en:Computer cluster
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.261Z

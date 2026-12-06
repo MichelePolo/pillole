@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autonomia operativa di un agente richiede più trasparenza rispetto a un chatbot?
   a: Perché un agente compie azioni con conseguenze reali e spesso irreversibili, quindi deve essere controllabile e in grado di spiegare il proprio operato.
+image_subjects:
+  - it:Agente intelligente
+  - en:Intelligent agent
+image_miss: "it:Agente intelligente: immagine già usata da un'idea della stessa fonte · en:Intelligent agent: immagine già usata da 3 idee"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.336Z

@@ -20,6 +20,11 @@ quiz:
   a: Perché i raggi gamma ad alta energia vengono assorbiti durante il viaggio, mentre quelli a bassa energia possono percorrere distanze molto maggiori.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Raggio gamma
+  - it:Cherenkov Telescope Array
+  - it:Astronomia dei raggi gamma
+image_miss: "immagine troppo piccola (250 px): Γ_Decay.png · it:Cherenkov Telescope Array: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Astronomia dei raggi gamma"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.068Z

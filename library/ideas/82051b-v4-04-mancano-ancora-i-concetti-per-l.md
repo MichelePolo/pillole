@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa dovrebbe spiegare una teoria dell’apprendimento dei modelli linguistici?
   a: Quando riescono, con quale efficienza e quando falliscono.
+image_subjects:
+  - it:Fisica statistica
+  - it:Entropia (termodinamica)
+  - it:Apprendimento automatico
+image_miss: "voce senza immagine libera: it:Fisica statistica, e voce senza immagine libera: en:Statistical mechanics · it:Entropia (termodinamica): immagine già usata da un'idea della stessa fonte · it:Apprendimento automatico: immagine già usata da 3 idee"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.262Z

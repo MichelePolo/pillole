@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché un output che è solo un numero può essere più rischioso di una spiegazione testuale?
   a: Perché un numero senza motivazioni può nascondere pregiudizi del modello che non si riescono a individuare né a correggere.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.951Z

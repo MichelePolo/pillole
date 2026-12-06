@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la gratitudine verso i reduci non si traduceva automaticamente in aiuti concreti?
   a: Perché l'onore simbolico non implicava un sostegno materiale, e molti datori di lavoro non li assumevano considerandoli inabili.
+image_subjects:
+  - it:The New York Times
+  - it:Guerra di secessione americana
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.001Z

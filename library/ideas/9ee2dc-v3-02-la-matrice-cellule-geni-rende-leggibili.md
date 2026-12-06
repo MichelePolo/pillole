@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Cosa rappresentano le righe e le colonne della matrice di dati single-cell?
   a: Le righe sono le cellule sequenziate e le colonne sono i geni.
+image_subjects:
+  - en:Single-cell sequencing
+image_miss: "voce senza immagine libera: en:Single-cell sequencing"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.461Z

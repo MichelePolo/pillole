@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che effetto può avere l'uscita di pazienti da uno studio sul beneficio stimato di una terapia?
   a: Se a uscire sono i pazienti in condizioni migliori, il beneficio può risultare sovrastimato.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

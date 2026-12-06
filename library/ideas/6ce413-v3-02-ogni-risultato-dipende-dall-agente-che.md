@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'approccio consequenzialista relativo all'agente, Abe dovrebbe preferire che Bert e Carl rompano le promesse invece di romperla lui?
   a: Perché Abe ha una responsabilità speciale per le proprie promesse, che non ha per ciò che fanno gli altri.
+image_subjects:
+  - it:Consequenzialismo
+  - en:Consequentialism
+image_miss: "voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism · voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

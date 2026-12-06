@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Da dove derivano, secondo la fonte, le definizioni legali così precise di termini come relitto galleggiante e merce gettata in mare?
   a: Dalle liti dei tribunali su chi potesse tenere i beni, risolte caso dopo caso.
+image_subjects:
+  - en:Shipwreck
+  - en:Maritime salvage
+  - en:Jettison
+image:
+  key: 7e0c2ace2d7bd8187ac410c9.webp
+  w: 800
+  h: 600
+  credit: Wollex
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg
+  article: en:Shipwreck
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.032Z

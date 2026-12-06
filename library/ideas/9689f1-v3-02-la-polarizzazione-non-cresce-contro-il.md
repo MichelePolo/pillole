@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano i dati sulla polarizzazione tra partiti sull'asse stato-mercato?
   a: Non mostrano una tendenza alla crescita della polarizzazione, nonostante la percezione comune suggerisca il contrario.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.347Z

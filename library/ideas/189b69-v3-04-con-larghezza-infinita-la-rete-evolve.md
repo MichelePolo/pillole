@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché una rete di larghezza infinita può essere trattata come un modello lineare durante l'addestramento?
   a: Perché l'approssimazione di Taylor al primo ordine intorno ai parametri iniziali, con kernel costante, rende la dinamica dell'output lineare e risolvibile in forma chiusa.
+image_subjects:
+  - en:Neural tangent kernel
+  - it:Rete neurale artificiale
+  - en:Taylor series
+image:
+  key: b610d7d361e03eb533039136.webp
+  w: 800
+  h: 800
+  credit: IkamusumeFan
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sintay_SVG.svg
+  article: en:Taylor series
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.364Z

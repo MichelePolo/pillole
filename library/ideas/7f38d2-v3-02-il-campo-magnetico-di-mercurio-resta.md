@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché il campo magnetico di Mercurio è considerato un'anomalia rispetto alle attese?
   a: Perché è spostato di quasi 500 chilometri dal centro del pianeta, e la causa di questo spostamento non è ancora nota.
+image_subjects:
+  - en:Magnetosphere of Mercury
+  - en:Mercury (planet)
+image:
+  key: 66db16f11c689e8dc9c1aede.webp
+  w: 800
+  h: 564
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mercury_Magnetic_Field_NASA.jpg
+  article: en:Mercury's magnetic field
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.997Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali dinamiche sociali hanno mostrato i cani liberi negli studi citati?
   a: Preferenze tra individui, gerarchie, regole per le risorse e cooperazione per difendere il territorio e allevare i cuccioli.
+image_subjects:
+  - it:Cane
+  - en:Dog behavior
+  - en:Dog
+image:
+  key: 95ed4279a9a8b78e3d3c4528.webp
+  w: 800
+  h: 661
+  credit: Nipou
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lorenz_emotions.png
+  article: en:Dog behavior
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.912Z

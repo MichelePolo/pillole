@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Per quale canale l'alta velocità può favorire l'innovazione in un territorio?
   a: Facilitando gli incontri tra persone, quindi la circolazione delle idee e le collaborazioni tra inventori.
+image_subjects:
+  - it:Stazione di Reggio Emilia Mediopadana
+  - it:Alta velocità ferroviaria
+  - en:High-speed rail
+image_miss: "it:Stazione di Reggio Emilia Mediopadana: immagine già usata da un'idea della stessa fonte · it:Alta velocità ferroviaria: immagine già usata da un'idea della stessa fonte · en:High-speed rail: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.106Z

@@ -20,6 +20,10 @@ quiz:
   a: Quando, nei mondi vicini in cui la si forma, la credenza risulta vera.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Epistemic modal logic
+  - en:Safety (epistemology)
+image_miss: "voce senza immagine libera: en:Epistemic modal logic, e voce senza immagine libera: it:Logica modale epistemica · voce inesistente: en:Safety (epistemology)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.746Z

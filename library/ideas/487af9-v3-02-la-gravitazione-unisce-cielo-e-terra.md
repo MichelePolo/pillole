@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché la legge di gravitazione di Newton è considerata una svolta?
   a: Perché mostra che le stesse leggi governano il moto delle cose terrestri e dei corpi celesti, superando la distinzione tra i due mondi.
+image_subjects:
+  - en:Newton's law of universal gravitation
+  - it:Isaac Newton
+  - en:Isaac Newton
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.901Z

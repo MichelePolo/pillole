@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché l'approccio antiquario dell'Ottocento fu considerato superato dai nuovi storici?
   a: Perché appariva non scientifico, con fonti e testimonianze accettate senza un vaglio rigoroso.
+image_subjects:
+  - en:Historiography
+image_miss: "voce senza immagine libera: en:Historiography, e voce senza immagine libera: it:Storiografia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.203Z

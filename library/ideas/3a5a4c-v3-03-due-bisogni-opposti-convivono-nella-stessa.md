@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il nucleo dell'esperienza di chi ha sia autismo sia ADHD, secondo l'autrice?
   a: Il senso di due sé in conflitto, con bisogni opposti di ordine e di novità che si alternano continuamente.
+image_subjects:
+  - en:Autism
+  - en:Attention deficit hyperactivity disorder
+image_miss: "en:Autism: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Attention deficit hyperactivity disorder, e voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.668Z

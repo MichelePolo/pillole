@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che fermare lo sviluppo dell'IA non sia una scelta priva di rischi?
   a: Perché il ritardo del progresso può far morire persone che avrebbero potuto essere salvate dalle scoperte scientifiche.
+image_subjects:
+  - it:Moratoria sull'intelligenza artificiale
+  - "en:Pause Giant AI Experiments: An Open Letter"
+image_miss: "voce inesistente: it:Moratoria sull'intelligenza artificiale · voce senza immagine libera: en:Pause Giant AI Experiments: An Open Letter"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.238Z

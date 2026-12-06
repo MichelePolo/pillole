@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché gli additivi che riducono il particolato sono difficili da usare nella pratica?
   a: Perché nelle stesse prove spesso aumentano gli ossidi di azoto, fino a circa il 68%.
+image_subjects:
+  - en:Quantum dot
+  - it:Motore diesel
+  - it:Particolato
+image:
+  key: 184a340d9324e28758b17484.webp
+  w: 800
+  h: 1212
+  credit: Reichspatentamt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lumbar_patent_dieselengine.jpg
+  article: it:Motore Diesel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.376Z

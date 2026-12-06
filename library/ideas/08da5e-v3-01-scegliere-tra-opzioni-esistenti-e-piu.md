@@ -20,6 +20,11 @@ quiz:
   a: Perché generare la soluzione ottimale richiede di considerare l'intera sequenza di decisioni, mentre scegliere tra alternative già pronte è un compito molto più semplice.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Automated planning and scheduling
+  - it:Intelligenza artificiale
+  - en:AlphaGo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.474Z

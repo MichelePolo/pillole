@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa è cambiato con l'AI rispetto al passato, secondo l'autore?
   a: Le reimplementazioni sono diventate molto più veloci ed economiche da realizzare.
+image_subjects:
+  - en:GitHub Copilot
+  - en:Generative artificial intelligence
+image:
+  key: 6b146bbe14613e6bae107ae7.webp
+  w: 800
+  h: 533
+  credit: Left intentionally blank
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Space_opera_1_%E2%80%93_Midjourney_%E2%80%93_Jason_M._Allen_%E2%80%93_Colorado_State_Fair_Fine_Arts_Competition_entrant.jpg
+  article: en:Generative AI
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.701Z

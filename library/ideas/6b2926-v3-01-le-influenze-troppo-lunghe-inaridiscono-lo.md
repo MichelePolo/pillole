@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Cioran, il rifiuto di un maestro può essere un segno di salute?
   a: Perché nasce da un'esigenza interiore profonda e permette al discepolo di diventare se stesso.
+image_subjects:
+  - it:Emil Cioran
+  - it:Dario Bellezza
+image:
+  key: 9f570a90e9f02157431e7c1c.webp
+  w: 800
+  h: 1062
+  credit: Photographer of Keyston agency/Getty Images before Rivarol Premium. Photo taken in the last years of Cioran's life-in…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cioran_in_Romania.jpg
+  article: it:Emil Cioran
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.885Z

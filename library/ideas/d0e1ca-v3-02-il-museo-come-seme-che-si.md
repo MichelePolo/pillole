@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il museo non può più essere identificato solo con il suo edificio?
   a: Perché si espande oltre i propri confini fisici, coinvolgendo la città, gli spazi satellite e il pubblico.
+image_subjects:
+  - it:Museo
+  - en:Museum
+  - it:Paolo Fabbri
+image:
+  key: b51bfe2e47e8d5b775bb3662.webp
+  w: 800
+  h: 600
+  credit: LuisCG11
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg
+  article: en:Museum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

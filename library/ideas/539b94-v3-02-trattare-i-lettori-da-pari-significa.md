@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Secondo Becca Rothfeld, che cosa significa trattare i lettori come intellettuali pari?
   a: Chiedere loro di confrontarsi con libri difficili invece di assicurare che la letteratura sia facile.
+image_subjects:
+  - it:Critica letteraria
+  - en:Literary criticism
+image_miss: "voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce senza immagine libera: en:Literary criticism, e voce senza immagine libera: it:Critica letteraria"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.914Z

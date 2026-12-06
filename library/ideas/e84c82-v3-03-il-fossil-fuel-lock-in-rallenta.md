@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cos'è il fossil fuel lock-in nel contesto dei data center?
   a: È la situazione in cui la domanda continua di energia dei server mantiene in funzione le fonti fossili, rallentando la transizione ecologica.
+image_subjects:
+  - it:Data center
+  - it:Centrale a gas
+  - it:Combustibile fossile
+image:
+  key: f0bfab6c1ae4ea9f67943334.webp
+  w: 800
+  h: 533
+  credit: Ailura, CC BY-SA 3.0 AT
+  license: CC BY-SA 3.0 at
+  page: https://commons.wikimedia.org/wiki/File:20190621_Thei%C3%9F_2834.jpg
+  article: it:Centrale a gas
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra accesso alla coscienza e coscienza fenomenica?
   a: L'accesso riguarda l'informazione che una persona può riferire e usare, mentre la coscienza fenomenica riguarda l'esperienza soggettiva, perché si prova qualcosa.
+image_subjects:
+  - en:Consciousness
+  - it:Coscienza
+  - it:Corteccia cerebrale
+image:
+  key: f0eacc0387c5b20c448ff505.webp
+  w: 800
+  h: 1162
+  credit: Robert Fludd
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:RobertFuddBewusstsein17Jh.png
+  article: en:Consciousness
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.030Z

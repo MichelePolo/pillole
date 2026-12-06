@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce l'analisi genetica sul metabolismo di LUCA?
   a: Che LUCA dipendeva da altre cellule e faceva parte di un ecosistema, quindi non viveva da solo.
+image_subjects:
+  - en:Last universal common ancestor
+  - it:Origine della vita
+image:
+  key: 049db40030bfb28e112f0297.webp
+  w: 800
+  h: 458
+  credit: User:Crion
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Phylogenetic_Tree_of_Life.png
+  article: en:Last universal common ancestor
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

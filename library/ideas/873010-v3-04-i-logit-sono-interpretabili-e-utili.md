@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa può rivelare la distribuzione di probabilità dei token successivi?
   a: Quanto il modello è sicuro o incerto a ogni passo, e quali sono i candidati alternativi, utile anche per sospettare allucinazioni.
+image_subjects:
+  - en:Logit
+  - en:Large language model
+image:
+  key: b021348f4765086b45ef0a11.webp
+  w: 800
+  h: 522
+  credit: Krishnavedala
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Logit.svg
+  article: en:Logit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.497Z

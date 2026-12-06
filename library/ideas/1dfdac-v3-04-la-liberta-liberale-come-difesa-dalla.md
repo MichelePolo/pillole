@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la tesi dell'autore sul rapporto tra liberalismo e disimpegno politico?
   a: Che una parte del liberalismo ha identificato la libertà con la difesa dalla politica, presentando il disimpegno come virtù.
+image_subjects:
+  - en:Friedrich Hayek
+  - en:The Road to Serfdom
+  - en:Liberalism
+image:
+  key: 1c210b7ce53c3273352fe747.webp
+  w: 576
+  h: 720
+  credit: The original uploader was DickClarkMises at English Wikipedia .
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg
+  article: en:Friedrich Hayek
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.719Z

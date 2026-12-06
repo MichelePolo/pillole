@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa succede, secondo l'autore, quando una parola come 'fresco' resta separata dalla cosa che dovrebbe indicare?
   a: La parola si svuota di significato e finisce per non designare più nulla di preciso.
+image_subjects:
+  - it:Fresco (alimentazione)
+  - en:Semiotics
+image_miss: "voce inesistente: it:Fresco (alimentazione) · voce senza immagine libera: en:Semiotics, e voce senza immagine libera: it:Semiotica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.601Z

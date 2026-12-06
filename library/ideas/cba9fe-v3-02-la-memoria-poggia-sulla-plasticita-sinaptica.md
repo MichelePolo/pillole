@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la plasticità sinaptica è legata alla memoria?
   a: Perché è la proprietà neurobiologica che sta alla base del fenomeno della memoria e dell'apprendimento.
+image_subjects:
+  - it:Plasticità sinaptica
+  - it:Memoria
+  - it:Apprendimento
+image:
+  key: 59e2ff637883ff93f749acf0.webp
+  w: 800
+  h: 796
+  credit: Seudo
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
+  article: it:Memoria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.393Z

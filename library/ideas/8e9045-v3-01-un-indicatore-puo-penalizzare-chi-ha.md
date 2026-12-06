@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché due famiglie con lo stesso reddito imponibile possono avere Isee diversi?
   a: Perché l'Isee applica deduzioni differenziate per fonte di reddito e numero di percettori, che si sovrappongono alle detrazioni già previste dall'Irpef.
+image_subjects:
+  - it:Indicatore della situazione economica equivalente
+  - it:Imposta sul reddito delle persone fisiche
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.003Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un meccanismo di prelievo imprevedibile può spingere le aziende a ritardare il lancio dei farmaci?
   a: Perché le aziende devono accantonare risorse per un'obbligazione incerta e possono scegliere di non esporsi lanciando il prodotto subito.
+image_subjects:
+  - it:Spesa farmaceutica
+  - en:Pharmaceutical industry
+  - it:Farmaco
+image:
+  key: d6d0d7aeba6ee9265f2784c3.webp
+  w: 800
+  h: 535
+  credit: The U.S. Food and Drug Administration
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Inspecting_a_Drug_Manufacturer_(FDA034)_(6982162417).jpg
+  article: en:Pharmaceutical industry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.145Z

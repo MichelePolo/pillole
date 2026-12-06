@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Secondo Porfirio, che cosa può condurre l'anima intellettiva alla salvezza?
   a: Solo la filosofia, mentre i riti e la teurgia possono purificare al massimo la parte spirituale dell'anima.
+image_subjects:
+  - en:Porphyry (philosopher)
+  - en:Iamblichus
+  - en:Theurgy
+image:
+  key: 9999b42ba6d87bd1306071f1.webp
+  w: 631
+  h: 944
+  credit: Pierre Mussard
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Iamblichus_Chalcidensis.png
+  article: en:Iamblichus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

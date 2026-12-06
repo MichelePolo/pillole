@@ -20,6 +20,16 @@ anchor_check: missing
 quiz:
   q: Perché addestrare un autoencoder a ricostruire input corrotti lo rende più robusto?
   a: Perché per riparare l'input deve apprendere le relazioni tra molte dimensioni, anziché affidarsi a una sola, costruendo così una rappresentazione più solida.
+image_subjects:
+  - en:Autoencoder
+image:
+  key: 978f58afb96a6763152c2482.webp
+  w: 800
+  h: 728
+  credit: Michela Massi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png
+  article: en:Autoencoder
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.278Z

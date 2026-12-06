@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, in un gioco con puntate obbligatorie, evitare sempre il rischio può essere una strategia perdente?
   a: Perché le puntate obbligatorie erodono i gettoni a poco a poco, e quando arriva una mano buona non se ne hanno abbastanza per approfittarne.
+image_subjects:
+  - it:Poker
+  - en:Poker
+image:
+  key: 802334baeec30c768da61fb2.webp
+  w: 528
+  h: 301
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cards_royalflushhearts.jpg
+  article: it:Poker
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.594Z

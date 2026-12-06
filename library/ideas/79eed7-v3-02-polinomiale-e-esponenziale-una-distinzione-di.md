@@ -20,6 +20,10 @@ anchor_check: near
 quiz:
   q: Perché un algoritmo polinomiale batte sempre uno esponenziale per input grandi?
   a: Perché la crescita esponenziale supera qualunque crescita polinomiale quando n diventa grande, indipendentemente dalle costanti in gioco.
+image_subjects:
+  - it:Complessità computazionale
+  - en:Computational complexity theory
+image_miss: "voce senza immagine libera: it:Teoria della complessità computazionale, e voce senza immagine libera: en:Computational complexity theory · voce senza immagine libera: en:Computational complexity theory, e voce senza immagine libera: it:Teoria della complessità computazionale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.261Z

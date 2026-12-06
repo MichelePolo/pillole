@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste la costruzione di nicchia?
   a: Gli organismi modellano il proprio ambiente creando nicchie ecologiche che a loro volta esercitano pressioni selettive su di essi.
+image_subjects:
+  - it:Costruzione di nicchia
+  - it:Diga
+  - it:Castoro
+image:
+  key: 0739e931d0a49b2847ed7242.webp
+  w: 800
+  h: 600
+  credit: User:IlyaHaykinson
+  license: CC BY-SA 1.0
+  page: https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Tierra_del_Fuego.jpg
+  article: it:Costruzione di nicchia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

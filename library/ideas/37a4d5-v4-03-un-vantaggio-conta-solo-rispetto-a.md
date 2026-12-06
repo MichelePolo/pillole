@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché un vantaggio misurato contro un gruppo di confronto debole non si può generalizzare?
   a: Perché il confronto può non rappresentare tutte le terapie disponibili né tutti i pazienti, quindi il vantaggio potrebbe cambiare.
+image_subjects:
+  - en:Clinical trial
+  - it:Sperimentazione clinica
+  - en:Randomized controlled trial
+image:
+  key: 3714b475c370067654c47a9a.webp
+  w: 800
+  h: 1132
+  credit: NIAID
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg
+  article: en:Clinical trial
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.321Z

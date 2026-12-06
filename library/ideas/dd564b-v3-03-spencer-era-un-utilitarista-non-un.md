@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore non considera Spencer un libertario coerente?
   a: Perché abbandonò posizioni come quelle sul diritto alla terra e sul suffragio universale quando le valutò controproducenti per l'utilità generale.
+image_subjects:
+  - it:Herbert Spencer
+  - en:Herbert Spencer
+image_miss: "licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551).jpg · licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551)_(cropped).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.683Z

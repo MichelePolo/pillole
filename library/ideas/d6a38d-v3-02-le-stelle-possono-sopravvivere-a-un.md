@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la sopravvivenza della nana rossa nel sistema Welopōʻai è sorprendente?
   a: Perché la stella progenitrice avrebbe dovuto inghiottirla o portarla a una spirale mortale durante la sua espansione in gigante rossa.
+image_subjects:
+  - en:White dwarf
+  - en:Red dwarf
+image:
+  key: 3e28cfaf767beef2451729a3.webp
+  w: 369
+  h: 403
+  credit: NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by Bokus
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG
+  article: en:White dwarf
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.989Z

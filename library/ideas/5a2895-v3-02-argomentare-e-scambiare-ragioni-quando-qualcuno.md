@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quando una conversazione diventa argomentazione secondo il testo?
   a: Quando, dopo una affermazione, qualcuno chiede ulteriori ragioni a sostegno, o chi parla ritiene che serva una giustificazione.
+image_subjects:
+  - en:Argumentation theory
+  - it:Argomentazione
+image_miss: "licenza non ammessa (Public domain): Whatley.png · voce senza immagine libera: it:Argomentazione, e licenza non ammessa (Public domain): Whatley.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.056Z

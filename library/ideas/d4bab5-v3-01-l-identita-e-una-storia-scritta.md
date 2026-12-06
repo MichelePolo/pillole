@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Chi contribuisce alla costruzione della nostra identità personale?
   a: Le persone che ci conoscono e ci osservano, come genitori, amici e partner, custodendo ciascuna un frammento della nostra storia.
+image_subjects:
+  - en:Dan P. McAdams
+  - it:Identità personale
+  - it:Narrazione
+image:
+  key: c503c2d17ec9c9d0e4128967.webp
+  w: 648
+  h: 484
+  credit: ParentingPatch
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Narrative_Books_on_Library_Shelf.JPG
+  article: en:Narrative
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.313Z

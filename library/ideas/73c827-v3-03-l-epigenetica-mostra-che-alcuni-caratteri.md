@@ -21,6 +21,18 @@ quiz:
   a: Alcuni caratteri acquisiti durante la vita possono essere trasmessi alla discendenza attraverso meccanismi epigenetici che non alterano la sequenza del DNA.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Epigenetica
+  - it:Damigella spinosa del Pacifico
+  - it:Jean-Baptiste de Lamarck
+image:
+  key: 6ba5667f437430e5bf95b3ce.webp
+  w: 800
+  h: 544
+  credit: National Institutes of Health
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Epigenetic_mechanisms.png
+  article: it:Epigenetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo Marco Aurelio, ci aiuta davvero quando tutto il resto è fragile?
   a: La filosofia, cioè mantenere pura la ragione interiore e accettare gli eventi con serenità.
+image_subjects:
+  - it:Meditazioni (Marco Aurelio)
+  - it:Marco Aurelio
+  - it:Stoicismo
+image:
+  key: c97172dda0a70fa75de7923a.webp
+  w: 800
+  h: 1181
+  credit: Paolo Monti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg
+  article: it:Stoicismo
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

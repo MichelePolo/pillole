@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Che ruolo ha il feedback nel recupero attivo?
   a: Il feedback sulla risposta corretta rende il recupero attivo più efficace di studiare o testarsi senza ricevere riscontro.
+image_subjects:
+  - en:Testing effect
+  - en:Feedback
+  - en:Educational assessment
+image:
+  key: b8135a9f934da0cfa3caaee0.webp
+  w: 800
+  h: 373
+  credit: GliderMaven
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg
+  article: en:Feedback
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.065Z

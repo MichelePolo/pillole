@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una supernova fallita è difficile da individuare con i telescopi tradizionali?
   a: "Perché senza esplosione non c'è un improvviso aumento di luminosità: la stella semplicemente scompare."
+image_subjects:
+  - en:Black hole
+  - en:Supernova
+image:
+  key: bcb1eeb1f5c7b18897c20316.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg
+  article: en:Black hole
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.068Z

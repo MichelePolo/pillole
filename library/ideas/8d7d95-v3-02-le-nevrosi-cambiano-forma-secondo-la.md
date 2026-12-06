@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché le categorie diagnostiche di Beard riflettevano anche il contesto culturale del loro autore?
   a: Perché Beard attribuiva le nevrosi a caratteristiche nazionali, sociali e di classe, e considerava i jumpers esclusi dalla nervosità americana.
+image_subjects:
+  - en:George Miller Beard
+  - en:Neurasthenia
+  - en:Latah
+image_miss: "en:George Miller Beard: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Neurasthenia, e voce senza immagine libera: it:Esaurimento nervoso · voce senza immagine libera: en:Latah, e voce senza immagine libera: it:Latah"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.668Z

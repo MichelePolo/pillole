@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un difetto morale può diventare anche un difetto estetico?
   a: Perché può impedire al pubblico di rispondere come l'opera richiede, facendola fallire sul suo stesso terreno.
+image_subjects:
+  - en:Noël Carroll
+  - en:Aesthetics
+image:
+  key: 4fa2bcd139593e759c52c7e1.webp
+  w: 800
+  h: 1173
+  credit: Antonio Canova
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Le_tre_Grazie.jpg
+  article: it:Estetica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.310Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché si confrontano i casi appena sopra e appena sotto una soglia?
   a: Perché sono molto simili tra loro, quindi la differenza nei risultati si può attribuire con più fiducia alla soglia.
+image_subjects:
+  - en:Regression discontinuity design
+  - it:Regressione
+image:
+  key: 9d9efb0c3c2bee9cd755219c.webp
+  w: 800
+  h: 582
+  credit: PatrickButton
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:McCrary_(2008)_Density_Test_on_Data_from_Lee,_Moretti,_and_Butler_(2004).png
+  article: it:Disegni con regressione discontinua
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

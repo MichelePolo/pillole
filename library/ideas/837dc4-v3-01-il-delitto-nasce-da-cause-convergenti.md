@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, un omicidio non si spiega con una sola causa?
   a: Perché è il risultato di una molteplicità di causali convergenti che si intrecciano in un groviglio di fatti.
+image_subjects:
+  - it:Carlo Emilio Gadda
+  - it:Il pasticciaccio brutto de via Merulana
+  - it:Walter Siti
+image:
+  key: 0063a5bcc3a59cb80d522d07.webp
+  w: 416
+  h: 412
+  credit: . [d] oppia. [d] i.
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Walter_Siti.jpg
+  article: it:Walter Siti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.339Z

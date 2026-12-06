@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene importante poter eseguire l'AI in locale?
   a: Perché l'AI è troppo critica per essere lasciata solo come servizio fornito da altri, e il locale offre più libertà d'uso e di controllo.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da 57 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.431Z

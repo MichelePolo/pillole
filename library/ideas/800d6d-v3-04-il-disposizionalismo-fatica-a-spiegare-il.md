@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale dei tre problemi del disposizionalismo riguarda le persone che sbagliano sistematicamente?
   a: "Il problema dell'errore: se il significato coincidesse con le disposizioni, un errore sistematico dovrebbe essere considerato un altro significato e quindi corretto."
+image_subjects:
+  - en:Dispositionalism
+  - it:Saul Kripke
+  - it:Semantica
+image:
+  key: 2a94d4596ce5924d69a9e61d.webp
+  w: 800
+  h: 635
+  credit: Phlsph7
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Word,_object,_and_thought.svg
+  article: en:Semantics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

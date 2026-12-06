@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come vedeva Whitelaw Reid il reparto composizione del Tribune?
   a: Come un'organizzazione costosa e sovradimensionata, da ridurre per aumentare l'efficienza.
+image_subjects:
+  - en:Whitelaw Reid
+  - en:New-York Tribune
+  - en:Scientific management
+image:
+  key: b2fb34a384dc8c72931a0541.webp
+  w: 800
+  h: 953
+  credit: Mathew Benjamin Brady / Levin Corbin Handy
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Whitelaw_Reid_-_Brady-Handy.jpg
+  article: en:Whitelaw Reid
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.846Z

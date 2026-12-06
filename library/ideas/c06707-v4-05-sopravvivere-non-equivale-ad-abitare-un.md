@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché sopravvivere in dormienza per molto tempo non basta a rendere un ambiente abitabile per un organismo?
   a: Perché al risveglio l'organismo deve trovare condizioni adatte a vivere, non solo a sopravvivere in latenza.
+image_subjects:
+  - it:Tardigrado
+  - it:Marte (pianeta)
+image_miss: "it:Tardigrado: immagine già usata da un'idea della stessa fonte · licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.246Z

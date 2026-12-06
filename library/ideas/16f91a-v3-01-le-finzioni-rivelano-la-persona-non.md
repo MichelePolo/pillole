@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la recensione considera i trucchi di Fortune qualcosa di più di una semplice ridicolaggine?
   a: Perché, nella scrittura di Buchanan, quelle finzioni sono la prova di una persona, cioè dell'architettura interiore ed esteriore di un sé.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.758Z

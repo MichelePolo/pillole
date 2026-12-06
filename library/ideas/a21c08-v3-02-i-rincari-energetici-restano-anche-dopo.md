@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un calo del prezzo del gas non riporta subito i prezzi dei prodotti ai livelli precedenti?
   a: Perché il rincaro si trasmette lungo la filiera e i prezzi finali non tornano automaticamente indietro quando le quotazioni scendono.
+image_subjects:
+  - en:Inflation
+  - it:Petrolio
+  - en:Natural gas
+image:
+  key: c5a36e4a0eae49aad5b8b28a.webp
+  w: 800
+  h: 510
+  credit: Justin Liu ( JJLiu112 )
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:World_inflation_rate.png
+  article: en:Inflation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

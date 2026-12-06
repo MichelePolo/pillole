@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene utile far eseguire il QA manuale a un agente AI invece che saltarlo?
   a: Perché attività come i controlli manuali, l'esplorazione dell'uso reale e i test di integrazione complessi venivano spesso trascurate per vincoli di tempo o logistica, mentre un agente può eseguirle.
+image_subjects:
+  - en:Software testing
+  - it:Software testing
+  - en:Large language model
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.336Z

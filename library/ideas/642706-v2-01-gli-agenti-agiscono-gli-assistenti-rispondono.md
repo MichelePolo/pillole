@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue un agente di intelligenza artificiale da un assistente conversazionale?
   a: "L'agente prende l'iniziativa: si dà una strategia, scompone il compito e agisce autonomamente, mentre l'assistente risponde solo alle richieste."
+image_subjects:
+  - it:Agente intelligente
+  - en:Intelligent agent
+image:
+  key: 4d16876903df5956de45b34d.webp
+  w: 693
+  h: 336
+  credit: DaniDF1995 di Wikipedia in italiano
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Agente_intelligente.png
+  article: it:Agente intelligente
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.332Z

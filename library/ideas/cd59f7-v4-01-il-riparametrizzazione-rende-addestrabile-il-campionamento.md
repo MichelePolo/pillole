@@ -20,6 +20,17 @@ anchor_check: missing
 quiz:
   q: Perché la riparametrizzazione è necessaria per addestrare un VAE con il gradiente?
   a: Perché il campionamento è stocastico e non permette di propagare il gradiente; spostando la casualità in una variabile ausiliaria, il campionamento diventa una funzione deterministica dei parametri.
+image_subjects:
+  - en:Reparameterization trick
+  - en:Variational autoencoder
+image:
+  key: 53f902c403c45e809b63b9d0.webp
+  w: 800
+  h: 345
+  credit: EugenioTL
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:VAE_Basic.png
+  article: en:Variational autoencoder
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.276Z

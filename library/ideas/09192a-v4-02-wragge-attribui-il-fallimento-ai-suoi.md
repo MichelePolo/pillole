@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: A chi diede Wragge la colpa del fallimento dei cannoni a Charleville?
   a: Ai civili di Charleville che lo assistevano, secondo lui perché non avevano eseguito correttamente l'esperimento.
+image_subjects:
+  - en:Rainmaking
+  - en:Clement Lindley Wragge
+  - en:Charleville, Queensland
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.230Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo Simenon, lascia un segno più profondo di un'esperienza storica?
   a: L'atmosfera e la condizione che essa crea, più che i singoli fatti.
+image_subjects:
+  - it:Liegi
+  - it:Georges Simenon
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.190Z

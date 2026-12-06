@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale rischio politico viene attribuito all'allegoria nazionale in questi film?
   a: Avvicinarsi troppo al discorso etnonazionalista, finendo per diventare complice del fascismo che si intende criticare.
+image_subjects:
+  - en:Japanese New Wave
+  - it:Nagisa Ōshima
+image:
+  key: bc6a08350b4de9f0a86b07df.webp
+  w: 389
+  h: 519
+  credit: Rita Molnár
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Nagisa_Oshima_at_Cannes_in_2000.jpg
+  article: it:Nagisa Ōshima
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.523Z

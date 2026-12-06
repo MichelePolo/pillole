@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una rendita va trattata diversamente da una manipolazione?
   a: Perché una rendita non è un illecito e si affronta con un canone di concessione, mentre la manipolazione è un comportamento vietato da contrastare.
+image_subjects:
+  - en:Economic rent
+  - it:Diga
+image:
+  key: fc0d67959580f9577f7a54eb.webp
+  w: 800
+  h: 1217
+  credit: JJ Harrison
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Gordon_Dam.jpg
+  article: it:Diga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.276Z

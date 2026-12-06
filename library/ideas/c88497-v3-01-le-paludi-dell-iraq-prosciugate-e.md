@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le paludi del sud dell'Iraq hanno perso gran parte della loro ricchezza naturale, e cosa è successo dopo il 2003?
   a: Le opere idrauliche del regime le hanno prosciugate e impoverite, mentre dal 2003 le zone umide originali sono state ripristinate.
+image_subjects:
+  - en:Mesopotamian Marshes
+  - en:Ahwar of Southern Iraq
+  - en:Saddam Hussein
+image:
+  key: 23c050965af2d5a9f34cd229.webp
+  w: 800
+  h: 463
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Chibaish_Marches,_Iraq_-_An_Nasiriyah.jpg
+  article: en:Mesopotamian Marshes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.952Z

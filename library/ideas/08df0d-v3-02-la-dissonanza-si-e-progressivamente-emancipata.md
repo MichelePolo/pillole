@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la dodecafonia nasce dal progressivo uso della dissonanza?
   a: Perché l'accumulo di note estranee alla tonalità aveva portato al totale cromatico, rendendo necessario un nuovo metodo di organizzazione.
+image_subjects:
+  - it:Arnold Schönberg
+  - en:Arnold Schoenberg
+  - it:Dissonanza
+image:
+  key: 677e86085d8a5f3efe848655.webp
+  w: 800
+  h: 1014
+  credit: Man Ray
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg
+  article: en:Arnold Schoenberg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.928Z

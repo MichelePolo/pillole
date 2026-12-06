@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa indica il termine AGN feedback?
   a: Il processo con cui i buchi neri supermassicci influenzano la nascita di stelle e l'evoluzione della galassia ospite.
+image_subjects:
+  - en:Active galactic nucleus
+  - it:Buco nero
+  - en:Supermassive black hole
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.802Z

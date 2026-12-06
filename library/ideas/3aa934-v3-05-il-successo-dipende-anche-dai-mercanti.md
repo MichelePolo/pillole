@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il successo dell'impressionismo non dipese solo dal valore artistico delle opere?
   a: Perché mercanti e collezionisti, come Durand-Ruel, ne sostennero la diffusione e l'acquisto anche nei momenti di difficoltà.
+image_subjects:
+  - it:Paul Durand-Ruel
+  - it:Mary Cassatt
+image:
+  key: 8af73e3451f59a5a7437e436.webp
+  w: 800
+  h: 981
+  credit: Pierre-Auguste Renoir
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_113.jpg
+  article: it:Paul Durand-Ruel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

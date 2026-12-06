@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la cellula ha bisogno di continui meccanismi di riparazione del DNA?
   a: Perché il DNA è una molecola di lavoro esposta di continuo a danni, e senza riparazione l'informazione genetica non potrebbe restare stabile.
+image_subjects:
+  - en:DNA damage (naturally occurring)
+  - en:DNA
+  - en:DNA repair
+image:
+  key: 8b4d8a82da6c47ace37c9799.webp
+  w: 800
+  h: 793
+  credit: Zephyris
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png
+  article: en:DNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.235Z

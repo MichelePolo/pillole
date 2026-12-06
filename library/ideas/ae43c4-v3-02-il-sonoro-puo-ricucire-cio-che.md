@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale analogia psicologica propone l'autore per la sincronizzazione tra suono e immagine?
   a: "Il ricordo: sincronizzare suono e immagine equivale a ricordare chi ha detto che cosa e quando."
+image_subjects:
+  - en:Diegesis
+  - en:Sound film
+  - it:Film sonoro
+image:
+  key: ded2016e9ef8fadb44773422.webp
+  w: 354
+  h: 268
+  credit: L. Gaumont & Co
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gaumont1902.jpg
+  article: en:Sound film
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.658Z

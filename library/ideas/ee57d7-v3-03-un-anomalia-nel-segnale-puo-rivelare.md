@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come si può dedurre l’esistenza di un pianeta che non si vede direttamente?
   a: Costruendo un modello che combina transiti, durata e velocità radiale della stella, e verificando se un corpo invisibile spiega le anomalie osservate.
+image_subjects:
+  - en:Transit method
+  - it:Pianeta extrasolare
+  - en:Radial velocity
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

@@ -22,6 +22,18 @@ quiz:
   a: Perché ha permesso di usare algoritmi sviluppati per la crittografia, molto più efficienti per trovare vettori corti in un reticolo.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Pulsar
+  - en:Lattice (group)
+  - en:Lattice-based cryptography
+image:
+  key: 0f3be2ad3aea823c6822df54.webp
+  w: 800
+  h: 800
+  credit: NASA/CXC/SAO (X-Ray); NASA/JPL-Caltech (Infrared)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg
+  article: en:Pulsar
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.243Z

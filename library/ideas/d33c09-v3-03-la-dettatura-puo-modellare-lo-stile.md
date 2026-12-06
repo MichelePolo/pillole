@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che modo la dettatura avrebbe influito sullo stile tardo di Henry James?
   a: Liberandolo dalla fatica della scrittura a mano, gli avrebbe permesso frasi più lunghe e complesse, secondo alcuni studiosi.
+image_subjects:
+  - en:Henry James
+  - en:Typewriter
+image:
+  key: 093b6a731317e3fa1bcf6d22.webp
+  w: 800
+  h: 1000
+  credit: John Singer Sargent (died 1925)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Henry_James_by_John_Singer_Sargent_cleaned.jpg
+  article: en:Henry James
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.146Z

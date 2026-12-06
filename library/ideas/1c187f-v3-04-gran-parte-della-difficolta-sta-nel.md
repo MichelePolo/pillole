@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché molti genitori trovano difficile la matematica delle scuole primarie?
   a: Spesso il problema è il vocabolario nuovo, non concetti più complicati di prima.
+image_subjects:
+  - en:Math anxiety
+  - en:Chunking (psychology)
+  - en:Mathematics education
+image:
+  key: f987334ce82d9863ec71805f.webp
+  w: 800
+  h: 577
+  credit: Dr. Klaus Retzlaff
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg
+  article: en:Mathematics education
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

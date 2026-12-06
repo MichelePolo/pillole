@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: In che cosa la retribuzione si distingue dalla vendetta secondo Nozick?
   a: La vendetta comporta piacere per la sofferenza altrui, mentre la retribuzione può non avere alcun tono emotivo o accompagnarsi al piacere che la giustizia sia fatta.
+image_subjects:
+  - it:Giustizia retributiva
+  - en:Retributive justice
+image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.979Z

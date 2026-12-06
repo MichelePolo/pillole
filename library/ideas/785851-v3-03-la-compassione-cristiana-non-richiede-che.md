@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che cosa la compassione cristiana si distingue da quella tragica secondo l'autore?
   a: La compassione cristiana non dipende dal fatto che il sofferente meriti o no la sua pena, a differenza di quella tragica che presuppone l'innocenza della vittima.
+image_subjects:
+  - en:The Return of the Prodigal Son (Rembrandt)
+  - it:Parabola del figliol prodigo
+  - en:Parable of the Prodigal Son
+image:
+  key: 966c8716a58decc95c419a0c.webp
+  w: 800
+  h: 1044
+  credit: Rembrandt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg
+  article: en:The Return of the Prodigal Son (Rembrandt)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.337Z

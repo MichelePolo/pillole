@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'addestramento dei modelli di diffusione può essere efficiente?
   a: Perché si può calcolare direttamente il campione a un passo casuale t in forma chiusa, senza simulare tutti i passi intermedi.
+image_subjects:
+  - en:Diffusion model
+  - en:Markov chain
+  - it:Catena di Markov
+image:
+  key: 30bc9114ed61113437a9db24.webp
+  w: 800
+  h: 800
+  credit: Joxemai4
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Markovkate_01.svg
+  article: en:Markov chain
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.329Z

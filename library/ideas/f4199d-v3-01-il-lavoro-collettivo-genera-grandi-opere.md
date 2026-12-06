@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la produzione collaborativa di molti autori può arrivare a risultati che un singolo studioso non raggiunge?
   a: Perché il sapere condiviso da molti piccoli contributi si somma in un insieme più grande di quanto un solo autore possa produrre.
+image_subjects:
+  - en:Notes and Queries
+  - en:Oxford English Dictionary
+image:
+  key: 350d063e47745e5fda9a8c3c.webp
+  w: 800
+  h: 592
+  credit: Dan (mrpolyonymous on Flickr)
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg
+  article: en:Oxford English Dictionary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

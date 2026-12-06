@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una regola nata per proteggere i naufraghi poteva diventare pericolosa per loro?
   a: Perché premiava chi reclamava i beni, e quindi poteva incentivare a eliminare i superstiti.
+image_subjects:
+  - it:Enrico III d'Inghilterra
+  - en:Henry III of England
+image:
+  key: 1b1458923f606b08b602683e.webp
+  w: 800
+  h: 635
+  credit: Valerie McGlinchey
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Henry_III_funeral_head.jpg
+  article: it:Enrico III d'Inghilterra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.031Z

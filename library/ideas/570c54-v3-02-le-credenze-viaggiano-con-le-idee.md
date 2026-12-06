@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autrice, leggere una credenza di viaggio come un palinsesto?
   a: Significa riconoscervi strati di tradizioni diverse, migrate attraverso idee e imperi, anziché una sola origine.
+image_subjects:
+  - en:Sufism
+  - en:Ottoman Empire
+  - en:Qanoon-e-Islam
+image:
+  key: 54642600f734e1fd340b04ac.webp
+  w: 800
+  h: 1273
+  credit: Al-Ghazali
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Munqidh_min_al-dalal_(last_page).jpg
+  article: it:Sufismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

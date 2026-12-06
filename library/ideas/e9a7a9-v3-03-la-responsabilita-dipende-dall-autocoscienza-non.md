@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il determinismo non elimina, per Green, la responsabilità morale?
   a: Perché la responsabilità dipende dalla capacità di riflettere e valutare i propri desideri, non dall'indeterminismo causale.
+image_subjects:
+  - en:Thomas Hill Green
+  - en:Free will
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.830Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la deriva ermeneutica dalla semplice lettura mediata dall'IA?
   a: Nella deriva il lettore ottiene solo il resoconto del modello e non ricostruisce mai un'interpretazione propria che saprebbe difendere.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.984Z

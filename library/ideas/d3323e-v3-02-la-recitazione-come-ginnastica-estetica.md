@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Stebbins, si studiano le regole se sul palco vanno dimenticate?
   a: Perché la pratica studiata resta interiorizzata e guida il gesto senza bisogno di pensarci consapevolmente.
+image_subjects:
+  - en:Genevieve Stebbins
+  - en:François Delsarte
+image_miss: "licenza non ammessa (Public domain): Genevieve_Stebbins_Astley_1902.jpg · en:François Delsarte: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.134Z

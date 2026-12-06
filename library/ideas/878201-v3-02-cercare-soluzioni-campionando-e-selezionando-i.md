@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come fa una strategia evolutiva a migliorare le sue soluzioni nel tempo?
   a: Campiona candidati da una distribuzione, seleziona i migliori e aggiorna i parametri della distribuzione verso di essi, ripetendo il ciclo.
+image_subjects:
+  - it:Strategia evolutiva
+  - en:Evolution strategy
+image:
+  key: 4ead6d4a1ae524ebb92200f5.webp
+  w: 640
+  h: 480
+  credit: Pasimi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Estimation_of_Distribution_Algorithm_animation.gif
+  article: en:Evolution strategy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.907Z

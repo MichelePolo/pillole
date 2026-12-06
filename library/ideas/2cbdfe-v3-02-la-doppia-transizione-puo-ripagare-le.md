@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Il legame tra doppia transizione e risultati aziendali è una prova di causa ed effetto?
   a: No, è un'associazione positiva rilevata nello studio, non una dimostrazione definitiva di causa ed effetto.
+image_subjects:
+  - it:Piano Nazionale di Ripresa e Resilienza
+  - it:Transizione ecologica
+  - it:Sostenibilità
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.411Z

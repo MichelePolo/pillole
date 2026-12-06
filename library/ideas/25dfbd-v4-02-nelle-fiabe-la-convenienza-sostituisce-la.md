@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la morale della vita reale non basta per giudicare i personaggi delle fiabe?
   a: Perché la fiaba segue una regola di convenienza diversa dal giusto e sbagliato, in cui strega e Gretel rappresentano forze interiori più che persone.
+image_subjects:
+  - it:Ursula K. Le Guin
+  - it:Hänsel e Gretel
+  - en:Yin and yang
+image:
+  key: 25a055963cbaa7438088e321.webp
+  w: 800
+  h: 953
+  credit: Marian Wood Kolisch, Oregon State University Restored by Adam Cuerden
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg
+  article: it:Ursula K. Le Guin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

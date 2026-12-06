@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il risultato di Gold non equivale a un argomento sulla povertà dello stimolo?
   a: Perché nel modello di Gold ogni espressione della lingua compare prima o poi nell'input, quindi non c'è carenza di dati.
+image_subjects:
+  - en:Language identification in the limit
+  - it:Noam Chomsky
+  - it:Acquisizione del linguaggio
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.570Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché non basta sapere da dove proviene un componente software?
   a: Perché ciò che conta è se la funzione vulnerabile sia presente e raggiungibile nel prodotto consegnato.
+image_subjects:
+  - en:Software bill of materials
+  - en:Software supply chain
+  - en:Dependency (software)
+image:
+  key: 8f8887a11730385a0a867a4b.webp
+  w: 800
+  h: 698
+  credit: Евгений Мирошниченко
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:CouplingVsCohesion.svg
+  article: en:Coupling (computer programming)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.172Z

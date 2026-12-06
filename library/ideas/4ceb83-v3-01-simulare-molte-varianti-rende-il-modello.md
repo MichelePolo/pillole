@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché addestrare un modello su molti ambienti simulati casuali può aiutarlo a funzionare nel mondo reale?
   a: Perché il mondo reale viene visto come un campione della stessa ampia distribuzione di variazioni, quindi il modello generalizza.
+image_subjects:
+  - en:Domain randomization
+  - en:Sim-to-real transfer
+  - en:Robotics simulator
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.996Z

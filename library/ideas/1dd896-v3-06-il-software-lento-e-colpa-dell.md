@@ -22,6 +22,11 @@ quiz:
   a: Un'aspettativa diffusa che l'hardware risolva tutto, unita al rifiuto di ottimizzare il software, con la colpa scaricata sugli utenti e sui produttori di chip.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Software bloat
+  - en:Program optimization
+  - en:Moore's law
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.481Z

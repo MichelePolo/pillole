@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché è difficile distinguere nettamente le rappresentazioni di primo e di secondo ordine?
   a: Perché, guardando i meccanismi interni di un modello linguistico, la differenza tra rappresentare un concetto e rappresentare il proprio pensiero su quel concetto risulta sfumata, e forse lo è anche negli esseri umani.
+image_subjects:
+  - it:Introspezione
+image_miss: "voce senza immagine libera: it:Introspezione, e voce senza immagine libera: en:Introspection"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.663Z

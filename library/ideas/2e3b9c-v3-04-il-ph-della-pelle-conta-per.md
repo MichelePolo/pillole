@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Che effetto può avere un ambiente più basico sulla barriera cutanea?
   a: Può ridurre l'attività degli enzimi che formano i lipidi della barriera, indebolendo la protezione della pelle.
+image_subjects:
+  - it:Pelle
+  - en:Skin
+image:
+  key: 5c2cbf645ba4bfad8cb56752.webp
+  w: 800
+  h: 600
+  credit: Kilbad
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG
+  article: it:Pelle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.640Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la ricerca della verità è una giustificazione forte della libertà accademica nelle scienze naturali?
   a: Perché il progresso scientifico è cumulativo e richiede un'indagine aperta, libera da interferenze esterne.
+image_subjects:
+  - it:Libertà accademica
+  - it:Wilhelm von Humboldt
+image_miss: "voce inesistente: it:Libertà accademica · immagine troppo piccola (303 px): WilhelmvonHumboldt.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.864Z

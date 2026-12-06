@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché Simenon smise di scrivere romanzi, secondo l'autore?
   a: Perché l'ambizione di essere riconosciuto smise di coincidere con il piacere di scrivere.
+image_subjects:
+  - it:Georges Simenon
+  - it:Premio Nobel per la letteratura
+image:
+  key: d0d7b2f8f3859a46005423f8.webp
+  w: 800
+  h: 1067
+  credit: Jack de Nijs per Anefo / Anefo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Georges_Simenon_(1965).jpg
+  article: it:Georges Simenon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.190Z

@@ -22,6 +22,10 @@ quiz:
   a: Perché il lettore, specie se bambino o attivo, può reinterpretare o ribaltare il messaggio.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - it:Libro animato
+  - en:Movable book
+image_miss: "it:Libro animato: immagine già usata da un'idea della stessa fonte · en:Movable book: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.808Z

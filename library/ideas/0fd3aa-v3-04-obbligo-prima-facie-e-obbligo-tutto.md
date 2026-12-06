@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un obbligo prima facie e uno tutto considerato?
   a: Il primo è una ragione che pesa ma può essere superata, il secondo è l'obbligo che resta dopo aver considerato tutte le circostanze.
+image_subjects:
+  - it:Logica deontica
+  - en:Deontic logic
+  - en:Prima facie
+image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: en:Prima facie"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.220Z

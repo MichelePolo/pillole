@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Dove, secondo Schopenhauer, va cercata la via per l'essenza delle cose?
   a: Dentro di noi, nell'esperienza che abbiamo di noi stessi come volontà.
+image_subjects:
+  - it:Il mondo come volontà e rappresentazione
+  - en:The World as Will and Representation
+  - it:Arthur Schopenhauer
+image:
+  key: af993eeef5dff87260522d77.webp
+  w: 485
+  h: 777
+  credit: "Originally uploaded by User: (Transferred by Esculapio )"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Schop_welt_2ed.jpg
+  article: it:Il mondo come volontà e rappresentazione
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.862Z

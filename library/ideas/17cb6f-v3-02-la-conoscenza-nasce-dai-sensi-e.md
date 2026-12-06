@@ -20,6 +20,17 @@ quiz:
   a: I sensi forniscono i dati di partenza, che l'intelletto poi filtra e analizza fino ad accettare solo le affermazioni vere.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Saadia Gaon
+  - en:The Book of Beliefs and Opinions
+image:
+  key: 957795d496b72c6ed66f0e60.webp
+  w: 549
+  h: 768
+  credit: Moshe ben Maimon
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Guide_for_the_Perplexed_by_Maimonides.jpg
+  article: en:Saadia Gaon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

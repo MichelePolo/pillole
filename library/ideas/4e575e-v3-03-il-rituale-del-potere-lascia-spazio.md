@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale effetto ha la musica nel finale secondo l'autore?
   a: Rompe per un momento il ruolo ufficiale e apre uno spazio di incontro emotivo, senza cancellare le responsabilità.
+image_subjects:
+  - it:Fatherland (film)
+  - it:Johann Sebastian Bach
+  - it:Paweł Pawlikowski
+image:
+  key: 4a4532543d7e319ca8883db0.webp
+  w: 800
+  h: 1038
+  credit: Elias Gottlob Haussmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg
+  article: it:Johann Sebastian Bach
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.581Z

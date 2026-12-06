@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra governare il calo demografico e subirlo?
   a: Governarlo significa decidere in anticipo come usare le risorse liberate, mentre subirlo vuol dire lasciare che il bilancio segua passivamente la demografia.
+image_subjects:
+  - it:Scuola primaria
+  - it:Istruzione in Italia
+image:
+  key: 7bb7de3ca4b29e249754202b.webp
+  w: 800
+  h: 600
+  credit: User:Darwinek
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Czciesz_podstawowka_565.jpg
+  article: it:Scuola primaria
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.997Z

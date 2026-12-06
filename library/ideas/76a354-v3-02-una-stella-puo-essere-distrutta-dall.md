@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa fa esplodere una stella che ha catturato un buco nero primordiale?
   a: Il buco nero accresce massa fino a formare un disco di accrescimento, che genera getti relativistici il cui flusso di particelle gonfia un bozzolo di plasma caldissimo e distrugge la stella.
+image_subjects:
+  - en:Accretion disk
+  - en:Primordial black hole
+  - en:Black hole
+image:
+  key: a182d327a1f73cf0b7615741.webp
+  w: 800
+  h: 800
+  credit: NASA’s Goddard Space Flight Center/Jeremy Schnittman
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:BlackHoleMovementsmoother.gif
+  article: en:Accretion disk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.246Z

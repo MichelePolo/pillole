@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore dice che alcune lezioni esoteriche anticipavano la terapia cognitivo-comportamentale?
   a: Perché invitavano a osservare i pensieri e a correggere schemi mentali poco utili, come fa la terapia cognitivo-comportamentale.
+image_subjects:
+  - it:Epitteto
+  - it:Marco Aurelio
+  - it:Terapia cognitivo-comportamentale
+image:
+  key: c1733bf36fadbeda29410ac1.webp
+  w: 750
+  h: 1000
+  credit: Theodoor Galle
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Epictetus_from_L._Annaei_Senecae_philosophi_Opera,_1605,_title_page_detail.png
+  article: it:Epitteto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.071Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un trauma collettivo continua a generare nuove rappresentazioni cinematografiche?
   a: Perché nessuna immagine è stata abbastanza catartica da risolverlo iconograficamente, quindi il trauma resta aperto.
+image_subjects:
+  - it:Palazzo de La Moneda
+  - en:Chilean coup d'état
+  - it:Salvador Allende
+image:
+  key: 1df6c71e8563127470634d25.webp
+  w: 800
+  h: 605
+  credit: Dirk Jansz van Santen
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_089-CHILI.jpeg
+  article: en:List of Chilean coups d'état
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.881Z

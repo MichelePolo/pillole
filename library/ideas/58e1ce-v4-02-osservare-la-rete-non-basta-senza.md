@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'osservabilità da sola non basta a gestire la rete?
   a: Perché il gestore deve anche poter influenzare lo stato della rete, cioè avere controllabilità.
+image_subjects:
+  - en:Smart grid
+  - en:Electricity distribution
+image:
+  key: 419f94cf0ad4724a117dfdd7.webp
+  w: 800
+  h: 1067
+  credit: Novoklimov
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Electricity_pylons,_Ukraine_62.jpg
+  article: en:Electric power distribution
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

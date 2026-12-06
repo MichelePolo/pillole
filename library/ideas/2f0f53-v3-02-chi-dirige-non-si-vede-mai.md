@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rimprovera Miéville alle immagini delle persone filmate?
   a: Che mostrano la persona diretta ma non chi la dirige, cioè nascondono la regia che costruisce la scena.
+image_subjects:
+  - en:Ici et ailleurs
+  - it:Jean-Luc Godard
+  - en:Documentary film
+image:
+  key: 563a146b4d37b6e9901596ae.webp
+  w: 714
+  h: 594
+  credit: Robert J. Flaherty
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Robert_Flaherty_Nyla_1920.jpg
+  article: it:Documentario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.574Z

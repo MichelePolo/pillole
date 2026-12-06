@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché non si può supporre che i modelli del cervello migliorino con i dati come fanno i modelli linguistici?
   a: Perché la relazione tra quantità di dati neurali e prestazioni è sconosciuta e potrebbe essere diversa per ciascun tipo di dato.
+image_subjects:
+  - en:Neural network (machine learning)
+  - it:Rete neurale artificiale
+  - en:Scaling law
+image:
+  key: 0400834b9e12cdcaeb7cb9d3.webp
+  w: 800
+  h: 963
+  credit: Glosser.ca
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
+  article: en:Neural network (machine learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.353Z

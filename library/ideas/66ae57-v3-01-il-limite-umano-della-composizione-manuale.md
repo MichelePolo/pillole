@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il superamento dei duemila ems all'ora era considerato un evento straordinario?
   a: Perché sembrava un limite fisico impossibile da superare per un compositore umano.
+image_subjects:
+  - en:Typesetting
+  - en:Linotype machine
+  - en:Monotype Corporation
+image:
+  key: 71f721335ac8f6f8c6d822aa.webp
+  w: 800
+  h: 532
+  credit: Willi Heidelbach
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
+  article: en:Typesetting
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.833Z

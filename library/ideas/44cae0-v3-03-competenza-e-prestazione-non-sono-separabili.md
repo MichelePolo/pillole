@@ -22,6 +22,10 @@ quiz:
   a: Perché i dati reali sono inevitabilmente influenzati da errori, distrazioni e limiti di memoria, che servono a essere messi da parte per formulare una teoria.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Competenza linguistica
+  - en:Linguistic competence
+image_miss: "voce senza immagine libera: it:Competenza linguistica, e voce senza immagine libera: en:Linguistic competence · voce senza immagine libera: en:Linguistic competence, e voce senza immagine libera: it:Competenza linguistica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.569Z

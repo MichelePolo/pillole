@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Kirkbride riteneva utili le proiezioni con lanterna magica per i pazienti psichiatrici?
   a: Perché le immagini erano piacevoli da guardare e, secondo lui, aiutavano i pazienti a pensare in modo più razionale.
+image_subjects:
+  - en:Thomas Story Kirkbride
+  - en:Magic lantern
+  - en:Pennsylvania Hospital
+image:
+  key: a78bc7cc8e69d0f0211d2914.webp
+  w: 800
+  h: 1092
+  credit: Howard Russell Butler (1856 – 1934)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Story_Kirkbride_001.jpg
+  article: en:Thomas Story Kirkbride
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.191Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale segno distingue, secondo Lakatos, un programma di ricerca degenerativo?
   a: Aggiungere ipotesi ausiliarie per assorbire le anomalie senza aumentare il contenuto empirico né prevedere fatti nuovi.
+image_subjects:
+  - en:Research programme
+  - en:Imre Lakatos
+  - it:Sigmund Freud
+image_miss: "voce senza immagine libera: en:Research program · licenza non ammessa (No restrictions): Professor_Imre_Lakatos,_c1960s.jpg · it:Sigmund Freud: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.154Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera lo spiritismo ottocentesco e gli UFO del dopoguerra due fenomeni collegati?
   a: Perché condividono la stessa logica di rivelazione personale e diretta, spesso guidata da figure femminili, cambiando solo il luogo del contatto.
+image_subjects:
+  - it:Spiritismo
+  - it:Ufologia
+  - en:Spiritualism
+image:
+  key: 396cbacd1a03d7b3bc28b4ea.webp
+  w: 800
+  h: 636
+  credit: Ange Louis Janet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tables_Tournantes_-_L%27Illustration,_Paris,_14_May_1853_(page_1_crop).jpg
+  article: it:Spiritismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z

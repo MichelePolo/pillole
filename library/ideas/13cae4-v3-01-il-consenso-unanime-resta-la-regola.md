@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una maggioranza numerica di Paesi non basta per approvare una decisione nell'UNFCCC?
   a: Perché la consuetudine richiede l'accordo unanime di tutti i Paesi membri, senza obiezioni formali.
+image_subjects:
+  - en:United Nations Framework Convention on Climate Change
+  - en:Conference of the Parties
+image:
+  key: 8c571b181d11b78578af619c.webp
+  w: 800
+  h: 600
+  credit: Vicente G. Cajilig, Jr. / Living Laudato Si' Philippines
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Living_Laudato_Si%27_Philippines_intervention_at_COP27_Catholic_Actors_meeting_with_the_Holy_See_delegation.jpg
+  article: en:United Nations Framework Convention on Climate Change
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.616Z

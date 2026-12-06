@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché trovare un precedente non rende accettabile la morte di Antigone?
   a: Perché collocare un fatto dentro uno schema noto serve a renderlo comprensibile, ma non lo rende normale, razionale o accettabile.
+image_subjects:
+  - it:Antigone (Sofocle)
+  - it:Coro (teatro)
+image_miss: "it:Antigone (Sofocle): immagine già usata da un'idea della stessa fonte · voce inesistente: it:Coro (teatro)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.358Z

@@ -21,6 +21,10 @@ quiz:
   a: Nel primo caso l'informazione viene eliminata; nel secondo resta esistente ma non può essere ottenuta, con costi e flessibilità diversi.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Right to be forgotten
+  - en:Data erasure
+image_miss: "voce senza immagine libera: en:Right to be forgotten, e voce senza immagine libera: it:Diritto all'oblio · voce senza immagine libera: en:Data erasure"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.939Z

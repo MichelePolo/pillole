@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Per l'autore, cosa spiega la nascita dello Stato secondo la teoria della conquista?
   a: Il dominio politico diretto, cioè il monopolio della violenza esercitato da una banda armata guidata da un capo militare, non il surplus di risorse.
+image_subjects:
+  - en:Conquest theory
+  - en:Origin of the state
+  - en:Max Weber
+image:
+  key: 588ba9ea0d01d597dcf07c10.webp
+  w: 800
+  h: 1095
+  credit: Ernst Gottmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg
+  article: en:Max Weber
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.400Z

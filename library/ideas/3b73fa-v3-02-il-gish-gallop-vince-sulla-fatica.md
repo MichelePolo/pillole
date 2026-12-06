@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il gish gallop riesce a sembrare convincente anche quando è pieno di errori?
   a: Perché produrre affermazioni false è economico, mentre confutarle una per una richiede molto più tempo e impegno, così chi risponde finisce per arrendersi.
+image_subjects:
+  - en:Gish gallop
+  - en:Denial-of-service attack
+image_miss: "voce senza immagine libera: en:Gish gallop, e voce senza immagine libera: it:Gish gallop · licenza non ammessa (LGPL): Stachledraht_DDos_Attack.svg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.519Z

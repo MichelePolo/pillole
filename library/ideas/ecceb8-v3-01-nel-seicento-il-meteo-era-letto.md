@@ -18,6 +18,16 @@ anchor_check: near
 quiz:
   q: Perché nel Seicento inglese un evento meteorologico straordinario veniva spesso letto come un segno morale?
   a: Perché si credeva che i fenomeni insoliti fossero interventi divini causati dall'immoralità umana e servissero a richiamare le persone alla virtù.
+image_subjects:
+  - en:Great Storm of 1703
+image:
+  key: c57df6b41e8ba41c5074b06a.webp
+  w: 800
+  h: 548
+  credit: William Rayner
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:British_fleet_sinking_in_the_sea_during_the_Great_Storm_in_1703_(cropped).jpg
+  article: en:Great storm of 1703
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.528Z

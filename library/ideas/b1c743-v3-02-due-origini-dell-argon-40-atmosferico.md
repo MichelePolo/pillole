@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Da quale processo radioattivo deriva la componente radiogenica dell'argon-40 atmosferico?
   a: Dal decadimento radioattivo del potassio-40 presente nei materiali rocciosi.
+image_subjects:
+  - en:Solar nebula
+  - it:Sistema solare
+  - en:Potassium-40
+image:
+  key: 4bffa7a2e0a4e0a66d8eb516.webp
+  w: 800
+  h: 600
+  credit: NASA/JPL-Caltech
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Mysterious_Case_of_the_Disappearing_Dust.jpg
+  article: en:Formation and evolution of the Solar System
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

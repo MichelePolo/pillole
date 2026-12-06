@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'ipotesi lipid first, la membrana sarebbe stata necessaria già nelle prime forme di vita?
   a: Perché senza un confine fisico che concentra le molecole, la chimica sarebbe troppo dispersa per assemblare sistemi complessi.
+image_subjects:
+  - it:Origine della vita
+  - it:Protocellula
+  - it:Lipidi
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.300Z

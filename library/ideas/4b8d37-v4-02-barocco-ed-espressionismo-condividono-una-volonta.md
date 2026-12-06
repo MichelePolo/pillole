@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accomuna, secondo Benjamin, barocco ed espressionismo?
   a: Entrambi sono animati da una volontà artistica instancabile più che dalla piena riuscita delle opere.
+image_subjects:
+  - it:Il bue squartato
+  - it:Walter Benjamin
+  - it:Espressionismo
+image:
+  key: 61a221b8c122df360733570a.webp
+  w: 750
+  h: 907
+  credit: Photo d'identité sans auteur, 1928
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walter_Benjamin_vers_1928.jpg
+  article: it:Walter Benjamin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.359Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Da quale organismo deriva la proteina che ha reso possibile l'optogenetica?
   a: Dall'alga verde unicellulare Chlamydomonas reinhardtii, che la usa per muoversi verso la luce.
+image_subjects:
+  - en:Channelrhodopsin
+  - it:Optogenetica
+  - en:Optogenetics
+image:
+  key: 67d51056b4a4196458ccabab.webp
+  w: 800
+  h: 566
+  credit: Guido4
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png
+  article: en:Optogenetics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.372Z

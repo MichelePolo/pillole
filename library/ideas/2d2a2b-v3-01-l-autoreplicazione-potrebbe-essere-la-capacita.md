@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché si ritiene che l'autoreplicazione sia centrale nell'origine della vita?
   a: Perché è la capacità di immagazzinare e copiare in modo affidabile l'informazione genetica, considerata la proprietà più essenziale della vita.
+image_subjects:
+  - en:Abiogenesis
+  - it:Origine della vita
+  - en:RNA world
+image:
+  key: 33aaebdee393c3c5e198bc4f.webp
+  w: 800
+  h: 450
+  credit: Chiswick Chap
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Origin_of_life_stages.svg
+  article: en:Abiogenesis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.582Z

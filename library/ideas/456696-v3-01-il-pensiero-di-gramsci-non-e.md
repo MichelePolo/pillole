@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Stuart Hall, Gramsci va letto come metodo e non come una raccolta di formule?
   a: Perché i suoi concetti non si possono trasferire direttamente al presente, mentre il suo modo di pensare i problemi può essere applicato a situazioni nuove.
+image_subjects:
+  - en:Stuart Hall
+  - it:Antonio Gramsci
+image_miss: "pagina di disambiguazione: en:Stuart Hall · licenza non ammessa (Public domain): Gramsci_(9_×_11).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.401Z

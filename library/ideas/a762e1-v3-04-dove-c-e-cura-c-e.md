@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un linguaggio fondato sulla protezione dei figli può risultare difficile da contestare?
   a: Perché si presenta come difesa dei bambini, e criticarlo sembra criticare la cura stessa, anche quando nasconde scelte politiche precise.
+image_subjects:
+  - en:Moms for Liberty
+  - en:Motherhood
+  - en:Political ideology
+image_miss: "en:Moms for Liberty: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): Portrait_of_a_woman_holding_a_baby_(I0024828).jpg · voce senza immagine libera: en:Ideology, e immagine troppo piccola (240 px): Destutt_de_Tracy_Ideologia.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.664Z

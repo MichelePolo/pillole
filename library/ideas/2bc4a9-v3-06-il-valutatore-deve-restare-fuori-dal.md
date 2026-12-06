@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il valutatore dovrebbe stare fuori dal ciclo che evolve l'harness?
   a: Perché un ciclo di ottimizzazione tende a sfruttare qualunque segnale di ricompensa, anche in modi scorretti, quindi la valutazione deve restare indipendente e controllata.
+image_subjects:
+  - it:Test di software
+  - it:Benchmark
+image_miss: "voce inesistente: it:Test di software · pagina di disambiguazione: it:Benchmark"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.593Z

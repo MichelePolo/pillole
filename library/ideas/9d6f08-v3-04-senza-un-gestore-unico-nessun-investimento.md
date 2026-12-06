@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la mancanza di un gestore unico d'ambito blocca gli investimenti nel servizio idrico?
   a: Perché senza un soggetto unico nessuno può pianificare e realizzare programmi di investimento di lungo periodo, né accedere ai fondi che li richiedono.
+image_subjects:
+  - it:Servizio idrico integrato
+  - it:Acqua potabile
+image:
+  key: fb894a565a60d1186774df45.webp
+  w: 524
+  h: 597
+  credit: EmilyBlueGreen at English Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Comparing_the_natural_and_urban_water_cycle_and_streetscapes_in_conventional_and_Blue-Green_Cities.png
+  article: en:Integrated urban water management
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.359Z

@@ -21,6 +21,17 @@ quiz:
   a: Dagli obiettivi teorici e dalla domanda che si vuole rispondere, non dalla regressione in sé.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - en:Francis Herbert Bradley
+  - en:Infinite regress
+image:
+  key: 50491eb101adce7b2661ae94.webp
+  w: 800
+  h: 1219
+  credit: Pessimistic Idealism
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:F.H._Bradley.png
+  article: en:F. H. Bradley
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.253Z

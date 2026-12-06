@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Rounsville, i movimenti casuali delle mani possono produrre ottiche migliori di quelle automatiche?
   a: Perché non seguono uno schema fisso e quindi non ripetono gli errori sistematici tipici delle lavorazioni automatiche.
+image_subjects:
+  - it:Telescopio riflettore
+  - en:Reflecting telescope
+image:
+  key: da72777b392df48e83bf1cd7.webp
+  w: 800
+  h: 587
+  credit: NASA/Tom Tschida
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SOFIA_2.5M_Primary_Mirror.jpg
+  article: en:Reflecting telescope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.130Z

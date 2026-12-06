@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un'allegoria che resiste all'interpretazione può restare significativa?
   a: Perché tiene aperta la domanda di senso invece di ridurre il testo a un messaggio univoco.
+image_subjects:
+  - en:The Adolescent (novel)
+  - it:Allegoria
+  - it:Fëdor Dostoevskij
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.980Z

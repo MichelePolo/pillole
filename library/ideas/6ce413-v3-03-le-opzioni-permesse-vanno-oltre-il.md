@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue le opzioni favorevoli all'agente da quelle sacrificali?
   a: Le opzioni favorevoli all'agente permettono di privilegiare i propri interessi rispetto al bene complessivo, mentre quelle sacrificali permettono di rinunciare ai propri interessi per aiutare gli altri.
+image_subjects:
+  - it:Consequenzialismo
+  - en:Consequentialism
+image_miss: "voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism · voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

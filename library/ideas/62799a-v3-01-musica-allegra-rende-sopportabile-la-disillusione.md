@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la musica gioiosa del pop-punk non contraddice i suoi testi pessimisti?
   a: Perché il contrasto trasforma la disillusione in qualcosa di condivisibile e lascia spazio alla speranza di un cambiamento.
+image_subjects:
+  - it:Pop punk
+  - en:Pop punk
+image_miss: "voce senza immagine libera: it:Pop punk, e voce senza immagine libera: en:Pop-punk · voce senza immagine libera: en:Pop-punk, e voce senza immagine libera: it:Pop punk"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.158Z

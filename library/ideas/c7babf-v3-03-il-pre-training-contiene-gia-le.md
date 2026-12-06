@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché pochi esempi bastano a un modello per iniziare a ragionare in modo complesso?
   a: Perché il pre-training, basato sulla sola previsione della parola successiva, ha già costruito le rappresentazioni necessarie al ragionamento.
+image_subjects:
+  - en:Large language model
+  - en:Reinforcement learning
+image_miss: "en:Large language model: immagine già usata da 12 idee · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.911Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa fa lo spettatore quando interpreta l'espressione di un volto?
   a: Vi proietta emozioni proprie, guidato dal contesto e da convenzioni di rappresentazione dei volti.
+image_subjects:
+  - it:Effetto Kulešov
+  - en:Kuleshov effect
+  - en:Facial expression
+image:
+  key: 3830ffdd000ebf1853a420e1.webp
+  w: 800
+  h: 638
+  credit: Assistant for LJP
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lars_Jacob_as_Comedy_%26_Tragedy_1972.JPG
+  article: it:Mimica facciale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.331Z

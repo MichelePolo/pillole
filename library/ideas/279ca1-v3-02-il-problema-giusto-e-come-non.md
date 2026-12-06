@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale cambio di domanda ha segnato la ricerca sull'origine della vita secondo la fonte?
   a: Dal chiedersi come produrre le molecole della vita al chiedersi come restringere il bacino molecolare fino a ciò che sopravvive.
+image_subjects:
+  - en:Abiogenesis
+  - it:Origine della vita
+image:
+  key: 33aaebdee393c3c5e198bc4f.webp
+  w: 800
+  h: 450
+  credit: Chiswick Chap
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Origin_of_life_stages.svg
+  article: en:Abiogenesis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

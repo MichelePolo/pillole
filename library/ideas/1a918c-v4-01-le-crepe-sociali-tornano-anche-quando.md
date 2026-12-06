@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché la crepa nel muro della casa viene letta come una metafora?
   a: Perché rappresenta una frattura sociale e strutturale del Libano, che ricompare nonostante i tentativi di ripararla.
+image_subjects:
+  - it:Libano
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.233Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Secondo Spaventa, perché il disaccordo tra filosofi è una manifestazione dell'amore per la verità?
   a: Perché chi ama la verità in una forma determinata non può accettare come vera una forma opposta, e la lotta tra queste forme ne è il modo necessario di manifestarsi.
+image_subjects:
+  - it:Bertrando Spaventa
+  - en:Bertrando Spaventa
+image:
+  key: ec4528390e003fd1f09dd5b6.webp
+  w: 438
+  h: 634
+  credit: Rieras
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bertrando_Spaventa_(cropped).jpg
+  article: it:Bertrando Spaventa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

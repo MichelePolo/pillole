@@ -22,6 +22,17 @@ quiz:
   a: Perché rendono rapidissimo creare codice che usa servizi a pagamento, facendo crescere i costi senza che l'utente se ne accorga.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Intelligent agent
+  - en:Cloud computing
+image:
+  key: da4fd68aa36d48d4858a4f58.webp
+  w: 480
+  h: 354
+  credit: Utkarshraj Atmaram
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
+  article: en:Intelligent agent
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:17.526Z

@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché si è deciso di applicare il regolamento in via provvisoria?
   a: Per non bloccare i lavori della conferenza davanti a un ostacolo ritenuto insormontabile sulla regola sulle votazioni.
+image_subjects:
+  - en:Conference of the Parties to the United Nations Framework Convention on Climate Change
+  - en:United Nations Climate Change Conference
+image_miss: "voce inesistente: en:Conference of the Parties to the United Nations Framework Convention on Climate Change · en:United Nations Climate Change Conference: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.476Z

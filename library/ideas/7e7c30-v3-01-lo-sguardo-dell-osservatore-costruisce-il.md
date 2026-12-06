@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa permette, secondo Parise, di riconoscere in anticipo la vocazione di una persona?
   a: Un'osservazione attenta e prolungata dei suoi comportamenti, delle sue reazioni e del modo in cui gli altri la trattano.
+image_subjects:
+  - it:Goffredo Parise
+  - it:Il gatto selvatico
+image:
+  key: 3203b2aa82f25713cd19bfcf.webp
+  w: 800
+  h: 815
+  credit: Paolo Monti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_-_BEIC_6361586.jpg
+  article: it:Goffredo Parise
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.422Z

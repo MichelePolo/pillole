@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Chi vinse la disputa sul significato di «surrealismo» nella storia ufficiale?
   a: La definizione di André Breton, che prevalse su quella di Yvan Goll e di Apollinaire.
+image_subjects:
+  - en:Yvan Goll
+  - en:André Breton
+image:
+  key: 94e5c4ebfe35f7ee69ad1dca.webp
+  w: 475
+  h: 777
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ivan_Goll,_1932.jpg
+  article: en:Yvan Goll
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.195Z

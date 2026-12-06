@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché non basta individuare una macchia di fluorescenza isolata per concludere che si tratti di un emettitore quantistico singolo?
   a: Perché bisogna verificare anche che l'emissione presenti caratteristiche di fotone singolo, misurando le correlazioni tra fotoni.
+image_subjects:
+  - en:Quantum dot
+  - it:Fotone
+  - en:Single-photon source
+image_miss: "immagine troppo piccola (222 px): QD_S.jpg · it:Fotone: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Single-photon source"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.963Z

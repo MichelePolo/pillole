@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, inizia la responsabilità verso le conseguenze della tecnica?
   a: Prima della costruzione degli impianti, riguardo alle finalità dello sviluppo.
+image_subjects:
+  - en:Hans Jonas
+  - en:The Imperative of Responsibility
+  - en:Responsibility
+image:
+  key: 8dff598dd55e385bf4843433.webp
+  w: 800
+  h: 919
+  credit: Universitätsarchiv St.Gallen | Regina Kühne | HSGH 022/001945 | CC-BY-SA 4.0
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_(1983)_HSGH_022-001945_(cropped_2).jpg
+  article: en:Hans Jonas
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.449Z

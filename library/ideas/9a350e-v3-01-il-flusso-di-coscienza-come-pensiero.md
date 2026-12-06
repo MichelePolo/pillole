@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cerca di riprodurre la tecnica del flusso di coscienza nella narrazione?
   a: I pensieri di una persona nel momento in cui compaiono nella mente, prima di essere organizzati in frasi logiche.
+image_subjects:
+  - it:Flusso di coscienza
+  - en:Stream of consciousness
+image_miss: "voce senza immagine libera: it:Flusso di coscienza, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: en:Stream of consciousness, e voce senza immagine libera: it:Flusso di coscienza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.955Z

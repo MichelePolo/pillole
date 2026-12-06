@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la valutazione della ricchezza conviene farla al passaggio generazionale anziché ogni anno?
   a: Perché il difficile problema di stimare patrimonio e valori si affronta una sola volta per generazione, invece che ogni anno.
+image_subjects:
+  - it:Imposta di successione
+  - it:Patrimoniale
+image_miss: "voce senza immagine libera: it:Imposta di successione, e voce senza immagine libera: en:Inheritance tax · voce inesistente: it:Patrimoniale"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.848Z

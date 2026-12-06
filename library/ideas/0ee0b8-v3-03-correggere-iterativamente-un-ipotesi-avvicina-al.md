@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il metodo ripete più volte la correzione invece di generare il testo in un solo passo?
   a: Perché ogni correzione avvicina l'ipotesi all'embedding target e iterare permette di recuperare il testo con molta più precisione di un singolo passo.
+image_subjects:
+  - en:Word embedding
+  - en:Gradient descent
+image_miss: "en:Word embedding: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.813Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'autore collega l'IA al passato della programmazione?
   a: Perché anche in passato nuove astrazioni hanno eliminato compiti manuali, come la gestione della memoria, senza cancellare la programmazione.
+image_subjects:
+  - en:JavaScript
+  - it:JavaScript
+  - en:Memory management
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.341Z

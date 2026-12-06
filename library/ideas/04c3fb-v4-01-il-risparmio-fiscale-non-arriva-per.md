@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché ridurre la tassa sugli affitti a canone concordato non garantisce affitti più bassi per gli inquilini?
   a: Perché il proprietario non è obbligato a trasferire il risparmio d'imposta sul canone, e in un mercato con molta domanda può scegliere di non farlo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

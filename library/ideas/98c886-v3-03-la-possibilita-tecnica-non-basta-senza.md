@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la rete sovietica non si è sviluppata nonostante le competenze tecniche esistenti?
   a: Mancavano la domanda sociale e la volontà politica di favorire la comunicazione libera fuori dal controllo istituzionale.
+image_subjects:
+  - it:ARPANET
+  - it:Internet
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.588Z

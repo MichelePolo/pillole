@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le storie per dormire tendono a evitare personaggi definiti?
   a: Perché così immaginare richiede meno sforzo e non c'è il rischio della differenza, offrendo una fuga dal sé.
+image_subjects:
+  - en:Sleep story
+  - it:Sonno
+  - en:Escapism
+image:
+  key: e5bf041fcebf2112dfce0a64.webp
+  w: 800
+  h: 816
+  credit: Bruce The Deus
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sleeping_animals_collage.png
+  article: it:Sonno
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.342Z

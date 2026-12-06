@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché rinforzare un'interfaccia con polimeri può ridurre l'efficienza elettrica di una cella?
   a: Perché la maggior parte dei materiali soffici è isolante e, se forma barriere continue, ostacola l'estrazione delle cariche e riduce il fill factor.
+image_subjects:
+  - en:Perovskite solar cell
+image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.294Z

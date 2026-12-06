@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché ZFX è considerato un candidato interessante per spiegare il divario tra i sessi nell'autismo?
   a: Perché è più espresso nelle femmine, è spesso soppresso dalle alterazioni dei geni autistici e può regolare molti di essi.
+image_subjects:
+  - en:ZFX
+  - it:Cromosoma X
+image:
+  key: 3ed57a9b81f6ca2f47e7b4c4.webp
+  w: 737
+  h: 394
+  credit: Emw
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Protein_ZFX_PDB_5znf.png
+  article: en:ZFX
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.380Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la collaborazione tra radiotelescopi di dimensioni diverse è considerata utile per seguire sonde lontane?
   a: Perché un radiotelescopio molto sensibile può guidare l'elaborazione dei dati raccolti da antenne più piccole, ampliando le possibilità di ricezione di segnali deboli.
+image_subjects:
+  - it:Voyager 1
+  - en:Noto Radio Observatory
+  - it:Radioastronomia
+image:
+  key: 93d161a1094af09aa08703d6.webp
+  w: 800
+  h: 557
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Voyager_probe.jpg
+  article: it:Voyager 1
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.981Z

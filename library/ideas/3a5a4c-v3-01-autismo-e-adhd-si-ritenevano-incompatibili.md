@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché per molto tempo una persona non poteva ricevere sia la diagnosi di autismo sia quella di ADHD?
   a: Perché si riteneva che i tratti dei due disturbi si annullassero a vicenda, quindi erano considerati incompatibili.
+image_subjects:
+  - it:Disturbo da deficit di attenzione e iperattività
+  - en:Attention deficit hyperactivity disorder
+  - it:Manuale diagnostico e statistico dei disturbi mentali
+image:
+  key: 68cb3ba9309ea7c2ef2336f5.webp
+  w: 800
+  h: 1153
+  credit: Mallaxiv
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:DSM-5-TR_Manuale_Brossura_e_Cartonato-S.jpg
+  article: it:Manuale diagnostico e statistico dei disturbi mentali
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.666Z

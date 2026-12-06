@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quale diritto ha, secondo antirez, chi scrive un progetto open source?
   a: Quello di decidere il design del software, anche rifiutando modifiche che non si inseriscono nella sua visione.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.993Z

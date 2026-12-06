@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli stoici, la felicità non dipende dalle circostanze esterne?
   a: Perché la felicità coincide con la virtù, che è conoscenza del bene e del male ed è interamente in potere dell'agente.
+image_subjects:
+  - it:Stoicismo
+  - en:Stoicism
+  - en:Marco Aurelio
+image:
+  key: c97172dda0a70fa75de7923a.webp
+  w: 800
+  h: 1181
+  credit: Paolo Monti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg
+  article: it:Stoicismo
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.723Z

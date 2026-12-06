@@ -22,6 +22,18 @@ quiz:
   a: Perché molti sviluppatori non conoscono i dispositivi usati da persone meno abbienti, e così rendono il web inaccessibile a una grande parte del mondo.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Digital divide
+  - en:Smartphone
+  - en:Low-end mobile phone
+image:
+  key: 2ac68650bb523ec29cc43d08.webp
+  w: 800
+  h: 533
+  credit: Sage Ross
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
+  article: en:Smartphone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.476Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa deferenza semantica?
   a: È il fatto che deleghiamo agli esperti la determinazione di ciò che i nostri concetti includono, quindi il contenuto dei pensieri dipende anche da loro.
+image_subjects:
+  - en:Arthritis
+  - it:Artrite
+  - en:Externalism (philosophy of mind)
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.695Z

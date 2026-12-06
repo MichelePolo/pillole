@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: In che modo la memoria episodica aiuta a evitare l'oblio?
   a: Conservando esplicitamente le esperienze passate e usandole come riferimento per le nuove decisioni, invece di affidarsi solo a piccoli aggiornamenti dei pesi.
+image_subjects:
+  - en:Catastrophic interference
+  - en:Episodic memory
+  - en:Reinforcement learning
+image_miss: "voce senza immagine libera: en:Catastrophic interference · voce senza immagine libera: en:Episodic memory, e voce senza immagine libera: it:Memoria episodica · en:Reinforcement learning: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.227Z

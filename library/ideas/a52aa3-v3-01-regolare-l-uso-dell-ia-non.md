@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore la legge europea sull'IA si concentra sugli usi e non sulla tecnologia in sé?
   a: Perché ogni uso in un ambito specifico della società comporta rischi diversi, e la regolazione deve rispondere a quei rischi concreti.
+image_subjects:
+  - it:Regolamento sull'intelligenza artificiale
+  - it:Unione europea
+image:
+  key: b31b81d6ca7bd3effbd512b3.webp
+  w: 800
+  h: 533
+  credit: User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zsco…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
+  article: it:Unione europea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.503Z

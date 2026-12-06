@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Avempace, che cosa distingue una vera scienza dalla semplice memorizzazione dei termini?
   a: Una vera scienza consiste nell'afferrare i significati dei termini e nel formare concetti nella mente, mentre la memorizzazione non basta.
+image_subjects:
+  - it:Ibn Bâjja
+  - en:Ibn Bajjah
+  - it:Logica
+image:
+  key: 1c74a05e47c369421510a239.webp
+  w: 656
+  h: 711
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ibn_B%C4%81jja,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png
+  article: en:Avempace
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.605Z

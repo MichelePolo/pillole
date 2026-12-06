@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la narrativa comune sottovaluti Ballmer?
   a: Perché ignora che sotto Ballmer Microsoft crebbe molto e fece scommesse di lungo periodo che resero possibile il successo successivo.
+image_subjects:
+  - en:Steve Ballmer
+  - en:Microsoft
+  - it:Microsoft
+image:
+  key: 22bc0f94ac70af3e66ac15c7.webp
+  w: 681
+  h: 969
+  credit: "Steve_ballmer_2007_outdoors2.jpg : Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se)…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Steve_ballmer_2007_outdoors2-2.jpg
+  article: en:Steve Ballmer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.372Z

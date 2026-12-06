@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché in una risorsa comune si estrae più che in una privata, secondo il modello di Gordon?
   a: Perché i nuovi utilizzatori decidono guardando al rendimento medio, più alto di quello marginale, e il calo di produttività è distribuito su tutti.
+image_subjects:
+  - it:Rendimento marginale
+  - en:Marginal product
+  - it:Pesca
+image:
+  key: fe69a8a9827a8e0ae4157983.webp
+  w: 376
+  h: 295
+  credit: The original uploader was Mydogategodshat at English Wikipedia .
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Average_and_marginal_product_curves_small.png
+  article: en:Marginal product
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.700Z

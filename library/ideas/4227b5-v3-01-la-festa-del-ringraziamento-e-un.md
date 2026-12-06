@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la festa del Ringraziamento, come la conosciamo oggi, va considerata un prodotto storico e non un'usanza naturale?
   a: Perché secondo l'autore è stata deliberatamente costruita nell'Ottocento, fondendo forme diverse di celebrazione in un rito nazionale.
+image_subjects:
+  - it:Festa del Ringraziamento
+  - en:Thanksgiving
+  - en:Thanksgiving (United States)
+image:
+  key: b7cbb573792e9f06e17d0874.webp
+  w: 800
+  h: 511
+  credit: Jean Leon Gerome Ferris
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_First_Thanksgiving_cph.3g04961.jpg
+  article: it:Giorno del ringraziamento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

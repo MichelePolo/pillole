@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra la fase di negazione e quella di accettazione del lutto civico?
   a: La negazione minimizza la gravità della crisi, mentre l'accettazione riconosce il problema e apre alla responsabilità personale.
+image_subjects:
+  - it:Lutto
+  - it:Democrazia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.327Z

@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché avere due fornitori non garantisce necessariamente una vera alternativa?
   a: Perché se entrambi usano le stesse componenti critiche, un guasto a quelle componenti colpisce entrambi.
+image_subjects:
+  - en:Redundancy (engineering)
+image:
+  key: a344a90b2953273a204ba492.webp
+  w: 757
+  h: 1200
+  credit: User Smial on de.wikipedia
+  license: CC BY-SA 2.0 de
+  page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
+  article: en:Redundancy (engineering)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.446Z

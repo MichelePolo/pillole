@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale tipo di resa visiva privilegia Miyazaki nell'animazione?
   a: La resa della materialità del mondo e dei gesti quotidiani, più che gli effetti spettacolari.
+image_subjects:
+  - it:Il castello errante di Howl
+  - it:Hayao Miyazaki
+  - it:Studio Ghibli
+image_miss: "licenza non ammessa (Copyrighted): Howl's_Moving_Castle_Bluray_snapshot.png · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.152Z

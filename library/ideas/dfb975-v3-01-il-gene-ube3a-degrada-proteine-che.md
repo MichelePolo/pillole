@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa fa normalmente l'enzima codificato da UBE3A?
   a: Marca le proteine per la degradazione, cioè le segnala per essere eliminate.
+image_subjects:
+  - en:Angelman syndrome
+  - it:Sindrome di Angelman
+  - en:Ubiquitin ligase
+image:
+  key: 62a341396b72e08008c4fc6e.webp
+  w: 800
+  h: 851
+  credit: Yokoyama-Rebollar E, Ruiz-Herrera A, Lieberman-Hernández E, Del Castillo-Ruiz V, Sánchez-Sandoval S, Ávila-Flores SM,…
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:5-year-old_Mexican_girl_with_Angelman_syndrome_(cropped).png
+  article: en:Angelman syndrome
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.972Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'obbligo non può essere trattato come una necessità aletica in tutti i suoi aspetti?
   a: Perché gli obblighi possono essere violati, mentre ciò che è necessariamente vero non può essere falso.
+image_subjects:
+  - it:Logica deontica
+  - en:Deontic logic
+  - it:Logica modale
+image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: it:Logica modale, e voce senza immagine libera: en:Modal logic"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.203Z

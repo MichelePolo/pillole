@@ -20,6 +20,11 @@ quiz:
   a: Perché in alcuni studi scegliere i compiti in modo uniforme risulta sorprendentemente difficile da battere, quindi qualunque strategia più sofisticata deve dimostrare di fare meglio di questo semplice riferimento.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Curriculum learning
+  - en:Reinforcement learning
+  - it:Apprendimento per rinforzo
+image_miss: "voce senza immagine libera: en:Curriculum learning · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · it:Apprendimento per rinforzo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.468Z

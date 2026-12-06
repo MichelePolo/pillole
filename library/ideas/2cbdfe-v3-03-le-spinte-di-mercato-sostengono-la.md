@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le imprese adottano pratiche sostenibili anche senza fondi pubblici?
   a: Perché banche e filiere produttive richiedono un profilo ESG, senza il quale il credito e le commesse non arrivano.
+image_subjects:
+  - it:Transizione ecologica
+  - it:Piano Nazionale di Ripresa e Resilienza
+  - it:Finanza sostenibile
+image:
+  key: 770537891cebd301c1051449.webp
+  w: 800
+  h: 1212
+  credit: Neutronic at English Wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Turbine_aalborg.jpg
+  article: en:Socially responsible investing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.411Z

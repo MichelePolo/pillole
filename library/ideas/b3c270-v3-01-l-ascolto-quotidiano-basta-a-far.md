@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché questo studio è rilevante per le teorie sull'apprendimento linguistico infantile?
   a: Perché mostra che modelli addestrati sul parlato reale delle case dei bambini riproducono il loro sviluppo linguistico, mettendo alla prova la tesi che l'input ambientale basti.
+image_subjects:
+  - it:Acquisizione del linguaggio
+  - en:Language acquisition
+image_miss: "voce senza immagine libera: it:Acquisizione del linguaggio, e voce senza immagine libera: en:Language acquisition · voce senza immagine libera: en:Language acquisition, e voce senza immagine libera: it:Acquisizione del linguaggio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.555Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la dimensione dei granelli di una duna permette di stimare la velocità del vento che l'ha formata?
   a: Perché la granulometria è correlata alla velocità del vento che ha modellato la duna, come mostrano i dati di 24 campi dunari.
+image_subjects:
+  - it:Duna
+  - it:Anemometro
+  - en:Aeolian processes
+image:
+  key: edef63bf16528aaf3305b3d7.webp
+  w: 800
+  h: 534
+  credit: Gilmour82
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sahara_tunisino.jpg
+  article: it:Duna
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.940Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, lo scambio di abiti tra Krishna e Rādhā esprime qualcosa di diverso da un ideale matrimoniale?
   a: Perché esprime un amore che cerca di annullare la differenza e la comprensione reciproca, invece di accettare ruoli complementari e fissi.
+image_subjects:
+  - "en:Immortal Beloved: Krishna and Rādhā Exchanging Clothes"
+  - it:Krishna
+  - it:Radha
+image:
+  key: 4defa35a15eb092d0d008474.webp
+  w: 800
+  h: 1068
+  credit: AngMoKio
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sri_Mariamman_Temple_Singapore_2_amk.jpg
+  article: it:Kṛṣṇa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.656Z

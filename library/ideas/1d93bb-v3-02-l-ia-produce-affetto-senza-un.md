@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia quando una canzone emotiva è generata da un'IA invece che da un ghostwriter?
   a: Scompare un autore stabile dietro l'emozione, quindi il brano circola e viene rimescolato senza un vero senso di proprietà o responsabilità.
+image_subjects:
+  - en:Artificial intelligence
+  - en:Gospel music
+image_miss: "en:Artificial intelligence: immagine già usata da 8 idee · en:Gospel music: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

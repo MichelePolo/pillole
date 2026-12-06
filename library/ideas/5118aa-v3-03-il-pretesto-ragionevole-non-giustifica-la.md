@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, i pretesti falsi del lupo legittimano la sua azione?
   a: No, rendono soltanto più evidente e spregevole la prepotenza.
+image_subjects:
+  - it:Il lupo e l'agnello
+  - it:Favole di Fedro
+  - it:Esopo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.346Z

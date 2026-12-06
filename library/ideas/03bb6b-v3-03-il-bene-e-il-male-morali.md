@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue, per Locke, il bene morale dal bene naturale?
   a: "Non la qualità del piacere, ma il contesto: il bene morale nasce dalla conformità a una legge, quello naturale da cause fisiche."
+image_subjects:
+  - it:John Locke
+  - it:Piacere
+  - it:Dolore
+image:
+  key: 2403779185ff5bb9602e9118.webp
+  w: 800
+  h: 834
+  credit: Lucas Franchoijs il Giovane
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:A_man_removing_a_plaster;_representing_the_sense_of_touch._Wellcome_L0076240.jpg
+  article: it:Dolore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

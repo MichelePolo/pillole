@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il miglioramento dopo aver applicato il dentifricio su un brufolo può essere un'illusione?
   a: Perché i brufoli tendono a ridursi spontaneamente dopo il picco di infiammazione, e il dentifricio viene spesso applicato proprio in quel momento.
+image_subjects:
+  - it:Dentifricio
+  - en:Toothpaste
+  - it:Acne
+image:
+  key: d03338f031440f9b8c2c96d7.webp
+  w: 800
+  h: 533
+  credit: Thegreenj
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg
+  article: it:Dentifricio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.637Z

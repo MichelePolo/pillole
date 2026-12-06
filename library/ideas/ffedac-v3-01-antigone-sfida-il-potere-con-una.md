@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra legalità e legittimità secondo il testo?
   a: La legalità è obbedire alla legge imposta dall'autorità indipendentemente dal suo contenuto, mentre la legittimità richiede che la legge sia improntata a valori di giustizia condivisa.
+image_subjects:
+  - it:Antigone (Sofocle)
+  - it:Antigone
+  - it:Sofocle
+image:
+  key: 881811262abb31695264c2c0.webp
+  w: 800
+  h: 993
+  credit: Frederic Leighton
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Antigoneleigh.jpg
+  article: it:Antigone (Sofocle)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.352Z

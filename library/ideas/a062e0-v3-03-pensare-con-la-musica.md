@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che senso la musica può essere considerata una forma di pensiero?
   a: Nel senso che la musica produce concetti e permette di interrogare la realtà, non solo di illustrarla.
+image_subjects:
+  - it:Vladimir Jankélévitch
+  - it:Maurice Merleau-Ponty
+  - it:Musica
+image:
+  key: dfc7ec4a0c5ac104ff3af51a.webp
+  w: 463
+  h: 652
+  credit: philosophical-investigations.org
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Maurice_Merleau-Ponty.jpg
+  article: it:Maurice Merleau-Ponty
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.112Z

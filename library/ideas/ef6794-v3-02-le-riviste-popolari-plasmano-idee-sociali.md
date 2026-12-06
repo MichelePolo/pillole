@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché una rivista leggera e commerciale può essere un canale efficace per idee sociali radicali?
   a: Perché raggiunge un pubblico ampio nella vita quotidiana e può veicolare idee innovative in forma apparentemente conservatrice.
+image_subjects:
+  - en:Mass-market paperback
+  - en:Pulp magazine
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.451Z

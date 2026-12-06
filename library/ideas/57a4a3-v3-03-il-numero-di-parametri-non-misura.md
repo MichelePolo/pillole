@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la dimensione intrinseca può essere molto più bassa del numero di parametri di una rete?
   a: Perché per imparare basta muoversi in un piccolo sottospazio casuale dello spazio dei parametri, quindi la complessità effettiva è minore di quella apparente.
+image_subjects:
+  - en:Intrinsic dimension
+  - en:Deep learning
+  - en:Overfitting
+image_miss: "voce senza immagine libera: en:Intrinsic dimension · en:Deep learning: immagine già usata da 3 idee · en:Overfitting: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.257Z

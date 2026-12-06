@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il libro rivaluta il piacere dello spettatore?
   a: Perché il piacere estetico può avere un potenziale politico radicale, invece di essere automaticamente un segno di ideologia borghese.
+image_subjects:
+  - it:Laura Mulvey
+  - en:Visual pleasure and narrative cinema
+image:
+  key: af37f4766bc7a85cd3cdc45a.webp
+  w: 360
+  h: 480
+  credit: Mariusz Kubik
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Laura_Mulvey_Fot_Mariusz_Kubik_July_24_2010_06.JPG
+  article: it:Laura Mulvey
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.525Z

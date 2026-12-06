@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché Seneca consiglia di non vantarsi del proprio ritiro?
   a: Perché vantarlo attira curiosità e chiacchiere, e un ozio ostentato diventa una forma di ambizione pigra.
+image_subjects:
+  - it:Lucio Anneo Seneca
+  - it:Lettere morali a Lucilio
+image:
+  key: 0f947153d78986a0dd49438e.webp
+  w: 800
+  h: 993
+  credit: I, Calidius
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Seneca-berlinantikensammlung-2_copy.jpg
+  article: it:Lucio Anneo Seneca
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.808Z

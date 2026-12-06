@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una dimostrazione corretta non basta da sola per ottenere il riconoscimento del Clay?
   a: Perché il Clay richiede anche la pubblicazione su una rivista qualificata, un'attesa di almeno due anni e l'accettazione della comunità matematica.
+image_subjects:
+  - en:Millennium Prize Problems
+  - en:Clay Mathematics Institute
+  - it:Problemi del millennio
+image:
+  key: 236b59c29fc5f12f5e462419.webp
+  w: 800
+  h: 285
+  credit: Clay Mathematics Institute
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Clay_Mathematics_Institute_CMI_Logo.svg
+  article: en:Clay Mathematics Institute
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

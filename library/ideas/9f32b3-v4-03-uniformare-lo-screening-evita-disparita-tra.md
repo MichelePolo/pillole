@@ -17,6 +17,16 @@ anchor_check: exact
 quiz:
   q: Che cosa dovrebbe succedere perché lo screening sia uguale per tutti i neonati italiani?
   a: L'esame dovrebbe entrare nelle prestazioni uniformi del Servizio sanitario nazionale.
+image_subjects:
+  - it:Servizio sanitario nazionale
+image:
+  key: ff2104af1fbc8ab3fb79b684.webp
+  w: 523
+  h: 820
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000217_011_Dr._(Arno_%5E)_Schellenberg.jpg
+  article: it:Modello Beveridge
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.337Z

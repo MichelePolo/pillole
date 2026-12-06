@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il dataset SQuAD è considerato poco adatto alla valutazione di sistemi di recupero appreso?
   a: Perché le sue domande derivano da pochissimi documenti, quindi i target di recupero sono molto correlati tra esempi e l'ipotesi di indipendenza dei dati non regge.
+image_subjects:
+  - en:Stanford Question Answering Dataset
+  - en:Question answering
+  - it:Elaborazione del linguaggio naturale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.903Z

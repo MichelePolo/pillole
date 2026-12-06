@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché uno studioso che ottiene solo conclusioni gradite al potere non può dirsi pienamente libero?
   a: Perché la sua libertà dipende dal contenuto delle conclusioni e non solo dal fatto di non essere punito, quindi non può condurre un'indagine davvero aperta.
+image_subjects:
+  - it:Libertà accademica
+  - it:Philip Pettit
+image_miss: "voce inesistente: it:Libertà accademica · voce inesistente: it:Philip Pettit"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.862Z

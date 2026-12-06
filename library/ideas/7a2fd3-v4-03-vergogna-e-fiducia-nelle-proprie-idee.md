@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Dan Luu, evitare di sembrare stupidi può essere autodistruttivo?
   a: Perché spinge a fare la scelta sbagliata, mentre difendere ciò che si ritiene giusto porta guadagni maggiori nel lungo periodo.
+image_subjects:
+  - en:Shame
+  - en:Self-confidence
+  - en:Courage
+image:
+  key: 940776184221fec7e64feb2e.webp
+  w: 800
+  h: 1092
+  credit: Didier Descouens
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:75_-_Mus%C3%A9e_Rodin_-_%C3%88ve_au_rocher,_grand_mod%C3%A8le_%E2%80%93_Auguste_Rodin.jpg
+  article: en:Shame
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

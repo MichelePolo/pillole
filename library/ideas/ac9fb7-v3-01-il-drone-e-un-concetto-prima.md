@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore il drone va considerato un concetto e non solo un genere musicale?
   a: Perché è una volontà di accedere alle basi dell'esperienza sonora attraverso suoni estesi nel tempo, presente in ambiti molto diversi tra loro.
+image_subjects:
+  - en:Drone music
+  - en:La Monte Young
+  - en:Drone metal
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.398Z

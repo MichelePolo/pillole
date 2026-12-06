@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un modello linguistico deve convertire il testo in token prima di elaborarlo?
   a: Perché una rete neurale riceve in ingresso solo numeri, quindi il testo va prima trasformato in una sequenza di token numerici.
+image_subjects:
+  - en:Tokenization (lexical analysis)
+  - en:Large language model
+  - en:Artificial neural network
+image_miss: "voce senza immagine libera: en:Lexical analysis, e voce senza immagine libera: it:Analisi lessicale · en:Large language model: immagine già usata da 32 idee · en:Artificial neural network: immagine già usata da 8 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.858Z

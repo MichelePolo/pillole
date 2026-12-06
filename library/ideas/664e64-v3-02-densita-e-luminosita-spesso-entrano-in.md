@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché aumentare la densità di uno scintillatore non basta a migliorarne le prestazioni?
   a: "Perché i metodi per aumentarla possono sottrarre energia alla luce: parte dell'energia assorbita si perde in processi che non emettono luce."
+image_subjects:
+  - en:Scintillator
+  - en:Rare-earth element
+  - en:Glass
+image:
+  key: ffcd2dd4bea8561a9b7975fa.webp
+  w: 600
+  h: 451
+  credit: US Government archive copy at the Wayback Machine
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:RareEarthOreUSGOV.jpg
+  article: en:Rare-earth element
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.945Z

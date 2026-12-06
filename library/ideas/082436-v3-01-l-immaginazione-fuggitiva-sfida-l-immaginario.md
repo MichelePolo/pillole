@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, lo Stato tende a considerare l'immaginazione una minaccia?
   a: Perché l'immaginazione apre la possibilità di altri mondi, mettendo in discussione l'immaginario statale che presenta l'ordine esistente come coerente e immutabile.
+image_subjects:
+  - it:Stato-nazione
+  - en:Nation state
+  - it:Confine
+image:
+  key: 8c689ac64dbeb52942f8d21e.webp
+  w: 800
+  h: 474
+  credit: Henrik Ishihara Globaljuggler
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Panmunjeom_DMZ.png
+  article: it:Confine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.347Z

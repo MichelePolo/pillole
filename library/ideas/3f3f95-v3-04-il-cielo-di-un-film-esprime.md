@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce, secondo l'autore, il contrasto tra il cielo sereno e la pioggia nei due film?
   a: "Due sentimenti opposti: una rassegnazione cinica nel primo, un pathos carico di tensione e speranza nel secondo."
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.889Z

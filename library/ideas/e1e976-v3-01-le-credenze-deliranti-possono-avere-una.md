@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, una credenza irrazionale potrebbe avere una funzione utile per chi la sostiene?
   a: Perché può proteggere il sé da emozioni dolorose o da angosce profonde, svolgendo una funzione emotiva.
+image_subjects:
+  - it:Sigmund Freud
+  - en:Delusion
+  - en:Religious belief
+image:
+  key: 3dacf3b26e6e6784ae660d46.webp
+  w: 800
+  h: 1126
+  credit: Max Halberstadt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_LIFE.jpg
+  article: it:Sigmund Freud
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.632Z

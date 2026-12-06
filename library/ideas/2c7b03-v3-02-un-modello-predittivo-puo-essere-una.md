@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un modello che replica il cervello potrebbe non chiarire il suo funzionamento?
   a: Perché diventa un altro sistema complesso che a sua volta va compreso, senza che la replica spieghi automaticamente i meccanismi.
+image_subjects:
+  - en:Brain-computer interface
+  - it:Cervello umano
+  - en:Human brain
+image:
+  key: 3d38036ce4ee228cc10e18c8.webp
+  w: 800
+  h: 533
+  credit: Mike Cai Chen
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Photograph-by-mikeCaiChen.jpg
+  article: en:Brain–computer interface
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.353Z

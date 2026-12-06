@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i dati dello scarico non bastano a spiegare come agiscono gli additivi?
   a: Perché i meccanismi sono solo dedotti da quei dati, mentre per verificarli servono misure dentro il cilindro durante la combustione.
+image_subjects:
+  - it:Motore diesel
+  - en:Quantum dot
+  - it:Fotocatalisi
+image:
+  key: cea1a25668fcd04e7d925ffd.webp
+  w: 800
+  h: 1268
+  credit: O. Usher (UCL MAPS)
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Anatase_(titania,_TiO2)_photocatalyst_producing_hydrogen.jpg
+  article: en:Photocatalysis
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.377Z

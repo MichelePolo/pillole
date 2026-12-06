@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale tensione emotiva accompagna, secondo la recensione, l'ascesa sociale di Annie?
   a: Il desiderio di elevarsi convive con la vergogna della propria origine e con il disagio di non appartenere pienamente a nessuno dei due mondi.
+image_subjects:
+  - en:Mémoire de fille
+  - en:Annie Ernaux
+image:
+  key: 307245cbf334722d2bdc5d4d.webp
+  w: 800
+  h: 713
+  credit: Frankie Fouganthin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Annie_Ernaux_in_2022_(4_av_11).jpg
+  article: en:Annie Ernaux
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.456Z

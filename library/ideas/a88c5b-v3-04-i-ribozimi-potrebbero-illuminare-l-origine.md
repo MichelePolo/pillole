@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Che cosa propone l'ipotesi del mondo a RNA sulle prime forme di vita?
   a: Che abbiano usato l'RNA sia per conservare l'informazione genetica sia per catalizzare reazioni, prima di proteine e DNA.
+image_subjects:
+  - en:RNA world
+  - en:Ribozyme
+  - it:Origine della vita
+image:
+  key: 1086af1e5777da39d066503b.webp
+  w: 800
+  h: 640
+  credit: "File:Difference DNA RNA-DE.svg : Sponk / *translation: Sponk"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
+  article: en:RNA world
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.644Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un collegamento visto due volte non lascia traccia nel registro XOR finale?
   a: Perché due XOR identici si annullano, quindi il registro torna a zero se ogni collegamento compare esattamente due volte.
+image_subjects:
+  - en:Exclusive or
+  - en:Hash function
+  - en:Bit array
+image:
+  key: 44e1f7f03630f2b94dd0269d.webp
+  w: 800
+  h: 583
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Venn0110.svg
+  article: en:Exclusive or
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.610Z

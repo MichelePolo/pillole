@@ -22,6 +22,17 @@ quiz:
   a: Perché chi sa trovare una soluzione in tempi rapidi sa anche verificarla altrettanto rapidamente.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:P versus NP problem
+  - en:Computational complexity theory
+image:
+  key: 9d5c7cb7bdd7d605290ede5a.webp
+  w: 800
+  h: 493
+  credit: Booyabazooka
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Complexity_classes.svg
+  article: it:Classi di complessità P e NP
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.644Z

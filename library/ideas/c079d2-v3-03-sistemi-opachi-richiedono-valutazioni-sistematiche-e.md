@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la valutazione sistematica conta più per un modello opaco che per un LLM tradizionale?
   a: Perché, non potendo leggere le motivazioni del modello, bisogna verificarne il comportamento con prove controllate e ripetute.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.951Z

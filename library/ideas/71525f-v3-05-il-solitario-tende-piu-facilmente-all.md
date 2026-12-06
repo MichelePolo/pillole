@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la tesi riportata, l'isolamento può portare a illusioni?
   a: Perché senza relazioni reali manca un confronto continuo che aiuti a costruire un'immagine accurata del mondo.
+image_subjects:
+  - it:Ecolocalizzazione
+  - it:Pipistrello
+  - it:Illusione
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.708Z

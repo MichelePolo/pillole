@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Da dove, secondo la mostra, sono nate molte delle forme della pittura moderna?
   a: Dagli incontri e dagli scambi con culture africane, islamiche, russe, cinesi e del Pacifico.
+image_subjects:
+  - en:Primitivism
+  - it:Henri Matisse
+image:
+  key: abf6a28d876001935f568ec0.webp
+  w: 800
+  h: 669
+  credit: Henri Rousseau
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_In_a_Tropical_Forest._Struggle_between_Tiger_and_Bull.jpg
+  article: en:Primitivism
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

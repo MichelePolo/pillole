@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come potevano i cineasti esprimere critica politica senza attirare la censura?
   a: Usando metafore, allegorie e linguaggio figurato, e trattando il mezzo stesso come una forma di critica.
+image_subjects:
+  - it:Allegoria
+  - en:Allegory
+  - en:Super 8 film
+image:
+  key: beb6c9019a17deb37ebb490e.webp
+  w: 800
+  h: 833
+  credit: Attribuito a Anne-Louis Girodet de Roussy-Trioson
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Anne-Louis_Girodet-Trioson_001.jpg
+  article: it:Allegoria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

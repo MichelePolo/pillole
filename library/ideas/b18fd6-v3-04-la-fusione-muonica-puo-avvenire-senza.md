@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la fusione muonica, anche se non produce energia netta, potrebbe avere applicazioni utili?
   a: Perché le particelle rilasciate dalle reazioni di fusione potrebbero servire per produrre isotopi medici o trattare scorie nucleari.
+image_subjects:
+  - en:Muon-catalyzed fusion
+  - it:Muone
+  - it:Fusione nucleare
+image:
+  key: 70a68dd3c50c43e21f5d9fa5.webp
+  w: 800
+  h: 960
+  credit: Wykis ( discussione · contributi )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Deuterium-tritium_fusion.svg
+  article: it:Fusione nucleare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.480Z

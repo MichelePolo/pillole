@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché la revisione di una raccomandazione scientifica non dovrebbe essere letta come una contraddizione?
   a: Perché la conoscenza scientifica è per natura soggetta a revisione e controllo continuo alla luce di nuovi dati.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.941Z

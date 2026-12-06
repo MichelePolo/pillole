@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché due elettrodi identici generano tensione quando il dispositivo si muove?
   a: Perché il movimento espone uno dei due all'aria, che lo ossida e lo rende leggermente diverso dall'altro, creando una differenza di potenziale.
+image_subjects:
+  - en:University of Wollongong
+  - en:Electrode
+  - en:Liquid metal
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.434Z

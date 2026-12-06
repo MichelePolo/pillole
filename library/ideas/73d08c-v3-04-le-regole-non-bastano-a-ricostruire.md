@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le norme sul bail-in non bastano in una crisi di fiducia?
   a: Perché possono ripartire le perdite ma non riportare liquidità né fiducia nei depositi, che richiederebbero una garanzia comune e liquidità.
+image_subjects:
+  - it:Corsa agli sportelli
+  - it:Bail-in
+  - it:Assicurazione dei depositi
+image:
+  key: 2adf54b7ce1e99c916f63cdb.webp
+  w: 800
+  h: 590
+  credit: Strobridge & Co. Lith.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:War_of_wealth_bank_run_poster.jpg
+  article: it:Panico bancario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.336Z

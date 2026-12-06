@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il Marnameh è considerato un'anomalia rispetto alla dottrina zoroastriana?
   a: Perché molti dei suoi presagi sul serpente sono favorevoli, mentre gli zoroastriani consideravano i serpenti khrafstar, creature del male.
+image_subjects:
+  - it:Zoroastrismo
+  - en:Zoroastrianism
+image:
+  key: 8ecebfca6e387d6ffe109bbb.webp
+  w: 800
+  h: 533
+  credit: Bernard Gagnon
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg
+  article: en:Zoroastrianism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.458Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un modello linguistico può beneficiare di strumenti esterni?
   a: Perché può delegare calcoli, ricerche o altre operazioni a sistemi affidabili, compensando i propri limiti.
+image_subjects:
+  - en:Tool use by language models
+  - en:Large language model
+image_miss: "voce inesistente: en:Tool use by language models · en:Large language model: immagine già usata da 35 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.822Z

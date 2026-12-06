@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il caso di Pierre è un problema per il contenuto largo?
   a: Perché due credenze con lo stesso contenuto largo possono sembrare contraddittorie anche quando il soggetto è razionale.
+image_subjects:
+  - en:Pierre Pierre example
+  - en:Frege's puzzle
+  - it:Londra
+image:
+  key: 00b6d463997de6d5e1d71775.webp
+  w: 800
+  h: 1120
+  credit: AlexTref871 , Carlos Delgado , Jey Han , Diliff , Colin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:London_Montage_2016.png
+  article: it:Londra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.696Z

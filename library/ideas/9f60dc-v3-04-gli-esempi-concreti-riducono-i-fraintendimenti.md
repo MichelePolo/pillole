@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché gli esempi concreti aiutano il lettore a capire l'idea giusta?
   a: Perché rendono l'idea precisa e verificabile, riducendo le interpretazioni diverse da quella intesa.
+image_subjects:
+  - it:Esempio
+  - en:Example
+  - it:Scacchi
+image:
+  key: 7d7992789fbf72b38ff26319.webp
+  w: 800
+  h: 736
+  credit: Alan Light
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
+  article: it:Scacchi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.092Z

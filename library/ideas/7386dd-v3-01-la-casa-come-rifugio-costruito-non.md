@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, il progetto di vita comunitaria in campagna fallisce?
   a: Perché i vincoli concreti della ristrutturazione, della natura e dei rapporti con le persone sgretolano un sogno costruito su desideri non realistici.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.606Z

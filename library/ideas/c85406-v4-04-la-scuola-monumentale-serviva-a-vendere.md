@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le scuole superiori monumentali avevano facciate così imponenti e decorate?
   a: Per suscitare orgoglio negli studenti e nella comunità e per rendere attraente l'istruzione agli occhi del pubblico.
+image_subjects:
+  - en:Withrow High School
+  - en:Cincinnati
+  - en:High school
+image:
+  key: 44d190d149fee9b44a398539.webp
+  w: 500
+  h: 597
+  credit: Dale Browning
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Withrow_tower_nice_500_pix.jpg
+  article: en:Withrow High School
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.271Z

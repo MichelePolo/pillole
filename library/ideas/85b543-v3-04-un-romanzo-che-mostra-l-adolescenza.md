@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché i fallimenti del romanzo lo rendono, secondo l'autrice, avvincente?
   a: Perché rendono visibile la ricerca di una forma, mostrando lo scarto tra ambizione e realizzazione.
+image_subjects:
+  - en:The Adolescent (novel)
+  - it:Fëdor Dostoevskij
+image_miss: "voce inesistente: en:The Adolescent (novel) · it:Fëdor Dostoevskij: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.981Z

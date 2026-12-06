@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i contenuti che fanno paura ottengono più visualizzazioni?
   a: Perché le emozioni forti trattengono l'attenzione, e gli algoritmi tendono a favorire ciò che genera più interazioni.
+image_subjects:
+  - en:Filter bubble
+  - it:Social network
+image:
+  key: efec33bbf06999937e9008e0.webp
+  w: 800
+  h: 725
+  credit: Evbestie, vectorised by Dabmasterars, modified by Belbury
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Filter_bubbles.svg
+  article: en:Filter bubble
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.956Z

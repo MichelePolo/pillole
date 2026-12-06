@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i metalli liquidi possono semplificare i dispositivi morbidi?
   a: Perché una sola struttura conduttrice e reattiva può svolgere più funzioni, senza bisogno di componenti separati.
+image_subjects:
+  - en:Liquid metal
+  - it:Metallo liquido
+  - en:Soft robotics
+image:
+  key: 2c1c6a1d1a4642ce6e9b3a1a.webp
+  w: 800
+  h: 450
+  credit: AndrewDaGamer
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Liquid_gallium_pouring.png
+  article: en:Liquid metal
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.435Z

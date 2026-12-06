@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Mariátegui considerava Amauta un movimento e non solo una rivista?
   a: Perché voleva analizzare le correnti politiche e culturali mondiali per costruire il socialismo in Perù, proponendo uno spirito più che la rappresentanza di un gruppo.
+image_subjects:
+  - it:Amauta (rivista)
+  - it:José Carlos Mariátegui
+  - it:Perù
+image:
+  key: ce5f2e63dfc5287215108815.webp
+  w: 800
+  h: 1060
+  credit: José Malanca
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Carlos_Mari%C3%A1tegui_in_1929.jpg
+  article: it:José Carlos Mariátegui
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.220Z

@@ -20,6 +20,17 @@ quiz:
   a: Dal gas che precipita verso il buco nero supermassiccio al centro della galassia, che libera enormi quantità di energia.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - it:Quasar
+  - en:Quasar
+image:
+  key: cada4e5a9a7f48b5ca2dc8d9.webp
+  w: 700
+  h: 700
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:QuasarStarburst.jpg
+  article: it:Quasar
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.340Z

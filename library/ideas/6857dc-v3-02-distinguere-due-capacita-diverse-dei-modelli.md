@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché conviene separare la capacità di leggere i pesi senza strumenti da quella di modificarli con codice?
   a: "Perché sono capacità diverse: una riguarda l'analisi diretta dei pesi, l'altra l'uso di strumenti per aggiornare altri modelli, e vanno valutate separatamente."
+image_subjects:
+  - en:Large language model
+  - en:Artificial intelligence
+  - en:Self-modifying code
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · en:Artificial intelligence: immagine già usata da 16 idee · voce senza immagine libera: en:Self-modifying code, e voce senza immagine libera: it:Codice automodificante"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.702Z

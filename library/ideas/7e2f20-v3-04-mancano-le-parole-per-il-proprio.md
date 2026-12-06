@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cos'è, secondo l'autore, l'ingiustizia ermeneutica?
   a: È l'incapacità di rendere comprensibile la propria esperienza, perché mancano i concetti per nominarla.
+image_subjects:
+  - it:Miranda Fricker
+  - en:Epistemic injustice
+image:
+  key: 38ef5f55db85c5bc8a84b09a.webp
+  w: 800
+  h: 601
+  credit: Temerarius
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Shadowofjustice.jpg
+  article: en:Epistemic injustice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.603Z

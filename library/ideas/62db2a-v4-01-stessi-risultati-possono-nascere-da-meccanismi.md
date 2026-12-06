@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché due sessi possono mostrare la stessa memoria pur avendo meccanismi neurali diversi?
   a: Perché lo stesso esito può essere raggiunto attraverso processi molecolari differenti, che un test comportamentale non rivela.
+image_subjects:
+  - it:Estradiolo
+  - en:Estradiol
+image:
+  key: 327686682d9c33fbb9dfa591.webp
+  w: 800
+  h: 507
+  credit: NEUROtiker
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Estradiol.svg
+  article: it:Estradiolo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.878Z

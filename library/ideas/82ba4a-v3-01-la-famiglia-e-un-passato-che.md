@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Silvia Dai Pra' descrive la famiglia come un passato che entra nel corpo?
   a: Perché le esperienze delle generazioni precedenti si trasmettono e influenzano chi viene dopo, pur senza determinarlo del tutto.
+image_subjects:
+  - it:Silvia Dai Pra'
+  - it:Famiglia
+  - it:Foibe
+image:
+  key: 99d837016bda2b2f9d038063.webp
+  w: 800
+  h: 613
+  credit: Edward Sheriff Curtis
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Inupiat_Family_from_Noatak,_Alaska,_1929,_Edward_S._Curtis_(restored).jpg
+  article: it:Famiglia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.198Z

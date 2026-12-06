@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Jordan, i reduci dell'Unione erano spesso contrari alla riconciliazione?
   a: Perché consideravano gli sforzi per superare il conflitto come un affronto ai loro sacrifici e alle loro sofferenze.
+image_subjects:
+  - it:Guerra di secessione americana
+  - en:Union Army
+image:
+  key: 8ae63dcd415d9cc8d7b1aea0.webp
+  w: 398
+  h: 645
+  credit: Excel23
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:CivilWarUSAColl.png
+  article: it:Guerra civile americana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.000Z

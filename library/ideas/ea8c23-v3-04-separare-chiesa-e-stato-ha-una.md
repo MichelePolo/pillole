@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le religioni di Stato sono incompatibili con la deliberazione democratica secondo gli autori?
   a: Perché le politiche fondate su credenze religiose non rispondono alle prove e quindi non possono essere messe in discussione attraverso il dibattito razionale.
+image_subjects:
+  - en:Separation of church and state
+  - it:Laicità
+  - en:Liberal democracy
+image:
+  key: a02c6c965c1532b8c5aa7b7b.webp
+  w: 800
+  h: 634
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Eduskunta1907.jpg
+  article: en:Liberal democracy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.602Z

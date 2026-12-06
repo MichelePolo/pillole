@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra l'evoluzione dell'ipotesi lipid world sul modo in cui le teorie scientifiche cambiano?
   a: Una teoria può trasformarsi o restringersi sotto la pressione dei dati, conservando però l'intuizione centrale.
+image_subjects:
+  - it:Origine della vita
+  - it:Ipotesi del mondo a RNA
+  - it:Sorgente termale
+image:
+  key: 1086af1e5777da39d066503b.webp
+  w: 800
+  h: 640
+  credit: "File:Difference DNA RNA-DE.svg : Sponk / *translation: Sponk"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
+  article: en:RNA world
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.301Z

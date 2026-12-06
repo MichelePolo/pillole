@@ -21,6 +21,17 @@ quiz:
   a: Perché due pressioni selettive opposte agiscono contro entrambi gli omozigoti, e l'eterozigote resiste meglio sia alla malaria sia all'anemia grave.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Plasmodium falciparum
+  - en:Balancing selection
+image:
+  key: 4a159074ce82b459cdc2e620.webp
+  w: 710
+  h: 476
+  credit: "Photo Credit: Content Providers(s): CDC/Dr. Mae Melvin Transwiki approved by: w:en:User:Dmcdevit"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png
+  article: en:Plasmodium falciparum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.198Z

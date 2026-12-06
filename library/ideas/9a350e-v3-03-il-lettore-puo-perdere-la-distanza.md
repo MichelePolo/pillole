@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Booth, le visioni interiori possono ostacolare il giudizio critico del lettore?
   a: Perché portano il lettore a identificarsi con il narratore fino a condividerne il punto di vista senza distanza critica.
+image_subjects:
+  - en:Wayne C. Booth
+  - it:Flusso di coscienza
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.957Z

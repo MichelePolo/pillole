@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'imputabilità non dipende solo dalla maturità individuale?
   a: Perché rispondere penalmente significa essere riconosciuti come soggetti socialmente responsabili, e questo riconoscimento ha una dimensione sociale e relazionale.
+image_subjects:
+  - it:Imputabilità
+  - en:Criminal responsibility
+  - en:Age of criminal responsibility
+image:
+  key: d5889bb59331005aeb491982.webp
+  w: 800
+  h: 500
+  credit: Jakub Schikaneder
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jakub_Schikaneder_-_Murder_in_the_House.JPG
+  article: en:Crime
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

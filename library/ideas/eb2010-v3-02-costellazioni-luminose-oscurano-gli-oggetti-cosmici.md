@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un grande numero di satelliti poco luminosi può comunque danneggiare l'osservazione astronomica?
   a: Perché la quantità complessiva delle scie si somma nelle immagini e copre i segnali deboli, anche se ogni satellite è poco luminoso.
+image_subjects:
+  - en:Starlink
+  - en:Satellite constellation
+image:
+  key: 66af9310ab2fc4843e0bc57b.webp
+  w: 800
+  h: 996
+  credit: Starlink Services, LLC
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Starlink_Logo_2024.svg
+  article: en:Starlink
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.172Z

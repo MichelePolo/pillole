@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa indica, in pratica, un valore di g(2)(0) sotto 0,5 in una misura di emissione luminosa?
   a: Indica che l'emissione è dominata da un solo emettitore, perché le rivelazioni simultanee di fotoni sono fortemente soppresse.
+image_subjects:
+  - en:Photon antibunching
+  - it:Fotone
+  - en:Quantum dot
+image:
+  key: 3050fce17a13f4a7a8f63726.webp
+  w: 800
+  h: 600
+  credit: 彭家杰
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:LASER.jpg
+  article: it:Fotone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.962Z

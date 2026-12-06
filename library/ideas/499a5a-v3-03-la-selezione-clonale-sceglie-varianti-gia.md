@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra la teoria della selezione clonale riguardo al ruolo dell'antigene?
   a: L'antigene non plasma il recettore ma seleziona tra varianti che l'organismo ha già generato in precedenza.
+image_subjects:
+  - en:Clonal selection
+  - it:Sistema immunitario
+image:
+  key: 2fd9b3ee18df33e5b9a97fba.webp
+  w: 800
+  h: 1715
+  credit: Ilmari Karonen
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Clonal_selection.svg
+  article: en:Clonal selection
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.365Z

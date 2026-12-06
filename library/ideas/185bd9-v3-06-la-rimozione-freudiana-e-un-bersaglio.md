@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano, secondo l'autore, le ricerche sulla memoria riguardo alla rimozione traumatica?
   a: Che le versioni forti della rimozione traumatica non sono state confermate, mentre il trauma può produrre ricordi intrusivi e gli esperimenti mostrano quanto sia facile indurre falsi ricordi.
+image_subjects:
+  - it:Sigmund Freud
+  - it:Elizabeth Loftus
+  - en:Repressed memory
+image:
+  key: 9a73c764605f7430bc99860a.webp
+  w: 800
+  h: 1200
+  credit: BDEngler
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Elizabeth_Loftus-TAM_9-July_2011.JPG
+  article: it:Elizabeth Loftus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.155Z

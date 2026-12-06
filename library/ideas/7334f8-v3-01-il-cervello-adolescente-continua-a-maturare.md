@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la maturazione cerebrale degli adolescenti è rilevante per valutare l'imputabilità?
   a: Perché il cervello dei minori non ha ancora raggiunto la maturità di quello degli adulti, e questo incide sulla responsabilità.
+image_subjects:
+  - en:Prefrontal cortex
+  - en:Magnetic resonance imaging
+  - en:Adolescence
+image:
+  key: ba5bcb2a6bc087e3a1959279.webp
+  w: 800
+  h: 463
+  credit: Henry Vandyke Carter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gray726-Brodman-prefrontal.svg
+  article: en:Prefrontal cortex
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.704Z

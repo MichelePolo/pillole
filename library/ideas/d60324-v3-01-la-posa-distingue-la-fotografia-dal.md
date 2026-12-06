@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Barthes, la posa distingue la fotografia dal cinema?
   a: Perché nel flusso continuo del cinema la posa è assente, mentre nella fotografia è ciò che la caratterizza.
+image_subjects:
+  - en:Camera Lucida
+  - en:Dorothea Lange
+image:
+  key: 50cee3ec7378ffddaf3bc75f.webp
+  w: 800
+  h: 806
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Camera_Lucida_in_use_drawing_small_figurine.jpg
+  article: en:Camera lucida
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.133Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come può una canzone trasmettere un messaggio politico senza dichiararlo?
   a: Affidando il significato a una superficie innocente, come una ninna nanna, che solo chi conosce il contesto sa interpretare.
+image_subjects:
+  - en:Lully, Lulla, Thou Little Tiny Child
+  - it:William Byrd
+image:
+  key: 5c834ab9defa56a46777bde0.webp
+  w: 800
+  h: 838
+  credit: Cornelis van Haarlem
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:WLANL_-_legalizefreedom_-_De_kindermoord_te_Bethlehem.jpg
+  article: en:Coventry Carol
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

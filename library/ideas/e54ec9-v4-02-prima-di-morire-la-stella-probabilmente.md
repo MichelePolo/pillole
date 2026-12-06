@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che la stella progenitrice ha subito uno shell merger?
   a: Significa che i suoi strati interni si sono mescolati tra loro poco prima del collasso, cancellando la struttura a cipolla.
+image_subjects:
+  - en:Cassiopeia A
+  - en:Stellar evolution
+  - en:Supernova
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.917Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la Palisades Parkway era già superata quando fu completata?
   a: Era un'idea degli anni Venti, mentre nel frattempo il sistema autostradale nazionale era cambiato.
+image_subjects:
+  - en:Palisades Interstate Parkway
+  - it:Palisades Interstate Park
+  - it:Sistema autostradale
+image:
+  key: da692faa35c8973d08d9c434.webp
+  w: 800
+  h: 800
+  credit: TwinsMetsFan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Pkwy.svg
+  article: en:Palisades Interstate Parkway
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.690Z

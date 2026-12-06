@@ -22,6 +22,11 @@ quiz:
   a: Ascoltare attraverso standard occidentali giudicando ogni suono con quei criteri, senza esserne consapevoli.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Musicology
+  - it:Colonialismo
+  - it:Canada
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.550Z

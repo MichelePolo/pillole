@@ -22,6 +22,18 @@ quiz:
   a: Solo se chi è controllato crede davvero che prima o poi verrà fermato, cioè se la regola è credibile e non aggirabile.
 warnings:
   - corpo di 52 parole (60-120)
+image_subjects:
+  - it:Etilometro
+  - it:Posto di blocco
+  - it:Alcolock
+image:
+  key: f6f37b625340e5051efecd47.webp
+  w: 800
+  h: 533
+  credit: West Midlands Police
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Letters_of_the_Law_%E2%80%93_%E2%80%98R%E2%80%99_for_Road_Policing.jpg
+  article: it:Etilometro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.337Z

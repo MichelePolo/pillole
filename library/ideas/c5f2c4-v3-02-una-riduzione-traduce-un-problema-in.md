@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Cosa succede se esiste un metodo veloce per risolvere un problema a cui un altro è stato ridotto?
   a: Il metodo veloce risolve rapidamente anche il problema di partenza, perché la risposta si trasferisce attraverso la traduzione.
+image_subjects:
+  - en:Reduction (complexity)
+  - en:Computational complexity theory
+image:
+  key: 90097cf694bfa24d7472c155.webp
+  w: 800
+  h: 457
+  credit: ~ Booya Bazooka
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:3SAT_reduced_too_VC.svg
+  article: en:Reduction (complexity)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.645Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che tipo di base dovrebbe avere, secondo l'autore, la regolamentazione dell'IA?
   a: Dovrebbe basarsi sulla realtà tecnica di come le IA sono state costruite, non su fantascienza o scenari catastrofici.
+image_subjects:
+  - it:Intelligenza artificiale
+  - it:Diritto dell'informatica
+  - it:Etica dell'intelligenza artificiale
+image_miss: "it:Intelligenza artificiale: immagine già usata da 14 idee · voce inesistente: it:Diritto dell'informatica · voce senza immagine libera: it:Etica dell'intelligenza artificiale, e voce senza immagine libera: en:Ethics of artificial intelligence"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.579Z

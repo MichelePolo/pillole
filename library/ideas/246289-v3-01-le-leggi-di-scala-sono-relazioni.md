@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le leggi di scala sono utili per progettare modelli grandi prima di addestrarli?
   a: Perché permettono di estrapolare, a partire da piccoli esperimenti, il loss e il fabbisogno di dati e calcolo di modelli molto più grandi.
+image_subjects:
+  - en:Scaling law
+  - it:Legge di scala
+  - en:Deep learning
+image:
+  key: 339d68629ae323793bc25c7a.webp
+  w: 800
+  h: 653
+  credit: Sven Behnke
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
+  article: en:Deep learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.472Z

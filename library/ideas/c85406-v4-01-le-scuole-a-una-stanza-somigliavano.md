@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le prime scuole a una sola aula avevano l'aspetto di una chiesa?
   a: Perché riflettevano le motivazioni religiose di chi le costruiva, cioè il desiderio di formare persone che lavorassero duro per essere premiate in terra e in cielo.
+image_subjects:
+  - en:One-room schoolhouse
+  - en:Protestant work ethic
+image:
+  key: 4ec75b8e1276a1ce97a099cd.webp
+  w: 800
+  h: 657
+  credit: Irving Rusinow
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._The_general_attitude_in_this_community_about_education_is_that_every_child_shou_._._._-_NARA_-_522410.jpg
+  article: en:One-room school
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.269Z

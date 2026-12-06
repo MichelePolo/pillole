@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il ruolo inferenziale di una parola finisce per coinvolgere tutto il linguaggio?
   a: Perché le inferenze che si fanno con una parola dipendono dai significati delle altre parole, e queste connessioni si propagano per catene fino a coprire l'intera lingua.
+image_subjects:
+  - it:Semantica inferenziale
+  - it:Significato (linguistica)
+  - it:Scoiattolo
+image:
+  key: cf42a81289d90fc141eef792.webp
+  w: 800
+  h: 640
+  credit: Peter Trimming from Croydon, England
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:%27Caroline%27_(44779589635).jpg
+  article: it:Scoiattolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché l'attenzione sparsa rende possibili sequenze più lunghe?
   a: Perché limita le connessioni di attenzione a un sottoinsieme di posizioni, riducendo il costo quadratico di calcolo e memoria.
+image_subjects:
+  - en:Transformer (deep learning architecture)
+image_miss: "en:Transformer (deep learning architecture): immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.492Z

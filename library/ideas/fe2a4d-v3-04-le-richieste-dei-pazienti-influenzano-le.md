@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché la richiesta di un paziente non basta a stabilire la cura giusta?
   a: Perché una terapia necessaria per una persona può non esserlo per un'altra con la stessa condizione, e alcune richieste non sono raccomandate.
+image_subjects:
+  - it:Ricetta medica
+image:
+  key: 3f5d37398d21954c14917432.webp
+  w: 800
+  h: 1067
+  credit: Psiĥedelisto
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg
+  article: en:Medical prescription
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.956Z

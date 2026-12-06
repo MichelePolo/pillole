@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché il nucleo di Mercurio è così grande rispetto al resto del pianeta?
   a: "Non è ancora chiaro: si ipotizzano collisioni che hanno eroso il mantello o una formazione da materiali ricchi di ferro."
+image_subjects:
+  - it:Mercurio (pianeta)
+  - en:Mercury (planet)
+image:
+  key: 46fa3950298ad23a08ec8315.webp
+  w: 800
+  h: 793
+  credit: NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of I…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg
+  article: it:Mercurio (astronomia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.996Z

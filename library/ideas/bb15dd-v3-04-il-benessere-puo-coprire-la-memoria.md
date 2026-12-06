@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra il finale del film di Fassbinder sulla Germania del dopoguerra?
   a: Un benessere economico che copre la rimozione morale delle colpe del passato.
+image_subjects:
+  - en:The Marriage of Maria Braun
+  - it:Il matrimonio di Maria Braun
+image_miss: "voce senza immagine libera: en:The Marriage of Maria Braun, e licenza non ammessa (Copyrighted): Il_matrimоnio_di_Maria_Braun.png · licenza non ammessa (Copyrighted): Il_matrimоnio_di_Maria_Braun.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.370Z

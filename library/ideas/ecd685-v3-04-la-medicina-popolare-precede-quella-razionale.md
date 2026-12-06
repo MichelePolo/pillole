@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale rapporto c'era, secondo Harris, tra medicina popolare e raccomandazioni dei medici?
   a: La medicina popolare potrebbe essere stata l'origine delle raccomandazioni dei medici.
+image_subjects:
+  - en:Folk medicine
+  - it:Medicina popolare
+  - it:Ippocrate
+image:
+  key: 250f424c28bf3c95be73b837.webp
+  w: 800
+  h: 533
+  credit: Marco Schmidt [1]
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Market_Pharmacy_Tana_MS5179.jpg
+  article: en:Traditional medicine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.419Z

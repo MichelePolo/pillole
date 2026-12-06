@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché aggiornare lentamente i pesi di una rete può rendere veloce l'adattamento a un nuovo compito?
   a: Perché il lungo addestramento dei pesi produce un algoritmo interno che, nel test, risolve il nuovo compito rapidamente attraverso la dinamica dell'attività della rete.
+image_subjects:
+  - en:Meta reinforcement learning
+  - en:Recurrent neural network
+  - en:Learning to learn
+image:
+  key: 9abb958c66fb1ce306a8f42e.webp
+  w: 800
+  h: 267
+  credit: fdeloche
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg
+  article: it:Rete neurale ricorrente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.225Z

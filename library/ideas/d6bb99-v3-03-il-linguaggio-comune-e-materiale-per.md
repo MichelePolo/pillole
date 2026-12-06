@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la poesia tecnologica viene definita democratica?
   a: Perché usa la lingua di oggi e di tutti, prelevando materiali dal linguaggio quotidiano, pubblicitario e dei media.
+image_subjects:
+  - it:Lamberto Pignotti
+  - it:Poesia tecnologica
+  - en:Concrete poetry
+image_miss: "voce senza immagine libera: it:Lamberto Pignotti, e voce senza immagine libera: en:Lamberto Pignotti · voce inesistente: it:Poesia tecnologica · licenza non ammessa (PD-US): Constantinople-kamensky.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.937Z

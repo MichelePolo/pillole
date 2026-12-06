@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché i materiali impiegati nella missione vengono registrati e conservati?
   a: Per poter verificare se un segnale inatteso deriva davvero dallo spazio o da una contaminazione avvenuta sulla Terra.
+image_subjects:
+  - en:Martian Moons eXploration
+  - en:Sample return mission
+image:
+  key: 09c3bc7fbbce51b8e19f0ef1.webp
+  w: 800
+  h: 800
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Apollo_15_Genesis_Rock.jpg
+  article: en:Sample-return mission
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

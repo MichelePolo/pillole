@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un codice combinatorio di pochi fattori è più efficiente che avere un gene per ogni tipo?
   a: Perché con poche componenti combinate si ottengono molte identità diverse senza dover codificare ogni tipo separatamente.
+image_subjects:
+  - en:Neuron
+  - en:Transcription factor
+  - en:Combinatorial code
+image:
+  key: 968775899e7004882a8fc918.webp
+  w: 800
+  h: 435
+  credit: Kelvin13
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Transcription_Factors.svg
+  article: en:Transcription factor
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.105Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la parola «persona» nel testamento di Nobel è rilevante per l'AI?
   a: Perché non è chiaro se la personalità giuridica possa essere riconosciuta a un sistema di intelligenza artificiale.
+image_subjects:
+  - it:Alfred Nobel
+  - en:Nobel Prize
+  - en:Legal personality
+image:
+  key: 2a229f55436410f6ac72ad3a.webp
+  w: 800
+  h: 1013
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:AlfredNobel2.jpg
+  article: it:Alfred Nobel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.644Z

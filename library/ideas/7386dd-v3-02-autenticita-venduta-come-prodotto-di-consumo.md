@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa dire che l'autenticità è diventata un prodotto?
   a: Significa che il bisogno di genuinità viene soddisfatto con beni e servizi acquistabili, che servono soprattutto a far sentire la persona dalla parte giusta.
+image_subjects:
+  - it:Latronico (romanzo)
+  - it:Tote bag
+  - it:Matcha
+image:
+  key: 17ac8b7f6eae76bea4dae3be.webp
+  w: 800
+  h: 470
+  credit: Matcha Tea
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Matcha_tea.jpg
+  article: it:Matcha
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.607Z

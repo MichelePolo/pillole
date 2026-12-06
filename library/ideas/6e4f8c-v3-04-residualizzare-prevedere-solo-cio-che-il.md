@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa residualizzare un rendimento secondo il testo?
   a: Significa rimuovere la componente comune di mercato per prevedere solo la parte specifica di ciascun titolo.
+image_subjects:
+  - en:Residual neural network
+  - en:Transformer (deep learning architecture)
+image:
+  key: 65682375d898be3e0054ed38.webp
+  w: 800
+  h: 1039
+  credit: Cosmia Nebula
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
+  article: en:Residual neural network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.748Z

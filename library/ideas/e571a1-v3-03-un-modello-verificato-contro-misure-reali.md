@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il confronto con le misure di microscopia a forza atomica è importante per il modello?
   a: Perché mostra che le previsioni del modello coincidono con le forme e le differenze osservate sperimentalmente, rendendolo credibile.
+image_subjects:
+  - en:Atomic force microscopy
+  - en:Amyloid beta
+  - en:Protein aggregation
+image:
+  key: 7a15e317579ad9e860f365bd.webp
+  w: 800
+  h: 1067
+  credit: Gannu03
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg
+  article: en:Atomic force microscopy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.713Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cercavano di restituire gli impressionisti attraverso l'uso del colore?
   a: La sensazione visiva del momento, con superfici vibranti che cambiano con la luce e l'atmosfera.
+image_subjects:
+  - it:Impression, soleil levant
+  - it:Impressionismo
+image_miss: "it:Impression, soleil levant: immagine già usata da un'idea della stessa fonte · it:Impressionismo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.242Z

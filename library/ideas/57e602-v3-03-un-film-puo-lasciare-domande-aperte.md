@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lasciare aperte alcune domande può essere più fedele alla realtà?
   a: Perché alcuni eventi non si possono ricostruire con certezza, e dichiarare l'incertezza è più onesto di una soluzione forzata.
+image_subjects:
+  - it:Ivan Ramljak
+  - en:Documentary film
+  - en:Thriller (genre)
+image:
+  key: 563a146b4d37b6e9901596ae.webp
+  w: 714
+  h: 594
+  credit: Robert J. Flaherty
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Robert_Flaherty_Nyla_1920.jpg
+  article: it:Documentario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

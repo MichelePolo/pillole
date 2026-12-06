@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Aristotele, la sola mente non basta a spiegare il movimento degli animali?
   a: Perché la mente, in quanto contemplativa, non produce direttamente l'azione e ha bisogno del desiderio per muoversi.
+image_subjects:
+  - it:De anima
+  - it:Aristotele
+  - it:Etica nicomachea
+image:
+  key: cd2960362d8d9acec23863ef.webp
+  w: 394
+  h: 596
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aristotle_Ethica_Nicomachea_page_1.png
+  article: it:Etica Nicomachea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.538Z

@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio di non sincronizzare mai le macchine durante l'addestramento?
   a: L'uso di pesi obsoleti, che riduce l'efficienza statistica dell'apprendimento.
+image_subjects:
+  - en:Stochastic gradient descent
+  - en:Gradient descent
+image_miss: "voce senza immagine libera: en:Stochastic gradient descent, e voce senza immagine libera: it:Discesa stocastica del gradiente · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.096Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché Ici et Ailleurs mette in discussione le immagini girate in Palestina per Jusqu'à la victoire?
   a: Perché le loro immagini rischiano di essere esotiche e di rappresentare la rivoluzione dal punto di vista di chi osserva da fuori.
+image_subjects:
+  - en:Ici et ailleurs
+  - it:Jean-Luc Godard
+image:
+  key: 646c614f8eb652803d22f4d6.webp
+  w: 600
+  h: 800
+  credit: Gary Stevens
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg
+  article: it:Jean-Luc Godard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.573Z

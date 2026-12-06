@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Da che cosa dipende, più probabilmente, il miglioramento dell'umore dopo aver pianto?
   a: Soprattutto da ciò che accade intorno all'episodio, come la risoluzione della situazione o la presenza di qualcuno che conforta.
+image_subjects:
+  - it:Pianto
+  - en:Crying
+  - it:Umore (psicologia)
+image_miss: "it:Pianto: immagine già usata da un'idea della stessa fonte · en:Crying: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Umore (psicologia)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.910Z

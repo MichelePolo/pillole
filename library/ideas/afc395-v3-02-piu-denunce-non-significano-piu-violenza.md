@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i femminicidi sono usati come indicatore per distinguere tra emersione della violenza e crescita reale?
   a: Perché la loro rilevazione è molto meno soggetta al problema delle mancate denunce rispetto agli altri reati.
+image_subjects:
+  - it:Femminicidio
+  - it:Violenza domestica
+  - it:Stalking
+image:
+  key: 455bb20c14e9ddb3a94ad49b.webp
+  w: 800
+  h: 888
+  credit: Autore sconosciuto– illuminator
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:A_Husband_Beating_his_Wife_with_a_Stick_-_Google_Art_Project.png
+  article: it:Violenza domestica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.055Z

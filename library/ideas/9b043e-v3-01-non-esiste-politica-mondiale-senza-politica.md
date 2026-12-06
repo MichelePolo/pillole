@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore la politica mondiale deve includere la politica della Terra?
   a: Perché un ordine politico mondiale non è stabile se ignora i processi fisici, chimici e biologici da cui dipende il pianeta.
+image_subjects:
+  - it:Pianeta Terra
+  - it:Diplomazia
+  - en:Earth
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.371Z

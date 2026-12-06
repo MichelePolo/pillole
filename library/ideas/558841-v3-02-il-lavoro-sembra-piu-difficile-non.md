@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il lavoro con gli agenti è diventato più impegnativo e non più leggero?
   a: Perché l'IA svolge le parti facili e restano solo quelle difficili, che richiedono più impegno intellettuale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.868Z

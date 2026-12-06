@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché si ritiene che un'esposizione moderata al sole faccia bene al corpo?
   a: Perché il sole stimola processi come la produzione di vitamina D e il rilascio di ossido nitrico, che può abbassare la pressione sanguigna.
+image_subjects:
+  - it:Luce solare
+  - en:Sunlight
+  - it:Vitamina D
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.893Z

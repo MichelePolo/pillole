@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce la figura del Brahan Seer sulla natura delle leggende?
   a: Una leggenda può nascere da esperienze locali, mediazioni letterarie e fatti storici mescolati insieme, più che da una persona reale.
+image_subjects:
+  - en:Brahan Seer
+  - it:Coinneach Odhar
+  - it:Scozia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.830Z

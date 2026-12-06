@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come si può capire quale dei due astri di un sistema binario emette un segnale periodico?
   a: "Osservando quando il segnale cessa: se sparisce durante l'occultazione, la sorgente è il corpo nascosto."
+image_subjects:
+  - it:Nana bianca
+  - en:White dwarf
+  - it:Sistema binario
+image:
+  key: 1286273b3e5814b623c48f1f.webp
+  w: 800
+  h: 915
+  credit: HeNRyKus
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:HR-diag-no-text-4.svg
+  article: it:Nana bianca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.930Z

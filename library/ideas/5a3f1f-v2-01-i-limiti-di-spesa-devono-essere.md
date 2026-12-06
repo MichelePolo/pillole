@@ -20,6 +20,10 @@ quiz:
   a: Perché arriva quando il costo è già stato sostenuto e non ferma il servizio che continua a generare spese.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Cloud computing
+  - en:Circuit breaker design pattern
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:17.516Z

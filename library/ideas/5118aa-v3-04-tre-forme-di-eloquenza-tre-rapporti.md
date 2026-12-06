@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra l'eloquenza aristocratica e la retorica dei sofisti?
   a: L'eloquenza aristocratica deriva dalla nascita e accompagna la forza, mentre quella dei sofisti è una tecnica appresa per persuadere.
+image_subjects:
+  - it:Sofisti
+  - it:Retorica
+  - it:Tersite
+image:
+  key: a394883127b37ed00c67f05e.webp
+  w: 800
+  h: 1067
+  credit: Daniel Lobo
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Acropolis_and_agora_of_Athens.jpg
+  article: it:Sofistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.352Z

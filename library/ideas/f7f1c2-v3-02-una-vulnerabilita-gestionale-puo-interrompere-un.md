@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra l'episodio KA-SAT sulla sicurezza dei servizi spaziali?
   a: Che un servizio orbitale funzionante può essere interrotto attraverso una vulnerabilità nella gestione, senza colpire il satellite.
+image_subjects:
+  - en:KA-SAT
+  - en:Viasat
+image:
+  key: b439afdb450daa4a44f29b26.webp
+  w: 524
+  h: 207
+  credit: Axlsite
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:KA-SAT_artist_view.png
+  article: en:KA-SAT
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.445Z

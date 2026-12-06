@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali sono i due meccanismi con cui, secondo l'autore, il chain of thought migliora le risposte?
   a: La ricerca interna nelle rappresentazioni del modello e, combinata con il reinforcement learning, l'apprendimento a produrre token che convergono verso una risposta utile.
+image_subjects:
+  - en:Chain-of-thought prompting
+  - it:Modello linguistico di grandi dimensioni
+  - en:Reinforcement learning
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · it:Modello linguistico di grandi dimensioni: immagine già usata da 25 idee · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

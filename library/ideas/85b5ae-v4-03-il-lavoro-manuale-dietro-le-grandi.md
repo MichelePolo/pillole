@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Chi sostituisce i pescatori di Hokusai nelle stampe di Rivière, e perché?
   a: Gli operai e i lavoratori industriali, perché sono loro ad aver reso possibile la costruzione della torre.
+image_subjects:
+  - it:Torre Eiffel
+  - en:Eiffel Tower
+  - it:Gustave Eiffel
+image:
+  key: 493688423079b05e622dadd9.webp
+  w: 800
+  h: 1333
+  credit: Benh LIEU SONG
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg
+  article: en:Eiffel Tower
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.354Z

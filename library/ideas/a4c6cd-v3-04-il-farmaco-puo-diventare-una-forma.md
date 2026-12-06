@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza, secondo gli autori, tra cura psicofarmacologica e uso dei sedativi a fini di contenzione?
   a: La cura è appropriata quando risponde a un bisogno clinico, mentre l'uso sistematico di sedativi per gestire le tensioni interne medicalizza un disagio situazionale ed espone a rischi di dipendenza.
+image_subjects:
+  - en:Chemical restraint
+  - en:Sedative
+  - en:Psychoactive drug
+image:
+  key: 53ec25425a3d406ade0a4526.webp
+  w: 800
+  h: 600
+  credit: ZngZng
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Medipam10mg.JPG
+  article: en:Sedative
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.465Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, non è corretto considerare le madri come un blocco politico omogeneo?
   a: Perché la maternità funziona come un repertorio di linguaggi che può sostenere progetti politici opposti, non come un'identità con una sola direzione.
+image_subjects:
+  - en:Midterm elections
+  - en:Motherhood
+  - en:Mothers
+image_miss: "voce senza immagine libera: en:Midterm election · licenza non ammessa (Public domain): Portrait_of_a_woman_holding_a_baby_(I0024828).jpg · licenza non ammessa (Public domain): Portrait_of_a_woman_holding_a_baby_(I0024828).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.662Z

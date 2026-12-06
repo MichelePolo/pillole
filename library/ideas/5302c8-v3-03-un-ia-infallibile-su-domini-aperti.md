@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, promettere affidabilità totale a un sistema generalista è eticamente problematico?
   a: Perché induce gli utenti a non assumersi responsabilità e a non considerare la possibilità di errore, creando un azzardo morale.
+image_subjects:
+  - en:Moral hazard
+image_miss: "voce senza immagine libera: en:Moral hazard, e voce senza immagine libera: it:Rischio morale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.947Z

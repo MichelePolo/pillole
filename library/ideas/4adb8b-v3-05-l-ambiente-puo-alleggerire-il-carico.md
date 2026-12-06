@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Come può un ambiente ben organizzato influire sul carico cognitivo di un compito?
   a: Può ridurlo, perché l'individuo sfrutta oggetti e persone dell'ambiente per svolgere parte del lavoro mentale.
+image_subjects:
+  - en:Distributed cognition
+  - en:Edwin Hutchins
+  - en:Cognitive load
+image_miss: "voce senza immagine libera: en:Distributed cognition · immagine troppo piccola (110 px): HutchinsFlightDeck.jpg · voce senza immagine libera: en:Cognitive load, e voce senza immagine libera: it:Carico di lavoro mentale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.380Z

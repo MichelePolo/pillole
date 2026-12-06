@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa dice di più una visione del futuro, come quella del film del 1967?
   a: Dice soprattutto le speranze e le paure del tempo in cui è stata immaginata, più che il futuro reale.
+image_subjects:
+  - en:1999 A.D.
+  - it:Utopia
+  - en:Futurology
+image:
+  key: 9f9428718e5980eded433108.webp
+  w: 800
+  h: 1117
+  credit: Utopia Thomas More (1516), Bibliothèque Nationale de France
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
+  article: it:Utopia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

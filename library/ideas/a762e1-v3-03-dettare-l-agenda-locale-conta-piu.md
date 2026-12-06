@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come va valutata, secondo il testo, l'influenza di un movimento locale come Moms for Liberty?
   a: Più dalla capacità di imporre il proprio vocabolario e l'agenda del dibattito che dal numero di vittorie elettorali.
+image_subjects:
+  - en:Moms for Liberty
+  - en:Brookings Institution
+  - en:School board
+image:
+  key: 32ea36ab66763bd6bd84e9dc.webp
+  w: 800
+  h: 537
+  credit: "Original: Moms for Liberty Vector: Pantarch"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Moms_for_Liberty_logo.svg
+  article: en:Moms for Liberty
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.663Z

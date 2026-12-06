@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Qual è la soluzione istituzionale che l'autore propone per la sicurezza dell'IA?
   a: Un'organizzazione congiunta per la sicurezza dell'IA, con esperti internazionali e riconosciuta dai governi.
+image_subjects:
+  - it:Organizzazione internazionale
+  - it:Governo mondiale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

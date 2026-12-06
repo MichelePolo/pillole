@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quale nuova attività economica nacque con la diffusione del libro a stampa?
   a: L'editoria, cioè la produzione e diffusione dei libri come attività economica.
+image_subjects:
+  - en:Movable type
+  - en:Johannes Gutenberg
+image:
+  key: 71f721335ac8f6f8c6d822aa.webp
+  w: 800
+  h: 532
+  credit: Willi Heidelbach
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
+  article: en:Movable type
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

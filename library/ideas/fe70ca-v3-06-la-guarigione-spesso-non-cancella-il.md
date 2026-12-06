@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, in genere, recupero da un delirio?
   a: Significa che la persona si preoccupa meno della convinzione, soffre meno e funziona meglio, anche se il pensiero può ripresentarsi.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

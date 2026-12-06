@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Schopenhauer, la soddisfazione non porta felicità duratura?
   a: Perché è breve e, se si prolunga, scivola nella noia.
+image_subjects:
+  - it:Pessimismo
+  - en:Pessimism
+  - it:Arthur Schopenhauer
+image:
+  key: 404bbbbd69531567950981e1.webp
+  w: 800
+  h: 579
+  credit: Vladimir Makovsky
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D1%81%D1%82_%D0%B8_%D0%BF%D0%B5%D1%81%D1%81%D0%B8%D0%BC%D0%B8%D1%81%D1%82.jpg
+  article: en:Pessimism
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.863Z

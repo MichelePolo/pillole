@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Perché gli stati alterati sono utili allo studio della mente, secondo Metzinger?
   a: Perché permettono di scoprire la struttura del modello fenomenico del sé e di integrare i resoconti in prima persona.
+image_subjects:
+  - en:Thomas Metzinger
+  - en:Altered states of consciousness
+  - en:Self-model theory of subjectivity
+image:
+  key: 88d193b4efc9c9f3468078b1.webp
+  w: 800
+  h: 606
+  credit: Jumpilo
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_2023_free.jpg
+  article: en:Thomas Metzinger
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

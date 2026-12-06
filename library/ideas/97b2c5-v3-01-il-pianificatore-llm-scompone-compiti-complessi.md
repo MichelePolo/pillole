@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la scomposizione in sottobiettivi aiuta un agente a gestire compiti complessi?
   a: Perché trasforma un compito grande in più compiti piccoli e gestibili, uno alla volta.
+image_subjects:
+  - en:Chain-of-thought prompting
+  - en:Large language model
+  - it:Intelligenza artificiale
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 13 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.716Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché alla nascita la leucodistrofia metacromatica non si individua senza un test specifico?
   a: Perché alla nascita la malattia non dà segni, anche se la condizione genetica è già presente.
+image_subjects:
+  - en:Metachromatic leukodystrophy
+  - en:Newborn screening
+image:
+  key: f6a72a8c5380829bb88f586c.webp
+  w: 800
+  h: 443
+  credit: U.S. Air Force photo/Staff Sgt Eric T. Sheler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Phenylketonuria_testing.jpg
+  article: en:Newborn screening
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.335Z

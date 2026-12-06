@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un risultato che conferma le nostre aspettative va verificato con più attenzione?
   a: Perché i bias di conferma rendono facile accettare risultati errati ma convincenti, che rischiano di diffondersi senza controlli.
+image_subjects:
+  - en:Benchmark (computing)
+  - it:Benchmark (informatica)
+  - en:Software testing
+image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png · voce senza immagine libera: it:Benchmark (informatica), e licenza non ammessa (LGPL): OGRE_screenshot_08.png · en:Software testing: immagine già usata da 5 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.839Z

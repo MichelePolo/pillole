@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra un oggetto volante non identificato e un oggetto di origine aliena?
   a: Un oggetto non identificato è un fenomeno di natura ignota, mentre l'origine aliena è un'ipotesi ulteriore che non deriva automaticamente dal non averlo identificato.
+image_subjects:
+  - en:Unidentified flying object
+  - en:All-domain Anomaly Resolution Office
+  - en:Sean Kirkpatrick
+image:
+  key: 8c6166bed6e32942fc2523c2.webp
+  w: 800
+  h: 808
+  credit: U. S. Department of Defense, All-domain Anomaly Resolution Office
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:All-domain_Anomaly_Resolution_Office_AARO_Logo.png
+  article: en:All-domain Anomaly Resolution Office
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.099Z

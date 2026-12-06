@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa succedeva ai nomi delle persone ridotte in schiavitù al Capo?
   a: Venivano spesso sostituiti con il nome del mese di arrivo, e alcuni cognomi di quel tipo esistono ancora oggi.
+image_subjects:
+  - en:Cape Town
+  - en:Iziko Slave Lodge
+image_miss: "en:Cape Town: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Iziko Slave Lodge"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.338Z

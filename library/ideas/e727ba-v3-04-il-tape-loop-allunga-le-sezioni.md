@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la tecnica dei tape loop richiedeva tanto lavoro fisico?
   a: Perché i frammenti andavano copiati e giuntati a mano su nastro magnetico, con lunghezze che occupavano l'intera sala.
+image_subjects:
+  - it:Rebel Without a Pause
+  - it:Tape loop
+  - it:Registratore a nastro
+image:
+  key: e8aa4fb7bb78b3e6ea03f36a.webp
+  w: 800
+  h: 531
+  credit: James Bastow
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Roland_RE-101_Space_Echo_-_looped_tape.jpg
+  article: it:Tape loop
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.770Z

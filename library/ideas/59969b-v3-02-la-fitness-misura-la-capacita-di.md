@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché un tratto che aumenta la sopravvivenza può avere fitness nulla?
   a: Perché se rende l'individuo sterile non produce discendenti, e la fitness misura la capacità di produrre prole.
+image_subjects:
+  - en:Fitness (biology)
+  - it:Selezione naturale
+image_miss: "en:Fitness (biology): immagine già usata da un'idea della stessa fonte · it:Selezione naturale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.196Z

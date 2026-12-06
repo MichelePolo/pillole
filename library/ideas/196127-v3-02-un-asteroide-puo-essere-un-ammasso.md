@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il materiale espulso dall'impatto su Dimorphos non si disperde subito nello spazio?
   a: Perché resta gravitazionalmente legato al sistema asteroidale, anche se è frantumato in massi.
+image_subjects:
+  - it:Dimorphos
+  - it:Missione DART
+  - en:Hera (spacecraft)
+image:
+  key: 9e3399b940d3b3a44615396e.webp
+  w: 560
+  h: 560
+  credit: NASA/Johns Hopkins APL
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_0401929889_03770_crop.png
+  article: it:65803 Didymos
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.149Z

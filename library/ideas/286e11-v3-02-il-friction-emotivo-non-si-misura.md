@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un autore con difficoltà di concentrazione potrebbe preferire i thread a un blog?
   a: Perché i thread non richiedono attenzione prolungata né lunghe sessioni di editing, quindi riesce a completarli, mentre gli articoli lunghi restano incompiuti.
+image_subjects:
+  - it:Attention deficit hyperactivity disorder
+  - it:Twitter
+image:
+  key: b0d0340a74aab7b68fbd5705.webp
+  w: 800
+  h: 723
+  credit: Sawyer Merritt on Twitter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:X_logo_2023.svg
+  article: it:X (social network)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.099Z

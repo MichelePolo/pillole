@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la filosofia confuciana fu a lungo esclusa dalle storie della filosofia?
   a: Perché l'Occidente, esaltando la tradizione greco-europea, la considerò solo morale e spesso sostenne il pregiudizio razziale.
+image_subjects:
+  - en:Confucius Sinarum Philosophus
+  - it:Confucio
+image:
+  key: 51f2f4d1b97fa74e0026e799.webp
+  w: 800
+  h: 1083
+  credit: anonimo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Confucius.jpg
+  article: it:Confucio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

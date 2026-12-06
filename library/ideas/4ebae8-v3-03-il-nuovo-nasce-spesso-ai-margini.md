@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Dove, secondo l'autore, è più probabile che emergano novità significative nella letteratura?
   a: Dai livelli più bassi o dalle zone periferiche della produzione culturale, più che dalla letteratura middlebrow.
+image_subjects:
+  - it:Vittorio Spinazzola
+  - it:Wattpad
+  - it:Rap
+image:
+  key: b3d57b0e1a502ea91670b480.webp
+  w: 800
+  h: 600
+  credit: www.photosbyalyssa.com
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:50_cent_en_concierto.jpg
+  article: en:Rapping
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.608Z

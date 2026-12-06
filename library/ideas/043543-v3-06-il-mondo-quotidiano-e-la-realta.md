@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è, per Schutz, la realtà di riferimento rispetto alle altre province di senso?
   a: Il mondo del lavoro quotidiano, in cui si opera con un sé unificato e un corpo che agisce sul mondo.
+image_subjects:
+  - en:Lifeworld
+  - it:Alfred Schutz
+image:
+  key: 53447e3fcfa926b39fb5cc51.webp
+  w: 800
+  h: 1147
+  credit: Autore sconosciuto(Mondadori Publishers)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg
+  article: en:Lifeworld
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.143Z

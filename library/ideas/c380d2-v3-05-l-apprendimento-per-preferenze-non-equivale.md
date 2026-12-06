@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra seguire preferenze e perseguire un obiettivo?
   a: Seguire preferenze significa produrre output graditi, mentre perseguire un obiettivo richiede azioni orientate nel tempo.
+image_subjects:
+  - en:Reinforcement learning from human feedback
+  - en:Sergey Levine
+image:
+  key: 87a6c601fcba48b9c95a401b.webp
+  w: 800
+  h: 572
+  credit: PopoDameron
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg
+  article: en:Reinforcement learning from human feedback
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.576Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un buco nero rotante potrebbe dividersi, mentre uno non rotante di norma non lo fa?
   a: Perché un buco nero che ruota velocemente possiede una riserva di energia rotazionale che può essere in parte trasformata nel moto orbitale dei frammenti.
+image_subjects:
+  - en:Kerr black hole
+  - it:Buco nero
+  - en:Francesco Sannino
+image:
+  key: 3a9e5286a8a8f925e1336cef.webp
+  w: 494
+  h: 494
+  credit: Yukterez (Simon Tyran, Vienna)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ergosphere_and_event_horizon_of_a_rotating_black_hole_(no_animation).gif
+  article: en:Kerr metric
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.352Z

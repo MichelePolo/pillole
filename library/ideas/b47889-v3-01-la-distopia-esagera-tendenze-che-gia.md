@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue una distopia da una semplice storia di fantasia?
   a: La distopia prende tendenze già presenti nella realtà e le porta alle estreme conseguenze, rendendo visibile un rischio concreto.
+image_subjects:
+  - it:Distopia
+  - en:Dystopia
+image:
+  key: 3feb7d8967b4491d4ce2a3b8.webp
+  w: 800
+  h: 604
+  credit: Ian Lambot
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg
+  article: en:Dystopia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.953Z

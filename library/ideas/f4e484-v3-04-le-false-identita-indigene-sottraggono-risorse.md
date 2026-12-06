@@ -22,6 +22,9 @@ quiz:
   a: Sottraggono risorse destinate ai legittimi discendenti e generano sfiducia verso le organizzazioni autenticamente indigene.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Native Americans in the United States
+image_miss: "en:Native Americans in the United States: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.140Z

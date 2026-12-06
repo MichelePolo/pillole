@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il modello considera grandezze riassuntive invece di seguire ogni singola catena di proteine?
   a: Perché le catene possono allungarsi senza limiti, e seguirle una per una renderebbe le equazioni infinite e non gestibili.
+image_subjects:
+  - it:Placca amiloide
+  - en:Amyloid beta
+  - en:Alzheimer's disease
+image:
+  key: d7644f18b28b77db82c636af.webp
+  w: 800
+  h: 540
+  credit: Vertenflow
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Brain-ALZH.svg
+  article: en:Alzheimer's disease
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.712Z

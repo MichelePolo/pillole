@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il modello di spiegazione basato su leggi generali è stato abbandonato come ortodossia?
   a: Perché le leggi che invoca sono o troppo generali per spiegare l'evento o troppo specifiche per essere vere leggi, e molti storici le ritengono irrilevanti.
+image_subjects:
+  - it:Carl Gustav Hempel
+  - en:Deductive-nomological model
+image:
+  key: a8e4f290fc4a88180e19083a.webp
+  w: 800
+  h: 800
+  credit: User:Thiagovscoelho
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Logical_positivists_collage_free.png
+  article: en:Carl Gustav Hempel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.838Z

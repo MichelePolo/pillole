@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la perdita di pagine web è considerata un problema culturale e non solo tecnico?
   a: Perché le pagine web contengono pezzi di storia, vita personale e conoscenza che, una volta scomparsi, non tornano.
+image_subjects:
+  - it:Internet Archive
+  - en:Internet Archive
+  - en:Link rot
+image:
+  key: 87d0fcb554d48894df00d0c3.webp
+  w: 800
+  h: 778
+  credit: Internet Archive
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Internet_Archive_logo_and_wordmark.svg
+  article: it:Internet Archive
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.411Z

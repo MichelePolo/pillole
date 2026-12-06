@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia nell'Universal Transformer rispetto al Transformer classico?
   a: Lo stesso blocco viene applicato ricorsivamente con parametri condivisi, e nella versione adattiva il numero di passi varia per ogni token.
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Recurrent neural network
+image_miss: "en:Transformer (deep learning architecture): immagine già usata da 5 idee · en:Recurrent neural network: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.452Z

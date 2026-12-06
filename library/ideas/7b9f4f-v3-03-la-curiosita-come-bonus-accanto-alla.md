@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è lo scopo del bonus intrinseco sommato alla ricompensa dell'ambiente?
   a: Incoraggiare l'esplorazione quando la ricompensa esterna è rara o assente, bilanciando sfruttamento ed esplorazione.
+image_subjects:
+  - en:Intrinsic motivation
+  - en:Reinforcement learning
+  - en:Curiosity (psychology)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.929Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa può rivelare la critica attraverso le opere di una cultura?
   a: I presupposti non detti, le ansie e i desideri della cultura che le ha prodotte.
+image_subjects:
+  - it:Critica letteraria
+  - en:Literary criticism
+image_miss: "voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce senza immagine libera: en:Literary criticism, e voce senza immagine libera: it:Critica letteraria"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.915Z

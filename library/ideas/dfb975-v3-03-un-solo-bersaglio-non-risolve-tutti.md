@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché intervenire su un solo substrato potrebbe non bastare contro la sindrome di Angelman?
   a: Perché la rete di vie a valle di UBE3A è complessa e non tutti i sintomi migliorano eliminando ASNS.
+image_subjects:
+  - it:Sindrome di Angelman
+  - en:Angelman syndrome
+  - en:Mouse
+image:
+  key: a56f316b5db753b92f1a921e.webp
+  w: 800
+  h: 423
+  credit: George Shuklin
+  license: CC BY-SA 1.0
+  page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
+  article: en:Mouse
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.974Z

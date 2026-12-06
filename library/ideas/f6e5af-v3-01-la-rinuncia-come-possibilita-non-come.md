@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la rinuncia, secondo la tesi riportata, può avere un valore estetico e filosofico?
   a: Perché ciò che non si concretizza rende l'esistenza accettabile, sottraendola all'imperativo del successo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.394Z

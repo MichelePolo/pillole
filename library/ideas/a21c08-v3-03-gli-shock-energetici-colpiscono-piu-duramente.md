@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché uno shock energetico colpisce più duramente le famiglie con redditi bassi?
   a: Perché destinano gran parte del reddito a beni essenziali come cibo, bollette e carburanti, e hanno meno margine per assorbire i rincari.
+image_subjects:
+  - en:Energy poverty
+  - it:Povertà energetica
+  - en:Income inequality
+image:
+  key: 5868a6695e83bfe0f4479d11.webp
+  w: 800
+  h: 704
+  credit: U.S. Council of Economic Advisers - 2017 Economic Report of the President
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Income_inequality_-_share_of_income_earned_by_top_1%25_1975_to_2015.png
+  article: en:Income distribution
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.612Z

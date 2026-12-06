@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa implica il teorema PBR riguardo allo stato quantistico se esiste una realtà oggettiva?
   a: Lo stato quantistico deve essere reale, cioè una proprietà oggettiva delle cose e non solo un insieme di informazioni nella mente di chi osserva.
+image_subjects:
+  - en:Moon (disambiguation)
+  - it:Luna
+  - it:Meccanica quantistica
+image:
+  key: 9c498f530b4961332a7db083.webp
+  w: 800
+  h: 760
+  credit: Gregory H. Revera
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg
+  article: it:Luna
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.376Z

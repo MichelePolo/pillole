@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma la tesi della concettualizzazione nella cognizione incarnata?
   a: Il corpo di un organismo condiziona i concetti che può acquisire, quindi corpi diversi producono modi diversi di comprendere l'ambiente.
+image_subjects:
+  - en:Embodied cognition
+  - it:Cognizione incarnata
+  - en:Cognitive science
+image:
+  key: 2f5fc4666bb45b011750f657.webp
+  w: 800
+  h: 800
+  credit: DataBase Center for Life Science (DBCLS)
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:201803_Human_Male.png
+  article: en:Embodied cognition
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.371Z

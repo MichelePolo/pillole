@@ -17,6 +17,8 @@ anchor_check: exact
 quiz:
   q: Perché la media può portare a conclusioni sbagliate?
   a: Perché può nascondere la distribuzione reale dei dati, facendo sembrare omogenea una situazione molto variabile.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.685Z

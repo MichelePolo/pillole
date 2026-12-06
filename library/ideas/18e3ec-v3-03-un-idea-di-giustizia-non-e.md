@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra rappresentare un gruppo come simbolo e costruire una giustizia con esso?
   a: Il simbolo resta un'immagine estetica, mentre la giustizia richiede di migliorare concretamente le condizioni di vita di quel gruppo.
+image_subjects:
+  - it:Amauta (rivista)
+  - it:José Carlos Mariátegui
+  - en:Indigenismo
+image_miss: "voce inesistente: it:Amauta (rivista) · it:José Carlos Mariátegui: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Indigenismo, e voce senza immagine libera: it:Indigenismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.222Z

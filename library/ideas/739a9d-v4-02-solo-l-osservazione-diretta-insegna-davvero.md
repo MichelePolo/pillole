@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Luke Howard metteva in guardia dal fare troppo affidamento sulle incisioni?
   a: Perché una comprensione corretta del soggetto si ottiene solo con un'osservazione abituale della natura.
+image_subjects:
+  - it:Luke Howard
+  - it:Johann Wolfgang von Goethe
+  - it:Romanticismo
+image:
+  key: 6a118754e1eefbd458083957.webp
+  w: 800
+  h: 987
+  credit: Joseph Karl Stieler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg
+  article: it:Johann Wolfgang von Goethe
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.182Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il recupero dall'ansia non è mai immediato?
   a: Perché gestire un problema d'ansia richiede mesi o anni, e il recupero procede a saliscendi.
+image_subjects:
+  - en:Anxiety disorder
+  - en:Psychotherapy
+image_miss: "en:Anxiety disorder: immagine già usata da un'idea della stessa fonte · en:Psychotherapy: immagine già usata da 6 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.740Z

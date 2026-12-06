@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa descrive il concetto di anomia usato dall'autore?
   a: Lo scarto tra gli obiettivi che la società propone e i mezzi effettivamente disponibili per raggiungerli.
+image_subjects:
+  - it:Robert K. Merton
+  - it:Anomia
+  - it:Émile Durkheim
+image:
+  key: f0fe22b1cb62f0befd17ebfe.webp
+  w: 590
+  h: 649
+  credit: Eric Koch per Anefo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg
+  article: it:Robert K. Merton
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.705Z

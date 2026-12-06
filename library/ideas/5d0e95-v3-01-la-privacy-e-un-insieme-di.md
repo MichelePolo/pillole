@@ -21,6 +21,18 @@ quiz:
   a: Perché ignora altri modi in cui l'accesso alla persona, come l'intrusione sul corpo o le interferenze nelle scelte intime, può avere un significato morale.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Privacy
+  - en:Health privacy
+  - en:Medical ethics
+image:
+  key: c2e458081d92beed84223548.webp
+  w: 800
+  h: 535
+  credit: Banksy
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg
+  article: en:Privacy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.311Z

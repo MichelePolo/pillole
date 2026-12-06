@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il monumento di Dürer ai contadini sconfitti resta difficile da interpretare?
   a: Perché non celebra chiaramente nessuno e il suo significato rimane volutamente ambiguo, come un'immagine onirica.
+image_subjects:
+  - it:Monumento ai contadini vinti
+  - en:Albrecht Dürer's Monument to the Vanquished Peasants
+  - it:Albrecht Dürer
+image:
+  key: 1ca9ddaf9ec1cdf6b8e31ef9.webp
+  w: 800
+  h: 1070
+  credit: Albrecht Dürer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Albrecht-self.jpg
+  article: it:Albrecht Dürer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.477Z

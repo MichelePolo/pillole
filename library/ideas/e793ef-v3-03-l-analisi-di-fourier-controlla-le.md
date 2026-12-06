@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'analisi di Fourier è utile nella dimostrazione sulla congettura di Graham?
   a: Perché mostra che le somme casuali non si concentrano su pochi valori, quindi lo zero compare raramente e le somme nulle sono poche.
+image_subjects:
+  - it:Analisi di Fourier
+  - it:Trasformata di Fourier
+  - en:Fourier analysis
+image:
+  key: 50435337b5cc050b47b18f0c.webp
+  w: 800
+  h: 1423
+  credit: Jim.belk
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fourier_Series.svg
+  article: it:Analisi di Fourier
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.628Z

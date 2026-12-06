@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché un romanzo richiede più riscritture prima della pubblicazione rispetto a un software?
   a: Perché una volta pubblicato un romanzo quasi non viene più modificato, mentre il software cambia continuamente.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.174Z

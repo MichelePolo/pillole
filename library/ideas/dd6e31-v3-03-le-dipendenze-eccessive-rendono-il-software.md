@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Quale effetto hanno le catene di dipendenze secondo l'autore?
   a: Rendono il software gonfio e fragile, perché ogni dipendenza aggiunge codice e possibili guasti.
+image_subjects:
+  - en:Dependency hell
+  - en:Software bloat
+image_miss: "voce senza immagine libera: en:Dependency hell · voce senza immagine libera: en:Software bloat, e voce senza immagine libera: it:Software bloat"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.955Z

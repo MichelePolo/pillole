@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'alfabetizzazione viene considerata inseparabile dall'emancipazione?
   a: Perché il saper leggere e scrivere permette di comprendere la propria condizione, immaginare alternative e sottrarsi al controllo di chi domina.
+image_subjects:
+  - en:Frederick Douglass
+  - it:Frederick Douglass
+  - it:Alfabetizzazione
+image:
+  key: 6a6f72c049bccd50baf4f663.webp
+  w: 800
+  h: 1066
+  credit: George Kendall Warren
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg
+  article: en:Frederick Douglass
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.349Z

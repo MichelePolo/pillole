@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Bachelard, che cosa viene prima della percezione?
   a: "Secondo Bachelard viene prima l'immaginazione: per vedere bisogna saper immaginare."
+image_subjects:
+  - it:Gaston Bachelard
+  - en:Gaston Bachelard
+  - en:John Berger
+image:
+  key: eaa61167eb91fd6082d74e8e.webp
+  w: 800
+  h: 1073
+  credit: Autore sconosciuto
+  license: CC BY-SA 3.0 nl
+  page: https://commons.wikimedia.org/wiki/File:Gaston_Bachelard.jpg
+  article: it:Gaston Bachelard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.750Z

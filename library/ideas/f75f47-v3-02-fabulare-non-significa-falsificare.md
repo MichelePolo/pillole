@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra fabulazione e falsificazione secondo il testo?
   a: La fabulazione dà forma alla memoria ammettendo la propria costruzione, mentre la falsificazione inventa fatti per ingannare.
+image_subjects:
+  - en:Dea Gjinovci
+  - en:DokuFest
+image:
+  key: 9313d793fc9597acfc436c63.webp
+  w: 800
+  h: 488
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:DokuFest_logo.svg
+  article: en:Dokufest
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.846Z

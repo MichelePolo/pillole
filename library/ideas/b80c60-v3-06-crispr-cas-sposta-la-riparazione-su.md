@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché CRISPR-Cas è più versatile dei tagli enzimatici precedenti?
   a: Perché usa un RNA guida, molto più facile da sintetizzare che progettare un nuovo enzima per ogni bersaglio.
+image_subjects:
+  - en:CRISPR
+  - en:Cas9
+image:
+  key: c6aa4ca4a01dcd8a1f954a4e.webp
+  w: 800
+  h: 533
+  credit: Boghog
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:4QYZ.png
+  article: en:CRISPR
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.238Z

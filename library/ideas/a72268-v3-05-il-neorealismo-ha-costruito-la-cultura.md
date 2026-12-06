@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il Neorealismo è considerato un punto di riferimento per il cinema mondiale?
   a: Perché ha influenzato molte cinematografie successive, dal Brasile al Giappone fino alla Nouvelle Vague francese.
+image_subjects:
+  - it:Satyajit Ray
+  - it:Yasujirō Ozu
+  - it:Nouvelle Vague
+image:
+  key: 6a3edb9f9b19c8fe3e58639c.webp
+  w: 764
+  h: 958
+  credit: Rishiraj Sahoo
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg
+  article: it:Satyajit Ray
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.246Z

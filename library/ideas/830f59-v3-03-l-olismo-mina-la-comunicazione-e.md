@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale problema genera l'olismo semantico per la comunicazione tra due persone?
   a: Se ogni differenza di credenza implica una differenza di significato, due persone non condividono mai esattamente gli stessi contenuti, e comunicare in modo informativo diventa difficile.
+image_subjects:
+  - it:Comunicazione
+  - it:Disaccordo
+  - it:Olismo semantico
+image:
+  key: 87471f503b24c502037dfca4.webp
+  w: 522
+  h: 422
+  credit: commons.wikimedia.org
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg
+  article: it:Comunicazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.733Z

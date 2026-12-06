@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il montaggio accosta una festa a un mucchio di scarpe?
   a: Per far emergere, sotto la leggerezza del presente, il ricordo della guerra e dello sterminio.
+image_subjects:
+  - en:Alain Resnais
+  - en:Les Tricheurs
+image:
+  key: 16f4dfcc5bf4e197a6a12ff1.webp
+  w: 800
+  h: 844
+  credit: Studio Harcourt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Identite-AlainResnais-1959-Sacem.png
+  article: en:Alain Resnais
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

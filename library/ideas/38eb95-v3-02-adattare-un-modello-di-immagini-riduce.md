@@ -20,6 +20,11 @@ quiz:
   a: Eredita la conoscenza delle coppie testo-immagine, riducendo il bisogno di coppie testo-video.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Text-to-video model
+  - en:Stable Video Diffusion
+  - en:Diffusion model
+image_miss: "formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce inesistente: en:Stable Video Diffusion · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.472Z

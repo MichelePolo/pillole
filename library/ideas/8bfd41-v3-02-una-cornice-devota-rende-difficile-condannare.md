@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la veste religiosa dell'Ars notoria complicava la sua condanna?
   a: Perché i rituali erano presentati come preghiere pie e il testo non era in aperto conflitto con la Chiesa.
+image_subjects:
+  - en:Ars notoria
+  - en:Angel
+image:
+  key: a403c80d997e63a150ef5dea.webp
+  w: 800
+  h: 1067
+  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and…
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Angel_of_the_Annunciation_MET_DP167921.jpg
+  article: en:Angel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

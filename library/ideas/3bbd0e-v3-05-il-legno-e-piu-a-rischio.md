@@ -22,6 +22,18 @@ quiz:
   a: Perché il freddo, che prima limitava i funghi, diminuisce, mentre l'umidità già presente resta alta e il calore favorisce la crescita fungina.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Wood rot
+  - en:Mediterranean climate
+  - en:Fungus
+image:
+  key: 9b61438f12d7a5683a27f8cd.webp
+  w: 800
+  h: 506
+  credit: Mätes II.
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Braunfaeule_Holz_FI20070208.jpg
+  article: en:Wood-decay fungus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

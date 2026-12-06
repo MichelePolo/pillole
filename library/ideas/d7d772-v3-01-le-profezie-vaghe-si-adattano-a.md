@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una predizione vaga può sembrare sempre azzeccata nel tempo?
   a: Perché viene riletta alla luce di eventi nuovi, adattandosi alle preoccupazioni di ogni epoca.
+image_subjects:
+  - it:Brahan Seer
+  - en:Brahan Seer
+  - it:Profezia
+image:
+  key: e35aa017db163d9fcc337c4e.webp
+  w: 800
+  h: 601
+  credit: Julian Paren
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Brahan_Seer_Stone_in_Craig_Wood_(geograph_5898096).jpg
+  article: en:Brahan Seer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché i tempi più lunghi non bastano a giudicare negativo il contenzioso?
   a: Perché l'analisi non misura i benefici della tutela giurisdizionale, come la prevenzione di errori e comportamenti opportunistici.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.100Z

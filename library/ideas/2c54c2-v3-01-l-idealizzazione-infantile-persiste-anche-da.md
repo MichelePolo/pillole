@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Gil Hochberg, l'idealizzazione infantile può durare fino all'età adulta?
   a: Perché la divisione tra buono e cattivo, nata nell'infanzia, continua a riproporsi finché non viene riconosciuta e messa in discussione.
+image_subjects:
+  - it:Melanie Klein
+  - en:Melanie Klein
+  - it:Infanzia
+image:
+  key: c466e72d9c9d8e820e32d51e.webp
+  w: 800
+  h: 1044
+  credit: Hans A. Thorner
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Melanie_Klein_1957.jpg
+  article: it:Melanie Klein
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.208Z

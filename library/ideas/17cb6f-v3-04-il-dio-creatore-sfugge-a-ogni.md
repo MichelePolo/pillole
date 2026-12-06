@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché le descrizioni antropomorfiche di Dio nella Bibbia vanno interpretate in senso figurato?
   a: Perché la mente umana non può descrivere Dio con le categorie che usa per le cose create, quindi quei passi servono a rendere comprensibile un concetto altrimenti inaccessibile.
+image_subjects:
+  - en:Saadia Gaon
+  - en:Categories (Aristotle)
+  - en:The Book of Beliefs and Opinions
+image:
+  key: 2dac102482c1ac2e4b5d753d.webp
+  w: 800
+  h: 1210
+  credit: Aristotele
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aristotle_Categoriae_page_1.png
+  article: it:Categorie (Aristotele)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

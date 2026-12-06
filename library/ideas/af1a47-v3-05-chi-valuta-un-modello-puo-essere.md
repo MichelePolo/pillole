@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Quale tecnica riduce il bias di posizione quando un LLM valuta più risposte?
   a: Aggregare i punteggi su diversi ordini di presentazione delle risposte, ed eventualmente coinvolgere revisori umani nei casi difficili.
+image_subjects:
+  - en:Large language model
+  - en:Reward hacking
+  - en:Judge (law)
+image_miss: "en:Large language model: immagine già usata da 63 idee · voce senza immagine libera: en:Reward hacking · voce inesistente: en:Judge (law)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.401Z

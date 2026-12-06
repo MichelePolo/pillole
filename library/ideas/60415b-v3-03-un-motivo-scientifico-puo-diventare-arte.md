@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come fecero i disegni scientifici di Doi a diventare motivi decorativi diffusi?
   a: Furono incorporati in tessuti, tazze, fermagli e altri oggetti, anche grazie alla loro pubblicazione in un'opera di geografia molto venduta.
+image_subjects:
+  - en:Snowflake
+  - en:Sekka Zusetsu
+image:
+  key: 82b2baaa8aefabc44edce4fd.webp
+  w: 800
+  h: 640
+  credit: Janek Lass
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg
+  article: en:Snowflake
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.027Z

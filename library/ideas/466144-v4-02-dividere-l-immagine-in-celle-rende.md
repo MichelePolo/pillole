@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quale limite di YOLO deriva dal numero ridotto di riquadri candidati?
   a: Fatica a riconoscere oggetti di forma irregolare o gruppi di oggetti piccoli.
+image_subjects:
+  - en:You Only Look Once
+  - en:Object detection
+image:
+  key: 574d7abc567431d0abe0bca0.webp
+  w: 800
+  h: 514
+  credit: ( MTheiler )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg
+  article: en:You Only Look Once
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.970Z

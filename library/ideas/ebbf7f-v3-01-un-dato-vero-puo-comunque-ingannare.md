@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché un dato corretto può risultare fuorviante in una comunicazione ambientale?
   a: Perché la sua rappresentazione può far credere al consumatore un beneficio più ampio di quello reale.
+image_subjects:
+  - en:Greenwashing
+image:
+  key: 15384f47c1fe8155bdbd3b85.webp
+  w: 800
+  h: 600
+  credit: Globetrotter19
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Eco_MOL_(solar_powered)_petrol_station._-_Budapest,_XII._distr._Istenhegyi_St.,_55.JPG
+  article: en:Greenwashing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.479Z

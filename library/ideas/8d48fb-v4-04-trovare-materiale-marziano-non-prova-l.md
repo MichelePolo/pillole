@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché trovare frammenti di Marte su Fobos non chiude da solo la questione dell'origine della luna?
   a: Perché quei frammenti potrebbero essere arrivati dopo la formazione della luna, quindi vanno separati dal materiale originario.
+image_subjects:
+  - it:Fobos (luna)
+  - en:Phobos (moon)
+  - en:Deimos (moon)
+image:
+  key: fb66e4ceedf462604453a50b.webp
+  w: 630
+  h: 630
+  credit: NASA/JPL/University of Arizona
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg
+  article: en:Deimos (moon)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

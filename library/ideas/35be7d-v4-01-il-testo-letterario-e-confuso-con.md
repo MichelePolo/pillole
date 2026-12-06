@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il romanzo rischia di essere considerato meno un testo di una pianta?
   a: Perché nell'accademia internazionale la parola testo indica oggetti generici e non la forma e lo stile letterari.
+image_subjects:
+  - it:Alessandro Metlica
+  - it:Letteratura
+  - en:Literary studies
+image:
+  key: 7665bfb21f9bf88ee5611ad4.webp
+  w: 540
+  h: 720
+  credit: Lienhard Schulz
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Printing3_Walk_of_Ideas_Berlin.JPG
+  article: it:Letteratura
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.868Z

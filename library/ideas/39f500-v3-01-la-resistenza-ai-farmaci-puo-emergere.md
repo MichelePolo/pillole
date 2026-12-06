@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quali sono le due modalità con cui una cellula tumorale può diventare resistente a un farmaco?
   a: La resistenza può essere già presente in una parte delle cellule oppure svilupparsi durante il trattamento.
+image_subjects:
+  - it:Resistenza ai farmaci antitumorali
+  - en:Drug resistance
+image:
+  key: e03e4af976b420e2c387ee4b.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Drug_Resistance.png
+  article: en:Drug resistance
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.107Z

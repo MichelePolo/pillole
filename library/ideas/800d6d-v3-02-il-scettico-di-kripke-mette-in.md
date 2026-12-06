@@ -21,6 +21,18 @@ quiz:
   a: Perché ammette che il soggetto abbia accesso pieno e affidabile ai fatti sulla propria mente e sul proprio comportamento; il dubbio riguarda l'esistenza di un fatto che determini il significato.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Saul Kripke
+  - en:Kripke's skeptical paradox
+  - it:Saul Kripke
+image:
+  key: 3f278aeb5c4fae255fb62cb9.webp
+  w: 366
+  h: 349
+  credit: Oursipan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kripke.JPG
+  article: en:Saul Kripke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.023Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che senso il lavoro del contrabbandiere somiglia a quello dell'architetto?
   a: Entrambi immaginano e progettano strutture o percorsi che ancora non esistono, rendendo visibile ciò che non è ancora visibile.
+image_subjects:
+  - it:Architetto
+  - en:Architect
+  - it:Contrabbando
+image:
+  key: 26e880d7d6969b320335bfff.webp
+  w: 800
+  h: 988
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Architect.png
+  article: it:Architetto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.348Z

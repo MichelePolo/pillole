@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un film sulla gioventù può essere criticato da chi quella gioventù l'ha vissuta?
   a: Perché può proporre un ritratto costruito dall'esterno, che non coincide con la vita vissuta.
+image_subjects:
+  - en:Les Tricheurs
+  - en:Marcel Carné
+image:
+  key: 2176a95bb62bf0ff81302813.webp
+  w: 479
+  h: 602
+  credit: Studio Harcourt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Marcel_Carn%C3%A9_1950.jpg
+  article: en:Marcel Carné
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.433Z

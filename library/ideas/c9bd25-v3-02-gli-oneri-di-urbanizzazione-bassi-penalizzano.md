@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un prelievo basso sugli interventi edilizi può limitare ciò che torna alla città?
   a: Perché con oneri bassi il Comune ha meno risorse da reinvestire in servizi e spazi pubblici, e il ritorno per la collettività resta limitato.
+image_subjects:
+  - it:Milano
+  - en:Urban planning
+image:
+  key: 158686c014c0e619eb14fe81.webp
+  w: 800
+  h: 1303
+  credit: The.Anonymous.EU (Montages)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Milan.Proper.Wikipedia.Image.png
+  article: it:Milano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.265Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Bachtin, l'ingiuria colpisce davvero il potere?
   a: Perché ne toglie la maschera e mostra la sua vera natura, vecchia e mortale.
+image_subjects:
+  - it:Michail Bachtin
+  - it:Carnevale
+  - en:Mikhail Bakhtin
+image:
+  key: 1a8612f601d42cdee085bd9c.webp
+  w: 722
+  h: 540
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mikhail_bakhtin.jpg
+  article: it:Michail Michajlovič Bachtin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.429Z

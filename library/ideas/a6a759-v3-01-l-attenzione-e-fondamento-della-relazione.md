@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice considera l'attenzione più di una qualità desiderabile?
   a: Perché è fondamentale per comprendere e rispondere all'esperienza degli altri.
+image_subjects:
+  - it:Medicina narrativa
+  - en:Narrative medicine
+  - it:Medico
+image:
+  key: 7a77f177b1fec00351c27169.webp
+  w: 800
+  h: 450
+  credit: Bagxofxtricks
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Medical_Students_Writing_@_Lewis_Katz_School_of_Medicine.jpg
+  article: en:Narrative medicine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.938Z

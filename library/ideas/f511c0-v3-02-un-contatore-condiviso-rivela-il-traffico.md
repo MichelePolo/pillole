@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un contatore unico per tutti i pacchetti in uscita è un problema di sicurezza?
   a: Perché chiunque ne osservi i valori può dedurre quanto traffico il computer sta inviando.
+image_subjects:
+  - en:Idle scan
+  - it:Transmission Control Protocol
+  - it:Nmap
+image_miss: "en:Idle scan: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Transmission Control Protocol, e voce senza immagine libera: en:Transmission Control Protocol · licenza non ammessa (GPL): Nmap-4.53.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.963Z

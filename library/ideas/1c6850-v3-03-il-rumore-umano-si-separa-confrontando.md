@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come si distinguono i segnali di una sorgente lontana dalle interferenze prodotte vicino alla Terra?
   a: "Confrontando i dati provenienti da due direzioni leggermente diverse: una sorgente lontana resta nello stesso punto, un'interferenza vicina no."
+image_subjects:
+  - en:Parkes Radio Telescope
+  - en:SETI
+  - en:Radio telescope
+image:
+  key: 8c62b5d697f1d7169a033219.webp
+  w: 800
+  h: 865
+  credit: Diceman Stephen West
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Parkes_Radio_Telescope_09.jpg
+  article: en:Parkes Observatory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.526Z

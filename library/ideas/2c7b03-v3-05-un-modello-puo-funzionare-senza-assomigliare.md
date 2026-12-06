@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un modello addestrato solo a prevedere l'attività neurale non dovrebbe somigliare al cervello internamente?
   a: Perché si limita a prevedere i dati, senza un motivo per sviluppare strati interni simili a quelli cerebrali.
+image_subjects:
+  - en:Artificial neural network
+  - it:Rete neurale artificiale
+  - en:Deep learning
+image_miss: "en:Artificial neural network: immagine già usata da un'idea della stessa fonte · it:Rete neurale artificiale: immagine già usata da 3 idee · en:Deep learning: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.354Z

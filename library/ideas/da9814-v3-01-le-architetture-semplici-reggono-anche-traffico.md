@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché un'architettura semplice spesso basta anche per traffico molto alto?
   a: Perché per la maggior parte delle applicazioni i computer sono abbastanza veloci da servire molto traffico con una struttura semplice, che costa meno da costruire.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.898Z

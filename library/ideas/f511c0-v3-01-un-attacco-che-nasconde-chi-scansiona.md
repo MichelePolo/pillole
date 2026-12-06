@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Come fa l'Idle scan a non far vedere al bersaglio l'indirizzo reale di chi scansiona?
   a: Usa pacchetti con mittente falsificato che sembrano provenire da un terzo computer inattivo, e osserva il contatore di quest'ultimo.
+image_subjects:
+  - en:Idle scan
+  - en:Nmap
+image:
+  key: a93dc957d27d5e14b9a2fe64.webp
+  w: 784
+  h: 273
+  credit: Shiningfm
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Idlescan.png
+  article: en:Idle scan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.961Z

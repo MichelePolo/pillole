@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un sequel che ripete la struttura di un film può tradirne il senso?
   a: "Perché la struttura narrativa non determina il significato: a contare sono le intenzioni espressive e lo sguardo della regia, che possono cambiare radicalmente il risultato."
+image_subjects:
+  - en:Rocky II
+  - en:John G. Avildsen
+image_miss: "voce senza immagine libera: en:Rocky II, e licenza non ammessa (Copyrighted): Rocky_II.png · licenza non ammessa (Public domain): John_G._Avildsen_(1986).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.817Z

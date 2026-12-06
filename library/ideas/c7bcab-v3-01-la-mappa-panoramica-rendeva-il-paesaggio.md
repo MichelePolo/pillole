@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché ogni mappa panoramica era centrata su una singola torre?
   a: Perché orientava il guardiano nel suo punto di osservazione, così da localizzare con precisione un incendio rispetto ai punti di riferimento.
+image_subjects:
+  - en:Fire lookout tower
+  - en:Forest fire
+image:
+  key: 09aa8e18b438947ae3977af8.webp
+  w: 800
+  h: 1208
+  credit: CeeGee
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Beyaz%C4%B1tTower01.JPG
+  article: en:Fire lookout tower
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.400Z

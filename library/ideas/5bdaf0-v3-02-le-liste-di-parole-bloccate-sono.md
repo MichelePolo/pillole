@@ -22,6 +22,10 @@ quiz:
   a: Perché si può produrre contenuto non sicuro usando parole che, singolarmente, non sono offensive.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Language model
+  - en:Natural language processing
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.374Z

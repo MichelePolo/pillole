@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa sostiene l'inferenzialismo morale?
   a: Che una credenza morale può essere giustificata perché inferita da credenze non morali.
+image_subjects:
+  - en:Moral epistemology
+  - en:Inference
+image_miss: "voce senza immagine libera: en:Metaethics, e voce senza immagine libera: it:Metaetica · voce senza immagine libera: en:Inference, e voce senza immagine libera: it:Inferenza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.921Z

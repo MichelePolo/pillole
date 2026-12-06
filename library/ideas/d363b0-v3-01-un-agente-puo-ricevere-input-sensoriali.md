@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'agente può comunque 'sentire' un suono pur non avendo un ingresso audio nativo?
   a: Perché può eseguire codice che analizza l'audio catturato da un microfono collegato ai dispositivi.
+image_subjects:
+  - en:Claude (language model)
+  - it:Microfono
+  - en:Microphone
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.486Z

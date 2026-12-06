@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Seneca, la vecchiaia può essere adatta alla saggezza?
   a: Perché l'esperienza e la pazienza accumulate negli anni permettono di distinguere ciò che giova e di correggere i propri vizi.
+image_subjects:
+  - it:Lettere morali a Lucilio
+  - it:Seneca
+  - en:Seneca the Younger
+image:
+  key: 7b753f965b678c649b4f4454.webp
+  w: 800
+  h: 987
+  credit: I, Calidius
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg
+  article: en:Seneca the Younger
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.810Z

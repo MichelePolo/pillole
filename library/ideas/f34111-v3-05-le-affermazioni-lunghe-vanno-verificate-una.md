@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché conviene verificare i fatti di un testo lungo uno alla volta?
   a: Perché così ogni affermazione può essere valutata separatamente e gli errori non si nascondono nel testo continuo.
+image_subjects:
+  - en:Fact-checking
+  - it:Verifica dei fatti
+image_miss: "voce senza immagine libera: en:Fact-checking, e voce senza immagine libera: it:Verifica dei fatti · voce senza immagine libera: it:Verifica dei fatti, e voce senza immagine libera: en:Fact-checking"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.638Z

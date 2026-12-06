@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza fondamentale tra un algoritmo Monte Carlo e un algoritmo Las Vegas?
   a: Il Monte Carlo ha tempo fisso e errore variabile, il Las Vegas ha tempo variabile e errore nullo.
+image_subjects:
+  - en:Las Vegas algorithm
+  - en:Monte Carlo algorithm
+image_miss: "voce senza immagine libera: en:Las Vegas algorithm · voce senza immagine libera: en:Monte Carlo algorithm, e voce senza immagine libera: it:Algoritmo Monte Carlo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.068Z

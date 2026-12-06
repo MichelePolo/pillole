@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché una domanda la cui risposta è già nel testo viola le regole della comunicazione?
   a: Perché chi domanda si aspetta un'informazione nuova e rilevante, mentre una domanda già risolta non comunica nulla.
+image_subjects:
+  - en:Grice's maxims
+  - en:Cooperative principle
+image_miss: "voce senza immagine libera: en:Cooperative principle, e voce senza immagine libera: it:Massime conversazionali · voce senza immagine libera: en:Cooperative principle, e voce senza immagine libera: it:Massime conversazionali"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.220Z

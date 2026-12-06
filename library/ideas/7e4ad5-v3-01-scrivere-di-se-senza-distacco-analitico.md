@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la recensione, il coinvolgimento personale di Latronico è al tempo stesso un limite e un pregio?
   a: Perché vivere la propria ricerca dall'interno impedisce il distacco analitico, ma rende il racconto autentico e capace di mostrare i limiti di una generazione.
+image_subjects:
+  - it:Vincenzo Latronico
+  - it:Una splendida rovina
+image:
+  key: 468162ac71286f69c143704a.webp
+  w: 800
+  h: 873
+  credit: Bengt Oberger
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Vicenzo_Latronico_01.jpg
+  article: it:Vincenzo Latronico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.066Z

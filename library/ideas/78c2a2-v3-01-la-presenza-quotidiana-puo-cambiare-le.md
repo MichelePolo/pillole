@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Bayat, una vita quotidiana diffusa può essere più difficile da reprimere di una protesta?
   a: Perché è composta da moltissime piccole scelte individuali, distribuite nel tempo, che lo Stato non riesce a fermare con un unico intervento.
+image_subjects:
+  - it:Asef Bayat
+  - en:Asef Bayat
+  - it:Teheran
+image:
+  key: 37017a46402fc5e82e6e1006.webp
+  w: 763
+  h: 755
+  credit: PersianDutchNetwork
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Prof._Asef_Bayat_-_Persian-American_scholar_-_UvA_2023_(cropped).jpg
+  article: en:Asef Bayat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.884Z

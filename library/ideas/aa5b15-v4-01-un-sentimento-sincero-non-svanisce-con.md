@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Secondo la tesi di Matteo, che cosa succede ai sentimenti sinceri che non vengono affrontati?
   a: "Non passano da soli: restano e vanno affrontati e nominati."
+image_subjects:
+  - it:Nanni Moretti
+  - it:Succederà questa notte
+image:
+  key: 5ea7b1a67665479a82f5b476.webp
+  w: 800
+  h: 878
+  credit: Francesco Lombardi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Nanni_Moretti_-_primo_piano,_2019.jpg
+  article: it:Nanni Moretti
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.265Z

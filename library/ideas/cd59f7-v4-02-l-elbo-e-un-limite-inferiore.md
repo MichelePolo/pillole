@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché minimizzare la funzione di perdita del VAE equivale a massimizzare un limite inferiore?
   a: Perché la perdita è il negativo di un limite inferiore della log-verosimiglianza, e la divergenza KL non è mai negativa, quindi massimizzare il limite spinge verso una buona stima della probabilità dei dati.
+image_subjects:
+  - en:Evidence lower bound
+  - en:Variational autoencoder
+image_miss: "voce senza immagine libera: en:Evidence lower bound · en:Variational autoencoder: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.277Z

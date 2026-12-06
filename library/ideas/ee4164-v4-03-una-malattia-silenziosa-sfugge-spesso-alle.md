@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché i dati ufficiali sulla dengue sottostimano i casi reali?
   a: Perché molte infezioni non causano sintomi o vengono confuse con altre malattie, quindi non vengono diagnosticate né registrate.
+image_subjects:
+  - it:Dengue
+  - en:Dengue fever
+  - it:Influenza
+image_miss: "immagine troppo piccola (247 px): Denguerash.JPG · immagine troppo piccola (247 px): Denguerash.JPG · pagina di disambiguazione: it:Influenza"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.384Z

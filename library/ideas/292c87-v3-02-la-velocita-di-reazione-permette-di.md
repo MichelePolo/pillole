@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la rapidità con cui un osservatorio punta una sorgente è importante per i fenomeni transienti?
   a: Perché questi fenomeni sono fugaci, quindi bisogna osservarli subito per seguirne l'evoluzione.
+image_subjects:
+  - en:Neil Gehrels Swift Observatory
+  - en:Transient astronomical event
+  - en:Gamma-ray burst
+image:
+  key: 5d5aa817bf2137735a58de3b.webp
+  w: 800
+  h: 302
+  credit: ESA
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:SN2018gv.gif
+  article: en:Time-domain astronomy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.606Z

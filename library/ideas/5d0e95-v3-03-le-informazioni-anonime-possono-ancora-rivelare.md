@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'anonimizzazione dei dati non basta a proteggere completamente la privacy?
   a: Perché combinando dataset e usando tecniche statistiche è spesso possibile inferire informazioni su individui o identificarli, anche senza i loro dati identificativi.
+image_subjects:
+  - en:Anonymization
+  - en:Big data
+  - en:Data re-identification
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.335Z

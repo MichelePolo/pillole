@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un'indagine che non trova segnali può comunque essere utile?
   a: Perché stabilisce i limiti della propria sensibilità e segnala quali trasmissioni e quali parti del cielo sono già state escluse.
+image_subjects:
+  - en:Search for extraterrestrial intelligence
+  - en:SETI
+  - en:Radio telescope
+image:
+  key: 3b363fe042eddba7fc590065.webp
+  w: 800
+  h: 998
+  credit: CSIRO
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg
+  article: en:Radio telescope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.527Z

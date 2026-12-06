@@ -20,6 +20,18 @@ quiz:
   a: Perché i sussidi dannosi per l'ambiente superano di molto i finanziamenti per le soluzioni basate sulla natura, spingendo nella direzione opposta.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Fossil fuel subsidies
+  - en:Nature-based solutions
+  - en:United Nations Environment Programme
+image:
+  key: 46b0fb6815b95f6d9fb366fa.webp
+  w: 800
+  h: 523
+  credit: Data from multiple sources compiled by the UN (2023) – processed by Our World in Data
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
+  article: en:Fossil fuel subsidies
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.369Z

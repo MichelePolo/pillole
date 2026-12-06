@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la credenza religiosa resta spesso legata ai momenti sacri?
   a: Perché è una mappa scelta e compartimentata, attiva soprattutto in contesti rituali, mentre la credenza fattuale guida le azioni in ogni situazione.
+image_subjects:
+  - en:Marrakesh
+  - en:Cognitive science of religion
+image:
+  key: 4dc41f46c7789ebeb701d784.webp
+  w: 800
+  h: 598
+  credit: YoTuT from United States
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Marrakech,_Morocco_(5421595453)_(5).jpg
+  article: en:Marrakesh
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.602Z

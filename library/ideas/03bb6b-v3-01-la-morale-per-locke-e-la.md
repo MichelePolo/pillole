@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Locke riteneva la morale un ambito speciale della conoscenza umana?
   a: Perché, insieme alla matematica, è uno dei pochi campi in cui la ragione può raggiungere una certezza dimostrativa.
+image_subjects:
+  - it:John Locke
+  - it:Saggio sull'intelletto umano
+  - it:Filosofia morale
+image:
+  key: ef37a64f51412447063ee9fe.webp
+  w: 800
+  h: 925
+  credit: Godfrey Kneller
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:JohnLocke.png
+  article: it:John Locke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.391Z

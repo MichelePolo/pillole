@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il paradosso della lotteria crea problemi alle teorie probabilistiche della conoscenza?
   a: Perché si dovrebbe sapere di ogni biglietto che perderà, ma non che tutti perderanno, e la chiusura a più premesse fallisce.
+image_subjects:
+  - en:Lottery paradox
+  - en:Probability
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.747Z

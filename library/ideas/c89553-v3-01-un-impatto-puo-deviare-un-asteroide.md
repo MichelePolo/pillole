@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa ha dimostrato concretamente l'impatto della sonda Dart su Dimorphos?
   a: Che un impatto mirato può modificare il periodo orbitale di un asteroide, quindi la sua traiettoria.
+image_subjects:
+  - en:Double Asteroid Redirection Test
+  - en:Dimorphos
+  - en:65803 Didymos
+image:
+  key: b7c3ee2374451c9f17646fcb.webp
+  w: 800
+  h: 457
+  credit: "Credits: NASA/Johns Hopkins Applied Physics Lab"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dart-poster3.jpg
+  article: en:Double Asteroid Redirection Test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.982Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale rischio individua l'autore nella scelta di sottrarsi anziché confliggere?
   a: Affidare all'etica individuale la responsabilità di un cambiamento che dovrebbe essere collettivo e politico.
+image_subjects:
+  - it:Boicottaggio
+  - en:Boycott
+  - it:Movimento antiglobalizzazione
+image:
+  key: bf28e8e74934cbb1286e5c1a.webp
+  w: 800
+  h: 640
+  credit: Dave Hogg from Royal Oak, MI, USA
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Boycott_KFC.jpg
+  article: en:Boycott
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.011Z

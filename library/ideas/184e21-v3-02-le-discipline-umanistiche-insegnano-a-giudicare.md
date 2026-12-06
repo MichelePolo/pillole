@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Franke per pensiero critico?
   a: L'abitudine di formulare domande, raccogliere informazioni pertinenti e arrivare a giudizi ragionevoli.
+image_subjects:
+  - en:Socratic method
+  - en:Humanities
+  - en:Critical thinking
+image:
+  key: d0edef1db5938c2dc7e78084.webp
+  w: 720
+  h: 638
+  credit: Marcello Bacciarelli
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg
+  article: en:Socratic method
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.126Z

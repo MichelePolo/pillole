@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la dipendenza dai mercati esteri dell'energia è un costo anche senza eventi climatici estremi?
   a: Perché il prezzo di petrolio e gas dipende da conflitti, decisioni dei produttori e interruzioni che il Paese non controlla.
+image_subjects:
+  - it:Combustibili fossili
+  - en:Energy security
+  - it:Petrolio
+image:
+  key: ca0372764cc89ff78c77a13a.webp
+  w: 800
+  h: 566
+  credit: Bramfab
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Combustibili_fossili.png
+  article: it:Combustibile fossile
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

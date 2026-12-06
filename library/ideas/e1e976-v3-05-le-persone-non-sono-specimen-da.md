@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore dice che le credenze e le identità non vanno trattate solo come oggetti di studio?
   a: Perché possono essere fonte di sofferenza e speranza per chi le vive, e ridurle a esemplari impedisce di comprenderne il significato.
+image_subjects:
+  - en:Microscope slide
+  - en:Scientific method
+  - en:Ryan McKay
+image:
+  key: 1da2bfd81ce620d5336ac78b.webp
+  w: 800
+  h: 533
+  credit: Zephyris
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:MicroscopeSlides.jpg
+  article: en:Microscope slide
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.635Z

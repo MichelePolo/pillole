@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché conviene pianificare la valutazione fin dalla progettazione di un intervento?
   a: Perché permette di capire se la politica funziona prima di estenderla a tutto il territorio, evitando di sprecare risorse pubbliche.
+image_subjects:
+  - en:Policy evaluation
+  - it:Sperimentazione clinica
+  - en:Quasi-experiment
+image:
+  key: 3714b475c370067654c47a9a.webp
+  w: 800
+  h: 1132
+  credit: NIAID
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg
+  article: en:Clinical trial
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

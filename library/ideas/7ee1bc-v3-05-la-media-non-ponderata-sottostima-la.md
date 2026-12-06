@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché una media semplice delle latenze tra shard o data center può mostrare un valore migliore di quello reale?
   a: Perché gli shard a basso carico hanno latenze più basse e la media non ponderata li sovrappesa rispetto a quelli molto carichi.
+image_subjects:
+  - en:Data center
+  - en:Load balancing (computing)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.263Z

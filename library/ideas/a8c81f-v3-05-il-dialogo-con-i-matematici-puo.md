@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché lo scambio con i matematici fu importante per l'opera di Escher?
   a: Perché il dialogo con matematici come Coxeter ispirò alcune delle sue opere più complesse e stimolò nuove ricerche.
+image_subjects:
+  - en:Harold Scott MacDonald Coxeter
+  - it:M. C. Escher
+  - en:Caroline MacGillavry
+image_miss: "immagine troppo piccola (219 px): H.S.M._Coxeter.jpeg · it:M. C. Escher: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Caroline MacGillavry"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.869Z

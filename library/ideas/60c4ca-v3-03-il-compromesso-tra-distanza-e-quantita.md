@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un esperimento più lontano può essere meno utile, anche se l'informazione c'è?
   a: Perché a distanza maggiore arrivano meno neutrini al rivelatore, rendendo difficile raccogliere dati sufficienti.
+image_subjects:
+  - en:Neutrino
+  - en:CP violation
+image_miss: "en:Neutrino: immagine già usata da un'idea della stessa fonte · en:CP violation: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.434Z

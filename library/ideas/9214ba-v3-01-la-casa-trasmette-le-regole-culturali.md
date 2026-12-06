@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Perché le regole apprese in casa restano spesso con una persona anche da adulta?
   a: Perché sono apprese come normali fin dall'infanzia, spesso in modo implicito, e quindi vengono portate avanti senza essere messe in discussione.
+image_subjects:
+  - it:Casa
+  - en:Home
+  - it:Cultura
+image:
+  key: 787dab0d3a501c8754662569.webp
+  w: 800
+  h: 598
+  credit: User:LucaLindholm
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Casa_gialla_in_Sicilia_-_2010.jpg
+  article: it:Casa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.988Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce Buchanan di fare con le proprie falsità per arrivare al vero sé?
   a: Perdonarle, e anche riconoscerne la follia, perché la falsità fa parte della natura umana.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.758Z

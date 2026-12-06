@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa intendeva il Wiener Werkstätte con il concetto di Gesamtkunstwerk?
   a: Estendere la bellezza artistica a ogni aspetto della vita quotidiana, trasformandola in un'opera d'arte totale.
+image_subjects:
+  - it:Wiener Werkstätte
+  - en:Gesamtkunstwerk
+  - it:Secessione viennese
+image:
+  key: babfcf575e16d99eed87cc6f.webp
+  w: 800
+  h: 800
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WW_logo.svg
+  article: it:Wiener Werkstätte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.621Z

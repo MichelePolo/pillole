@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, da cosa dipende il valore di una rete di comunicazione?
   a: Dipende da ciò che si può chiederle e da ciò che si può aggiungerle.
+image_subjects:
+  - it:Elenco telefonico
+  - it:Rete di telecomunicazioni
+image:
+  key: e1bc36fb42c58cea6c382524.webp
+  w: 800
+  h: 492
+  credit: "© 2010 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]"
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Telefonbog_ubt-0.JPG
+  article: it:Elenco telefonico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.667Z

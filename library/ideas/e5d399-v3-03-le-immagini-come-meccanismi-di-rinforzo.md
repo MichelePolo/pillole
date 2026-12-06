@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa dire che un'immagine funziona come meccanismo di rinforzo?
   a: Che conferma una verità già presunta e invita a crederla, senza bisogno di verificarla.
+image_subjects:
+  - en:Deepfake
+  - en:Artificial intelligence
+  - en:Misinformation
+image:
+  key: bd59c1e7def0d2e7a9f175fc.webp
+  w: 640
+  h: 480
+  credit: Kenneth Allen
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Vote_Leave_poster,_Omagh.jpg
+  article: en:Misinformation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.976Z

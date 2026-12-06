@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Su quale base gli stoici affermano che tutti gli esseri umani appartengono a un'unica città?
   a: Sulla condivisione della ragione, che lega ogni uomo alla legge universale di Zeus.
+image_subjects:
+  - en:Cosmopolitanism
+  - en:Stoicism
+  - en:Diogenes of Sinope
+image:
+  key: 08ece61c4b5cfd96964faa11.webp
+  w: 480
+  h: 861
+  credit: Fougeret de Monbron
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FougeretCosmopolitan.jpg
+  article: it:Cosmopolitismo
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.730Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa produce, secondo il testo, il rapporto contrappuntistico tra suono e immagine?
   a: Ellissi narrative e un significato che nasce dall'incontro tra suono e immagine.
+image_subjects:
+  - it:Jean-Marie Straub
+  - en:Jean-Marie Straub
+image_miss: "voce senza immagine libera: it:Straub e Huillet, e voce senza immagine libera: en:Straub–Huillet · voce senza immagine libera: en:Straub–Huillet, e voce senza immagine libera: it:Straub e Huillet"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.613Z

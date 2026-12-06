@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, che cosa restituisce la rappresentazione del passato nel film?
   a: Il modo in cui il passato sembrava vivere, più che ciò che è stato realmente.
+image_subjects:
+  - en:I Saw the TV Glow
+  - en:Jane Schoenbrun
+  - en:Nostalgia
+image:
+  key: 21bd07d32d9eda066e0c7676.webp
+  w: 800
+  h: 1066
+  credit: PhilipRomanoPhoto
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:JaneSchoenbrun-byPhilipRomano_(cropped).jpg
+  article: en:Jane Schoenbrun
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.041Z

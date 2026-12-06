@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché i subacquei di origine africana riuscivano a negoziare condizioni migliori?
   a: Perché le loro abilità erano rare e difficili da sostituire, quindi chi li sfruttava ne aveva bisogno.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.031Z

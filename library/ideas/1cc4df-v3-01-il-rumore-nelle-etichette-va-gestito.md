@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le etichette errate sono pericolose per una rete neurale durante l'addestramento?
   a: Perché la rete può memorizzare le etichette sbagliate e andare in overfitting, imparando errori come se fossero corretti.
+image_subjects:
+  - en:Overfitting
+  - en:Artificial neural network
+  - en:Regularization (mathematics)
+image:
+  key: 93ae35d44ccba594ba6e9483.webp
+  w: 800
+  h: 773
+  credit: Nicoguaro
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Regularization.svg
+  article: en:Regularization (mathematics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.689Z

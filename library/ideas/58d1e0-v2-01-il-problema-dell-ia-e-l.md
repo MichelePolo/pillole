@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'opacità dei sistemi di IA è considerata un problema epistemico?
   a: Perché impedisce agli esseri umani di conoscere e comprendere come il sistema arriva ai suoi output, rendendo difficile fidarsi o valutarne la correttezza.
+image_subjects:
+  - en:Explainable artificial intelligence
+  - en:Black box
+  - en:Epistemology
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.773Z

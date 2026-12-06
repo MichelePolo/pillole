@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, l'acquisizione da parte di una società non finanziaria favorisce la crescita occupazionale?
   a: Perché l'integrazione in una struttura più ampia permette di riorganizzare l'attività, sfruttare economie di scala e accedere a nuove competenze e mercati.
+image_subjects:
+  - en:Mergers and acquisitions
+image_miss: "licenza con attribuzione ma senza autore: Photos_NewYork1_032.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.940Z

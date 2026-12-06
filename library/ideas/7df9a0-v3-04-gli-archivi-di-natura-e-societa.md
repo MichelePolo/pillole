@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le ricostruzioni storiche di El Niño sono necessariamente incerte?
   a: Perché né gli archivi della società né quelli della natura forniscono misure dirette della temperatura o del tempo.
+image_subjects:
+  - it:Anello di accrescimento
+  - it:Dendrocronologia
+  - en:Dendrochronology
+image:
+  key: 973098ee9eabbfbddfae2819.webp
+  w: 800
+  h: 600
+  credit: Simonjoan
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Growth_rings2.JPG
+  article: it:Anello di accrescimento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.188Z

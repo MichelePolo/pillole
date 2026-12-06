@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il throttling della quota CFS peggiora la latenza delle richieste più lente?
   a: Perché il processo viene messo in pausa quando supera la quota nel periodo, e le richieste in corso restano ferme durante la pausa.
+image_subjects:
+  - en:Cgroups
+  - en:Completely Fair Scheduler
+  - it:Container (informatica)
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.254Z

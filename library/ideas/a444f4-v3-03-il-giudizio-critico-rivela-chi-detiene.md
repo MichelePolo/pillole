@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rivela, secondo la recensione, il tono di una parte della critica verso Bachmann?
   a: Un'autorità che si arroga il diritto di assegnare alle donne un posto nella parola, giudicando la persona più che l'opera.
+image_subjects:
+  - it:Ingeborg Bachmann
+  - en:Film criticism
+  - en:Sandra Hüller
+image:
+  key: f2ad9d3b1d5652a1cafccdf6.webp
+  w: 800
+  h: 845
+  credit: The original uploader was Rebert at English Wikipedia . Later versions were uploaded by Entheta , Mazurka , BlueMint…
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Russ_Meyer_and_Roger_Ebert_by_Roger_Ebert.jpg
+  article: en:Film criticism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.385Z

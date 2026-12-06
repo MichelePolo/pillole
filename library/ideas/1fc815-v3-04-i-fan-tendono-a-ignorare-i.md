@@ -21,6 +21,11 @@ quiz:
   a: La tendenza a ignorare gli aspetti negativi delle cose che si amano, incluso il proprio lavoro.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Confirmation bias
+  - en:Cognitive dissonance
+  - en:Motivated reasoning
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.543Z

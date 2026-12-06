@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, i programmatori tendono a sottovalutare l'efficacia della pubblicità?
   a: Perché usano blocchi di annunci e i loro occhi scorrono sulle pubblicità senza notarle, mentre le persone comuni spesso non si accorgono di molti annunci.
+image_subjects:
+  - it:Pubblicità
+  - en:Advertising
+  - en:A/B testing
+image:
+  key: 5811fed95d7ccb703cf3fad1.webp
+  w: 800
+  h: 1143
+  credit: Johann Georg van Caspel
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:W._Hoogstraaten_%26_Co._Fijne_groenten,_Huishoudgroenten_Soepen_en_Sausen2.jpg
+  article: it:Pubblicità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.543Z

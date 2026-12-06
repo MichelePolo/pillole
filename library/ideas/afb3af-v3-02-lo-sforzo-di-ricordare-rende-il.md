@@ -21,6 +21,11 @@ quiz:
   a: Perché lo sforzo richiesto dal recupero difficile rafforza la traccia di memoria più di un recupero immediato e facile.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Testing effect
+  - en:Desirable difficulties
+  - en:Memory consolidation
+image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Desirable difficulty · voce senza immagine libera: en:Memory consolidation"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.064Z

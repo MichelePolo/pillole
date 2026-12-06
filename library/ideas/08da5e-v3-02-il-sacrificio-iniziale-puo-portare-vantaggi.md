@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché a volte conviene accettare un costo iniziale?
   a: Perché una scelta che sembra svantaggiosa nel breve periodo può produrre un beneficio maggiore più avanti nella sequenza.
+image_subjects:
+  - en:Go (game)
+  - it:Go (gioco)
+  - en:AlphaGo
+image:
+  key: 70005010a6bb547e3edacdff.webp
+  w: 800
+  h: 775
+  credit: Goban1
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FloorGoban.JPG
+  article: en:Go (game)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.475Z

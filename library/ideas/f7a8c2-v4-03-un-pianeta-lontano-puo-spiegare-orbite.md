@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale ruolo gioca la migrazione di Nettuno nella struttura degli oggetti più vicini?
   a: Basta a spiegare buona parte della struttura orbitale degli oggetti tra circa 50 e 100 unità astronomiche dal Sole.
+image_subjects:
+  - en:Planet Nine
+  - en:Sedna (dwarf planet)
+  - it:Nettuno (pianeta)
+image:
+  key: 82d16481ddf2ffeb056bdbe9.webp
+  w: 800
+  h: 533
+  credit: nagualdesign ; Tom Ruen , background taken from File:ESO - Milky Way.jpg
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Planet_nine_artistic_plain.png
+  article: en:Planet Nine
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.241Z

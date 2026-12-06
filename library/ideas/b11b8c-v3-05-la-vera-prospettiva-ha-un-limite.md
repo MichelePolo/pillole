@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché si limita l'angolo di apertura del cono visivo in una prospettiva?
   a: Per evitare aberrazioni macroscopiche, così che l'immagine resti assimilabile a quella del campo visivo umano.
+image_subjects:
+  - en:Field of view
+  - it:Prospettiva
+  - it:Leon Battista Alberti
+image:
+  key: b400b6440415605b813e78eb.webp
+  w: 800
+  h: 767
+  credit: Zyxwv99
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:FOV_both_eyes.svg
+  article: en:Field of view
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.376Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Newman, la scienza sperimentale deve qualcosa all'alchimia?
   a: Perché alcuni suoi metodi e intuizioni erano stati sviluppati per primi dagli alchimisti.
+image_subjects:
+  - en:Mutus Liber
+  - it:Robert Boyle
+  - it:Alchimia
+image:
+  key: 587468253fa340f01c1c550c.webp
+  w: 523
+  h: 663
+  credit: J. Kerseboom
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Robert_Boyle_0001.jpg
+  article: it:Robert Boyle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.849Z

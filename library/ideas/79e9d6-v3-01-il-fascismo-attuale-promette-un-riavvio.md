@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo le autrici, il pensiero apocalittico preferisce il riavvio del sistema alla sua riparazione?
   a: Perché non potendo più negare la catastrofe, conviene immaginare un azzeramento completo invece di pagare il costo di rimediare ai danni prodotti.
+image_subjects:
+  - en:Naomi Klein
+  - it:Fascismo
+  - en:Astra Taylor
+image:
+  key: 46c7341e5f1f88d7c741abec.webp
+  w: 800
+  h: 1423
+  credit: John Mathew Smith & www.celebrity-photos.com
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Naomi_Klein_2026.jpg
+  article: en:Naomi Klein
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.119Z

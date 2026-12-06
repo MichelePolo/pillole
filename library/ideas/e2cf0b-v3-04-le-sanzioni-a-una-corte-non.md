@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le sanzioni contro la Corte penale internazionale sono considerate diverse dalle sanzioni ordinarie?
   a: Perché, secondo alcuni giuristi, contrastano con l'obbligo di cooperazione con la Corte e con il divieto di interferire con procedimenti giudiziari.
+image_subjects:
+  - en:International Criminal Court
+  - it:Corte penale internazionale
+  - en:Economic sanctions
+image:
+  key: 537de2a7c9578848d6701e0b.webp
+  w: 800
+  h: 411
+  credit: Nice4What
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:International_Criminal_Court_%E2%80%93_State_Parties.svg
+  article: en:International Criminal Court
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.090Z

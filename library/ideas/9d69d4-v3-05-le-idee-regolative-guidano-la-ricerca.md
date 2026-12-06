@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come va usato il concetto di finalità nello studio degli organismi, secondo Kant?
   a: "Come principio regolativo: si cercano funzioni e relazioni tra le parti come se fossero progettate, senza affermare che lo siano davvero."
+image_subjects:
+  - it:Critica del giudizio
+  - it:Immanuel Kant
+image:
+  key: b133d5f5727755ed428212cd.webp
+  w: 328
+  h: 500
+  credit: Immanuel Kant
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Critique_of_Judgment,_German_title_page.jpg
+  article: it:Critica del giudizio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

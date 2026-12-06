@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'esperienza estetica viene definita dinamica e non statica?
   a: Perché richiede un lavoro continuo di interpretazione, ricerca e ri-creazione, più che una contemplazione passiva.
+image_subjects:
+  - it:Nelson Goodman
+  - en:Aesthetic experience
+image:
+  key: 4fa2bcd139593e759c52c7e1.webp
+  w: 800
+  h: 1173
+  credit: Antonio Canova
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Le_tre_Grazie.jpg
+  article: it:Estetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.885Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, la caratteristica dei previsori più accurati?
   a: Una conoscenza profonda del problema specifico e la capacità di filtrare molte informazioni, invece di applicare grandi idee generali.
+image_subjects:
+  - it:Legge di Moore
+  - en:Moore's law
+  - it:Gordon Moore
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.051Z

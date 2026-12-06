@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore si usano le procedure clean room nelle reimplementazioni?
   a: Non sono obbligatorie, ma rendono più facile vincere una causa per violazione del copyright.
+image_subjects:
+  - en:Clean room design
+  - it:Diritto d'autore
+image_miss: "voce senza immagine libera: en:Clean-room design · voce senza immagine libera: it:Diritto d'autore, e voce senza immagine libera: en:Authors' rights"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.701Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Da cosa dipende, secondo l'articolo, l'affidabilità di un rapporto che non è stato pubblicato su una rivista accademica?
   a: Dipende dai metodi utilizzati e dalle procedure di revisione scientifica adottate, non dal canale di pubblicazione.
+image_subjects:
+  - en:Grey literature
+  - it:Gruppo intergovernativo sul cambiamento climatico
+image:
+  key: 42b777819a0cf4d95df8c4bd.webp
+  w: 800
+  h: 600
+  credit: Matthias Smed Larsen
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Gender_studies_grey_literature.jpg
+  article: en:Grey literature
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.931Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa intendeva Sinisgalli per complici, invece che solo clienti?
   a: Persone da coinvolgere intellettualmente, non solo consumatori da convincere a comprare.
+image_subjects:
+  - it:Gilberto Sinisgalli
+  - it:Pubblicità
+image:
+  key: 5811fed95d7ccb703cf3fad1.webp
+  w: 800
+  h: 1143
+  credit: Johann Georg van Caspel
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:W._Hoogstraaten_%26_Co._Fijne_groenten,_Huishoudgroenten_Soepen_en_Sausen2.jpg
+  article: it:Pubblicità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.952Z

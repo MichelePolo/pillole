@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la riparazione cellulare può essere usata per modificare i geni?
   a: Perché la cellula ripara la rottura inserendo la sequenza fornita, sfruttando la precisione della ricombinazione omologa.
+image_subjects:
+  - en:María Jasin
+  - en:Homologous recombination
+  - en:Genome editing
+image:
+  key: 22b7b482e1234b282e3960bc.webp
+  w: 800
+  h: 1200
+  credit: Emw
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:HR_in_meiosis.svg
+  article: en:Homologous recombination
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.238Z

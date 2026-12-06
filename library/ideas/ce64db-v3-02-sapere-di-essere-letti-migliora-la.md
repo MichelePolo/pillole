@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che effetto ha sapere che una valutazione sarà letta da altri?
   a: Spinge a valutare con più rigore, perché ogni rischio dichiarato residuo dovrà essere spiegato pubblicamente.
+image_subjects:
+  - en:Artificial Intelligence Act
+  - en:Algorithmic transparency
+image_miss: "en:Artificial Intelligence Act: immagine già usata da 5 idee · voce senza immagine libera: en:Algorithmic transparency"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.333Z

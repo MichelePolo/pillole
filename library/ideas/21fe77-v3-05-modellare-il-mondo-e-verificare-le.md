@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale metodo di ragionamento usò John Snow per trovare la causa del colera?
   a: Mappò i casi, individuò lo schema nei dati e verificò le ipotesi fino a risalire alla pompa d'acqua.
+image_subjects:
+  - it:John Snow (medico)
+  - en:John Snow (physician)
+  - it:Colera
+image:
+  key: ff184fe9d3b93775b2e77071.webp
+  w: 800
+  h: 1176
+  credit: "[1] Originally from en.wikipedia ; description page is/was here ."
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:John_Snow.jpg
+  article: it:John Snow (medico)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

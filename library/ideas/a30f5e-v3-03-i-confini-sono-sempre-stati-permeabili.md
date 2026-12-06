@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, perché le frontiere non dovrebbero essere considerate barriere assolute?
   a: Perché la storia umana mostra che i confini sono sempre stati attraversati e ridisegnati, e la mescolanza sta alla base delle nostre origini.
+image_subjects:
+  - en:Ladakh
+  - en:Himalayas
+  - en:Silk Road
+image:
+  key: cf846b13d24715c780e9e4a0.webp
+  w: 800
+  h: 533
+  credit: NASA Landsat image
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders,_annotated_with_major_rivers.jpg
+  article: en:Himalayas
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.532Z

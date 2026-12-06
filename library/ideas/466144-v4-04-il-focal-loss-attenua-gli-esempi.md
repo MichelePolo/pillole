@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa fa il focal loss con gli esempi facili?
   a: Riduce il loro peso nella perdita, così il modello si concentra sugli esempi difficili.
+image_subjects:
+  - en:Object detection
+  - en:Cross entropy
+image_miss: "en:Object detection: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Cross-entropy, e voce senza immagine libera: it:Entropia incrociata"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.971Z

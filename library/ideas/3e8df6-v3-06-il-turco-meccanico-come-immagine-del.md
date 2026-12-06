@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende il Turco meccanico una metafora utile per l'intelligenza artificiale?
   a: Appare autonomo, ma in realtà è guidato da un essere umano nascosto.
+image_subjects:
+  - en:The Turk
+  - en:Amazon Mechanical Turk
+  - en:Automaton
+image:
+  key: 8476502daaca382a8396192c.webp
+  w: 800
+  h: 728
+  credit: Joseph Racknitz
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg
+  article: it:Amazon Mechanical Turk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.102Z

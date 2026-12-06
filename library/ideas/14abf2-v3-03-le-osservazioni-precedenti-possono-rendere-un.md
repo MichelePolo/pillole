@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come ha aiutato Euclid a capire il sistema progenitore della supernova?
   a: L'assenza di una sorgente luminosa nelle sue immagini precedenti ha permesso di fissare un limite alla luminosità del progenitore.
+image_subjects:
+  - en:Euclid (spacecraft)
+  - en:Sky survey
+  - it:Supernova
+image:
+  key: ce4b386e512374a5da31980b.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:GOODS-South_field.jpg
+  article: en:Astronomical survey
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.236Z

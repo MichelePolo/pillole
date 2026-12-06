@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale enzima partecipa alla produzione di D-lattato e in quali cellule risulta più abbondante?
   a: L'enzima GLO1, che nelle cellule resistenti risulta aumentato rispetto alle cellule di origine.
+image_subjects:
+  - it:Lattato
+  - en:Lactic acid
+image:
+  key: 5a69c072b972bb1d373ab498.webp
+  w: 800
+  h: 686
+  credit: Paginazero
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Acido_S-lattico_struttura.svg
+  article: it:Acido lattico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

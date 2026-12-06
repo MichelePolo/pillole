@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, i test più efficaci sono poco usati nonostante siano accessibili?
   a: Perché gli incentivi economici portano le aziende a scaricare i costi dei bug sul cliente, riducendo l'investimento nei test.
+image_subjects:
+  - en:Fuzzing
+  - en:Software testing
+  - en:Software bug
+image_miss: "licenza non ammessa (Apache License 2.0): American_fuzzy_lop's_afl-fuzz_running_on_a_test_program.png · en:Software testing: immagine già usata da 4 idee · en:Software bug: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.663Z

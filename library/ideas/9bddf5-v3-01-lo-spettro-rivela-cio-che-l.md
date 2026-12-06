@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché uno spettro può fornire informazioni che un'immagine non dà?
   a: Perché scomponendo la luce nelle sue lunghezze d'onda rivela la composizione chimica della sorgente e il suo redshift, da cui si ricava la distanza.
+image_subjects:
+  - it:Spettroscopia
+  - en:Spectroscopy
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

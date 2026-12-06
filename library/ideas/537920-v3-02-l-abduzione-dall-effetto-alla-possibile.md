@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: In che cosa l'abduzione si differenzia dalla deduzione?
   a: L'abduzione parte da un effetto e propone una causa plausibile, quindi non è certa; la deduzione va dalla causa all'effetto con certezza.
+image_subjects:
+  - it:Abduzione
+  - en:Abductive reasoning
+image:
+  key: 7a8e1e0962585b7b4fd45ca3.webp
+  w: 600
+  h: 637
+  credit: Photo taken by User:ZeroOne
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Mastermind.jpg
+  article: en:Abductive reasoning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.017Z

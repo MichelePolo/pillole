@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autrice, la scelta di non corsivare le parole non inglesi in un romanzo multilingue?
   a: È una presa di posizione politica che obbliga il lettore occidentale a fare lo sforzo che il lettore africano ha sempre fatto.
+image_subjects:
+  - it:Canone letterario
+  - en:Literary canon
+image:
+  key: 66ce67fb7a18e6bc234e0660.webp
+  w: 800
+  h: 1325
+  credit: Paolo Villa
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg
+  article: en:Canon (basic principle)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.678Z

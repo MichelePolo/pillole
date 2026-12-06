@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende "nuovo" un museo secondo l'analisi della fonte?
   a: Il suo approccio verso l'esposizione, il pubblico e la città, non la data degli oggetti esposti.
+image_subjects:
+  - it:Museo
+  - en:Museum architecture
+  - it:Isabella Pezzini
+image:
+  key: ddad8b97203975a292484d77.webp
+  w: 800
+  h: 533
+  credit: Chris Wee
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Uffizi_Gallery,_Florence.jpg
+  article: it:Museo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.434Z

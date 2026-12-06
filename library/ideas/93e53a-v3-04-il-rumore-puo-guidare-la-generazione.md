@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa permette di fare la guida senza classificatore rispetto alla guida con classificatore esterno?
   a: Ottenere il controllo sulla condizione combinando modelli condizionato e non condizionato, senza un classificatore separato.
+image_subjects:
+  - en:Classifier-free guidance
+  - en:Diffusion model
+  - en:Contrastive Language-Image Pre-training
+image_miss: "voce inesistente: en:Classifier-free guidance · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · licenza non ammessa (MIT): Contrastive_Language-Image_Pretraining.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.330Z

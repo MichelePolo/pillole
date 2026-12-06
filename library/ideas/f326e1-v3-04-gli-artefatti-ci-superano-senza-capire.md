@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la capacità delle macchine di superarci in certi compiti non dimostra che siano intelligenti?
   a: Perché le loro prestazioni nascono dall'elaborazione di dati, senza comprensione né coscienza, quindi il successo non implica intelligenza.
+image_subjects:
+  - it:Tostapane
+  - en:Toaster
+  - it:Luciano Floridi
+image:
+  key: 5edffc2c3fbf49cf368ca55c.webp
+  w: 800
+  h: 767
+  credit: Consumer Reports
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff
+  article: it:Tostapane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.970Z

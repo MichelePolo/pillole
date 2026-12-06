@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le batterie non bastano a sostituire la generazione programmabile?
   a: Perché sono efficaci per la flessibilità giornaliera ma non per coprire deficit rinnovabili prolungati nel tempo.
+image_subjects:
+  - it:Batteria elettrochimica
+  - it:Rete elettrica
+  - it:Energia eolica
+image:
+  key: 35a09e0da50b6009fab9f379.webp
+  w: 800
+  h: 1052
+  credit: MBizon
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
+  article: it:Rete elettrica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.799Z

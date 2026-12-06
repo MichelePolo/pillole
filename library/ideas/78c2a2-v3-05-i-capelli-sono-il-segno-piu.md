@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché i capelli delle donne sono diventati centrali nel conflitto politico iraniano?
   a: Perché sono il segno più visibile e immediato del controllo che lo Stato esercita sulla vita pubblica.
+image_subjects:
+  - it:Chador
+  - en:Hijab
+  - it:Reza Shah
+image:
+  key: 5d6496d26a24e9337454df6c.webp
+  w: 800
+  h: 533
+  credit: Marius Arnesen from Oslo, Norway
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:2009_Herat_Afghanistan_4112231650.jpg
+  article: it:Chador
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.891Z

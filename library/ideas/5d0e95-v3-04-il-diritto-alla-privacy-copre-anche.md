@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali attributi della libertà di pensiero sono legati alla privacy mentale?
   a: Non essere costretti a rivelare i pensieri, non essere puniti per essi e non subire alterazioni illecite del pensiero.
+image_subjects:
+  - en:Neuroethics
+  - en:Freedom of thought
+  - it:Libertà di pensiero
+image:
+  key: 1924e1e3bc979400543991b5.webp
+  w: 350
+  h: 354
+  credit: nimh.nih.gov
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Deep_brain_stimulation.jpg
+  article: en:Neuroethics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

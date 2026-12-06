@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale del ballottaggio istantaneo rispetto alla maggioranza semplice?
   a: Consente di superare alcune delle storture tipiche della maggioranza semplice, con criticità più limitate.
+image_subjects:
+  - en:Instant-runoff voting
+image:
+  key: 340c251d060431731031c604.webp
+  w: 800
+  h: 1041
+  credit: EMajor
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Scheda-di-voto-alternativo.svg
+  article: it:Voto alternativo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.943Z

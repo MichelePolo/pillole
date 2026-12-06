@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché nel temperamento equabile dodici semitoni coprono esattamente un'ottava?
   a: Perché ogni semitono è la radice dodicesima di 2, e dodici moltiplicazioni successive di questo rapporto danno esattamente il rapporto 2/1 dell'ottava.
+image_subjects:
+  - it:Temperamento equabile
+  - en:Equal temperament
+image_miss: "voce senza immagine libera: it:Temperamento equabile, e voce senza immagine libera: en:Equal temperament · voce senza immagine libera: en:Equal temperament, e voce senza immagine libera: it:Temperamento equabile"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.960Z

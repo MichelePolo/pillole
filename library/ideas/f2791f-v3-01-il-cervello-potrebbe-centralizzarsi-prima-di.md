@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Cosa suggerisce l'ipotesi che il cervello si sia centralizzato prima di regionalizzarsi?
   a: Che i primi cervelli potrebbero essere stati un addensamento di neuroni nella testa, senza aree ancora specializzate.
+image_subjects:
+  - en:Nemertea
+  - en:Brain
+image:
+  key: 18a9bae4ea1038fb4fc5b988.webp
+  w: 800
+  h: 1323
+  credit: Louis Jouben (1861–1935)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nemertea_by_Joubin.jpg
+  article: en:Nemertea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.168Z

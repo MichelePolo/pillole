@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché il disinfettante può rendere più pericoloso l'uso di una spugna vecchia?
   a: Perché dà una falsa sicurezza e porta a usare la spugna in modo più disinvolto, mentre su spugne logore la disinfezione è poco efficace.
+image_subjects:
+  - it:Disinfettante
+  - en:Disinfectant
+image_miss: "licenza con attribuzione ma senza autore: Bio-dekon.jpg · immagine troppo piccola (188 px): Disinfection_with_mop.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.081Z

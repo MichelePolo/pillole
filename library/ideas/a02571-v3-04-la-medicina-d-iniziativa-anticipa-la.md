@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste la medicina d'iniziativa?
   a: Nel programmare visite ed esami per controllare i fattori di rischio, invece di aspettare che il paziente si presenti quando sta male.
+image_subjects:
+  - it:Medicina preventiva
+  - en:Preventive healthcare
+  - it:Diabete mellito
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.149Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché sia il codice sia un romanzo richiedono attenzione a due scale diverse?
   a: Perché la qualità dipende sia dai singoli elementi locali, come frasi o istruzioni, sia dalla struttura globale e dai rapporti tra le parti.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.173Z

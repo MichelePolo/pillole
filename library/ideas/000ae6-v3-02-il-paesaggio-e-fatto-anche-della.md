@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un paesaggio, secondo il testo, acquista profondità?
   a: Perché non si esaurisce nella propria immagine ma si carica delle tracce culturali di chi lo ha osservato e narrato.
+image_subjects:
+  - it:Lago di Garda
+  - it:Malcesine
+  - it:Johann Wolfgang von Goethe
+image:
+  key: a93e557c49586dd5ca1da6bb.webp
+  w: 800
+  h: 533
+  credit: Alessandro Vecchi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Malcesine_panorama.jpg
+  article: it:Malcesine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.122Z

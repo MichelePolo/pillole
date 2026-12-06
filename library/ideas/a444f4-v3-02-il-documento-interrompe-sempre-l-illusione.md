@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è l'effetto dell'alternanza tra scene recitate e documenti d'archivio?
   a: Interrompe l'illusione e tiene aperta la domanda su che cosa sia ricordo e che cosa invenzione.
+image_subjects:
+  - it:Ingeborg Bachmann
+  - en:Ingeborg Bachmann
+  - en:Sandra Hüller
+image:
+  key: 876cde05750a79054320657c.webp
+  w: 800
+  h: 863
+  credit: Elena Ternovaja
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sandra_H%C3%BCller_at_Berlinale_2026-6.jpg
+  article: en:Sandra Hüller
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.384Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Carrera, il cantautore può usare un linguaggio apparentemente antiquato senza essere per questo un poeta minore?
   a: Perché agisce da bricoleur che riusa materiali linguistici già esistenti, e crede che abbiano ancora valore, invece di inseguire l'innovazione continua tipica dell'architettura poetica del Novecento.
+image_subjects:
+  - it:Francesco Guccini
+  - it:Claude Lévi-Strauss
+  - en:Bricolage
+image:
+  key: 17574ad9213cd8fdd69e0aad.webp
+  w: 800
+  h: 1002
+  credit: Niccolò Caranti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Francesco_Guccini_-_Lucca_Comics_%26_Games_2016_01.jpg
+  article: it:Francesco Guccini
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.269Z

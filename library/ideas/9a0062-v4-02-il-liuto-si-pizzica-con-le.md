@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Con quale parte della mano si suonava prevalentemente il liuto europeo a partire dal Quattrocento?
   a: Con i polpastrelli, cioè con le dita e senza plettro.
+image_subjects:
+  - it:Oud
+  - en:Oud
+  - it:Liuto
+image:
+  key: 0d0b1dfa83e7a0ce913e6e78.webp
+  w: 383
+  h: 640
+  credit: Frank Kovalchek from Anchorage, Alaska, USA
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Oud_-_MIM_PHX.jpg
+  article: it:Oud
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché in passato l'idea che tutti siano uguali non portava a considerarli pari nella vita sociale?
   a: Perché l'uguaglianza valeva solo per uno scopo specifico, come la legge o il giudizio divino, senza implicare che le differenze fossero irrilevanti in ogni ambito.
+image_subjects:
+  - it:Democrazia ateniese
+  - en:Athenian democracy
+  - it:Diritto romano
+image:
+  key: 6685ded1c8ab18b91adf88f0.webp
+  w: 800
+  h: 600
+  credit: mpd01605
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Agora_and_Acropolis_(%CE%91%CE%B3%CF%8C%CF%81%CE%B1_%CE%BA%CE%B1%CE%B9_%CE%91%CE%BA%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7).jpg
+  article: it:Democrazia ateniese
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.392Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il compromesso tra la giunzione non omologa e la ricombinazione omologa?
   a: La giunzione non omologa è rapida ma può introdurre mutazioni, mentre la ricombinazione omologa è precisa ma disponibile solo durante la divisione cellulare.
+image_subjects:
+  - en:Non-homologous end joining
+  - en:Homologous recombination
+image:
+  key: 0a746611533505ddc750a7ba.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Non-Homologous_End_Joining_(NHEJ).png
+  article: en:Non-homologous end joining
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.237Z

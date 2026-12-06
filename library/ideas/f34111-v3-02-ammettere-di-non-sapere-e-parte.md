@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un modello dovrebbe dichiarare di non sapere una risposta?
   a: Perché una risposta plausibile ma falsa è una forma di allucinazione, mentre ammettere l'ignoranza mantiene il modello affidabile.
+image_subjects:
+  - en:Large language model
+  - en:Hallucination (artificial intelligence)
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Photoreal-train.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.631Z

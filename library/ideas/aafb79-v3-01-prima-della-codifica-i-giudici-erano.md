@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, prima delle codifiche statali, il giudizio dipendeva dalla scuola giuridica del giudice?
   a: Perché i giudici erano membri indipendenti di una rete islamica di studiosi e basavano le sentenze sulla propria scuola giuridica, non su un codice scritto.
+image_subjects:
+  - it:Impero ottomano
+  - en:Mecelle
+  - it:Tribunale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.271Z

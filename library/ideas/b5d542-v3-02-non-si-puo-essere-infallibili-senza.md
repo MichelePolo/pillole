@@ -21,6 +21,17 @@ quiz:
   a: Se non si può sbagliare, non si può nemmeno avere ragione, perché la possibilità di errore è necessaria per applicare concetti e avere conoscenza sostanziale.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Ludwig Wittgenstein
+  - en:Ludwig Wittgenstein
+image:
+  key: 06ac0377a79290e1406e48be.webp
+  w: 800
+  h: 1169
+  credit: Moritz Nähr
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg
+  article: it:Ludwig Wittgenstein
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.365Z

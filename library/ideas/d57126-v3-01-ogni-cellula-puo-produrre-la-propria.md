@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un sistema di raccolta di energia distribuito nei tessuti è preferibile a una batteria centralizzata?
   a: Perché sfrutta la produzione di energia diffusa, come fanno le cellule, ed evita la necessità di sostituire una batteria esaurita.
+image_subjects:
+  - en:Energy harvesting
+  - en:Implantable medical device
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.238Z

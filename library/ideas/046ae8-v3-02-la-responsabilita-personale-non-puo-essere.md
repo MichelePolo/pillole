@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza, secondo l'autrice, tra responsabilità personale e responsabilità verso gli altri?
   a: La responsabilità personale riguarda solo se stessi, mentre la responsabilità verso gli altri implica riconoscere che il proprio benessere dipende da quello collettivo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.578Z

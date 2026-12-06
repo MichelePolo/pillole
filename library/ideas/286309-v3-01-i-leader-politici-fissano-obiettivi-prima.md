@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Che cosa devono fare i capi di stato e di governo prima dell'inizio dei negoziati di una COP?
   a: Devono indicare gli obiettivi, dire cosa è accettabile e cosa no, e su quali aspetti ministri e negoziatori possono fare compromessi.
+image_subjects:
+  - it:Conferenza delle Parti sul clima 2015
+  - en:2015 United Nations Climate Change Conference
+image:
+  key: c51ed6f93235121c4e66037e.webp
+  w: 320
+  h: 141
+  credit: Pit rock
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:2015_Climate_Conference,_Paris_(only_text).jpg
+  article: it:XXI Conferenza delle Parti dell'UNFCCC
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.960Z

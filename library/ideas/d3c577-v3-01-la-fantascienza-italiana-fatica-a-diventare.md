@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la fantascienza ha avuto difficoltà a consolidarsi nel cinema italiano di quegli anni?
   a: Perché il sistema produttivo era dominato da altri generi popolari, come peplum, western all'italiana, giallo e poliziottesco.
+image_subjects:
+  - it:2+5 Missione Hydra
+  - it:Fantascienza
+  - it:Pietro Francisci
+image:
+  key: e5d57a5ef05bc2e38314d4a1.webp
+  w: 400
+  h: 548
+  credit: Frank R. Paul
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Amazing_stories_192809.jpg
+  article: it:Fantascienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.717Z

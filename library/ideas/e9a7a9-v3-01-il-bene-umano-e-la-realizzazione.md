@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Green per bene umano?
   a: Lo sviluppo pieno delle nostre capacità come persone morali e agenti, che include il bene comune.
+image_subjects:
+  - en:Thomas Hill Green
+  - en:Eudaimonia
+image:
+  key: fb8b3f203705b2e6da1e2563.webp
+  w: 800
+  h: 1136
+  credit: Pessimistic Idealism
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:T.H._Green.png
+  article: en:T. H. Green
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.827Z

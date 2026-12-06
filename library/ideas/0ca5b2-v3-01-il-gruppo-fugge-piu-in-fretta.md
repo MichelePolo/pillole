@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché i pesci in gruppo fuggono più velocemente di quelli isolati?
   a: Perché possono accorgersi del pericolo osservando la reazione dei compagni, oltre che percependolo direttamente.
+image_subjects:
+  - en:Glass catfish
+  - en:Shoaling and schooling
+  - en:Antipredator adaptation
+image:
+  key: 9d2e2f1c056f8972b1190cd7.webp
+  w: 800
+  h: 600
+  credit: Uxbona
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Maldives_Surgeonfish,_Acanthurus_leucosternon.jpg
+  article: en:Shoaling and schooling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.895Z

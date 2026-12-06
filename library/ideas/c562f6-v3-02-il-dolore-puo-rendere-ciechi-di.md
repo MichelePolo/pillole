@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il lutto rende più vulnerabili agli inganni dei medium?
   a: Perché il desiderio di rivedere la persona perduta può offuscare il giudizio e far preferire la speranza alla prova.
+image_subjects:
+  - en:Arthur Conan Doyle
+  - en:Harry Houdini
+image:
+  key: 08d8e81fc57a6e28c7ab4ca6.webp
+  w: 517
+  h: 682
+  credit: Walter Benington
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png
+  article: en:Arthur Conan Doyle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.934Z

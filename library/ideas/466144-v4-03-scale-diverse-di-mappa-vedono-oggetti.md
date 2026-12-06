@@ -22,6 +22,10 @@ quiz:
   a: Perché hanno una risoluzione alta e conservano i dettagli fini, utili per catturare oggetti piccoli.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Object detection
+  - en:Convolutional neural network
+image_miss: "en:Object detection: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.970Z

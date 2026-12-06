@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che cosa consiste la comprensione come obiettivo di un'indagine?
   a: Nel cogliere un fenomeno generale o una prospettiva appropriata, invece di risolvere una domanda specifica.
+image_subjects:
+  - it:Ermeneutica
+  - en:Hermeneutics
+image:
+  key: 2d629769dc96e2fdd1eb8d61.webp
+  w: 800
+  h: 1647
+  credit: Autore sconosciutoAutore sconosciutoartist
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hermes_Musei_Capitolini_MC60.jpg
+  article: it:Ermeneutica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.923Z

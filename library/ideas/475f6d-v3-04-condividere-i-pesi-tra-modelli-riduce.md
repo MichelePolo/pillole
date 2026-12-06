@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la condivisione dei parametri tra modelli candidati riduce il costo della ricerca?
   a: Perché i candidati sono sottografi di un supergrafo con pesi condivisi, quindi non devono essere addestrati da zero.
+image_subjects:
+  - en:Neural architecture search
+  - en:Artificial neural network
+  - it:Rete neurale artificiale
+image_miss: "voce senza immagine libera: en:Neural architecture search · en:Artificial neural network: immagine già usata da 5 idee · it:Rete neurale artificiale: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.095Z

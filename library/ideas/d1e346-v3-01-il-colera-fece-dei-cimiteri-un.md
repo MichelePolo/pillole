@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il sovraffollamento dei cimiteri londinesi divenne un problema di salute pubblica?
   a: Perché le epidemie di colera, a partire dal 1832, mostrarono che le sepolture mal gestite potevano diventare un pericolo serio per i vivi.
+image_subjects:
+  - en:London Underground
+  - it:Cimitero di Kensal Green
+  - en:Cholera
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.722Z

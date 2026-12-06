@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo Miyazaki il tempo dell'infanzia va tutelato con attenzione?
   a: Perché è un tempo irripetibile che appartiene ai bambini e che la società rischia di sottrarre loro.
+image_subjects:
+  - it:Hayao Miyazaki
+  - it:Il mio vicino Totoro
+  - it:Studio Ghibli
+image:
+  key: b567c98b809a5eca6d26019a.webp
+  w: 342
+  h: 519
+  credit: Natasha Baucas
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg
+  article: it:Hayao Miyazaki
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.150Z

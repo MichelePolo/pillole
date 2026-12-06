@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce, secondo l'autore, il fatto che la statua sia un assemblaggio di frammenti?
   a: Che l'idea di un'unione eterna e senza tempo è messa in dubbio dalla sua natura composita.
+image_subjects:
+  - it:Lou n'a pas dit non
+  - en:Lou n'a pas dit non
+image_miss: "voce inesistente: it:Lou n'a pas dit non · voce inesistente: en:Lou n'a pas dit non"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.676Z

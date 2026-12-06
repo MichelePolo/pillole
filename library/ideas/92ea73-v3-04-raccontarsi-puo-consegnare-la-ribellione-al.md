@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la documentazione di una controcultura può favorirne l'assorbimento?
   a: Perché fornisce al media dominante i codici con cui riconoscerla, appiattirla e venderla.
+image_subjects:
+  - it:Hakim Bey
+  - it:Controcultura
+  - it:Mercificazione
+image:
+  key: 6c8988190a3b6af3d51ed72d.webp
+  w: 800
+  h: 600
+  credit: Chris Olszewski
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Easter_chocolate_in_suburban_food_store_in_Brisbane,_Australia_in_2018.jpg
+  article: it:Mercificazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

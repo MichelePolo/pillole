@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, un buon criterio per guidare un agente di programmazione?
   a: Chiedersi di cosa avrebbe bisogno un programmatore umano per svolgere lo stesso compito, aggiungendo accorgimenti pensati per i limiti dei modelli.
+image_subjects:
+  - en:Claude (language model)
+  - en:Large language model
+  - en:Z80
+image:
+  key: 59c7a5a77fbdb30c6c08125e.webp
+  w: 588
+  h: 324
+  credit: Gennadiy Shvets
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Zilog_Z80.jpg
+  article: en:Zilog Z80
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.947Z

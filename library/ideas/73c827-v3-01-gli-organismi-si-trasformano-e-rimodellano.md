@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza fondamentale tra la visione di Lamarck e quella neodarwiniana sul ruolo degli organismi?
   a: Per Lamarck gli organismi sono agenti attivi che trasformano se stessi e l'ambiente, mentre per il neodarwinismo sono passivi, soggetti solo a variazione casuale e pressioni esterne.
+image_subjects:
+  - it:Jean-Baptiste de Lamarck
+  - it:Lamarckismo
+  - it:Evoluzione biologica
+image:
+  key: d05554217b27f590801150cd.webp
+  w: 668
+  h: 843
+  credit: Charles Thévenin
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_de_Lamarck.jpg
+  article: it:Jean-Baptiste de Lamarck
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.541Z

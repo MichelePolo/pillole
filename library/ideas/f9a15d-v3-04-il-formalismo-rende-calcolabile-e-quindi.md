@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, il formalismo diventa una forma di ragione strumentale?
   a: Perché equipara la conoscenza alla capacità di calcolare la natura, e la calcolabilità all'utilità.
+image_subjects:
+  - it:Eclissi della ragione
+  - it:Max Horkheimer
+  - it:Razionalità strumentale
+image_miss: "voce inesistente: it:Eclissi della ragione · it:Max Horkheimer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Razionalità strumentale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.026Z

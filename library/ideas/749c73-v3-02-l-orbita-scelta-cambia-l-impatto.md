@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la scelta dell'orbita influisce sulle osservazioni astronomiche?
   a: Perché l'orbita determina quando e quanto i satelliti compaiono nel cielo rispetto ai momenti di osservazione degli osservatori.
+image_subjects:
+  - it:Starlink
+  - en:Sun-synchronous orbit
+  - it:Satellite artificiale
+image:
+  key: 66af9310ab2fc4843e0bc57b.webp
+  w: 800
+  h: 996
+  credit: Starlink Services, LLC
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Starlink_Logo_2024.svg
+  article: it:Starlink
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.127Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un atomo esotico con un muone è molto più piccolo di un atomo ordinario?
   a: Perché il muone è circa 207 volte più massiccio dell'elettrone, quindi la sua lunghezza d'onda è più corta e l'orbita si stringe attorno al nucleo.
+image_subjects:
+  - en:Exotic atom
+  - it:Muone
+  - it:Atomo
+image:
+  key: 76bc43bde6cbb21d0ce562e7.webp
+  w: 800
+  h: 1067
+  credit: zipckr
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:CMS_muon_chambers.jpg
+  article: it:Muone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

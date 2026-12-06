@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il pigmento di un affresco si fonde con la parete?
   a: Perché viene applicato direttamente sull'intonaco ancora umido, quindi diventa parte della superficie stessa.
+image_subjects:
+  - it:Affresco
+  - it:Cappella degli Scrovegni
+image:
+  key: f37cf45d391ff5853aa67d35.webp
+  w: 800
+  h: 905
+  credit: Michelangelo Buonarroti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_Il_Giudizio_Universale.jpg
+  article: it:Affresco
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.156Z

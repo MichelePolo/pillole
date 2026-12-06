@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo il Manifesto, perché le tecnologie di produzione capitalistiche potrebbero servire a un'altra società?
   a: Perché sono strumenti che potrebbero essere impiegati da un'altra classe e per fini diversi, senza essere legati per natura all'ordine capitalistico.
+image_subjects:
+  - it:Manifesto del Partito Comunista
+  - it:Karl Marx
+  - it:Piramide di Cheope
+image:
+  key: c88e564448d2ae5d40bad4c1.webp
+  w: 800
+  h: 1253
+  credit: Friedrich Engels , Karl Marx
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Communist-manifesto.png
+  article: it:Manifesto del Partito Comunista
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.080Z

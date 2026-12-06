@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché una narrazione con un eroe e un villain andrebbe accolta con scetticismo?
   a: Perché tende a eliminare cause reali e sfumature, semplificando una situazione complessa in una storia morale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.519Z

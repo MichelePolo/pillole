@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Quale rischio corre chi interpreta ogni segnale con un solo catalogo di modelli?
   a: Rischia di attribuire ogni fenomeno a ciò che il catalogo prevede, perdendo la possibilità di scoprire cause diverse.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.728Z

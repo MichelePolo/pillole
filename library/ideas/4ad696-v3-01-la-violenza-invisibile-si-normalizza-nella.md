@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la violenza sottile della vita quotidiana è più pericolosa di quella evidente?
   a: Perché si normalizza e viene accettata senza essere riconosciuta, quindi nessuno la mette in discussione.
+image_subjects:
+  - it:Biljana Srbljanović
+  - en:Biljana Srbljanović
+image:
+  key: 226daadbfc3804dc5f71057f.webp
+  w: 800
+  h: 1005
+  credit: Medija centar Beograd
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Biljana_Srbljanovi%C4%87.jpg
+  article: en:Biljana Srbljanović
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.201Z

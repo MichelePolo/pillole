@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale ruolo attribuisce Avedon alle persone che fotografa?
   a: Le considera persone invisibili che però fanno muovere il mondo.
+image_subjects:
+  - en:In the American West
+  - it:Richard Avedon
+  - it:Fotografia
+image_miss: "en:In the American West: immagine già usata da un'idea della stessa fonte · it:Richard Avedon: immagine già usata da un'idea della stessa fonte · it:Fotografia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.743Z

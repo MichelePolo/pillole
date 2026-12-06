@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il consequenzialismo fatica a spiegare gli obblighi verso gli amici?
   a: Perché attribuisce al benessere di ciascuno lo stesso valore intrinseco, quindi non riconosce ragioni che dipendano dalla relazione con una persona.
+image_subjects:
+  - en:Consequentialism
+  - en:Impartiality
+  - en:Friendship
+image_miss: "voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo · voce senza immagine libera: en:Impartiality, e voce senza immagine libera: it:Principio di imparzialità · en:Friendship: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.824Z

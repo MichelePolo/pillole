@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa spingeva gli studiosi antiquari a cercare le tracce fisiche del passato?
   a: Il timore che lo spopolamento delle campagne facesse perdere un legame insostituibile con la storia.
+image_subjects:
+  - en:Society of Antiquaries of London
+  - en:Antiquarianism
+image:
+  key: 11db243ea870d999e3d05886.webp
+  w: 800
+  h: 1067
+  credit: Chemical Engineer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Soc_Antiq_2010.JPG
+  article: en:Society of Antiquaries of London
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

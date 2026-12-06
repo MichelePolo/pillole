@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il pianeta Toi-2535 b è sparito dalla vista, secondo lo studio?
   a: Perché un pianeta vicino ne ha inclinato l’orbita, rendendo il transito non più visibile dalla Terra.
+image_subjects:
+  - en:TOI-2535 b
+  - it:Pianeta extrasolare
+  - it:Transito astronomico
+image:
+  key: 6e964007a8edc8e6fa69783a.webp
+  w: 800
+  h: 600
+  credit: NASA/JPL-Caltech L'utente che ha caricato in origine il file è stato SnoopY di Wikipedia in inglese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Triple-star_sunset.jpg
+  article: it:Pianeta extrasolare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.971Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la filatura domestica permetteva alle donne di partecipare alla politica senza perdere rispettabilità?
   a: Perché era considerata un segno di buon carattere, umiltà e virtù, quindi socialmente accettabile.
+image_subjects:
+  - it:Lino
+  - it:Ruota di filatura
+  - it:Rivoluzione americana
+image:
+  key: c7f9117abe6ce4912fe27b43.webp
+  w: 800
+  h: 525
+  credit: John Trumbull
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg
+  article: it:Rivoluzione americana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

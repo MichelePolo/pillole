@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il tipo di terreno influisce sulla sopravvivenza dei tardigradi esposti alla radiazione?
   a: Perché la regolite simulata rende molto più letali dosi di radiazione che nella sabbia terrestre, mentre lavarla con acqua aumenta la sopravvivenza.
+image_subjects:
+  - en:Regolith
+  - it:Marte (pianeta)
+image:
+  key: 1fc430d8f9694c4c63af7324.webp
+  w: 375
+  h: 468
+  credit: NASA/JPL/JHUAPL
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Properties_of_regolith_on_Eros.jpg
+  article: en:Regolith
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.245Z

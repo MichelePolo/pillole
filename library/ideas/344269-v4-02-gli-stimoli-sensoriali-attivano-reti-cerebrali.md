@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché uno stimolo sensoriale può attivare regioni cerebrali lontane da quella che lo riceve?
   a: Perché i circuiti neurali formano reti estese che coinvolgono tutto il cervello, non singole aree isolate.
+image_subjects:
+  - en:Drosophila melanogaster
+  - en:Larva
+  - en:Neuroscience
+image:
+  key: 4924598f498a1eecf3c5cb4e.webp
+  w: 800
+  h: 600
+  credit: Beatriz Moisset
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Eurosta_solidaginis_larva.jpg
+  article: en:Larva
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

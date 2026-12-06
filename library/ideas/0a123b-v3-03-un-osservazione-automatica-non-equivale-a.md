@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il sistema ART non può ancora essere considerato uno strumento di editing genetico?
   a: Perché non è stato dimostrato alcun editing genetico e non è chiaro il suo meccanismo; servono altri esperimenti.
+image_subjects:
+  - en:Reverse transcriptase
+  - it:Trascrittasi inversa
+image:
+  key: 065f83e36bff4e59265ede97.webp
+  w: 800
+  h: 698
+  credit: Thomas Splettstoesser ( www.scistyle.com )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Reverse_transcriptase_3KLF_labels.png
+  article: en:Reverse transcriptase
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.170Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la teoria dell'informazione quantistica serve a valutare gli esperimenti sui neutrini?
   a: Perché permette di calcolare il limite massimo di precisione ottenibile dai neutrini stessi, distinguendo l'incertezza dovuta agli esperimenti da quella intrinseca.
+image_subjects:
+  - en:Neutrino
+  - en:CP violation
+image:
+  key: f20674687e2c16ebd58dadc1.webp
+  w: 675
+  h: 506
+  credit: Argonne National Laboratory
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FirstNeutrinoEventAnnotated.jpg
+  article: en:Neutrino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.432Z

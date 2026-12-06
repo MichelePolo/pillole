@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autore torna alla tastiera quando entra nei dettagli di una modifica?
   a: Perché incollare esempi, errori o evidenziare il codice comunica meglio di quanto si possa fare a parole.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.764Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il recupero di documenti esterni aiuta a ridurre le allucinazioni?
   a: Perché ancorare la generazione a fonti reali lascia meno spazio alle affermazioni inventate.
+image_subjects:
+  - en:Retrieval-augmented generation
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Retrieval-augmented generation, e voce senza immagine libera: it:Retrieval augmented generation · en:Large language model: immagine già usata da 49 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.638Z

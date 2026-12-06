@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa lazy training nelle reti sovraparametrizzate?
   a: Significa che la perdita scende a zero mentre i parametri della rete cambiano pochissimo, restando quasi nella configurazione iniziale.
+image_subjects:
+  - en:Neural tangent kernel
+  - it:Rete neurale artificiale
+  - en:Lazy learning
+image_miss: "voce senza immagine libera: en:Neural tangent kernel · it:Rete neurale artificiale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Lazy learning"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.364Z

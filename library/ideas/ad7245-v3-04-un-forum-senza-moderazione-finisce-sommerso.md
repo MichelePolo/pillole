@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché l'assenza di moderazione non regge su una piattaforma grande?
   a: Perché i bot e lo spam invaderebbero rapidamente il sito, e i bot manipolerebbero voti ed engagement fino a sommergere i contenuti umani.
+image_subjects:
+  - en:Internet bot
+  - it:Spam
+  - en:4chan
+image:
+  key: 2dff1ab553ee8bebd0a83ce8.webp
+  w: 800
+  h: 333
+  credit: Hiroyuki Nishimura
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:4chan_logo.svg
+  article: en:4chan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.946Z

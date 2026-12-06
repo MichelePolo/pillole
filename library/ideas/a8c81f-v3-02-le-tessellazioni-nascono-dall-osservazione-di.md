@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa tassellare una superficie?
   a: Significa coprire una superficie con forme ripetute senza lasciare spazi vuoti né sovrapposizioni.
+image_subjects:
+  - en:Tessellation
+  - it:M. C. Escher
+  - en:Alhambra
+image:
+  key: f1bb4ce3f0e0522083f52350.webp
+  w: 800
+  h: 539
+  credit: Ian Alexander
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ceramic_Tile_Tessellations_in_Marrakech.jpg
+  article: en:Tessellation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.867Z

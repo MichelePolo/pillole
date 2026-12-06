@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché la marcatura tecnica deve resistere alla ripubblicazione dei contenuti?
   a: Perché il contenuto deve restare riconoscibile come generato anche dopo essere stato condiviso o rielaborato.
+image_subjects:
+  - en:Digital watermarking
+image:
+  key: 4fa0ab729ec4e257a2756056.webp
+  w: 800
+  h: 805
+  credit: Barry Taylor
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Todd_Graham_-_Bustin%27_Loose_cover.jpg
+  article: en:Digital watermarking
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.252Z

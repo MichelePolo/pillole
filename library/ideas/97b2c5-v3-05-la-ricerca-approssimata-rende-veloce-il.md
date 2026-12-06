@@ -20,6 +20,11 @@ anchor_check: near
 quiz:
   q: Perché si preferisce la ricerca dei vicini approssimati a quella esatta nelle memorie vettoriali?
   a: Perché accetta una piccola perdita di precisione in cambio di un recupero molto più veloce.
+image_subjects:
+  - it:Ricerca di vicini prossimi
+  - en:Nearest neighbor search
+  - en:Vector database
+image_miss: "voce inesistente: it:Ricerca di vicini prossimi · voce senza immagine libera: en:Nearest neighbor search · voce senza immagine libera: en:Vector database"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.719Z

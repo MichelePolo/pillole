@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, il soggetto poetico precede la forma o viene prodotto da essa?
   a: "Viene prodotto dai dispositivi di ripetizione e riconoscimento: non è dato prima della forma."
+image_subjects:
+  - it:Poesia
+  - it:Soggetto (filosofia)
+  - en:Lyric poetry
+image:
+  key: ae414c229c3d893cc705e9fc.webp
+  w: 800
+  h: 318
+  credit: Artist is Henry Oliver Walker (1843–1929). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the ph…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lyric-poetry-Walker-Highsmith.jpeg
+  article: en:Lyric poetry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.580Z

@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza, per Stumpf, tra una sensazione di piacere e un'emozione?
   a: La sensazione di piacere è una qualità sensoriale, mentre l'emozione è uno stato intenzionale diretto verso uno stato di cose giudicato.
+image_subjects:
+  - en:Carl Stumpf
+image_miss: "en:Carl Stumpf: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.208Z

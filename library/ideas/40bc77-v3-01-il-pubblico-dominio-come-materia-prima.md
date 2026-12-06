@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo Close non serve cercare lontano un'opera adatta a una nuova canzone?
   a: Perché chi partecipa conosce già, di solito, un'opera di pubblico dominio che si presterebbe bene a diventare una canzone.
+image_subjects:
+  - it:Pubblico dominio
+  - en:Public domain
+  - it:Musica
+image:
+  key: efb280f09aca09957402199d.webp
+  w: 800
+  h: 800
+  credit: Various. See log. (Original SVG was based on File:PD-icon.png by Duesentrieb , which was based on Image:Red copyright…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:PD-icon.svg
+  article: it:Pubblico dominio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.511Z

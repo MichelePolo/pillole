@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il piumaggio appariscente del pavone può essersi evoluto nonostante non serva alla riproduzione in modo diretto?
   a: Perché offre un vantaggio nell'accoppiamento, attirando le femmine e aumentando il numero di discendenti del maschio.
+image_subjects:
+  - it:Selezione sessuale
+  - it:Pavone
+image:
+  key: 9d8bd32268548981f4fe188c.webp
+  w: 800
+  h: 533
+  credit: Postdlf
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Pavo_cristatus_in_Barbados_Wildlife_Reserve_12.jpg
+  article: it:Selezione sessuale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

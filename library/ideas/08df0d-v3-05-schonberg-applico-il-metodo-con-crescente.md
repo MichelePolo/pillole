@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Come usò Schönberg il metodo dodecafonico nel corso della sua carriera?
   a: "Con crescente libertà: nelle opere successive la tecnica seriale non fu rigida e negli ultimi lavori se ne allontanò."
+image_subjects:
+  - it:Dodecafonia
+  - it:Arnold Schönberg
+  - en:Twelve-tone technique
+image_miss: "it:Dodecafonia: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Attribution): Arnold_Schoenberg_la_1948.jpg · licenza non ammessa (Attribution): Arnold_Schoenberg_la_1948.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.929Z

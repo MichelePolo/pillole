@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché nei margini dei manoscritti medievali comparivano spesso figure buffe e capovolte?
   a: I copisti vi inserivano umorismo e caricature personali, creando un mondo parallelo e ironico accanto al testo sacro.
+image_subjects:
+  - en:Marginalia
+  - it:Miniatura (arte)
+  - en:Gothic art
+image:
+  key: b1c8713d5a001703ba5e474c.webp
+  w: 800
+  h: 608
+  credit: Melchior Kirchhofer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kirchhofer_Wahrheit_und_Dichtung_019.jpg
+  article: en:Marginalia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

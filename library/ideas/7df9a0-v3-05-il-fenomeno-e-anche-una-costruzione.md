@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che senso l'autore considera El Niño anche una costruzione culturale?
   a: Perché l'immagine di El Niño come minaccia globale prevedibile è stata plasmata da scienza, media e geopolitica nel secondo Novecento.
+image_subjects:
+  - it:El Niño
+  - it:Guerra fredda
+  - en:Cold War
+image:
+  key: d7f7a46e3023f5cef985dd9b.webp
+  w: 503
+  h: 600
+  credit: AlexTref871
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Infobox_collage_for_Cold_War.png
+  article: it:Guerra fredda
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.189Z

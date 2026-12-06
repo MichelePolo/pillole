@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'universo è diventato un laboratorio alternativo per i fisici delle particelle?
   a: Perché i collisori terrestri sono stati ridotti per mancanza di fondi, mentre gli eventi astrofisici raggiungono energie che nessun acceleratore può produrre.
+image_subjects:
+  - en:Particle accelerator
+  - en:Cold War
+image:
+  key: 3f7a50e3a19f682a42f7890f.webp
+  w: 800
+  h: 522
+  credit: Fermilab, Reidar Hahn
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fermilab.jpg
+  article: en:Particle accelerator
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

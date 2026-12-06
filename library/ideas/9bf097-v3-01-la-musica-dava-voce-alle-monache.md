@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la musica era importante per le donne nei conventi ispanici di età moderna?
   a: Perché offriva un mezzo di espressione e di autonomia entro i limiti imposti alla clausura.
+image_subjects:
+  - en:Lux (Rosalía album)
+  - it:Rosalía (cantante)
+image:
+  key: 526cbb17ed28158daea0a6f6.webp
+  w: 800
+  h: 1199
+  credit: Jorge Jaramillo
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0292_-Rosal%C3%ADa_Vila_Tobella_(cropped).jpg
+  article: it:Rosalía (cantante)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

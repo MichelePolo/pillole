@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, lo stadio può far incontrare persone di ceto diverso?
   a: Perché l'appartenenza alla squadra si misura sul coinvolgimento più che sul denaro, e lo stadio riunisce le persone oltre le differenze di censo.
+image_subjects:
+  - it:Stadio Renzo Barbera
+  - it:Palermo Football Club
+  - it:Tifoseria
+image:
+  key: c06a3dbc0247c2b353222338.webp
+  w: 800
+  h: 450
+  credit: SonoGrazy
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Cremonese,_26_December_2023_01.jpg
+  article: it:Stadio Renzo Barbera
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.110Z

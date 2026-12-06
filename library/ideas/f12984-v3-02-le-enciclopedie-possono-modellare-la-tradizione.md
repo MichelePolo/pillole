@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le prime enciclopedie sul wayang kulit non vanno considerate descrizioni neutrali?
   a: Perché hanno contribuito a fissare una versione unica delle storie, riducendo la varietà delle tradizioni locali.
+image_subjects:
+  - en:Wayang kulit
+  - en:Wayang
+image:
+  key: 268824fdfe120c45b8f1a871.webp
+  w: 800
+  h: 1204
+  credit: Badroe Zaman from Semarang, Central Java, Indonesia
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Dalang_cilik_di_Pasar_Malam_Semawis,_Semarang.jpg
+  article: en:Wayang kulit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

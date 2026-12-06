@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il valore dell'IA andrebbe giudicato guardando al futuro piuttosto che al presente?
   a: Perché le sue reali implicazioni dipendono da sviluppi futuri che potrebbero superare di gran lunga le capacità attuali.
+image_subjects:
+  - en:AlphaFold
+  - en:Artificial intelligence
+  - en:Generative artificial intelligence
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.216Z

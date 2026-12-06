@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa indica, nello studio, il fatto che alcuni getti si formino con portate sotto il limite di Eddington?
   a: Che i modelli di emissione dei getti basati su portate elevate probabilmente non sono corretti.
+image_subjects:
+  - it:Buco nero
+  - en:Eddington limit
+  - it:Getto relativistico
+image_miss: "it:Buco nero: immagine già usata da 3 idee · voce senza immagine libera: en:Eddington luminosity, e voce senza immagine libera: it:Limite di Eddington · it:Getto relativistico: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.648Z

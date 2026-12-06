@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché conviene suddividere la formazione in moduli brevi e accumulabili?
   a: Perché anche se il percorso viene interrotto, la persona ha già acquisito una competenza spendibile sul mercato del lavoro.
+image_subjects:
+  - it:Formazione professionale
+  - en:Micro-credential
+image_miss: "voce senza immagine libera: it:Formazione professionale, e voce senza immagine libera: en:Professional development · voce inesistente: en:Micro-credential"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.192Z

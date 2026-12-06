@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la lettura di romanzi può essere utile a un medico?
   a: Perché allena a prestare attenzione alle parole e ad ascoltare con concentrazione, capacità decisive nella cura.
+image_subjects:
+  - en:John Berger
+  - it:John Berger
+  - it:Medico
+image:
+  key: d408f055082c36e2c1dc0172.webp
+  w: 544
+  h: 611
+  credit: Ji-Elle
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:John_Berger-2009_(6).jpg
+  article: en:John Berger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.749Z

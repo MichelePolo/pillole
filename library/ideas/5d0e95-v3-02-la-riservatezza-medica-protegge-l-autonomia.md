@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la riservatezza è utile anche dal punto di vista della salute pubblica?
   a: Perché se i pazienti temono che le informazioni vengano condivise senza consenso, possono evitare di rivelare sintomi o di farsi curare, con effetti su salute individuale e collettiva.
+image_subjects:
+  - en:Medical confidentiality
+  - en:Medical ethics
+  - en:Doctor–patient relationship
+image:
+  key: f924d7fc7311d8c8b600ee67.webp
+  w: 800
+  h: 468
+  credit: Rhoda Baer (photographer)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Doctor_explains_x-ray_to_patient.jpg
+  article: en:Doctor–patient relationship
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.326Z

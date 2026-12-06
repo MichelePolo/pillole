@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo la fonte la ricerca di un'unica teoria sull'origine della vita non ha funzionato?
   a: Perché il problema coinvolge più molecole, processi e ambienti insieme, e non può essere ridotto a una sola ipotesi risolutiva.
+image_subjects:
+  - it:Origine della vita
+  - en:Abiogenesis
+image_miss: "it:Origine della vita: immagine già usata da 3 idee · en:Abiogenesis: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.089Z

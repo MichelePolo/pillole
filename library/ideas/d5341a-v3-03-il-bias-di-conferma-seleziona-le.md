@@ -21,6 +21,11 @@ quiz:
   a: Nel dare più peso alle informazioni che confermano le proprie convinzioni e nel sminimizzare quelle che le contraddicono.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Bias di conferma
+  - en:Confirmation bias
+  - it:Bias cognitivo
+image_miss: "voce senza immagine libera: it:Bias di conferma, e voce senza immagine libera: en:Confirmation bias · voce senza immagine libera: en:Confirmation bias, e voce senza immagine libera: it:Bias di conferma · it:Bias cognitivo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.667Z

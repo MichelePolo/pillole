@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché un intervento che migliora la moralità può anche essere un disabilitante morale?
   a: Perché può rafforzare una virtù indebolendone un'altra, e il valore della virtù dipende dal contesto.
+image_subjects:
+  - en:Moral enhancement
+image_miss: "voce senza immagine libera: en:Moral enhancement"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.298Z

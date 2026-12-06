@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è il principale ostacolo nell'addestramento di reti neurali molto grandi?
   a: La forte richiesta di memoria GPU, ben oltre ciò che un singolo dispositivo può contenere.
+image_subjects:
+  - en:Nvidia A100
+  - en:Graphics processing unit
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.095Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio di giudicare duramente chi viene truffato?
   a: Si perde di vista la forza di chi inganna e si scivola nella falsa sicurezza di non poter cadere nello stesso tranello.
+image_subjects:
+  - en:Fortune-telling
+  - en:Psychic
+image:
+  key: 0a73561f1142b888813e3706.webp
+  w: 800
+  h: 1043
+  credit: Taras Shevchenko
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A2._%D0%93._(1841)_%D0%A6%D0%B8%D0%B3%D0%B0%D0%BD%D0%BA%D0%B0-%D0%B2%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0.jpg
+  article: en:Fortune-telling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.935Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il lutto non dipende necessariamente dalla morte?
   a: Perché il lutto è la risposta emotiva alla perdita di qualcosa che amiamo, e la morte è solo il caso più estremo.
+image_subjects:
+  - it:Lutto
+  - it:Amore
+  - en:Grief
+image:
+  key: 879cbed1c13480abffb7c36e.webp
+  w: 472
+  h: 599
+  credit: Bottega di François Clouet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Catherine_de_Medicis.jpg
+  article: it:Lutto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.601Z

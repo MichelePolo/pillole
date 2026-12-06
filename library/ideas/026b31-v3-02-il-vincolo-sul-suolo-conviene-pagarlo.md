@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una penalità economica può non bastare a proteggere il suolo agricolo?
   a: Perché per le grandi aziende il costo della penalità è inferiore a quello della bonifica di aree industriali dismesse, quindi conviene comunque pagarla.
+image_subjects:
+  - it:Centro dati
+  - it:Consumo di suolo
+image:
+  key: f755d02eaa8e035faa5e78ff.webp
+  w: 800
+  h: 532
+  credit: T. R. Shankar Raman
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Oil_palm_forest_fragment_Costa_Rica.JPG
+  article: en:Land consumption
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.573Z

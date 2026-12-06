@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Tommaso, le conclusioni della ragione pratica non hanno la stessa certezza di quelle speculative?
   a: Perché riguardano atti contingenti e variabili, quindi più si scende al caso particolare più la verità presenta difetti.
+image_subjects:
+  - en:Practical reason
+image_miss: "voce senza immagine libera: en:Practical reason"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.585Z

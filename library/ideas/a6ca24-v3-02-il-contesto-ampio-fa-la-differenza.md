@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali informazioni conviene fornire a un LLM quando gli si chiede di lavorare su del codice?
   a: Ampio contesto come articoli e codice, una descrizione completa di obiettivi e soluzioni da evitare o preferire, e la documentazione delle tecnologie poco note.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+  - en:Software documentation
+image_miss: "en:Large language model: immagine già usata da 22 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 22 idee · voce senza immagine libera: en:Software documentation, e voce senza immagine libera: it:Documentazione del software"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.789Z

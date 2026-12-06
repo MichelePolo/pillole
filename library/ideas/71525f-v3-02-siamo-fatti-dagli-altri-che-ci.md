@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Cosa significa, secondo l'autrice, che siamo 'fatti dagli altri'?
   a: Che il nostro sé si forma attraverso le relazioni e lo sguardo degli altri, fin dalla nascita e per tutta la vita.
+image_subjects:
+  - it:Sguardo
+  - it:Dan Siegel
+  - it:Identità personale
+image:
+  key: 1c2f3bfee80beeecba59fea0.webp
+  w: 800
+  h: 578
+  credit: Leonardo da Vinci
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Eye_lines_of_sight.png
+  article: it:Vista
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.706Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende affidabile il giudizio collettivo di una folla?
   a: Il fatto che le stime individuali, aggregate con un metodo adeguato, tendono a convergere verso il valore reale.
+image_subjects:
+  - it:Saggezza della folla
+  - en:Wisdom of crowds
+  - it:Francis Galton
+image:
+  key: e44c0513b79f098b10b943f5.webp
+  w: 800
+  h: 1058
+  credit: Gustav Graef
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sir_Francis_Galton_by_Gustav_Graef.jpg
+  article: it:Francis Galton
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

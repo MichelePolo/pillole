@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la metafora del cilindro aiuta a comprendere la dualità onda-particella?
   a: Perché un oggetto tridimensionale può produrre proiezioni diverse, come cerchio o quadrato, a seconda della prospettiva, così come un quantone appare ondulatorio o corpuscolare a seconda della misura.
+image_subjects:
+  - en:Wave–particle duality
+  - en:Quantum mechanics
+image:
+  key: 741ea009ca0afa87ee7a34fb.webp
+  w: 500
+  h: 250
+  credit: Jasper Olbrich
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lichtintensit%C3%A4t_hinter_Doppelspalt.png
+  article: it:Dualismo onda-particella
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

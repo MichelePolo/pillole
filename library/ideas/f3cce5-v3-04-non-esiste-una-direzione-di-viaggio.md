@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché non esiste una direzione di viaggio universalmente più sicura?
   a: "Perché cambia con il tipo di incidente: in una frenata si è sbalzati in avanti, mentre in un urto da dietro si è sbalzati all'indietro."
+image_subjects:
+  - it:Carrozza ferroviaria
+  - en:Passenger train
+  - it:Treno
+image:
+  key: 44fc83329a7d74102921087e.webp
+  w: 800
+  h: 533
+  credit: Daniele Neroni
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Carrozzaz1.jpg
+  article: it:Carrozza ferroviaria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.390Z

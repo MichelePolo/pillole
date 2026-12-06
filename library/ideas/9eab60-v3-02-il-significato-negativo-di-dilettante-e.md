@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché il termine dilettante ha assunto un valore negativo nel tempo?
   a: Perché si è affermato un modello di deficienza che vede l'amatorialità come mancanza di abilità, serietà o competenza.
+image_subjects:
+  - en:Dilettante
+image_miss: "pagina di disambiguazione: en:Dilettante"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

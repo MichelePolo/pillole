@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore una contrattazione troppo rigida può alimentare l'elusione?
   a: Perché minimi uguali per realtà molto diverse spingono le imprese fragili verso forme di elusione meno visibili.
+image_subjects:
+  - it:Salario minimo
+  - en:Collective bargaining
+image_miss: "it:Salario minimo: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): Chicago_Tenants_Win_Rent_Strike,_Collective_Bargaining_Agreement_(cropped).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.178Z

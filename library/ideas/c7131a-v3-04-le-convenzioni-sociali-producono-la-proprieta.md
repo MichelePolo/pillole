@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa rende giusto, per Hume, il rispetto della proprietà?
   a: La conformità a una convenzione sociale tacita che regola il possesso dei beni, nata per vantaggio reciproco.
+image_subjects:
+  - en:Social contract
+  - it:David Hume
+image_miss: "immagine troppo pesante anche in WebP (446328 byte): https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/960px-Leviathan_frontispiece_cropped_British_Library.jpg · it:David Hume: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.600Z

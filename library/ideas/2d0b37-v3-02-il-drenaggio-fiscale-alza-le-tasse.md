@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l’inflazione può aumentare le imposte senza aumentare il potere d’acquisto?
   a: Perché spinge i redditi nominali verso scaglioni più alti, mentre le aliquote restano invariate.
+image_subjects:
+  - it:Fiscal drag
+  - en:Fiscal drag
+  - it:Inflazione
+image:
+  key: 36c64c33c70776c2de4ecec4.webp
+  w: 700
+  h: 432
+  credit: Lovepeacejoy404
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
+  article: it:Inflazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.398Z

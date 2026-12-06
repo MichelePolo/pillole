@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Szymborska iniziò a realizzare collage?
   a: Non trovava cartoline che le piacessero, così decise di farle da sola con ritagli di giornale.
+image_subjects:
+  - it:Wisława Szymborska
+  - en:Wisława Szymborska
+  - en:Collage
+image:
+  key: 365567dd2198ddcff99fc04e.webp
+  w: 360
+  h: 480
+  credit: Mariusz Kubik
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Wis%C5%82awa_Szymborska_2009.10.23_(1).jpg
+  article: en:Wisława Szymborska
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

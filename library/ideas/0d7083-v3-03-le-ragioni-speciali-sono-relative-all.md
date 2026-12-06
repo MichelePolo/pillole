@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quando una ragione si dice relativa all'agente?
   a: Quando la sua forma generale include un riferimento essenziale alla persona che la possiede, come il fatto che qualcosa sia nel suo interesse.
+image_subjects:
+  - en:Derek Parfit
+  - en:Thomas Nagel
+image:
+  key: f1e15a035b1f3a2f44a9bb8d.webp
+  w: 480
+  h: 652
+  credit: Anna Riedl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Derek_Parfit_at_Harvard-April_21,_2015-Effective_Altruism_(cropped).jpg
+  article: en:Derek Parfit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.824Z

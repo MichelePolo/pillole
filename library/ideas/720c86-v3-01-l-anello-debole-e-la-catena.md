@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un fornitore esterno può rappresentare un rischio per un'organizzazione?
   a: Perché attaccarlo può dare accesso ai sistemi di chi da lui dipende, anche se questi è ben protetto.
+image_subjects:
+  - en:Supply chain attack
+  - en:Critical infrastructure
+  - en:Network and Information Systems Directive
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.443Z

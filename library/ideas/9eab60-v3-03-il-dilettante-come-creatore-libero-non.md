@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un atteggiamento troppo orientato al risultato non si adatta al dilettantismo?
   a: Perché il dilettantismo nasce dal fare per piacere e per gioco, non per raggiungere un obiettivo.
+image_subjects:
+  - it:Johann Wolfgang von Goethe
+  - it:Friedrich Schiller
+image:
+  key: 6a118754e1eefbd458083957.webp
+  w: 800
+  h: 987
+  credit: Joseph Karl Stieler
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg
+  article: it:Johann Wolfgang von Goethe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il costo sociale delle emissioni non compare nel prezzo pagato da chi inquina?
   a: "Perché si tratta di un'esternalità: il danno ricade sulla collettività e non entra nel prezzo di mercato."
+image_subjects:
+  - it:William Nordhaus
+  - en:Social cost of carbon
+  - it:Esternalità
+image:
+  key: 87edc8319870ce79ce0f0919.webp
+  w: 800
+  h: 1013
+  credit: Bengt Nyman
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:William_Nordhaus_EM1B6005_(46234137031).jpg
+  article: it:William Nordhaus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.882Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che un intervento di ripristino è addizionale?
   a: Significa che è aggiuntivo rispetto a ciò che accadrebbe comunque, senza essere già previsto da altri programmi o dinamiche ordinarie.
+image_subjects:
+  - it:Piano nazionale di ripristino e resilienza
+  - it:Politica agricola comune
+  - en:Common Agricultural Policy
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

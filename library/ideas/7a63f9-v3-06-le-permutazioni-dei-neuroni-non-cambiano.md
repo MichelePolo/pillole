@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché permutare le attivazioni di uno strato non cambia il comportamento della rete?
   a: Perché la permutazione viene annullata dalla permutazione inversa dopo la non linearità, quindi la funzione del modello resta identica.
+image_subjects:
+  - en:Permutation
+  - en:Neural network
+  - en:Loss landscape
+image_miss: "en:Permutation: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Neural network · voce inesistente: en:Loss landscape"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.388Z

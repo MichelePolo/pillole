@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la presidenza di una COP è considerata importante oltre il suo valore formale?
   a: Perché può influenzare il modo in cui si conducono i negoziati e si scrivono gli accordi finali.
+image_subjects:
+  - en:United Nations Climate Change Conference
+  - it:Conferenza delle Nazioni Unite sui cambiamenti climatici
+image:
+  key: 1f78f888f8c75ad0909c773f.webp
+  w: 800
+  h: 428
+  credit: Presidencia de la República Mexicana
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:COP21_participants_-_30_Nov_2015_(23430273715).jpg
+  article: en:United Nations Climate Change Conference
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.462Z

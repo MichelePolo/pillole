@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il consenso preventivo e informato delle comunità può cambiare il processo di transizione?
   a: Perché sposta le decisioni sui territori dal livello nazionale alle comunità colpite, dando loro spazio di contrattazione e trasparenza.
+image_subjects:
+  - it:Conferenza di Santa Marta
+  - en:Santa Marta conference on transitioning away from fossil fuels
+image_miss: "voce inesistente: it:Conferenza di Santa Marta · voce inesistente: en:Santa Marta conference on transitioning away from fossil fuels"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.227Z

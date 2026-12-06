@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché i router non possono usare una mappa completa della rete per instradare i pacchetti?
   a: Perché calcolare i percorsi minimi su tutta la rete richiede troppo tempo rispetto ai pochi millisecondi disponibili.
+image_subjects:
+  - en:Router (computing)
+  - en:Computer network
+image:
+  key: e0fb04cc6297484f2e832882.webp
+  w: 800
+  h: 600
+  credit: The original uploader was Redfox hq at Romanian Wikipedia .
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:ASR9006.jpg
+  article: en:Router (computing)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.977Z

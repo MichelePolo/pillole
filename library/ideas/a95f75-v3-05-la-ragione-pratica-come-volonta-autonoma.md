@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa rende pura una volontà secondo Kant?
   a: Il fatto di essere libera da inclinazioni e da fini esterni, dandosi leggi universali.
+image_subjects:
+  - it:Immanuel Kant
+  - it:Critica della ragion pratica
+image:
+  key: e0e580221abc8ee0c9e78dc1.webp
+  w: 800
+  h: 1044
+  credit: Johann Gottlieb Becker (1720-1782)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg
+  article: it:Immanuel Kant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.588Z

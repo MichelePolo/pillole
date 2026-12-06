@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Quando una singola finzione può essere giudicata eticamente, secondo Clavel-Vázquez?
   a: Quando fa parte di uno schema ricorrente di opere, insieme alle strutture sociali che riprende.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.313Z

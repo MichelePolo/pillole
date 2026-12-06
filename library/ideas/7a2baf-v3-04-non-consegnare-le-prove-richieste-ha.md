@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può fare il giudice se le prove richieste non vengono esibite senza giustificato motivo?
   a: Può desumerne argomenti di prova e, in certi casi, ritenere ammessi i fatti allegati dalla controparte.
+image_subjects:
+  - en:Discovery (law)
+  - en:Evidence (law)
+  - en:Court
+image:
+  key: 7c980a3b0cb93f48a1d4a03f.webp
+  w: 800
+  h: 605
+  credit: Thomas Rowlandson and Augustus Pugin
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg
+  article: en:Court
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

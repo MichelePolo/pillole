@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa resta del nucleo di una stella dopo l'esplosione?
   a: Una stella di neutroni, che concentra circa 1,4 volte la massa del Sole in una sfera di 20 chilometri di diametro.
+image_subjects:
+  - en:Neutron star
+  - en:Pulsar
+image:
+  key: 53df84115af7f239fb7595f4.webp
+  w: 800
+  h: 782
+  credit: ESA/Hubble
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Moving_heart_of_the_Crab_Nebula.jpg
+  article: en:Neutron star
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.234Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un sistema affidabile e comodo può portare a controllarlo sempre meno?
   a: Perché smettere di verificarlo diventa razionale quando funziona quasi sempre, ma così l'errore residuo viene rilevato sempre meno spesso.
+image_subjects:
+  - it:Pensiero critico
+  - en:Critical thinking
+  - it:Intelligenza artificiale
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.781Z

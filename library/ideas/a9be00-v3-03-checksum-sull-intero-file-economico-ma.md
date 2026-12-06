@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è lo svantaggio principale di un checksum calcolato sull'intero file rispetto a quelli per riga?
   a: La modifica fallisce anche quando cambiano righe non correlate, quindi l'agente deve rileggere e riprovare più spesso.
+image_subjects:
+  - en:Cyclic redundancy check
+  - en:Checksum
+image_miss: "voce senza immagine libera: en:Cyclic redundancy check, e voce senza immagine libera: it:Cyclic redundancy check · en:Checksum: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

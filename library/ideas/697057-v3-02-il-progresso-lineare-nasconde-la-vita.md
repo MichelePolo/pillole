@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale errore storiografico attribuisce Kehnel alla visione lineare del progresso?
   a: Ha fatto dimenticare la quotidianità delle persone, cioè le pratiche ordinarie della vita economica.
+image_subjects:
+  - it:Storia medievale
+  - it:Annette Kehnel
+  - en:Historiography
+image_miss: "it:Storia medievale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Annette Kehnel · voce senza immagine libera: en:Historiography, e voce senza immagine libera: it:Storiografia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.976Z

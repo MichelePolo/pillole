@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un benchmark a ciclo chiuso può sottostimare la latenza che un sistema mostrerebbe in produzione?
   a: Perché aspetta ogni risposta prima di inviare la successiva, quindi una richiesta lenta non fa accumulare il carico che arriverebbe davvero.
+image_subjects:
+  - en:Benchmark (computing)
+  - en:Load testing
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.263Z

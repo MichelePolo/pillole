@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce la presenza di autismo e ADHD nelle stesse famiglie?
   a: Che le due condizioni potrebbero avere una base genetica condivisa, che spiega la loro frequente coesistenza.
+image_subjects:
+  - en:Autism spectrum disorder
+  - it:Disturbo da deficit di attenzione e iperattività
+  - en:Attention deficit hyperactivity disorder
+image:
+  key: 046447dcff9482e49eb5adda.webp
+  w: 409
+  h: 559
+  credit: The original uploader was Andwhatsnext at English Wikipedia .
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
+  article: en:Autism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.667Z

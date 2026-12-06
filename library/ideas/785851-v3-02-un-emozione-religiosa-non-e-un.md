@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la critica dell'autore all'essenzialismo sulle emozioni religiose?
   a: Che esso cerca un'unica emozione-essenza, mentre le emozioni religiose sono molte e si distinguono per il contenuto che ricevono dalla dottrina su Dio.
+image_subjects:
+  - it:William James
+  - en:Friedrich Schleiermacher
+  - it:Friedrich Schleiermacher
+image:
+  key: 947f6c29a8d3e0a11efdc04a.webp
+  w: 800
+  h: 1067
+  credit: Notman Studios (photographer)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg
+  article: it:William James
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.336Z

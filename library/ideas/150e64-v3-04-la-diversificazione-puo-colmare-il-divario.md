@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa riduce il divario di resa tra agricoltura biologica e chimica secondo la fonte?
   a: La gestione delle colture con diversificazione invece della semplice sostituzione degli input.
+image_subjects:
+  - en:Organic farming
+  - en:Agroecology
+image:
+  key: 144a19224e21254602fa17a6.webp
+  w: 800
+  h: 600
+  credit: Hajhouse
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg
+  article: it:Agricoltura biologica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.007Z

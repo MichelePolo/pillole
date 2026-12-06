@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa intende l'articolo con cinema militante?
   a: Un cinema che interviene direttamente nella società, prendendo posizione sulle questioni politiche del suo tempo.
+image_subjects:
+  - it:La battaglia di Algeri
+  - it:Gillo Pontecorvo
+  - it:Battaglia di Algeri
+image:
+  key: 93feedcbb5179370cdb38494.webp
+  w: 800
+  h: 1013
+  credit: Gorup de Besanez
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Gillo_Pontecorvo.jpg
+  article: it:Gillo Pontecorvo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.192Z

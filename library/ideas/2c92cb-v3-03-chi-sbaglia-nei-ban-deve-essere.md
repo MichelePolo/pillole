@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un sistema che misura solo i falsi negativi tende a produrre troppi falsi positivi?
   a: Perché senza tracciare i falsi positivi non c'è nessun meccanismo per ridurli, mentre le truffe non prese vengono corrette con nuove regole.
+image_subjects:
+  - en:Content moderation
+  - en:False positives and false negatives
+  - it:Antispam
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

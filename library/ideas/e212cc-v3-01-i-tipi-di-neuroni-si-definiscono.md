@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede all'identità di un neurone se si altera il suo fattore di trascrizione specifico?
   a: La cellula resta un neurone ma non esprime più il profilo genico corretto, diventando un tipo sbagliato.
+image_subjects:
+  - en:Neuron
+  - en:Transcription factor
+  - en:Brain
+image:
+  key: d757e64522ef6a8d42ee7a74.webp
+  w: 800
+  h: 516
+  credit: BruceBlaus
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png
+  article: en:Neuron
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.104Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Dove agiscono secondo la fonte la maggior parte dei farmaci rispetto alla malattia?
   a: A valle della malattia, cioè sulle conseguenze lungo la rete, non direttamente sui geni o proteine malate.
+image_subjects:
+  - en:Network medicine
+  - en:Drug target
+  - en:Albert-László Barabási
+image_miss: "voce senza immagine libera: en:Network medicine · voce senza immagine libera: en:Biological target · en:Albert-László Barabási: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.065Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Hershatter con "letteratura di nostalgia" riferita alle guide delle cortigiane?
   a: È una letteratura che rimpiange un'età dell'oro perduta, con autori che lamentano il declino delle abilità e della raffinatezza delle cortigiane.
+image_subjects:
+  - en:Gail Hershatter
+  - it:Shanghai
+  - en:Shanghai
+image_miss: "voce senza immagine libera: en:Gail Hershatter · it:Shanghai: immagine già usata da un'idea della stessa fonte · en:Shanghai: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.440Z

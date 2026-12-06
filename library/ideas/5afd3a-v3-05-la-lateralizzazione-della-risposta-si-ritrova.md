@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la conferma nell'uomo è importante per lo studio sui topi?
   a: Perché mostra che il meccanismo è conservato tra specie e non è solo un effetto del modello animale.
+image_subjects:
+  - en:Amygdala
+  - it:Dopamina
+  - en:Positron emission tomography
+image:
+  key: 41b382ccb48b84fd5ef3db6b.webp
+  w: 800
+  h: 561
+  credit: Spacecoastcreative
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png
+  article: en:Positron emission tomography
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.338Z

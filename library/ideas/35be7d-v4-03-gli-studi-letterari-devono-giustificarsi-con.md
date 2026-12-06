@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la ricerca letteraria appare fragile agli occhi dei finanziatori?
   a: Perché non è considerata un interlocutore credibile e deve appoggiarsi a discipline più accreditate.
+image_subjects:
+  - en:European Research Council
+  - it:Consiglio europeo della ricerca
+  - it:Scienze umane
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.870Z

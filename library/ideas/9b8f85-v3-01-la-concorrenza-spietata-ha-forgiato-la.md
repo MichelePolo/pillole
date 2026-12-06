@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i birrai della fine dell'Ottocento accettavano perdite nelle guerre di prezzo?
   a: Perché l'obiettivo principale era sopravvivere sul mercato, e le perdite erano considerate il costo necessario per continuare l'attività.
+image_subjects:
+  - en:Beer
+  - it:Birra
+image:
+  key: e6d50d9b6e3afbeb279258e0.webp
+  w: 800
+  h: 741
+  credit: KOREA.NET - Official page of the Republic of Korea
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jeju_beer_09_(cropped).jpg
+  article: en:Beer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.407Z

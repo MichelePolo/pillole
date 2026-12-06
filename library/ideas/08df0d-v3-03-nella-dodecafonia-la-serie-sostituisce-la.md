@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale elemento assicura l'unità di una composizione dodecafonica?
   a: La serie fondamentale e le sue derivazioni, che sostituiscono il rapporto tonica-dominante della musica classica.
+image_subjects:
+  - it:Serie dodecafonica
+  - en:Tone row
+  - it:Dodecafonia
+image_miss: "voce inesistente: it:Serie dodecafonica · licenza non ammessa (Attribution): Arnold_Schoenberg_la_1948.jpg · it:Dodecafonia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.928Z

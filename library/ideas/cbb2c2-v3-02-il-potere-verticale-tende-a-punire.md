@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale caratteristica comune l'autrice attribuisce allo Stato e al dogmatismo religioso?
   a: Entrambi si fondano su un'organizzazione verticale del potere, puniscono prima di capire e offrono spiegazioni assiomatiche.
+image_subjects:
+  - it:Fjord (film)
+  - it:Cristian Mungiu
+image_miss: "licenza non ammessa (Copyrighted): Fjord_(film).scene.jpg · it:Cristian Mungiu: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.115Z

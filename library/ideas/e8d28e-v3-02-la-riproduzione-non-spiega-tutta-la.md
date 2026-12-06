@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché è riduttivo spiegare la sessualità animale solo con la riproduzione?
   a: Perché il sesso può inserirsi in dinamiche sociali come consolidare legami, riconciliarsi, creare alleanze o regolare l'eccitazione.
+image_subjects:
+  - en:Ethology
+  - en:Bonobo
+image:
+  key: fa60cc699879aae8d2c0603e.webp
+  w: 645
+  h: 632
+  credit: "(Figure design: J. Tautz and M. Kleinhenz, Beegroup Würzburg.)"
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png
+  article: en:Ethology
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.709Z

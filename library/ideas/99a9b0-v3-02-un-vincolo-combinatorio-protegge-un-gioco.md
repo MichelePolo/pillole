@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché in Codenames la memorizzazione completa è più difficile che in giochi con un elenco fisso di parole?
   a: Perché le combinazioni possibili di parole e associazioni crescono in modo combinatorio, quindi servirebbe memorizzare un numero di associazioni molto più grande rispetto a un elenco lineare.
+image_subjects:
+  - en:Codenames (board game)
+  - en:Codenames
+image_miss: "en:Codenames (board game): immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Code name, e licenza non ammessa (Attribution): ChicagoPileTeam.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.401Z

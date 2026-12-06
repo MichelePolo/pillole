@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'over-imitation potrebbe essere utile anziché un semplice errore?
   a: Perché favorisce la trasmissione di tradizioni complesse i cui benefici sono causalmente opachi, permettendo di sostenere la cultura cumulativa.
+image_subjects:
+  - en:Overimitation
+  - it:Imitazione
+  - en:Imitation
+image:
+  key: 0b5f7893c71b91fb0decc91c.webp
+  w: 800
+  h: 307
+  credit: see Source
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Makak_neonatal_imitation.png
+  article: it:Imitazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.113Z

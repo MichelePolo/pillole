@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, catastrofismo e negazionismo sono entrambi un ostacolo all'azione?
   a: Perché entrambi generano un senso di impotenza che produce immobilismo.
+image_subjects:
+  - it:Ecoansia
+  - it:Cambiamento climatico
+  - en:Climate change denial
+image:
+  key: 1f21397bba1129c0cf0557bb.webp
+  w: 800
+  h: 600
+  credit: Stephen Hass from Brisbane, Australia
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:School_Strike_4_Climate_Brisbane_099_(48769651073).jpg
+  article: en:Eco-anxiety
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.889Z

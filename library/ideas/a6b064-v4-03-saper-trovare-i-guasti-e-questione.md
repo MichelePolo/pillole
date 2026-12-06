@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché chi lavora in un ambiente dove non si molla tende a diventare un buon risolutore di problemi?
   a: Perché assorbe l'atteggiamento di insistenza e accumula esperienza con problemi difficili.
+image_subjects:
+  - en:Debugging
+  - it:Bug (informatica)
+  - it:Informatica
+image:
+  key: 256f3684368e7c2d45eeb9c8.webp
+  w: 800
+  h: 533
+  credit: Matthew (WMF)
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg
+  article: it:Debugging
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

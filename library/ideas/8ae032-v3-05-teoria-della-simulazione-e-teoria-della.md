@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è l'argomento di economia a favore della simulazione rispetto alla teoria della teoria?
   a: Non serve una teoria implicita della mente complessa, perché si può riusare un meccanismo che già possediamo.
+image_subjects:
+  - en:Theory of mind
+  - en:Simulation theory (philosophy of mind)
+image_miss: "voce senza immagine libera: en:Theory of mind, e voce senza immagine libera: it:Teoria della mente · voce inesistente: en:Simulation theory (philosophy of mind)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.238Z

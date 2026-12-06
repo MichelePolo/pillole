@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la sfera non può essere trasformata in un anello tagliando e incollando?
   a: Perché la caratteristica di Eulero della sfera è 2 e quella dell'anello è 0, e questo numero non cambia con il taglio e incolla.
+image_subjects:
+  - en:Euler characteristic
+  - en:Torus
+  - en:Sphere
+image:
+  key: 8ff303a2a5004522df80b7af.webp
+  w: 800
+  h: 536
+  credit: Watchduck You can name the author as "T. Piesk", "Tilman Piesk" or "Watchduck".
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Tesseract_torus.png
+  article: en:Torus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

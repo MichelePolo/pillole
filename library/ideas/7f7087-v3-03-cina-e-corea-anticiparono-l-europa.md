@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Dove e quando fu usata per la prima volta la stampa a caratteri mobili?
   a: In Cina, intorno al 1041, grazie a Bi Sheng, con caratteri in terracotta; in Europa fu sviluppata indipendentemente da Gutenberg intorno al 1453-55.
+image_subjects:
+  - en:Bi Sheng
+  - en:Jikji
+image:
+  key: d75f2a8e442f7a696f1ef81a.webp
+  w: 800
+  h: 1208
+  credit: Popolon
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Beijing.Musee_imprimerie.caracteres_mobiles.Bisheng.jpg
+  article: en:Bi Sheng
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

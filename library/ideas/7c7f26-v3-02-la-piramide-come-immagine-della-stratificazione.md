@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la piramide del 1911 colloca i lavoratori alla base?
   a: "Perché sono la classe da cui dipende l'intera struttura: sostengono con il proprio lavoro tutti gli strati sovrastanti."
+image_subjects:
+  - it:Manifesto del Partito Comunista
+  - it:Piramide sociale
+  - it:Capitalismo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

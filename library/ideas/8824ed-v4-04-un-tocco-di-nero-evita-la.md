@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale funzione hanno i dettagli neri nel dipinto?
   a: Creano un contrasto verticale con i tetti orizzontali e ampliano la gamma dei toni, evitando un effetto piatto.
+image_subjects:
+  - it:Chiaroscuro
+  - it:Gustave Caillebotte
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

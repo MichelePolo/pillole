@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la polvere di una supernova può dirci com'era la stella prima di esplodere?
   a: Perché i granelli di polvere intrappolano elementi chimici della stella, conservandone la composizione anche quando il gas non la mostra più.
+image_subjects:
+  - en:Cassiopeia A
+  - en:James Webb Space Telescope
+  - en:Supernova remnant
+image:
+  key: 729f3c268685dcf74bda9d11.webp
+  w: 800
+  h: 581
+  credit: "X-ray: NASA/CXC/SAO; IR: NASA/ESA/CSA/STScI; Image Processing: NASA/CXC/SAO/L. Frattare and K. Arcand"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Releases_%27Red,_White,_and_Blue%27_Universe_for_US_250th_(Cassiopeia_A_composite).jpg
+  article: en:Cassiopeia A
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.916Z

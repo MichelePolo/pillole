@@ -20,6 +20,17 @@ quiz:
   a: È la probabilità di un'ipotesi aggiornata dopo aver osservato un nuovo evento.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Teorema di Bayes
+  - en:Bayes' theorem
+image:
+  key: 70010c0a49406ef41c77d532.webp
+  w: 800
+  h: 513
+  credit: mattbuck ( category )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Bayes%27_Theorem_MMB_01.jpg
+  article: it:Teorema di Bayes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.201Z

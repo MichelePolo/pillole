@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché una politica di retry troppo aggressiva può peggiorare un sistema già sovraccarico?
   a: Perché ogni tentativo aggiunge carico su un server già in difficoltà, moltiplicando il traffico fino a farlo collassare.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.282Z

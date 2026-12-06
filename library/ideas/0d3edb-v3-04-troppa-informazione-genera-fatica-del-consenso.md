@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un eccesso di informazioni può danneggiare il consumatore?
   a: Perché la saturazione informativa consuma l'attenzione e rende il consenso meno consapevole, invece di proteggere il consumatore.
+image_subjects:
+  - en:Informed consent
+  - en:Consumer protection
+image_miss: "formato non gestito (image/vnd.djvu): PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu · voce senza immagine libera: en:Consumer protection, e voce senza immagine libera: it:Tutela del consumatore"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.111Z

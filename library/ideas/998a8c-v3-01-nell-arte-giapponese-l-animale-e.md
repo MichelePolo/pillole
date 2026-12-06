@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un animale dipinto nell'arte giapponese va letto anche come simbolo?
   a: Perché gli animali spesso portano significati culturali e religiosi, come protezione, prosperità o legami col sacro, che vanno oltre la semplice raffigurazione.
+image_subjects:
+  - it:Ukiyo-e
+  - it:Tigre
+  - it:Buddhismo
+image:
+  key: 213dcf20f9f35de1a103e648.webp
+  w: 800
+  h: 548
+  credit: Da Katsushika Hokusai
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
+  article: it:Ukiyo-e
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.176Z

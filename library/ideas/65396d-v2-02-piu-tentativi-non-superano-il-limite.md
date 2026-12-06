@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale fattore diventa il vero limite quando si campiona molte volte un modello su un codice?
   a: L'intelligenza del modello, perché gli stati del codice e i percorsi utili del campionatore si esauriscono.
+image_subjects:
+  - en:OpenBSD
+  - it:OpenBSD
+  - en:Integer overflow
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.461Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il calcolo numerico da solo non basta a dimostrare un risultato matematico?
   a: "Un'approssimazione numerica non è una prova: serve dimostrare che gli errori sono controllati e che una soluzione esatta esiste vicino ad essa."
+image_subjects:
+  - en:Navier–Stokes existence and smoothness
+  - en:Interval arithmetic
+  - en:Computer-assisted proof
+image:
+  key: 81c3dd3b1f2e141d31340789.webp
+  w: 496
+  h: 502
+  credit: C. Fukushima and J. Westerweel, Technical University of Delft, The Netherlands
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg
+  article: en:Navier–Stokes existence and smoothness
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.076Z

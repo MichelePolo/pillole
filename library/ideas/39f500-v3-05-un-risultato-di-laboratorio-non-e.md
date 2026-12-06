@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché non è ancora possibile dire che il D-lattato sia la causa dell'aumento di sensibilità ai farmaci?
   a: Perché il butirrato agisce su più processi cellulari, quindi servono esperimenti mirati per distinguere il contributo di ciascuno.
+image_subjects:
+  - it:Fluorouracile
+  - en:Fluorouracil
+image:
+  key: d8f51caed73ece660bb49271.webp
+  w: 795
+  h: 833
+  credit: Klaus Hoffmeier
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fluorouracil.png
+  article: it:Fluorouracile
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

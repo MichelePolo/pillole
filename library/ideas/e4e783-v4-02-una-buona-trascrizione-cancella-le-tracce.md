@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il brano che Stanford ricavò dalla sua sonata per organo sembra scritto direttamente per orchestra?
   a: Perché Stanford ripensò il materiale secondo le possibilità dell'orchestra, eliminando ogni traccia dell'originale per organo.
+image_subjects:
+  - en:Orchestration
+  - en:Charles Villiers Stanford
+  - en:Organ sonata
+image:
+  key: 662f39165d1271d1435a3d36.webp
+  w: 800
+  h: 605
+  credit: Carl Maria von Weber (1786–1826), composer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Autograph_score_of_part_of_Act2_(Wolf%27s_Glen)_of_%27Der_Freisch%C3%BCtz%27_-_NGO4p1116.jpg
+  article: en:Orchestration
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

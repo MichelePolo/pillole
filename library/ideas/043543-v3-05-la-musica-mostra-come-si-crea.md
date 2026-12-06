@@ -22,6 +22,10 @@ quiz:
   a: Perché è politetica, cioè si costruisce attraverso il suo svolgersi nel tempo, e ogni sintesi concettuale ne perde il senso.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Alfred Schutz
+  - en:Alfred Schutz
+image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.142Z

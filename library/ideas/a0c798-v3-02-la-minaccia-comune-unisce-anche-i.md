@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché cattolici e luterani si allearono contro i contadini?
   a: Perché reprimere la rivolta era un interesse comune che superava le differenze religiose.
+image_subjects:
+  - it:Guerra dei contadini tedesca
+  - it:Battaglia di Frankenhausen
+  - it:Riforma protestante
+image:
+  key: a6655f381b4d714ef325e6d1.webp
+  w: 800
+  h: 494
+  credit: User Rosenzweig on de.wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bundschuhfahne_Holzschnitt_1539_Petrarcas_Trostspiegel.jpg
+  article: it:Battaglia di Frankenhausen
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.477Z

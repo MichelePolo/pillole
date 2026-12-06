@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo lo studio citato, come si confronta il rischio di evitare il sole con quello del fumo?
   a: Secondo lo studio, evitare il sole sarebbe un fattore di rischio di morte quasi tanto grande quanto il fumo.
+image_subjects:
+  - en:Sunlight
+  - it:Vitamina D
+  - it:Luce solare
+image:
+  key: 7ac46eb339f7ea7f7a3fc5a5.webp
+  w: 800
+  h: 532
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg
+  article: en:Sunlight
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.894Z

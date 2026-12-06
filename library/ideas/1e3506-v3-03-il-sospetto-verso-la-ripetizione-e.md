@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il giudizio negativo sulla ripetizione musicale va letto in chiave storica?
   a: Perché le ansie sulla ripetizione cambiano con le tecnologie e con le abitudini d'ascolto di ogni epoca.
+image_subjects:
+  - en:Phonograph
+  - en:Repetition (music)
+  - en:Music history
+image:
+  key: d8884a56c3863373fdb4bfaa.webp
+  w: 800
+  h: 1008
+  credit: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg
+  article: en:Phonograph
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

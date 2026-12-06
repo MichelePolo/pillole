@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il lavoro alla lavagna e il rapporto con il relatore sono importanti per i matematici?
   a: Perché la comprensione delle dimostrazioni nasce da un processo informale di discussioni tra colleghi e con i maestri, che un output isolato non trasmette.
+image_subjects:
+  - it:Matematica
+  - it:Lavagna
+  - it:Dottorato di ricerca
+image:
+  key: 40fea57533311487cd0597d1.webp
+  w: 800
+  h: 670
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Euclid.jpg
+  article: it:Matematica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.530Z

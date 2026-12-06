@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa intendono Dutkiewicz e Rosenberg per edonismo democratico?
   a: È l'idea che i piaceri quotidiani legati al cibo abbiano valore morale e che la politica debba estenderne l'accesso a tutti.
+image_subjects:
+  - en:Hedonism
+  - en:Food security
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.995Z

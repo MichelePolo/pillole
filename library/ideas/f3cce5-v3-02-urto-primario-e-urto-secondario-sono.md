@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra urto primario e urto secondario?
   a: L'urto primario è quello tra i veicoli, mentre l'urto secondario è quello tra i passeggeri e le strutture all'interno della carrozza.
+image_subjects:
+  - en:Crash test
+  - it:Crash test
+image:
+  key: 47338488778fc32cb824f700.webp
+  w: 800
+  h: 518
+  credit: Mate Douglas Waite
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Vehicle_crash_test_at_the_General_Motors_Vehicle_Safety_and_crash_Worthiness_Laboratory.jpg
+  article: it:Crash test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.389Z

@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Perché trovare un algoritmo efficiente per un solo problema NP-completo avrebbe conseguenze su tutta la classe NP?
   a: Perché ogni problema di NP può essere tradotto efficientemente in un problema NP-completo, quindi un algoritmo veloce per uno di essi vale per tutti.
+image_subjects:
+  - it:NP-completo
+  - en:NP-completeness
+image:
+  key: 92e8a579d36a4ab2944485e2.webp
+  w: 800
+  h: 500
+  credit: Behnam Esfahbod
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:P_np_np-complete_np-hard.svg
+  article: it:NP-completo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.263Z

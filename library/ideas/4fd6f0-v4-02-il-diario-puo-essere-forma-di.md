@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende Making Marie Antoinette simile a uno Zibaldone?
   a: Unisce documentazione di set, appunti, riflessioni e stralci di realtà in un insieme frammentario che procede parallelo al film.
+image_subjects:
+  - it:Making Marie Antoinette
+  - it:Marie Antoinette (film 2006)
+  - it:Sofia Coppola
+image:
+  key: 09ebc22d97d10759d2f3ecbb.webp
+  w: 800
+  h: 1067
+  credit: Harald Krichel
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sofia_Coppola-3275_(cropped).jpg
+  article: it:Sofia Coppola
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.299Z

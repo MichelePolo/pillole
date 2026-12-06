@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, nel dilemma del prigioniero, la scelta razionale di ciascuno porta a un risultato peggiore per entrambi?
   a: Perché collaborare è la strategia dominante per ciascuno, anche se il risultato migliore comune si otterrebbe non collaborando.
+image_subjects:
+  - en:Prisoner's dilemma
+  - en:Game theory
+image_miss: "voce senza immagine libera: en:Prisoner's dilemma, e voce senza immagine libera: it:Dilemma del prigioniero · voce senza immagine libera: en:Game theory, e voce senza immagine libera: it:Teoria dei giochi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.086Z

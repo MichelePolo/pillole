@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, il gioco va considerato una cosa seria?
   a: Perché stimola la mente e la costringe ad aprire nuovi orizzonti, con un valore formativo e critico paragonabile a quello del lavoro.
+image_subjects:
+  - it:Gianni Rodari
+  - it:Ludovico Ariosto
+image:
+  key: c86e5bdb16e6897bd395c3bd.webp
+  w: 600
+  h: 917
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:Gianni_Rodari.jpeg
+  article: it:Gianni Rodari
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.505Z

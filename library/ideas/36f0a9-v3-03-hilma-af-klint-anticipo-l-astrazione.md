@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Hilma af Klint non è stata riconosciuta per decenni come pioniera dell'astrazione?
   a: Il suo lavoro fu dimenticato, e la storia dell'arte considerò per anni Kandinsky come il primo astrattista.
+image_subjects:
+  - it:Hilma af Klint
+  - en:Hilma af Klint
+  - en:Wassily Kandinsky
+image:
+  key: 9e0d808cbd79c90be8fd40d8.webp
+  w: 800
+  h: 1055
+  credit: According to Moderna Museet the photographer is Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_portrait_photograph_published_in_1901.jpg
+  article: en:Hilma af Klint
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

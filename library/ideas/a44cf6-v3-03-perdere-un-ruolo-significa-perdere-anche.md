@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Oltre al senso di 'io', che cosa si perde quando si smette un'attività che ci definisce?
   a: Si perde anche il senso di 'noi', cioè i legami e il gruppo con cui si condivideva quell'attività.
+image_subjects:
+  - en:Team sport
+  - en:Athlete
+  - en:Running
+image:
+  key: b1377264cec568c3d86db9c1.webp
+  w: 800
+  h: 454
+  credit: Jeon Han
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:IIHF_Ice_Hockey_Women_20170405_08.jpg
+  article: en:Team sport
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.921Z

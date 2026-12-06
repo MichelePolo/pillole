@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le visioni del futuro contano davvero per il mondo reale?
   a: Perché l'immaginazione orienta la ricerca e la tecnica, trasformando idee apparentemente irrealistiche in progetti realizzabili.
+image_subjects:
+  - it:Jules Verne
+  - en:Konstantin Tsiolkovsky
+  - en:Wernher von Braun
+image:
+  key: 3e55442a8bc5dc76fddb7a7f.webp
+  w: 800
+  h: 1135
+  credit: Étienne Carjat / Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg
+  article: it:Jules Verne
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.483Z

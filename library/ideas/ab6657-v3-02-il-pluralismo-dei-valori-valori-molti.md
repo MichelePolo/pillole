@@ -18,6 +18,11 @@ anchor_check: missing
 quiz:
   q: Perché, secondo Berlin, non si può eliminare del tutto il conflitto tra valori?
   a: Perché i valori sono molteplici e spesso incompatibili, e nessuno di essi prevale sempre sugli altri, quindi la piena armonia è impossibile.
+image_subjects:
+  - it:Isaiah Berlin
+  - en:Two Concepts of Liberty
+  - it:Valore (filosofia)
+image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Two Concepts of Liberty · voce inesistente: it:Valore (filosofia)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.720Z

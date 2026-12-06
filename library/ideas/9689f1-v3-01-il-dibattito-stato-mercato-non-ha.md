@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Nei dati di lungo periodo, quale delle due posizioni economiche prevale nettamente sull'altra in Italia?
   a: "Nessuna delle due: l'indicatore resta su un valore medio di pareggio tra stato e mercato."
+image_subjects:
+  - it:Liberismo
+image_miss: "voce senza immagine libera: it:Liberismo, e voce senza immagine libera: en:Laissez-faire"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.347Z

@@ -20,6 +20,18 @@ quiz:
   a: Perché il modello impara a usare piccoli insiemi di supporto per generalizzare, esattamente come farà quando sarà usato su compiti nuovi.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - en:Meta-learning (computer science)
+  - en:Few-shot learning
+  - en:Lilian Weng
+image:
+  key: 5299a5787a110b7930c62a33.webp
+  w: 800
+  h: 383
+  credit: Offnfopt
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Multi-Layer_Neural_Network-Vector-Blank.svg
+  article: it:Apprendimento da pochi esempi
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.332Z

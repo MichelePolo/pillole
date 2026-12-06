@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la diluizione ridotta aumenta la concentrazione di nitrati e metalli nelle falde?
   a: Perché le sostanze restano invariate in quantità assoluta mentre il volume d'acqua in cui si trovano diminuisce.
+image_subjects:
+  - it:Intrusione salina
+  - en:Saltwater intrusion
+  - it:Falda acquifera
+image:
+  key: f8f4abee3a24045d0aed45da.webp
+  w: 800
+  h: 333
+  credit: Jooja
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Saltwater_intrusion_en.svg
+  article: it:Cuneo salino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.358Z

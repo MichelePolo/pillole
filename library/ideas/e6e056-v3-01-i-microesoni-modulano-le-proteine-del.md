@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa decide lo splicing di un microesone?
   a: Se quella breve sequenza viene inclusa nel trascritto di RNA oppure esclusa da esso.
+image_subjects:
+  - it:Splicing del RNA
+  - it:DNA
+  - it:Cervello umano
+image:
+  key: 8ae0497ffc3279a2637ffbb4.webp
+  w: 800
+  h: 1120
+  credit: Patrick J. Lynch, medical illustrator
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
+  article: it:Cervello (anatomia umana)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.307Z

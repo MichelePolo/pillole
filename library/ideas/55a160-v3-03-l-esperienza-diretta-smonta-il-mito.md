@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra, secondo il testo, l'episodio dell'incontro con le balene?
   a: Che l'esperienza diretta può ridimensionare un mito letterario, lasciando spazio a una percezione più concreta e sorprendente della realtà.
+image_subjects:
+  - en:Moby-Dick
+  - it:Balenottera comune
+  - en:Whale watching
+image:
+  key: fc250d4febd0603ab1d8d065.webp
+  w: 800
+  h: 1314
+  credit: The original uploader was Chick Bowen at English Wikipedia .
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Moby-Dick_FE_title_page.jpg
+  article: en:Moby-Dick
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

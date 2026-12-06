@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual era l'obiettivo di Mariátegui nel riprendere le avanguardie europee?
   a: Trasformarle per adattarle alle circostanze specifiche del Perù, non limitarsi a interpretarle.
+image_subjects:
+  - it:Amauta (rivista)
+  - it:José Carlos Mariátegui
+  - en:Indigenismo
+image_miss: "voce inesistente: it:Amauta (rivista) · it:José Carlos Mariátegui: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Indigenismo, e voce senza immagine libera: it:Indigenismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.222Z

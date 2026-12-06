@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la libertà accademica medievale va distinta dalla libertà accademica moderna?
   a: Perché quella medievale era soprattutto un'autonomia corporativa delle università, mentre quella moderna riguarda la libertà del singolo studioso.
+image_subjects:
+  - it:Libertà accademica
+  - it:Università
+image:
+  key: 08ba439af4894073eb521c4e.webp
+  w: 800
+  h: 1067
+  credit: Another Believer
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG
+  article: it:Università
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.861Z

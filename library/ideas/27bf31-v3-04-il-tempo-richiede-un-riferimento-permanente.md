@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, nella Confutazione dell'idealismo, il tempo in sé non può servire da riferimento per ordinare le nostre esperienze?
   a: Perché il tempo in sé non è percepito, quindi serve un riferimento permanente nello spazio.
+image_subjects:
+  - it:Immanuel Kant
+  - en:Refutation of idealism
+image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Refutation of idealism"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché conviene cambiare porta nel gioco con tre porte?
   a: Perché l'apertura di una porta con la capra modifica le probabilità, e la porta rimasta ha due terzi di probabilità di nascondere l'automobile.
+image_subjects:
+  - it:Problema di Monty Hall
+  - en:Monty Hall problem
+image:
+  key: aba0a9bc2b3bbf7960144cf8.webp
+  w: 467
+  h: 270
+  credit: Iraiscoming223
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Paradosso_di_Monty_Hall.gif
+  article: it:Problema di Monty Hall
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.203Z

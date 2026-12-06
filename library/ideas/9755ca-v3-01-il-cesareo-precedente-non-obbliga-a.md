@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché il motto «cesareo una volta, cesareo per sempre» oggi non ha più fondamento medico?
   a: Perché la cicatrice uterina attuale è più resistente e la maggior parte delle donne può affrontare un travaglio dopo un cesareo.
+image_subjects:
+  - it:Taglio cesareo
+  - en:Cesarean section
+  - it:Parto
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.852Z

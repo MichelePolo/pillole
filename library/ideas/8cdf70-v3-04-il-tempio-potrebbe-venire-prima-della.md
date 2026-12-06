@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale ordine tra tempio e città propone Schmidt sulla base di questi siti?
   a: Che il tempio sia stato costruito prima della città, e che il simbolico abbia preceduto l'insediamento urbano.
+image_subjects:
+  - it:Göbekli Tepe
+  - en:Göbekli Tepe
+  - it:Klaus Schmidt
+image:
+  key: 6679a9bad4612e098a9a4b66.webp
+  w: 800
+  h: 532
+  credit: Teomancimit
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg
+  article: it:Göbekli Tepe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.654Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale domanda suggerisce l'autrice per leggere criticamente il suono di una cerimonia?
   a: Come il suono, o la sua assenza, mette in evidenza o cancella persone e storie, a seconda di come circola il potere.
+image_subjects:
+  - en:Soundscape
+  - en:Sound art
+image:
+  key: 3acddba8f1ece31a20a5c9dc.webp
+  w: 800
+  h: 498
+  credit: Villy Fink Isaksen
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Lydinstallation_ARoS.jpg
+  article: en:Sound art
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.431Z

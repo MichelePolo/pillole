@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le dimissioni italiane vanno lette come mobilità e non come uscita dal lavoro?
   a: Perché cresce la quota di chi cerca un altro impiego mentre le uscite volontarie dall'occupazione diminuiscono.
+image_subjects:
+  - it:Grandi dimissioni
+  - en:Great Resignation
+  - it:Mobilità del lavoro
+image:
+  key: 0214d3c2d89d75caf4b8924e.webp
+  w: 800
+  h: 482
+  credit: BappleBusiness
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Quits_in_United_States_(2015_to_2025).svg
+  article: en:Great Resignation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.850Z

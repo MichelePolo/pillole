@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual era la differenza tra la visione romana e quella etrusca del fulmine, secondo Seneca?
   a: I Romani vedevano il fulmine come effetto dello scontro delle nubi, mentre per gli Etruschi le nubi si scontravano per produrre il fulmine, inteso come messaggio divino.
+image_subjects:
+  - it:Fulmine
+  - it:Etruschi
+  - it:Lucio Anneo Seneca
+image:
+  key: be24689bd32ebb7ee6cb59cd.webp
+  w: 800
+  h: 579
+  credit: Friedrich Haag
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:004_2018_05_14_Extremes_Wetter.jpg
+  article: it:Fulmine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.519Z

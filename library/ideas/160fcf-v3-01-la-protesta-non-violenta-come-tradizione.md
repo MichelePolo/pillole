@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Singh, anche chi non credeva nella nonviolenza la praticava durante il movimento nazionalista?
   a: Perché la considerava una scelta politica utile, una strategia efficace più che un credo personale.
+image_subjects:
+  - it:Mahatma Gandhi
+  - en:Non-cooperation movement
+  - en:Quit India Movement
+image:
+  key: bf6ebda8287d562b8c399f31.webp
+  w: 800
+  h: 998
+  credit: Elliott & Fry
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg
+  article: it:Mahatma Gandhi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.124Z

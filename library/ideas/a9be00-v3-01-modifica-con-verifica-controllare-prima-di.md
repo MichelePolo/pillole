@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché una modifica di tipo CAS richiede che il vecchio testo corrisponda a quello presente nel file?
   a: Perché così la modifica viene applicata solo se il file non è cambiato nel frattempo e il contenuto citato è reale.
+image_subjects:
+  - en:Version control
+  - en:Hallucination (artificial intelligence)
+image:
+  key: c60cb969f7f7f4dcd84953fb.webp
+  w: 800
+  h: 1964
+  credit: "Revision_controlled_project_visualization.svg : * Subversion_project_visualization.svg : Traced by User:Stannered , o…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
+  article: it:Controllo versione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

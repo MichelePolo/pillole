@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Quali due proprietà deve avere una trasformazione per essere usata in un flusso normalizzante?
   a: Deve essere facilmente invertibile e avere un determinante jacobiano facile da calcolare.
+image_subjects:
+  - en:Flow-based generative model
+image_miss: "voce senza immagine libera: en:Flow-based generative model"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.156Z

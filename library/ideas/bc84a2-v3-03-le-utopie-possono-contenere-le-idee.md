@@ -20,6 +20,18 @@ quiz:
   a: Perché l'utopia contiene un interesse per l'eugenetica e commenti razzisti, idee dannose del loro tempo.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Herland
+  - en:Charlotte Perkins Gilman
+  - it:Eugenetica
+image:
+  key: 151a2800c43b5bd8e8ce61ba.webp
+  w: 800
+  h: 584
+  credit: Wellcome Library
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Eugenics_Society_Exhibit_(1930s)._Image_from_Wellcome_Library.jpg
+  article: it:Eugenetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.142Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la neutralità politica dei Giochi Olimpici è difficile da garantire davvero?
   a: Perché paesi, città e organizzatori portano con sé obiettivi storici e socioculturali che vanno oltre il controllo del CIO.
+image_subjects:
+  - en:Olympic Games
+  - it:Giochi olimpici
+  - en:International Olympic Committee
+image:
+  key: 5d6c2e1db9ec750a8ff0d18a.webp
+  w: 800
+  h: 370
+  credit: "Original author: Pierre de Coubertin (1863-1937)"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg
+  article: en:Olympic Games
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.430Z

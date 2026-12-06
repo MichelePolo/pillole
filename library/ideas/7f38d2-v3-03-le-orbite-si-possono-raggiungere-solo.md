@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché una sonda diretta verso Mercurio non può semplicemente accelerare per arrivarci?
   a: Perché il Sole la accelera continuamente mentre si avvicina, quindi serve rallentarla sfruttando la gravità di altri corpi.
+image_subjects:
+  - it:BepiColombo
+  - en:BepiColombo
+image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_Insignia.png · licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_stack_cropped.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.998Z

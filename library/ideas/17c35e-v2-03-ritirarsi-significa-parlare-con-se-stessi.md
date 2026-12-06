@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Di cosa dovrebbe occuparsi chi si ritira, secondo Seneca?
   a: Del dialogo con se stesso e dei propri punti deboli, non dell'opinione altrui.
+image_subjects:
+  - it:Lucio Anneo Seneca
+  - it:Lettere morali a Lucilio
+image_miss: "it:Lucio Anneo Seneca: immagine già usata da un'idea della stessa fonte · it:Lettere morali a Lucilio: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.810Z

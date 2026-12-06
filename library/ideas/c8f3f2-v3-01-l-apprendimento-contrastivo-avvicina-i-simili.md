@@ -20,6 +20,11 @@ quiz:
   a: Costruire uno spazio di embedding in cui campioni simili sono vicini e campioni dissimili sono lontani.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Contrastive learning
+  - it:Apprendimento automatico
+  - en:Self-supervised learning
+image_miss: "voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.147Z

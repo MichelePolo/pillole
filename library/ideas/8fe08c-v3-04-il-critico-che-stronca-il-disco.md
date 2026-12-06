@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, nella critica musicale degli anni Settanta descritta da Carrera, dire che un disco era "commerciale" era un giudizio così pesante?
   a: Perché "commerciale" serviva a liquidare un disco non apprezzato e a sospettare che l'artista si fosse venduto, mentre la vendita di copie di un disco amato non lo rendeva commerciale.
+image_subjects:
+  - it:Francesco Guccini
+  - it:Stanze di vita quotidiana
+  - it:Riccardo Bertoncelli
+image:
+  key: 86891fb96d061298b40a47d7.webp
+  w: 800
+  h: 1051
+  credit: Niccolò Caranti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Francesco_Guccini_-_Lucca_Comics_%26_Games_2016_01_(cropped).jpg
+  article: en:Francesco Guccini
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

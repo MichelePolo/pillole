@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa caratterizza il tifo moderato rispetto a quello puro e a quello di parte?
   a: Unisce la lealtà alla squadra con il rifiuto di sostenere chi viola le regole o lo spirito del gioco.
+image_subjects:
+  - en:Sports fan
+  - en:Philosophy of sport
+image:
+  key: d0d17a0593bb167469852371.webp
+  w: 800
+  h: 534
+  credit: Arild Vågen
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Mora_IK_vs_Leksand_in_Stockholm_2013-01-05_14.jpg
+  article: en:Sports fandom
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.223Z

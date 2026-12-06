@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché conoscere il contesto storico aiuta a capire un teorema?
   a: Perché anche i risultati più astratti dipendono dal clima culturale in cui nascono e dalle idee che circolavano allora.
+image_subjects:
+  - it:Évariste Galois
+  - en:Évariste Galois
+image:
+  key: ab85b7a5eb5700e0693325a3.webp
+  w: 792
+  h: 1024
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Evariste_galois.jpg
+  article: it:Évariste Galois
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

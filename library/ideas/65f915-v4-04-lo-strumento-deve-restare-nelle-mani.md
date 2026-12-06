@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale condizione rende una tecnologia buona secondo l'idea di Illich ripresa nel libro?
   a: Che sia alla portata di tutti e che ciascuno possa usarla e governarla senza dipendere dai tecnici.
+image_subjects:
+  - it:Konrad Lorenz
+  - en:Konrad Lorenz
+  - en:Ivan Illich
+image:
+  key: c6b74d46765c1894c7d2bd19.webp
+  w: 507
+  h: 557
+  credit: Max Planck Gesellschaft ( Eurobas )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Konrad_Lorenz.JPG
+  article: it:Konrad Lorenz
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z

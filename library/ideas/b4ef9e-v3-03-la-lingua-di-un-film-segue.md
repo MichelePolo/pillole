@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quando, secondo il regista, è giusto girare un film in una lingua straniera?
   a: Quando la lingua è indispensabile alla storia e non solo per raggiungere un pubblico internazionale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.521Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il giudizio politico non può essere ridotto a regole secondo Berlin?
   a: Perché richiede un senso della realtà basato su esperienza, empatia e giudizio personale su situazioni uniche, che nessuna regola generale può catturare.
+image_subjects:
+  - it:Isaiah Berlin
+  - it:Politica
+  - it:Giudizio
+image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Attribution): Camera_dei_deputati_Aula_Palazzo_Montecitorio_Roma.jpg · pagina di disambiguazione: it:Giudizio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.723Z

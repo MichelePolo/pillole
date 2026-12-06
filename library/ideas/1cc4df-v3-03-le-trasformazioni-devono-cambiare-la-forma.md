@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il principio che deve rispettare una buona trasformazione per aumentare i dati?
   a: Deve modificare la forma dell'input senza alterarne il significato semantico e quindi l'etichetta.
+image_subjects:
+  - en:Data augmentation
+  - en:Image rotation
+image_miss: "voce senza immagine libera: en:Data augmentation, e voce senza immagine libera: it:Data augmentation · voce inesistente: en:Image rotation"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.690Z

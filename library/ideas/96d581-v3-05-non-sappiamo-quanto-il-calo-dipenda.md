@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché un calo del rischio non dimostra da solo l’efficacia delle misure di prevenzione?
   a: Perché la rapidità del calo non è spiegabile con certezza dalle sole misure e il loro peso effettivo non è ancora stato stabilito.
+image_subjects:
+  - it:Epidemiologia
+  - en:Epidemiology
+  - it:Caldo
+image:
+  key: e377f356ad689bf65890c65d.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Epidemiology.png
+  article: en:Epidemiology
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.654Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il riutilizzo di un lanciatore può ridurre il costo dei lanci?
   a: Perché lo stesso veicolo può volare più volte, distribuendo il costo su più missioni e permettendo di lanciare più spesso.
+image_subjects:
+  - en:Starship (spacecraft)
+  - it:Starship
+  - it:Lanciatore spaziale
+image:
+  key: 2a316dd2981e2fdaae46ebf3.webp
+  w: 800
+  h: 1157
+  credit: DimaLopatin1999
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Starship_S20.jpg
+  article: en:SpaceX Starship (spacecraft)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.409Z

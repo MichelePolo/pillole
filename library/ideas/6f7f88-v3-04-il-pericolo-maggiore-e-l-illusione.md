@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Searles, l'illusione di alleviare l'angoscia è pericolosa?
   a: Perché consiste nell'esternalizzare i conflitti interiori invece di elaborarli, rendendo le angosce più difficili da affrontare.
+image_subjects:
+  - it:Angoscia
+  - it:Psicoanalisi
+  - it:Ansia
+image:
+  key: f70836fe13d79c4928171bbf.webp
+  w: 800
+  h: 993
+  credit: Edvard Munch
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+  article: it:Angoscia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

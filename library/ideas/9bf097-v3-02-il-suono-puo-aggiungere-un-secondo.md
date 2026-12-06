@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Come può un gioco di parole sonoro cambiare il senso di un testo?
   a: Due parole simili nel suono possono sovrapporre significati diversi, così che il suono porta un secondo senso.
+image_subjects:
+  - it:Rosalía
+  - en:Rosalía
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

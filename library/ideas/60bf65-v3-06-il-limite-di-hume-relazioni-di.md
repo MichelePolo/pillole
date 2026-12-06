@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quali oggetti, secondo Hume, possono essere conosciuti con certezza attraverso la sola ragione?
   a: Le relazioni di idee, come la matematica e la logica, non le questioni di fatto.
+image_subjects:
+  - it:David Hume
+  - it:Empirismo
+image:
+  key: 888f7a0fc9b1f491f027dd39.webp
+  w: 800
+  h: 968
+  credit: Allan Ramsay
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg
+  article: it:David Hume
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.371Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa rende una soglia Isee particolarmente problematica?
   a: Quando è vicina ad altre soglie, piccole differenze di Isee producono grandi differenze nelle prestazioni, creando una trappola del reddito.
+image_subjects:
+  - it:Trappola della povertà
+  - it:Indicatore della situazione economica equivalente
+image_miss: "voce inesistente: it:Trappola della povertà · voce senza immagine libera: it:Indicatore della situazione economica equivalente"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.005Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che ruolo ebbero le testimonianze concrete nella riforma dei cimiteri londinesi?
   a: Resero visibile e documentato il danno sanitario, portando la questione all'attenzione pubblica e politica.
+image_subjects:
+  - en:Burial reform
+  - en:Spa Fields burial ground
+  - en:Old St Pancras churchyard
+image_miss: "voce inesistente: en:Burial reform · voce inesistente: en:Spa Fields burial ground · voce inesistente: en:Old St Pancras churchyard"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.393Z

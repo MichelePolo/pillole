@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la ricerca sulla materia oscura ha cambiato strumenti negli ultimi anni?
   a: Perché i test hanno escluso molte caratteristiche delle WIMP e l'attenzione si è spostata su particelle più leggere, che richiedono rivelatori diversi.
+image_subjects:
+  - en:Weakly interacting massive particles
+  - en:Dark matter
+  - en:Atomic clock
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.315Z

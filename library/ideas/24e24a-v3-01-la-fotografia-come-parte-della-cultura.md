@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, la fotografia andava studiata come parte della cultura delle immagini?
   a: Perché era considerata parte di un sistema più ampio di comunicazione visiva, non un'arte isolata.
+image_subjects:
+  - it:Centro Studi e Archivio della Comunicazione
+  - it:Arturo Carlo Quintavalle
+image_miss: "voce inesistente: it:Centro Studi e Archivio della Comunicazione · voce senza immagine libera: it:Arturo Carlo Quintavalle, e voce senza immagine libera: en:Arturo Quintavalle"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.944Z

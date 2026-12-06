@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Dove si concentra il rischio nella cifratura a chiave pubblica?
   a: Nella matematica, che offre più appigli da sfruttare rispetto alla cifratura simmetrica.
+image_subjects:
+  - en:Cryptography
+  - en:Public-key cryptography
+  - en:Symmetric-key algorithm
+image:
+  key: d113b72949b6281a934748fa.webp
+  w: 800
+  h: 594
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg
+  article: en:Cryptography
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.225Z

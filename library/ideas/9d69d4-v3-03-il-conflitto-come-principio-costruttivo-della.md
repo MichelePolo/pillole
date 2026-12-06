@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Kant ritiene che il principio di contraddizione porti a sottovalutare il conflitto nel mondo?
   a: Perché il principio spinge a vedere le cose come armoniche, mentre secondo Kant forze opposte operano continuamente in natura e nella storia producendo effetti costruttivi.
+image_subjects:
+  - it:Critica della ragion pura
+  - en:Critique of Pure Reason
+  - it:Immanuel Kant
+image:
+  key: 1dccd73bda1f7d2c62d51376.webp
+  w: 800
+  h: 1338
+  credit: "From English Wikipedia: en:Image:Kant-KdrV-1781.png"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kant-KdrV-1781.png
+  article: it:Critica della ragion pura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.130Z

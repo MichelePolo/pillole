@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la definizione dei confini tra settori può diventare un terreno di conflitto sindacale?
   a: Perché i confini determinano quali associazioni vengono misurate, e nuove aggregazioni di imprese possono rivendicare un settore proprio.
+image_subjects:
+  - it:Contrattazione collettiva
+  - it:Sindacato
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.186Z

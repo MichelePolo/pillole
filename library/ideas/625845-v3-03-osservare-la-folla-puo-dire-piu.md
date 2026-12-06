@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce l'aneddoto del giornalista che osservava la folla invece del gioco?
   a: Che il comportamento collettivo della folla può rivelare tanto quanto ciò che accade in campo.
+image_subjects:
+  - it:Stadio Giuseppe Meazza
+  - it:Delio Tessa
+image_miss: "it:Stadio Giuseppe Meazza: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (140 px): Delio_Tessa.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.492Z

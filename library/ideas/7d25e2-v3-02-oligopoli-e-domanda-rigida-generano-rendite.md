@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché in finanza ed energia possono formarsi rendite non dovute alla sola efficienza?
   a: Perché la domanda è poco sensibile al prezzo, per effetto di oligopolio e inerzie dei consumatori.
+image_subjects:
+  - it:Oligopolio
+  - it:Domanda (economia)
+  - it:Rendita economica
+image:
+  key: 8ba3bd103eddc41a10e42435.webp
+  w: 800
+  h: 800
+  credit: Paweł Zdziarski (faxe), Astarot
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Supply-and-demand.svg
+  article: it:Domanda e offerta
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.423Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, uno scrittore dovrebbe evitare di proiettare sé stesso nei personaggi?
   a: Perché un personaggio che è solo una traduzione di sé stessi risulta sbiadito, mentre una voce estranea all'autore può renderlo più credibile.
+image_subjects:
+  - it:Kazuo Ishiguro
+  - en:Kazuo Ishiguro
+image:
+  key: aaa96957cf9e8cb992c19b4e.webp
+  w: 800
+  h: 1200
+  credit: Martin Kraft
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MKr377543_Kazuo_Ishiguro_(A_Pale_View_of_Hills,_Cannes_2025).jpg
+  article: it:Kazuo Ishiguro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

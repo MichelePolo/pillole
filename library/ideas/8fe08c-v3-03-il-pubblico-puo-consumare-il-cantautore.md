@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede, secondo Carrera, quando il pubblico esalta un artista come una guida morale?
   a: L'artista viene presto consumato dal pubblico, che alla fine lo lascia in pace ma dopo averlo in qualche modo digerito, cioè svuotato del ruolo mistico attribuitogli.
+image_subjects:
+  - it:Francesco Guccini
+  - it:Fabrizio De André
+  - it:Bob Dylan
+image:
+  key: 40dc6b830314adccb8d06e4a.webp
+  w: 651
+  h: 629
+  credit: Agenzia LaPresse
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:De_Andr%C3%A9_backstage.jpg
+  article: it:Fabrizio De André
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.269Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quali due requisiti cumulativi servono perché una valuta non tradizionale sia un mezzo di pagamento?
   a: L'accettazione come alternativa ai mezzi di pagamento legali e l'assenza di finalità diverse dal pagamento.
+image_subjects:
+  - it:Bitcoin
+  - en:Virtual currency
+  - en:Court of Justice of the European Union
+image:
+  key: 3240c81b1c7c12cd1bf2ceb2.webp
+  w: 800
+  h: 800
+  credit: Grayliptrot
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bitcoin.svg
+  article: it:Bitcoin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.110Z

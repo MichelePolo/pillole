@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché Miyazaki critica Tezuka nelle sue opere animate degli anni '60?
   a: Perché avrebbe edulcorato la realtà, rappresentando guerra e fascismo come innocui elementi scenografici.
+image_subjects:
+  - it:Osamu Tezuka
+  - it:Hayao Miyazaki
+  - it:Studio Ghibli
+image_miss: "licenza non ammessa (Public domain): Osamu_Tezuka_1951_Scan10008-2.JPG · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.152Z

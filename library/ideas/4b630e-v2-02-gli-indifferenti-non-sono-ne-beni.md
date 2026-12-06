@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: In che senso la salute è un indifferente ma va comunque preferita?
   a: È indifferente per la felicità, ma è preferibile e va scelta nelle circostanze normali perché è secondo natura.
+image_subjects:
+  - en:Stoicism
+  - en:Zeno of Citium
+  - it:Stoicismo
+image_miss: "en:Stoicism: immagine già usata da un'idea della stessa fonte · en:Zeno of Citium: immagine già usata da un'idea della stessa fonte · it:Stoicismo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.728Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo La Mettrie il linguaggio non prova una differenza fondamentale tra uomo e animale?
   a: Perché la capacità di parlare dipende da strutture meccaniche come bocca e lingua, quindi è una differenza di capacità e non di natura.
+image_subjects:
+  - it:L'uomo macchina
+  - en:Julien Offray de La Mettrie
+  - it:René Descartes
+image:
+  key: 72a06f61e5f14b80df2efc21.webp
+  w: 565
+  h: 704
+  credit: Achille Ouvré (1872-1951)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Julien_Offray_de_La_Mettrie.jpg
+  article: en:Julien Offray de La Mettrie
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.052Z

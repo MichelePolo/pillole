@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, gli avversari di Rocky III sembrano sempre più pittoreschi e feroci?
   a: Perché la struttura segue la logica del videogioco, con nemici di difficoltà crescente, mentre lo spessore psicologico dei personaggi passa in secondo piano.
+image_subjects:
+  - it:Rocky IV
+  - en:Rocky IV
+  - it:Ivan Drago
+image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Ivan_Drago.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.122Z

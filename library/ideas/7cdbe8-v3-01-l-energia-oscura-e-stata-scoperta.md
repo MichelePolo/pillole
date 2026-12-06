@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa osservarono nel 1998 i due gruppi di ricercatori che portò all'ipotesi dell'energia oscura?
   a: Osservarono che le supernove lontane apparivano più deboli del previsto, segno che l'espansione dell'universo stava accelerando.
+image_subjects:
+  - it:Energia oscura
+  - it:Supernova
+  - it:Espansione dell'universo
+image:
+  key: 871ac3765aa544faa3fd3fa5.webp
+  w: 800
+  h: 801
+  credit: Szczureq
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DMPie_2013.svg
+  article: it:Energia oscura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.382Z

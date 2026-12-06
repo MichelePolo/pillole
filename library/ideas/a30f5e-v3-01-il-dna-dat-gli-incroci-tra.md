@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la lunghezza dei segmenti di DNA permette di datare un incrocio tra popolazioni?
   a: Perché la ricombinazione spezza i blocchi ereditati a ogni generazione, quindi frammenti più corti indicano un incrocio più antico.
+image_subjects:
+  - en:Genetic admixture
+  - en:Ladakh
+  - en:Linkage disequilibrium
+image:
+  key: 9b33fcb948613e3b38c0bec4.webp
+  w: 800
+  h: 533
+  credit: This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I wou…
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg
+  article: en:Ladakh
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.531Z

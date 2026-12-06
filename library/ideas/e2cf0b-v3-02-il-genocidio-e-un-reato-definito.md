@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché è spesso difficile dimostrare il genocidio in giudizio secondo la definizione della Convenzione?
   a: Perché richiede la prova di un intento specifico di distruggere il gruppo, un elemento soggettivo difficile da dimostrare.
+image_subjects:
+  - en:Genocide
+  - en:Convention on the Prevention and Punishment of the Crime of Genocide
+  - en:Raphael Lemkin
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.089Z

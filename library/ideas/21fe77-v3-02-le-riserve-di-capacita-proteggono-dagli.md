@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché operare sempre al limite rende un sistema più fragile?
   a: Perché non lascia margine per assorbire shock imprevisti, e una piccola perturbazione può far collassare tutto.
+image_subjects:
+  - en:Redundancy (engineering)
+  - it:Resilienza
+  - en:Resilience (organizational)
+image:
+  key: a344a90b2953273a204ba492.webp
+  w: 757
+  h: 1200
+  credit: User Smial on de.wikipedia
+  license: CC BY-SA 2.0 de
+  page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
+  article: en:Redundancy (engineering)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

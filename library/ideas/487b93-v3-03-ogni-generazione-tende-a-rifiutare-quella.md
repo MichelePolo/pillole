@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i critici dei Cahiers rifiutarono il cinema di Carné?
   a: Perché lo consideravano parte di un vecchio cinema da studio, borghese e legato alla sceneggiatura.
+image_subjects:
+  - it:Cahiers du cinéma
+  - it:Marcel Carné
+image:
+  key: 0d40f1c32151302926d3dee1.webp
+  w: 800
+  h: 361
+  credit: Cahiers du Cinéma
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cahiers_du_Cin%C3%A9ma_logo.svg
+  article: it:Cahiers du cinéma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

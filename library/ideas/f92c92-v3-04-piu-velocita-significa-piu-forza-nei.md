@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quanto vale, secondo l'autore, il raddoppio della velocità in un'IA di gioco?
   a: Circa 100 punti Elo per ogni raddoppio della velocità.
+image_subjects:
+  - it:Azul (gioco da tavolo)
+  - it:Elo (sistema di valutazione)
+  - it:Intelligenza artificiale nei giochi
+image_miss: "voce inesistente: it:Azul (gioco da tavolo) · voce inesistente: it:Elo (sistema di valutazione) · voce inesistente: it:Intelligenza artificiale nei giochi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.779Z

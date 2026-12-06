@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo Della Ratta le immagini prodotte con l'IA sono pericolose per il dibattito pubblico?
   a: Perché rendono normalizzabili scenari prima moralmente inaccettabili, agendo sulla persuasione inconscia più che sull'argomentazione.
+image_subjects:
+  - en:Artificial intelligence
+  - en:Deepfake
+  - en:Violence in mass media
+image_miss: "en:Artificial intelligence: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Dictators_-_Kim_Jong-Un_by_RepresentUs.webm · voce senza immagine libera: en:Effects of violence in mass media"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.975Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la somiglianza tra attrice e poetessa non basta a possedere la sua vita?
   a: Perché ogni interpretazione resta distante dall'esistenza reale, che nessuna ricostruzione può appropriarsi per intero.
+image_subjects:
+  - it:Ingeborg Bachmann
+  - en:Ingeborg Bachmann
+  - en:Sandra Hüller
+image:
+  key: beec8ca890537cdb9e210a2e.webp
+  w: 800
+  h: 1406
+  credit: Neithan90
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Musilhaus_-_Ingeborg_Bachmann.jpg
+  article: it:Ingeborg Bachmann
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.383Z

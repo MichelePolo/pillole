@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché un limite condiviso dal gruppo può funzionare meglio di un divieto imposto?
   a: Perché diventa una norma sociale tra pari, riducendo il bisogno del bambino di avere il dispositivo e favorendo la socialità reale.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.943Z

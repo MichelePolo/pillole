@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché una storia commovente può pesare troppo nelle decisioni pubbliche?
   a: Perché può attirare attenzione e risorse verso chi ha la storia più visibile, anziché verso il bisogno clinico più urgente.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.267Z

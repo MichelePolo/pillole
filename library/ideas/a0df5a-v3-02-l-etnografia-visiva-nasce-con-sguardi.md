@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le antiche riprese etnografiche di processi produttivi sono oggi considerate problematiche?
   a: Perché erano girate da osservatori occidentali e si fondavano sull'idea di un'evoluzione culturale gerarchica, dal primitivo al civile.
+image_subjects:
+  - en:Ethnographic film
+  - it:Etnografia
+  - en:Colonialism
+image:
+  key: 8adc08826176e8d0d42af018.webp
+  w: 800
+  h: 532
+  credit: John Vanderlyn
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2)_(cropped).jpg
+  article: en:Colonialism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.300Z

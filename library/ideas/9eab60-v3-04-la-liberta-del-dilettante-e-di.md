@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quali sono i due tipi di libertà del dilettante secondo l'autore?
   a: Una libertà negativa, cioè dai vincoli dei professionisti, e una libertà positiva, cioè il bisogno di esplorare e creare.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

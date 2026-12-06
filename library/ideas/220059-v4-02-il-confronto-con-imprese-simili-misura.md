@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come si può stimare l'effetto di un intervento di prevenzione distinguendolo da altri fattori?
   a: Confrontando l'andamento degli infortuni nelle imprese che hanno ricevuto l'intervento con quello di imprese comparabili, prima e dopo la sua introduzione.
+image_subjects:
+  - en:Difference in differences
+  - it:Valutazione d'impatto
+  - en:Policy evaluation
+image_miss: "voce senza immagine libera: en:Difference in differences · voce inesistente: it:Valutazione d'impatto · voce senza immagine libera: en:Program evaluation, e voce senza immagine libera: it:Valutazione delle politiche pubbliche"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.373Z

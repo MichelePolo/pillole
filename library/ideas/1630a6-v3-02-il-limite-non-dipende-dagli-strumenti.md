@@ -22,6 +22,17 @@ quiz:
   a: L'indeterminazione intrinseca è una caratteristica dei sistemi quantistici stessi e non dipende da come si misura, mentre un limite strumentale si potrebbe superare con apparecchi migliori.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Principio di indeterminazione di Heisenberg
+  - en:Uncertainty principle
+image:
+  key: 9d1e1fb4bd6de0c220bc2ba5.webp
+  w: 497
+  h: 789
+  credit: Bundesarchiv, Bild 183-R57262 / Autore sconosciutoauthor Autore sconosciutoauthor / CC-BY-SA 3.0
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild183-R57262,_Werner_Heisenberg.jpg
+  article: en:Uncertainty principle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.125Z

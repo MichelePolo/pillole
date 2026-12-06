@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché non basta contare quanti ettari sono protetti per valutare la tutela della biodiversità?
   a: Perché bisogna considerare quali ecosistemi sono inclusi, come sono governati e se le pressioni dannose vengono davvero ridotte.
+image_subjects:
+  - en:Protected area
+  - en:Biodiversity
+  - en:Conference of the Parties to the Convention on Biological Diversity
+image:
+  key: a70612de2645c59aeca084df.webp
+  w: 800
+  h: 411
+  credit: Fluffy89502
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Protected_areas_by_percentage_per_country.svg
+  article: en:Protected area
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.369Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, un modello della mente dovrebbe tener conto del metabolismo?
   a: Perché senza questo vincolo il modello può richiedere al sistema più energia di quanta ne possa disporre, perdendo contatto con i limiti reali.
+image_subjects:
+  - it:Metabolismo
+  - it:Cervello
+  - it:Omeostasi
+image:
+  key: d22eb7cf2eab5bd20e1a1e75.webp
+  w: 800
+  h: 558
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png
+  article: it:Metabolismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.086Z

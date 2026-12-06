@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale ruolo attribuisce l'articolo a Dickens nella trasformazione del Natale?
   a: Lo collega al passaggio da celebrazione religiosa a festa centrata su casa, famiglia e cenone.
+image_subjects:
+  - it:Canto di Natale
+  - it:Charles Dickens
+  - it:Natale
+image:
+  key: b4797c46041f9cc0cee0637c.webp
+  w: 800
+  h: 663
+  credit: John Leech
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg
+  article: it:Canto di Natale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.190Z

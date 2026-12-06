@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, per le superfici, che la caratteristica di Eulero è l'unico invariante?
   a: Due superfici con la stessa caratteristica di Eulero possono essere trasformate l'una nell'altra tagliando e incollando.
+image_subjects:
+  - en:Euler characteristic
+  - en:Surface (topology)
+  - en:Torus
+image:
+  key: 9303c5078c4d6e9c16118eaa.webp
+  w: 800
+  h: 577
+  credit: Sam Derbyshire
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Saddle_Point.png
+  article: en:Surface (topology)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

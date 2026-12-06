@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore i modelli chiusi possono diventare pericolosi quanto quelli aperti?
   a: Perché basta che una persona con accesso e cattive intenzioni ne faccia trapelare una copia.
+image_subjects:
+  - it:Intelligenza artificiale generativa
+  - en:Large language model
+  - it:Laboratorio
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.237Z

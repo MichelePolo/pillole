@@ -21,6 +21,18 @@ quiz:
   a: Perché i nuovi nodi tendono a collegarsi ai nodi già molto connessi, cosicché la crescita con scelte non casuali genera hub.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Preferential attachment
+  - en:Scale-free network
+  - en:Albert-László Barabási
+image:
+  key: bf4909a53a41fb3dd199e4df.webp
+  w: 600
+  h: 600
+  credit: Renepick
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Graph_with_Preferential_attachment.png
+  article: en:Preferential attachment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

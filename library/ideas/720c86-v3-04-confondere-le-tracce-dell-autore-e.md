@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'incertezza sull'autore di un attacco può essere una scelta strategica?
   a: Perché rende più difficile identificare il responsabile e reagire in modo coordinato.
+image_subjects:
+  - en:Hybrid warfare
+  - en:Cyberwarfare
+  - en:Cyberattack
+image:
+  key: 227c961935275e840c5ed45a.webp
+  w: 800
+  h: 533
+  credit: U.S. Army Cyber Command
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cyber_support_to_1st_Cavalry_Division_at_National_Training_Center_(47019434371).jpg
+  article: en:Cyberwarfare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.443Z

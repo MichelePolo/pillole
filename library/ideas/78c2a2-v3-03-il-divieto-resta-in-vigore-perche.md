@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché lo Stato preferisce non abrogare una legge che non applica?
   a: Perché abrogarla equivarrebbe a riconoscere pubblicamente di aver perso, mentre lasciarla in vigore mantiene l'immagine di un potere ancora saldo.
+image_subjects:
+  - it:Velo islamico
+  - en:Hijab
+  - it:Teheran
+image:
+  key: 7f3253d7d107c1c5a0ae24c0.webp
+  w: 760
+  h: 1000
+  credit: 内閣官房内閣広報室
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_and_Malala_Yousafzai_(1)_(cropped).jpg
+  article: en:Hijab
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.885Z

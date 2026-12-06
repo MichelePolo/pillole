@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la versione originale di Super Mario rientra nella classe P, secondo l'articolo?
   a: Perché il gioco dimentica ciò che accade lontano dallo schermo, quindi le combinazioni possibili restano poche.
+image_subjects:
+  - it:Super Mario Bros.
+  - en:Super Mario Bros.
+  - en:Computational complexity theory
+image_miss: "licenza non ammessa (Copyrighted): Super_Mario_Bros_cover.jpg · voce senza immagine libera: en:Super Mario Bros., e licenza non ammessa (Copyrighted): Super_Mario_Bros_cover.jpg · voce senza immagine libera: en:Computational complexity theory, e voce senza immagine libera: it:Teoria della complessità computazionale"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.645Z

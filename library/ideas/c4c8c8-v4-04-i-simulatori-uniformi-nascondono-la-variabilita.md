@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché i simulatori troppo uniformi possono ingannare chi testa un dispositivo?
   a: Perché non riproducono la variabilità anatomica dei corpi reali, quindi i risultati valgono solo per il modello.
+image_subjects:
+  - en:Vaginal speculum
+  - en:Medical simulation
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.330Z

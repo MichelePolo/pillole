@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Lewis, citato da French, in che cosa consiste il coraggio rispetto alle altre virtù?
   a: È la forma di ogni virtù nel momento della prova, cioè quando la virtù ha un costo.
+image_subjects:
+  - en:Hugh Thompson Jr.
+  - en:My Lai Massacre
+  - en:Courage
+image:
+  key: 147e1a591121b2cf1cfbb926.webp
+  w: 546
+  h: 731
+  credit: US Army
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hugh_Tompson_Jr_(cropped).jpg
+  article: en:Hugh Thompson Jr.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.638Z

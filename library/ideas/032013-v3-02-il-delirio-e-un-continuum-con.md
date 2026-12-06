@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: In che senso i deliri differiscono dalle credenze irrazionali comuni, secondo la fonte?
   a: Sono irrazionali in misura maggiore, ma non in modo qualitativamente diverso.
+image_subjects:
+  - it:Delirio (psichiatria)
+  - it:Lisa Bortolotti
+  - it:Credenza
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.058Z

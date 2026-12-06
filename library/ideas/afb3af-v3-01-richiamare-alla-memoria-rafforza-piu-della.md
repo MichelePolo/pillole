@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché recuperare un'informazione dalla memoria aiuta più che rileggerla?
   a: Perché il recupero attivo rafforza la memoria a lungo termine, mentre la rilettura passiva produce un effetto molto minore.
+image_subjects:
+  - en:Testing effect
+  - en:Memory consolidation
+  - en:Learning
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.063Z

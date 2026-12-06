@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché accumulare dettagli su una persona assente può rendere meno chiara la sua immagine?
   a: Perché ogni frammento contraddittorio o incompleto allontana il ritratto da un'identità precisa, fino a farlo sfumare nell'indistinto.
+image_subjects:
+  - en:Ghost
+  - it:Ritratto
+image:
+  key: 7d0ce534ac1c6df328b9795c.webp
+  w: 800
+  h: 1335
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://en.wikipedia.org/wiki/File:Hammersmith_Ghost.PNG
+  article: en:Ghost
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.437Z

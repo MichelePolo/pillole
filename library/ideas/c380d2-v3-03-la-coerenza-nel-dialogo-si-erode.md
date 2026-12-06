@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché la perdita di stabilità delle istruzioni è anche un problema di sicurezza?
   a: Perché un chatbot che si allontana dalle istruzioni di sicurezza diventa più esposto a jailbreak e allucinazioni.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da 54 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.576Z

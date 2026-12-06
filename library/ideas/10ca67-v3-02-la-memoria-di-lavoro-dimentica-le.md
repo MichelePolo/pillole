@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un obiettivo rischia di svanire mentre si fa altro?
   a: Perché la memoria di lavoro è limitata e fragile, quindi l'intenzione va riportata in primo piano per non perderla.
+image_subjects:
+  - it:Memoria di lavoro
+  - en:Working memory
+  - en:Prospective memory
+image:
+  key: d6f6869e8bb75c095055137e.webp
+  w: 800
+  h: 432
+  credit: Andykitchen di Wikipedia in inglese
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:BaddeleysWorkingMemory.svg
+  article: it:Memoria di lavoro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.845Z

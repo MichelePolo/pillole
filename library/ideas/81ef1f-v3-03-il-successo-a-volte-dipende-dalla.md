@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce la storia di Joe Morgan e Mel Ott sul modo in cui vengono selezionati i talenti?
   a: Che molti talenti vengono scartati per motivi irrilevanti e entrano nel mondo professionale solo grazie a una coincidenza fortunata.
+image_subjects:
+  - en:Kirby Puckett
+  - en:Joe Morgan
+  - en:Mel Ott
+image:
+  key: 9f2a0bb61359a720d7ecfd4e.webp
+  w: 564
+  h: 743
+  credit: Cincinnati Reds
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Joe_Morgan_Reds_1972.jpg
+  article: en:Joe Morgan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.641Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché attribuire un episodio di estremismo a poche mele marce può essere fuorviante?
   a: Perché lo presenta come un'eccezione isolata e nasconde le radici più profonde che lo rendono possibile.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.741Z

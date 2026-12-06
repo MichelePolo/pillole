@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa intende il libro con microfascismo?
   a: Forme di autoritarismo che possono annidarsi nella vita domestica, nelle relazioni personali e nelle esperienze sensoriali, non solo nei regimi.
+image_subjects:
+  - it:Gilles Deleuze
+  - it:Félix Guattari
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.522Z

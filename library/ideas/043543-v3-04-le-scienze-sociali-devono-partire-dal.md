@@ -20,6 +20,10 @@ quiz:
   a: Perché la realtà sociale è fatta di attori che interpretano il proprio mondo, quindi il metodo va prima chiarito sull'oggetto stesso.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Alfred Schutz
+  - en:Alfred Schutz
+image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.142Z

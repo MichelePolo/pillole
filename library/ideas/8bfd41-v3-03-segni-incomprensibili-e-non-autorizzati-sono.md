@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché per Aquino i segni dell'Ars notoria erano pericolosi?
   a: Perché non erano comprensibili agli uomini né inviati da Dio, quindi potevano aprire contatti con i demoni.
+image_subjects:
+  - it:Summa theologiae
+  - en:Summa Theologiae
+  - it:Tommaso d'Aquino
+image:
+  key: e1672c0f47d8db76f5202c60.webp
+  w: 800
+  h: 1243
+  credit: "Tommaso : d'Aquino"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tommaso_-_Summa_theologica,_1596_-_4593718.tif
+  article: it:Summa Theologiae
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.700Z

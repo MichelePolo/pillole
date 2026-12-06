@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Come si può studiare il legame tra letture e romanzi di un autore?
   a: Esaminando le annotazioni a margine, gli elenchi dei libri posseduti e i segni lasciati nei testi, per ricostruire i materiali che l'autore ha fuso nella scrittura.
+image_subjects:
+  - it:Elsa Morante
+  - it:La storia (romanzo)
+  - it:Aracoeli
+image_miss: "licenza non ammessa (Public domain): Elsa_morante_gatti.jpg · voce senza immagine libera: it:La Storia (romanzo), e voce senza immagine libera: en:History (novel) · pagina di disambiguazione: it:Aracoeli"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

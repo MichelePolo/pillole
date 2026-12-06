@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Da dove deriva, secondo Vygotskij, il discorso interiore?
   a: Dall'interiorizzazione del linguaggio sociale appreso da bambini, cioè dal parlare a sé stessi come forma di comunicazione con gli altri.
+image_subjects:
+  - it:Lev Semënovič Vygotskij
+  - it:Linguaggio interiore
+image:
+  key: 81e07dd3be0a8f7d86cba8c3.webp
+  w: 735
+  h: 1014
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lev-Semyonovich-Vygotsky-1896-1934.jpg
+  article: it:Lev Semënovič Vygotskij
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.429Z

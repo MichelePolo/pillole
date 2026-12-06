@@ -21,6 +21,10 @@ quiz:
   a: Perché in contesti segnati da disuguaglianze e interessi divergenti i risultati neutrali finiscono per favorire ciò che già esiste.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Impartiality
+  - it:Neutralità
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.900Z

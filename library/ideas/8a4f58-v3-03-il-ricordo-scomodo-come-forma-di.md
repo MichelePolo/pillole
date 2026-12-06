@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché la memoria della guerra poteva essere considerata un atto politico dopo il 1865?
   a: Perché ricordare il conflitto opponeva resistenza alla rimozione che avrebbe favorito chi aveva sostenuto la secessione.
+image_subjects:
+  - en:Civil War reenactment
+  - it:Guerra di secessione americana
+image_miss: "pagina di disambiguazione: en:Civil War reenactment · it:Guerra di secessione americana: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.002Z

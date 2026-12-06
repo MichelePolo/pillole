@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché i dati di laboratorio sono considerati preziosi per le aziende che sviluppano IA?
   a: Perché i modelli non li hanno mai visti e possono servire a misurarne le prestazioni.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+image_miss: "en:Large language model: immagine già usata da 19 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 19 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.173Z

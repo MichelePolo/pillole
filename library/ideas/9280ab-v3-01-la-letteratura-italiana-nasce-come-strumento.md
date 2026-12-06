@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la storia della letteratura è nata nel Settecento e Ottocento?
   a: Per nutrire i nazionalismi emergenti e formare i cittadini attraverso un canone condiviso.
+image_subjects:
+  - it:Francesco De Sanctis
+  - it:Storia della letteratura italiana
+  - it:Alberto Asor Rosa
+image:
+  key: 61106d41f5d20318460182f2.webp
+  w: 800
+  h: 1081
+  credit: Jacob del Burgofraco
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Divina_Comedia,_Dante_Alighier,_Veneza,_1529.jpg
+  article: it:Storia della letteratura italiana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.886Z

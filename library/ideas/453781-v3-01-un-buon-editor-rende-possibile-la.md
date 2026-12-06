@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice sostiene che il lavoro dell'editor è essenziale per la riuscita di un libro?
   a: Perché un editor che capisce il progetto aiuta lo scrittore a portare a compimento ciò che il testo vuole essere.
+image_subjects:
+  - en:Copy editing
+image:
+  key: 138683deea2f2181a84bea7b.webp
+  w: 800
+  h: 1423
+  credit: Phoebe
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Example_of_copyedited_manuscript.jpg
+  article: en:Copy editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.676Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, per gli stoici, siamo responsabili delle nostre azioni pur in un mondo determinato?
   a: Perché la causa decisiva è il nostro assenso alle impressioni, che dipende da noi e non dal semplice stimolo esterno.
+image_subjects:
+  - en:Stoicism
+  - en:Chrysippus
+  - en:Determinism
+image:
+  key: c26b231c4fddd93ea1d5d42d.webp
+  w: 800
+  h: 1000
+  credit: Autore sconosciutoartist Autore sconosciutoartist
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Chrysippos_BM_1846.jpg
+  article: en:Chrysippus
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.729Z

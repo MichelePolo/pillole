@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'esperienza resta importante anche con gli LLM?
   a: Perché gli esperti sanno distinguere un risultato autentico da una imitazione plausibile prodotta dal modello.
+image_subjects:
+  - en:Large language model
+  - it:Esperto
+  - en:Productivity
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.808Z

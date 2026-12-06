@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un contratto di energia rinnovabile può non bastare a dichiarare un data center pulito?
   a: Perché può essere compensato contabilmente su base annuale senza garantire energia pulita nelle singole ore e senza finanziare nuova capacità.
+image_subjects:
+  - it:Greenwashing
+  - it:Energia rinnovabile
+  - it:Data center
+image:
+  key: 9e76b5ac1039a3c0040302d1.webp
+  w: 800
+  h: 613
+  credit: Johan Eklund
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg
+  article: it:Greenwashing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.418Z

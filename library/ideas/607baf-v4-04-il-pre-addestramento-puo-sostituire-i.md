@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia rispetto agli approcci precedenti quando si usa un modello pre-addestrato come GPT?
   a: "Non serve un modello costruito apposta per ogni compito: si aggiungono solo pochi parametri nuovi al modello generale."
+image_subjects:
+  - en:GPT-1
+  - en:Transfer learning
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.148Z

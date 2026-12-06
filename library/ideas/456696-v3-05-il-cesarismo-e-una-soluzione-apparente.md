@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che senso il cesarismo, secondo Gramsci, non risolve la crisi?
   a: Perché è un aggiustamento temporaneo che preserva la debolezza delle forze progressiste e si regge sulla repressione capillare, senza ricostruire davvero l'ordine.
+image_subjects:
+  - en:Caesarism
+  - it:Antonio Gramsci
+image:
+  key: d3ba6a2bd23c72d620113149.webp
+  w: 800
+  h: 1067
+  credit: Georges Jansoone ( JoJan )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Rimini083.jpg
+  article: en:Caesarism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché l'Ars notoria ebbe tanto successo nonostante la condanna ecclesiastica?
   a: Perché offriva una scorciatoia seducente verso il sapere, e i manoscritti sopravvissuti mostrano che il desiderio di quell'offerta persisteva.
+image_subjects:
+  - en:Ars notoria
+  - it:Ars notoria
+image_miss: "voce inesistente: en:Ars notoria · voce inesistente: it:Ars notoria"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

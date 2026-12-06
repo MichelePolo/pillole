@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, una comunicazione riuscita può comunque lasciare differenze tra i pensieri?
   a: Perché ogni persona pensa da un punto di vista distinto, fatto di esperienze, convinzioni e sensibilità diverse, che non si possono trasferire per intero.
+image_subjects:
+  - it:Comunicazione
+  - it:Empatia
+  - it:Linguaggio
+image:
+  key: 87471f503b24c502037dfca4.webp
+  w: 522
+  h: 422
+  credit: commons.wikimedia.org
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg
+  article: it:Comunicazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.397Z

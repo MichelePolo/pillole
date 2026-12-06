@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che effetto ha, secondo il testo, la rappresentazione non idealizzata del volto?
   a: Il volto diventa una presenza e non una semplice informazione, mostrando la vulnerabilità del soggetto.
+image_subjects:
+  - it:Ritratto (pittura)
+  - it:Richard Avedon
+  - en:Richard Avedon
+image_miss: "voce inesistente: it:Ritratto (pittura) · it:Richard Avedon: immagine già usata da un'idea della stessa fonte · en:Richard Avedon: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.742Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, per Green, l'assenza di costrizione non basta a rendere una persona libera?
   a: Perché la libertà piena consiste nell'agire per ragioni e realizzare le proprie capacità, non solo nel non essere ostacolati.
+image_subjects:
+  - en:Thomas Hill Green
+  - it:Liberalismo
+  - en:Positive liberty
+image:
+  key: 94f8d82cce0d2b74d02f0861.webp
+  w: 800
+  h: 1067
+  credit: Carlos Delgado
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_-_01.jpg
+  article: it:Liberalismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.831Z

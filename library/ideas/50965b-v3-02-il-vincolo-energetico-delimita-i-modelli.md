@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Come vanno considerate, secondo gli autori, le tesi della realizzabilità multipla e dell'indipendenza dal mezzo?
   a: Come ipotesi di lavoro utili ma revisionabili alla luce di nuove ricerche, non come impegni metafisici fissi.
+image_subjects:
+  - en:Neural network
+  - it:Intelligenza artificiale
+  - en:Metabolism
+image:
+  key: cbb354f09084a0ee89cbd8d7.webp
+  w: 800
+  h: 638
+  credit: "Д.Ильин : vectorization"
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Metabolism-en.svg
+  article: en:Metabolism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.091Z

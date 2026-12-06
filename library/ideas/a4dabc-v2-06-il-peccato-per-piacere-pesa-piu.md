@@ -20,6 +20,10 @@ quiz:
   a: Perché chi cede al piacere agisce volontariamente e con più intemperanza, mentre chi si adira è spinto da un'offesa e prova dolore nel perdere la ragione.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - it:Teofrasto
+  - it:Etica nicomachea
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.360Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i deliri legati alla tecnologia compaiono dopo il primo conflitto mondiale?
   a: Perché le immagini tecnologiche dell'epoca, come onde e raggi invisibili, offrono il linguaggio con cui esprimere il trauma della guerra.
+image_subjects:
+  - en:Electroconvulsive therapy
+  - en:Radio wave
+  - it:Onde radio
+image:
+  key: 51aa96dd9f12b53c99c0cfb2.webp
+  w: 800
+  h: 607
+  credit: Soggybread
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:MECTA_spECTrum_ECT.jpg
+  article: en:Electroconvulsive therapy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.573Z

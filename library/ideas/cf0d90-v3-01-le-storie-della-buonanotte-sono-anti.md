@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore definisce le storie per dormire "anti-letteratura"?
   a: Perché rifiutano i principi della buona scrittura, come il desiderio che il lettore si appassioni e arrivi alla fine.
+image_subjects:
+  - en:Sleep story
+  - it:Storia della buonanotte
+  - en:Bedtime story
+image:
+  key: 5076ef9801a2ed5090f75112.webp
+  w: 800
+  h: 600
+  credit: Ldorfman
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Bedtime_story_-_Madeline.JPG
+  article: en:Bedtime story
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

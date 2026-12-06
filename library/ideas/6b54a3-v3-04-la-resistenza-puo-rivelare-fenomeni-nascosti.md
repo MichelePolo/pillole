@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Cosa ha permesso di scoprire la presenza di materia oscura usando l'attrito dinamico?
   a: Il fatto che le orbite osservate di alcune stelle non tornavano con le previsioni, e il contributo gravitazionale della materia oscura le ha rese coerenti.
+image_subjects:
+  - it:Subrahmanyan Chandrasekhar
+  - it:Materia oscura
+  - en:Dynamical friction
+image_miss: "immagine troppo piccola (140 px): Subrahmanyan_Chandrasekhar.gif · licenza non ammessa (): Mappa_3D_materia_oscura.jpg · voce senza immagine libera: en:Dynamical friction, e voce senza immagine libera: it:Attrito dinamico (astrofisica)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.772Z

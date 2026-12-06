@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Secondo Borges, qual è il posto del realismo nella storia della letteratura?
   a: Il realismo è solo un episodio, un momento breve della storia della letteratura, non la sua tradizione principale.
+image_subjects:
+  - it:Jorge Luis Borges
+  - en:Jorge Luis Borges
+image_miss: "immagine troppo piccola (254 px): Jorge_Luis_Borges_(crop).jpg · licenza non ammessa (Public domain): Jorge_Luis_Borges_1951,_by_Grete_Stern_(full).jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.186Z

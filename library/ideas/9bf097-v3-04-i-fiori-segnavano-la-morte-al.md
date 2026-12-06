@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa significavano i fiori nei funerali delle monache?
   a: Segnavano la morte della monaca al mondo materiale e la sua ascesa in Paradiso.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.805Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza fondamentale tra libertà negativa e libertà positiva secondo Berlin?
   a: La libertà negativa è l'assenza di costrizioni imposte da altri, mentre la libertà positiva è la capacità di perseguire i propri fini e l'autonomia di autogovernarsi.
+image_subjects:
+  - it:Isaiah Berlin
+  - en:Two Concepts of Liberty
+  - it:Libertà
+image:
+  key: 1f65c3904618028c3f4fc6b2.webp
+  w: 726
+  h: 968
+  credit: Rob C. Croes (ANEFO)
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:IsaiahBerlin1983.jpg
+  article: it:Isaiah Berlin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.719Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, quale capacità rese possibile la formazione di grandi società e Stati?
   a: La mobilità extraumana, cioè il trasporto tramite animali da soma e barche, che permise di concentrare popolazione e risorse su vaste aree.
+image_subjects:
+  - en:Pastoralism
+  - en:Pack animal
+  - en:Origin of the state
+image:
+  key: 1d721ce50b80a2f662b09021.webp
+  w: 800
+  h: 800
+  credit: BhotaRohit
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Pastoralism_in_the_western_Himalayas.jpg
+  article: en:Pastoralism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.400Z

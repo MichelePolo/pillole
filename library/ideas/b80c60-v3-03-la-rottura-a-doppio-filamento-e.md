@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la rottura di entrambi i filamenti del DNA è più pericolosa di un danno a una singola base?
   a: Perché può separare il genoma in due pezzi e far perdere informazione da entrambe le copie del codice.
+image_subjects:
+  - en:Double-strand break
+  - en:DNA repair
+image_miss: "licenza con attribuzione ma senza autore: Brokechromo.jpg · licenza con attribuzione ma senza autore: Brokechromo.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.236Z

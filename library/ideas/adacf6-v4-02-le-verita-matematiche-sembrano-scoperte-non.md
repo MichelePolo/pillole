@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Sara Walker, le verità matematiche sembrano scoperte?
   a: Perché derivano in modo inevitabile da regole concordate che noi stessi abbiamo stabilito.
+image_subjects:
+  - en:Platonism
+  - en:Kurt Gödel
+  - en:Bertrand Russell
+image:
+  key: bae1a1e65c8b3cd818f32a24.webp
+  w: 800
+  h: 1113
+  credit: Silanion
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Head_Platon_Glyptothek_Munich_548.jpg
+  article: en:Platonism
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.396Z

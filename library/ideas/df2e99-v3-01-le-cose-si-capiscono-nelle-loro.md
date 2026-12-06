@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, studiare solo i singoli componenti di un sistema non basta?
   a: Perché le cose acquistano senso soprattutto attraverso le connessioni con altre cose, che i singoli pezzi da soli non mostrano.
+image_subjects:
+  - en:Network science
+  - en:Complex network
+  - en:Systems biology
+image:
+  key: 040267a8a691e22efbf7d70d.webp
+  w: 800
+  h: 800
+  credit: The Opte Project
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg
+  article: en:Network science
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.063Z

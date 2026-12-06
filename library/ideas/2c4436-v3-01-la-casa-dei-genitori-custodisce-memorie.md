@@ -20,6 +20,18 @@ quiz:
   a: Perché l'appartamento le permette di sentire ancora la presenza dei genitori e custodisce i suoi ricordi.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Queens
+  - it:Queens
+  - en:Home
+image:
+  key: f3bd4f2fc734fe49260410e3.webp
+  w: 800
+  h: 600
+  credit: Epicgenius
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Flushing_Meadows_May_2024_64.jpg
+  article: en:Queens
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.251Z

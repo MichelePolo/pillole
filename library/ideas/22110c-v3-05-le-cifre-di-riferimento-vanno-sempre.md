@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché conviene capire la derivazione di un numero di riferimento anche se lo si conosce a memoria?
   a: Perché permette di capire i meccanismi in gioco, valutare le conseguenze di un cambiamento e riconoscere le cifre sbagliate.
+image_subjects:
+  - en:Latency (engineering)
+  - it:Velocità
+  - en:Computer data storage
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.764Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Jones, la benevolenza presuppone l'amore di sé?
   a: Perché possiamo capire il valore della felicità altrui solo partendo dal valore che riconosciamo alla nostra.
+image_subjects:
+  - en:Emily Elizabeth Constance Jones
+  - it:Amore di sé
+image_miss: "en:Emily Elizabeth Constance Jones: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Amore di sé"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.164Z

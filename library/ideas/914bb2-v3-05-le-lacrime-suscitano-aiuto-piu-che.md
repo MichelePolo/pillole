@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che effetto hanno avuto le lacrime aggiunte ai volti nella ricerca su oltre settemila persone?
   a: Hanno fatto apparire le persone più indifese e calorose e hanno aumentato la disponibilità a offrire aiuto.
+image_subjects:
+  - it:Pianto
+  - en:Crying
+  - it:Empatia
+image:
+  key: f0422cedf404109b1d8e82a1.webp
+  w: 800
+  h: 1067
+  credit: Jax House
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140).jpg
+  article: it:Empatia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.909Z

@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché i kolam sono considerati un'arte effimera?
   a: Perché sono disegnati con materiali che si dissolvono nel corso della giornata e vengono rifatti ogni mattina.
+image_subjects:
+  - en:Kolam
+image:
+  key: 789a0d6a6e14442cb18edb06.webp
+  w: 800
+  h: 533
+  credit: SKsiddhartthan
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Traditional_kolam.jpg
+  article: en:Kolam
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.596Z

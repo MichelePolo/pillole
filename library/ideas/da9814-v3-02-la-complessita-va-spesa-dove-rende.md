@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, conviene aggiungere complessità a un sistema?
   a: Solo quando esiste una ragione forte, cioè quando la complessità porta un vantaggio reale per il business.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.903Z

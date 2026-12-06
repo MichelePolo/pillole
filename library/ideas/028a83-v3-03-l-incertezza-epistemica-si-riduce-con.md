@@ -21,6 +21,11 @@ quiz:
   a: Perché l'incertezza epistemica è in linea di principio riducibile con più dati, mentre quella aleatoria, legata al rumore, è considerata irriducibile.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Epistemic uncertainty
+  - it:Apprendimento automatico
+  - it:Dato
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.409Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il semplice conteggio delle visite non basta negli spazi di stati continui o ad alta dimensione?
   a: Perché quasi tutti gli stati risultano mai visitati, quindi serve una stima di conteggio non nulla anche per stati nuovi.
+image_subjects:
+  - en:Reinforcement learning
+  - en:Hash function
+  - en:Density estimation
+image:
+  key: 82dbcbbaf5058a120976e46a.webp
+  w: 800
+  h: 613
+  credit: Jorge Stolfi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hash_table_4_1_1_0_0_1_0_LL.svg
+  article: en:Hash function
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.930Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Cosa implica l'ipotesi di Dehaene sul ruolo della scuola nell'apprendimento della geometria?
   a: Che la scuola sviluppa una capacità già presente alla nascita, senza crearla da zero.
+image_subjects:
+  - en:Jean Piaget
+  - en:Euclidean geometry
+image:
+  key: eec243246a87edbdf1e445c3.webp
+  w: 800
+  h: 941
+  credit: Raphael
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sanzio_01_Euclid.jpg
+  article: en:Euclidean geometry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

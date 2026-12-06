@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Che cosa ha permesso in Emilia-Romagna di aumentare la quota di parti vaginali dopo cesareo?
   a: La formazione di un ginecologo di riferimento per ogni punto nascita pubblico, con professionisti preparati e un'organizzazione adeguata.
+image_subjects:
+  - it:Parto
+  - en:Childbirth
+  - it:Taglio cesareo
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.854Z

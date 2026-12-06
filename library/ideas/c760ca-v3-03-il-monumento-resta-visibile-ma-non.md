@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la scritta DVX risulta invisibile a chi vive ad Antrodoco?
   a: Perché la prospettiva ravvicinata non permette di coglierne la forma complessiva, che si apprezza solo da lontano.
+image_subjects:
+  - it:Monte Giano
+  - it:Antrodoco
+image:
+  key: 79ddc75e0ac44ef5f4e42f4c.webp
+  w: 800
+  h: 599
+  credit: Iacopo.rossini
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Monte_Giano_DVX.JPG
+  article: it:Monte Giano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.579Z

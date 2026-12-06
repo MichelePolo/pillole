@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Quando le nicchie di risorsa sono strette, quale strategia favorisce la selezione nel modello?
   a: La specializzazione su una delle due risorse, che produce due picchi distinti di popolazione.
+image_subjects:
+  - en:Generalist and specialist species
+image_miss: "voce senza immagine libera: en:Generalist and specialist species, e voce senza immagine libera: it:Specie generaliste e specialiste"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.274Z

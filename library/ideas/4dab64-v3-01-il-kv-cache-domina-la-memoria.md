@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la cache KV pesa così tanto durante l'inferenza di un grande modello?
   a: Perché deve restare in memoria per tutta la generazione, conservando le informazioni intermedie di ogni token già elaborato.
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Key-value database
+  - it:Memoria informatica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.319Z

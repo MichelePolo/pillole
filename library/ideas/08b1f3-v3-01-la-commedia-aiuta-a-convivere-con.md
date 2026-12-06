@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Mangrum, la commedia è utile nel rapporto con la tecnologia?
   a: Perché offre strumenti narrativi per gestire e rispondere all'ansia per l'obsolescenza dei lavoratori della conoscenza.
+image_subjects:
+  - en:Charlie Chaplin
+  - it:Tempi moderni
+  - en:Modern Times
+image:
+  key: 94d27366d5b0217f0d5ef84f.webp
+  w: 800
+  h: 1140
+  credit: Strauss-Peyton Studio
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg
+  article: en:Charlie Chaplin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

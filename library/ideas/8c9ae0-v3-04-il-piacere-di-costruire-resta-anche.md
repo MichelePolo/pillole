@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, la vera motivazione del programmatore?
   a: Il piacere di costruire qualcosa che funziona, che resta anche con l'AI.
+image_subjects:
+  - en:Software development
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software · en:Large language model: immagine già usata da 41 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.736Z

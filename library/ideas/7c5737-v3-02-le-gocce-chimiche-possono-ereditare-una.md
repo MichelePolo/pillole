@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'ereditarietà delle gocce chimiche sarebbe diversa da quella del DNA?
   a: Perché le molecole non vengono copiate esattamente lettera per lettera, ma una proporzione di molecole passa alla generazione successiva.
+image_subjects:
+  - it:Selezione naturale
+  - it:Origine della vita
+  - it:Replicazione
+image_miss: "it:Selezione naturale: immagine già usata da 3 idee · it:Origine della vita: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Replicazione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.300Z

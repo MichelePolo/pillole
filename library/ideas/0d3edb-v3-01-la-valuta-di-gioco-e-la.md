@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la Corte UE non considera la valuta di gioco un mezzo di pagamento?
   a: Perché la valuta è parte integrante del gioco e costituisce essa stessa la prestazione consumata dal giocatore, non uno strumento per ottenerne una successiva.
+image_subjects:
+  - en:RuneScape
+  - en:Virtual economy
+  - en:Court of Justice of the European Union
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.109Z

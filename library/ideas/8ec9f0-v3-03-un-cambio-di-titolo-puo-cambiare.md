@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cambiò, senza modificare l'immagine, nel dipinto sotto accusa?
   a: "Il titolo: il dipinto fu ribattezzato Festa in casa di Levi, spostando il suo significato rispetto all'Ultima Cena."
+image_subjects:
+  - en:The Feast in the House of Levi
+  - it:Paolo Veronese
+  - en:Paolo Veronese
+image:
+  key: 9bc95cc68e9d70ec77f5f791.webp
+  w: 800
+  h: 336
+  credit: Paolo Veronese
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg
+  article: en:The Feast in the House of Levi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.699Z

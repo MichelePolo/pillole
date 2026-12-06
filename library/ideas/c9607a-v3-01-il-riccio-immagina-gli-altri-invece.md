@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la recensione, il riccio non incontra davvero i suoi visitatori?
   a: Perché li immagina secondo i propri stati d'animo, senza incontrarli realmente quando arrivano.
+image_subjects:
+  - it:Riccio (animale)
+  - it:Tellegen
+  - it:Riccio
+image_miss: "voce inesistente: it:Riccio (animale) · pagina di disambiguazione: it:Tellegen · pagina di disambiguazione: it:Riccio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.779Z

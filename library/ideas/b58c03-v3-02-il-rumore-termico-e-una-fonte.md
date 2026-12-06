@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il rumore termico può essere considerato utile e non solo un disturbo?
   a: Perché contiene informazioni fisiche, come la temperatura di un conduttore o il segnale cosmico studiato dai radioastronomi.
+image_subjects:
+  - it:Rumore termico
+  - en:Johnson–Nyquist noise
+  - en:Cosmic microwave background
+image:
+  key: 9402c3a4253f312d7d33ba3f.webp
+  w: 800
+  h: 285
+  credit: Em3rgent0rdr
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Oscilloscope-setup-johnson-noise.svg
+  article: en:Johnson–Nyquist noise
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.985Z

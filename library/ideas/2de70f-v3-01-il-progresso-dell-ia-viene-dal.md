@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché AlphaGo ha vinto, secondo l'autore, se non grazie alla sola crescita della potenza dei processori?
   a: Perché i ricercatori hanno combinato nuovi metodi di apprendimento automatico con algoritmi di gioco standard, usando le risorse in modo più efficace.
+image_subjects:
+  - en:AlphaGo
+  - it:AlphaGo
+  - en:Go (gioco)
+image_miss: "voce senza immagine libera: en:AlphaGo, e voce senza immagine libera: it:AlphaGo · voce senza immagine libera: it:AlphaGo, e voce senza immagine libera: en:AlphaGo · voce inesistente: en:Go (gioco)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.766Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali indizi suggeriscono che una richiesta sia la causa di un'azione quotidiana?
   a: La dipendenza controfattuale dell'azione dalla richiesta, la sua variazione con il contenuto della richiesta e il fatto che la richiesta aumenti la probabilità dell'azione.
+image_subjects:
+  - it:Causalità
+  - it:Libero arbitrio
+  - it:Torta
+image:
+  key: 58a573e431d38fee3c3c29ef.webp
+  w: 800
+  h: 533
+  credit: Fir0002
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg
+  article: it:Torta
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

@@ -22,6 +22,18 @@ quiz:
   a: Perché una persona che vagliava, infiltrava e bloccava le manipolazioni valeva più degli algoritmi, che non le riconoscevano.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Digg
+  - en:Craigslist
+  - it:Moderazione
+image:
+  key: a09d0a4aa241f881aaa217fe.webp
+  w: 800
+  h: 426
+  credit: Digg
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Digg_logo_2025.svg
+  article: en:Digg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

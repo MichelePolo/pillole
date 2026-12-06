@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la filosofia della storia dalla filosofia della storiografia?
   a: La prima riflette sulla natura e la direzione dei processi storici, la seconda sull'esame filosofico dello studio della storia.
+image_subjects:
+  - it:Georg Wilhelm Friedrich Hegel
+  - it:Filosofia della storia
+image:
+  key: 640c4340b51b177d00004d57.webp
+  w: 800
+  h: 1008
+  credit: Jakob Schlesinger
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg
+  article: it:Georg Wilhelm Friedrich Hegel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.829Z

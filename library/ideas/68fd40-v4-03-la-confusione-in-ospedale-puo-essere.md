@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede spesso agli anziani che sviluppano confusione in ospedale?
   a: Lo stato di confusione è frequente e tende a scomparire quando tornano nel proprio ambiente.
+image_subjects:
+  - en:Delirium
+  - it:Delirium
+  - en:Hospital
+image:
+  key: fcf8c1e5c4e4d1584baef86d.webp
+  w: 800
+  h: 557
+  credit: H501zalc
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg
+  article: en:Hospital
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.344Z

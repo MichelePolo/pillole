@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché due occorrenze della stessa parola possono avere vettori diversi in un modello contestuale?
   a: Perché il vettore viene calcolato in base alla frase in cui la parola compare, quindi tiene conto del contesto.
+image_subjects:
+  - en:Word embedding
+  - en:ELMo
+image:
+  key: 93923eae6389d88b294d4c4d.webp
+  w: 800
+  h: 748
+  credit: Fschwarzentruber
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg
+  article: en:Word embedding
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.146Z

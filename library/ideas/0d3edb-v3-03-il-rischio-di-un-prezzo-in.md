@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un prezzo in euro convenzionale può risultare ingannevole?
   a: Perché la valuta si acquista con sconti e promozioni diversi, quindi il prezzo pieno può superare sistematicamente la spesa effettiva.
+image_subjects:
+  - en:Microtransaction
+  - en:Virtual currency
+image_miss: "voce senza immagine libera: en:Microtransaction · voce senza immagine libera: en:Virtual currency"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.110Z

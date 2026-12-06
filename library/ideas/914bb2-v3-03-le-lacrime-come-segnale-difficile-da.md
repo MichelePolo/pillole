@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le lacrime potrebbero essere percepite come un segnale affidabile?
   a: Perché sono difficili da produrre a comando, a differenza di espressioni del viso o tono della voce.
+image_subjects:
+  - it:Pianto
+  - en:Crying
+  - it:Evoluzione biologica
+image:
+  key: 48f1781584cbe99cddeda537.webp
+  w: 800
+  h: 600
+  credit: Crimfants
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Crying-girl.jpg
+  article: en:Crying
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

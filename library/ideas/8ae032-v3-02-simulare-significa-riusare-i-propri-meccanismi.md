@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché una simulazione mentale è uno stato 'finto' e non reale?
   a: Perché il meccanismo cognitivo viene riutilizzato fuori linea, cioè non per la sua funzione primaria di guidare l'azione.
+image_subjects:
+  - en:Simulation theory (philosophy of mind)
+  - it:Cognizione
+  - en:Cognition
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.236Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia per l'erede se le plusvalenze vengono tassate alla morte del proprietario?
   a: Il valore stimato alla morte diventa il nuovo costo di partenza, quindi la tassa successiva riguarda solo il guadagno ulteriore.
+image_subjects:
+  - it:Plusvalenza
+  - it:Imposta di successione
+image_miss: "it:Plusvalenza: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Imposta di successione, e voce senza immagine libera: en:Inheritance tax"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.850Z

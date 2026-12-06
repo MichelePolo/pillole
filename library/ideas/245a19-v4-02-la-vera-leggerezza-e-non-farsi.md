@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando una scrittura leggera perde la sua qualità più alta, secondo questa idea?
   a: Quando il lettore avverte lo sforzo che la sostiene, cioè quando si fa sentire.
+image_subjects:
+  - it:Pier Paolo Pasolini
+  - it:Gabriele Baldini
+  - en:Feather
+image:
+  key: 159b84689dae2cedf066a7b2.webp
+  w: 800
+  h: 1076
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://it.wikipedia.org/wiki/File:Pier_Paolo_Pasolini2.jpg
+  article: it:Pier Paolo Pasolini
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che senso il cerchio di Circle Limit IV rappresenta uno spazio iperbolico?
   a: Perché le figure rimpiccioliscono verso il bordo come se lo spazio fosse curvo negativamente, con rette parallele che divergono, mentre il bordo resta irraggiungibile.
+image_subjects:
+  - en:Circle Limit III
+  - en:Hyperbolic geometry
+  - it:M. C. Escher
+image:
+  key: 8d478e6bdaabaa217d011946.webp
+  w: 800
+  h: 800
+  credit: Vladimir0987
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Hyperbolic.svg
+  article: en:Hyperbolic geometry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.869Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Secondo gli esperimenti su VisualBERT, quale configurazione conta di più?
   a: Integrare le informazioni visive presto nei livelli del transformer e pre-addestrare sul dataset di didascalie.
+image_subjects:
+  - en:VisualBERT
+  - en:BERT (language model)
+  - en:Multimodal learning
+image_miss: "voce inesistente: en:VisualBERT · voce senza immagine libera: en:BERT (language model), e voce senza immagine libera: it:BERT · voce senza immagine libera: en:Multimodal learning"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.725Z
