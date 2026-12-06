@@ -103,6 +103,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           if [ ! -s "$RUNNER_TEMP/queue.txt" ]; then echo "Nessun articolo nuovo." | tee "$RUNNER_TEMP/distill.log"; exit 0; fi
+          # Senza pipefail l'esito sarebbe quello di tee: un batch fallito passerebbe per riuscito.
+          set -o pipefail
           token=$(openssl rand -hex 16)
           echo "::stop-commands::$token"
           npm run -s distill -- --batch "$RUNNER_TEMP/queue.txt" 2>&1 | tee "$RUNNER_TEMP/distill.log"
