@@ -57,6 +57,22 @@ test('crediti: le formule fisse di Commons lasciano solo il nome', () => {
   for (const [raw, want] of cases) assert.equal(cleanCredit(raw), want, raw);
 });
 
+test('crediti: il modello «Unknown author» di Commons, anche incollato o ripetuto', () => {
+  const cases: [string, string][] = [
+    ['Unknown authorUnknown author', 'Autore sconosciuto'],
+    ['<span>Unknown</span><span>author</span>', 'Autore sconosciuto'],
+    ['Unknown photographer, 1906', 'Autore sconosciuto, 1906'],
+    ['Bundesarchiv / Unknown authorUnknown author / CC-BY-SA 3.0', 'Bundesarchiv / Autore sconosciuto / CC-BY-SA 3.0'],
+    // come erano salvati prima di questa regola
+    ['Autore sconosciutoauthor Autore sconosciutoauthor', 'Autore sconosciuto'],
+    ['Autore sconosciutoAutore sconosciutoartist', 'Autore sconosciuto'],
+    ['Anonymous Autore sconosciutoauthor', 'Autore sconosciuto'],
+    ['Autore sconosciutoauthor Autore sconosciutoauthor or not provided', 'Autore sconosciuto'],
+    ['Autore sconosciutophotographer, Bell Telephone Laboratories', 'Autore sconosciuto, Bell Telephone Laboratories'],
+  ];
+  for (const [raw, want] of cases) assert.equal(cleanCredit(raw), want, raw);
+});
+
 test('crediti: niente indirizzi email, e riapplicare la pulizia non cambia nulla', () => {
   assert.equal(cleanCredit('© 2010 by Tomasz Sienicki [user: tsca , mail: nome at esempio.com]'), '© 2010 by Tomasz Sienicki');
   for (const t of ['Autore sconosciuto', 'Bundesarchiv, Bild 183 / Autore sconosciuto / CC-BY-SA 3.0', 'Fotografo Autore sconosciuto', 'Booyabazooka'])

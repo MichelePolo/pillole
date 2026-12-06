@@ -27,7 +27,7 @@ image:
   key: 077acb6f38dc3b2e1651270e.webp
   w: 800
   h: 1203
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg
   article: en:Surya

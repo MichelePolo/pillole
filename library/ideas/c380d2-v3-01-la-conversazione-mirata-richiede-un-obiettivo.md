@@ -26,7 +26,7 @@ image:
   key: ad1f455c2b81670705861cbb.webp
   w: 751
   h: 487
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
   article: en:Chatbot

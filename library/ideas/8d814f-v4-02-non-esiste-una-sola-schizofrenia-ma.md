@@ -27,7 +27,7 @@ image:
   key: be4f6588aab541eef6b91133.webp
   w: 437
   h: 600
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Eugen_Bleuler.png
   article: en:Eugen Bleuler

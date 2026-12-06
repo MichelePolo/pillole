@@ -27,7 +27,7 @@ image:
   key: 442a0525b6920d7514417c6f.webp
   w: 800
   h: 1117
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Borametz,_or_the_Vegetable_Lamb_of_Tartary_(cropped).jpg
   article: en:Vegetable Lamb of Tartary

@@ -28,7 +28,7 @@ image:
   key: 741c552fd4760ca9e27889db.webp
   w: 800
   h: 1112
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp
   article: en:Frantz Fanon

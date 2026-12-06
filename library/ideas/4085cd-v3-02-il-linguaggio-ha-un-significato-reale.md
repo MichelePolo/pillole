@@ -27,7 +27,7 @@ image:
   key: da7bb109b79ba090b7cb7fac.webp
   w: 800
   h: 819
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%E6%9E%97%E7%BE%85%E5%B1%B1_%E5%83%8F.jpg
   article: en:Hayashi Razan

@@ -27,7 +27,7 @@ image:
   key: a5362cbd74d2accb21f9f5b1.webp
   w: 800
   h: 600
-  credit: Autore sconosciutoAutore sconosciutoartist
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tragic_comic_masks_-_roman_mosaic.jpg
   article: it:Teatro

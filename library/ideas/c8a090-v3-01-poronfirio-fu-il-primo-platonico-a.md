@@ -27,7 +27,7 @@ image:
   key: 440f8057c3b2ebf365f5401c.webp
   w: 800
   h: 968
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Portrait_of_Porphyry_of_Tyre_from_Les_vrais_pourtraits_et_vies_des_hommes_illustres_grecz,_latins_et_payens.jpg
   article: en:Porphyry of Tyre

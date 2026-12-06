@@ -28,7 +28,7 @@ image:
   key: dbd97d70b42f41d371c930c9.webp
   w: 800
   h: 1199
-  credit: Autore sconosciutophotographer, Bell Telephone Laboratories
+  credit: Autore sconosciuto, Bell Telephone Laboratories
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg
   article: en:Claude Shannon

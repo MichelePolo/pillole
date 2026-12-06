@@ -26,7 +26,7 @@ image:
   key: 664ff8eefcdb818bb39e2476.webp
   w: 437
   h: 592
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hilbert.jpg
   article: en:David Hilbert

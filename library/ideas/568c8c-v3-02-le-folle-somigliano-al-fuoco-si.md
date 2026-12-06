@@ -26,7 +26,7 @@ image:
   key: dcec6907d9369edbf801a4ff.webp
   w: 800
   h: 873
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: CC BY-SA 3.0 nl
   page: https://commons.wikimedia.org/wiki/File:Elias_Canetti_2.jpg
   article: en:Elias Canetti

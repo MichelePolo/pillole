@@ -26,7 +26,7 @@ image:
   key: 49d0ec494a8acdeecc6bc793.webp
   w: 397
   h: 618
-  credit: Anonymous Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chapbook_Jack_the_Giant_Killer.jpg
   article: en:Chapbook

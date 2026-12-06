@@ -27,7 +27,7 @@ image:
   key: e32c68c1dbcbeac1a4a9c196.webp
   w: 782
   h: 1049
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:BNF_Fr_4274_8v_knight_detail.jpg
   article: en:Feudalism

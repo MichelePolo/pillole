@@ -24,7 +24,7 @@ image:
   key: ba1d7c782be6510450d8fea9.webp
   w: 600
   h: 824
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:George_Miller_Beard.jpg
   article: en:George Miller Beard

@@ -25,7 +25,7 @@ image:
   key: 2d629769dc96e2fdd1eb8d61.webp
   w: 800
   h: 1647
-  credit: Autore sconosciutoAutore sconosciutoartist
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hermes_Musei_Capitolini_MC60.jpg
   article: it:Ermeneutica

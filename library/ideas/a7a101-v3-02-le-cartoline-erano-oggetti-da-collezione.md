@@ -28,7 +28,7 @@ image:
   key: db804cb8dccb5c81304fb421.webp
   w: 637
   h: 480
-  credit: Autore sconosciutoauthor.
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg
   article: en:Postcard

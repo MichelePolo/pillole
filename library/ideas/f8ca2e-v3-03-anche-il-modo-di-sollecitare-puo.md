@@ -26,7 +26,7 @@ image:
   key: 59ec3d537efe50f9ad31fd8b.webp
   w: 800
   h: 533
-  credit: Autore sconosciutophotographer
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Woman_talking_on_phone_(1).jpg
   article: en:Telemarketing

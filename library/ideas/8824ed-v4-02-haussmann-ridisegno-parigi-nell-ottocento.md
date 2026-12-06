@@ -25,7 +25,7 @@ image:
   key: 6409624301811f21b4801b2b.webp
   w: 800
   h: 1098
-  credit: Autore sconosciutoAutore sconosciuto. Stitch and restoration by Jebulon
+  credit: Autore sconosciuto. Stitch and restoration by Jebulon
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Georges-Eug%C3%A8ne_Haussmann_-_BNF_Gallica.jpg
   article: it:Barone Haussmann

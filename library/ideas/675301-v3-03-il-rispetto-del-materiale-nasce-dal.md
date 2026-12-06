@@ -27,7 +27,7 @@ image:
   key: c0918980dc46ed3504351f32.webp
   w: 800
   h: 1119
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Benjamin_Britten_(1).jpg
   article: en:A Boy Was Born

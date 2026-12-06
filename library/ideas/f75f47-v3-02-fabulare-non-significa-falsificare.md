@@ -25,7 +25,7 @@ image:
   key: 9313d793fc9597acfc436c63.webp
   w: 800
   h: 488
-  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  credit: Autore sconosciuto
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:DokuFest_logo.svg
   article: en:Dokufest

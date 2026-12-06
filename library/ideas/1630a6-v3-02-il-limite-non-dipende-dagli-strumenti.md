@@ -29,7 +29,7 @@ image:
   key: 9d1e1fb4bd6de0c220bc2ba5.webp
   w: 497
   h: 789
-  credit: Bundesarchiv, Bild 183-R57262 / Autore sconosciutoauthor Autore sconosciutoauthor / CC-BY-SA 3.0
+  credit: Bundesarchiv, Bild 183-R57262 / Autore sconosciuto / CC-BY-SA 3.0
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild183-R57262,_Werner_Heisenberg.jpg
   article: en:Uncertainty principle
