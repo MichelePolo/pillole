@@ -3,3 +3,6 @@ node_modules/
 # Testi completi delle fonti: restano sul tuo disco, non nel repository.
 library/sources/
 .playwright-mcp/
+prototipi/
+# Immagini scaricate da Wikimedia, in attesa di essere caricate nell'archivio.
+.cache/
