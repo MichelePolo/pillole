@@ -50,9 +50,13 @@ export function licenseOk(code: string, categories: readonly string[]): boolean 
 }
 
 // PEGI 3: Commons cataloga con precisione nudi, cadaveri e violenza; queste categorie bastano a
-// scartare l'immagine prima di scaricarla. Il resto lo guarda la revisione delle immagini.
-const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|erotic|sexual|pornograph|\bcorpses?\b|dead bodies|cadaver|\bgore\b|wounds?\b|injur(ed|ies|y)\b|execution|massacre|atrocit|lynching|autops/i;
-export const unsafeCategory = (categories: readonly string[]) => categories.find((c) => UNSAFE.test(c));
+// scartare una foto prima di scaricarla. Il resto lo guarda la revisione delle immagini.
+// Le opere d'arte no: dipinti, sculture e affreschi noti non si censurano per nudo o violenza
+// (decisione di Michele del 6 dicembre 2026, a proposito della Venere di Botticelli).
+const ARTWORK = /PD-Art|\bpaintings?\b|sculptures?\b|statues?\b|fresco(e?s)?\b|artworks?\b|drawings by|engravings|mosaics?\b|altarpieces?|Google Art Project/i;
+export const isArtwork = (categories: readonly string[]) => categories.some((c) => ARTWORK.test(c));
+const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|erotic|\bsexual\b|pornograph|\bcorpses?\b|dead bodies|cadaver|\bgore\b|wounds?\b|injur(ed|ies|y)\b|execution|massacre|atrocit|lynching|autops/i;
+export const unsafeCategory = (categories: readonly string[]) => (isArtwork(categories) ? undefined : categories.find((c) => UNSAFE.test(c)));
 
 const plain = (html: string) =>
   html

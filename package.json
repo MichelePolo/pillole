@@ -17,7 +17,8 @@
     "stats": "tsx src/review.ts --stats",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test src/*.test.ts",
-    "images": "tsx src/images-cli.ts"
+    "images": "tsx src/images-cli.ts",
+    "images:sheets": "tsx src/images-sheets.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",

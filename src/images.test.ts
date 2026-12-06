@@ -19,7 +19,12 @@ test('PEGI: le categorie di Commons su nudi e violenza scartano l’immagine', (
   assert.ok(unsafeCategory(['Category:Beach nudity in Germany']));
   assert.ok(unsafeCategory(['Category:Nude standing men']));
   assert.ok(unsafeCategory(['Category:Dead bodies in Ukraine']));
+  assert.ok(unsafeCategory(['Category:Sexual violence']));
+  assert.equal(unsafeCategory(['Category:Bisexual community']), undefined); // non è contenuto sessuale
   assert.equal(unsafeCategory(['Category:Portrait paintings by Lavinia Fontana', 'Category:Renaissance']), undefined);
+  // le opere d'arte non si censurano: la Venere di Botticelli resta
+  assert.equal(unsafeCategory(['Category:The Birth of Venus (Botticelli)', 'Category:Nude women in paintings', 'Category:PD-Art (PD-old-100)']), undefined);
+  assert.equal(unsafeCategory(['Category:Nude sculptures in Florence']), undefined);
 });
 
 test('crediti ripuliti', () => {

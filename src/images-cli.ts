@@ -9,11 +9,10 @@ import Anthropic from '@anthropic-ai/sdk';
 import { costUsd, IDEAS_DIR, MODEL } from './config.js';
 import { resolveImage, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
-import { uploadImages } from './images-upload.js';
+import { IMAGES_CACHE, uploadImages } from './images-upload.js';
 import { loadIdeas, setFrontKeys, type IdeaFile } from './markdown.js';
 import { loadReviews, publishedIdeas } from './reviews.js';
 
-export const IMAGES_CACHE = path.resolve('.cache/images');
 
 const { values } = parseArgs({
   options: {
@@ -21,12 +20,30 @@ const { values } = parseArgs({
     limit: { type: 'string' },
     sync: { type: 'boolean', default: false }, // API sincrona invece del batch: per poche idee
     retry: { type: 'boolean', default: false }, // riprova le idee con image_miss
+    force: { type: 'boolean', default: false }, // con --ids: rifà l'immagine anche se c'è già (stessi soggetti)
+    dedupe: { type: 'boolean', default: false }, // rifà le idee la cui immagine è un doppione (vedi taken)
     'dry-run': { type: 'boolean', default: false }, // non tocca le idee e non carica niente
     'no-upload': { type: 'boolean', default: false }, // tiene le immagini in .cache/images
     report: { type: 'string' }, // file JSON con l'esito di ogni idea
     model: { type: 'string', default: MODEL },
+    reject: { type: 'string' }, // id separati da virgole: immagini tolte in revisione
+    reason: { type: 'string', default: 'tolta in revisione' },
   },
 });
+
+// La revisione toglie un'immagine (non pertinente, brutta, non adatta a tutti): l'idea resta senza,
+// con il motivo in image_miss, e i giri successivi non la ritentano (se non con --retry).
+if (values.reject) {
+  const ids = new Set(values.reject.split(',').map((s) => s.trim()).filter(Boolean));
+  const found = (await loadIdeas()).filter((i) => ids.has(i.meta.id));
+  for (const i of found) {
+    const file = path.join(IDEAS_DIR, i.path);
+    await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image: undefined, image_miss: values.reason }));
+  }
+  const missing = [...ids].filter((id) => !found.some((i) => i.meta.id === id));
+  console.log(`${found.length} immagini tolte${missing.length ? ` · id non trovati: ${missing.join(', ')}` : ''}`);
+  process.exit(missing.length ? 1 : 0);
+}
 const model = values.model!;
 const dry = values['dry-run'];
 if (!dry && !values['no-upload'] && !process.env.IMAGES_UPLOAD_TOKEN) {
@@ -34,7 +51,8 @@ if (!dry && !values['no-upload'] && !process.env.IMAGES_UPLOAD_TOKEN) {
   process.exit(1);
 }
 
-let ideas = publishedIdeas(await loadIdeas(), await loadReviews());
+const all = publishedIdeas(await loadIdeas(), await loadReviews()).sort((a, b) => a.meta.created.localeCompare(b.meta.created) || a.meta.id.localeCompare(b.meta.id));
+let ideas = all;
 if (values.ids) {
   const want = new Set(values.ids.split(',').map((s) => s.trim()));
   ideas = ideas.filter((i) => want.has(i.meta.id));
@@ -92,6 +110,34 @@ if (chunks.length) {
 }
 
 // --- 2. immagini -------------------------------------------------------------------------
+// Un'immagine che si ripete non aiuta a ricordare: idee sorelle (stessa fonte) con la stessa
+// immagine sarebbero card consecutive uguali. Quindi un file al massimo una volta per fonte e
+// MAX_REUSE volte in tutta la biblioteca; se la prima voce dà un doppione si prova la seguente.
+const MAX_REUSE = 3;
+const usage = new Map<string, string[]>(); // file → idee che lo usano, in ordine di creazione
+for (const i of all) if (i.meta.image) usage.set(i.meta.image.key, [...(usage.get(i.meta.image.key) ?? []), i.meta.id]);
+const sourceOf = new Map(all.map((i) => [i.meta.id, i.meta.source.id]));
+const release = (key: string | undefined, id: string) => key && usage.set(key, (usage.get(key) ?? []).filter((x) => x !== id));
+function taken(key: string, idea: IdeaFile): string | null {
+  const users = (usage.get(key) ?? []).filter((id) => id !== idea.meta.id);
+  if (users.some((id) => sourceOf.get(id) === idea.meta.source.id)) return "già usata da un'idea della stessa fonte";
+  if (users.length >= MAX_REUSE) return `già usata da ${users.length} idee`;
+  return null;
+}
+// Con --dedupe: le idee che, in ordine di creazione, arrivano dopo un'altra con lo stesso file.
+const redo = new Set<string>();
+if (values.dedupe) {
+  const seen = new Map<string, string[]>();
+  for (const i of all) {
+    const key = i.meta.image?.key;
+    if (!key) continue;
+    const before = seen.get(key) ?? [];
+    if (before.some((id) => sourceOf.get(id) === i.meta.source.id) || before.length >= MAX_REUSE) redo.add(i.meta.id);
+    else seen.set(key, [...before, i.meta.id]);
+  }
+  console.log(`Doppioni da rifare: ${redo.size}`);
+}
+
 interface Outcome { id: string; title: string; context?: string; subjects: string[]; image?: ImageMeta; miss?: string; tried: string[]; warnings: string[] }
 const report: Outcome[] = [];
 await mkdir(IMAGES_CACHE, { recursive: true });
@@ -102,9 +148,10 @@ for (const idea of ideas) {
   const subs = subjects.get(idea.meta.id);
   if (!subs) continue; // la scelta dei soggetti è fallita: si riprova la prossima volta
   const fresh = !idea.meta.image_subjects;
-  const pending = fresh || (!idea.meta.image && (!idea.meta.image_miss || values.retry));
+  const pending = fresh || redo.has(idea.meta.id) || (values.force && !!values.ids) || (!idea.meta.image && (!idea.meta.image_miss || values.retry));
   const out: Outcome = { id: idea.meta.id, title: idea.title, context: idea.meta.context, subjects: subs, image: idea.meta.image, miss: idea.meta.image_miss, tried: [], warnings: [] };
   if (pending) {
+    release(idea.meta.image?.key, idea.meta.id);
     out.image = undefined;
     out.miss = subs.length ? undefined : 'nessun soggetto adatto';
     for (const s of subs) {
@@ -113,8 +160,14 @@ for (const idea of ideas) {
         out.tried.push(r.miss);
         continue;
       }
+      const why = taken(r.meta.key, idea);
+      if (why) {
+        out.tried.push(`${s}: immagine ${why}`);
+        continue;
+      }
       out.image = r.meta;
       out.warnings = r.warnings;
+      usage.set(r.meta.key, [...(usage.get(r.meta.key) ?? []), idea.meta.id]);
       await writeFile(path.join(IMAGES_CACHE, r.meta.key), r.bytes);
       break;
     }
