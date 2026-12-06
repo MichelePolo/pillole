@@ -22,6 +22,18 @@ quiz:
   a: La distinzione tra semplice accesso ai dati e interazione con l'informazione, cioè tra dati e conoscenza.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Telephone directory
+  - it:Telefono
+  - en:J. C. R. Licklider
+image:
+  key: fe3f0b3fcec52c4433d0500a.webp
+  w: 800
+  h: 450
+  credit: ProjectManhattan
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Singapore_Yellow_Pages_2.jpg
+  article: en:Telephone directory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.668Z

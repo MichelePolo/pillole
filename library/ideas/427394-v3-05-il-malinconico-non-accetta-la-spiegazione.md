@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché il malinconico viene spesso accusato di disprezzare l'intelletto?
   a: Perché diffida delle spiegazioni definitive e rifiuta una visione rassicurante delle cose, mettendo in dubbio il sapere dominante.
+image_subjects:
+  - it:Illuminismo
+  - en:Melencolia I
+image:
+  key: f3765994bf64d79c41822d0d.webp
+  w: 800
+  h: 527
+  credit: Charles Gabriel Lemonnier
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Salon_de_Madame_Geoffrin.jpg
+  article: it:Illuminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.992Z

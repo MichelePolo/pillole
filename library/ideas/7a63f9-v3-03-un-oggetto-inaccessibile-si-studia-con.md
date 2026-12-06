@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la strategia usata dai matematici per capire oggetti di dimensione molto alta che non si possono visualizzare?
   a: Generalizzare concetti spaziali familiari di due e tre dimensioni in modo che restino collegati all'intuizione.
+image_subjects:
+  - en:Hypercube
+  - en:Dimension
+  - en:Topology
+image:
+  key: 89aad57bf2bd0f3797d7ff4a.webp
+  w: 800
+  h: 889
+  credit: AquitaneHungerForce
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Hexahedron.svg
+  article: en:Hypercube
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

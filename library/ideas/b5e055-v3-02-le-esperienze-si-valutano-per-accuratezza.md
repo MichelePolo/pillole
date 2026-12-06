@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: In che senso le esperienze sono simili alle credenze secondo la concezione delle condizioni di accuratezza?
   a: Entrambe possono essere valutate come accurate o inaccurate, cioè vere o false, a differenza dei desideri.
+image_subjects:
+  - en:Susanna Siegel
+  - it:Percezione
+image:
+  key: 901571e0815f9bc57d2e3794.webp
+  w: 800
+  h: 460
+  credit: Deutsche Fotothek
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0006291_Geometrie_%5E_Mathematik_%5E_Vermessung_%5E_Jakobsstab.jpg
+  article: it:Percezione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.018Z

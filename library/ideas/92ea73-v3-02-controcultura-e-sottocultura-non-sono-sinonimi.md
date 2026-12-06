@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra controcultura e sottocultura secondo la distinzione proposta?
   a: La controcultura vuole rivoltarsi contro il dominio, mentre la sottocultura è una nicchia che può essere pacificata.
+image_subjects:
+  - it:Controcultura
+  - it:Sottocultura
+  - it:Punk
+image:
+  key: 6412301c138a0c8082fd4aa0.webp
+  w: 800
+  h: 795
+  credit: By S.Sgt. Albert R. Simpson. Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for O…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:A_female_demonstrator_offers_a_flower_to_military_police_on_guard_at_the_Pentagon_during_an_anti-Vietnam_demonstration._Arlington,_Virginia,_USA.jpg
+  article: en:Counterculture
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il riduzionismo non è sempre utile per spiegare fenomeni come le elezioni?
   a: Perché discipline come economia, psicologia e scienza politica hanno già strumenti adatti a quei fenomeni, e scendere agli atomi non aggiungerebbe nulla di utile.
+image_subjects:
+  - it:Riduzionismo
+  - en:Reductionism
+  - it:Fisica
+image:
+  key: 9f71caff4c84fbf20c2ae3bc.webp
+  w: 800
+  h: 796
+  credit: A. Konby (?)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Digesting_Duck.jpg
+  article: en:Reductionism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

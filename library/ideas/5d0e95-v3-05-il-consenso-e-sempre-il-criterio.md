@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché il GDPR richiede un consenso più specifico per alcuni dati sanitari?
   a: Perché i dati sensibili, come quelli sulla salute o genetici, comportano rischi maggiori, quindi il consenso deve essere specifico ed esplicito.
+image_subjects:
+  - it:Regolamento generale sulla protezione dei dati
+  - en:General Data Protection Regulation
+image_miss: "it:Regolamento generale sulla protezione dei dati: immagine già usata da 8 idee · en:General Data Protection Regulation: immagine già usata da 8 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Chi partecipava, secondo il testo, alla rete di prestiti medievali?
   a: Persone comuni, non solo mercanti e banchieri.
+image_subjects:
+  - it:Microcredito
+  - en:Microcredit
+  - it:Notaio
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.977Z

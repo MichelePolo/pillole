@@ -22,6 +22,17 @@ quiz:
   a: Perché tale opinione non è rilevante per la sua competenza e per il suo lavoro scientifico.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Libertà accademica
+  - it:Libertà di espressione
+image:
+  key: 29882597ab5242ae607ae37c.webp
+  w: 800
+  h: 634
+  credit: FDR Presidential Library & Museum
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR_(27758131387).jpg
+  article: it:Libertà di parola
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.864Z

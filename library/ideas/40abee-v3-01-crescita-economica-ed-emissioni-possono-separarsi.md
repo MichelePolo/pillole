@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che crescita economica ed emissioni si stanno disaccoppiando?
   a: Significa che l'economia può crescere mentre le emissioni di CO₂ diminuiscono, cosa che in passato avveniva quasi solo durante le crisi.
+image_subjects:
+  - en:Coal
+  - it:Anidride carbonica
+  - it:Energia rinnovabile
+image:
+  key: 50fedd1633d939ed80ca8ff9.webp
+  w: 800
+  h: 533
+  credit: Amcyrus2012
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Bituminous_Coal.JPG
+  article: en:Coal
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.083Z

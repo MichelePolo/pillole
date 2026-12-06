@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un approccio prestazionale e uno prescrittivo nella gestione del rischio?
   a: Quello prestazionale fissa il risultato da raggiungere, mentre quello prescrittivo impone il modo in cui ottenerlo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

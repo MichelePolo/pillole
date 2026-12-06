@@ -22,6 +22,10 @@ quiz:
   a: Perché un farmaco basato su un solo meccanismo può non funzionare allo stesso modo per uomini e donne, e così molte terapie falliscono.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Sex differences in the human brain
+  - it:Estradiolo
+image_miss: "voce inesistente: en:Sex differences in the human brain · it:Estradiolo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.878Z

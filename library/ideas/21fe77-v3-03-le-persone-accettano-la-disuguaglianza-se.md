@@ -22,6 +22,11 @@ quiz:
   a: La percezione che il gioco sia equo, cioè che le regole non siano truccate e le opportunità restino aperte.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Fluid dynamics
+  - it:Fiume
+  - en:Vascular system
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

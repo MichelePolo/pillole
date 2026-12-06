@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché IAF è veloce nella generazione mentre MAF è lento?
   a: In IAF gli elementi si calcolano indipendentemente e in parallelo, mentre in MAF la generazione procede in sequenza.
+image_subjects:
+  - en:Flow-based generative model
+image_miss: "voce senza immagine libera: en:Flow-based generative model"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.157Z

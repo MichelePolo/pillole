@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'argomento di Descartes sull'affidabilità delle intuizioni è considerato circolare?
   a: Perché cerca di dedurre che tutte le intuizioni sono vere a partire da premesse intuite, presupponendo ciò che vuole dimostrare.
+image_subjects:
+  - it:René Descartes
+  - en:Cartesian circle
+image:
+  key: 415ec8397a63bcd132af3c29.webp
+  w: 800
+  h: 979
+  credit: Da Frans Hals
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg
+  article: it:Cartesio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.370Z

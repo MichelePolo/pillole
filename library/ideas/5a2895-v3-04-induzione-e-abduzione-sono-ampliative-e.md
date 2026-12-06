@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che senso induzione e abduzione differiscono dalla deduzione quanto alla certezza?
   a: Le premesse rendono la conclusione solo più o meno probabile, senza garantirne la verità, mentre nella deduzione valida la verità è garantita.
+image_subjects:
+  - en:Inductive reasoning
+  - en:Abductive reasoning
+image:
+  key: 579616d78c389f0baf9490dd.webp
+  w: 800
+  h: 770
+  credit: Salnitrum
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Schema_Deduzione_Induzione.png
+  article: it:Induzione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.071Z

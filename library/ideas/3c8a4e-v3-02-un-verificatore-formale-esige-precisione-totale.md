@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché un verificatore formale come Lean non accetta frasi del tipo «si verifica facilmente»?
   a: Perché richiede che ogni passaggio sia esplicitato in modo preciso, senza affidarsi all'intuizione o alla facilità percepita da un lettore umano.
+image_subjects:
+  - en:Lean (proof assistant)
+  - en:Formal verification
+image:
+  key: 6196585deb6f771ba95fb6c8.webp
+  w: 800
+  h: 384
+  credit: Lean
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
+  article: en:Lean (proof assistant)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.728Z

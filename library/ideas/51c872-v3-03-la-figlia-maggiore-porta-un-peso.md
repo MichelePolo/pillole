@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, il ruolo della figlia maggiore può ostacolare la cura di sé?
   a: Perché le viene chiesto di fare da terzo genitore fin dall'infanzia, anteponendo i bisogni di fratelli e famiglia ai propri.
+image_subjects:
+  - it:Igbo (popolo)
+  - it:Primogenitura
+  - it:Famiglia
+image:
+  key: f108c29d283c57c04bb1e429.webp
+  w: 800
+  h: 531
+  credit: Jerry Emeka Obi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Igbo_family_in_traditional_attire.jpg
+  article: it:Igbo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

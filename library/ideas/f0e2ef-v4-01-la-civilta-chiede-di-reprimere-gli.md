@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Freud, la civiltà produce un malessere difficile da eliminare?
   a: Perché la società chiede conformità e repressione degli istinti, in conflitto con il desiderio di libertà individuale.
+image_subjects:
+  - it:Sigmund Freud
+  - en:Civilization and Its Discontents
+  - it:Il disagio della civiltà
+image:
+  key: d94bd2beb6195598396ab8ef.webp
+  w: 800
+  h: 584
+  credit: Foto H.-P.Haack
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Freud_Unbehagen_Kultur_1930.jpg
+  article: en:Civilization and Its Discontents
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.959Z

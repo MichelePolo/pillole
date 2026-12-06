@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa limita il numero di operazioni che un qubit può eseguire?
   a: Il tempo di coerenza, cioè il periodo in cui il qubit conserva il suo stato quantistico prima della decoerenza, rapportato alla durata di una singola operazione.
+image_subjects:
+  - en:Spin qubit
+  - en:Quantum decoherence
+  - it:Qubit
+image:
+  key: b57201ffcb61477c199527ed.webp
+  w: 800
+  h: 1342
+  credit: Belsazar
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DecoherenceQuantumClassical_en.svg
+  article: en:Quantum decoherence
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.449Z

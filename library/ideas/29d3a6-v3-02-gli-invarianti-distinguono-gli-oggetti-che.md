@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un invariante diverso tra due oggetti basta a dire che non sono equivalenti?
   a: Perché gli oggetti equivalenti condividono tutti gli invarianti, quindi una differenza esclude l'equivalenza.
+image_subjects:
+  - en:Invariant (mathematics)
+  - en:Scissors congruence
+image:
+  key: ea77fd00640cbb7a5aa9b4f6.webp
+  w: 800
+  h: 793
+  credit: Owen Jones , uploaded to the English Wikipedia by w:en:User:Dmharvey
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Wallpaper_group-p2-3.jpg
+  article: en:Invariant (mathematics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.251Z

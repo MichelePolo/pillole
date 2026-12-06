@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un'accuratezza complessiva elevata può essere fuorviante nel controllo qualità?
   a: Perché può nascondere falsi negativi, cioè difetti considerati conformi, che possono avere conseguenze gravi a seconda del prodotto.
+image_subjects:
+  - en:Confusion matrix
+  - en:Quality control
+  - en:Type I and type II errors
+image:
+  key: 7f47d46330318fa6d2f4b3e9.webp
+  w: 798
+  h: 800
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
+  article: en:Quality control
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.405Z

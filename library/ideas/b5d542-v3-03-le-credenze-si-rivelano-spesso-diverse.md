@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano gli studi di Nisbett e Wilson sulle spiegazioni che le persone danno delle proprie scelte?
   a: Che le persone spesso non identificano correttamente i fattori che hanno davvero influenzato le loro decisioni, soprattutto quelli inconsci.
+image_subjects:
+  - it:Introspezione
+  - en:Introspection
+image_miss: "voce senza immagine libera: it:Introspezione, e voce senza immagine libera: en:Introspection · voce senza immagine libera: en:Introspection, e voce senza immagine libera: it:Introspezione"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.366Z

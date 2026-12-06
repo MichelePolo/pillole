@@ -22,6 +22,10 @@ quiz:
   a: Perché l'agente può dedurre dagli esempi esistenti come implementare la stessa funzione in altri casi, usando il codice come guida.
 warnings:
   - titolo di 11 parole (max 8)
+image_subjects:
+  - en:Artificial intelligence
+  - it:Salvatore Sanfilippo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

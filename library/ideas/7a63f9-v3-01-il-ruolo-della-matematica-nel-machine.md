@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore sostiene che la matematica resti rilevante nel machine learning nonostante il predominio dell'approccio basato sulla scala?
   a: "Perché il suo ruolo si sta trasformando: passa dalle garanzie teoriche alla spiegazione a posteriori e alle scelte architetturali di alto livello."
+image_subjects:
+  - en:Machine learning
+  - en:Mathematics
+  - en:Symmetry
+image:
+  key: 70ea0fbf8afb4de31e94fc1f.webp
+  w: 800
+  h: 523
+  credit: MartinThoma
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Feed-forward-perceptron.svg
+  article: it:Apprendimento automatico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.385Z

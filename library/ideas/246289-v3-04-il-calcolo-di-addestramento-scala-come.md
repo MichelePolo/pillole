@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il calcolo di addestramento è circa sei volte il numero di parametri per token?
   a: Perché il passaggio in avanti costa circa due FLOP per parametro e quello all'indietro circa il doppio di quello in avanti.
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Large language model
+  - en:Floating-point arithmetic
+image:
+  key: 1bf9d23565a430e01fd69d2e.webp
+  w: 800
+  h: 842
+  credit: dvgodoy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
+  article: en:Transformer (deep learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

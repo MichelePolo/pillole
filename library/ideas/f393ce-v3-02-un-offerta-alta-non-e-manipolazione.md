@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Basta un prezzo d'offerta alto per parlare di manipolazione?
   a: "No: un'offerta alta diventa manipolazione solo se l'operatore non può fornire una legittima giustificazione economica."
+image_subjects:
+  - en:Market manipulation
+  - it:Mercato elettrico
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.275Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un cartone animato può essere più di un semplice intrattenimento?
   a: Perché può veicolare ideologie e visioni sociali, spesso senza che lo spettatore se ne accorga.
+image_subjects:
+  - en:Fantasia (1940 film)
+  - en:Walt Disney
+image_miss: "voce senza immagine libera: en:Fantasia (1940 film), e licenza non ammessa (Copyrighted): Fantasia_1940_bluray.png · en:Walt Disney: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.787Z

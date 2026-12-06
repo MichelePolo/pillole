@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo Ciucci, va conservato quando si protegge una specie dall'ibridazione?
   a: Il processo ecologico ed evolutivo che la specie rappresenta, non la sua purezza genetica.
+image_subjects:
+  - it:Lupo
+  - en:Gray wolf
+image:
+  key: 14f397724104e33dfa2439ba.webp
+  w: 800
+  h: 863
+  credit: "[1]"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:European_grey_wolf_in_Prague_zoo_2.jpg
+  article: it:Canis lupus
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.149Z

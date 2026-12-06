@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa sostiene l'autore sulle mappe geografiche?
   a: Che non sono neutrali ma frutto di una visione politica, e possono cancellare la storia di un territorio.
+image_subjects:
+  - it:Cartografia
+  - en:Map
+  - en:Eyal Weizman
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.674Z

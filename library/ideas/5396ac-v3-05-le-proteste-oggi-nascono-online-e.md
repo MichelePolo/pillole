@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, i movimenti contemporanei risultano meno durevoli di quelli del Novecento?
   a: Perché si basano su un'adesione etica e online, invece che sulla condivisione di luoghi di lavoro, di vita e di interessi concreti.
+image_subjects:
+  - en:Slacktivism
+image:
+  key: e2ceb173a50b622a6028693b.webp
+  w: 800
+  h: 686
+  credit: Meta Platforms
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bot%C3%B3n_Me_gusta.svg
+  article: en:Slacktivism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.010Z

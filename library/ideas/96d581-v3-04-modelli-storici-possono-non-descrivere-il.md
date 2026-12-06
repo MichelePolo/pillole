@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Perché un modello costruito su dati passati può dare stime poco affidabili oggi?
   a: Perché assume che la popolazione reagisca al caldo come in passato, un’ipotesi che può non valere più dopo anni di cambiamenti.
+image_subjects:
+  - it:Modello matematico
+  - it:Epidemiologia
+  - en:Epidemiology
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.653Z

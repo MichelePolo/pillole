@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un dato annuale del 100% rinnovabile può non riflettere la reale corrispondenza energetica?
   a: Perché l'energia può essere acquistata tramite contratti e garanzie di origine, senza coincidere temporalmente con i consumi.
+image_subjects:
+  - it:Centro elaborazione dati
+  - it:Garanzia di origine
+  - it:Energia rinnovabile
+image:
+  key: 2422799000cbfad48e846b55.webp
+  w: 625
+  h: 510
+  credit: "top left: File:Tauernwindpark.jpg : Kwerdenker top right: File:NesjavellirPowerPlant edit2.jpg : Gretar Ívarsson – Ed…"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Energiaberriztagarriak.jpg
+  article: it:Fonti di energia rinnovabili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.800Z

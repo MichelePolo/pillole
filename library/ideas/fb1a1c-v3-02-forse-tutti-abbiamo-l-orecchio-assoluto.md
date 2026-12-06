@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Secondo l'ipotesi citata, perché la maggior parte delle persone non manifesta l'orecchio assoluto?
   a: Perché la capacità sarebbe costantemente inibita dal cervello per permettere l'elaborazione di altre informazioni.
+image_subjects:
+  - it:Orecchio assoluto
+  - en:Absolute pitch
+image_miss: "voce senza immagine libera: it:Orecchio assoluto, e voce senza immagine libera: en:Absolute pitch · voce senza immagine libera: en:Absolute pitch, e voce senza immagine libera: it:Orecchio assoluto"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.918Z

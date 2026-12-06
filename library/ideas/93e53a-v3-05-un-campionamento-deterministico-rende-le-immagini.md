@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un campionamento deterministico consente interpolazioni significative nello spazio latente?
   a: Perché a un dato rumore iniziale corrisponde sempre lo stesso campione, quindi lo spazio latente diventa coerente.
+image_subjects:
+  - en:Denoising diffusion implicit models
+  - en:Diffusion model
+  - en:Latent space
+image_miss: "voce inesistente: en:Denoising diffusion implicit models · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · voce senza immagine libera: en:Latent space, e voce senza immagine libera: it:Spazio latente"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.330Z

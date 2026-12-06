@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Oltre al capitale, che cosa apportano i fondi di private equity alle imprese partecipate?
   a: Competenze manageriali e tecniche che migliorano governance, capacità di stare sul mercato e capacità di innovare.
+image_subjects:
+  - it:Private equity
+  - en:Private equity
+image_miss: "voce senza immagine libera: it:Private equity, e voce senza immagine libera: en:Private equity · voce senza immagine libera: en:Private equity, e voce senza immagine libera: it:Private equity"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.967Z

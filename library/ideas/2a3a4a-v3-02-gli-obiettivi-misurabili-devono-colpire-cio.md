@@ -22,6 +22,10 @@ quiz:
   a: "Perché la sua disponibilità non garantisce che misuri l'effetto del programma: l'impatto può essere piccolo rispetto alla popolazione totale e arrivare con forte ritardo."
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Abbandono scolastico
+  - it:Piano nazionale di ripresa e resilienza
+image_miss: "voce senza immagine libera: it:Tasso di abbandono scolastico · voce senza immagine libera: it:Piano nazionale di ripresa e resilienza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.969Z

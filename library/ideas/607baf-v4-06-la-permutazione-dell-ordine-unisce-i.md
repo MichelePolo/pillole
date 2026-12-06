@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio offre XLNet rispetto al mascheramento usato da BERT?
   a: Apprende il contesto bidirezionale senza usare token mascherati, prevedendo le parole secondo ordini di fattorizzazione diversi.
+image_subjects:
+  - en:XLNet
+  - en:Transformer (deep learning architecture)
+image_miss: "voce senza immagine libera: en:XLNet · en:Transformer (deep learning architecture): immagine già usata da 3 idee"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.149Z

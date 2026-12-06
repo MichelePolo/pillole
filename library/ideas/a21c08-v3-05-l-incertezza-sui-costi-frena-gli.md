@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'instabilità dei prezzi dell'energia può ridurre gli investimenti delle imprese?
   a: Perché rende difficile prevedere i costi di produzione, e quindi più rischioso investire in impianti, ricerca o assunzioni.
+image_subjects:
+  - en:Investment (macroeconomics)
+  - en:European Central Bank
+  - it:Banca centrale europea
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.613Z

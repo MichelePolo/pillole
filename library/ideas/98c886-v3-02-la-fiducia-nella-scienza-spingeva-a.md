@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Natalia Konradova, l'Unione Sovietica finanziava anche ricerche incerte come quella sulla telepatia?
   a: Perché la fede nel progresso scientifico era molto forte e la società si fondava sulla razionalità tecnica.
+image_subjects:
+  - it:Unione Sovietica
+  - it:Natalia Konradova
+image_miss: "it:Unione Sovietica: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Natalia Konradova"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.587Z

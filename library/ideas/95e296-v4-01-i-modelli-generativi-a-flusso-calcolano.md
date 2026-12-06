@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue i modelli a flusso dai GAN e dai VAE riguardo alla distribuzione dei dati?
   a: I modelli a flusso apprendono esplicitamente la distribuzione di probabilità dei dati, mentre GAN e VAE non lo fanno esplicitamente.
+image_subjects:
+  - en:Flow-based generative model
+  - en:Generative model
+image_miss: "voce senza immagine libera: en:Flow-based generative model · voce senza immagine libera: en:Generative model"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.155Z

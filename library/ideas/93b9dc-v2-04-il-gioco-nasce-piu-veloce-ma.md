@@ -22,6 +22,18 @@ quiz:
   a: Alcuni giocatori rifiuteranno questi giochi, altri li accoglieranno come apertura dello sviluppo a un pubblico più vasto.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Vibe coding
+  - it:Videogioco
+  - en:Generative artificial intelligence
+image:
+  key: 6b146bbe14613e6bae107ae7.webp
+  w: 800
+  h: 533
+  credit: Left intentionally blank
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Space_opera_1_%E2%80%93_Midjourney_%E2%80%93_Jason_M._Allen_%E2%80%93_Colorado_State_Fair_Fine_Arts_Competition_entrant.jpg
+  article: en:Generative AI
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.338Z

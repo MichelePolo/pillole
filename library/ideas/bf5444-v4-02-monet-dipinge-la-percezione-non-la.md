@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che cosa la pittura impressionista di Monet si differenzia da una fotografia della stessa scena?
   a: La pittura registra la percezione soggettiva dell'artista, mentre la fotografia descrive oggettivamente ciò che ha davanti.
+image_subjects:
+  - en:The Magpie (Monet)
+  - it:Claude Monet
+image:
+  key: 155d6625c19e2fcc41a1dff8.webp
+  w: 800
+  h: 543
+  credit: Claude Monet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg
+  article: en:The Magpie (Monet)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.270Z

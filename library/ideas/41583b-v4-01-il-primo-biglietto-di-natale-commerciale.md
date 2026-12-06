@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Henry Cole fece creare il primo biglietto di Natale commerciale?
   a: Per ridurre il tempo speso a rispondere alla posta durante le festività.
+image_subjects:
+  - it:Biglietto di Natale
+  - en:Christmas card
+  - en:Henry Cole
+image:
+  key: 155628145b8d2781241ecd4f.webp
+  w: 664
+  h: 1024
+  credit: Nasjonalbiblioteket from Norway
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Gl%C3%A6delig_Jul,_ca_1906.jpg
+  article: en:Christmas card
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

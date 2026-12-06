@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'esempio dell'oro mostra che necessità e apriorità non coincidono?
   a: Perché l'oro ha necessariamente numero atomico 79, ma questo si può sapere solo con indagini empiriche.
+image_subjects:
+  - en:Gold
+  - it:Saul Kripke
+image:
+  key: 0c00bea9206353660d6d9d66.webp
+  w: 800
+  h: 518
+  credit: Alchemist-hp www.pse-mendelejew.de
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
+  article: en:Gold
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.998Z

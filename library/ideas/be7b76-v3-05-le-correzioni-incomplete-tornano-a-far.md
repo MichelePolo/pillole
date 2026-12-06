@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra, secondo gli autori, l'esempio della correzione del kernel mai diffusa?
   a: Che un ticket chiuso come risolto non elimina il rischio se la correzione non viene applicata a tutti i sistemi interessati.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.284Z

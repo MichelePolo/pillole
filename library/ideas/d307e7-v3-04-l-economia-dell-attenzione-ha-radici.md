@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Dove hanno trovato la loro applicazione più importante gli strumenti di misura dell'attenzione?
   a: Nella pubblicità, dove sono diventati il motore dell'economia dell'attenzione.
+image_subjects:
+  - en:Attention economy
+  - en:Eye tracking
+  - en:Advertising
+image:
+  key: 0d9c707cf58b55257a393646.webp
+  w: 800
+  h: 450
+  credit: DanielMichaelPerry
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg
+  article: en:Advertising
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.225Z

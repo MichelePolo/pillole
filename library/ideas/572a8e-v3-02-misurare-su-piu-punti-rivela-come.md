@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché misurare contemporaneamente in più punti è più utile che misurare in un punto solo?
   a: Perché permette di collegare eventi piccoli e rapidi a cambiamenti molto più ampi nella magnetosfera.
+image_subjects:
+  - en:Plasma Observatory
+  - en:Cluster (spacecraft)
+  - en:Magnetosphere
+image_miss: "voce senza immagine libera: en:Plasma Observatory, e voce senza immagine libera: it:Plasma Observatory · licenza con attribuzione ma senza autore: Cluster-FM2.jpg · en:Magnetosphere: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.079Z

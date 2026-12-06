@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permette di fare lo zircone nelle rocce ignee?
   a: Permette di datarle, cioè di stabilirne l'età con l'analisi uranio-piombo.
+image_subjects:
+  - it:Zircone
+  - it:Datazione uranio-piombo
+  - en:Zircon
+image:
+  key: 4983571223c4d45676b30d9d.webp
+  w: 581
+  h: 600
+  credit: Rob Lavinsky, iRocks.com – CC-BY-SA-3.0
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Zircon-dtn1a.jpg
+  article: it:Zircone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.812Z

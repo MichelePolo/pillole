@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un bilancio energetico annuale in pareggio non garantisce l'alimentazione di un data center?
   a: Perché la produzione rinnovabile varia nelle ore e può essere superiore o inferiore al fabbisogno, quindi serve energia disponibile nel momento della richiesta.
+image_subjects:
+  - it:Centro elaborazione dati
+  - it:Batteria elettrochimica
+  - it:Energia elettrica
+image:
+  key: 43d8d0026ccffa1bf6b1eaa1.webp
+  w: 800
+  h: 600
+  credit: Nessun autore leggibile automaticamente. Wilweterings presunto (secondo quanto affermano i diritti d'autore).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
+  article: it:Centro elaborazione dati
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.798Z

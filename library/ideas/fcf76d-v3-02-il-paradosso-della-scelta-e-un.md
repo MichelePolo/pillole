@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il risultato dell'esperimento sulla marmellata non si può generalizzare alla società?
   a: Perché si basava su un solo punto vendita, due sabati e pochi acquisti, mentre le conclusioni popolari sono state estese molto oltre quei dati.
+image_subjects:
+  - it:Paradosso della scelta
+  - en:The Paradox of Choice
+  - en:Barry Schwartz
+image_miss: "voce inesistente: it:Paradosso della scelta · voce senza immagine libera: en:The Paradox of Choice · pagina di disambiguazione: en:Barry Schwartz"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.873Z

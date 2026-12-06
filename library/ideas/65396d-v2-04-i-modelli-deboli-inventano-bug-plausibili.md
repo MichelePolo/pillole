@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un modello intermedio può smettere di segnalare il bug SACK?
   a: Perché i modelli più forti allucinano meno e non riescono a vedere il problema, mentre quelli deboli inventano bug non reali.
+image_subjects:
+  - en:Hallucination (artificial intelligence)
+  - en:Large language model
+  - en:Pattern recognition
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.463Z

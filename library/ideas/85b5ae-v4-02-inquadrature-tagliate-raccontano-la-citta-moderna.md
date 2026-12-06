@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché le immagini di Rivière mostrano la torre e la città in frammenti?
   a: Perché l'inquadratura ritaglia la visione, come accade davvero a chi incontra una città troppo grande per essere vista per intero.
+image_subjects:
+  - en:Thirty-Six Views of the Eiffel Tower
+  - it:Torre Eiffel
+  - en:Eiffel Tower
+image:
+  key: cc3bd8508bb9288bd9a21557.webp
+  w: 800
+  h: 1481
+  credit: Benh LIEU SONG
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg
+  article: it:Torre Eiffel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.353Z

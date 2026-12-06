@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa annuncia la strofa della caricatura russa sui lavoratori che raddrizzano la schiena?
   a: Annuncia la possibilità che la classe oppressa, agendo insieme, abbatta la struttura gerarchica che la opprime.
+image_subjects:
+  - it:Piramide sociale
+  - it:Partito Operaio Belga
+  - it:Caricatura
+image:
+  key: 0e49c7ab8c84d80ee1727085.webp
+  w: 636
+  h: 357
+  credit: Amsab-ISG
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Logo_POB.jpg
+  article: it:Partito Operaio Belga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

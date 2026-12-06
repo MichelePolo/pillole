@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché, con modelli sempre più capaci, l'autore si sente più lontano dal "funziona e basta"?
   a: Perché il divario tra ciò che il modello sa implementare e ciò che sa verificare senza guida umana continua ad aumentare.
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Modello linguistico di grandi dimensioni: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.616Z

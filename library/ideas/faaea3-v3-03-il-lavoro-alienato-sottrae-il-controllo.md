@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa perde una persona quando il lavoro diventa alienato, secondo Marx come riletto dall'autrice?
   a: Perde la possibilità di decidere sulla propria vita, perché il tempo e il corpo vengono trasformati in merci e le scelte passano al mercato.
+image_subjects:
+  - it:Alienazione
+  - it:Karl Marx
+  - it:Capitalismo
+image:
+  key: 085071064b6e98a7bd9920b4.webp
+  w: 800
+  h: 1184
+  credit: John Jabez Edwin Mayall
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png
+  article: it:Karl Marx
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

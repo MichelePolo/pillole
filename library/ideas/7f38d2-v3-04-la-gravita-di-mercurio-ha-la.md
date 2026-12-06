@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Come il raffreddamento interno di Mercurio ha influito sulla sua superficie?
   a: La contrazione del nucleo metallico ha raggrinzito la crosta, producendo scarpate e creste lunghe centinaia di chilometri.
+image_subjects:
+  - en:Lobate scarp
+  - en:Mercury (planet)
+image:
+  key: badbc290b3ea72b639f26140.webp
+  w: 800
+  h: 327
+  credit: "Terrestrial_planet_size_comparisons.jpg : wikipedia user Brian0918 derivative work: Weirdoinventor"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:5_Terrestrial_planets_size_comparison.png
+  article: en:Geology of solar terrestrial planets
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.998Z

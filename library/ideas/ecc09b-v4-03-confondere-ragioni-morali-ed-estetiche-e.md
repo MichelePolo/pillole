@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Che cosa è la fallacia moralistica?
   a: Passare dal fatto che una reazione non è moralmente giustificata alla conclusione che non è adatta al suo oggetto.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.311Z

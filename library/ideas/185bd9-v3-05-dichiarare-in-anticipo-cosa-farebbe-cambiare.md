@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale criterio di onestà intellettuale propone Lakatos, derivandolo da Popper?
   a: Dichiarare in anticipo le condizioni alle quali si sarebbe disposti ad abbandonare la propria teoria.
+image_subjects:
+  - en:Falsifiability
+  - en:Karl Popper
+  - en:Imre Lakatos
+image_miss: "licenza con attribuzione ma senza autore: Black_Swans.jpg · licenza non ammessa (No restrictions): Karl_Popper.jpg · licenza non ammessa (No restrictions): Professor_Imre_Lakatos,_c1960s.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.155Z

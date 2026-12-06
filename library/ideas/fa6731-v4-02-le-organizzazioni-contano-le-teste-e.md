@@ -22,6 +22,18 @@ quiz:
   a: Il costo di una persona in termini di titolo, livello e sede, non il valore che produce.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Organizzazione aziendale
+  - it:Budget
+  - it:Talento
+image:
+  key: 2fa0d3a81cb1b92c7f90c4f2.webp
+  w: 619
+  h: 768
+  credit: Honoré Daumier
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg
+  article: it:Budget
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.926Z

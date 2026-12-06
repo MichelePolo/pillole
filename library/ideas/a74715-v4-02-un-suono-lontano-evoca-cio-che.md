@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come ottiene Schütz l'impressione di angeli lontani nella terza parte del requiem?
   a: Con un trio di solisti che canta una melodia celeste sopra il coro principale, come se venisse da lontano.
+image_subjects:
+  - it:Heinrich Schütz
+  - en:Musikalische Exequien
+  - en:Heinrich Schütz
+image:
+  key: 57df1c8de49d1c9341bacdbf.webp
+  w: 425
+  h: 589
+  credit: Johann Dobenecker
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Heinrich_Posthumus_Reu%C3%9F.jpg
+  article: en:Musikalische Exequien
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

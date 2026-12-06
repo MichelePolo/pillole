@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché il tessuto di lino filato in casa era un atto politico durante la rivoluzione americana?
   a: Perché rifiutava i beni britannici importati e affermava l'autonomia economica e l'appartenenza alla causa dei coloni.
+image_subjects:
+  - it:Lino
+  - it:Tassa sul tè
+  - it:Rivoluzione americana
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.209Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro di dattilografia è stato sottovalutato secondo l'autrice?
   a: Perché era associato alle donne e considerato facile, mentre richiedeva competenze tecniche e professionali considerevoli.
+image_subjects:
+  - en:Typewriter
+  - en:Typing
+image:
+  key: 12ff212fc2103899127ff104.webp
+  w: 800
+  h: 763
+  credit: GodeNehler
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg
+  article: en:Typewriter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.145Z

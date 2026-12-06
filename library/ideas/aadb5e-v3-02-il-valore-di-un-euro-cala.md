@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa che l'utilità marginale del reddito è decrescente?
   a: Che ogni euro aggiuntivo vale di meno per chi ha già un reddito più alto, quindi a parità di beneficio conta meno per i ricchi.
+image_subjects:
+  - it:Utilità marginale
+  - it:Reddito
+  - it:Economia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.446Z

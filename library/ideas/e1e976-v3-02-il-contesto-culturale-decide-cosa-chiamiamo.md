@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il criterio del consenso culturale per distinguere il delirio dalla credenza è problematico?
   a: Perché il consenso sociale non garantisce che una credenza sia vera o innocua, e anche credenze collettive false e dannose esistono.
+image_subjects:
+  - en:Delusion
+  - en:Mass hysteria
+  - it:Manuale diagnostico e statistico dei disturbi mentali
+image:
+  key: 6ffdd01539c5f54b12d0687e.webp
+  w: 800
+  h: 405
+  credit: Pieter Brueghel the Younger
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dance_at_Molenbeek.jpg
+  article: en:Mass psychogenic illness
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

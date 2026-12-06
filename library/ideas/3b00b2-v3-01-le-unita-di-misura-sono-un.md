@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il sistema metrico ha faticato così tanto a diffondersi nei paesi anglosassoni, anche dopo leggi e trattati?
   a: Perché le imprese e le abitudini consolidate attorno alle unità tradizionali hanno opposto una lunga resistenza, rendendo costoso il cambiamento.
+image_subjects:
+  - en:Metric system
+  - it:Sistema metrico decimale
+image:
+  key: d2c9ddf2b37c0ab366aca00d.webp
+  w: 800
+  h: 1067
+  credit: Martinvl
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:FourMetricInstruments.JPG
+  article: en:Metric system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.879Z

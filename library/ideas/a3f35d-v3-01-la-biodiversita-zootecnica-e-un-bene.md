@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la conservazione delle razze autoctone riguarda l'interesse pubblico e non solo quello dell'allevatore?
   a: Perché le razze locali custodiscono un pool genetico utile alla resilienza dei sistemi agricoli e ai cambiamenti climatici.
+image_subjects:
+  - it:Bovino podolico
+  - en:Podolica
+  - en:Livestock
+image:
+  key: 7c85fd2ea526162babc93ee8.webp
+  w: 800
+  h: 650
+  credit: Riccardo orl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Vacca_Podolica_con_vitello_a_Cancellara.jpg
+  article: en:Podolica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.021Z

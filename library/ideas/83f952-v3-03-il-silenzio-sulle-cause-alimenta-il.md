@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'assenza di spiegazioni favorisce le teorie del complotto?
   a: Perché il bisogno di dare un senso a una crisi viene riempito con narrazioni semplici quando mancano informazioni chiare.
+image_subjects:
+  - it:Teoria del complotto
+  - en:Post-apocalyptic fiction
+image:
+  key: 8a52a00f1144b278ddda37fa.webp
+  w: 720
+  h: 726
+  credit: de:Benutzer:Verwüstung
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
+  article: it:Teoria del complotto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

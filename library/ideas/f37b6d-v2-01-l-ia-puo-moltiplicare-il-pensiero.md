@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Quando l'IA aiuta a pensare invece di sostituire il pensiero?
   a: Quando la si usa insieme al proprio cervello, come strumento che moltiplica la conoscenza, invece che come rimpiazzo delle attività cognitive.
+image_subjects:
+  - en:Human–computer interaction
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.108Z

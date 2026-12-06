@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché Kropotkin rifiuta una carriera accademica?
   a: Perché ritiene che il progresso proclamato dalle élite sia vuoto se esse si tengono lontane da chi vuole aiutare, e decide di dedicarsi a chi vive in condizioni di oppressione.
+image_subjects:
+  - en:Peter Kropotkin
+  - en:Finland
+image:
+  key: 6287d06940d7080190a09ce1.webp
+  w: 800
+  h: 1153
+  credit: Nadar
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg
+  article: en:Peter Kropotkin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.211Z

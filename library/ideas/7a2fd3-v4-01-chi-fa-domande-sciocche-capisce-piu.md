@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché chi non teme di fare domande sciocche finisce per capire più a fondo?
   a: Perché il piccolo guadagno di ogni domanda si accumula nel tempo, portando a una comprensione sempre più profonda.
+image_subjects:
+  - en:Socratic method
+  - en:Curiosity
+  - en:Question
+image:
+  key: d0edef1db5938c2dc7e78084.webp
+  w: 720
+  h: 638
+  credit: Marcello Bacciarelli
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg
+  article: en:Socratic method
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.129Z

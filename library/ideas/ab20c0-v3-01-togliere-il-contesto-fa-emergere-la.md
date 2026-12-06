@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Avedon elimina i luoghi di vita dai suoi ritratti?
   a: Per concentrare lo sguardo sulla persona, senza elementi che ne spieghino o giustifichino la presenza.
+image_subjects:
+  - en:In the American West
+  - it:Richard Avedon
+  - en:Richard Avedon
+image:
+  key: a2000a842978147ad5bd956b.webp
+  w: 450
+  h: 600
+  credit: blaze6t9
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Richard_Avedon_2004.jpg
+  article: en:Richard Avedon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

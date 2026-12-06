@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: In che modo le aspettative possono influire sulla diffusione dell'inflazione?
   a: Se famiglie e imprese si aspettano rincari, possono chiedere salari più alti o alzare i prezzi, facendo diffondere l'aumento iniziale al resto dell'economia.
+image_subjects:
+  - it:Inflazione
+image:
+  key: 36c64c33c70776c2de4ecec4.webp
+  w: 700
+  h: 432
+  credit: Lovepeacejoy404
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
+  article: it:Inflazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.043Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale immagine usa Marco Aurelio per mostrare che gli uomini sono nati per collaborare?
   a: Quella degli organi del corpo, come piedi, mani, palpebre e denti, che lavorano insieme.
+image_subjects:
+  - en:Meditations
+  - en:Marcus Aurelius
+  - en:Stoicism
+image:
+  key: d12a13566b7ae1b5b2d59ea9.webp
+  w: 800
+  h: 1067
+  credit: Daniel Martin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg
+  article: en:Marcus Aurelius
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

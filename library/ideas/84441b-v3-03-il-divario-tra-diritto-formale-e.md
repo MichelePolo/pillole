@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un diritto formale può restare poco usato nella pratica?
   a: Perché l'uso dipende dalla stabilità lavorativa, dal tipo di impiego e dall'età, quindi molte persone non possono esercitarlo.
+image_subjects:
+  - it:Congedo di paternità
+  - it:Congedo parentale
+image_miss: "voce inesistente: it:Congedo di paternità · it:Congedo parentale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.183Z

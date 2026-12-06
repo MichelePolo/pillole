@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il secondo teorema di Gödel ostacola il programma di Hilbert?
   a: Perché mostra che l'aritmetica elementare non può dimostrare la propria coerenza, quindi non può fondare la coerenza di sistemi più potenti.
+image_subjects:
+  - it:David Hilbert
+  - en:Gödel's incompleteness theorems
+image:
+  key: 664ff8eefcdb818bb39e2476.webp
+  w: 437
+  h: 592
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hilbert.jpg
+  article: it:David Hilbert
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.320Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un osservatorio progettato in moduli può restare all'avanguardia più a lungo di uno fisso?
   a: Perché i suoi array possono essere aggiornati nel numero e nella tipologia di telescopi man mano che emergono nuove scoperte.
+image_subjects:
+  - it:Cherenkov Telescope Array
+  - it:Osservatorio astronomico
+  - it:Telescopio
+image:
+  key: 28ff4fcbe187707a17a3e08f.webp
+  w: 800
+  h: 528
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:CTA_Telescopes_in_Southern_Hemisphere.jpg
+  article: it:Cherenkov Telescope Array
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.067Z

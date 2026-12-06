@@ -20,6 +20,8 @@ quiz:
   a: Progettare sistemi in cui sostituire gli algoritmi crittografici sia un'operazione di configurazione e non una riscrittura.
 warnings:
   - corpo di 53 parole (60-120)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.699Z

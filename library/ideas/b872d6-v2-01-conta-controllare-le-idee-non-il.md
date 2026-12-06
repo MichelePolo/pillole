@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, rileggere il codice generato dall'IA non è più la priorità del programmatore?
   a: Perché il codice generato è troppo voluminoso per essere rivisto e il tempo è meglio speso a definire le idee, testare e decidere la direzione del software.
+image_subjects:
+  - en:Redis
+  - en:Salvatore Sanfilippo
+  - en:Large language model
+image:
+  key: ac27161d7f45812347d2992c.webp
+  w: 544
+  h: 763
+  credit: dotconferences
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Salvatore_Sanfilippo.png
+  article: en:Salvatore Sanfilippo
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.115Z

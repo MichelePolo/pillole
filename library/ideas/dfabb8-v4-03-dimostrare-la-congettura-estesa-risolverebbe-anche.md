@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una dimostrazione della congettura estesa darebbe automaticamente anche la generalizzata?
   a: Perché l'ERH implica la GRH, quindi la GRH è un caso particolare dell'ERH.
+image_subjects:
+  - en:Generalized Riemann hypothesis
+  - en:Dirichlet character
+  - en:Riemann hypothesis
+image:
+  key: 3c5395726d6ec660cf7e8300.webp
+  w: 795
+  h: 713
+  credit: PiLe314
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Dirichlet_character_7_(corrected).png
+  article: en:Dirichlet character
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.875Z

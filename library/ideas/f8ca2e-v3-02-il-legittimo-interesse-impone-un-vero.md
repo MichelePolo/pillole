@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa deve offrire il creditore quando tratta i dati sulla base del legittimo interesse?
   a: Un reale e sostanziale diritto di opposizione, preceduto da una valutazione di bilanciamento degli interessi.
+image_subjects:
+  - it:Regolamento generale sulla protezione dei dati
+  - it:Diritto di opposizione
+  - it:Privacy
+image:
+  key: b31b81d6ca7bd3effbd512b3.webp
+  w: 800
+  h: 533
+  credit: User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zsco…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
+  article: en:General Data Protection Regulation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.334Z

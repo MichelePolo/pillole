@@ -22,6 +22,18 @@ quiz:
   a: Perché la CPU può eseguire più accessi in parallelo, quindi il tempo medio misurato non riflette la latenza di un singolo accesso.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Benchmark (computing)
+  - it:Benchmark
+  - en:Central processing unit
+image:
+  key: 00602703c8471284057dfedf.webp
+  w: 800
+  h: 896
+  credit: Pstrahl
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg
+  article: en:Central processing unit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.761Z

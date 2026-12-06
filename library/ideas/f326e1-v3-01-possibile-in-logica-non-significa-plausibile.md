@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la possibilità logica di un'intelligenza artificiale superiore non basta a giustificare preoccupazione?
   a: "Perché è solo assenza di contraddizione: ciò che è logicamente possibile può restare del tutto implausibile finché non ci sono prove che lo sostengano."
+image_subjects:
+  - it:Luciano Floridi
+  - en:Luciano Floridi
+image:
+  key: 625689332d3616ffe37ca57d.webp
+  w: 800
+  h: 533
+  credit: Bigum12
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Luciano_Floridi_a_Milano.jpg
+  article: it:Luciano Floridi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.966Z

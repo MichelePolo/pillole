@@ -22,6 +22,18 @@ quiz:
   a: Perché molti candidati sono coincidenze o soluzioni prive di senso fisico, e solo il test dice quale segnale è reale.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Pulsar
+  - en:Fermi Gamma-ray Space Telescope
+  - en:Lattice-based cryptography
+image:
+  key: e7b160fdba276ea02b316e24.webp
+  w: 800
+  h: 458
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fermi_Gamma-ray_Space_Telescope_spacecraft_model.png
+  article: en:Fermi Gamma-ray Space Telescope
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.243Z

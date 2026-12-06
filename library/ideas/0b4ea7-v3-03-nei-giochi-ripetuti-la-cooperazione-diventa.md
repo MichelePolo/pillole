@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché nei giochi ripetuti la cooperazione può diventare conveniente?
   a: Perché tradire fa perdere la fiducia e la possibilità di collaborare in futuro, e il futuro ha valore per i giocatori.
+image_subjects:
+  - en:Folk theorem (game theory)
+  - en:Iterated prisoner's dilemma
+image_miss: "voce senza immagine libera: en:Folk theorem (game theory) · voce senza immagine libera: en:Prisoner's dilemma, e voce senza immagine libera: it:Dilemma del prigioniero"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.088Z

@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Suhanova, lo spartito di Prokofiev è una guida affidabile per l'interprete?
   a: Perché la notazione è molto precisa e lascia chiaro ciò che il compositore voleva dagli esecutori.
+image_subjects:
+  - en:Sergei Prokofiev
+image:
+  key: e528ce0dcf71d97449420d80.webp
+  w: 800
+  h: 986
+  credit: Bain News Service, publisher
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
+  article: en:Sergei Prokofiev
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.831Z

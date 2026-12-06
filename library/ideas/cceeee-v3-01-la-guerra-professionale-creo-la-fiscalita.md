@@ -21,6 +21,18 @@ quiz:
   a: Perché eserciti numerosi e professionali comportavano costi finanziari enormi, che richiedevano nuove forme di tassazione e di credito.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Urs Graf
+  - it:Fiscalità
+  - it:Rinascimento
+image:
+  key: 710bad5e71a506175752c6d5.webp
+  w: 800
+  h: 1261
+  credit: Urs Graf
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Urs_Graf_001.jpg
+  article: it:Urs Graf
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

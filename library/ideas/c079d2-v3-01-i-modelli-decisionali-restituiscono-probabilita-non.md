@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché un modello che restituisce solo probabilità è adatto alla classificazione e non alla scrittura di testi?
   a: Perché classificare significa scegliere tra categorie o valutare un'affermazione, compiti che si esprimono bene con un numero, mentre la scrittura richiede testo in uscita.
+image_subjects:
+  - en:Spam filtering
+image_miss: "licenza non ammessa (GPL): Spammed-mail-folder.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.950Z

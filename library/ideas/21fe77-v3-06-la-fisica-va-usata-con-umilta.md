@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale atteggiamento, secondo l'autore, dovrebbe accompagnare l'uso della fisica?
   a: Umiltà e curiosità, insieme alla disponibilità a mettere in dubbio le proprie certezze.
+image_subjects:
+  - en:Physics
+  - it:Fisica
+  - en:Scientific method
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.501Z

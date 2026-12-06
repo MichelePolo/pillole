@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le rivendicazioni salariali da sole non bastano?
   a: Perché acquistano forza solo quando si inseriscono in una visione politica più ampia su quale società si desidera.
+image_subjects:
+  - it:Sindacato
+  - en:Trade union
+image_miss: "voce senza immagine libera: it:Sindacato, e voce senza immagine libera: en:Trade union · voce senza immagine libera: en:Trade union, e voce senza immagine libera: it:Sindacato"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.894Z

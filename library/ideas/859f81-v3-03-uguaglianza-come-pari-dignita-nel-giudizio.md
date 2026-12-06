@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la giuria dava credibilità all'idea che i cittadini comuni fossero pari ai nobili?
   a: Perché nella giuria persone diverse per ricchezza e istruzione agivano come pari, mettendo da parte le differenze mentre giudicavano.
+image_subjects:
+  - en:Levellers
+  - it:Giuria
+  - en:Jury
+image:
+  key: d351ada563a029258576f69e.webp
+  w: 787
+  h: 446
+  credit: John Morgan
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Jury_by_John_Morgan.jpg
+  article: it:Giuria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.393Z

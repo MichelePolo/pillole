@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché una dimostrazione formalmente verificata potrebbe non bastare a comprendere un risultato matematico?
   a: Perché la verifica controlla la correttezza logica, mentre la comprensione richiede le strutture concettuali che spiegano perché il risultato è vero.
+image_subjects:
+  - en:Lean (proof assistant)
+  - it:Dimostrazione matematica
+  - en:Automated theorem proving
+image:
+  key: 6196585deb6f771ba95fb6c8.webp
+  w: 800
+  h: 384
+  credit: Lean
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
+  article: en:Lean (proof assistant)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.529Z

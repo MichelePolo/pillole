@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la Mass for Four Voices evita effetti virtuosistici?
   a: Perché era destinata a piccoli gruppi clandestini di fedeli, e la sua scrittura sobria serviva una preghiera intima e intensa.
+image_subjects:
+  - it:William Byrd
+  - en:Mass for Four Voices
+  - en:William Byrd
+image:
+  key: 50dbcc220adfdd6a5b2b81b4.webp
+  w: 800
+  h: 1120
+  credit: William Byrd ( ca. 1540-4 - 1623), composer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:William_Byrd_Mass_for_4_Voices_Kyrie_score.png
+  article: en:Mass for Four Voices
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

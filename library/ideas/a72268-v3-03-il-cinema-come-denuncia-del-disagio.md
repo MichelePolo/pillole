@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che rapporto c'è tra il Neorealismo e i problemi sociali del dopoguerra?
   a: Il Neorealismo li denuncia, mostrando povertà e difficoltà dei lavoratori e dei più deboli.
+image_subjects:
+  - it:Ladri di biciclette
+  - it:Riso amaro
+  - it:Disoccupazione
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.244Z

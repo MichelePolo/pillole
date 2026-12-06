@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che effetto potrebbe avere un risultato elettorale, secondo l’ipotesi dell’autore?
   a: Potrebbe rendere più accettabili comportamenti discriminatori, legittimando pregiudizi già presenti anche senza cambiare le regole.
+image_subjects:
+  - it:Pregiudizio
+  - en:Prejudice
+image:
+  key: be335e4d7d9c9a500d65838a.webp
+  w: 387
+  h: 500
+  credit: Horace Pippin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Mr-prejudice-1943.jpg
+  article: en:Prejudice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.902Z

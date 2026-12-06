@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa misura il kernel tangente neurale tra due input?
   a: Misura quanto l'aggiornamento dei parametri guidato da un campione influenzi la previsione sull'altro campione, tramite il prodotto dei gradienti.
+image_subjects:
+  - en:Neural tangent kernel
+  - it:Rete neurale artificiale
+  - en:Gradient descent
+image_miss: "voce senza immagine libera: en:Neural tangent kernel · it:Rete neurale artificiale: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.363Z

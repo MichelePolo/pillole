@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, è razionale preferire la sicurezza dei propri figli a quella altrui?
   a: Perché le ragioni vanno valutate dal proprio punto di vista reale, e da lì la preferenza è giustificata anche se il risultato impersonale è peggiore.
+image_subjects:
+  - en:Impartiality
+  - it:Consequenzialismo
+image_miss: "voce senza immagine libera: en:Impartiality, e voce senza immagine libera: it:Principio di imparzialità · voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

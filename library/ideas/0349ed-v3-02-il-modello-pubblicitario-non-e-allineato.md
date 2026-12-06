@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un motore di ricerca finanziato dalla pubblicità può avere un incentivo a peggiorare i risultati?
   a: Perché il suo guadagno dipende dagli annunci e dagli inserzionisti, che possono avere interessi diversi da quelli dell'utente che cerca la risposta migliore.
+image_subjects:
+  - it:Motore di ricerca
+  - it:Google
+  - it:Sergey Brin
+image:
+  key: 320ee707485c98247383c184.webp
+  w: 800
+  h: 558
+  credit: Fabriemo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Browser_e_motore_di_ricerca_Brave.png
+  article: it:Motore di ricerca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.436Z

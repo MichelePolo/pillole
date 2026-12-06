@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le varianti fuori dalle regioni codificanti possono avere effetti biologici?
   a: Perché contengono istruzioni regolatorie che controllano come e quanto un gene viene espresso, senza cambiare la proteina.
+image_subjects:
+  - it:Regolazione genica
+  - it:DNA
+  - it:Autismo
+image:
+  key: 800cb7516b377565b1ffc87c.webp
+  w: 800
+  h: 1000
+  credit: Ali Zifan 03:07, 10 July 2016 (UTC)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Regulation_of_gene_expression_by_steroid_hormone_receptor.svg
+  article: en:Regulation of gene expression
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.310Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Badovinac, la storia dei territori dell'ex Jugoslavia non si racconta come un progresso lineare?
   a: Perché quei territori sono fatti di storie separate e interrotte che non si ricompongono in un insieme unico e coerente.
+image_subjects:
+  - en:Zdenka Badovinac
+  - it:Jugoslavia
+image:
+  key: 3122be1028bb1b038cde3b10.webp
+  w: 800
+  h: 527
+  credit: Valerij Ledenev from Moscow, Russia
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Zdenka_Badovinac_-_%D0%97%D0%B4%D0%B5%D0%BD%D0%BA%D0%B0_%D0%91%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%D1%86_(21290896303).jpg
+  article: en:Zdenka Badovinac
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.846Z

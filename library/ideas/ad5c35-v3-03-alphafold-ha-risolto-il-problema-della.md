@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale problema biologico ha risolto AlphaFold 2 secondo il testo?
   a: La previsione delle strutture tridimensionali delle proteine a partire dalla sequenza di amminoacidi.
+image_subjects:
+  - en:AlphaFold
+  - en:CASP
+  - en:DeepMind
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

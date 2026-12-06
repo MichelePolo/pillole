@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché due serie di risposte a una stessa domanda non sono confrontabili se la formulazione cambia a metà?
   a: Perché la domanda riformulata misura qualcosa di leggermente diverso, quindi le differenze possono dipendere dalle parole usate e non da un cambiamento reale.
+image_subjects:
+  - en:United States Census Bureau
+  - en:Survey methodology
+image:
+  key: 00fdc21f44bbed27c50c5194.webp
+  w: 800
+  h: 800
+  credit: "Original: United States Bureau of the Census Vector: Mysid"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Census_Bureau.svg
+  article: en:United States Census Bureau
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.374Z

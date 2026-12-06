@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la fiducia è importante per il funzionamento dell'economia?
   a: Perché imprese, lavoratori e investitori decidono in base alle aspettative sul futuro, e quando la fiducia cala investimenti e consumi rallentano.
+image_subjects:
+  - en:Donald Trump
+  - en:Trust (social science)
+  - it:Fiducia
+image:
+  key: 5ad8cd8f69feab1f0ad6f827.webp
+  w: 800
+  h: 1000
+  credit: Daniel Torok
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg
+  article: en:Donald Trump
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.761Z

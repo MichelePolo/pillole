@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le intenzioni politiche di Verga non bastano a giudicare la sua opera?
   a: Perché la forza delle sue immagini sul proletariato emerge indipendentemente dalle sue convinzioni politiche, e il tempo ne rivela il valore.
+image_subjects:
+  - it:Giovanni Verga
+  - it:I Malavoglia
+  - it:Verismo
+image:
+  key: 587bfe39f3ff8bed624e2268.webp
+  w: 800
+  h: 943
+  credit: not stated
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Portrait_of_Giovanni_Verga.jpg
+  article: it:Giovanni Verga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

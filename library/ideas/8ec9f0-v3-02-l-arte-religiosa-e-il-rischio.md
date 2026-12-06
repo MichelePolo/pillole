@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la Controriforma guardava con sospetto le pitture di Veronese?
   a: Per la loro teatralità eccessiva, ritenuta poco decorosa e poco fedele al testo sacro secondo le norme del Concilio di Trento.
+image_subjects:
+  - en:Council of Trent
+  - it:Concilio di Trento
+  - en:Paolo Veronese
+image:
+  key: 9726b501e24046582dcd86ba.webp
+  w: 800
+  h: 659
+  credit: Laurom
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg
+  article: en:Council of Trent
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.698Z

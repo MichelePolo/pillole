@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come riescono gli animali sterilizzati a ridurre il passaggio di geni dal coyote?
   a: Occupano il territorio senza riprodursi, riducendo così le nascite di cucciolate ibride.
+image_subjects:
+  - en:Red wolf
+  - en:Coyote
+  - it:Lupo rosso
+image:
+  key: 2b09317899d6cdde9dffc156.webp
+  w: 800
+  h: 483
+  credit: LaggedOnUser
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Red_wolf_(4531335218).jpg
+  article: en:Red wolf
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.150Z

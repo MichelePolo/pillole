@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma l'interazionismo sul comportamento?
   a: Che il comportamento è determinato dall'interazione tra la persona e la situazione.
+image_subjects:
+  - en:Interactionism
+  - it:Interazionismo simbolico
+  - en:Nudge theory
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.421Z

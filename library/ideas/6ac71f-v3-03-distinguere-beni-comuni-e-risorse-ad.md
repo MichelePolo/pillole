@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra una risorsa comune e una ad accesso libero?
   a: Nella risorsa comune l'accesso è riservato ai membri di un gruppo con una proprietà condivisa, mentre in quella ad accesso libero chiunque può usarla senza regole.
+image_subjects:
+  - it:Bene comune
+  - en:Common-pool resource
+  - it:Proprietà comune
+image:
+  key: 408714b028ff37a0532aaeb1.webp
+  w: 800
+  h: 600
+  credit: Smiley.toerist
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Vissersboot_op_de_Waddenzee_2021_4.jpg
+  article: en:Common-pool resource
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.699Z

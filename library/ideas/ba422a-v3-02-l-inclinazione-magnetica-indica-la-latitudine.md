@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come cambia l'inclinazione magnetica quando un animale si sposta verso sud nell'emisfero australe?
   a: Aumenta, perché l'angolo tra campo magnetico e suolo cresce spostandosi verso sud.
+image_subjects:
+  - en:Magnetic inclination
+  - en:Bogong moth
+image:
+  key: eaede8d40b0b61422e590ccb.webp
+  w: 800
+  h: 683
+  credit: Designism
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Magnetic_Dip.svg
+  article: en:Magnetic dip
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.463Z

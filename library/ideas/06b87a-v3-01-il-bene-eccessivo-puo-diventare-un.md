@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un impulso generoso può diventare dannoso?
   a: Perché, senza misura, può esaurire chi aiuta o togliere a chi è aiutato il potere di agire da sé.
+image_subjects:
+  - en:Joan Halifax
+  - en:Empathy
+  - en:Altruism
+image:
+  key: fe050b31fbba4bf770e3b7b2.webp
+  w: 447
+  h: 599
+  credit: Adam from USA
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Joan_Halifax_(cropped).jpg
+  article: en:Joan Halifax
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.212Z

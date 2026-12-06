@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un disagio vissuto in solitudine può diventare una forza collettiva?
   a: Perché spesso ha cause comuni a molte persone, e condividerlo permette di riconoscerle e agire insieme.
+image_subjects:
+  - it:Precarietà
+  - it:Sindacato
+image:
+  key: ad0e3c1b44357925060809b0.webp
+  w: 800
+  h: 533
+  credit: it:indeciso42
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PRECARI115062021.jpg
+  article: it:Precariato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.898Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i grandi matematici sembrano usare sempre gli stessi pochi trucchi?
   a: Perché padroneggiano poche tecniche efficaci e le riutilizzano in molti problemi diversi.
+image_subjects:
+  - en:David Hilbert
+  - en:Paul Erdős
+  - en:Gian-Carlo Rota
+image:
+  key: 664ff8eefcdb818bb39e2476.webp
+  w: 437
+  h: 592
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hilbert.jpg
+  article: en:David Hilbert
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

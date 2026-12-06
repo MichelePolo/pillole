@@ -20,6 +20,17 @@ quiz:
   a: Nel primo caso il tema è politico, nel secondo è la forma stessa del film a essere politica.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Jean-Luc Godard
+  - en:Jean-Luc Godard
+image:
+  key: 646c614f8eb652803d22f4d6.webp
+  w: 600
+  h: 800
+  credit: Gary Stevens
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg
+  article: it:Jean-Luc Godard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.666Z

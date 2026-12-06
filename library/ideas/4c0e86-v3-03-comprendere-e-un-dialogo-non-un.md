@@ -18,6 +18,18 @@ anchor_check: missing
 quiz:
   q: Perché per Gadamer la comprensione non può ridursi a un metodo?
   a: Perché è un processo dialogico e pratico, guidato dalla questione in gioco, che non si conclude mai in modo definitivo e non segue regole fisse.
+image_subjects:
+  - it:Verità e metodo
+  - it:Hans-Georg Gadamer
+  - it:Dialogo
+image:
+  key: 4b7c2977ce858019998a7511.webp
+  w: 800
+  h: 1067
+  credit: Copy of Lysippos (?)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg
+  article: it:Dialogo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.925Z

@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Che cosa rendeva ingiusta, agli occhi dei reduci, la sorte di Jefferson Davis?
   a: Il fatto che il leader confederato fosse trattato con più riguardo dei soldati dell'Unione, nonostante fosse accusato di tradimento.
+image_subjects:
+  - it:Jefferson Davis
+image:
+  key: a9e36dc6e9ceb382ef83825d.webp
+  w: 800
+  h: 1022
+  credit: Mathew B. Brady
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:President-Jefferson-Davis.jpg
+  article: it:Jefferson Davis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.002Z

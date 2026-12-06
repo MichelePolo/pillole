@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la tesi citata nell'articolo, il fascismo esaltava il contadino pur sfruttando il territorio?
   a: Perché il ruralismo era una facciata che serviva a rafforzare un'identità italiana mitizzata, mentre lo sfruttamento del territorio proseguiva.
+image_subjects:
+  - it:Bonifica dell'Agro Pontino
+  - it:Bonifica integrale
+image:
+  key: bab593915bff9c1efc30a22e.webp
+  w: 800
+  h: 600
+  credit: Caramella90
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fogliano3_2007.jpg
+  article: it:Agro Pontino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.578Z

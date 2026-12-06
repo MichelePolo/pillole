@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede agli elettroni di un materiale quando vi viene depositata energia da una radiazione ionizzante?
   a: Vengono eccitati e, quando tornano allo stato fondamentale, rilasciano energia sotto forma di luce ultravioletta o visibile.
+image_subjects:
+  - en:Scintillator
+  - en:Scintillation (physics)
+  - en:Radiation detector
+image:
+  key: 49089e28f9c3e0620117296a.webp
+  w: 376
+  h: 489
+  credit: Saint-Gobain Crystals
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SGCat24454-scint-gris.noirEtBlanc.jpg
+  article: en:Scintillator
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.944Z

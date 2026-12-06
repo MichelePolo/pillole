@@ -22,6 +22,18 @@ quiz:
   a: Ha tradotto la domanda in una formula logica e l'ha affidata a un risolutore di soddisfacibilità, che ha trovato un controesempio.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Boolean satisfiability problem
+  - en:Automated theorem proving
+  - en:Kurt Mehlhorn
+image:
+  key: a8243462370d39cd084bb405.webp
+  w: 800
+  h: 600
+  credit: Andrej Bauer
+  license: CC BY-SA 2.5 si
+  page: https://commons.wikimedia.org/wiki/File:Kurt_Mehlhorn.jpg
+  article: en:Kurt Mehlhorn
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.254Z

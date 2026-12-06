@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma il principio di invarianza di Lorentz?
   a: Afferma che le leggi della fisica sono uguali per tutti gli osservatori che si muovono a velocità costante.
+image_subjects:
+  - it:Trasformazione di Lorentz
+  - it:Relatività ristretta
+  - it:Hendrik Lorentz
+image:
+  key: 21a5aaf690e5cc382e2a837c.webp
+  w: 800
+  h: 1046
+  credit: Lucien Chavan [ 1 ] (1868 - 1942), a friend of Einstein's when he was living in Berne.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Einstein_patentoffice.jpg
+  article: it:Relatività ristretta
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.098Z

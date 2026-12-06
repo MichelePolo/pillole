@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la massa viene paragonata al fuoco?
   a: Perché, come il fuoco, si diffonde rapidamente, nasce ovunque all'improvviso e si spegne senza lasciare una struttura stabile.
+image_subjects:
+  - en:Crowds and Power
+  - en:Elias Canetti
+  - en:Fire
+image:
+  key: dcec6907d9369edbf801a4ff.webp
+  w: 800
+  h: 873
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: CC BY-SA 3.0 nl
+  page: https://commons.wikimedia.org/wiki/File:Elias_Canetti_2.jpg
+  article: en:Elias Canetti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.904Z

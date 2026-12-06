@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cambia con il meccanismo di opt-out previsto dalla normativa europea?
   a: Il default consente la raccolta dei contenuti, e spetta al gestore del sito attivarsi per impedirla.
+image_subjects:
+  - it:Direttiva sul diritto d'autore nel mercato unico digitale
+  - it:Data mining
+  - it:Unione europea
+image:
+  key: b31b81d6ca7bd3effbd512b3.webp
+  w: 800
+  h: 533
+  credit: User:Verdy p , User:-xfi- , User:Paddu , User:Nightstallion , User:Funakoshi , User:Jeltz , User:Dbenbenn , User:Zsco…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
+  article: en:Directive on Copyright in the Digital Single Market
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.931Z

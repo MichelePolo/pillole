@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché una previsione economica può influenzare l'evento che descrive?
   a: Perché la previsione modifica i comportamenti degli operatori, contribuendo a causare l'evento che preannuncia.
+image_subjects:
+  - en:Oedipus effect
+  - en:Karl Popper
+  - en:Self-fulfilling prophecy
+image_miss: "voce senza immagine libera: en:Self-fulfilling prophecy, e voce senza immagine libera: it:Profezia che si autoadempie · licenza non ammessa (No restrictions): Karl_Popper.jpg · voce senza immagine libera: en:Self-fulfilling prophecy, e voce senza immagine libera: it:Profezia che si autoadempie"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.377Z

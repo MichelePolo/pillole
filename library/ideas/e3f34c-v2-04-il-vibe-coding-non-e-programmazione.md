@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera il vibe coding diverso dalla programmazione automatica praticata dagli esperti?
   a: Perché il vibe coding si limita a inserire un prompt e ottenere il risultato, senza la guida di design e il controllo competente che caratterizzano un esperto.
+image_subjects:
+  - en:Vibe coding
+  - en:Large language model
+image:
+  key: 342fd6b2e762dbe7aa0fbb0d.webp
+  w: 800
+  h: 1041
+  credit: Wikideas1
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Microphone_to_chat_with_the_chat_bot.jpg
+  article: en:Vibe coding
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.572Z

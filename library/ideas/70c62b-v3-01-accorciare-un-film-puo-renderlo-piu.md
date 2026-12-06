@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la recensione, la versione più corta del film è considerata un vantaggio?
   a: Perché la stringatezza concentra il racconto su pochi personaggi e su un tono intimo e amaro, dandogli un valore aggiunto.
+image_subjects:
+  - it:Rocky Balboa
+  - it:Rocky (film)
+  - it:Sylvester Stallone
+image:
+  key: 231f2caf81049b55f0aa2827.webp
+  w: 800
+  h: 1192
+  credit: Hollywood archive ph
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_(1981).jpg
+  article: it:Sylvester Stallone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.182Z

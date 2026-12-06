@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Picasso, disegnare come un bambino è difficile?
   a: Perché quella semplicità si raggiunge solo dopo una lunga padronanza tecnica.
+image_subjects:
+  - en:Pablo Picasso
+  - en:Raphael
+image:
+  key: bbe03c25d8203fe6f03e090f.webp
+  w: 800
+  h: 1091
+  credit: Raphael
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg
+  article: en:Raphael
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.180Z

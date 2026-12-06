@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Hopper, esiste la pittura?
   a: Perché ci sono cose che le parole non riescono a dire e che solo l'immagine può mostrare.
+image_subjects:
+  - it:Edward Hopper
+  - en:Nighthawks
+image:
+  key: aa1e30e6ab318f6a6c8f66cb.webp
+  w: 800
+  h: 1198
+  credit: Harris & Ewing, photographer
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edward_Hopper,_New_York_artist_LCCN2016871478_(cropped).jpg
+  article: it:Edward Hopper
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.944Z

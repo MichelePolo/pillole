@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché una specifica chiara e canonica è importante quando si chiede a un LLM di realizzare qualcosa?
   a: Perché specifiche ambigue o contraddittorie portano il modello a correzioni incoerenti e a un blocco nei risultati.
+image_subjects:
+  - en:Large language model
+  - en:Ambiguity
+  - it:Gioco da tavolo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.839Z

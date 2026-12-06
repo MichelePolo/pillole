@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché associare ogni errore a un componente specifico dell'harness è importante?
   a: Perché rende le modifiche mirate e verificabili, così da attribuire i guadagni alle specifiche modifiche e non a effetti casuali.
+image_subjects:
+  - it:Prova scientifica
+  - it:Osservabilità
+image_miss: "voce inesistente: it:Prova scientifica · voce senza immagine libera: it:Osservabilità, e voce senza immagine libera: en:Observability"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.593Z

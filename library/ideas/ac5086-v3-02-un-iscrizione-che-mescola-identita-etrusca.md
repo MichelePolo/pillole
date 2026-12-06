@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce l'iscrizione della barretta di Altino sulle identità nel confine tra Etruschi e Veneti?
   a: Che le identità potevano essere multiple e ibride, senza una separazione netta tra le due culture.
+image_subjects:
+  - it:Altino
+  - it:Veneti antichi
+  - it:Etruschi
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.518Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la recensione, una barriera costruita per difendersi non basta a risolvere il problema?
   a: "Perché lascia intatte le ragioni della paura: senza interrogarsi sulle sue cause, la barriera resta fragile."
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.954Z

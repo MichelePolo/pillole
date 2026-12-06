@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché le infrastrutture dati condivise contano anche per le future applicazioni di AI?
   a: Perché i nuovi servizi e strumenti di AI poggiano nel tempo su un patrimonio informativo affidabile e comune.
+image_subjects:
+  - it:Big data
+  - it:Base di dati
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.512Z

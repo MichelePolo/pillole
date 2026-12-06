@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa si intende per modulo della malattia?
   a: Un vicinato di rete in cui si concentrano i geni coinvolti in una malattia, e dove conviene intervenire per curarla.
+image_subjects:
+  - en:Disease module
+  - en:Network medicine
+  - en:Albert-László Barabási
+image:
+  key: bbd4c65654f3555f9a1dede2.webp
+  w: 800
+  h: 1200
+  credit: World Economic Forum from Cologny, Switzerland
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Albert-Laszlo_Barabasi_-_Annual_Meeting_of_the_New_Champions_2012.jpg
+  article: en:Albert-László Barabási
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

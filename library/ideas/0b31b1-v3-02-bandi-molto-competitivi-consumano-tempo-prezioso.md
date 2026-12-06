@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la partecipazione a bandi con basse probabilità di successo pesa sul sistema anche quando non viene finanziata?
   a: Perché il tempo dedicato alle domande viene sottratto alla ricerca vera e propria, con una perdita di efficienza collettiva.
+image_subjects:
+  - en:Grant (money)
+  - it:Ricerca scientifica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.880Z

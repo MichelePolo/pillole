@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale spiegazione alternativa propone Levin per i comportamenti di cellule e agenti artificiali?
   a: Pattern che provengono da uno spazio non fisico chiamato spazio platonico, non solo da ingegneria, evoluzione o addestramento.
+image_subjects:
+  - en:Michael Levin (biologist)
+  - en:Platonic realism
+  - it:Platonismo
+image:
+  key: 8d0ae78ad611116507243d49.webp
+  w: 800
+  h: 1168
+  credit: John Templeton Foundation
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Michael_Levin_2024.jpg
+  article: en:Michael Levin (biologist)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.396Z

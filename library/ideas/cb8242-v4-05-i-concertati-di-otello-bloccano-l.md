@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accade all'azione nei concertati di Otello, secondo Mila?
   a: Si congela invece di progredire, al contrario di quanto avviene nei capolavori mozartiani.
+image_subjects:
+  - it:Otello (opera)
+  - it:Wolfgang Amadeus Mozart
+  - it:Massimo Mila
+image:
+  key: ac173869f0eef62e45ccee50.webp
+  w: 800
+  h: 1025
+  credit: Barbara Krafft
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg
+  article: it:Wolfgang Amadeus Mozart
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.291Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché Kant riteneva arbitrario il principio di identità degli indiscernibili di Leibniz?
   a: Perché due oggetti empirici possono essere identici in ogni proprietà interna e distinguersi soltanto per la loro posizione nello spazio, che è una caratteristica dell'esperienza sensibile.
+image_subjects:
+  - en:Identity of indiscernibles
+  - it:Immanuel Kant
+image:
+  key: e0e580221abc8ee0c9e78dc1.webp
+  w: 800
+  h: 1044
+  credit: Johann Gottlieb Becker (1720-1782)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg
+  article: it:Immanuel Kant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.129Z

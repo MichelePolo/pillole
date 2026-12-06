@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché conviene memorizzare log e stato in file invece che nel contesto del modello?
   a: Perché i log crescono oltre la finestra di contesto, mentre i file permettono di recuperare, cercare e ripristinare lo stato anche dopo interruzioni.
+image_subjects:
+  - it:File
+  - it:Memoria di massa
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.590Z

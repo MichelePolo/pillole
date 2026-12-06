@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che cosa il dilettante differisce dall'esteta di Kierkegaard, secondo l'autore?
   a: Il dilettante sceglie il movimento come forma piena di vitalità, mentre l'esteta cambia interesse per disperazione.
+image_subjects:
+  - it:Søren Kierkegaard
+  - it:Friedrich Nietzsche
+image:
+  key: 7502d690d082e254b60a7dfb.webp
+  w: 800
+  h: 1068
+  credit: Gustav-Adolf Schultze (d. 1897)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg
+  article: it:Friedrich Nietzsche
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.549Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché le logiche deontiche tolleranti al conflitto sono state proposte?
   a: Per evitare che un conflitto tra obblighi renda obbligatoria ogni cosa, cioè l'esplosione deontica.
+image_subjects:
+  - it:Logica deontica
+  - en:Deontic logic
+  - en:Dialetheism
+image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: en:Dialetheism"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.218Z

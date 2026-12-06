@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quando, secondo Rand, un'azione diventa un atto di forza?
   a: Quando si usa la forza fisica contro altri o la si minaccia, anche solo puntando un'arma.
+image_subjects:
+  - it:Ayn Rand
+  - en:Non-aggression principle
+  - it:Libertarismo
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

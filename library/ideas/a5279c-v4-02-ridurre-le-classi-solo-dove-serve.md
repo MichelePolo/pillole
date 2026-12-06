@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli studi francesi citati, ridurre il numero di alunni per classe nella primaria potrebbe ripagarsi da solo?
   a: Perché il miglioramento delle competenze aumenta le retribuzioni future e quindi le entrate fiscali, che compensano il costo.
+image_subjects:
+  - it:Organizzazione per la cooperazione e lo sviluppo economico
+  - it:Scuola primaria
+  - it:Classe (scuola)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.996Z

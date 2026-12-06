@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Avempace, in che senso ogni forma è anche un motore?
   a: Le forme sono potenze attive, quindi ogni forma è in grado di muovere qualcosa.
+image_subjects:
+  - en:Ibn Bajjah
+  - it:Forma (filosofia)
+  - en:Hylomorphism
+image:
+  key: 6889459b110d6871e5a1dbcf.webp
+  w: 800
+  h: 1224
+  credit: Michelangelo Buonarroti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Michelangelo,_schiavo_detto_atlante_(dettaglio).jpg
+  article: it:Forma (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.624Z

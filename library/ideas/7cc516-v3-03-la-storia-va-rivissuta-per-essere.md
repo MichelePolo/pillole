@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è, per Croce, tra cronaca e storia?
   a: La cronaca raccoglie e classifica documenti e reperti come cose morte, mentre la storia li rivive nel presente e li racconta come narrazione.
+image_subjects:
+  - it:Benedetto Croce
+  - it:Storicismo
+  - it:Storiografia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.254Z

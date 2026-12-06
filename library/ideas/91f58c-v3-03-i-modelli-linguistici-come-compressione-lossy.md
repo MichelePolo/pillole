@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che senso un LLM può essere considerato una forma di compressione del web?
   a: Ricostruisce in forma approssimata le informazioni dei testi di addestramento, perdendo dettagli ma conservando il contenuto essenziale.
+image_subjects:
+  - en:Large language model
+  - it:Internet Archive
+  - en:Lossy compression
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Internet Archive: immagine già usata da un'idea della stessa fonte · licenza non ammessa (GPLv2): Comparison_of_JPEG_and_PNG.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.412Z

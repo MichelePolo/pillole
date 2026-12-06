@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il bubble sort a volte peggiora temporaneamente l'ordine della lista?
   a: "Per aggirare un ostacolo: si allontana dall'obiettivo e poi raggiunge l'ordine girando attorno al blocco."
+image_subjects:
+  - en:Bubble sort
+  - en:Sorting algorithm
+  - en:Algoritmo di ordinamento
+image:
+  key: cb2757494adbd33de5193994.webp
+  w: 800
+  h: 667
+  credit: Pmdumuid
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Bubblesort-edited-color.svg
+  article: en:Bubble sort
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.397Z

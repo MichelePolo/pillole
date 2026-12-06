@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la memoria di una tragedia può diventare uno strumento politico?
   a: Perché chi la gestisce può usarla per rafforzare il consenso e legittimare il potere presente.
+image_subjects:
+  - en:Tom Segev
+  - en:The Seventh Million
+image:
+  key: 48295835abcbb7bf1c2eae52.webp
+  w: 800
+  h: 879
+  credit: Pavol Frešo
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Tom_Segev_(2011).jpg
+  article: en:Tom Segev
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.370Z

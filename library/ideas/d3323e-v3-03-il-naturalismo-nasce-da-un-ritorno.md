@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual era l'obiettivo originario del lavoro di Delsarte sul palcoscenico?
   a: Reintrodurre il naturalismo in un teatro che era diventato rigido e pomposo.
+image_subjects:
+  - en:Naturalism (theatre)
+  - en:Ancient Greek sculpture
+image:
+  key: f1f75599df14263e335ba369.webp
+  w: 800
+  h: 442
+  credit: Autore sconosciutophotographer, 1906
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:MissJulie1906.jpg
+  article: en:Naturalism (theatre)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.136Z

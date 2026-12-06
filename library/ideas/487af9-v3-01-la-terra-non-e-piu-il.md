@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cambiò, con la teoria di Copernico, nella posizione della Terra nel cosmo?
   a: La Terra smise di essere il centro dell'universo e divenne un corpo celeste come gli altri che orbita attorno al Sole.
+image_subjects:
+  - it:Niccolò Copernico
+  - en:Nicolaus Copernicus
+  - en:Heliocentrism
+image:
+  key: 946d686840cdda6ba2e1f65f.webp
+  w: 800
+  h: 782
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus.jpg
+  article: it:Niccolò Copernico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.898Z

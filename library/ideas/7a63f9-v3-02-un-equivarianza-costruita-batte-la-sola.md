@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'ipotesi dell'autore, i modelli che imparano le simmetrie da soli superano quelli con equivarianza integrata?
   a: Quando la quantità di dati di addestramento è grande rispetto alla complessità delle simmetrie del compito.
+image_subjects:
+  - en:Symmetry (physics)
+  - en:Data augmentation
+  - en:Scaling law
+image:
+  key: 5bf2fc8a436b6fd32f49b17c.webp
+  w: 800
+  h: 800
+  credit: Inductiveload
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Brillouin_Zone_(1st,_FCC).svg
+  article: en:Symmetry (physics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.386Z

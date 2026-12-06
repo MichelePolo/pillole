@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un'immagine ricostruita da dati interferometrici può dipendere dalle scelte iniziali di chi la elabora?
   a: Perché i dati coprono solo una piccola parte del piano di Fourier, quindi molte immagini diverse sono compatibili con le misure.
+image_subjects:
+  - it:Event Horizon Telescope
+  - en:Messier 87
+  - it:Buco nero
+image:
+  key: cf663bc3006a5fa8445b8f3d.webp
+  w: 800
+  h: 466
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
+  article: it:Event Horizon Telescope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.267Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa registravano di solito gli archivi coloniali sulle persone ridotte in schiavitù?
   a: Proprietà, lavoro e spostamenti, ma raramente la loro identità personale.
+image_subjects:
+  - en:Iziko Slave Lodge
+  - en:Cape Town
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.334Z

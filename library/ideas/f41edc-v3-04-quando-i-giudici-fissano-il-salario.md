@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché un salario minimo stabilito solo dai giudici produce incertezza per le imprese?
   a: Perché le imprese possono subire arretrati imprevisti anche quando applicano un contratto firmato dai sindacati maggiori.
+image_subjects:
+  - en:Labour court
+image_miss: "voce senza immagine libera: en:Labor court, e voce senza immagine libera: it:Processo del lavoro"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.178Z

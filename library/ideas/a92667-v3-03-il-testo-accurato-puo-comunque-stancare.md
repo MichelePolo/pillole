@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché un testo accurato può risultare sgradito al lettore?
   a: Perché la sua lunghezza fa percepire un costo di lettura alto, indipendentemente dalla qualità delle informazioni.
+image_subjects:
+  - en:Reading
+image:
+  key: b68a65a5cfb1abd8112153d3.webp
+  w: 800
+  h: 800
+  credit: Klügmann Painter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg
+  article: en:Reading
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.425Z

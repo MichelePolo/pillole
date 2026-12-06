@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Il freddo da solo basta a far venire il raffreddore?
   a: No, serve la presenza di un virus; il freddo può al massimo rendere meno efficienti le difese della mucosa nasale.
+image_subjects:
+  - it:Raffreddore
+  - en:Common cold
+image_miss: "it:Raffreddore: immagine già usata da un'idea della stessa fonte · en:Common cold: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.594Z

@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Perché per Locke una regola morale è obbligatoria?
   a: Perché riflette la volontà di un superiore legittimo che ha il potere di premiare e punire.
+image_subjects:
+  - it:John Locke
+  - it:Legge naturale
+  - it:Saggio sull'intelletto umano
+image:
+  key: ba1c3e9be81e8fc52e9d1cc4.webp
+  w: 434
+  h: 775
+  credit: L'utente che ha caricato in origine il file è stato Olaf Simons di Wikipedia in tedesco
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Locke_Essay_1690.jpg
+  article: it:Saggio sull'intelletto umano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.391Z

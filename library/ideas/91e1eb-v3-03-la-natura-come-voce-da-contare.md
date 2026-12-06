@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché contare i danni ambientali di una guerra non è un gesto irrispettoso verso le vittime umane?
   a: Perché il danno ambientale è un danno autonomo che, se non viene registrato, resta invisibile, e può alimentare un nuovo diritto specifico.
+image_subjects:
+  - it:Ecocidio
+  - en:Ecocide
+  - it:Diritto ambientale
+image:
+  key: 78cbea6abf6b4a3070ede174.webp
+  w: 800
+  h: 533
+  credit: Alexander Gerst
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg
+  article: it:Ecocidio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.197Z

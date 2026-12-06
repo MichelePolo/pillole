@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché proviamo cringe davanti al comportamento di un amico che balla goffamente?
   a: Perché pensavamo che lui condividesse il nostro sentire e il suo comportamento mostra che non ne è consapevole o non gli importa.
+image_subjects:
+  - en:Cringe
+  - en:Second-hand embarrassment
+image_miss: "pagina di disambiguazione: en:Cringe · voce senza immagine libera: en:Vicarious embarrassment"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.521Z

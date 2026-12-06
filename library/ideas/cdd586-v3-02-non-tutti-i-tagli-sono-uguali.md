@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale distinzione fa l'autrice per spiegare perché alcuni servizi pubblici furono tagliati più di altri?
   a: Distingue i servizi che proteggono la società attuale, come la sicurezza, da quelli legati a promesse sul futuro, come welfare e istruzione, più esposti ai tagli.
+image_subjects:
+  - en:New York City Police Department
+  - en:Welfare in the United States
+image:
+  key: 6452cf6e61aca49068baab02.webp
+  w: 800
+  h: 1000
+  credit: New York City Police Department (NYCPD)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Patch_of_the_New_York_City_Police_Department.svg
+  article: en:New York City Police Department
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

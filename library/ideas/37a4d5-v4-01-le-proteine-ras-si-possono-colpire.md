@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa dimostra il farmaco daraxonrasib a proposito delle proteine RAS?
   a: Che un bersaglio ritenuto per anni non aggredibile da un farmaco può essere colpito, rallentando la crescita del tumore.
+image_subjects:
+  - en:RAS (protein)
+  - it:Tumore del pancreas
+  - en:Daraxonrasib
+image:
+  key: 7ae6247a779d1271832a02dd.webp
+  w: 325
+  h: 306
+  credit: "Illu_pancrease.svg : training.seer.cancer.gov SVG: Cradel derivative work: Adert"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
+  article: it:Tumore del pancreas
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.320Z

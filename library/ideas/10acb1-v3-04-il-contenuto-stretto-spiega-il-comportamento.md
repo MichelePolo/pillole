@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché alcuni filosofi ritengono che il comportamento richieda un contenuto stretto?
   a: Perché i poteri causali dipendono dalle proprietà intrinseche, quindi il contenuto largo non può spiegare da solo l'azione.
+image_subjects:
+  - en:Causality
+  - it:Causalità
+  - en:Mental event
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.696Z

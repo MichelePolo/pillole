@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la regolite lunare, così com'è, non permette la crescita delle piante?
   a: Perché è quasi priva di materia organica e contiene livelli elevati di metalli pesanti, risultando ostile alla crescita vegetale.
+image_subjects:
+  - en:Lunar regolith
+  - en:Potato
+image:
+  key: 50716d378a6a007fef0fef2f.webp
+  w: 800
+  h: 801
+  credit: Buzz Aldrin
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877.jpg
+  article: en:Lunar regolith
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.114Z

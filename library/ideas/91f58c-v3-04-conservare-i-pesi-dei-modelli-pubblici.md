@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quali due azioni concrete propone l'autore per preservare la memoria del web?
   a: Garantire che i pesi dei modelli pubblici non vadano persi e includere l'Internet Archive nel pre-addestramento.
+image_subjects:
+  - en:Large language model
+  - it:Internet Archive
+  - en:Open-source artificial intelligence
+image_miss: "en:Large language model: immagine già usata da 16 idee · it:Internet Archive: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Open-source artificial intelligence"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.413Z

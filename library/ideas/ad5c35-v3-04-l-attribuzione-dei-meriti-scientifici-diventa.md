@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché diventa difficile attribuire i meriti di una scoperta scientifica quando è coinvolta l'IA?
   a: Perché non è sempre chiaro distinguere il contributo dei ricercatori umani da quello degli strumenti di IA.
+image_subjects:
+  - en:Nobel Prize in Physics
+  - it:Premio Nobel
+  - en:Nello Cristianini
+image:
+  key: 9e37371338b75847b9f27c8e.webp
+  w: 539
+  h: 542
+  credit: AlphaZeta
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NobelP2.png
+  article: it:Premio Nobel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

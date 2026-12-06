@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché non esiste un punto preciso in cui un sistema chimico diventa vivo?
   a: Perché un sistema chimico diventa gradualmente più simile alla vita man mano che i suoi componenti vengono perfezionati, senza una soglia netta.
+image_subjects:
+  - en:Abiogenesis
+  - it:Origine della vita
+image_miss: "en:Abiogenesis: immagine già usata da un'idea della stessa fonte · it:Origine della vita: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

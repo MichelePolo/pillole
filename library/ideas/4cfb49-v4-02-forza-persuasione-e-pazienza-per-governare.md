@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come reagiscono i tre unificatori al rifiuto dell'uccellino di cantare?
   a: Nobunaga lo uccide, Hideyoshi lo convince e Ieyasu aspetta che canti.
+image_subjects:
+  - it:Kubi (film)
+  - it:Takeshi Kitano
+  - it:Oda Nobunaga
+image:
+  key: 97432b76c5e5172e395e5d1e.webp
+  w: 800
+  h: 875
+  credit: 狩野宗秀 (Kanō Sōshū, 1551 - 1601)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Odanobunaga.jpg
+  article: it:Oda Nobunaga
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.407Z

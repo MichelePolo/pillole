@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Perché la storia della lingua italiana non si può separare da quella sociale e politica?
   a: Perché l'alfabetizzazione e l'arretratezza culturale, che hanno effetti sociali e politici, condizionano la diffusione e la storia stessa della lingua.
+image_subjects:
+  - it:Pasquale Villari
+  - it:Terza guerra d'indipendenza
+image:
+  key: 7f5cb1733d2fa05be7e2484e.webp
+  w: 510
+  h: 529
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pasquale_Villari.jpg
+  article: it:Pasquale Villari
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.245Z

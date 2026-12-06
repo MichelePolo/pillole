@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il problema del turnover per la teoria sinaptica della memoria?
   a: Le molecole della sinapsi si rinnovano in pochi giorni, quindi occorre spiegare come un ricordo duri tutta la vita.
+image_subjects:
+  - it:Sinapsi
+  - en:Neurath's boat
+  - it:Memoria
+image:
+  key: 23461feab2a1630d1096c14d.webp
+  w: 400
+  h: 200
+  credit: Marcelo Guerra
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Sinapsi.gif
+  article: it:Sinapsi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.092Z

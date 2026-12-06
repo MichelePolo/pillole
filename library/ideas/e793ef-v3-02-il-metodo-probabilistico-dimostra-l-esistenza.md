@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa serve, secondo il metodo probabilistico, per dimostrare che un oggetto esiste?
   a: Basta mostrare che, scegliendo a caso, la probabilità di sbagliare è minore di uno, senza costruire esplicitamente l'oggetto.
+image_subjects:
+  - en:Probabilistic method
+  - en:Latin square
+  - en:Error correction code
+image:
+  key: 4b97902cb82c0ccc8f24737b.webp
+  w: 404
+  h: 848
+  credit: User:Schutz . The stained glass was designed by Maria McClafferty and installed in 1989.
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Fisher-stainedglass-gonville-caius.jpg
+  article: en:Latin square
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.627Z

@@ -20,6 +20,17 @@ quiz:
   a: Perché riprende un copricapo diffuso tra le contadine bolognesi, rendendo la figura sacra più familiare.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Elisabetta Sirani
+  - en:Elisabetta Sirani
+image:
+  key: 412e7e91be65f83bea0f47f7.webp
+  w: 591
+  h: 797
+  credit: Elisabetta Sirani
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Elisabetta_Sirani_Autorretrato_Museo_Pushkin_Moscu.jpg
+  article: en:Elisabetta Sirani
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.887Z

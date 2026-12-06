@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra l'uso di modelli europei nei Cerîde-i Adliye?
   a: Che strumenti europei possono essere usati per creare un prodotto profondamente locale, mescolando innovazione e tradizione.
+image_subjects:
+  - it:Codice civile svizzero
+  - it:Impero ottomano
+  - it:Calendario islamico
+image:
+  key: f2a624b7bc566e339fb16b6d.webp
+  w: 800
+  h: 663
+  credit: Richard M. Wolff
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Religious_calendar,_Camp_5,_Guantanamo.jpg
+  article: it:Calendario islamico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.272Z

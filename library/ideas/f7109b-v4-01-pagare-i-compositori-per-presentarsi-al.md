@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché pagare i compositori per essere presenti alle esecuzioni cambiava il loro rapporto con il pubblico?
   a: Perché permetteva loro di presentare il proprio lavoro e interagire direttamente con chi ascoltava, invece di restare in circoli chiusi.
+image_subjects:
+  - en:Meet the Composer
+  - en:Eve Beglarian
+image_miss: "voce senza immagine libera: en:New Music USA · voce senza immagine libera: en:Eve Beglarian"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.973Z

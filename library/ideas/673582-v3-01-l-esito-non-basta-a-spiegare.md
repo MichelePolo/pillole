@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché conoscere solo l'esito di un processo non basta a spiegarlo?
   a: Perché esiti uguali possono derivare da sequenze di eventi completamente diverse.
+image_subjects:
+  - en:Ancient DNA
+  - en:Collapse (civilization)
+  - it:Sicurezza sul lavoro
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.885Z

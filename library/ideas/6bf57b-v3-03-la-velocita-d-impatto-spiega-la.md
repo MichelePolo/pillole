@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo i ricercatori, la ragione principale della picchiata degli uccelli prima di posarsi?
   a: Ridurre la velocità con cui l'uccello tocca il posatoio.
+image_subjects:
+  - en:Harris's hawk
+  - en:Bird flight
+image_miss: "en:Harris's hawk: immagine già usata da un'idea della stessa fonte · en:Bird flight: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.122Z

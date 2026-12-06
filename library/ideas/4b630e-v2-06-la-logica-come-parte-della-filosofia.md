@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché gli stoici paragonavano la filosofia a un essere vivente o a un uovo?
   a: Per mostrare che logica, fisica ed etica formano un tutto unito in cui ciascuna parte sostiene le altre.
+image_subjects:
+  - en:Stoicism
+  - en:Zeno of Citium
+  - it:Filosofia ellenistica
+image:
+  key: b39d37a38baab2d7f076e791.webp
+  w: 580
+  h: 645
+  credit: Wikimedia
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Library_of_Alexandria_(detail).jpg
+  article: it:Filosofia ellenistica
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.731Z

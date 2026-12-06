@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché le celle solari flessibili a perovskite si degradano nel tempo?
   a: Perché gli strati con dilatazioni termiche diverse accumulano tensioni ripetute che generano microfratture fragili, fino al distacco dello strato attivo.
+image_subjects:
+  - en:Perovskite solar cell
+image:
+  key: d685079151c74b09e595fa0c.webp
+  w: 800
+  h: 675
+  credit: Dennis Schroeder / National Renewable Energy Laboratory
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg
+  article: en:Perovskite solar cell
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.290Z

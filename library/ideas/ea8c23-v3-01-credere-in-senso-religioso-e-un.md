@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché gli autori considerano la credenza religiosa un atteggiamento e non un contenuto diverso?
   a: "Perché la stessa idea può essere creduta sia in modo religioso sia in modo fattuale: cambia il modo di rapportarsi all'idea, non il suo contenuto."
+image_subjects:
+  - en:Cognitive science of religion
+  - en:Faith
+image:
+  key: 747d0fe2151c6ad8dcc6e197.webp
+  w: 800
+  h: 1656
+  credit: © José Luiz Bernardes Ribeiro
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Fides_-_Capella_dei_Scrovegni_-_Padua_2016.jpg
+  article: it:Fede
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.600Z

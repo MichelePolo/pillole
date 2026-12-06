@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i nomi dell'aquilone cambiano da una lingua all'altra?
   a: Perché ogni cultura lo associa a un'immagine diversa, come un'aquila, un drago o una cometa, e il volo appare quasi vivo.
+image_subjects:
+  - it:Aquilone
+  - en:Kite
+  - it:Cina
+image:
+  key: 9931e29fa68befe73a8b4cef.webp
+  w: 800
+  h: 532
+  credit: KoS
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cerf_volant_rouge1.JPG
+  article: it:Aquilone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.335Z

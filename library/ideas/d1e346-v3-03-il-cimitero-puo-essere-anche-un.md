@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i giardini cimiteriali erano pensati anche per i vivi?
   a: Perché erano paesaggi di riposo e rinnovamento in cui si poteva passeggiare e trovare pace, non solo ricordare i morti.
+image_subjects:
+  - it:Cimitero del Père-Lachaise
+  - en:Père Lachaise Cemetery
+  - en:Rural cemetery
+image:
+  key: dc750cb40fec76cd3be9479d.webp
+  w: 800
+  h: 533
+  credit: Coyau / Wikimedia Commons
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_entr%C3%A9e_principale_01.jpg
+  article: it:Cimitero di Père-Lachaise
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

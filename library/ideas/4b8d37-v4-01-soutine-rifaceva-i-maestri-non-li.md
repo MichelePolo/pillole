@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è, secondo Palermo, tra copiare un maestro e rifarne i dipinti?
   a: Copiare riproduce l'immagine, mentre rifare significa misurarsi con la materia viva e con l'esperienza dei maestri.
+image_subjects:
+  - it:Chaïm Soutine
+  - it:Natura morta
+  - en:Chardin
+image:
+  key: 00065eb9708bc1da72ab8ab1.webp
+  w: 800
+  h: 1242
+  credit: Amedeo Modigliani
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Chaim_Soutine_(1917).jpg
+  article: it:Chaïm Soutine
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.357Z

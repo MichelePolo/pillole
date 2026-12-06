@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché dimostrare una versione più debole di una congettura può essere utile?
   a: Perché ogni risultato parziale fa avanzare verso la congettura originale senza richiedere di risolverla in un colpo solo.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - en:Riemann zeta function
+  - en:Riemann hypothesis
+image:
+  key: edf451d5d54d030ff41ed557.webp
+  w: 800
+  h: 800
+  credit: No machine-readable author provided. Conscious assumed (based on copyright claims).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
+  article: en:Riemann hypothesis
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

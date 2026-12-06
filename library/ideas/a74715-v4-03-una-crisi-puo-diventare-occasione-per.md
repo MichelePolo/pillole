@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual era lo scopo educativo delle Geistliche Chormusik pubblicate nel 1648?
   a: Offrire ai giovani musicisti, la cui formazione era stata interrotta dalla guerra, un manuale di contrappunto in stile antico.
+image_subjects:
+  - en:Geistliche Chormusik
+  - it:Heinrich Schütz
+  - en:Peace of Westphalia
+image:
+  key: 64025b109d504522f3028699.webp
+  w: 800
+  h: 1157
+  credit: Heinrich Schütz
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Titelblatt_Sch%C3%BCtz_Geistliche_Chormusik.jpg
+  article: en:Geistliche Chor-Music
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.255Z

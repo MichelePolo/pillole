@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingueva il tentativo di Digby dalle medicine paracelsiane del suo tempo?
   a: Digby cercava spiegazioni meccaniche e naturali, mentre le medicine paracelsiane si giustificavano con principi arcani.
+image_subjects:
+  - en:Kenelm Digby
+  - en:Weapon-salve
+image:
+  key: b60ece3fd8d8c09519ba8f7a.webp
+  w: 800
+  h: 1027
+  credit: Anthony van Dyck
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sir_Kenelm_Digby_by_Sir_Anthony_Van_Dyck.jpg
+  article: en:Kenelm Digby
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.872Z

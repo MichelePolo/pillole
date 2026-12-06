@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché il pattern delle murmurations è stato considerato una scoperta nuova?
   a: Perché nessuno aveva mai calcolato quel tipo di media né osservato quella forma nei dati delle curve ellittiche.
+image_subjects:
+  - en:Murmuration
+  - en:Elliptic curve
+  - en:Prime number
+image:
+  key: da419e09bddab218d36eef84.webp
+  w: 800
+  h: 1021
+  credit: "Lamprotornis hildebrandti -Tanzania-8.jpg : Noel Feans derivative work: Snowmanradio"
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Lamprotornis_hildebrandti_-Tanzania-8-2c.jpg
+  article: en:Starling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.113Z

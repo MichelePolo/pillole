@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la perdita di metà del cervello non impedisce a questo verme di cacciare?
   a: Perché il suo cervello non ha regioni specializzate, quindi nessuna funzione dipende da una zona precisa.
+image_subjects:
+  - en:Flatworm
+  - it:Platelminti
+  - it:Evoluzione biologica
+image:
+  key: d6d5bad09ddbf5876de3a628.webp
+  w: 800
+  h: 842
+  credit: OJJ
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Platyhelminthes_diversity.jpg
+  article: en:Flatworm
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.169Z

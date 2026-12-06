@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il mezzo interstellare è importante per capire la formazione delle stelle?
   a: Perché la sua dinamica, con continui cicli di riscaldamento e raffreddamento, rallenta la trasformazione del gas in stelle.
+image_subjects:
+  - it:Mezzo interstellare
+  - en:Interstellar medium
+  - en:Milky Way
+image:
+  key: cce0890a771c55b428e9e28e.webp
+  w: 800
+  h: 532
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
+  article: en:Milky Way
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.453Z

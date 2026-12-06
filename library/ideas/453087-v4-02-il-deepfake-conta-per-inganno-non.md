@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa conta di più per stabilire se un contenuto generato dall'IA è un deepfake?
   a: La sua capacità di ingannare una persona sull'autenticità del contenuto, più che il solo realismo.
+image_subjects:
+  - it:Deepfake
+  - en:Deepfake
+image:
+  key: 076b80731ca79352c6fe8de8.webp
+  w: 800
+  h: 800
+  credit: Owlsmcgee
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Woman_1.jpg
+  article: it:Deepfake
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.251Z

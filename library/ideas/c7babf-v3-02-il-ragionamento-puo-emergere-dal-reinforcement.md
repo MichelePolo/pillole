@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa permette a R1 Zero di sviluppare capacità di ragionamento senza fine tuning supervisionato?
   a: Generare catene di pensiero e migliorarle con una funzione di ricompensa tramite apprendimento per rinforzo.
+image_subjects:
+  - en:DeepSeek
+  - en:Reinforcement learning
+image:
+  key: 8c10b588fc490d5fa9a878b0.webp
+  w: 800
+  h: 773
+  credit: Megajuice
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
+  article: en:Reinforcement learning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.910Z

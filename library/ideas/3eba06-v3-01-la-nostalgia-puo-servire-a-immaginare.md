@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il revival indie guarda agli anni Novanta?
   a: Non per rimpiangerli, ma per immaginare un futuro più aperto di quello che il presente promette.
+image_subjects:
+  - en:I Saw the TV Glow
+  - en:Indie rock
+  - en:Nostalgia
+image:
+  key: f451971a2053ac21caa3281e.webp
+  w: 604
+  h: 800
+  credit: "Saturday Evening Post Painting: Norman Rockwell Source: https://www.saturdayeveningpost.com/issues/1924-08-30/ Archiv…"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SaturdayEveningPost30Aug1924.jpg
+  article: en:Nostalgia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.040Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autrice ritiene che le due spiegazioni del delirio del vetro non vadano separate?
   a: Perché la spiegazione materiale dice cosa ha reso possibile il delirio e quella sociale dice come si è diffuso, quindi sono complementari.
+image_subjects:
+  - en:Glass delusion
+  - it:Vetro di Murano
+  - it:Microscopio
+image:
+  key: c37e416fdf9c7d6088633968.webp
+  w: 800
+  h: 1348
+  credit: Sailko
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Vetro_di_murano,_vaso_biansato,_vetro_trasparente_blu,_fine_xvi-inizio_xvii_sec.jpg
+  article: it:Vetro di Murano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.574Z

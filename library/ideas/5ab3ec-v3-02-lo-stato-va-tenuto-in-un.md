@@ -20,6 +20,11 @@ quiz:
   a: Perché Pyodide in un service worker non può mantenere lo stato oltre una trentina di secondi, quindi serve un web worker dedicato.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Web worker
+  - en:Service worker
+  - en:Pyodide
+image_miss: "voce senza immagine libera: en:Web worker, e voce senza immagine libera: it:Web worker · pagina di disambiguazione: en:Service worker · voce inesistente: en:Pyodide"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.874Z

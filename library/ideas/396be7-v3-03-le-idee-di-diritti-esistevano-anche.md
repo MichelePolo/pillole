@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Lorenzo Kamel ritiene che la storia dei diritti umani non possa essere ricondotta solo all'Illuminismo europeo?
   a: Perché esistono riflessioni sulla dignità e sull'uguaglianza in altre civiltà, come la Carta di Manden e il pensiero di Zera Yacob, anticipatrici rispetto ai Lumi.
+image_subjects:
+  - it:Carta del Manden
+  - en:Manden Charter
+  - it:Zera Yacob
+image:
+  key: 0aaf72aab17788971453de7f.webp
+  w: 800
+  h: 662
+  credit: Lancine.kounfantoh.fofana
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:%DF%9E%DF%99%DF%8E%DF%AC%DF%9E%DF%8A%DF%B2%DF%AC%DF%9D%DF%8E%DF%A5%DF%8A%DF%AB_%DF%98%DF%8F%DF%B2%DF%AC%DF%98%DF%8A.jpg
+  article: en:Kouroukan Fouga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.983Z

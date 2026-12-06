@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la fionda gravitazionale permette di risparmiare propellente durante un viaggio nello spazio?
   a: Perché la sonda sfrutta il moto orbitale e la gravità di un pianeta per accelerare o decelerare, invece di affidarsi solo al carburante.
+image_subjects:
+  - en:Gravity assist
+  - it:Fionda gravitazionale
+  - en:Voyager 2
+image:
+  key: 758cbf3bd1f3d65ced1d3e05.webp
+  w: 560
+  h: 420
+  credit: Phoenix7777
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
+  article: en:Gravity assist
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.389Z

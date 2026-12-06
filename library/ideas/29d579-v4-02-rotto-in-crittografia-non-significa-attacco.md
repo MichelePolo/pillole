@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Cosa significa, per i crittografi, dire che un sistema è rotto?
   a: Che offre meno sicurezza di quanto si credeva, non che esista un attacco senza sforzo.
+image_subjects:
+  - en:Cryptanalysis
+  - en:Advanced Encryption Standard
+image:
+  key: 778f59523acc8b6552206d4e.webp
+  w: 800
+  h: 553
+  credit: Szymon Pilecki, Szymon Dąbrowski
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cyklometr.jpg
+  article: en:Cryptanalysis
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.324Z

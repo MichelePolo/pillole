@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la musica giovanile di Britten appare così matura?
   a: Perché Britten costruì su un'eredità musicale molto ricca, rielaborando la tradizione in modo personale.
+image_subjects:
+  - it:Benjamin Britten
+  - en:Benjamin Britten
+  - en:A Ceremony of Carols
+image:
+  key: f99f9d62ba0d2e934e01367e.webp
+  w: 620
+  h: 665
+  credit: According to information on the photograph, it was originally taken by photographer Hans Wild for High Fidelity magaz…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Benjamin_Britten,_London_Records_1968_publicity_photo_for_Wikipedia.jpg
+  article: it:Benjamin Britten
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.219Z

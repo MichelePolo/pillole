@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa propone l'intersezionalità rispetto all'analisi di una singola discriminazione?
   a: Considera le discriminazioni nel loro intreccio, perché si sovrappongono e producono esclusioni specifiche che non emergono analizzandole separatamente.
+image_subjects:
+  - it:Kimberlé Crenshaw
+  - en:Kimberlé Crenshaw
+  - en:Intersectionality
+image:
+  key: 340558423e9c564e803323f7.webp
+  w: 800
+  h: 676
+  credit: The Laura Flanders Show
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Kimberl%C3%A9_Crenshaw_Laura_Flanders_2017.png
+  article: it:Kimberlé Crenshaw
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.294Z

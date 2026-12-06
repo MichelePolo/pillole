@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché è difficile osservare il nucleo di una cometa attiva da terra?
   a: Perché la chioma di gas e polveri generata dalla sublimazione del ghiaccio nasconde e sovrasta la debole emissione del nucleo.
+image_subjects:
+  - it:Cometa di Encke
+  - en:2P/Encke
+image:
+  key: 02d4ef1f667445ef16097ade.webp
+  w: 512
+  h: 512
+  credit: Jim Scotti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Comet_Encke.jpg
+  article: it:Cometa Encke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Secondo la ricerca citata, in quali fasi della relazione gli uomini dipendono di più dal partner?
   a: Dalla prima attrazione fino alla fine della relazione, cioè in ogni fase.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

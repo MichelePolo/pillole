@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché due avversari di livello molto diverso non si aiutano a migliorare a vicenda?
   a: Perché il più forte non viene sfidato e il più debole non riesce a mostrare la propria eccellenza.
+image_subjects:
+  - en:Philosophy of sport
+  - en:Sportsmanship
+image:
+  key: 277d774813f9802ec854dbee.webp
+  w: 800
+  h: 1338
+  credit: Livioandronico2013
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG
+  article: it:Filosofia dello sport
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.212Z

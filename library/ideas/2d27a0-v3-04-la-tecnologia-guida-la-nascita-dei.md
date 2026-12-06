@@ -21,6 +21,18 @@ quiz:
   a: Perché l'invenzione di nuovi strumenti tecnologici rende possibili stili musicali che prima non esistevano.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Jimi Hendrix
+  - en:Jimi Hendrix
+  - it:Chitarra elettrica
+image:
+  key: 322ba44884a0393f063727d1.webp
+  w: 800
+  h: 1138
+  credit: Original photographer Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_(1967)_(cropped).jpg
+  article: en:Jimi Hendrix
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.036Z

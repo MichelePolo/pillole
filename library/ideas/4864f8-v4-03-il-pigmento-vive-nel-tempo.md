@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che modo il pigmento nelle Geografie temporali si differenzia da una pittura tradizionale?
   a: "Non è fissato sulla superficie: continua a muoversi lentamente per gravità, cambiando nel tempo."
+image_subjects:
+  - it:Pigmento
+  - en:Pigment
+  - it:Vetro
+image:
+  key: e1ea32526f56d477cadcfc68.webp
+  w: 800
+  h: 600
+  credit: Dan Brady
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg
+  article: it:Pigmento
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.939Z

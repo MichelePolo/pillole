@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Quale strategia usano Goethe e Schiller contro la filosofia di Fichte?
   a: La parodia, riducendo l'idea dell'io e del non-io a una formula ironica e quasi assurda.
+image_subjects:
+  - it:Johann Gottlieb Fichte
+  - it:Johann Wolfgang von Goethe
+  - it:Friedrich Schiller
+image:
+  key: 67fee9a1f952d56f6d391096.webp
+  w: 470
+  h: 640
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Johann_gottlieb_fichte.jpg
+  article: it:Johann Gottlieb Fichte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.654Z

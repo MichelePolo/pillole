@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Da quali elementi nasce, secondo il testo, la creatività in una performance di live coding?
   a: Da una negoziazione continua tra esecutori, software, linguaggi di programmazione e pubblico.
+image_subjects:
+  - en:Live coding
+  - en:Bruno Latour
+  - it:Teoria dell'attore-rete
+image:
+  key: ac5744add92f6fff0b60590b.webp
+  w: 800
+  h: 1000
+  credit: KOKUYO
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Bruno_Latour_in_Taiwan_P1250394_(cropped).jpg
+  article: en:Bruno Latour
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.177Z

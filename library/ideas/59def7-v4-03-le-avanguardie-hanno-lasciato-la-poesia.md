@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rimproveravano i poeti degli anni Ottanta alle avanguardie?
   a: Di aver eliminato l'io e dimenticato il pubblico, chiudendo la poesia in forme impersonali e poco intelligibili.
+image_subjects:
+  - it:Valerio Magrelli
+  - it:Gruppo 63
+  - it:Neoavanguardia
+image_miss: "it:Valerio Magrelli: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Gruppo 63 · voce senza immagine libera: it:Neoavanguardia, e voce senza immagine libera: en:Neoavanguardia"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.891Z

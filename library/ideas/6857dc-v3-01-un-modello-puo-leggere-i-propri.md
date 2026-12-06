@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, in questo contesto, che un modello può 'leggere' i pesi di un'altra rete?
   a: Significa analizzare direttamente i valori numerici dei pesi, senza esecuzione di codice né strumenti, per capire il compito per cui la rete è stata addestrata.
+image_subjects:
+  - en:Large language model
+  - en:Artificial neural network
+  - en:Weight (machine learning)
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · en:Artificial neural network: immagine già usata da 8 idee · voce inesistente: en:Weight (machine learning)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.686Z

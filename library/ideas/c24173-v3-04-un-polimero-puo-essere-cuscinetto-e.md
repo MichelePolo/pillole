@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché i gruppi carbossilici dello strato polimerico migliorano anche l'efficienza elettrica?
   a: Perché sono carichi negativamente e respingono gli elettroni, riducendo la ricombinazione all'interfaccia e favorendo l'estrazione delle lacune.
+image_subjects:
+  - en:Perovskite solar cell
+image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.295Z

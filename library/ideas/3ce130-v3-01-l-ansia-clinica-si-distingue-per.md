@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è il criterio principale che distingue l'ansia clinica da quella normale?
   a: Non la presenza di pensieri ansiosi, ma il fatto che i sintomi persistano nel tempo anche dopo che la minaccia è passata.
+image_subjects:
+  - it:Disturbo d'ansia
+  - en:Anxiety disorder
+  - en:Anxiety
+image:
+  key: 010eb9e9f58ca68870ee4a25.webp
+  w: 800
+  h: 1032
+  credit: Edvard Munch
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg
+  article: en:Anxiety disorder
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

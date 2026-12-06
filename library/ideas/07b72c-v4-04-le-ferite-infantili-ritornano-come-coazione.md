@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa permette di interrompere la coazione a ripetere secondo l'idea di Atlas?
   a: La consapevolezza delle proprie ferite interiori, usata per riflettere e cambiare.
+image_subjects:
+  - it:Galit Atlas
+  - en:Galit Atlas
+  - it:Psicoanalisi
+image_miss: "voce inesistente: it:Galit Atlas · en:Galit Atlas: immagine già usata da un'idea della stessa fonte · it:Psicoanalisi: immagine già usata da 3 idee"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.413Z

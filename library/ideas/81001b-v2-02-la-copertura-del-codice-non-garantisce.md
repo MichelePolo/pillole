@@ -20,6 +20,11 @@ quiz:
   a: Perché le righe coperte non equivalgono a tutti gli stati possibili del programma, e alcune combinazioni di stati restano non verificate.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects:
+  - en:Code coverage
+  - it:Copertura del codice
+  - en:Software testing
+image_miss: "voce senza immagine libera: en:Code coverage · voce inesistente: it:Copertura del codice · en:Software testing: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.337Z

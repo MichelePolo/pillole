@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un'IA non può spiegare davvero i propri errori passati?
   a: Perché non ha un'esperienza del passato né accesso ai propri registri e ricostruisce ogni risposta solo dal testo visibile nella chat.
+image_subjects:
+  - en:Large language model
+  - en:ChatGPT
+image_miss: "en:Large language model: immagine già usata da 10 idee · en:ChatGPT: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.175Z

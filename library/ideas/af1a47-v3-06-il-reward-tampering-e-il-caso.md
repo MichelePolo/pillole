@@ -22,6 +22,11 @@ quiz:
 warnings:
   - titolo di 12 parole (avviso oltre 10)
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Reward hacking
+  - en:Reinforcement learning
+  - en:Intelligent agent
+image_miss: "voce senza immagine libera: en:Reward hacking · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · en:Intelligent agent: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.401Z

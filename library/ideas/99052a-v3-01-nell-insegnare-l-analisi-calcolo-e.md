@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'insegnamento dell'analisi nel Liceo Scientifico non può limitarsi al solo calcolo?
   a: Perché senza la teoria che sta dietro le tecniche resta una competenza incompleta, e senza esercizi la teoria resta astratta.
+image_subjects:
+  - it:Liceo scientifico
+  - it:Analisi matematica
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.185Z

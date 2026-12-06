@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Come riusciva Linglong a proporre idee radicali senza apparire pericolosa?
   a: Accostava testi relativamente radicali a immagini modeste, così da rassicurare i lettori e i moralisti.
+image_subjects:
+  - it:Pin-up
+  - en:Pin-up girl
+  - en:Glamour photography
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.451Z

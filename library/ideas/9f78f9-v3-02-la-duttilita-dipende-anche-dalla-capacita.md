@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la novità proposta dai ricercatori sul ruolo delle dislocazioni nella tenacità a bassa temperatura?
   a: Oltre alla facilità con cui le dislocazioni si muovono, conta anche la capacità del materiale di generarne di nuove.
+image_subjects:
+  - en:Dislocation
+  - it:Dislocazione
+  - en:Deformation (engineering)
+image:
+  key: 0249ca7163c818bf932e91d4.webp
+  w: 800
+  h: 438
+  credit: Martin Fleck
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Burgers_Vector_and_dislocations_(screw_and_edge_type).svg
+  article: en:Dislocation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.237Z

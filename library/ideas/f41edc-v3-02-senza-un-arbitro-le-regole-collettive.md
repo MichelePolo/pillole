@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un organismo di sola proposta non basta a risolvere le sovrapposizioni tra contratti?
   a: Può solo proporre soluzioni sulle sovrapposizioni contrattuali, ma non ha il potere di decidere.
+image_subjects:
+  - en:Labour court
+  - en:Collective bargaining
+image_miss: "voce senza immagine libera: en:Labor court, e voce senza immagine libera: it:Processo del lavoro · licenza non ammessa (Public domain): Chicago_Tenants_Win_Rent_Strike,_Collective_Bargaining_Agreement_(cropped).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.177Z

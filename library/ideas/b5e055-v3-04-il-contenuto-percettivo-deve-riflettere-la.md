@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa richiede il vincolo di adeguatezza fenomenica?
   a: Che qualunque proposta sul contenuto di un'esperienza rifletta in qualche modo la sua fenomenologia.
+image_subjects:
+  - en:Susanna Siegel
+  - en:Phenomenology (philosophy)
+  - en:Perception
+image:
+  key: 53447e3fcfa926b39fb5cc51.webp
+  w: 800
+  h: 1147
+  credit: Autore sconosciuto(Mondadori Publishers)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg
+  article: en:Phenomenology (philosophy)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.019Z

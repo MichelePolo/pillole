@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un errore automatico in una grande piattaforma è più grave per l'utente?
   a: Perché il supporto tende a peggiorare con le dimensioni, quindi l'errore diventa più costoso e più difficile da correggere.
+image_subjects:
+  - en:Customer service
+  - it:Servizio clienti
+  - en:Content moderation
+image:
+  key: 6a2343f0b0c64dbf0c954b61.webp
+  w: 800
+  h: 532
+  credit: Oregon Department of Transportation
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Filling_out_a_form_(9787696074).jpg
+  article: en:Customer service
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

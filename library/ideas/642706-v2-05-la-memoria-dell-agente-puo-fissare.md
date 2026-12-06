@@ -22,6 +22,10 @@ quiz:
   a: Un giudizio iniziale può consolidarsi in un profilo stabile che limita le attività proposte e riduce le occasioni di autonomia.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Algorithmic bias
+  - en:Intelligent agent
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.337Z

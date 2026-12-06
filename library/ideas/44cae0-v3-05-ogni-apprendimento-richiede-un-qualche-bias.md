@@ -22,6 +22,10 @@ quiz:
   a: Perché i bias possono essere generali o non linguistici, e non dicono quali siano specificamente linguistici.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Inductive bias
+  - en:Nativism (psychology)
+image_miss: "voce senza immagine libera: en:Inductive bias, e voce senza immagine libera: it:Bias induttivo · voce senza immagine libera: en:Psychological nativism"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.570Z

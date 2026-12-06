@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il teorema di Bayes è utile nelle diagnosi mediche?
   a: Perché permette di calcolare la probabilità di una malattia dopo un test, partendo dalla frequenza della malattia e dall'efficacia del test.
+image_subjects:
+  - en:Bayes' theorem
+  - en:Conditional probability
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.202Z

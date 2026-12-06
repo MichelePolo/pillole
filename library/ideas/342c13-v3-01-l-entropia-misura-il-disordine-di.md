@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa misura, in senso generale, l'entropia di un sistema fisico?
   a: Misura il disordine presente nel sistema, cioè quanta energia è ormai indisponibile per compiere lavoro.
+image_subjects:
+  - it:Entropia
+  - en:Entropy (classical thermodynamics)
+  - en:Thermodynamics
+image:
+  key: b02d46096f8c9246c56c110d.webp
+  w: 800
+  h: 353
+  credit: Eric Gaba ( Sting - fr:Sting )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
+  article: en:Entropy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.131Z

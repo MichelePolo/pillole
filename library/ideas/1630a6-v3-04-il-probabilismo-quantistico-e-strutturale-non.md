@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Qual è la differenza tra probabilità epistemiche e strutturali?
   a: Le probabilità epistemiche derivano dalla conoscenza incompleta e sarebbero eliminabili, mentre quelle strutturali sono legate al formalismo della teoria quantistica.
+image_subjects:
+  - en:Born rule
+  - en:Copenhagen interpretation
+image:
+  key: 520497e751305c72d8db61c8.webp
+  w: 800
+  h: 1125
+  credit: The American Institute of Physics credits the photo [1] to AB Lagrelius & Westphal , which is the Swedish company use…
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg
+  article: it:Interpretazione di Copenaghen
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

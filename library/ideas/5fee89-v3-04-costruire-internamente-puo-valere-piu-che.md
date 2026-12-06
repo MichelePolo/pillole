@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, conviene costruire internamente invece di comprare?
   a: Quando i fornitori esterni offrono un servizio più lento o meno affidabile a costo maggiore, e quando la competenza interna è più economica anche se usata poco.
+image_subjects:
+  - en:Make or buy decision
+  - en:Outsourcing
+image:
+  key: 3fbdb1c4888d9a6c2beb09f8.webp
+  w: 800
+  h: 323
+  credit: Catboy69
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Outsourcing.png
+  article: en:Outsourcing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.438Z

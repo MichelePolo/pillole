@@ -73,6 +73,7 @@ const ideas: Idea[] = all
     sourceLang: meta.source.lang ?? meta.lang,
     source: { id: meta.source.id, title: meta.source.title, author: meta.source.author, site: meta.source.site, url: meta.source.url },
     quiz: meta.quiz,
+    ...(meta.image ? { image: { key: meta.image.key, w: meta.image.w, h: meta.image.h, credit: meta.image.credit, license: meta.image.license, page: meta.image.page } } : {}),
     created: meta.created, // l'API di nous-mobile numera le idee in ordine di pubblicazione
   }));
 

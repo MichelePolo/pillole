@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera la letteratura italiana una letteratura di trasmigratori?
   a: Perché si è sempre nutrita di contaminazioni linguistiche, generiche e culturali, tra lingue e tradizioni diverse.
+image_subjects:
+  - it:Marco Polo
+  - it:Carlo Emilio Gadda
+  - it:Andrea Camilleri
+image:
+  key: b4a193e3e55f32ad6504314f.webp
+  w: 800
+  h: 1200
+  credit: TeatroGe, derivate from a work by Associazione Amici di Piero Chiara
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Andrea_Camilleri,_portrait,_Premio_Chiara_2010.jpg
+  article: it:Andrea Camilleri
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.888Z

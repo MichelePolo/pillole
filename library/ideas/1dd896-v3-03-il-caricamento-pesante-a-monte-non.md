@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Il lavoro svolto in anticipo da una pagina moderna rende sempre le interazioni successive più rapide?
   a: No, secondo l'autore nelle pagine testate il lavoro iniziale rende più lenti sia il caricamento sia le interazioni successive.
+image_subjects:
+  - en:Lazy loading
+  - en:Single-page application
+  - en:Web browser
+image:
+  key: 2b16253b0cfc39b5884ace75.webp
+  w: 800
+  h: 663
+  credit: Inseritore
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Single-vs-multi-site.png
+  article: it:Single-page application
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.475Z

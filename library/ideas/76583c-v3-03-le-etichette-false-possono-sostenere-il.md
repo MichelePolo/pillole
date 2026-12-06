@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché le pseudo-etichette errate sono un problema?
   a: Perché lo studente può imparare e rafforzare gli errori del modello insegnante, senza migliorare davvero.
+image_subjects:
+  - en:Semi-supervised learning
+  - en:Overfitting
+  - en:Confirmation bias
+image_miss: "voce senza immagine libera: en:Weak supervision, e voce senza immagine libera: it:Apprendimento debolmente supervisionato · en:Overfitting: immagine già usata da 4 idee · voce senza immagine libera: en:Confirmation bias, e voce senza immagine libera: it:Bias di conferma"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.186Z

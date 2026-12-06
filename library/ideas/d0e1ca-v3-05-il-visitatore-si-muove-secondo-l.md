@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quali modi di muoversi nel museo descrive la fonte?
   a: Alcuni visitatori sono come formiche diligenti o pesci a mezz'acqua, altri come cavallette selettive o farfalle che cambiano direzione; spesso la visita avviene a sentimento.
+image_subjects:
+  - en:Centre Pompidou
+  - it:Centre Pompidou
+  - it:Museo
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.436Z

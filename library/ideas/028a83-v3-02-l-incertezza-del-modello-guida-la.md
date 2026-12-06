@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è il limite principale di usare le probabilità del modello come misura di incertezza?
   a: Le reti profonde sono spesso troppo sicure di sé, quindi le loro probabilità non corrispondono bene alla vera incertezza.
+image_subjects:
+  - en:Uncertainty sampling
+  - it:Apprendimento automatico
+  - it:Rete neurale artificiale
+image:
+  key: 436e4886dd0257328fe7d292.webp
+  w: 800
+  h: 1067
+  credit: Wiso
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Neural_network_example_it.svg
+  article: it:Rete neurale artificiale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.409Z

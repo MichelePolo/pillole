@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché un punteggio riassuntivo di un benchmark può essere fuorviante?
   a: Perché nasconde l'elevata varianza tra esecuzioni e compiti, e piccoli cambiamenti nei compiti possono invertire la classifica.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.807Z

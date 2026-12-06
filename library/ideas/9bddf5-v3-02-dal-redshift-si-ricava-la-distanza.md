@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Come si passa dallo spostamento di una riga spettrale alla distanza di una galassia?
   a: Lo spostamento verso il rosso della riga, cioè il redshift, dà la distanza dell'oggetto, perché più la galassia è lontana più la luce è allungata.
+image_subjects:
+  - it:Redshift
+  - en:Redshift
+  - it:Legge di Hubble
+image:
+  key: b5194bfd6b02143941e4cc7a.webp
+  w: 800
+  h: 500
+  credit: Aleš Tošovský
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Redshift_blueshift.svg
+  article: it:Spostamento verso il rosso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Cosa succede se si usa lo stesso test set a ogni iterazione dello sviluppo di un modello?
   a: Il test set guida lo sviluppo e il modello finisce per adattarsi a esso, dando una stima di generalizzazione troppo ottimistica.
+image_subjects:
+  - en:Overfitting
+  - en:Test set
+image_miss: "en:Overfitting: immagine già usata da 6 idee · voce senza immagine libera: en:Training, validation, and test data sets, e voce senza immagine libera: it:Training e test set"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.409Z

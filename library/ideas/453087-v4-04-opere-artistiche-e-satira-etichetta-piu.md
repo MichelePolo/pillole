@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Che cosa richiede la legge per un'opera satirica generata con l'IA, rispetto all'obbligo pieno?
   a: Solo rivelare in modo adeguato l'esistenza del contenuto generato o manipolato, senza ostacolarne il godimento.
+image_subjects:
+  - it:Satira
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.251Z

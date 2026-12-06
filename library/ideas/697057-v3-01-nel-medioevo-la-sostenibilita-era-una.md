@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Kehnel, le pratiche sostenibili medievali non erano frutto di una scelta ambientalista?
   a: Perché l'obiettivo era preservare i mezzi di sussistenza, non difendere l'ambiente in sé.
+image_subjects:
+  - it:Annette Kehnel
+  - it:Medioevo
+  - en:Medieval economy
+image:
+  key: 528afbdd3fc3ff54118ac261.webp
+  w: 800
+  h: 1067
+  credit: Stan Shebs
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Tallinn_old_town_gate.jpg
+  article: it:Medioevo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.975Z

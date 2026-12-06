@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quali condizioni deve rispettare un prelievo sulle pensioni secondo gli autori?
   a: Deve essere trasparente, esplicito e, a parità di ammontare, equivalente su tutti i redditi.
+image_subjects:
+  - it:Imposta
+  - it:Tito Boeri
+image:
+  key: 4120a06d8a1774c69aa54915.webp
+  w: 800
+  h: 520
+  credit: Pieter Brueghel il Giovane
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg
+  article: it:Imposta
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché Calvino paragona una vita a un'enciclopedia o a una biblioteca?
   a: Perché una vita è un insieme di esperienze, letture e immaginazioni che possono essere continuamente rimescolate e riordinate.
+image_subjects:
+  - it:Lezioni americane
+  - it:Italo Calvino
+image_miss: "voce senza immagine libera: it:Lezioni americane, e voce senza immagine libera: en:Six Memos for the Next Millennium · it:Italo Calvino: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:53.327Z

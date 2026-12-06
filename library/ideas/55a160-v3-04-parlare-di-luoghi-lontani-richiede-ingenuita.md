@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quali due qualità servono, secondo l'autore, per parlare di luoghi lontani come l'Artico?
   a: Ingenuità, cioè apertura allo stupore, e complessità, cioè un lavoro rigoroso che non si improvvisa.
+image_subjects:
+  - en:Friedrich Schiller
+  - it:Artico
+  - en:Naivety
+image:
+  key: 0fd850e3ed2db9cdce08201b.webp
+  w: 675
+  h: 922
+  credit: Ludovike Simanowiz
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg
+  article: en:Friedrich Schiller
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

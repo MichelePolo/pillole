@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un comportamento osservato in isolamento può rivelare informazioni sociali?
   a: Perché i gesti abituali dell'animale portano con sé le tracce del gruppo sociale e del rango in cui vive.
+image_subjects:
+  - en:Naked mole-rat
+  - en:Machine learning
+  - en:Animal behavior
+image:
+  key: f859cf102e36108ab396119f.webp
+  w: 720
+  h: 560
+  credit: Kein keen
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg
+  article: en:Naked mole-rat
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.166Z

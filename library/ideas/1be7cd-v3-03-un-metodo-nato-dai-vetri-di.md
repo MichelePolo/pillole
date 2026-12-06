@@ -21,6 +21,18 @@ quiz:
   a: Perché il metodo impiegato si è poi applicato a molti altri campi, ispirando la ricerca sui sistemi complessi per decenni.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Spin glass
+  - it:Vetro di spin
+  - it:Giorgio Parisi
+image:
+  key: 7f1a47488440dd827b75da88.webp
+  w: 800
+  h: 1052
+  credit: Zureks
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Spin_glass_by_Zureks.svg
+  article: en:Spin glass
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.264Z

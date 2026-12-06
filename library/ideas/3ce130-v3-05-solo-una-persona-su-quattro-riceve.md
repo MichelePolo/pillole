@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il basso tasso di trattamento dei disturbi d'ansia è preoccupante?
   a: Perché l'ansia è altamente curabile, eppure la maggior parte delle persone con un disturbo non riceve cure.
+image_subjects:
+  - en:Anxiety disorder
+  - en:Mental health
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.741Z

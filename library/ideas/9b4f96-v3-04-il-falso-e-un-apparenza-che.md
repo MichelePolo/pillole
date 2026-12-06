@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'affermazione "Teeteto vola" è falsa mentre Teeteto siede?
   a: Perché attribuisce a Teeteto un'attività, il volare, diversa da quella che sta effettivamente compiendo, cioè il sedere.
+image_subjects:
+  - it:Sofista (dialogo)
+  - it:Platone
+image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.557Z

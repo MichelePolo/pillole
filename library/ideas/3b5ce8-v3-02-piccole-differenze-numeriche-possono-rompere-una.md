@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le funzioni seno e coseno del browser possono creare problemi in un gioco con replay?
   a: Perché browser diversi possono restituire valori leggermente diversi, facendo divergere la simulazione dal replay originale.
+image_subjects:
+  - en:Floating-point arithmetic
+  - en:Sine
+image:
+  key: 3a4529d4debcd04f7c4d9f43.webp
+  w: 800
+  h: 600
+  credit: Venusianer
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Z3_Deutsches_Museum.JPG
+  article: en:Floating-point arithmetic
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

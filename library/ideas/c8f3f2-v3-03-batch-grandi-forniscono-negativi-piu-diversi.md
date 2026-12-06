@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché i metodi contrastivi che usano negativi nel batch hanno bisogno di batch grandi?
   a: Perché solo con batch grandi la perdita copre un insieme di esempi negativi abbastanza vario e impegnativo.
+image_subjects:
+  - en:SimCLR
+  - en:Contrastive learning
+  - it:Apprendimento automatico
+image_miss: "voce inesistente: en:SimCLR · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.148Z

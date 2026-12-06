@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come evita il gelo il moscerino antartico, secondo lo studio di Denlinger?
   a: Perde circa il 70% dell'acqua del corpo, così resta poca acqua da trasformare in ghiaccio.
+image_subjects:
+  - en:Belgica antarctica
+  - en:Antarctic midge
+  - en:Antarctica
+image:
+  key: bd8ce68f8d9c252236c8df61.webp
+  w: 610
+  h: 915
+  credit: Tasteofcrayons
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Belgica_antarctica_mating.jpg
+  article: en:Belgica antarctica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.341Z

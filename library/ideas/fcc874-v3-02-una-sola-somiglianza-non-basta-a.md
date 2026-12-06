@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché confrontare una sola caratteristica di due rocce può portare a conclusioni sbagliate?
   a: Perché due rocce possono coincidere in un parametro e differire in altri, quindi solo più confronti indipendenti rendono l'ipotesi affidabile.
+image_subjects:
+  - it:Stonehenge
+  - en:Altar Stone
+image:
+  key: 02acc72ae269b1f7720b802e.webp
+  w: 800
+  h: 393
+  credit: Diego Delso
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_11.JPG
+  article: it:Stonehenge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.473Z

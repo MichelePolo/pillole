@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il termine animismo ha una storia problematica?
   a: Perché Tylor lo usò per classificare le culture in base a uno schema evolutivo, e in seguito il concetto fu usato per marcare culture non europee come diverse.
+image_subjects:
+  - en:Edward Burnett Tylor
+  - it:Edward Burnett Tylor
+image_miss: "licenza con attribuzione ma senza autore: Edward_Burnett_Tylor.jpg · licenza con attribuzione ma senza autore: Edward_Burnett_Tylor.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.967Z

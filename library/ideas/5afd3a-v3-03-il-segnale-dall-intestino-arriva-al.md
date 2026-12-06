@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue il secondo picco di dopamina da quello immediato?
   a: Arriva con ritardo, dura molto di più e si verifica solo con i nutrienti, non con acqua o dolcificanti.
+image_subjects:
+  - en:Nucleus accumbens
+  - it:Dopamina
+  - en:Basolateral amygdala
+image:
+  key: b14e7bfc613e9bc2593e8555.webp
+  w: 800
+  h: 588
+  credit: "File:BrainCaudatePutamen.svg : User:Leevanjackson Derivative work: User:SUM1"
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Nucleus_accumbens.svg
+  article: en:Nucleus accumbens
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.337Z

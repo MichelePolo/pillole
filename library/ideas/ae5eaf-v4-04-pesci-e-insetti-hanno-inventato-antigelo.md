@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché pesci e insetti hanno sviluppato proteine antigelo simili?
   a: Perché la stessa pressione, restare non congelati, ha portato più volte a soluzioni simili.
+image_subjects:
+  - en:Antifreeze protein
+  - it:Proteina antigelo
+  - en:Antarctic notothenioid
+image:
+  key: f13db78e87a02b7d4266b251.webp
+  w: 800
+  h: 600
+  credit: Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:PDB_1l1i_EBI.jpg
+  article: en:Antifreeze protein
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.341Z

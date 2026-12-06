@@ -19,6 +19,9 @@ anchor_check: near
 quiz:
   q: Perché una risposta fluida di un LLM non garantisce che sia vera?
   a: Perché il modello produce la continuazione statisticamente più probabile dai dati di addestramento e non verifica le sue affermazioni contro la realtà.
+image_subjects:
+  - en:Large language model
+image_miss: "en:Large language model: immagine già usata da 72 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.015Z

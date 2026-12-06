@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i componenti di AlphaGo possono essere riutilizzati in altri ambiti?
   a: Perché sono moduli di uso generale, non progettati esclusivamente per giocare a Go, e possono essere combinati con altri software.
+image_subjects:
+  - en:AlphaGo
+  - en:Machine learning
+  - it:Apprendimento per rinforzo
+image:
+  key: 70ea0fbf8afb4de31e94fc1f.webp
+  w: 800
+  h: 523
+  credit: MartinThoma
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Feed-forward-perceptron.svg
+  article: it:Apprendimento automatico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.767Z

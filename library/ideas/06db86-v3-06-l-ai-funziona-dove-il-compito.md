@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Su quali tipi di compiti, secondo la rassegna, l'AI clinica mostra i progressi più credibili?
   a: Su compiti ben definiti, con esiti chiari, valutati in modo prospettico e inseriti in un flusso di lavoro preciso.
+image_subjects:
+  - en:Artificial intelligence in healthcare
+image_miss: "en:Artificial intelligence in healthcare: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

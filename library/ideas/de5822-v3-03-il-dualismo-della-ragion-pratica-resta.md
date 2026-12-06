@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale rischio comporta, secondo Sidgwick, il dualismo tra benevolenza e prudenza?
   a: La ragione pratica si divide contro sé stessa e smette di funzionare come motivo per agire da entrambe le parti.
+image_subjects:
+  - en:Henry Sidgwick
+  - en:The Methods of Ethics
+image:
+  key: d18db13df99dcb80b24c0a4b.webp
+  w: 800
+  h: 1201
+  credit: Elliott & Fry
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Henry_Sidgwick_Elliott_%26_Fry_1890s_(cropped).jpg
+  article: en:Henry Sidgwick
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.165Z

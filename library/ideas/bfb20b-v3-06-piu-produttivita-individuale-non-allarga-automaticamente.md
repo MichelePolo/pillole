@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché una maggiore produttività individuale non implica automaticamente una ricerca più varia?
   a: Perché l'aumento di produttività personale non allarga da solo l'orizzonte dei temi studiati.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.235Z

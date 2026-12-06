@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Ikpe, i corsi umanistici ricevono meno fondi?
   a: Perché sono difficili da ridurre a informazioni vendibili e non sono legati a percorsi professionali, mentre le decisioni universitarie seguono logiche economiche.
+image_subjects:
+  - en:Humanities
+  - en:University
+  - en:Higher education
+image:
+  key: 08ba439af4894073eb521c4e.webp
+  w: 800
+  h: 1067
+  credit: Another Believer
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG
+  article: en:University
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.127Z

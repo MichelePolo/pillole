@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come cambia, secondo l'autore, la figura del Diavolo tra Medioevo e Ottocento?
   a: Da presenza reale e temibile diventa un personaggio comico e poco pericoloso.
+image_subjects:
+  - it:Diavolo
+  - it:Riforma protestante
+  - it:Paul Carus
+image:
+  key: 1b48b8137b455130ea7e2726.webp
+  w: 800
+  h: 450
+  credit: Ferdinand Pauwels
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Luther95theses.jpg
+  article: it:Riforma protestante
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.768Z

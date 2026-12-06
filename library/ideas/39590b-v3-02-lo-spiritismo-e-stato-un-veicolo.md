@@ -22,6 +22,11 @@ quiz:
   a: Dava loro un'autorità spirituale basata sull'esperienza diretta, senza passare da gerarchie e dottrine religiose.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Spiritismo
+  - en:Spiritualism
+  - en:Ann Braude
+image_miss: "it:Spiritismo: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Spiritualism · voce inesistente: en:Ann Braude"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z

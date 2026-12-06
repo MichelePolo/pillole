@@ -17,6 +17,9 @@ anchor_check: exact
 quiz:
   q: Perché i due studi sulle morti per caldo in Italia non si possono confrontare direttamente?
   a: "Perché misurano cose diverse: uno conta l’aumento complessivo della mortalità, l’altro la mortalità attribuibile al caldo, con città ed età differenti."
+image_subjects:
+  - it:Ondata di calore
+image_miss: "voce senza immagine libera: it:Ondata di calore, e voce senza immagine libera: en:Dead of Summer (film)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.652Z

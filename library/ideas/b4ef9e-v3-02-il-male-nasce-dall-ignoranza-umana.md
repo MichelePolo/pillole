@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Secondo Na Hong-jin, da cosa nasce il male nel suo cinema?
   a: Dall'ignoranza umana, cioè dal limite della nostra conoscenza, più che da un male assoluto esterno.
+image_subjects:
+  - en:The Wailing
+  - en:Na Hong-jin
+image:
+  key: 1d26978fd1f78264bfc23c26.webp
+  w: 800
+  h: 1003
+  credit: Gabriel Hutchinson / WikiPortraits
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Na_Hong-jin_at_the_2026_Cannes_Film_Festival_(cropped).jpg
+  article: en:Na Hong-jin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.521Z

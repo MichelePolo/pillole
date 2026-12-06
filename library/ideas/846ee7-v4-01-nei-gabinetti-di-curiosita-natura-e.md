@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale criterio organizzava le prime collezioni di curiosità, secondo il testo?
   a: Massimizzare l'impatto mettendo in dialogo oggetti dissimili tra loro.
+image_subjects:
+  - it:Wunderkammer
+  - en:Cabinet of curiosities
+image:
+  key: c7c44b6ca462a94d67acb591.webp
+  w: 800
+  h: 345
+  credit: Rijksmuseum
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Manfredo_Settala_Wunderkammer_in_Milan.jpg
+  article: it:Wunderkammer
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.250Z

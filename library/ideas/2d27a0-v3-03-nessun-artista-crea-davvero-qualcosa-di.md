@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rivela, secondo Jean-Michel Jarre, la riflessione di Fellini sul proprio lavoro?
   a: Che un artista declina per tutta la vita le variazioni del proprio stile, senza creare davvero qualcosa di totalmente nuovo.
+image_subjects:
+  - it:Federico Fellini
+  - en:Federico Fellini
+  - it:Jean-Michel Jarre
+image:
+  key: 7f7ff668127054cb78460d91.webp
+  w: 800
+  h: 1067
+  credit: Italiamia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Federico_Fellini_010.jpg
+  article: it:Federico Fellini
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.035Z

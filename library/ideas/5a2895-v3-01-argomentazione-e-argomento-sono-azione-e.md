@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra argomentazione e argomento secondo la distinzione azione-prodotto?
   a: L'argomentazione è l'attività dinamica di produrre e scambiare ragioni, mentre l'argomento è il prodotto statico di quell'attività, con proprietà come la validità.
+image_subjects:
+  - it:Argomentazione
+  - en:Argument
+image:
+  key: 6839222dc49024dd15592a78.webp
+  w: 800
+  h: 959
+  credit: Sujai Thomman
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png
+  article: en:Argument
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.046Z

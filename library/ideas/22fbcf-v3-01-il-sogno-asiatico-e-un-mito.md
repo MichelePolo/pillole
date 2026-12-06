@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo Tash Aw, perché il sogno asiatico rischia di essere un mito come quello americano?
   a: Perché la ricchezza prodotta dalla crescita economica va a beneficio di pochi, mentre la maggioranza resta indietro o si impoverisce.
+image_subjects:
+  - en:American Dream
+  - it:Sogno americano
+  - en:Tash Aw
+image:
+  key: 4d22e49933d9abf0d9c30138.webp
+  w: 521
+  h: 781
+  credit: GaMeRuInEr at English Wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Statueofliberty.JPG
+  article: en:American Dream
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.188Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché Scoto ritiene che senza libertà della volontà manchi il merito morale?
   a: Perché se l'agente seguisse solo la deduzione intellettuale sarebbe lodato per la sua intelligenza, non per la sua bontà morale.
+image_subjects:
+  - en:John Duns Scotus
+  - en:Free will in theology
+image:
+  key: c5cbeb41ee8643c97735f83e.webp
+  w: 800
+  h: 1200
+  credit: Justus van Gent / Pedro Berruguete
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Scoto_(Duns_Scoto).jpg
+  article: en:Duns Scotus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.586Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma una teoria non causale del libero arbitrio sulla causa delle azioni libere?
   a: Che le azioni libere non devono essere causate da nulla e non devono avere una struttura causale interna.
+image_subjects:
+  - it:Libero arbitrio
+  - it:Determinismo
+  - it:Causalità
+image:
+  key: 223311312868c009505c9d99.webp
+  w: 800
+  h: 543
+  credit: Annibale Carracci
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Hercules_at_the_Crossroads,_brighter.jpg
+  article: it:Libero arbitrio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.973Z

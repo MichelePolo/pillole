@@ -20,6 +20,18 @@ quiz:
   a: Perché sono molto più vicini, quindi appaiono come dischi e non come punti, e la turbolenza atmosferica non ne altera la luce allo stesso modo.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Twinkling
+  - en:Atmospheric refraction
+  - en:Star
+image:
+  key: b0d0eb58c917ef8cebb28af5.webp
+  w: 800
+  h: 512
+  credit: Sciencia58
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Atmospheric_refraction_-_sunset_and_sunrise.png
+  article: en:Atmospheric refraction
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.400Z

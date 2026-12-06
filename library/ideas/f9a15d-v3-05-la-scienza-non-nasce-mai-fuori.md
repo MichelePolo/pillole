@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la ricerca scientifica, secondo Horkheimer, non può essere neutrale rispetto alla società?
   a: Perché ogni ricerca dipende da un contesto sociale e dagli interessi dell'epoca, che ne orientano la direzione.
+image_subjects:
+  - it:Teoria critica
+  - it:Max Horkheimer
+  - it:Scuola di Francoforte
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.027Z

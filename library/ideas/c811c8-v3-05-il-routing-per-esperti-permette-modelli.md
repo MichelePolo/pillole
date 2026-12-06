@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il Mixture-of-Experts può aumentare la capacità del modello senza aumentare proporzionalmente il calcolo?
   a: Perché per ogni input viene attivato solo un sottoinsieme di esperti, quindi non tutti i parametri vengono usati.
+image_subjects:
+  - en:Mixture of experts
+  - en:Ensemble learning
+image_miss: "voce senza immagine libera: en:Mixture of experts, e voce senza immagine libera: it:Mistura di esperti · voce senza immagine libera: en:Ensemble learning, e voce senza immagine libera: it:Apprendimento d'insieme"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.096Z

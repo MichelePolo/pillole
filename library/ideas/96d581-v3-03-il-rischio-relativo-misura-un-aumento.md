@@ -17,6 +17,8 @@ anchor_check: exact
 quiz:
   q: Cosa significa un rischio relativo di 1,43?
   a: Significa che, secondo il modello, la mortalità a quella temperatura è del 43 per cento superiore a quella di riferimento.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.653Z

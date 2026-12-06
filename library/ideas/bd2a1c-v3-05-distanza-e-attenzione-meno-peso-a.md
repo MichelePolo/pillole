@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che effetto ha il bias di ALiBi sui punteggi di attenzione?
   a: Introduce una penalità proporzionale alla distanza tra query e chiave, favorendo i token recenti e riducendo il peso di quelli lontani.
+image_subjects:
+  - en:Attention (machine learning)
+  - en:Transformer (deep learning architecture)
+image:
+  key: e2c0558ad5c8aae475584485.webp
+  w: 800
+  h: 596
+  credit: Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J.
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
+  article: en:Attention (machine learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.451Z

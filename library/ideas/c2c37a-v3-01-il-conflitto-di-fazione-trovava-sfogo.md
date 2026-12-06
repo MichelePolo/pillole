@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i ponti erano il luogo privilegiato per gli scontri tra fazioni a Venezia?
   a: Perché erano i confini naturali tra quartieri con identità distinte, e il loro spazio stretto favoriva lo scontro concentrato.
+image_subjects:
+  - it:Guerra dei pugni
+  - it:Ponte di Rialto
+  - en:Rialto Bridge
+image:
+  key: 893f5a7d9cef9a38ace10027.webp
+  w: 800
+  h: 533
+  credit: Livioandronico2013
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Rialto_Bridge_at_night2.jpg
+  article: it:Ponte di Rialto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.985Z

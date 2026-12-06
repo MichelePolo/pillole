@@ -20,6 +20,10 @@ quiz:
   a: Che la scrittura lunga e riflessiva può generare molto più reddito di quanto l'autore si aspettasse, grazie al sostegno diretto del pubblico.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - en:Patreon
+  - it:Patreon
+image_miss: "voce senza immagine libera: en:Patreon, e voce senza immagine libera: it:Patreon · voce senza immagine libera: it:Patreon, e voce senza immagine libera: en:Patreon"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.195Z

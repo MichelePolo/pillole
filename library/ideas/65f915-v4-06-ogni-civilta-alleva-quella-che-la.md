@@ -22,6 +22,18 @@ quiz:
   a: La borghesia, cresciuta dentro la società feudale prima di rovesciarla.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Karl Marx
+  - en:Karl Marx
+  - en:Bourgeoisie
+image:
+  key: 085071064b6e98a7bd9920b4.webp
+  w: 800
+  h: 1184
+  credit: John Jabez Edwin Mayall
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png
+  article: it:Karl Marx
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.424Z

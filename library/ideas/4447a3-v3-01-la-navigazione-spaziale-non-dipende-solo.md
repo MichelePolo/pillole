@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché i risultati sui topi privi di ippocampo non bastano a togliere all'ippocampo il ruolo principale nella navigazione?
   a: Perché quei topi si sono sviluppati senza ippocampo, quindi il loro cervello potrebbe aver compensato la sua assenza.
+image_subjects:
+  - it:Ippocampo
+  - en:Hippocampus
+image:
+  key: e6f46718675d74da2a850eea.webp
+  w: 500
+  h: 379
+  credit: Henry Vandyke Carter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png
+  article: en:Hippocampus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.792Z

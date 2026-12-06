@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché decidere in medicina generale è diverso dal lavoro dello specialista?
   a: Perché il generalista affronta sintomi iniziali o poco specifici e deve decidere in condizioni di incertezza, bilanciando benefici e rischi.
+image_subjects:
+  - it:Medicina generale
+  - en:General practitioner
+  - it:Medico di famiglia
+image:
+  key: a691d6ae7f3efab6aee74602.webp
+  w: 800
+  h: 857
+  credit: "https://wellcomeimages.org/indexplus/obf_images/9d/75/ab69e5212965a2a9ee08e8c5a907.jpg Gallery: https://wellcomeimage…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Physicians_attending_at_the_death_of_Albert,_Prince_Consort._Wellcome_V0006743.jpg
+  article: it:Medicina generale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.148Z

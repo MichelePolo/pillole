@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Marco Aurelio, i comportamenti ostili degli altri non possono davvero danneggiarci?
   a: Perché nessuno può costringerci ad agire disonestamente, e chi sbaglia è spinto dall'ignoranza del bene e del male.
+image_subjects:
+  - en:Meditations
+  - en:Marcus Aurelius
+  - en:Stoicism
+image:
+  key: a4a650b05466450707cd6db4.webp
+  w: 800
+  h: 1326
+  credit: Marcus Aurelius
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg
+  article: en:Meditations
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.356Z

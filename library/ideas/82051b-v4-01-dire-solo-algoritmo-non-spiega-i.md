@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché dire che un chatbot è solo un algoritmo non basta a spiegarlo?
   a: Perché anche un motore termico è fatto di leve, ma la meccanica non spiega come trasformi il calore in lavoro.
+image_subjects:
+  - en:Large language model
+  - en:Heat engine
+  - en:Carnot cycle
+image:
+  key: 801a38afe46b5e921577594b.webp
+  w: 600
+  h: 600
+  credit: Gonfer at English Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Heat_engine.png
+  article: en:Heat engine
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.261Z

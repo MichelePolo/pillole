@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la produzione di armi e le attività militari correnti pesano sulle emissioni anche senza combattimenti?
   a: Perché la produzione industriale di armi e il mantenimento stabile degli apparati bellici emettono gas serra in modo continuo.
+image_subjects:
+  - en:Military emissions
+  - en:Greenhouse gas
+  - en:Climate change
+image:
+  key: 6e596207765cc9feb47142f7.webp
+  w: 640
+  h: 424
+  credit: United States Army
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:BrennendeOelquellenKuwait1991.jpg
+  article: en:Environmental impact of war
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.258Z

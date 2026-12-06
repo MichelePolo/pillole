@@ -22,6 +22,10 @@ quiz:
   a: È inversamente proporzionale alla probabilità che la frase sia vera.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Teoria dell'informazione
+  - en:Semantic information
+image_miss: "immagine troppo piccola (284 px): ClaudeShannon_MFO3807.jpg · voce inesistente: en:Semantic information"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.956Z

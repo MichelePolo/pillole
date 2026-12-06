@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, la disposizione delle opere in un dipinto conta quanto le opere stesse?
   a: Perché selezionare e mettere in relazione le opere è già un atto di giudizio e di espressione.
+image_subjects:
+  - it:Pittura fiamminga
+  - en:Art gallery
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.251Z

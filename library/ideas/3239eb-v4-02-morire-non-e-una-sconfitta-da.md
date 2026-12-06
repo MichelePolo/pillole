@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa rischia di produrre il prolungamento della vita come unico obiettivo quando una malattia non è più guaribile?
   a: Interventi non più appropriati, concentrati sulla malattia e sui parametri fisiologici anziché sulla persona.
+image_subjects:
+  - it:Hospice
+  - it:Cure palliative
+image_miss: "voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care · voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.902Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che modo i gruppi metile aumentano la velocità della reazione catalizzata da MTR1?
   a: Rendendo il sito attivo più rigido, abbassano la barriera energetica del passaggio più lento senza partecipare direttamente alla reazione.
+image_subjects:
+  - en:Ribozyme
+  - it:RNA
+  - en:Catalysis
+image:
+  key: df6e5f1aedf4ba29fd2c5032.webp
+  w: 800
+  h: 640
+  credit: DataBase Center for Life Science (DBCLS)
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:201904_RNA.svg
+  article: it:RNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.643Z

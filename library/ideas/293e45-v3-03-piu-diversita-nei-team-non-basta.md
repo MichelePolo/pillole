@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché avere persone diverse nel team non garantisce che i bug vengano corretti?
   a: Perché la diversità non produce automaticamente la priorità e la correzione dei problemi, che dipendono da processi e da chi decide.
+image_subjects:
+  - en:Software bug
+  - en:Software quality
+image:
+  key: 4ba331b30b71139ea1d66f59.webp
+  w: 680
+  h: 540
+  credit: Rherschke
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Codebeispiel_-_Syntax_error.png
+  article: en:Software bug
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.661Z

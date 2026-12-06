@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quali comportamenti reali possono produrre un fattore di conversione negativo?
   a: La riduzione del fido o un piano di rimborso concordato dopo segnali di difficoltà, e i finanziamenti che si rimborsano con gli incassi dei clienti.
+image_subjects:
+  - it:Rischio di credito
+  - it:Basilea III
+image_miss: "voce senza immagine libera: it:Rischio di credito, e voce senza immagine libera: en:Credit risk · voce inesistente: it:Basilea III"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.037Z

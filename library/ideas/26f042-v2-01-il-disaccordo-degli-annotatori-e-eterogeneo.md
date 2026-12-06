@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché il disaccordo tra annotatori non va trattato come un fenomeno unico?
   a: "Perché può derivare da cause diverse: alcune correggibili, come ambiguità o contesto mancante, altre da una genuina differenza di interpretazione."
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:20.152Z

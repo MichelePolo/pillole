@@ -21,6 +21,8 @@ quiz:
   a: Perché la presenta come verità evidente e indiscutibile, spostando il discorso dalla politica alla fede e rendendo la proposta inattaccabile.
 warnings:
   - titolo di 11 parole (max 8)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.945Z

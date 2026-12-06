@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, conta chi partecipa alla costruzione del futuro economico?
   a: Perché le immagini del futuro orientano le decisioni, quindi gli interessi di chi le produce determinano quali possibilità si realizzano.
+image_subjects:
+  - en:Jens Beckert
+  - it:Aspettativa
+image_miss: "immagine troppo piccola (305 px): Beckert.jpg · pagina di disambiguazione: it:Aspettativa"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.087Z

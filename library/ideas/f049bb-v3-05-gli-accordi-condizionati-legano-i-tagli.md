@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende attivabile la parte condizionata dei piani nazionali di riduzione?
   a: L'arrivo dei finanziamenti internazionali promessi.
+image_subjects:
+  - it:Accordo di Parigi
+  - en:Paris Agreement
+  - it:Cambiamento climatico
+image_miss: "pagina di disambiguazione: it:Accordo di Parigi · en:Paris Agreement: immagine già usata da un'idea della stessa fonte · it:Cambiamento climatico: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.981Z

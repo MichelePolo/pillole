@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa accade alla regia di Visconti quando lavora con un'attrice dal carisma così forte?
   a: Le indicazioni compositive del regista cedono al ritmo dell'attrice, e la macchina da presa la segue.
+image_subjects:
+  - it:Bellissima (film)
+  - it:Anna Magnani
+  - it:Luchino Visconti
+image:
+  key: f92a213e4ec87f52b017420b.webp
+  w: 800
+  h: 830
+  credit: "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Krebs, Hans / Com_L10-0199-0002-0001 / CC BY-SA 4.0"
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Anna_Magnani_-_portrait.tif
+  article: it:Anna Magnani
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.855Z

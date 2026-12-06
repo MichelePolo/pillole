@@ -20,6 +20,11 @@ quiz:
   a: L'area.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Wallace–Bolyai–Gerwien theorem
+  - en:Scissors congruence
+  - en:Polygon
+image_miss: "en:Wallace–Bolyai–Gerwien theorem: immagine già usata da un'idea della stessa fonte · en:Scissors congruence: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Polygon, e voce senza immagine libera: it:Poligono"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.251Z

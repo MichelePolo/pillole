@@ -20,6 +20,17 @@ quiz:
   a: Lascia al territorio miglioramenti reali, invece di limitarsi a sfruttarne l'attrattività.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Barriera corallina
+  - it:Turismo sostenibile
+image:
+  key: 8b2c51b7ce7be6acfe110852.webp
+  w: 800
+  h: 600
+  credit: Mahmoud Habeeb
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Coral_Reef_in_the_Red_Sea.JPG
+  article: it:Barriera corallina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.576Z

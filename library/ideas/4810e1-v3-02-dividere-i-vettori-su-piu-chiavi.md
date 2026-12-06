@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come si possono unire i risultati di ricerche fatte su chiavi diverse?
   a: Si raccolgono i risultati di tutte le chiavi o istanze e li si ordina per punteggio di similarità.
+image_subjects:
+  - en:Redis
+  - en:Vector database
+  - en:Hash function
+image:
+  key: 82dbcbbaf5058a120976e46a.webp
+  w: 800
+  h: 613
+  credit: Jorge Stolfi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Hash_table_4_1_1_0_0_1_0_LL.svg
+  article: en:Hash function
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.318Z

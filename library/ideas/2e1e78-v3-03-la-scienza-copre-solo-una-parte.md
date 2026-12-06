@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore invita a una maggiore umiltà nella scienza?
   a: Perché i concetti scientifici coprono solo una parte limitata della realtà, e il resto resta incompreso.
+image_subjects:
+  - it:Werner Heisenberg
+  - en:Werner Heisenberg
+  - en:Uncertainty principle
+image:
+  key: 9d1e1fb4bd6de0c220bc2ba5.webp
+  w: 497
+  h: 789
+  credit: Bundesarchiv, Bild 183-R57262 / Autore sconosciuto / CC-BY-SA 3.0
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild183-R57262,_Werner_Heisenberg.jpg
+  article: it:Werner Karl Heisenberg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.750Z

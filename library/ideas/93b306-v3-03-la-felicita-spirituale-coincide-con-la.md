@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Avempace, il piacere non è la ragione per cui cerchiamo la conoscenza?
   a: Perché il piacere è un guadagno che segue l'esistenza della verità, come l'ombra segue la cosa.
+image_subjects:
+  - it:Felicità
+  - en:Ibn Bajjah
+  - en:Happiness
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.616Z

@@ -20,6 +20,10 @@ quiz:
   a: Mantenere la direzione del progetto e dialogare con i responsabili dei sottosistemi, decidendo quali funzionalità e strade seguire.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - it:Linus Torvalds
+  - it:Linux
+image_miss: "it:Linus Torvalds: immagine già usata da un'idea della stessa fonte · licenza non ammessa (FAL): GNU_and_Tux.svg"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.571Z

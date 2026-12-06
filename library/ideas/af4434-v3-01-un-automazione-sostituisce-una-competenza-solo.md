@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il compilatore ha reso inutile scrivere codice macchina, mentre con l'IA questo non avviene?
   a: Il compilatore segnala visibilmente i propri fallimenti, mentre l'IA può sbagliare con sicurezza senza che l'errore sia evidente.
+image_subjects:
+  - en:Compiler
+  - en:Machine code
+  - en:Artificial intelligence
+image:
+  key: 98c41db2fa262ef7c6727f24.webp
+  w: 800
+  h: 903
+  credit: Italian translation by user LoStrangolatore . Original diagram, namely File:Compiler.svg , by user Surachit . That is…
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Compiler-it.svg
+  article: it:Compilatore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.217Z

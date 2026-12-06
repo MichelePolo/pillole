@@ -19,6 +19,18 @@ quiz:
   a: Perché la cottura uccide i batteri ma non sempre elimina le tossine che hanno già prodotto.
 warnings:
   - corpo di 48 parole (60-120)
+image_subjects:
+  - it:Salmonella
+  - it:Clostridium botulinum
+  - en:Foodborne illness
+image:
+  key: 1462b94ac29d3389413e69ac.webp
+  w: 800
+  h: 671
+  credit: "NIAID : These high-resolution (300 dpi) images may be downloaded directly from this site."
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SalmonellaNIAID.jpg
+  article: it:Salmonella
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.440Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Come spiega Spencer, secondo l'autore, la nascita delle intuizioni morali?
   a: Con associazioni mentali tra azioni e piacere o dolore, che si trasmettono ereditariamente e si rafforzano in istinti morali.
+image_subjects:
+  - it:Herbert Spencer
+  - en:Herbert Spencer
+image_miss: "licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551).jpg · licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551)_(cropped).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.684Z

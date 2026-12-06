@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Cole, studiare solo le computazioni locali delle popolazioni neuronali è insufficiente?
   a: Perché trascura il flusso dinamico dei segnali tra reti di neuroni, regioni e sistemi, che secondo l'autore è alla base di quasi tutto ciò che fa il cervello.
+image_subjects:
+  - it:Cervello umano
+  - en:Connectome
+  - it:Neurone
+image:
+  key: 8ae0497ffc3279a2637ffbb4.webp
+  w: 800
+  h: 1120
+  credit: Patrick J. Lynch, medical illustrator
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
+  article: it:Cervello (anatomia umana)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.489Z

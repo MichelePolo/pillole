@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Come cambia l'effetto della stazione sulla produttività delle imprese al crescere della distanza?
   a: "Diminuisce progressivamente: forte entro dieci chilometri, più debole fino a trenta, e quasi nullo oltre."
+image_subjects:
+  - it:Alta velocità ferroviaria
+  - en:High-speed rail
+  - it:Stazione di Reggio Emilia Mediopadana
+image:
+  key: 9d0306a76f576790a308ab0b.webp
+  w: 800
+  h: 643
+  credit: "Original PNG : User:Bernese media , User:BIL 2011 SVG version: User:Akwa and others (see the history & the source file)"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:High_Speed_Railroad_Map_of_Europe.svg
+  article: it:Alta velocità ferroviaria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.105Z

@@ -22,6 +22,11 @@ quiz:
   a: È la rappresentazione intermedia con cui i diversi modelli scambiano informazioni, senza bisogno di nuovo addestramento.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Multimodal learning
+  - en:Large language model
+  - en:Foundation model
+image_miss: "voce senza immagine libera: en:Multimodal learning · en:Large language model: immagine già usata da 23 idee · voce senza immagine libera: en:Foundation model"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.726Z

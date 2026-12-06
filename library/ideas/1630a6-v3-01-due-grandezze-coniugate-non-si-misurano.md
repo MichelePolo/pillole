@@ -18,6 +18,17 @@ anchor_check: missing
 quiz:
   q: Perché non possiamo conoscere con precisione arbitraria sia la posizione sia la quantità di moto di una particella?
   a: Perché le due grandezze sono coniugate e il prodotto delle loro incertezze non può scendere sotto un valore minimo, legato alla costante di Planck ridotta.
+image_subjects:
+  - it:Principio di indeterminazione di Heisenberg
+  - en:Uncertainty principle
+image:
+  key: e71509435e9441b1c4691984.webp
+  w: 542
+  h: 800
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Heisenberg_10.jpg
+  article: it:Principio di indeterminazione di Heisenberg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.121Z

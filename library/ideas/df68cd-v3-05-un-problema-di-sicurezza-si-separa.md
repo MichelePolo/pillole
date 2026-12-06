@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché una connessione cifrata non basta a garantire che un comando sia autorizzato?
   a: "Perché la protezione del trasporto è diversa dall'autorizzazione: il comando può arrivare cifrato anche da un soggetto non abilitato."
+image_subjects:
+  - en:Access control
+  - en:Transport Layer Security
+  - en:Authentication
+image:
+  key: 72e8df56359677cb3ce35a66.webp
+  w: 800
+  h: 638
+  credit: Park taeho
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:-32_Security_system.jpg
+  article: en:Access control
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.171Z

@@ -22,6 +22,18 @@ quiz:
   a: Perché i riferimenti specifici diventano obsoleti, mentre le strutture di sentimento e l'etica dell'autenticità restano costanti.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Raymond Williams
+  - it:Raymond Williams
+  - it:Autenticità
+image:
+  key: 35f0f5b67f048cc8f4efdc69.webp
+  w: 437
+  h: 584
+  credit: GwydionM
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Raymond_Williams_At_Saffron_Walden.jpg
+  article: en:Raymond Williams
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

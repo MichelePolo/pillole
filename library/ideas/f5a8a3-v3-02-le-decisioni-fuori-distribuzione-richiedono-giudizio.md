@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un agente LLM può comportarsi male davanti a un problema fuori distribuzione?
   a: Perché le sue risposte si basano su ciò che ha visto in addestramento; davanti a situazioni insolite può dare spiegazioni plausibili ma errate, mentre una persona ragionevole ragiona meglio.
+image_subjects:
+  - en:Out-of-distribution generalization
+  - it:Gioco da tavolo
+image:
+  key: 38e74745f19f2419d1d83701.webp
+  w: 800
+  h: 554
+  credit: Helgi Halldórsson from Reykjavík, Iceland
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Games_%26_Puzzles_(6038332050).jpg
+  article: it:Gioco da tavolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.509Z

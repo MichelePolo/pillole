@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede a un'immagine quando la si separa dal suo contesto d'origine?
   a: Può assumere un senso diverso, a volte opposto, e dare vita a un nuovo campo di significato.
+image_subjects:
+  - it:Poesia visiva
+  - it:Lamberto Pignotti
+  - en:Found object
+image:
+  key: 11a83dd951c1937e38241988.webp
+  w: 800
+  h: 1045
+  credit: Marcel Duchamp / Alfred Stieglitz
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg
+  article: en:Found object
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.934Z

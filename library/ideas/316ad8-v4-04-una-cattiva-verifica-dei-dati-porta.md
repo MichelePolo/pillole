@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa va fatto con un dato quantitativo ricevuto da una fonte autorevole?
   a: Va verificato misurandolo direttamente, perché anche le fonti autorevoli possono fornire numeri errati di più ordini di grandezza.
+image_subjects:
+  - en:Error
+  - it:Errore
+image_miss: "voce senza immagine libera: en:Error, e voce senza immagine libera: it:Errore (filosofia) · pagina di disambiguazione: it:Errore"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.193Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché conta quale forma chirale di un farmaco viene prodotta?
   a: Perché una forma può essere terapeutica mentre l'altra può essere inattiva o tossica.
+image_subjects:
+  - it:Talidomide
+  - it:Chiralità (chimica)
+image:
+  key: 9ab7b62f78107562c115298b.webp
+  w: 800
+  h: 411
+  credit: Benjah-bmm27
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thalidomide-2D-skeletal-wavy.svg
+  article: it:Talidomide
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.957Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il saggio, lo scrittore non può uscire dalla propria biblioteca?
   a: Perché la biblioteca è la condizione stessa in cui l'autorialità può esistere, anche quando la si rifiuta.
+image_subjects:
+  - it:Dario Bellezza
+  - it:Biblioteca
+image:
+  key: bfb0a8feb161be8317cd9078.webp
+  w: 736
+  h: 495
+  credit: Massimo.Consoli
+  license: CC BY-SA 2.5 it
+  page: https://commons.wikimedia.org/wiki/File:%C2%A7Bellezza,_Dario_(1944-1996)_mentre_legge_--Invettive_e_licenze--_Foto_di_Massimo_Consoli.jpg
+  article: it:Dario Bellezza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.886Z

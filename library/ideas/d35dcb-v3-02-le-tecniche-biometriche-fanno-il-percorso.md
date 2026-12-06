@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che cosa differisce, secondo l'autore, il movimento della poesia da quello delle tecniche biometriche?
   a: Le biometriche riducono la qualità a quantità per governarla, mentre la poesia risale dalla quantità alla qualità, facendo accadere l'individuale nella forma.
+image_subjects:
+  - it:Biometria
+  - en:Biometrics
+  - it:Impronta digitale
+image:
+  key: 2fdf89d95c840f92e7da628a.webp
+  w: 800
+  h: 533
+  credit: Frettie
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg
+  article: it:Impronta digitale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.578Z

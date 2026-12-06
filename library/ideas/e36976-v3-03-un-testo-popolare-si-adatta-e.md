@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché il testo di Metamorphosis è sopravvissuto per due secoli in molte versioni?
   a: Perché è stato continuamente adattato a nuovi pubblici, lingue e contesti, cambiando illustrazioni e testi.
+image_subjects:
+  - en:Movable book
+image:
+  key: 1246b1ad54762fdf12dc8f59.webp
+  w: 450
+  h: 337
+  credit: Hans Hartung
+  license: CC BY-SA 2.0 de
+  page: https://commons.wikimedia.org/wiki/File:PopupCinderella.gif
+  article: en:Pop-up book
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.809Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché le teorie morali generali non bastano a risolvere problemi clinici concreti?
   a: Perché sono spesso troppo astratte per produrre risposte dirette a casi applicati complicati.
+image_subjects:
+  - it:Bioetica
+  - en:Bioethics
+  - en:Principlism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.932Z

@@ -29,6 +29,10 @@ quiz:
   a: Quando contiene proposizioni che non appartengono all'insieme di proposizioni sostenute dal contenuto di riferimento umano.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Hallucination (artificial intelligence)
+  - en:Large language model
+image_miss: "formato non gestito (video/webm): Photoreal-train.webm · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.005Z

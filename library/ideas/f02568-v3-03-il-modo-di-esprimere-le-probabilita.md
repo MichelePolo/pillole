@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché è più utile dire "1 su 50" invece di "2%" quando si comunica un rischio?
   a: Perché la frequenza espressa come "1 su 50" è più concreta e facile da immaginare per molte persone.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.684Z

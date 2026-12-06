@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché aumentare il numero di qubit non basta a rendere scalabile un computer quantistico?
   a: Perché ogni linea di controllo richiede spazio, calore e componenti e attraversa diversi stadi di temperatura, e queste risorse crescono quasi insieme ai qubit.
+image_subjects:
+  - en:Superconducting quantum computing
+  - it:Computer quantistico
+  - en:Dilution refrigerator
+image:
+  key: c011f4aba33afc5c0143fd5c.webp
+  w: 800
+  h: 533
+  credit: FMNLab
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Measuring_a_qubit_leaves_no_room_for_error.jpg
+  article: en:Superconducting quantum computing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.574Z

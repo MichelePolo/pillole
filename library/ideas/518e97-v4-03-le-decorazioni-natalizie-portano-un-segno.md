@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le decorazioni natalizie britanniche sono spesso guardate con disprezzo?
   a: Perché sono spesso associate alle classi sociali più basse.
+image_subjects:
+  - it:Luminarie
+  - it:Natale
+  - it:Regno Unito
+image:
+  key: 6aa55e7b7a71964024315ebb.webp
+  w: 800
+  h: 601
+  credit: Camerafiend di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Luminarias.jpg
+  article: it:Luminaria
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.191Z

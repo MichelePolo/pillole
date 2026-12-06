@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il blu di Prussia fu così importante per le stampe giapponesi?
   a: Perché era molto più economico del blu ricavato dal lapislazzuli e permetteva di colorare mari, laghi e cieli.
+image_subjects:
+  - it:Blu di Prussia
+  - en:Prussian blue
+image:
+  key: 2a6c1c2016726cd9486f897d.webp
+  w: 800
+  h: 423
+  credit: Saalebaer
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Pigment_Berliner_Blau.JPG
+  article: en:Prussian blue
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.087Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza principale tra l'approccio modulare e l'approccio end-to-end nella guida autonoma?
   a: Il modulare divide il compito in più componenti separati, mentre l'end-to-end li sostituisce con un'unica rete neurale che produce direttamente sterzo e accelerazione.
+image_subjects:
+  - en:Self-driving car
+  - en:Autonomous car
+  - en:Neural network
+image:
+  key: c7403c70a8047d284ccc533d.webp
+  w: 800
+  h: 600
+  credit: Phillip Pessar
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
+  article: en:Self-driving car
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.858Z

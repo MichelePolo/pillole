@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale finzione, secondo l'autrice, condividono i personaggi di Ishiguro?
   a: La convinzione di avere il pieno controllo sul proprio destino.
+image_subjects:
+  - it:Kazuo Ishiguro
+  - en:Kazuo Ishiguro
+image_miss: "it:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte · en:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.443Z

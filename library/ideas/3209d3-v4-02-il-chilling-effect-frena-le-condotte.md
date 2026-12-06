@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cos'è il chilling effect?
   a: È la rinuncia a comportamenti leciti per paura di conseguenze, come essere sorvegliati o schedati.
+image_subjects:
+  - en:Chilling effect
+  - it:Wikipedia
+image:
+  key: 018a22b1d6a6b7094eb7f1c6.webp
+  w: 800
+  h: 731
+  credit: Version 1 by Nohat (concept by Paullusmagnus ); Wikimedia.
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
+  article: it:Wikipedia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.428Z

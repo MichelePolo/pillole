@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra la successione delle quattro ere secondo lo schema del libro?
   a: Che ogni era dura meno della precedente, con un'accelerazione dei cambi di civiltà.
+image_subjects:
+  - it:Pino Aprile
+  - en:Stone Age
+  - en:Industrial Revolution
+image:
+  key: 67ffecc7275cef7572eaa5ba.webp
+  w: 800
+  h: 533
+  credit: BoneA
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ggantija_Temples,_Xaghra,_Gozo.jpg
+  article: en:Stone Age
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.420Z

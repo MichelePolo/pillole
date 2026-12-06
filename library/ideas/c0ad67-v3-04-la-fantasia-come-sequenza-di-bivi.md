@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quali due meccanismi narrativi accomunano, secondo il testo, Rodari e Ariosto?
   a: I bivi o alternative narrative e i meccanismi associativi di tipo binario.
+image_subjects:
+  - it:Gianni Rodari
+  - it:Ludovico Ariosto
+image:
+  key: cb93194169d590649ae3740f.webp
+  w: 546
+  h: 732
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto_1532.jpg
+  article: it:Ludovico Ariosto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.507Z

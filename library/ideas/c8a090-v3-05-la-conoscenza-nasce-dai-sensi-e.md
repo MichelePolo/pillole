@@ -20,6 +20,18 @@ quiz:
   a: È un passo preliminare che, partendo dai sensi, conduce infine all'intellezione dell'essere vero, cioè delle Forme separate.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Forma (filosofia)
+  - it:Porfirio
+  - it:Universale (filosofia)
+image:
+  key: 6889459b110d6871e5a1dbcf.webp
+  w: 800
+  h: 1224
+  credit: Michelangelo Buonarroti
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Michelangelo,_schiavo_detto_atlante_(dettaglio).jpg
+  article: it:Forma (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.570Z

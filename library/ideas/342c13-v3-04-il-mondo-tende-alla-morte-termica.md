@@ -21,6 +21,18 @@ quiz:
   a: È lo stato finale in cui l'universo raggiunge una temperatura uniforme, perché la conversione di lavoro in calore prosegue senza ritorno.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - en:Heat death of the universe
+  - it:Entropia
+  - en:Second law of thermodynamics
+image:
+  key: d77cd9155c9940e3251ae771.webp
+  w: 800
+  h: 400
+  credit: NASA / WMAP Science Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
+  article: en:Heat death of the universe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.135Z

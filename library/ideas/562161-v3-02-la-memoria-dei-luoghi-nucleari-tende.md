@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, i luoghi della produzione nucleare della guerra fredda restano poco ricordati?
   a: Perché i monumenti esistenti riguardano soprattutto la bonifica e non la produzione, cosicché la storia della produzione viene rimossa dal paesaggio.
+image_subjects:
+  - en:Rocky Flats Plant
+  - en:Manhattan Project National Historical Park
+  - en:Manhattan Project
+image:
+  key: 615aa4b8de9277abd40dedd0.webp
+  w: 800
+  h: 599
+  credit: Federal Government of the United States
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rocky_Flats_Site_in_July_1995_Prior_to_Final_Cleanup.jpg
+  article: en:Rocky Flats Plant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.331Z

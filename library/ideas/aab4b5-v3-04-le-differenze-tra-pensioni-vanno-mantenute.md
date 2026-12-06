@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale principio dovrebbe guidare le differenze tra pensioni, secondo l'autore?
   a: Storie contributive diverse dovrebbero produrre pensioni diverse, e questa differenza andrebbe mantenuta anche dopo il pensionamento.
+image_subjects:
+  - it:Pensione
+  - it:Inflazione
+image_miss: "pagina di disambiguazione: it:Pensione · it:Inflazione: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.113Z

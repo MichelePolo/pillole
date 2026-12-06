@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché una nuova dimostrazione può essere molto lunga anche se contiene un'idea nuova?
   a: Perché l'idea nuova si appoggia su una grande quantità di teoria già sviluppata, che va considerata nel conto della dimostrazione.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - en:Riemann hypothesis
+  - it:Teoria dei campi di classi
+image_miss: "it:Ipotesi di Riemann: immagine già usata da 4 idee · en:Riemann hypothesis: immagine già usata da 3 idee · voce inesistente: it:Teoria dei campi di classi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.121Z

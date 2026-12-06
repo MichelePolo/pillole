@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa permette al neonato di tornare in equilibrio dopo il volto immobile della madre?
   a: Il ritorno di un volto materno che segnala di nuovo disponibilità e attenzione.
+image_subjects:
+  - en:Still Face experiment
+  - en:Edward Tronick
+image_miss: "voce inesistente: en:Still Face experiment · voce senza immagine libera: en:Edward Tronick"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.158Z

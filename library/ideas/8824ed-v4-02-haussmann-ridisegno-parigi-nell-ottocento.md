@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa significa dire che la Parigi odierna è nata nel Secondo Impero?
   a: Significa che gran parte della sua forma attuale deriva dalle demolizioni e ricostruzioni fatte in quel periodo.
+image_subjects:
+  - it:Georges-Eugène Haussmann
+  - it:Parigi
+image:
+  key: 6409624301811f21b4801b2b.webp
+  w: 800
+  h: 1098
+  credit: Autore sconosciutoAutore sconosciuto. Stitch and restoration by Jebulon
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Georges-Eug%C3%A8ne_Haussmann_-_BNF_Gallica.jpg
+  article: it:Barone Haussmann
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

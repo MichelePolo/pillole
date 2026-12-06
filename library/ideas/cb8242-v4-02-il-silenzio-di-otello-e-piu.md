@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché Verdi accettò che Otello svenisse senza cantare nel finale del terzo atto?
   a: Perché, secondo lui, un Otello muto risulta più grande e più terribile, e il silenzio rende più forte il dramma.
+image_subjects:
+  - it:Otello (opera)
+  - it:Arrigo Boito
+  - it:Giuseppe Verdi
+image:
+  key: 6d4a1f25ac8c9509f2f22411.webp
+  w: 420
+  h: 565
+  credit: L'utente che ha caricato in origine il file è stato Tobia Gorrio di Wikipedia in italiano
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arrigo_Boito_anziano.jpg
+  article: it:Arrigo Boito
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

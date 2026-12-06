@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa causa l'ostruzione del follicolo pilifero che porta alla formazione di un brufolo?
   a: L'accumulo di cellule della pelle e sebo, una sostanza oleosa che normalmente risale il follicolo fino alla superficie.
+image_subjects:
+  - it:Acne
+  - en:Acne
+  - it:Follicolo pilifero
+image:
+  key: c58bcf03055a93aafe2cc3c4.webp
+  w: 666
+  h: 454
+  credit: Nessun autore leggibile automaticamente. Ellywa presunto (secondo quanto affermano i diritti d'autore).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Akne-jugend.jpg
+  article: it:Acne
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.638Z

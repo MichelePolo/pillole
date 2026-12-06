@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché guardare indietro dal finale può falsare l'analisi di un evento?
   a: Perché trasforma un'incertezza originaria in una sequenza che appare evidente solo a posteriori.
+image_subjects:
+  - en:Sidney Dekker
+  - en:Hindsight bias
+  - en:Hourglass
+image:
+  key: f2ae0c5f61512dc8c3d2b47c.webp
+  w: 445
+  h: 700
+  credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and…
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg
+  article: en:Hourglass
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.885Z

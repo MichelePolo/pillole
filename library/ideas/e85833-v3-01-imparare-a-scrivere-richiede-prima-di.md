@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, leggere non basta per imparare a scrivere?
   a: Perché bisogna prima scrivere in prima persona, e la rilettura mirata di modelli sviluppa il giudizio che la sola lettura non dà.
+image_subjects:
+  - it:Scrittura creativa
+  - it:Salvatore Sanfilippo
+  - it:Cortometraggio
+image:
+  key: 787a12408043b38ac0ac6dd0.webp
+  w: 800
+  h: 537
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sortieusinelumiere.jpg
+  article: it:Cortometraggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.927Z

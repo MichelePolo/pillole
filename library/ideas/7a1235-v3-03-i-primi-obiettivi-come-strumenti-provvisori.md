@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa sono, secondo l'autore, i fini maieutici?
   a: Sono obiettivi provvisori, raggiunti mentre si scoprono altri fini, che orientano la ricerca di scopi successivi.
+image_subjects:
+  - en:David Schmidtz
+  - it:Filosofia
+  - en:Philosophy
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.856Z

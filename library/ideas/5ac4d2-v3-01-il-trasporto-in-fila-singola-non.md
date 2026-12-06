@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'ipotesi unidimensionale non basta a descrivere il trasporto in fila singola?
   a: Perché anche in un canale in cui le particelle non possono superarsi, la larghezza finita del canale consente spostamenti laterali che modificano la dinamica.
+image_subjects:
+  - en:Single file motion
+  - en:Brownian motion
+  - en:Particle
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.984Z

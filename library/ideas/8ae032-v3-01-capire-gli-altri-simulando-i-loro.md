@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo la teoria della simulazione, come comprendiamo gli stati mentali altrui?
   a: Ricreando in noi stessi, come simulazione, gli stati mentali di quella persona.
+image_subjects:
+  - en:Simulation theory (philosophy of mind)
+  - it:Empatia
+  - en:Empathy
+image:
+  key: f0422cedf404109b1d8e82a1.webp
+  w: 800
+  h: 1067
+  credit: Jax House
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140).jpg
+  article: it:Empatia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.235Z

@@ -20,6 +20,18 @@ quiz:
   a: Perché il rumore durante l'addestramento dello studente rende il suo confine decisionale più liscio e gli permette di superare l'insegnante.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Decision boundary
+  - en:Dropout (neural networks)
+  - en:Semi-supervised learning
+image:
+  key: 0929e70ae6c2faa7f9dd5292.webp
+  w: 565
+  h: 455
+  credit: Afsharprs
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Linear_Decision_Boundary.png
+  article: en:Decision boundary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.186Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il risultato di Holliger è importante per l'ipotesi del mondo a RNA?
   a: Perché mostra che molecole di RNA corte, di 45 nucleotidi, possono già avere attività di autoreplicazione.
+image_subjects:
+  - en:Philipp Holliger
+  - en:RNA world
+  - en:Ribozyme
+image:
+  key: 63d84c8073e5f380f6f794b1.webp
+  w: 500
+  h: 333
+  credit: Graywiki
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Phil_Holliger.jpg
+  article: en:Philipp Holliger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

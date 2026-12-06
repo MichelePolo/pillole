@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa indicano i repertori affettivi secondo la definizione data nella fonte?
   a: Sono l'insieme di emozioni e sentimenti che un gruppo considera legittimi ed esprimibili in un certo contesto.
+image_subjects:
+  - it:Aborto
+  - it:Emozione
+  - en:Sociology
+image:
+  key: 10e55579f63b615a6f7d3f13.webp
+  w: 800
+  h: 990
+  credit: "https://wellcomeimages.org/indexplus/obf_images/cb/19/250f45b036492852fffe1ab6708d.jpg Gallery: https://wellcomeimage…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_(cropped).jpg
+  article: it:Emozione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

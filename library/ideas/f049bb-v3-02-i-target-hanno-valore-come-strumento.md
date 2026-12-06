@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che modo un obiettivo non vincolante può comunque produrre effetti concreti?
   a: Crea accountability, cioè pressione pubblica sui governi, e segnala ai mercati una direzione che orienta gli investimenti.
+image_subjects:
+  - en:Paris Agreement
+  - en:United Nations Climate Change Conference
+image:
+  key: ad8e5cd684b458ea3e1deedd.webp
+  w: 800
+  h: 407
+  credit: L.tak
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
+  article: en:Paris Agreement
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.981Z

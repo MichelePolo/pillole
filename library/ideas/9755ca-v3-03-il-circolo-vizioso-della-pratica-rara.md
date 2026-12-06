@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la rarità di un'attività clinica può ridurne ulteriormente la diffusione?
   a: Perché i medici hanno meno occasioni di impararla, quindi la propongono di meno, in un circolo vizioso.
+image_subjects:
+  - it:Taglio cesareo
+  - en:Cesarean section
+  - it:Ostetricia
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.853Z

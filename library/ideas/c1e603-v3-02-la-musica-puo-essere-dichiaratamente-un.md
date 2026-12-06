@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Che cosa rappresenta la Terza sinfonia di Honegger secondo le parole del compositore?
   a: Un dramma tra Sventura, Felicità e Uomo, e una ribellione contro barbarie, burocrazia e sofferenza del mondo moderno.
+image_subjects:
+  - it:Arthur Honegger
+image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.105Z

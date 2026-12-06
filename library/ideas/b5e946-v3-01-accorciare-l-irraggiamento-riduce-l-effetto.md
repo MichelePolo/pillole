@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché accorciare il tempo di irraggiamento è importante quando il tumore si muove con la respirazione?
   a: Perché un tempo di irraggiamento più breve riduce le incertezze causate dal movimento, preservando l'accuratezza della dose.
+image_subjects:
+  - it:Adroterapia
+  - en:Hadron therapy
+  - en:Radiation therapy
+image:
+  key: e3aae8f3955b59c348141ee0.webp
+  w: 800
+  h: 600
+  credit: David Monniaux
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Orsay_proton_therapy_dsc04460.jpg
+  article: it:Terapia adronica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.450Z

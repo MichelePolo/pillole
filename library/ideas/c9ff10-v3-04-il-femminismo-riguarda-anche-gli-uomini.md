@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo il testo, a che cosa si oppone il femminismo contemporaneo?
   a: Al patriarcato in ogni sua forma oppressiva, non al genere maschile in quanto tale.
+image_subjects:
+  - it:Bell hooks
+  - en:Bell hooks
+  - it:Femminismo
+image:
+  key: f54b2f2e4c677347930a0922.webp
+  w: 490
+  h: 689
+  credit: Alex Lozupone (Tduk)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Bell_hooks,_October_2014.jpg
+  article: it:Bell hooks
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: In che modo i cani nei dipinti di Veronese aiutano lo spettatore a orientarsi nella scena?
   a: Con il loro sguardo guidano l'occhio verso l'azione principale e collegano il mondo umano a quello animale.
+image_subjects:
+  - it:Paolo Veronese
+  - en:Paolo Veronese
+  - en:The Feast in the House of Levi
+image:
+  key: 5c2fad9b794373b8bdf5777e.webp
+  w: 800
+  h: 710
+  credit: File:Paolo_Veronese_008.jpg
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008_-_selfportrait.jpg
+  article: it:Paolo Veronese
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.697Z

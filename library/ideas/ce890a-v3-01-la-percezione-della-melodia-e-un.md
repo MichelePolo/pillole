@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Stumpf, una melodia è percepita come un'unità e non come una somma di suoni?
   a: Perché la relazione di fusione unisce i suoni in un tutto più stretto, percepibile immediatamente come forma, senza che i singoli elementi cambino.
+image_subjects:
+  - en:Carl Stumpf
+  - en:Melody
+image:
+  key: 9bdd8e2e4303c1c0318c5924.webp
+  w: 533
+  h: 744
+  credit: Julius Cornelius Schaarwächter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carlstumpf.jpg
+  article: en:Carl Stumpf
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.208Z

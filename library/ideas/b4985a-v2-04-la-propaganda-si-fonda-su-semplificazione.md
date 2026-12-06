@@ -20,6 +20,10 @@ quiz:
   a: Semplificazione, saturazione (ripetizione continua del messaggio) e assertività parziale (messaggi assolutizzanti espressi con tono deciso).
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - it:Propaganda
+  - en:Propaganda
+image_miss: "it:Propaganda: immagine già usata da un'idea della stessa fonte · en:Propaganda: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.947Z

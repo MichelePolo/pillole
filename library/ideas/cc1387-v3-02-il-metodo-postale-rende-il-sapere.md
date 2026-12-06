@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale meccanismo permetteva al mail-order esoterico di raggiungere un pubblico così ampio?
   a: La combinazione di stampa economica, carta a basso costo e reti postali di consegna, con una lezione gratuita come primo contatto.
+image_subjects:
+  - "en:Magic by Return of Post: How Mail Order Delivered the Occult"
+  - it:Max Weber
+  - it:Esoterismo
+image:
+  key: b3172e8fb4003fdc2de0e751.webp
+  w: 800
+  h: 800
+  credit: Ronev
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cerchi_interno_esterno.png
+  article: it:Esoterismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.070Z

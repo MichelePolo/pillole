@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché scegliere un diverso criterio di efficienza può cambiare il tipo di miglioramento ottenuto?
   a: Perché ogni criterio di selezione spinge la ricerca verso strade diverse, anche se le tecniche usate non sono nuove.
+image_subjects:
+  - en:AlphaEvolve
+  - it:Fisica delle particelle
+  - it:Acceleratore di particelle
+image:
+  key: 5510bfb22565f86957ab207c.webp
+  w: 800
+  h: 738
+  credit: Lucas Taylor / CERN
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
+  article: it:Fisica delle particelle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.030Z

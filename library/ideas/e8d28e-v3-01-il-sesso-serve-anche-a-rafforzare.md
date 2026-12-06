@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un comportamento sessuale tra animali può non avere una funzione riproduttiva?
   a: Perché può servire a consolidare legami sociali, come mostrano i gesti affiliativi che accompagnano la monta.
+image_subjects:
+  - en:Domestic donkey
+  - en:Domestic cattle
+image:
+  key: 77589c0d85b05f2c742fd501.webp
+  w: 750
+  h: 536
+  credit: Adrian Pingstone
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg
+  article: en:Donkey
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.708Z

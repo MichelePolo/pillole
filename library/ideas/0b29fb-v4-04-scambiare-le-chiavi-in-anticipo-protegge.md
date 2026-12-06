@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lo scambio anticipato delle chiavi resiste anche se la crittografia a chiave pubblica viene rotta?
   a: Perché le chiavi simmetriche sono già condivise prima e non passano più attraverso i metodi a chiave pubblica.
+image_subjects:
+  - en:One-time pad
+  - en:Advanced Encryption Standard
+  - en:USB flash drive
+image:
+  key: 7e8e0e7993eef72a761fe754.webp
+  w: 500
+  h: 443
+  credit: US National Security Agency
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NSA_DIANA_one_time_pad.tiff
+  article: en:One-time pad
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.227Z

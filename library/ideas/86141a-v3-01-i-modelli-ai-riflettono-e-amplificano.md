@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché i modelli AI tendono a riprodurre gli stereotipi di genere?
   a: Perché vengono addestrati su dati creati dagli esseri umani, che già contengono quei pregiudizi.
+image_subjects:
+  - en:Algorithmic bias
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.644Z

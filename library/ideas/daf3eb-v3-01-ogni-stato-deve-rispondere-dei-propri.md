@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il precedente americano del 1841-1843 è rilevante per il debito europeo secondo l'autore?
   a: Perché mostra il principio che ogni stato risponde dei debiti che contrae, senza che il governo centrale li assorba.
+image_subjects:
+  - it:Federalismo
+  - en:Federalism
+image:
+  key: 1e2dfd55a825663a01ff687a.webp
+  w: 800
+  h: 407
+  credit: Lokal_Profil
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Map_of_unitary_and_federal_states.svg
+  article: en:Federalism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.669Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché avere accesso completo a qualcosa non basta a comprenderlo?
   a: Perché la visibilità non sostituisce l'interpretazione necessaria a capire ciò che si vede.
+image_subjects:
+  - it:Cristian Mungiu
+  - it:Paweł Pawlikowski
+  - it:Fjord (film)
+image:
+  key: 033a2ddc10af13a9eb170ef2.webp
+  w: 800
+  h: 1107
+  credit: Kevin Payravi / WikiPortraits
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Pawe%C5%82_Pawlikowski_at_the_2026_Cannes_Film_Festival_1.jpg
+  article: it:Paweł Pawlikowski
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.159Z

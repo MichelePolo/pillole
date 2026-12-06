@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Da cosa nasce, secondo questa idea, il piacere del riascolto?
   a: Dalla soddisfazione di un'attesa che si realizza, cioè riconoscere ciò che la musica ci aveva già promesso.
+image_subjects:
+  - en:David Huron
+  - en:Music and emotion
+  - en:Music psychology
+image:
+  key: 7fa540e0bce1449b966b9b8f.webp
+  w: 800
+  h: 983
+  credit: Toomas Schvak
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:David_Huron.JPG
+  article: en:David Huron
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.178Z

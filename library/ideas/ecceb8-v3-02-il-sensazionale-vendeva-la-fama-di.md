@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché i pamphlet sui prodigi erano così popolari nonostante i dubbi sulla loro veridicità?
   a: Perché il pubblico cercava il meraviglioso e i segni in un'epoca di tensioni religiose e politiche, e la curiosità prevaleva sul dubbio.
+image_subjects:
+  - en:Chapbook
+  - en:Broadside ballad
+image:
+  key: 49d0ec494a8acdeecc6bc793.webp
+  w: 397
+  h: 618
+  credit: Anonymous Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Chapbook_Jack_the_Giant_Killer.jpg
+  article: en:Chapbook
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.528Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quali limiti hanno gli studi sui topi per capire il cervello umano?
   a: Le cellule condivise possono avere abbondanza, collocazione e geni espressi diversi nelle specie, quindi i risultati vanno verificati prima di essere trasferiti all'uomo.
+image_subjects:
+  - it:Topo
+  - it:Primate
+  - en:Laboratory mouse
+image:
+  key: a56f316b5db753b92f1a921e.webp
+  w: 800
+  h: 423
+  credit: George Shuklin
+  license: CC BY-SA 1.0
+  page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
+  article: it:Mus musculus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

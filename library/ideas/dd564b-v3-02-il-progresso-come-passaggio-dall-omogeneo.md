@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale trasformazione Spencer considera l'essenza del progresso in ogni ambito?
   a: La trasformazione dall'omogeneo all'eterogeneo, cioè il passaggio dal semplice al complesso attraverso differenziazioni successive.
+image_subjects:
+  - it:Herbert Spencer
+  - en:Herbert Spencer
+image_miss: "licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551).jpg · licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551)_(cropped).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.683Z

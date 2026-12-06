@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i ricordi duraturi non vengono cancellati dai ricordi nuovi, secondo il modello discusso?
   a: Perché mantenere i ricordi vecchi costa così poco energeticamente che la sinapsi può conservarli mentre ne forma di nuovi.
+image_subjects:
+  - it:Sinapsi
+  - it:Memoria
+  - en:Synaptic plasticity
+image:
+  key: 59e2ff637883ff93f749acf0.webp
+  w: 800
+  h: 796
+  credit: Seudo
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
+  article: it:Memoria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.093Z

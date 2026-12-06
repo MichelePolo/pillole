@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa rende rischioso usare materiali organici in orbita?
   a: "Il degassamento: i gas rilasciati nel vuoto possono depositarsi su lenti e sensori e danneggiarne il funzionamento."
+image_subjects:
+  - it:Satellite artificiale
+  - it:Vuoto spaziale
+image_miss: "it:Satellite artificiale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Vuoto spaziale"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.142Z

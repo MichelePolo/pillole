@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché uno sgravio sul costo del lavoro senza vincoli può migliorare i bilanci senza creare occupazione?
   a: Perché il risparmio resta nei conti delle imprese come margine finanziario, senza tradursi automaticamente in nuove assunzioni o investimenti.
+image_subjects:
+  - it:Decontribuzione Sud
+  - it:Contributo previdenziale
+  - it:Banca d'Italia
+image:
+  key: aacd20684591c8349da958c9.webp
+  w: 800
+  h: 522
+  credit: Mister No
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Banca_d%27Italia_-_panoramio_(2).jpg
+  article: it:Banca d'Italia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.165Z

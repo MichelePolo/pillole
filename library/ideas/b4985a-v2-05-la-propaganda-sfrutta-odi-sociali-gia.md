@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la propaganda efficace tende a indirizzare la frustrazione sociale verso bersagli innocui?
   a: Perché così la frustrazione non colpisce le cause reali che l'hanno prodotta, e la propaganda può continuare a usare pregiudizi già diffusi.
+image_subjects:
+  - it:Pregiudizio
+  - it:Propaganda
+image:
+  key: be335e4d7d9c9a500d65838a.webp
+  w: 387
+  h: 500
+  credit: Horace Pippin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Mr-prejudice-1943.jpg
+  article: en:Prejudice
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.947Z

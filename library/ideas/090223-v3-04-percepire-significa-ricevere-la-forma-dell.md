@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue, secondo il testo, un animale che percepisce l'odore dell'aglio da un tofu che ne assorbe l'odore?
   a: L'animale possiede la capacità attiva di ricevere la forma sensibile, mentre il tofu subisce solo un'alterazione non percettiva.
+image_subjects:
+  - it:De anima
+  - it:Aristotele
+image_miss: "it:De anima: immagine già usata da un'idea della stessa fonte · it:Aristotele: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.537Z

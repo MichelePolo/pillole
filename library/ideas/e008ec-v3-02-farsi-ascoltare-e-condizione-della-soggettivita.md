@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Bieletto, il suono è importante nella formazione del soggetto politico?
   a: Perché l'audibilità è la condizione materiale necessaria perché si costituisca un soggetto politico.
+image_subjects:
+  - it:Aborto
+  - it:Movimento femminista
+  - it:Musicologia
+image:
+  key: 9425e6e77592ce3163d18c24.webp
+  w: 800
+  h: 532
+  credit: Patty Mooney
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Pro-ERA_March_during_1980_Republican_National_Convention_(Detroit,_Michigan).jpg
+  article: it:Femminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

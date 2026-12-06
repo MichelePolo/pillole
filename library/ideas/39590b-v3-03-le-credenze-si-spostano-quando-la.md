@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, lo spiritismo si spostò verso Marte e le stelle?
   a: Perché la Summerland restava irraggiungibile e le promesse sull'aldilà non si potevano verificare, quindi le aspettative si spostarono verso luoghi nuovi.
+image_subjects:
+  - en:Summerland (Spiritualism)
+  - it:Spiritismo
+  - en:Mars in fiction
+image:
+  key: 4db94bb97212ff00d8dbfe74.webp
+  w: 800
+  h: 1003
+  credit: Henrique Alvim Corrêa
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_Henrique_Alvim_Corr%C3%AAa,_original_graphic_15.jpg
+  article: en:Mars in fiction
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.113Z

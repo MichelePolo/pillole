@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché un asteroide catturato da Marte farebbe fatica a diventare una luna stabile?
   a: Perché dovrebbe perdere abbastanza energia per restare legato al pianeta, altrimenti ripartirebbe nello spazio.
+image_subjects:
+  - it:Fobos (luna)
+  - en:Phobos (moon)
+  - en:Deimos (moon)
+image:
+  key: d643d8d1dc80d05d89671e49.webp
+  w: 800
+  h: 754
+  credit: NASA / JPL-Caltech / University of Arizona
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg
+  article: en:Phobos (moon)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.199Z

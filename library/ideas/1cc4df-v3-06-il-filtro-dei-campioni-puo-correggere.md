@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché a volte serve un piccolo insieme di dati fidati per pesare i campioni?
   a: Perché rumore e squilibrio tra classi possono richiedere scelte contrastanti, e un insieme affidabile aiuta a guidare la selezione.
+image_subjects:
+  - en:Sample weighting
+  - en:Class imbalance
+image_miss: "voce inesistente: en:Sample weighting · voce inesistente: en:Class imbalance"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.692Z

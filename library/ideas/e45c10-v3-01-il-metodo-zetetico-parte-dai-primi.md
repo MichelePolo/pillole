@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa distingueva il metodo zetetico dall'astronomia basata sulle idee ricevute?
   a: Partiva dai primi principi invece che dalle idee già accettate.
+image_subjects:
+  - en:Zetetic astronomy
+  - en:Samuel Rowbotham
+  - en:Flat Earth
+image:
+  key: 6fe6a1472bcdc721da014001.webp
+  w: 543
+  h: 543
+  credit: Trekky0623 at English Wikipedia ("I made this map myself")
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flat_earth.png
+  article: en:Modern flat Earth beliefs
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

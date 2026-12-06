@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché estrapolare nel futuro una crescita esponenziale può portare a previsioni sbagliate?
   a: Perché molte crescite reali seguono curve a S, che rallentano per saturazione e limiti fisici.
+image_subjects:
+  - it:Legge di Moore
+  - en:Logistic function
+  - it:Curva logistica
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.968Z

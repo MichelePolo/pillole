@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un veicolo che atterra su un altro corpo celeste deve poter scegliere da solo dove posarsi?
   a: Perché durante la discesa non c'è tempo per chiedere indicazioni alla Terra, e il luogo scelto in precedenza può rivelarsi pericoloso.
+image_subjects:
+  - en:Mars 2020
+  - en:Moon landing
+  - en:Autonomous robot
+image:
+  key: 99a015e2896b024fec428edf.webp
+  w: 800
+  h: 450
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif
+  article: en:Mars 2020
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.523Z

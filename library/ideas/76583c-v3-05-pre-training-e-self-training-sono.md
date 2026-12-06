@@ -20,6 +20,11 @@ quiz:
   a: Quando sono disponibili molti esempi etichettati per il compito downstream, dove diventa neutro o dannoso.
 warnings:
   - corpo di 51 parole (60-120)
+image_subjects:
+  - en:Transfer learning
+  - en:Semi-supervised learning
+  - en:Self-supervised learning
+image_miss: "en:Transfer learning: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Weak supervision, e voce senza immagine libera: it:Apprendimento debolmente supervisionato · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.187Z

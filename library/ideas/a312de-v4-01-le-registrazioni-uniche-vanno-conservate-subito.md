@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Amirkhanian, le registrazioni d'archivio vanno conservate con cura?
   a: "Perché sono documenti primari senza altre copie: una volta perse non tornano più."
+image_subjects:
+  - en:Sound recording and reproduction
+  - en:Charles Amirkhanian
+  - en:Other Minds
+image:
+  key: dccc6de0eeaeb353aef2bf07.webp
+  w: 800
+  h: 533
+  credit: Canticle
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Amirkhanian.JPG
+  article: en:Charles Amirkhanian
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.175Z

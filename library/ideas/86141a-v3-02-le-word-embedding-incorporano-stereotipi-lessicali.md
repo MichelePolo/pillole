@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Da cosa derivano, secondo lo studio, le analogie sessiste nelle word embedding?
   a: Dai testi su cui le embedding sono state addestrate, come gli articoli di Google News.
+image_subjects:
+  - en:Word embedding
+  - en:Algorithmic bias
+image:
+  key: 93923eae6389d88b294d4c4d.webp
+  w: 800
+  h: 748
+  credit: Fschwarzentruber
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg
+  article: en:Word embedding
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.644Z

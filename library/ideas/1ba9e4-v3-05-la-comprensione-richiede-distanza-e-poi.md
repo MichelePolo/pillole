@@ -22,6 +22,18 @@ quiz:
   a: Perché il lettore deve poi appropriarsi dell'interpretazione, riformularla e difenderla senza il mediatore.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Paul Ricœur
+  - en:Paul Ricœur
+  - it:Ermeneutica
+image:
+  key: e9b7b8d60ad228f56102ae4a.webp
+  w: 800
+  h: 1120
+  credit: Juerg Mueller / Scanpix.
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Paul_Ricoeur_Balzan.png
+  article: it:Paul Ricœur
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.985Z

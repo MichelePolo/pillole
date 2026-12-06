@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, perché un'azione compiuta dentro una pratica è razionale?
   a: Perché si allinea alla pratica, cioè a una rete di azioni, criteri e risorse che si promuovono da sole, invece di mirare a un fine esterno.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.679Z

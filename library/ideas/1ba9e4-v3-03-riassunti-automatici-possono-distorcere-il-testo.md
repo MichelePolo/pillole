@@ -22,6 +22,9 @@ quiz:
   a: Perché tende a generalizzare le conclusioni più di quanto il testo originale giustifichi.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Automatic summarization
+image_miss: "voce senza immagine libera: en:Automatic summarization"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.984Z

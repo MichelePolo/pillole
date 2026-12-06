@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando un passo è abbastanza piccolo per iniziare davvero?
   a: Quando iniziarlo richiede quasi nessuno sforzo, al punto che nominarlo non fa più sospirare.
+image_subjects:
+  - en:Procrastination
+  - it:Procrastinazione
+  - en:Task analysis
+image:
+  key: ce8937849e7f4d6b0ff79eda.webp
+  w: 800
+  h: 533
+  credit: Vic
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg
+  article: en:Procrastination
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.846Z

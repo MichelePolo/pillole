@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Klein, la psicosi è completamente separata dalla vita mentale normale?
   a: "No: per Klein i processi legati alla psicosi fanno parte dello sviluppo di ogni persona, quindi possono essere compresi e curati."
+image_subjects:
+  - en:Melanie Klein
+  - it:Melanie Klein
+  - en:Psychoanalysis
+image:
+  key: 770619980564cb0dccfde973.webp
+  w: 800
+  h: 1003
+  credit: Douglas Glass
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Melanie_Klein_1952.jpg
+  article: en:Melanie Klein
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual era il vantaggio principale del processo hyalotype rispetto alle diapositive dipinte a mano?
   a: Permetteva di ottenere immagini fotografiche su vetro, invece di affidarsi a pittura o stampe per trasferimento.
+image_subjects:
+  - en:Lantern slide
+  - en:Magic lantern
+  - en:Daguerreotype
+image:
+  key: 328056d18a6d5f376a9c7ddd.webp
+  w: 800
+  h: 1067
+  credit: Andrei Niemimäki
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg
+  article: en:Magic lantern
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.192Z

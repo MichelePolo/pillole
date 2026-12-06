@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, conviene raccogliere gli incidenti in un unico documento?
   a: Perché si preserva una conoscenza che altrimenti andrebbe persa e si rendono visibili schemi ricorrenti altrimenti invisibili.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.285Z

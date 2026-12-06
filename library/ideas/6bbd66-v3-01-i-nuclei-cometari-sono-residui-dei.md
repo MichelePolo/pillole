@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lo studio dei nuclei cometari aiuta a capire le origini del Sistema solare?
   a: Perché sono residui dei planetesimi primordiali e conservano informazioni sulle condizioni iniziali del disco protoplanetario.
+image_subjects:
+  - it:Cometa
+  - it:Cometa di Encke
+  - it:Sistema solare
+image:
+  key: c8f18c1f7e720dc8266b7920.webp
+  w: 410
+  h: 277
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Comet_Diagram_text_stripped.png
+  article: it:Cometa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.090Z

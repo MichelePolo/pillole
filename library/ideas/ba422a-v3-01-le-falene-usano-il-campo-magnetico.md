@@ -18,6 +18,17 @@ anchor_check: near
 quiz:
   q: Perché le falene Bogong usano il campo magnetico terrestre durante la migrazione notturna?
   a: Perché lo percepiscono come una bussola che indica la direzione, come fanno gli uccelli migratori.
+image_subjects:
+  - en:Bogong moth
+  - it:Agrotis infusa
+image:
+  key: 6812d89f09821120ff1753a7.webp
+  w: 800
+  h: 1225
+  credit: Donald Hobern from Canberra, Australia
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Agrotis_infusa.jpg
+  article: en:Bogong moth
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.462Z

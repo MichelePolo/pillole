@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: In che cosa una rivoluzione IA autonoma differirebbe da quelle passate, secondo l'autore?
   a: Potrebbe sostituire il lavoro umano invece di creare semplicemente nuove opportunità di business.
+image_subjects:
+  - en:Artificial general intelligence
+  - en:Technological singularity
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.365Z

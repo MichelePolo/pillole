@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale rischio metodologico segnala il testo nell'inferire flussi cerebrali dalle attivazioni?
   a: Che l'inferenza faccia forti assunzioni, spesso non dichiarate, su come i segnali presunti fluiscano e interagiscano.
+image_subjects:
+  - en:Functional magnetic resonance imaging
+  - en:Functional connectivity
+  - it:Cervello umano
+image:
+  key: e08b2b68b1e1e12e4c27aa3c.webp
+  w: 452
+  h: 541
+  credit: OpenStax
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg
+  article: en:Functional magnetic resonance imaging
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

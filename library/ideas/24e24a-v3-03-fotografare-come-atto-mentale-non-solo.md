@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: In che senso la fotografia, nella lettura della fonte, è un'attività mentale?
   a: Perché il valore sta nella consapevolezza critica con cui si guarda l'ordinario, più che nel soggetto scelto.
+image_subjects:
+  - en:Lee Friedlander
+  - en:Robert Frank
+image:
+  key: 2354422aee8a1a753b3efe9d.webp
+  w: 800
+  h: 800
+  credit: Genarians
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Portrait_of_Lee_Friedlander.png
+  article: en:Lee Friedlander
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.946Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa indica l'aggiunta di figure femminili nelle miniature del manoscritto?
   a: Che le illustrazioni erano pensate anche per un pubblico femminile, oltre che per il committente maschile.
+image_subjects:
+  - it:Les secretz de l'histoire naturelle
+  - it:Charles d'Angoulême
+  - en:Robert Testard
+image_miss: "voce inesistente: it:Les secretz de l'histoire naturelle · voce inesistente: it:Charles d'Angoulême · voce inesistente: en:Robert Testard"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.898Z

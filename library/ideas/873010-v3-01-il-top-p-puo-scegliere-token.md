@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il top-p può includere token molto deboli nella scelta?
   a: Perché accumula token fino a una somma di probabilità p senza considerare quanto siano peggiori del token migliore.
+image_subjects:
+  - en:Nucleus sampling
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Top-p sampling · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.495Z

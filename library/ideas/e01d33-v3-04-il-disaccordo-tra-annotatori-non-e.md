@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quando il disaccordo tra annotatori va considerato un problema da correggere?
   a: Quando deriva da istruzioni poco chiare o da errori di processo, non quando riflette opinioni legittimamente diverse.
+image_subjects:
+  - it:Disaccordo
+  - en:Inter-rater reliability
+  - it:Opinione pubblica
+image_miss: "voce inesistente: it:Disaccordo · voce senza immagine libera: en:Inter-rater reliability · voce senza immagine libera: it:Opinione pubblica, e voce senza immagine libera: en:Public opinion"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.785Z

@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché la scarsa consapevolezza di una persona non va letta come semplice ostinazione?
   a: Perché riflette un cambiamento nel modo in cui il cervello elabora le esperienze, e la persona può sinceramente percepire la propria interpretazione come accurata e logica.
+image_subjects:
+  - it:Anosognosia
+image_miss: "voce senza immagine libera: it:Anosognosia, e voce senza immagine libera: en:Anosognosia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

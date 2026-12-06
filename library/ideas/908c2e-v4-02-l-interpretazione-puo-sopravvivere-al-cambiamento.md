@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può restare costante in un'interpretazione quando la voce cambia?
   a: La tenerezza espressiva, che può mantenersi anche quando la voce matura e si scurisce.
+image_subjects:
+  - it:Luciano Pavarotti
+  - it:Una furtiva lagrima
+  - it:Gaetano Donizetti
+image:
+  key: da566cd8e715cb0c09dcb196.webp
+  w: 800
+  h: 1143
+  credit: Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg
+  article: it:Luciano Pavarotti
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.202Z

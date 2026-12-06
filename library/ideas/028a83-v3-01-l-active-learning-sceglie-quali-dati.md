@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché l'active learning è utile quando l'etichettatura dei dati è costosa?
   a: Perché permette di ottenere il massimo miglioramento del modello scegliendo con cura quali pochi esempi far etichettare, entro un budget fissato.
+image_subjects:
+  - en:Active learning (machine learning)
+  - it:Apprendimento automatico
+  - it:Intelligenza artificiale
+image_miss: "voce senza immagine libera: en:Active learning (machine learning), e voce senza immagine libera: it:Apprendimento attivo · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 7 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.408Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché un autore potrebbe immaginare un mondo capovolto invece di uno completamente diverso?
   a: Perché il mondo capovolto resta riconoscibile e rende visibili, per contrasto, le abitudini della propria società.
+image_subjects:
+  - it:Amazzoni
+  - en:Amazons (mythology)
+image:
+  key: 875062b7274e0a6c886f37a7.webp
+  w: 800
+  h: 1200
+  credit: GFDL
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Amazzone_ferita_-_Musei_Capitolini.jpg
+  article: it:Amazzoni
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.139Z

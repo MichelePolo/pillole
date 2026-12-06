@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: A chi dedicò Stanford la sua Sonata per organo n. 2, e con quale significato?
   a: A Charles-Marie Widor, come riconoscimento del sacrificio dell'esercito e del paese francese durante la prima guerra mondiale.
+image_subjects:
+  - en:Charles Villiers Stanford
+  - en:Charles-Marie Widor
+  - en:Verdun
+image:
+  key: 6d44529d3b55a4e4a369705f.webp
+  w: 537
+  h: 716
+  credit: Bassano Ltd
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Stanford-Bassano-1921.jpg
+  article: en:Charles Villiers Stanford
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.378Z

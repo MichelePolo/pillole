@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cos'è il model drift e perché è rilevante in un sistema di conteggio automatico?
   a: È il degrado delle prestazioni del modello nel tempo, causato dal cambiamento della distribuzione dei dati, e nei settori regolamentati può avere conseguenze significative.
+image_subjects:
+  - en:Concept drift
+  - en:Machine learning
+  - en:Statistical classification
+image:
+  key: 4b8c67fa76dbc2341d0e9713.webp
+  w: 800
+  h: 800
+  credit: L'utente che ha caricato in origine il file è stato Thetawave di Wikipedia in tedesco
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Klassierung.svg
+  article: it:Classificazione statistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.305Z

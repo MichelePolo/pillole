@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autore, che l'autonomia dipende dal contesto?
   a: Una persona può perdere capacità che possiede se le condizioni necessarie per esercitarle scompaiono.
+image_subjects:
+  - en:Geriatrics
+image:
+  key: 984decdb5c8b04ea7a5e38e0.webp
+  w: 640
+  h: 480
+  credit: I Craig from Glasgow, Scotland
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Nurse_in_geriatry.jpg
+  article: en:Geriatrics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.861Z

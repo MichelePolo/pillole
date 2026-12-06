@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Come misura le conversioni il Consent Mode di chi ha rifiutato i cookie?
   a: Stima le conversioni non osservabili con modelli statistici, adeguando i tag alla scelta fatta sul banner.
+image_subjects:
+  - en:General Data Protection Regulation
+image_miss: "en:General Data Protection Regulation: immagine già usata da 9 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.155Z

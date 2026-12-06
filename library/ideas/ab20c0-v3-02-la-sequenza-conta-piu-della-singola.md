@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una singola fotografia della serie non basta a capire il progetto?
   a: "Perché il senso nasce dalla sequenza: i rapporti tra un volto e l'altro costruiscono il racconto."
+image_subjects:
+  - en:In the American West
+  - it:Richard Avedon
+  - it:Fotografia
+image:
+  key: 156260e308bcb240e7bcde6d.webp
+  w: 800
+  h: 1012
+  credit: J. Malcolm Greany
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg
+  article: it:Fotografia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

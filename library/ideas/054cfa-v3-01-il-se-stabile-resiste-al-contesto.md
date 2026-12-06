@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché gli autori ritengono che il sé non sia vuoto?
   a: Perché i tratti di personalità sono stabili nel tempo e prevedono il comportamento e gli esiti di vita.
+image_subjects:
+  - en:Personality psychology
+  - en:Self-esteem
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

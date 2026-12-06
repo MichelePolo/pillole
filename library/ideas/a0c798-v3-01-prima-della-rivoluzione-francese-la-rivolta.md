@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la Guerra dei contadini viene considerata una rivolta di grande portata?
   a: Perché fu la più grande rivolta popolare dell'Europa continentale fino alla Rivoluzione francese.
+image_subjects:
+  - it:Guerra dei contadini tedesca
+  - it:Thomas Müntzer
+  - it:Riforma protestante
+image:
+  key: 29793f98781aa1bc5a174e31.webp
+  w: 536
+  h: 727
+  credit: Christoph van Sichem
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Muentzer.jpg
+  article: it:Thomas Müntzer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.476Z

@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché l'ipermobilità articolare, di per sé, non richiede necessariamente una diagnosi medica?
   a: Perché non è una patologia e diventa rilevante solo quando causa problemi o si associa ad altri sintomi.
+image_subjects:
+  - it:Ipermobilità articolare
+  - it:Sindrome di Ehlers-Danlos
+  - it:Lussazione
+image:
+  key: 8a6cdbde4cfef314c647ef51.webp
+  w: 369
+  h: 348
+  credit: MatthewThomasWxm
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Hypermobile_fingers_and_thumb.jpg
+  article: en:Hypermobility (joints)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.038Z

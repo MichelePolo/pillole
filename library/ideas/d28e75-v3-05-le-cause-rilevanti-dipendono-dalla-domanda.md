@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Come si distingue una causa rilevante da una condizione di sfondo?
   a: Chiedendosi se l'evento sarebbe avvenuto anche cambiando quella causa, cioè ragionando in modo controfattuale rispetto alla domanda di ricerca.
+image_subjects:
+  - en:Counterfactual conditional
+  - en:Causality
+image:
+  key: d9d3a226ec30862c43bfc28d.webp
+  w: 800
+  h: 596
+  credit: Ian Alexander
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Le_quattro_cause_aristoteliche_di_un_tavolo.png
+  article: it:Causa (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.842Z

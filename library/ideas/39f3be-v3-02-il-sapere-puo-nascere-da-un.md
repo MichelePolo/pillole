@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Da cosa nacque, secondo Ishiguro, l'idea del maggiordomo come metafora?
   a: Da una battuta della moglie, che gli suggerì di fingersi il maggiordomo di sé stesso durante un'intervista.
+image_subjects:
+  - it:Quel che resta del giorno
+  - en:The Remains of the Day
+image_miss: "pagina di disambiguazione: it:Quel che resta del giorno · voce senza immagine libera: en:The Remains of the Day, e voce senza immagine libera: it:Quel che resta del giorno (romanzo)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

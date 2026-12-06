@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la nascita dei cimiteri non confessionali fu un cambiamento importante?
   a: Perché sottrasse la sepoltura al controllo esclusivo della Chiesa e accolse persone di fedi diverse nello stesso luogo.
+image_subjects:
+  - en:Brookwood Cemetery
+  - en:Tower of Silence
+image:
+  key: e8fda7b69d63ac5be802bed0.webp
+  w: 800
+  h: 579
+  credit: Jack1956
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Clinton_Monument_Brookwood_2016.jpg
+  article: en:Brookwood Cemetery
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

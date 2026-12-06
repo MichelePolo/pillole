@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché non si può individuare un momento preciso in cui nasce l'italiano?
   a: Perché il latino continua a essere usato a lungo accanto al volgare, e al massimo si può datare la prima attestazione scritta.
+image_subjects:
+  - it:Placito capuano
+  - it:Lingua italiana
+image:
+  key: 36d92d080a9a2aaaba7b8518.webp
+  w: 800
+  h: 450
+  credit: Sedicinoni
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Placito-capua.jpg
+  article: it:Placiti cassinesi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.242Z

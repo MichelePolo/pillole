@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'idea presentata, un'osservazione è più forte di una previsione teorica?
   a: Perché permette di misurare il fenomeno e mettere alla prova le previsioni, dando una conferma concreta alla teoria.
+image_subjects:
+  - en:Event Horizon Telescope
+image_miss: "en:Event Horizon Telescope: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

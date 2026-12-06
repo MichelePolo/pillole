@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quali rischi comporta, secondo l'autore, rivendicare autonomamente la propria identità?
   a: Se gli altri riconoscono l'identità si può provare orgoglio, se non la riconoscono si può provare vergogna o subire cancellazione.
+image_subjects:
+  - en:Transgender
+  - en:Gender identity
+  - en:Pride
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.634Z

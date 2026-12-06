@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa si aspetta il pubblico, secondo l'autrice, prima di un concerto di questo tipo?
   a: Che parlino il direttore e gli artisti, perché il pubblico si fida di chi cura il percorso.
+image_subjects:
+  - en:Louisville Orchestra
+  - en:Louisville, Kentucky
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.228Z

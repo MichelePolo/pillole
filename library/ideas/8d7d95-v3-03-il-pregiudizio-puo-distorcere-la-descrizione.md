@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Come il pregiudizio dell'osservatore può influenzare la descrizione di un fenomeno?
   a: Può portare a interpretarlo come segno di inferiorità del gruppo osservato, invece che come risposta a condizioni sociali, come sostiene il saggio.
+image_subjects:
+  - en:Jumping Frenchmen of Maine
+  - en:George Miller Beard
+image_miss: "voce senza immagine libera: en:Jumping Frenchmen of Maine · en:George Miller Beard: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.668Z

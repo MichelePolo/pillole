@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la curiosità ludica può portare a soluzioni originali anche senza conoscere la letteratura del settore?
   a: Perché spinge a risolvere problemi per piacere, e può portare a idee nuove anche quando non si conoscono quelle già esistenti.
+image_subjects:
+  - it:Redis
+  - en:Salvatore Sanfilippo
+  - it:Software libero
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.422Z

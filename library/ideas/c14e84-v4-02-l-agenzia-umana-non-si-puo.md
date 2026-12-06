@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché Willison dice di non temere troppo scenari di presa di potere da parte dell'IA?
   a: Perché gli esseri umani sanno adattarsi e reagire collettivamente, e la capacità di agire in senso pieno è propriamente umana.
+image_subjects:
+  - en:Simon Willison
+image:
+  key: 4efc93679d137bfe82cdbf4c.webp
+  w: 800
+  h: 889
+  credit: Paul Downey from Berkhamsted, UK
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Simon_Willison_(2929211382)_(cropped).jpg
+  article: en:Simon Willison
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.267Z

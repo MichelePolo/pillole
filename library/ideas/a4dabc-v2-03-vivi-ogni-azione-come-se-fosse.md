@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Perché conviene compiere ogni azione come se fosse l'ultima?
   a: Perché così ci si libera dalle distrazioni e si agisce con serietà, giustizia e accettazione del proprio destino.
+image_subjects:
+  - it:Meditazioni (Marco Aurelio)
+  - it:Marco Aurelio
+  - en:Meditations
+image:
+  key: 90c1f5dfb2c064d640e98415.webp
+  w: 800
+  h: 802
+  credit: Luis García
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_(Museo_del_Prado)_01.jpg
+  article: it:Marco Aurelio
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

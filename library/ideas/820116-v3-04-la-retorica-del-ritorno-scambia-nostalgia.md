@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è, secondo il testo, tra nostalgia e appartenenza?
   a: La nostalgia è il desiderio di un luogo o di una comunità, mentre l'appartenenza richiede di confrontarsi con le sue contraddizioni e mancanze.
+image_subjects:
+  - it:Poesia italiana
+  - it:Meridione
+  - it:Borgo
+image:
+  key: 87103d92be1012817505f14b.webp
+  w: 800
+  h: 627
+  credit: ALC
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ariano_Irpino_-_Rione_Sambuco.jpg
+  article: it:Borgo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.682Z

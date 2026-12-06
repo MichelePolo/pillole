@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i medici giapponesi erano interessati alla chirurgia occidentale?
   a: Perché l'archibugio aveva introdotto un tipo nuovo di ferite, quelle da arma da fuoco, che volevano imparare a curare.
+image_subjects:
+  - en:Caspar Schamberger
+  - it:Archibugio
+image:
+  key: 58b107941424cf99aca9d8ae.webp
+  w: 800
+  h: 1185
+  credit: Martin Bernigeroth
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Caspar_Schamberger_1706.jpg
+  article: en:Caspar Schamberger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

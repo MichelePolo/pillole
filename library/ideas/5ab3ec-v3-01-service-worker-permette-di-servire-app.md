@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un service worker è utile per far funzionare un'applicazione server-side nel browser?
   a: Perché intercetta le richieste HTTP di pagine e risorse e le serve con codice eseguito lato client, senza un server reale.
+image_subjects:
+  - en:Datasette
+  - en:Pyodide
+  - en:Service worker
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.873Z

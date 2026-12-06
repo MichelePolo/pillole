@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la lettura sintomatica da quella apprezzativa?
   a: La sintomatica legge l'opera come segno di altro, mentre l'apprezzativa ne cerca il valore in sé.
+image_subjects:
+  - en:Jonathan Culler
+  - it:Critica letteraria
+  - en:Literary criticism
+image_miss: "voce senza immagine libera: en:Jonathan Culler, e voce senza immagine libera: it:Jonathan Culler · voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce senza immagine libera: en:Literary criticism, e voce senza immagine libera: it:Critica letteraria"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.869Z

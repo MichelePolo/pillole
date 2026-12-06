@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa succede a un modello addestrato solo sugli output di altri modelli?
   a: Perde progressivamente varietà ed eccezioni, diventando autoreferenziale e uniforme.
+image_subjects:
+  - en:Model collapse
+  - en:Synthetic data
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Model collapse, e voce senza immagine libera: it:Collasso del modello · voce senza immagine libera: en:Synthetic data · en:Large language model: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.099Z

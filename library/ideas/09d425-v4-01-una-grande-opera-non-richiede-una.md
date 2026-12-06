@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Secondo Georg Brandes, un'opera importante richiede necessariamente una vita straordinaria?
   a: "No: molte persone hanno compiuto grandi opere con esistenze del tutto ordinarie."
+image_subjects:
+  - en:Georg Brandes
+  - en:Peter Kropotkin
+image:
+  key: 373861f7057fedfd5724db70.webp
+  w: 800
+  h: 1035
+  credit: Ludwik Szaciński
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Georg_Brandes_by_L_Szacinski.jpg
+  article: en:Georg Brandes
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.210Z

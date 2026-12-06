@@ -29,6 +29,10 @@ quiz:
   a: Perché restano confinati ai contenuti prodotti da esseri umani, senza un accesso diretto e causale al mondo.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Retrieval-augmented generation
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Retrieval-augmented generation, e voce senza immagine libera: it:Retrieval augmented generation · en:Large language model: immagine già usata da 73 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.006Z

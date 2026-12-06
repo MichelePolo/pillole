@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il pushball si diffuse al Miami University dopo il divieto della cattura della bandiera?
   a: Perché offriva un modo meno violento per competere e rafforzare il senso di appartenenza alla propria classe.
+image_subjects:
+  - en:Pushball
+  - en:Capture the flag
+  - en:Miami University
+image:
+  key: cd6c3349f0f2cbb8eba1b086.webp
+  w: 800
+  h: 612
+  credit: Lydia Liu
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Boys_Playing_Capture_the_Flag_(14980437786).jpg
+  article: en:Capture the flag
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.877Z

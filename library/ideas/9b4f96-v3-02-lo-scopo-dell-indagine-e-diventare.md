@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autrice l'indagine sul politico non è fine a se stessa?
   a: Perché serve a esercitare la capacità dialettica su ogni argomento difficile, non solo a definire il politico.
+image_subjects:
+  - it:Politico (dialogo)
+  - it:Platone
+  - it:Dialettica
+image:
+  key: c5142609415ce3e9895ea7c2.webp
+  w: 638
+  h: 735
+  credit: "Formella_21,_platone_e_aristotele_o_la_filosofia,_luca_della_robbia,_1437-1439dettaglio.JPG : sailko derivative work:…"
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Platon_et_Aristote_par_Della_Robbia_d%C3%A9tail.jpg
+  article: it:Dialettica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.551Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la compatibilità all'indietro delle API è importante?
   a: Perché le interfacce sono un contratto con chi le usa, e romperle senza necessità obbliga gli altri a riscrivere il proprio codice.
+image_subjects:
+  - en:Application programming interface
+  - en:Backward compatibility
+image:
+  key: a03f9cf68dfc211d8db7c55c.webp
+  w: 800
+  h: 433
+  credit: RCraig09
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:20261024_API.svg
+  article: en:API
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.956Z

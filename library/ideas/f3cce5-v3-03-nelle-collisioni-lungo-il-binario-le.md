@@ -21,6 +21,18 @@ quiz:
   a: Perché l'energia viene assorbita dalle altre carrozze prima di raggiungere quelle centrali, che sono le più lontane dalle estremità esposte.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Treno
+  - en:Passenger train
+  - en:Railway accident
+image:
+  key: 4986324d08eb6fb8a31587da.webp
+  w: 800
+  h: 533
+  credit: Creatività & Broad Casting FS Italiane
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Frecciarossa_di_Trenitalia.jpg
+  article: it:Treno
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.390Z

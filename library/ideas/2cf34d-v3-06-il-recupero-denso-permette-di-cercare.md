@@ -22,6 +22,11 @@ quiz:
   a: Come prodotto scalare tra la rappresentazione vettoriale della domanda e quella del passaggio.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Dense retrieval
+  - en:Vector space model
+  - en:Information retrieval
+image_miss: "voce inesistente: en:Dense retrieval · voce senza immagine libera: en:Vector space model, e voce senza immagine libera: it:Modello linguistico basato su spazi vettoriali · voce senza immagine libera: en:Information retrieval, e voce senza immagine libera: it:Information retrieval"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.904Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quali preferenze morali risultano universali secondo lo studio citato?
   a: Salvare gli esseri umani rispetto agli animali e salvare il maggior numero di vite.
+image_subjects:
+  - en:Moral Machine
+  - it:Dilemma del carrello
+image_miss: "voce senza immagine libera: en:Moral Machine · voce inesistente: it:Dilemma del carrello"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.963Z

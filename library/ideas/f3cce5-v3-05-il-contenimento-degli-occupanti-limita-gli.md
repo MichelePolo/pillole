@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: In che modo il contenimento degli occupanti protegge i passeggeri anche senza cinture?
   a: Trattenendo i passeggeri con tavolini e sedili, evitando sbalzi ampi e urti più violenti.
+image_subjects:
+  - en:Crashworthiness
+  - it:Carrozza ferroviaria
+image_miss: "immagine troppo piccola (314 px): OH-58D_Cockpit_Air_Bag_System_(CABS).jpg · it:Carrozza ferroviaria: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.391Z

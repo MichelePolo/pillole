@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa studia l'etnomatematica?
   a: Studia le forme della matematica nel loro contesto culturale, cioè come essa si manifesta nelle pratiche di una cultura.
+image_subjects:
+  - en:Ethnomathematics
+  - en:Kolam
+image:
+  key: e9a5e979a8a0fd158ae8ef02.webp
+  w: 614
+  h: 346
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Kalaha1.jpg
+  article: it:Etnomatematica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.596Z

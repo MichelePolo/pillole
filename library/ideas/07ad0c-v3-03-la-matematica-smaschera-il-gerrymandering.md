@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: In che modo la matematica può contrastare il gerrymandering?
   a: Mostrando, con argomenti numerici, quando i collegi elettorali sono stati ridefiniti per favorire una parte.
+image_subjects:
+  - it:Gerrymandering
+image:
+  key: 74e19a4a8a813ca1e2d4ba42.webp
+  w: 800
+  h: 491
+  credit: Vale93b (original by Steve Nass )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Schema_di_Gerrymandering.svg
+  article: it:Gerrymandering
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.944Z

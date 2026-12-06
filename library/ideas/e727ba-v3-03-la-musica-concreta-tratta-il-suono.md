@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue la musique concrète dalla composizione tradizionale?
   a: Parte da suoni registrati trattati come materiale, invece che da note scritte su uno spartito.
+image_subjects:
+  - it:Musica concreta
+  - it:Pierre Schaeffer
+  - it:Musica elettroacustica
+image:
+  key: abbd49b9b508585dce0927a2.webp
+  w: 394
+  h: 293
+  credit: Semitransgenic di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Psconcer.jpg
+  article: it:Pierre Schaeffer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.769Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Yvonne Marshall, l'archeologia di comunità è importante per le comunità discendenti?
   a: Perché è l'unico modo in cui possono possedere il passato che gli archeologi ricostruiscono.
+image_subjects:
+  - it:Archeologia
+  - en:Community archaeology
+  - it:Piantagione
+image:
+  key: 379e82b35f85c6ce7d2ef703.webp
+  w: 800
+  h: 593
+  credit: Harry Burton (1879-1940)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_4_293.jpg
+  article: it:Archeologia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

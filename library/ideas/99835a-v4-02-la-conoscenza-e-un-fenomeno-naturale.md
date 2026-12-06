@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa deve studiare l'epistemologia secondo Kornblith?
   a: La conoscenza come fenomeno naturale, osservando i casi chiari e ciò che hanno in comune.
+image_subjects:
+  - it:Epistemologia naturalizzata
+  - it:Willard Van Orman Quine
+image_miss: "voce inesistente: it:Epistemologia naturalizzata · it:Willard Van Orman Quine: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

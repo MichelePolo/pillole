@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come dovrebbero essere valutati i candidati secondo l'articolo?
   a: Sulla base di pochi contributi fondamentali, spiegati nel loro problema, novità, ruolo e accoglienza, giudicati da esperti indipendenti con motivazioni pubbliche.
+image_subjects:
+  - it:Peer review
+  - en:Peer review
+image:
+  key: 670b333d2bd87cc0495237a8.webp
+  w: 800
+  h: 451
+  credit: Center for Scientific Review [2]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ScientificReview.jpg
+  article: en:Peer review
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

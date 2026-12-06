@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Quale rischio psicologico individua l'autrice in chi è l'unico della propria origine in un ambiente professionale?
   a: Il rischio di sentirsi costantemente obbligati a dimostrare di appartenere al gruppo, con un costo psicologico che si accumula nel tempo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.679Z

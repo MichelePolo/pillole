@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è il limite principale dell'iperpolitica descritta da Jäger?
   a: È una partecipazione a basso costo e di breve durata, che raramente produce un valore politico duraturo.
+image_subjects:
+  - en:Protest
+  - en:Social media
+  - en:Political movement
+image:
+  key: 9fce7d88f7b73b19974677a8.webp
+  w: 800
+  h: 492
+  credit: Gemdation
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Social_media_platter.svg
+  article: en:Social media
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.904Z

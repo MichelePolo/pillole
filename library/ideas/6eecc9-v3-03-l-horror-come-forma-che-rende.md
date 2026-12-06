@@ -22,6 +22,11 @@ quiz:
   a: Perché dà forma riconoscibile a paure altrimenti indistinte, rendendole affrontabili.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Body horror
+  - it:Horror
+  - en:The Lamb (film)
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.972Z

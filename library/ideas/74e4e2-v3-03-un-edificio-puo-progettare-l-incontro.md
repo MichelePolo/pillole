@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: In che modo l'architettura dell'Hotel Thermal favorisce il festival?
   a: Permette di passare dalla sala alla piscina senza uscire, prolungando la discussione sui film.
+image_subjects:
+  - en:Hotel Thermal
+  - it:Karlovy Vary
+  - en:Karlovy Vary International Film Festival
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.478Z

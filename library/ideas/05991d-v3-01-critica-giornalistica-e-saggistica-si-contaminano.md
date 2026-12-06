@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che differenza passa, secondo l'autrice, tra critica giornalistica e critica saggistica?
   a: La critica giornalistica risponde all'urgenza dell'attualità, mentre la saggistica può dedicarsi con calma alla complessità dell'opera.
+image_subjects:
+  - it:Il Tascabile
+  - it:Critica letteraria
+  - en:Art criticism
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.647Z

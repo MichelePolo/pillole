@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Che cosa hanno fatto spesso gli antropologi dell'Africa subsahariana riguardo alle relazioni tra persone dello stesso sesso?
   a: Le hanno spesso ignorate o distorte nei loro studi.
+image_subjects:
+  - it:Africa subsahariana
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.914Z

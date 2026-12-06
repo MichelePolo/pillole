@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la rozzezza esibita può diventare uno strumento di potere anziché di contestazione?
   a: Perché viene presentata come garanzia di autenticità, anche quando l'immagine pubblica è stata accuratamente costruita.
+image_subjects:
+  - it:Tersite
+  - it:Retorica
+  - it:Populismo
+image:
+  key: 9e79b77e283708593d3ea111.webp
+  w: 800
+  h: 1067
+  credit: Wolfgang Sauber
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Antalya_Museum_-_Sarkophag_5a_Achilles_schl%C3%A4gt_Thersites.jpg
+  article: it:Tersite
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: In che modo, secondo Nguyen, i giochi trasmettono forme di agency?
   a: Permettendo di immergersi in forme di azione progettate da altri, che possono essere registrate, conservate e passate ad altri.
+image_subjects:
+  - en:Ludic fallacy
+  - it:Gioco
+  - en:C. Thi Nguyen
+image_miss: "voce senza immagine libera: en:Ludic fallacy · it:Gioco: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:C. Thi Nguyen"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.080Z

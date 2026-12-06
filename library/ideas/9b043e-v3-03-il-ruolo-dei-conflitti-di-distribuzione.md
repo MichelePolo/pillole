@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la diplomazia planetaria rischia di ostacolare la giustizia ambientale?
   a: Perché può far scomparire i conflitti di distribuzione su chi sfrutta le risorse e chi subisce l'inquinamento.
+image_subjects:
+  - it:Giustizia ambientale
+  - en:Environmental justice
+image:
+  key: ca101fee69c34d8da2c69742.webp
+  w: 800
+  h: 600
+  credit: Marlenenapoli
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Agbogbloshie.JPG
+  article: it:Giustizia ambientale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.372Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa trasforma un raccolto perso in una carestia?
   a: "La mancanza di denaro per comprare cibo altrove: senza potere d'acquisto, la scarsità diventa fame."
+image_subjects:
+  - it:Carestia
+  - en:Annalee Newitz
+image:
+  key: c456dbc41375c669b71dd456.webp
+  w: 800
+  h: 1099
+  credit: Gage Skidmore
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg
+  article: en:Annalee Newitz
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

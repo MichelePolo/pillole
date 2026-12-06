@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché servono dati sulle condizioni iniziali prima di avviare un ripristino?
   a: Perché senza conoscere la situazione di partenza non si può valutare l'effetto reale degli interventi realizzati.
+image_subjects:
+  - it:Monitoraggio ambientale
+  - en:Environmental monitoring
+  - it:Ecologia
+image:
+  key: 215338f60c0c09d0073fe7b4.webp
+  w: 720
+  h: 480
+  credit: NASA Earth Observatory
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Athabasca_oil_sands.jpg
+  article: it:Monitoraggio ambientale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché in molte culture l'aquilone non era solo un gioco?
   a: Perché era considerato un simbolo religioso, legato all'anima e a funzioni rituali o protettive.
+image_subjects:
+  - it:Aquilone
+  - en:Kite
+image_miss: "it:Aquilone: immagine già usata da un'idea della stessa fonte · en:Kite: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.336Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è la struttura generale di un argomento trascendentale secondo Kant?
   a: Parte da una premessa convincente sull'esperienza o sul pensiero e conclude con una condizione necessaria di quella premessa.
+image_subjects:
+  - it:Immanuel Kant
+  - en:Transcendental argument
+image:
+  key: e0e580221abc8ee0c9e78dc1.webp
+  w: 800
+  h: 1044
+  credit: Johann Gottlieb Becker (1720-1782)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg
+  article: it:Immanuel Kant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.430Z

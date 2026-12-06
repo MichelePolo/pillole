@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché una rete grande potrebbe essere necessaria per l'addestramento anche se la soluzione finale usa pochi pesi?
   a: Perché la rete grande offre un ampio insieme di sottoreti con inizializzazioni diverse, tra cui alcune che si addestrano bene da sole.
+image_subjects:
+  - en:Lottery ticket hypothesis
+  - en:Pruning (artificial neural network)
+  - en:Artificial neural network
+image_miss: "voce senza immagine libera: en:Lottery ticket hypothesis · voce senza immagine libera: en:Pruning (artificial neural network) · en:Artificial neural network: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.258Z

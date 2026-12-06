@@ -22,6 +22,11 @@ quiz:
   a: Perché riduce il rischio di trovare soltanto ciò che ci si aspetta, rendendo il risultato più solido.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Event Horizon Telescope
+  - en:Messier 87
+  - it:Buco nero
+image_miss: "it:Event Horizon Telescope: immagine già usata da un'idea della stessa fonte · en:Messier 87: immagine già usata da un'idea della stessa fonte · it:Buco nero: immagine già usata da 8 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

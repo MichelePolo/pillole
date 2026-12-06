@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i grandi birrifici sopravvissero al Proibizionismo meglio dei piccoli?
   a: Perché avevano le risorse per riconvertire la produzione a bevande analcoliche e near-beer.
+image_subjects:
+  - it:Proibizionismo
+  - en:Prohibition in the United States
+  - en:Near beer
+image:
+  key: fef1b13b0aec07250d26e8f5.webp
+  w: 800
+  h: 1191
+  credit: Currier and Ives
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Womans-Holy-War.jpg
+  article: it:Proibizionismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.408Z

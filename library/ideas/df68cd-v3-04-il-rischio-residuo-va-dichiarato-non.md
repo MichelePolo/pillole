@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché accettare un rischio residuo non basta a rispettare un requisito applicabile?
   a: "Perché l'accettazione del rischio non sostituisce il requisito: una caratteristica incompatibile resta tale anche se firmata."
+image_subjects:
+  - en:Risk assessment
+  - en:Cyber Resilience Act
+  - en:Residual risk
+image_miss: "voce senza immagine libera: en:Risk assessment, e voce senza immagine libera: it:Valutazione del rischio · en:Cyber Resilience Act: immagine già usata da 6 idee · voce senza immagine libera: en:Residual risk"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.171Z

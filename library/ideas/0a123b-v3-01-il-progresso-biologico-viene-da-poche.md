@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, alcune scoperte biologiche arrivano con anni di ritardo rispetto a quando erano già osservabili?
   a: Perché le osservazioni iniziali non vengono subito trasformate in strumenti utili, come accadde con le ripetizioni di CRISPR, rimaste ferme per venticinque anni prima di diventare un sistema di editing.
+image_subjects:
+  - en:CRISPR gene editing
+  - it:CRISPR
+image:
+  key: 2a35a3b828680515e457ac81.webp
+  w: 800
+  h: 667
+  credit: "Deposition authors: Nishimasu, H., Ishitani, R., Nureki, O.; Visualization author: Synpath"
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png
+  article: en:CRISPR gene editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.169Z

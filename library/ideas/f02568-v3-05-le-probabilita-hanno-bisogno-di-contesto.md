@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché i ricercatori correggono i dati grezzi quando studiano un rischio?
   a: Per tenere conto di fattori come età, sesso e stile di vita, così da rendere equo il confronto tra gruppi.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.686Z

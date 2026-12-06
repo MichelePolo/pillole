@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché una valutazione ambientale dovrebbe considerare gli effetti cumulativi sull'acqua?
   a: Perché il cambiamento climatico indebolisce le falde già sotto stress, e un nuovo prelievo può essere insostenibile nel contesto complessivo.
+image_subjects:
+  - it:Data center
+  - it:Risorse idriche
+  - it:Siccità
+image:
+  key: 327ae2879073920b8e6ece31.webp
+  w: 656
+  h: 519
+  credit: Autore sconosciuto
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Mappa_siccit%C3%A0_gennaio_2024.jpg
+  article: it:Siccità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

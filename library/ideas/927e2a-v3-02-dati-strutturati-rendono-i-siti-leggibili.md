@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Che cosa offrono i dati strutturati a un agente che visita una pagina?
   a: Un contesto esplicito e leggibile dalle macchine, che permette di interpretare e classificare correttamente il contenuto.
+image_subjects:
+  - en:Schema.org
+  - it:Web semantico
+  - en:JSON-LD
+image:
+  key: 97f26db3630356ba25d5cdf5.webp
+  w: 796
+  h: 322
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rdf-graph2.png
+  article: en:Semantic Web
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

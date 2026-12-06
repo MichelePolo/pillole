@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'esplosione di Sn 2024vjm non ha distrutto la stella progenitrice?
   a: "Perché è stata solo parziale: è stata espulsa una massa minima, meno del dieci per cento di quella totale della stella."
+image_subjects:
+  - it:Supernova
+  - en:SN 2024vjm
+image_miss: "formato non gestito (application/ogg): Supernova.ogv · voce inesistente: en:SN 2024vjm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.234Z

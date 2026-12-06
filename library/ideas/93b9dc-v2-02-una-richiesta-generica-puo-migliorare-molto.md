@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché l'autore sostiene che un feedback generico come "rendilo molto più divertente" possa funzionare?
   a: Perché i modelli più recenti sembrano avere un senso implicito di cosa rende un gioco divertente, quindi possono migliorarlo senza specifiche dettagliate.
+image_subjects:
+  - en:Large language model
+  - en:Video game design
+  - it:Videogioco
+image:
+  key: 71416eb3ddbe6950909103a7.webp
+  w: 800
+  h: 532
+  credit: Kuba Bożanowski from Warsaw, Poland
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Colecovision_(2788990269)_(2).jpg
+  article: it:Videogioco
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

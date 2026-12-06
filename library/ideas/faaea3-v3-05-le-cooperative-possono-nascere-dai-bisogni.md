@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale differenza distingue una cooperativa emancipatrice da una che riproduce la logica di mercato?
   a: La cooperativa emancipatrice dà priorità ai bisogni collettivi rispetto all'accumulo di capitale e si oppone anche alle altre forme di oppressione.
+image_subjects:
+  - it:Cooperativa
+  - en:Cooperative
+image_miss: "voce senza immagine libera: it:Società cooperativa, e licenza con attribuzione ma senza autore: OSG_Co-op_AGM_20050423.jpg · licenza con attribuzione ma senza autore: OSG_Co-op_AGM_20050423.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.794Z

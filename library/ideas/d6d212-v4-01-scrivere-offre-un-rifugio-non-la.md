@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Yiyun Li considera la scrittura un rifugio solo parziale?
   a: Perché le parole avvicinano alla salvezza solo per approssimazione, senza garantire una guarigione.
+image_subjects:
+  - en:Yiyun Li
+  - it:Lutto
+  - it:Scrittura
+image:
+  key: 31de238424e924c8275ed389.webp
+  w: 508
+  h: 761
+  credit: John Mathew Smith & www.celebrity-photos.com
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Yiyun_Li.jpg
+  article: en:Yiyun Li
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.402Z

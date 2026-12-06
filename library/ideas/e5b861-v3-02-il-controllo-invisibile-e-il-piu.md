@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, il controllo funziona meglio quando resta invisibile?
   a: Perché chi lo subisce lo considera naturale e non lo mette in discussione, quindi non ha bisogno di essere imposto con la forza.
+image_subjects:
+  - en:Maya calendar
+  - it:Calendario maya
+  - en:Maya civilization
+image:
+  key: 119cc5a5b12ff7c5e2fcaf57.webp
+  w: 800
+  h: 588
+  credit: Kmusser
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Mayamap.png
+  article: en:Maya civilization
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.752Z

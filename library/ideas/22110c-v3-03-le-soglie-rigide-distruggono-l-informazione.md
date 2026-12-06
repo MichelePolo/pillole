@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché una soglia netta può rendere meno affidabile un punteggio già rumoroso?
   a: Perché piccole differenze vicino alla soglia producono esiti opposti, amplificando il rumore che la misura contiene già.
+image_subjects:
+  - en:Step function
+  - it:Funzione a gradino
+  - en:Threshold
+image:
+  key: 3496187aed773282f3fd33fb.webp
+  w: 355
+  h: 381
+  credit: No machine-readable author provided. דוד שי assumed (based on copyright claims).
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:StepFunctionExample.png
+  article: en:Step function
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.763Z

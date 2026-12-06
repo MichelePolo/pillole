@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché la storia non coincide semplicemente con il passato?
   a: Perché la storia include anche il presente e il futuro, che diventano via via passato.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.827Z

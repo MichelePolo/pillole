@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa rappresenta la prima ferita relazionale nella lettura di Cancrini?
   a: Una difficoltà a distinguere il sé dal non sé e a contenere le emozioni entro confini di tempo e spazio.
+image_subjects:
+  - it:Luigi Cancrini
+  - it:Schizofrenia
+image_miss: "immagine troppo piccola (165 px): Luigi_Cancrini.jpg · it:Schizofrenia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.857Z

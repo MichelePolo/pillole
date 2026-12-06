@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'assenza del doppio cieco conta meno per la sopravvivenza che per la qualità di vita?
   a: La sopravvivenza è difficile da distorcere, mentre la qualità di vita riferita dai pazienti può risentire di aspettative e pregiudizi.
+image_subjects:
+  - it:Doppio cieco
+  - it:Tumore del pancreas
+image_miss: "voce senza immagine libera: it:Esperimento in cieco, e voce senza immagine libera: en:Blinded experiment · it:Tumore del pancreas: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

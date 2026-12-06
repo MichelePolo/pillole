@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché un addensamento di casi di malattia non basta da solo a dimostrare un legame con un'esposizione ambientale?
   a: Perché può dipendere dalla variabilità casuale, dai piccoli numeri e da confini scelti a posteriori, e non implica necessariamente una causa comune.
+image_subjects:
+  - en:Cancer cluster
+  - en:Epidemiology
+image_miss: "voce senza immagine libera: en:Cancer cluster · en:Epidemiology: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.147Z

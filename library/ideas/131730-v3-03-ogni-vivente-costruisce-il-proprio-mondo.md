@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è il rischio della filosofia di Uexküll secondo l'autore?
   a: Il rischio di un soggettivismo esacerbato, in cui ogni mondo percepito dipende troppo dal punto di vista del singolo vivente.
+image_subjects:
+  - it:Jakob von Uexküll
+  - en:Jakob von Uexküll
+image:
+  key: 18b2b7a62af5dfad41fc91c7.webp
+  w: 469
+  h: 849
+  credit: math.uni-hamburg.de
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Uex_photo_full.jpg
+  article: it:Jakob Johann von Uexküll
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.460Z

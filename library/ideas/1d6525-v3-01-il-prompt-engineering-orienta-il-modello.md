@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue il prompt engineering dall'addestramento di un modello?
   a: Il prompt engineering orienta il comportamento del modello attraverso il modo in cui gli si comunica il compito, senza modificarne i pesi.
+image_subjects:
+  - en:Prompt engineering
+  - en:Large language model
+image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.820Z

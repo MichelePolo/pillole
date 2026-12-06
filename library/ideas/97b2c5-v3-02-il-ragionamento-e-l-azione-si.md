@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa aggiunge il passo di ragionamento al semplice agire di un agente, secondo l'autore?
   a: Migliora le prestazioni rispetto a un agente che esegue solo azioni, perché guida la scelta delle azioni successive.
+image_subjects:
+  - en:ReAct (language model)
+  - en:Large language model
+  - it:Intelligenza artificiale
+image_miss: "voce inesistente: en:ReAct (language model) · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 13 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.716Z

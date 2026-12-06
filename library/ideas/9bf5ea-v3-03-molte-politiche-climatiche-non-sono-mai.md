@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché il rapporto chiede di valutare meglio le politiche climatiche?
   a: Perché solo una piccola parte delle politiche adottate è stata studiata, quindi non si sa con certezza quali funzionino davvero.
+image_subjects:
+  - it:Cambiamento climatico
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.443Z

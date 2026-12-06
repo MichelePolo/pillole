@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore considera la perdita di centralità della politica un problema per i cittadini più deboli?
   a: Perché gli interessi deboli e frammentati non riescono più a organizzarsi, mentre la concentrazione di ricchezza e potere aumenta.
+image_subjects:
+  - en:Oligarchy
+  - en:Plutocracy
+image_miss: "voce senza immagine libera: en:Oligarchy, e voce senza immagine libera: it:Oligarchia · voce senza immagine libera: en:Plutocracy, e voce senza immagine libera: it:Plutocrazia"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.720Z

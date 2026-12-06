@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il concetto di interregno non implica che il nuovo ordine arrivi per necessità?
   a: Perché un interregno può durare a lungo e lasciare spazio a soluzioni autoritarie che non risolvono la crisi, quindi il nuovo ordine non è garantito.
+image_subjects:
+  - en:Interregnum
+  - it:Antonio Gramsci
+image_miss: "voce senza immagine libera: en:Interregnum · licenza non ammessa (Public domain): Gramsci_(9_×_11).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

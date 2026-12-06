@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cos'è l'audit tra medici e perché può migliorare le cure?
   a: È la revisione tra colleghi dei propri risultati clinici, che permette di migliorare le decisioni a partire dai dati reali.
+image_subjects:
+  - it:Medicina generale
+  - en:Clinical audit
+  - it:Medico di famiglia
+image_miss: "it:Medicina generale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Clinical audit · it:Medico di famiglia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.150Z

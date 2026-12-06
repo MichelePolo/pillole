@@ -20,6 +20,18 @@ quiz:
   a: Perché con il teleobiettivo non si crea l'impatto e l'emozione con la persona fotografata, e ci si allontana da ciò che si racconta.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Teleobiettivo
+  - en:Telephoto lens
+  - it:Letizia Battaglia
+image:
+  key: 97fbf86f31efa5c31d7b64bd.webp
+  w: 800
+  h: 566
+  credit: L'Occhio del Cigno
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Canon_EOS-1_with_Canon_EF_USM_Super_Telephoto_L_lens_as_observation_deck_-_Hong_Kong_-_12_April_2013-cut.jpg
+  article: it:Teleobiettivo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.258Z

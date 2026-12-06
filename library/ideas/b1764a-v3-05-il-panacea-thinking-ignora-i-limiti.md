@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché la potenza di calcolo non risolve automaticamente tutti i problemi sociali ed economici?
   a: Perché molti problemi non dipendono da una mancanza di calcolo, quindi una tecnologia più potente non basta a risolverli.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.055Z

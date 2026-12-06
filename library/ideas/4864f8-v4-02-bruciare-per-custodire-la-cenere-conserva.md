@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'artista ha scelto di bruciare i cataloghi invece di gettarli?
   a: Per conservare la memoria delle immagini in un'altra forma, la cenere, invece di cancellarla.
+image_subjects:
+  - it:Cenere
+  - en:Ash (residue)
+  - it:Pittura
+image:
+  key: 1514d5b17770d3a385cc5fa0.webp
+  w: 800
+  h: 600
+  credit: Walter Siegmund
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Campfire_scar_08319.JPG
+  article: it:Cenere
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.938Z

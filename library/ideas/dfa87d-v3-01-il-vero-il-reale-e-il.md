@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, interpretare un fatto non equivale a negare che quel fatto sia accaduto?
   a: Perché l'interpretazione riguarda il significato dei fatti, mentre i fatti si sono sviluppati nel piano del reale con le proprie dinamiche.
+image_subjects:
+  - en:You Can See Everything
+  - en:Nathan Fielder
+  - en:Elizabeth Holmes
+image:
+  key: 519ae638e046fa726bdfa675.webp
+  w: 800
+  h: 1067
+  credit: Northwest
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Nathan_Fielder_(cropped).jpg
+  article: en:Nathan Fielder
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.184Z

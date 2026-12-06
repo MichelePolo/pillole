@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quali elementi, secondo Jean-Michel Jarre, datano più di ogni altro un brano moderno?
   a: "La batteria e il basso: sono gli elementi che permettono di riconoscere il decennio di produzione."
+image_subjects:
+  - it:Oxygène (album)
+  - en:Oxygène (album)
+  - it:Jean-Michel Jarre
+image:
+  key: 32fba56d3a81875a06cc5275.webp
+  w: 800
+  h: 1164
+  credit: Web Summit
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jean-Michel_Jarre_2019_DF1_2033_(49029287637).jpg
+  article: it:Jean-Michel Jarre
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.033Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché un output corretto dell'IA non basta a produrre comprensione?
   a: Perché conoscere un risultato non implica capire le connessioni che lo rendono vero; la comprensione richiede abilità inferenziali e di generalizzazione.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.776Z

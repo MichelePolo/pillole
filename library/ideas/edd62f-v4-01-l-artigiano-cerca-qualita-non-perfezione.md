@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo Perullo, l'obiettivo dell'artigiano?
   a: La qualità, un valore che si riconosce nel contesto e non si misura in modo oggettivo.
+image_subjects:
+  - it:Artigianato
+  - en:Artisan
+  - it:Nicola Perullo
+image:
+  key: b6a6b1cf5a4ae10a649803ff.webp
+  w: 800
+  h: 1165
+  credit: Reza Hajipour
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Iranian_handicraft.jpg
+  article: it:Artigianato
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.133Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché alcuni filosofi ritengono che la conoscenza di sé sia più sicura della percezione del mondo esterno?
   a: Perché tra lo stato percettivo e il suo oggetto c'è un divario causale che introduce fonti di errore assenti nell'introspezione diretta di una sensazione.
+image_subjects:
+  - en:Self-knowledge (philosophy)
+  - it:Introspezione
+image:
+  key: 0997fb912efd7a3dadce9b78.webp
+  w: 491
+  h: 600
+  credit: Karl Pavlovič Brjullov
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Svetlana_at_fortune-telling_by_K.Brullov_(1836,_Nizhniy_Novgorod_museum).jpg
+  article: it:Io (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.364Z

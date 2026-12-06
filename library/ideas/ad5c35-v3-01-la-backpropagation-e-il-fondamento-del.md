@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'algoritmo di backpropagation è considerato così influente anche al di fuori dell'informatica?
   a: Perché permette di addestrare grandi reti neurali, e quindi ha avuto un impatto su molte scienze e tecnologie diverse.
+image_subjects:
+  - en:Backpropagation
+  - en:Geoffrey Hinton
+  - it:Geoffrey Hinton
+image:
+  key: fea0356ac32eb3f0df498abc.webp
+  w: 800
+  h: 1120
+  credit: Cmichel67
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg
+  article: en:Geoffrey Hinton
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

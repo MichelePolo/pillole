@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché superare un compito non verbale di falsa credenza non prova necessariamente la capacità di rappresentare credenze false?
   a: Perché potrebbe indicare capacità più semplici, come riconoscere la conoscenza o la registrazione di un fatto, invece di credenze false.
+image_subjects:
+  - en:Theory of mind
+  - it:Psicologia dello sviluppo
+image_miss: "voce senza immagine libera: en:Theory of mind, e voce senza immagine libera: it:Teoria della mente · immagine troppo piccola (193 px): Jean_Piaget_in_Ann_Arbor_(cropped).png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.238Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Che cosa bisogna fare, secondo l'autore, prima di fidarsi di una regola causale trovata in un esperimento?
   a: Misurarne la capacità predittiva nell'implementazione reale, perché le condizioni nascoste e i cambiamenti nel tempo possono renderla falsa.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.874Z

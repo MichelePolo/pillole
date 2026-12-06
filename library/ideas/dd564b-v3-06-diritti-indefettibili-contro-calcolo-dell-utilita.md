@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: In che cosa il rapporto tra diritti e utilità in Spencer differisce da quello di Mill?
   a: Per Spencer i diritti fondamentali non cedono mai all'utilità, mentre per Mill possono essere superati da una grande utilità in gioco.
+image_subjects:
+  - it:Herbert Spencer
+  - it:John Stuart Mill
+image:
+  key: 8099e278939defaa71d7655d.webp
+  w: 800
+  h: 1005
+  credit: London Stereoscopic Company
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg
+  article: it:John Stuart Mill
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.685Z

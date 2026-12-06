@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la delega di un obiettivo a un agente è più difficile da supervisionare della delega di un compito a un assistente?
   a: Perché con un agente la persona controlla quasi sempre l'esito ma non vede i passaggi intermedi, che sfuggono allo sguardo di chi ha assegnato l'obiettivo.
+image_subjects:
+  - it:Agente intelligente
+  - en:Intelligent agent
+  - it:Intelligenza artificiale
+image:
+  key: 4d16876903df5956de45b34d.webp
+  w: 693
+  h: 336
+  credit: DaniDF1995 di Wikipedia in italiano
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Agente_intelligente.png
+  article: it:Agente intelligente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.779Z

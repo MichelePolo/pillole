@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Che cosa ha reso praticabili i modelli fisici dettagliati dei telescopi?
   a: I progressi dell'apprendimento automatico, con chip GPU e algoritmi di ottimizzazione, che ne hanno ridotto molto i costi di calcolo.
+image_subjects:
+  - en:Graphics processing unit
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.883Z

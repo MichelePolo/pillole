@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i concerti sacri di Schütz per poche voci risultano così intensi pur con pochi strumenti?
   a: Perché l'intensità espressiva si concentra sulla voce e sul testo, con linee vocali che imitano il parlato.
+image_subjects:
+  - it:Heinrich Schütz
+  - en:Heinrich Schütz
+  - en:Thirty Years' War
+image:
+  key: 08d05d3a232474e0350a6740.webp
+  w: 670
+  h: 998
+  credit: Christoph Spetner
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Schutz.jpg
+  article: it:Heinrich Schütz
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

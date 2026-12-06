@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un segnale esterno dovrebbe nominare un'azione concreta?
   a: Perché un'azione precisa è più difficile da ignorare rispetto a un generico promemoria sul risultato finale.
+image_subjects:
+  - en:Attention deficit hyperactivity disorder
+  - it:Disturbo da deficit di attenzione e iperattività
+  - en:Time perception
+image_miss: "voce senza immagine libera: en:Attention deficit hyperactivity disorder, e voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività · voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività, e voce senza immagine libera: en:Attention deficit hyperactivity disorder · voce senza immagine libera: en:Time perception, e voce senza immagine libera: it:Percezione del tempo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.847Z

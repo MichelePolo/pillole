@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, il modello di business dominante dell'IA su internet?
   a: Far cliccare gli utenti, cioè indurli a comprare, interagire o cambiare atteggiamento attraverso sistemi che ne prevedono e orientano il comportamento.
+image_subjects:
+  - en:Internet
+  - it:Internet
+  - en:Surveillance capitalism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.768Z

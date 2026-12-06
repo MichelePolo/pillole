@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale di usare il suono per collegare due dispositivi in un gioco web?
   a: Non richiede un server da mantenere, quindi la pagina statica può funzionare senza costi di esercizio.
+image_subjects:
+  - en:Acoustic coupler
+  - en:Loudspeaker
+image:
+  key: 55a5cbeae4219f21ab242748.webp
+  w: 800
+  h: 611
+  credit: G. Edward Johnson
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Acoustic_coupler_20041015_175456_1.jpg
+  article: en:Acoustic coupler
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

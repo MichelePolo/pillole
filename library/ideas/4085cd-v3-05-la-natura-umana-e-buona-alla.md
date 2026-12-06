@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa sostiene Mencio sulla natura umana alla nascita?
   a: Che è buona, perché la mente possiede i germi di compassione, giustizia, decoro e saggezza che vanno coltivati.
+image_subjects:
+  - it:Mencio
+  - en:Mencius
+image:
+  key: 4aede28c722ae2c508b8c35d.webp
+  w: 800
+  h: 1083
+  credit: anonimo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg
+  article: it:Mencio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.064Z

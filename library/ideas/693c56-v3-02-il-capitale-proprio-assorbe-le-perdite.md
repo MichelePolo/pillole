@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: A cosa serve il capitale proprio che le banche devono detenere?
   a: Serve ad assorbire le perdite prima che ricadano su depositanti e contribuenti.
+image_subjects:
+  - en:Bank capital
+  - en:Capital requirement
+  - en:Bank
+image:
+  key: 714073d44e9327a4c1545a54.webp
+  w: 800
+  h: 653
+  credit: Adrian Pingstone
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg
+  article: en:Bank
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.643Z

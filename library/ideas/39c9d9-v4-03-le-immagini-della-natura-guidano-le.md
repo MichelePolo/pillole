@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come si collega l'immagine che una cultura ha della natura alle sue azioni concrete?
   a: Le immagini con cui una cultura pensa la natura orientano le pratiche con cui la si utilizza, quindi cambiarle cambia anche il modo di trattarla.
+image_subjects:
+  - it:La morte della natura
+  - en:The Death of Nature
+  - it:Carolyn Merchant
+image_miss: "voce inesistente: it:La morte della natura · voce senza immagine libera: en:The Death of Nature · voce inesistente: it:Carolyn Merchant"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.219Z

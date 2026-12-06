@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché secondo Ed Steele le alternative vegetali alla carne deludono spesso chi ama la carne?
   a: Perché manca il grasso, che è ciò che dà alla carne il suo sapore caratteristico.
+image_subjects:
+  - en:Cultured meat
+  - en:Meat analogue
+image:
+  key: df6ab692b5905b2332994c0b.webp
+  w: 800
+  h: 800
+  credit: Mosa Meat
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg
+  article: en:Cultured meat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.929Z

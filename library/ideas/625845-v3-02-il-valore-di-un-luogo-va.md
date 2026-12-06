@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il gol di Pin Santagostino è rimasto nella storia nonostante la sconfitta?
   a: Perché ha inaugurato un luogo che ha acquistato significato nel tempo, e il valore di uno stadio non si misura solo dai risultati ottenuti.
+image_subjects:
+  - it:Stadio Giuseppe Meazza
+  - it:Milan
+image:
+  key: 3c851049e23eea42554c6b1a.webp
+  w: 800
+  h: 1255
+  credit: A.C. Milan Uploaded by Vargklo at en.wikipedia
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg
+  article: it:Associazione Calcio Milan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.491Z

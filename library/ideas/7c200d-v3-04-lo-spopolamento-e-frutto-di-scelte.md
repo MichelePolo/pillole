@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, da che cosa deriva lo svuotamento dei paesi?
   a: Dall'esito di scelte neoliberiste, non da un destino naturale o demografico.
+image_subjects:
+  - it:Spopolamento
+  - it:Abbandono dei borghi
+  - it:Neoliberismo
+image_miss: "voce inesistente: it:Spopolamento · voce inesistente: it:Abbandono dei borghi · voce senza immagine libera: it:Neoliberismo"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.396Z

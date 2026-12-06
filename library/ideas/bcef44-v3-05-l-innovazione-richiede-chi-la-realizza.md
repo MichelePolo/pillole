@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue, secondo Schumpeter, l'imprenditore dall'inventore?
   a: L'imprenditore attua nuove combinazioni, convincendo finanziatori e collaboratori, mentre l'inventore produce l'idea.
+image_subjects:
+  - en:Joseph Schumpeter
+  - it:Imprenditore
+  - en:Innovation
+image:
+  key: e80b79be45f328f027020a31.webp
+  w: 800
+  h: 1026
+  credit: Louis Fabian Bachrach
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Joseph_Schumpeter_1945_Bachrach_portrait.png
+  article: en:Joseph Schumpeter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.378Z

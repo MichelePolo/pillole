@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio offre il rumore nella dinamica di Langevin stocastica?
   a: Evita che l'ottimizzazione resti bloccata in minimi locali.
+image_subjects:
+  - en:Langevin dynamics
+  - en:Stochastic gradient descent
+  - en:Statistical physics
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.329Z

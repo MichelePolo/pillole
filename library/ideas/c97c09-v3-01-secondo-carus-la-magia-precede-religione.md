@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale percorso storico propone Carus per le credenze umane?
   a: Un percorso che va dalla magia alla religione e infine alla scienza.
+image_subjects:
+  - it:Paul Carus
+  - en:Edward Burnett Tylor
+  - it:Magia
+image:
+  key: ea11c94be7e4fa091db7d2c4.webp
+  w: 700
+  h: 453
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Historia_Mundi_Naturalis,_Plinii_Secundi.jpg
+  article: it:Magia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.767Z

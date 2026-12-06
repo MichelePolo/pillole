@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo lo studio, l'aumento delle chiamate al 1522 dopo un femminicidio mediatico non riguarda solo la provincia del delitto?
   a: Perché la risonanza di alcuni casi li porta nel dibattito pubblico nazionale, e l'effetto si diffonde su tutto il territorio.
+image_subjects:
+  - it:Femminicidio
+  - it:Violenza contro le donne
+  - it:Giulia Cecchettin
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.055Z

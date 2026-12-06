@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, chi abita una stanza ne è soltanto un custode temporaneo?
   a: Perché la stanza è stata abitata prima da altri e lascerà tracce anche dopo di lui.
+image_subjects:
+  - it:Franco Buffoni
+  - it:Casa
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.095Z

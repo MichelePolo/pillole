@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale approccio suggerisce l'autore per valutare i nuovi strumenti di AI?
   a: Provarli con cura e per settimane, non con test brevi che confermano le proprie convinzioni, riprovando periodicamente.
+image_subjects:
+  - en:Large language model
+  - en:Software developer
+image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.735Z

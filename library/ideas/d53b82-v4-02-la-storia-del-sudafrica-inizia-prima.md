@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo la fonte, l'apartheid non basta a spiegare la storia del Sudafrica?
   a: Perché la schiavitù al Capo precede l'apartheid, e il paese si è formato in un processo più lungo che inizia ben prima del Novecento.
+image_subjects:
+  - it:Storia del Sudafrica
+  - en:Iziko Slave Lodge
+image_miss: "voce senza immagine libera: it:Storia del Sudafrica, e voce senza immagine libera: en:History of South Africa · voce inesistente: en:Iziko Slave Lodge"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.337Z

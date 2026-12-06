@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Frost ritiene che la sinistra debba usare un linguaggio volgare?
   a: Perché la volgarità è il linguaggio del popolo e serve a sfidare i potenti senza farsi paralizzare dal galateo.
+image_subjects:
+  - en:Amber A'Lee Frost
+  - en:Dirtbag left
+  - en:Working class
+image:
+  key: ed8af18213dcd6c1e71866b0.webp
+  w: 800
+  h: 1067
+  credit: Iwad22
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Woman_working_at_ongoing_construction_of_St._Paul%27s_Hospital_Cardiac_center,_Ethiopia_18.jpg
+  article: en:Working class
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

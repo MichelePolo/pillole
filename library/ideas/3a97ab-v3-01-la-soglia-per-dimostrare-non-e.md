@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Bianchi, l'assenza di prove definitive non giustifica il rinvio della prevenzione?
   a: Perché la soglia per dimostrare un nesso causale è diversa e più alta della soglia per agire, e non agire comporta comunque una scelta con conseguenze.
+image_subjects:
+  - it:Epidemiologia
+  - en:Environmental epidemiology
+image:
+  key: e377f356ad689bf65890c65d.webp
+  w: 800
+  h: 533
+  credit: explorebiology
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Epidemiology.png
+  article: en:Epidemiology
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.896Z

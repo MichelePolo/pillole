@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, la crisi finanziaria di New York fu usata come argomento contro il settore pubblico?
   a: Perché imprenditori conservatori la sfruttarono per ridimensionare quello che percepivano come eccesso del governo, indebolendo regolazioni e sindacati.
+image_subjects:
+  - en:Powell Memorandum
+  - en:Business Roundtable
+image:
+  key: 4fe35935d67128d0ca74fde6.webp
+  w: 800
+  h: 1039
+  credit: Color negative by Robert S. Oakes
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:US_Supreme_Court_Justice_Lewis_Powell_-_1976_official_portrait.jpg
+  article: en:Lewis F. Powell Jr.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

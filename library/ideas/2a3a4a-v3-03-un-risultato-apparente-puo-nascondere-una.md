@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il calo del tasso di dispersione non va attribuito interamente al programma?
   a: Perché l'effetto stimato del programma è solo una piccola frazione della riduzione osservata, mentre il resto può dipendere da altri fattori.
+image_subjects:
+  - it:Abbandono scolastico
+  - it:Piano nazionale di ripresa e resilienza
+image_miss: "voce senza immagine libera: it:Tasso di abbandono scolastico · voce senza immagine libera: it:Piano nazionale di ripresa e resilienza"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.970Z

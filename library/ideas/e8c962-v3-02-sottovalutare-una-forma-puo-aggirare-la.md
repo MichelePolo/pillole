@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il regime militare non censurò il Super 8 con la stessa severità del cinema tradizionale?
   a: Perché lo considerava poco rilevante, data la sua diffusione limitata, e questo gli lasciò uno spazio di espressione relativamente libero.
+image_subjects:
+  - en:Brazilian military dictatorship
+  - en:Super 8 film
+  - en:Censorship in Brazil
+image:
+  key: f14db3ae7037ef8ef5a84861.webp
+  w: 800
+  h: 560
+  credit: Governo do Brasil
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Brazil_(1968%E2%80%931992).svg
+  article: en:Military dictatorship in Brazil
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, in che modo i bambini dei film analizzati affrontano la morte?
   a: Da soli, con modi infantili e attraverso una perdita dell'innocenza, mentre gli adulti non sanno come reagire.
+image_subjects:
+  - en:A Brighter Summer Day
+  - en:Edward Yang
+  - en:Shinji Sōmai
+image_miss: "voce senza immagine libera: en:A Brighter Summer Day, e licenza non ammessa (Copyrighted): A_brighter_summer_day.png · immagine troppo piccola (237 px): 第31屆金馬「最佳原著劇本獎」得主楊德昌.jpg · voce senza immagine libera: en:Shinji Sōmai"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.834Z

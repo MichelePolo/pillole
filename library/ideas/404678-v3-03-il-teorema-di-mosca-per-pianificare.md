@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Quali due tempi vanno sommati nel criterio di Mosca?
   a: La durata di riservatezza del dato e il tempo necessario per migrare i sistemi.
+image_subjects:
+  - en:Post-quantum cryptography
+  - it:Crittografia
+image_miss: "voce senza immagine libera: en:Post-quantum cryptography · it:Crittografia: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.698Z

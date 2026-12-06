@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa succede quando un concetto di una tradizione lontana viene letto con le categorie di un'altra?
   a: Viene reinterpretato con il vocabolario di chi legge, e la spiegazione risulta coerente ma distante dall'originale.
+image_subjects:
+  - en:Willem ten Rhijne
+  - it:Qi
+image_miss: "en:Willem ten Rhijne: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Qi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

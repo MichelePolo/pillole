@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il meccanismo comico che Mangrum chiama grande scherzo industriale tecnologico?
   a: È lo scarto tra le promesse utopiche delle aziende tecnologiche e i risultati reali dei loro prodotti, reso assurdo e comico.
+image_subjects:
+  - en:Silicon Valley (TV series)
+  - it:Silicon Valley (serie televisiva)
+  - en:Satire
+image:
+  key: 42e78b95772cca6bd552997f.webp
+  w: 800
+  h: 1065
+  credit: Richard Doyle (illustration), Punch Magazine
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Punch_Magazine,_27_April_1872.jpg
+  article: en:Satire
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

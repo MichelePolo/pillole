@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Su quale base un lettore del Seicento giudicava spesso la credibilità di un resoconto di prodigio?
   a: "Sul rango sociale del testimone citato: più era alto, più il racconto sembrava affidabile."
+image_subjects:
+  - "en:Wonderful Weather: Floods and Foreboding in 17th-Century Britain"
+  - en:Seventeenth-century Britain
+  - it:Seicento
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.529Z

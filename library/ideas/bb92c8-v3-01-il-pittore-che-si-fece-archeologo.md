@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'immaginazione di Wawrzeniecki, nel suo lavoro di archeologo, rischiava di andare oltre i dati?
   a: Perché l'interpretazione dei reperti richiede immaginazione, e nel suo caso questa prevalse sulla prudenza dei dati.
+image_subjects:
+  - it:Marian Wawrzeniecki
+  - en:Obsidian
+  - en:Archaeology
+image:
+  key: 7dec1a8d2f452a2351e2b255.webp
+  w: 800
+  h: 600
+  credit: Ji-Elle It feels nice and warm It feels like a love storm
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg
+  article: en:Obsidian
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.723Z

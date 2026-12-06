@@ -20,6 +20,10 @@ quiz:
   a: Perché chi è ben calibrato dovrebbe sbagliare molto raramente le previsioni fatte con altissima confidenza, quindi sbagliarle di continuo rivela una fiducia mal riposta.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - en:Ed Zitron
+  - en:Forecasting
+image_miss: "licenza con attribuzione ma senza autore: Ed_Zitron_speaking_at_the_Web_Summit_(cropped).jpg · voce senza immagine libera: en:Forecasting"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.518Z

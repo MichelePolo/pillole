@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano le ricerche di Margaret Marsh sulla cura della casa?
   a: Che all'inizio del Novecento cresce anche tra gli uomini la partecipazione alla gestione domestica nei sobborghi.
+image_subjects:
+  - it:Lavoro domestico
+  - en:American Homes and Gardens
+image_miss: "licenza non ammessa (Public domain): Amesservants.jpg · voce inesistente: en:American Homes and Gardens"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.195Z

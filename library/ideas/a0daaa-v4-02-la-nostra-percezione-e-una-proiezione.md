@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa si intende per realismo ingenuo?
   a: Il credere che ciò che i sensi mostrano coincida con la realtà come è davvero.
+image_subjects:
+  - it:Mito della caverna
+  - en:Allegory of the cave
+  - it:Realismo ingenuo
+image:
+  key: 132d9a0f05cd91c1a25d8061.webp
+  w: 800
+  h: 337
+  credit: 4edges
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:An_Illustration_of_The_Allegory_of_the_Cave,_from_Plato%E2%80%99s_Republic.jpg
+  article: it:Mito della caverna
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

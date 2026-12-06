@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la comunità pediatrica chiede di limitare l'esposizione precoce agli schermi?
   a: Perché l'esposizione precoce può interferire con lo sviluppo psicofisico del bambino, incidendo su emozioni, cognizione e salute fisica.
+image_subjects:
+  - it:Smartphone
+  - en:Screen time
+  - en:Smartphone
+image:
+  key: 2ac68650bb523ec29cc43d08.webp
+  w: 800
+  h: 533
+  credit: Sage Ross
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
+  article: en:Smartphone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.382Z

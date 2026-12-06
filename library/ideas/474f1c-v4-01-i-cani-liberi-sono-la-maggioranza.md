@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale percentuale stimata della popolazione canina mondiale vive libera dal controllo diretto degli esseri umani?
   a: Circa il 75%, secondo le stime riportate dalla World Organisation for Animal Health.
+image_subjects:
+  - it:Cane
+  - en:Stray dog
+  - en:Dog
+image:
+  key: 55628086a09678021e3e7698.webp
+  w: 800
+  h: 703
+  credit: "YellowLabradorLooking_new.jpg : *derivative work: Djmirko YellowLabradorLooking.jpg : User:Habj Golden_Retriever_Samm…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Collage_of_Nine_Dogs.jpg
+  article: it:Canis lupus familiaris
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.911Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un'ipotesi scientifica deve poter essere falsificata?
   a: Perché un'ipotesi che si adatta a ogni caso non fa previsioni verificabili e quindi non può essere messa alla prova.
+image_subjects:
+  - en:Psychological hedonism
+  - en:Karl Popper
+  - en:Falsifiability
+image_miss: "en:Psychological hedonism: immagine già usata da un'idea della stessa fonte · licenza non ammessa (No restrictions): Karl_Popper.jpg · licenza con attribuzione ma senza autore: Black_Swans.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché un satellite privo di motori è destinato, prima o poi, a rientrare nell'atmosfera terrestre?
   a: Perché non può correggere la propria orbita, quindi si avvicina gradualmente alla Terra fino a bruciare negli strati densi dell'atmosfera.
+image_subjects:
+  - it:Swift (telescopio spaziale)
+  - it:Rientro atmosferico
+  - it:Satellite artificiale
+image:
+  key: 62d6efbb05781fd2287f17f6.webp
+  w: 800
+  h: 643
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Entry.jpg
+  article: it:Rientro atmosferico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.861Z

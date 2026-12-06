@@ -17,6 +17,9 @@ anchor_check: exact
 quiz:
   q: Perché è difficile contare direttamente i morti causati dal caldo?
   a: Perché il caldo raramente compare nei certificati di morte e di solito aggrava malattie preesistenti, che vengono registrate al loro posto.
+image_subjects:
+  - it:Ondata di calore
+image_miss: "voce senza immagine libera: it:Ondata di calore, e voce senza immagine libera: en:Dead of Summer (film)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.651Z

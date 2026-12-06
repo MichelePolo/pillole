@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Halifax, la morte non andrebbe vista come un fallimento della medicina?
   a: Perché è la fase finale dello sviluppo di una persona e merita attenzione anche quando la cura non è più possibile.
+image_subjects:
+  - en:Hospice
+  - en:Joan Halifax
+image:
+  key: 3de9af19b36a3a204baf9992.webp
+  w: 800
+  h: 490
+  credit: SAMCSTL
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:De_Greeff_Hospice_House.jpg
+  article: en:Hospice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

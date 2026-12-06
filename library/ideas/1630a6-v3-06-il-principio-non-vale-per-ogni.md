@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quando due grandezze quantistiche sono soggette al principio di indeterminazione?
   a: Quando sono incompatibili, cioè quando i loro operatori non commutano tra loro.
+image_subjects:
+  - it:Principio di indeterminazione di Heisenberg
+  - en:Uncertainty principle
+image_miss: "it:Principio di indeterminazione di Heisenberg: immagine già usata da un'idea della stessa fonte · en:Uncertainty principle: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.128Z

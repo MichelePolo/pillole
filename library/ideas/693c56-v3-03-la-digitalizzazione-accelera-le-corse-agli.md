@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la digitalizzazione rende più pericolose le corse agli sportelli?
   a: Perché i clienti possono ritirare i depositi dal cellulare, quindi i deflussi sono molto più rapidi.
+image_subjects:
+  - en:Silicon Valley Bank
+  - en:Bank run
+  - en:Online banking
+image:
+  key: 1a6420d2cdb6670ff91805b8.webp
+  w: 800
+  h: 627
+  credit: Wikideas1 Wikideas1
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg
+  article: en:Bank run
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.644Z

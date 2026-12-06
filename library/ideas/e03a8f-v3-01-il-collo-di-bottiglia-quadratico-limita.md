@@ -22,6 +22,18 @@ quiz:
   a: Perché ogni token deve confrontarsi con tutti i precedenti, e il costo di calcolo cresce con il quadrato della lunghezza della sequenza.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:FlashAttention
+  - en:Key-value database
+image:
+  key: 1bf9d23565a430e01fd69d2e.webp
+  w: 800
+  h: 842
+  credit: dvgodoy
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
+  article: en:Transformer (deep learning)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

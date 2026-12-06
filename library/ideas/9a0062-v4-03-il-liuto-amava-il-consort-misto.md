@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cos'è un consort misto?
   a: È un insieme in cui il liuto suona insieme a strumenti di famiglie diverse.
+image_subjects:
+  - it:Liuto
+  - en:Lute
+image:
+  key: 5239f9378f993d443d221459.webp
+  w: 800
+  h: 1249
+  credit: Ching
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Lute_(by_Princess_Ruto,_2013-02-11).jpg
+  article: en:Lute
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.383Z

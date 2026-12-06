@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché può essere utile ascoltare le opere giovanili di un compositore?
   a: Perché mostrano una voce artistica in formazione e il percorso che porta alla maturità.
+image_subjects:
+  - en:Piano sonata
+  - en:Piano
+image:
+  key: fba2e686d6136f1219b84fe4.webp
+  w: 800
+  h: 1240
+  credit: Ludwig van Beethoven
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Beethoven_opus_101_manuscript.jpg
+  article: en:Piano sonata
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

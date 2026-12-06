@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un buco nero primordiale di passaggio non viene catturato semplicemente attraversando una stella?
   a: Perché l'energia persa in un singolo passaggio attraverso il plasma stellare è troppo piccola per legarlo gravitazionalmente alla stella; serve un compagno planetario o stellare che scambi energia con lui.
+image_subjects:
+  - en:Gravity assist
+  - it:Fionda gravitazionale
+  - en:Jupiter
+image:
+  key: 758cbf3bd1f3d65ced1d3e05.webp
+  w: 560
+  h: 420
+  credit: Phoenix7777
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
+  article: en:Gravity assist
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.247Z

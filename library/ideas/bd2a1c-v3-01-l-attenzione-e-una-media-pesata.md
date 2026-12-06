@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come viene calcolato l'output del meccanismo di attenzione scalata?
   a: È una somma pesata dei vettori valore, dove i pesi derivano dal prodotto scalare tra la query e ciascuna chiave, normalizzato con softmax.
+image_subjects:
+  - en:Attention Is All You Need
+  - en:Transformer (deep learning architecture)
+  - en:Dot product
+image:
+  key: fb63c103c4adc5617061f6ad.webp
+  w: 800
+  h: 906
+  credit: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser, Illia Polosukhin
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:The-Transformer-model-architecture_(2017,_color).png
+  article: en:Attention Is All You Need
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

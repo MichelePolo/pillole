@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nella prospettiva di Teti, restare in un luogo?
   a: "Non stare immobili: significa abitare un paese che cambia, mantenendo al tempo stesso un legame con la propria storia personale e comunitaria."
+image_subjects:
+  - it:Vito Teti
+  - it:Paese (insediamento)
+  - it:Antonella Tarpino
+image_miss: "voce senza immagine libera: it:Vito Teti · voce inesistente: it:Paese (insediamento) · voce senza immagine libera: it:Antonella Tarpino"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.396Z

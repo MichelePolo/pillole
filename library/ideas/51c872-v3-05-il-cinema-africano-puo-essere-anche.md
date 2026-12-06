@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Kahiu rivendica per il cinema africano il diritto alla leggerezza?
   a: Perché il cinema africano non deve limitarsi a temi di oppressione e lotta, ma può essere anche divertente e frivolo.
+image_subjects:
+  - it:Rafiki (film)
+  - it:Wanuri Kahiu
+  - it:Cinema africano
+image:
+  key: ba9fe04a9699b31e8c73fe8d.webp
+  w: 800
+  h: 1198
+  credit: Bryan Berlin
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Wanuri_Kahiu_at_the_2025_Sundance_Film_Festival_(cropped).jpg
+  article: it:Wanuri Kahiu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.894Z

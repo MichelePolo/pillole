@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma la barriera di Weismann riguardo alle cellule somatiche e germinali?
   a: Le modificazioni delle cellule somatiche non possono essere trasmesse alle cellule germinali, quindi i caratteri acquisiti non si ereditano.
+image_subjects:
+  - it:August Weismann
+  - it:Barriera di Weismann
+  - it:Jean-Baptiste de Lamarck
+image_miss: "licenza non ammessa (Public domain): August_Weismann.jpg · voce inesistente: it:Barriera di Weismann · it:Jean-Baptiste de Lamarck: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.541Z

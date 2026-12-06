@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nel testo, la capacità negativa di Bion?
   a: È la disposizione a restare nell'incertezza e nel dubbio senza afferrare troppo in fretta un senso.
+image_subjects:
+  - en:Negative capability
+  - en:Wilfred Bion
+  - en:John Keats
+image:
+  key: 672c7e8a0a732810823a38d5.webp
+  w: 800
+  h: 969
+  credit: William Hilton
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:John_Keats_by_William_Hilton_circa_1822_02.jpg
+  article: en:John Keats
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.746Z

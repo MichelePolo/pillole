@@ -19,6 +19,16 @@ anchor_check: exact
 quiz:
   q: Perché un forte prelievo di cinghiali può paradossalmente aumentarne il numero?
   a: Perché le femmine reagiscono all'abbattimento dei maschi dominanti con cicli riproduttivi anticipati e più figliate.
+image_subjects:
+  - it:Cinghiale
+image:
+  key: f426e8e7a010d53e0c6fdb3a.webp
+  w: 800
+  h: 577
+  credit: Valentin Panzirsch
+  license: CC BY-SA 3.0 at
+  page: https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg
+  article: it:Sus scrofa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.428Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché le differenze nei dati tra regioni non bastano a dire che in alcune ci si ammala di più?
   a: Perché l'organizzazione dei servizi influisce sul bisogno che emerge e su quando arriva in cura, quindi i numeri riflettono anche le scelte organizzative.
+image_subjects:
+  - it:Salute mentale
+  - it:Centro di salute mentale
+  - it:Servizio sanitario nazionale
+image_miss: "licenza non ammessa (Attribution): The_prevalence_of_mental_illness_is_higher_in_more_unequal_rich_countries.jpg · voce senza immagine libera: it:Dipartimento di salute mentale · it:Servizio sanitario nazionale: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.704Z

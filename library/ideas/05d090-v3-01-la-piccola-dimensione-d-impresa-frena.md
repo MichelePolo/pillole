@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la piccola dimensione delle imprese italiane frena la crescita economica?
   a: Perché lavoro e capitale restano soprattutto in aziende troppo piccole per produrre su scala ampia.
+image_subjects:
+  - it:Piccola e media impresa
+  - en:Small and medium-sized enterprises
+  - it:Produttività
+image_miss: "voce senza immagine libera: it:Piccole e medie imprese, e voce senza immagine libera: en:Small and medium enterprises · voce senza immagine libera: en:Small and medium enterprises, e voce senza immagine libera: it:Piccole e medie imprese · voce senza immagine libera: it:Produttività, e voce senza immagine libera: en:Productivity"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.334Z

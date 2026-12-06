@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la trasparenza sia necessaria nell'educazione all'IA?
   a: Perché senza comprendere il funzionamento e le modalità dei sistemi, la competenza tecnologica si riduce ad adattarsi passivamente a logiche produttive e a una presunta neutralità.
+image_subjects:
+  - en:Explainable artificial intelligence
+  - en:Anthropomorphism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.937Z

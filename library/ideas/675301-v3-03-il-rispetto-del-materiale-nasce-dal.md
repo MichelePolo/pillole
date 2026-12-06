@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Quale doppia attenzione caratterizzava il modo di comporre di Britten?
   a: Una profonda comprensione del rapporto tra parole e musica e un'empatia per gli esecutori.
+image_subjects:
+  - en:A Boy Was Born
+  - en:Benjamin Britten
+  - en:Choir
+image:
+  key: c0918980dc46ed3504351f32.webp
+  w: 800
+  h: 1119
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Benjamin_Britten_(1).jpg
+  article: en:A Boy Was Born
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

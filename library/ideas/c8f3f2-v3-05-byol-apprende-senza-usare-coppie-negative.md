@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come riesce BYOL a evitare il collasso senza coppie negative?
   a: Usa una rete target aggiornata come media mobile della rete online, e la normalizzazione per batch introduce implicitamente un effetto contrastivo.
+image_subjects:
+  - en:Bootstrap your own latent
+  - en:Self-supervised learning
+  - it:Apprendimento automatico
+image_miss: "voce inesistente: en:Bootstrap your own latent · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da 5 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.149Z

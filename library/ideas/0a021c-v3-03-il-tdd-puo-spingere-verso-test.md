@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Secondo l'ipotesi riportata, perché scrivere i test prima del codice può rendere i test meno efficaci sui casi difficili?
   a: Perché prima di scrivere il codice non si conoscono ancora i punti difficili, e il test diventa una verifica a scatola nera meno efficace di quella a scatola bianca.
+image_subjects:
+  - en:Test-driven development
+  - it:Sviluppo guidato dai test
+image_miss: "voce senza immagine libera: en:Test-driven development, e voce senza immagine libera: it:Test driven development · voce inesistente: it:Sviluppo guidato dai test"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.361Z

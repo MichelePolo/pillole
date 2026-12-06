@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Benjamin quando dice che la traduzione poetica non è un'equazione di lingue?
   a: Che tradurre è un mutamento e un rinnovamento della vita dell'originale, non una corrispondenza meccanica tra parole.
+image_subjects:
+  - it:Traduzione
+  - en:Walter Benjamin
+  - it:William Shakespeare
+image:
+  key: 61a221b8c122df360733570a.webp
+  w: 750
+  h: 907
+  credit: Photo d'identité sans auteur, 1928
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Walter_Benjamin_vers_1928.jpg
+  article: en:Walter Benjamin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.085Z

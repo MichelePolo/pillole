@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nella dodecafonia, l'equivalenza dei dodici semitoni?
   a: "Nessuno dei dodici suoni ha una posizione privilegiata: nessuno funziona come centro tonale."
+image_subjects:
+  - it:Dodecafonia
+  - en:Twelve-tone technique
+  - it:Arnold Schönberg
+image:
+  key: 8c2c14ed1db252625007ac65.webp
+  w: 800
+  h: 1069
+  credit: Arnold Schönberg
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg,_autoritratto,_foto_scattata_alla_mostra_Kandinskij._L%27opera_1900-1940,_Palazzo_Roverella,_Rovigo.jpg
+  article: it:Dodecafonia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.927Z

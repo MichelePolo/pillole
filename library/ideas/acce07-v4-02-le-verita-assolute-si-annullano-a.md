@@ -21,6 +21,17 @@ quiz:
   a: Perché entrambe le posizioni rivendicano una verità assoluta che esclude l'altra, quindi si annullano a vicenda.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - it:Cristian Mungiu
+  - en:Cristian Mungiu
+image:
+  key: 2d3d3f0cfbf40c3d9846ec63.webp
+  w: 800
+  h: 1136
+  credit: LucaFazPhoto
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_(1_of_1)_(cropped)_(cropped).jpg
+  article: en:Cristian Mungiu
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.906Z

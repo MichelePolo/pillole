@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che ruolo hanno le interazioni deboli tra amminoacidi nella formazione della seta?
   a: Scacciano l'acqua e guidano le proteine disordinate a organizzarsi prima in condensati e poi in fibra.
+image_subjects:
+  - en:Spider silk
+  - en:Arginine
+  - en:Tyrosine
+image:
+  key: f2abfa5d7e6587e1b1a3e3d3.webp
+  w: 800
+  h: 291
+  credit: NEUROtiker
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Arginin_-_Arginine.svg
+  article: en:Arginine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.738Z

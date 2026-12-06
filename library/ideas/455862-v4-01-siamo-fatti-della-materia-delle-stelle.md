@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché si dice che gli atomi del nostro corpo provengono dalle stelle?
   a: Perché la maggior parte degli elementi del nostro corpo si è formata all'interno di stelle che poi sono morte, disperdendo quegli elementi nello spazio.
+image_subjects:
+  - en:Stellar nucleosynthesis
+  - it:Nucleosintesi stellare
+  - en:Supernova
+image:
+  key: c8704361739622d7970f889b.webp
+  w: 800
+  h: 655
+  credit: "RJHall translator: Manlleus (ca/es)"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Nuclear_energy_generation.svg
+  article: en:Stellar nucleosynthesis
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.399Z

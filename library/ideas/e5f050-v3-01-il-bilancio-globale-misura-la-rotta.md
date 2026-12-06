@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: A che cosa serve il bilancio globale previsto dall'accordo di Parigi?
   a: Valuta i progressi collettivi per capire se bastano e orientare gli impegni successivi.
+image_subjects:
+  - en:Paris Agreement
+  - en:Global stocktake
+  - en:2015 United Nations Climate Change Conference
+image:
+  key: ad8e5cd684b458ea3e1deedd.webp
+  w: 800
+  h: 407
+  credit: L.tak
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
+  article: en:Paris Agreement
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.426Z

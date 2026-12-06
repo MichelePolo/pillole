@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un costituente e una semplice causa di un processo cognitivo?
   a: Un costituente fa parte del sistema che produce il processo, mentre una causa lo influenza dall'esterno senza esserne parte.
+image_subjects:
+  - en:Extended mind thesis
+  - en:Embodied cognition
+  - en:Andy Clark
+image_miss: "voce senza immagine libera: en:Extended mind thesis · en:Embodied cognition: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Andy Clark"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.379Z

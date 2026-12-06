@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché dividere un minibatch in microbatch migliora l'uso delle macchine?
   a: Perché permette a più stadi di lavorare contemporaneamente su microbatch diversi, riducendo il tempo di inattività.
+image_subjects:
+  - en:Pipeline (computing)
+  - en:Parallel computing
+image:
+  key: 2ea5677a2d099d878a7131f5.webp
+  w: 800
+  h: 530
+  credit: Argonne National Laboratory's Flickr page
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg
+  article: en:Parallel computing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.095Z

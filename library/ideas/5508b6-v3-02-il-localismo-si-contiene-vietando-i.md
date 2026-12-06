@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Come si può limitare il reclutamento dei candidati interni secondo l'autore?
   a: Riservando le posizioni di tenure track a chi ha avuto almeno 36 mesi di contratti fuori dall'ateneo.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.078Z

@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Che cosa valuta il Fields Medal oltre al lavoro già svolto?
   a: La promessa di risultati futuri, cioè il potenziale del matematico.
+image_subjects:
+  - en:Fields Medal
+  - it:Medaglia Fields
+image:
+  key: f8686b42113134dc326c183b.webp
+  w: 800
+  h: 769
+  credit: Stefan Zachow for the International Mathematical Union ; retouched by King of Hearts
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
+  article: en:Fields Medal
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

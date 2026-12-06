@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'assenza del volto di Allende nel film può risultare più potente di una sua rappresentazione diretta?
   a: Perché l'assenza lo trasforma in una figura mitica, che va oltre le immagini concrete.
+image_subjects:
+  - en:Il pleut sur Santiago
+  - it:Salvador Allende
+image:
+  key: 05acb037f8a0fd7273a7478e.webp
+  w: 325
+  h: 421
+  credit: Biblioteca del Congreso Nacional de Chile
+  license: CC BY 3.0 cl
+  page: https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg
+  article: it:Salvador Allende
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.888Z

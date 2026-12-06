@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Su quale misura si basano i metodi che scelgono i compiti in base al progresso di apprendimento?
   a: Sulla variazione della ricompensa, cioè sulla differenza tra i risultati ottenuti con compiti diversi o in momenti diversi, non sul livello assoluto di prestazione.
+image_subjects:
+  - en:Curriculum learning
+  - en:Reinforcement learning
+  - it:Apprendimento per rinforzo
+image_miss: "voce senza immagine libera: en:Curriculum learning · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · it:Apprendimento per rinforzo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.471Z

@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché la mancanza di fiducia tra aziende spinge a produrre internamente?
   a: Perché negoziare contratti che garantiscano un buon servizio e farli rispettare è costoso, quindi tanto vale fare tutto in casa.
+image_subjects:
+  - en:Trust (social science)
+image:
+  key: fe5b58e39fc7dd370737382a.webp
+  w: 800
+  h: 565
+  credit: Our World In Data
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Trust_in_others_in_Europe,_OWID.svg
+  article: en:Trust (sentiment)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.445Z

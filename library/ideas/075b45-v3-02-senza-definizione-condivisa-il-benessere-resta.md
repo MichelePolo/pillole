@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il disaccordo sulla definizione di benessere non impedisce di lavorarci?
   a: Perché esistono fattori del benessere su cui c'è ampio accordo, e le società hanno sempre favorito la fioritura umana senza una teoria definitiva.
+image_subjects:
+  - en:Well-being
+  - en:Eudaimonia
+image:
+  key: be12972371a38f6a08908eb6.webp
+  w: 800
+  h: 573
+  credit: Lucas Cranach il Vecchio
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Das_Goldene_Zeitalter_(Nasjonalgalleriet,_Oslo).jpg
+  article: it:Eudemonismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.839Z

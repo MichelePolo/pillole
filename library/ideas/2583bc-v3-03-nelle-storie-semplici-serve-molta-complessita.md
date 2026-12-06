@@ -22,6 +22,11 @@ quiz:
   a: Perché per risultare semplice e credibile agli occhi di un bambino bisogna lavorare con grande cura e profondità.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Kiki - Consegne a domicilio
+  - it:Hayao Miyazaki
+  - it:Studio Ghibli
+image_miss: "licenza non ammessa (Copyrighted): Kiki_-_Consegne_a_domicilio.png · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.151Z

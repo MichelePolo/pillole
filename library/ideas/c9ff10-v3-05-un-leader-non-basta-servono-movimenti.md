@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Angela Davis, l'elezione di Obama non bastava a far avanzare la giustizia?
   a: Perché il cambiamento richiede movimenti di massa organizzati capaci di esercitare pressione, non solo un singolo leader.
+image_subjects:
+  - it:Angela Davis
+  - en:Angela Davis
+  - en:Civil rights movement
+image:
+  key: 0c4e1f07d8e505b48ce7ba22.webp
+  w: 575
+  h: 560
+  credit: Columbia GSAPP
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Angela_Davis_pic_(cropped).jpg
+  article: it:Angela Davis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.296Z

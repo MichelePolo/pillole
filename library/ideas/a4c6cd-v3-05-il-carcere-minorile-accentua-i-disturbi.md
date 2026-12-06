@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché il carcere non è un ambiente neutro per un adolescente che vi entra già vulnerabile?
   a: Perché alla vulnerabilità preesistente si sommano violenza, isolamento e trauma indiretto, che la destabilizzano ulteriormente.
+image_subjects:
+  - en:Juvenile detention
+  - en:Prison
+  - en:Northwestern University
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.465Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la teoria dei gruppi può essere considerata lo studio della simmetria?
   a: Perché ogni gruppo è l'insieme delle simmetrie di qualche oggetto, e ogni insieme di simmetrie forma un gruppo.
+image_subjects:
+  - it:Teoria dei gruppi
+  - en:Cayley graph
+  - en:Symmetry
+image:
+  key: 9439691154227182f91f89d9.webp
+  w: 800
+  h: 778
+  credit: "Original: Jakob.scholbach Vector: Pbroks13"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Cyclic_group.svg
+  article: en:Group theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la privacy dello studente è stata violata anche se il documento è stato reso non accessibile subito dopo?
   a: Perché le informazioni sulla sua disabilità sono state rese visibili a persone non autorizzate, e questo basta a violare la privacy.
+image_subjects:
+  - it:Registro elettronico
+  - it:Privacy
+  - it:Garante per la protezione dei dati personali
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.197Z

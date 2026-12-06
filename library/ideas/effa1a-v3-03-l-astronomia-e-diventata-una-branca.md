@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come è cambiato, secondo l'autore, il ruolo del cielo nella scienza nella seconda metà del Novecento?
   a: Il cielo è passato da oggetto di studio in sé a laboratorio per testare la fisica fondamentale.
+image_subjects:
+  - en:Astrophysics
+  - en:General relativity
+image:
+  key: 69ea4679c3b7ea22c7f59cd2.webp
+  w: 800
+  h: 1264
+  credit: Dodd, Mead and Company
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NIEdot362.jpg
+  article: en:Astrophysics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

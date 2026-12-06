@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale consiglio danno i grandi scienziati citati ai giovani ricercatori?
   a: Concentrarsi su pochi problemi importanti, portarli a maturazione e pubblicare solo quando si ha qualcosa di significativo da dire.
+image_subjects:
+  - en:Richard Hamming
+  - it:Carl Friedrich Gauss
+image:
+  key: a077efc59889fcc462c89d8e.webp
+  w: 800
+  h: 1029
+  credit: Gottlieb Biermann / Da Christian Albrecht Jensen
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss.jpg
+  article: it:Carl Friedrich Gauss
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

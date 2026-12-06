@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché la struttura interna della spugna favorisce la crescita dei batteri?
   a: Perché le cavità e le insenature trattengono umidità e residui di cibo, che sono ideali per i batteri.
+image_subjects:
+  - it:Spugna (utensile)
+  - en:Sponge (tool)
+image:
+  key: de2dc370effb130822e8f69d.webp
+  w: 800
+  h: 553
+  credit: Lionel Allorge
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg
+  article: en:Sponge (tool)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.080Z

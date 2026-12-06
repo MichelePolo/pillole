@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa può far emergere il processo di formalizzazione di una dimostrazione, secondo l'autore?
   a: Lacune, ipotesi sottintese e passaggi non giustificati, oltre a possibili nuovi risultati e semplificazioni.
+image_subjects:
+  - en:Classification of finite simple groups
+  - en:Lean (proof assistant)
+  - en:Formal verification
+image:
+  key: 9439691154227182f91f89d9.webp
+  w: 800
+  h: 778
+  credit: "Original: Jakob.scholbach Vector: Pbroks13"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Cyclic_group.svg
+  article: en:Classification of finite simple groups
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.729Z

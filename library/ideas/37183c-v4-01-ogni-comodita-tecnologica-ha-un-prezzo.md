@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quale costo nascosto accompagna la casa del futuro immaginata nel film?
   a: Il controllo e la riservatezza della famiglia, perché dati e scelte passano al sistema domestico.
+image_subjects:
+  - en:1999 A.D.
+  - it:Casa del futuro
+  - en:Smart home
+image_miss: "voce inesistente: en:1999 A.D. · voce inesistente: it:Casa del futuro · immagine troppo piccola (200 px): Raumbediengerät.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

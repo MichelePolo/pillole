@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché le classificazioni nette tra parole ereditate e prese in prestito falliscono?
   a: Perché tra italiano e latino c'è stata un'osmosi continua nel medioevo e in epoca moderna, che rende i confini sfumati.
+image_subjects:
+  - it:Prestito linguistico
+  - it:Lingua latina
+image:
+  key: 0115671e8823efced90e013c.webp
+  w: 800
+  h: 532
+  credit: Nandaro
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:20140909-0248_Costa_Mesa_Mitsuwa.JPG
+  article: en:Loanword
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.237Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la traduzione di Herklots del rijāl al-ghayb risulta fuorviante secondo il testo?
   a: Perché la presenta come un essere astronomico, mentre il termine arabo indica i santi del misticismo sufi, cioè gli 'uomini dell'Invisibile'.
+image_subjects:
+  - en:Qanoon-e-Islam
+  - en:Colonialism in India
+  - en:Sufism
+image:
+  key: 3ff402d54a3b38d62fd6b99a.webp
+  w: 341
+  h: 551
+  credit: Jaffur Shurreef
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Qanoon-e-Islam.png
+  article: en:Qanoon-e-Islam
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

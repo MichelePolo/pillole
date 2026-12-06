@@ -22,6 +22,11 @@ quiz:
   a: Perché l'agente dimentica le istruzioni dopo la compattazione del contesto, e il registro gli permette di riprendere il lavoro sul giusto binario.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Claude (language model)
+  - en:Large language model
+  - en:Z80
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.947Z

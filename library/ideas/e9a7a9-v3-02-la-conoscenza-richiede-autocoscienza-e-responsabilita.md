@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Green, un animale non possiede conoscenza pur avendo credenze vere?
   a: "Perché non è responsabile epistemicamente: non può valutare le proprie apparenze e acconsentire per buone ragioni."
+image_subjects:
+  - en:Thomas Hill Green
+  - en:Epistemology
+image_miss: "en:Thomas Hill Green: immagine già usata da un'idea della stessa fonte · en:Epistemology: immagine già usata da 5 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.830Z

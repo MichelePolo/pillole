@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché affidare all'AI la presa di appunti può ostacolare la memorizzazione?
   a: Perché si salta l'elaborazione mentale che, facendo gli appunti da sé, favorisce l'apprendimento.
+image_subjects:
+  - it:Intelligenza artificiale
+  - en:Note-taking
+  - it:Appunti
+image_miss: "it:Intelligenza artificiale: immagine già usata da 13 idee · en:Note-taking: immagine già usata da un'idea della stessa fonte · it:Appunti: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.695Z

@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la magnetosfera terrestre è considerata un laboratorio naturale per lo studio del plasma?
   a: Perché presenta una grande varietà di fenomeni tipici del plasma ed è il sistema più vicino e accessibile per studiarne le scale.
+image_subjects:
+  - en:Magnetosphere
+  - en:Solar wind
+  - it:Aurora boreale
+image:
+  key: c94dea736ad1eba8ed2fc0b8.webp
+  w: 800
+  h: 450
+  credit: NASA/CILab/Josh Masters
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cusp-animation.gif
+  article: en:Magnetosphere
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.078Z

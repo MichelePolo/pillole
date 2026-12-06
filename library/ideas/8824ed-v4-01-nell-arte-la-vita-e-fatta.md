@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché Caillebotte rifiuta di idealizzare i suoi soggetti?
   a: Perché la vita è fatta soprattutto di momenti ordinari, e lui vuole dipingerla com'è, senza romanticismo.
+image_subjects:
+  - it:Gustave Caillebotte
+  - it:Impressionismo
+  - en:Gustave Caillebotte
+image:
+  key: f4e9f87af8c9f04b4b6751d6.webp
+  w: 653
+  h: 831
+  credit: Gustave Caillebotte
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Caillebotteautoportrait.jpg
+  article: it:Gustave Caillebotte
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.349Z

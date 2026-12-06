@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore vuole che l'apertura di una descrizione di pull request sia scelta da una persona?
   a: Perché un giudizio umano indica in breve a cosa serve la modifica e se merita l'attenzione del lettore.
+image_subjects:
+  - en:Pull request
+  - en:Software agent
+image:
+  key: dfaf5d9bdc32bab529fd581a.webp
+  w: 800
+  h: 422
+  credit: "Original: Chris Down Vector: Holek"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Git_session.svg
+  article: en:Distributed version control
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.419Z

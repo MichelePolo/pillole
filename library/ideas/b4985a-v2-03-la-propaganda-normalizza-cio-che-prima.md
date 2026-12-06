@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo l'autore, normalizzare un messaggio attraverso la propaganda?
   a: Significa introdurlo gradualmente fino a farlo percepire come una proposta politica ordinaria, spostando il confine dell'accettabilità.
+image_subjects:
+  - it:Propaganda
+  - en:Propaganda
+image_miss: "it:Propaganda: immagine già usata da un'idea della stessa fonte · en:Propaganda: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.946Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale rischio accompagna l'ottimizzazione su misura per un singolo carico di lavoro?
   a: "L'overfitting: se il carico cambia rispetto ai dati usati, il software ottimizzato può perdere efficacia."
+image_subjects:
+  - en:Overfitting
+  - it:Ottimizzazione del software
+  - en:Software optimization
+image:
+  key: aacc4ec89db228f5e59b59fe.webp
+  w: 800
+  h: 800
+  credit: Chabacano
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
+  article: en:Overfitting
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.778Z

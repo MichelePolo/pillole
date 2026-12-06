@@ -22,6 +22,8 @@ quiz:
   a: Perché la fiducia epistemica verso una persona implica affidarsi al suo carattere e alla sua volontà di dire il vero, cose che l'IA attuale non possiede.
 warnings:
   - titolo di 10 parole (max 8)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.776Z

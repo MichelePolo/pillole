@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le sculture di sabbia di Atlantic City sono oggi conosciute soprattutto attraverso immagini?
   a: Perché la sabbia era effimera e il lavoro sopravvive soprattutto nelle fotografie destinate alle cartoline.
+image_subjects:
+  - en:Sand sculpture
+  - en:Atlantic City, New Jersey
+  - en:Postcard
+image:
+  key: 2f51ac2069c5a5e9b21ccb47.webp
+  w: 800
+  h: 458
+  credit: Rajeshjena453
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sand_art_of_Ratha_Yatra_by_Sudarsan_Pattnaik.jpg
+  article: en:Sand art and play
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.731Z

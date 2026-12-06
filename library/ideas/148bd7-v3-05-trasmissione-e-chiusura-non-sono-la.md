@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra chiusura e trasmissione della conoscenza?
   a: La chiusura garantisce di conoscere la conclusione, la trasmissione richiede che la si conosca grazie all'inferenza dalla premessa.
+image_subjects:
+  - en:Epistemic closure
+  - en:Epistemology
+image_miss: "voce senza immagine libera: en:Epistemic closure, e voce senza immagine libera: it:Chiusura epistemica · en:Epistemology: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.748Z

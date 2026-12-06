@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché Stebbins considerava il sistema di Delsarte una vera sistematizzazione?
   a: Perché scomponeva ogni gesto ed espressione in elementi classificabili, collocandoli in una griglia ordinata di esercizi.
+image_subjects:
+  - en:François Delsarte
+  - en:Genevieve Stebbins
+image:
+  key: bae0879b3956a1f4f818af2b.webp
+  w: 370
+  h: 573
+  credit: R. Carjat
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Delsarte_1864.jpg
+  article: en:François Delsarte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.133Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la coppia di quasar mette in discussione i modelli attuali di formazione delle strutture cosmiche?
   a: Perché i suoi buchi neri supermassicci sono già molto massicci in un'epoca in cui l'universo era molto giovane, cosa che i modelli non spiegano del tutto.
+image_subjects:
+  - en:Supermassive black hole
+  - en:Quasar
+image:
+  key: cf663bc3006a5fa8445b8f3d.webp
+  w: 800
+  h: 466
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
+  article: en:Supermassive black hole
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.190Z

@@ -22,6 +22,10 @@ quiz:
   a: Significa sostituire lo spazio-tempo continuo con una griglia di punti e costruire la teoria su di essa.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Lattice QCD
+  - en:Lattice gauge theory
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.232Z

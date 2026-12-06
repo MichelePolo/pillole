@@ -17,6 +17,18 @@ anchor_check: exact
 quiz:
   q: Perché lo studio della funzione zeta aiuta a capire la distribuzione dei numeri primi?
   a: Perché le oscillazioni dei numeri primi rispetto al loro andamento medio sono legate alla posizione degli zeri di quella funzione.
+image_subjects:
+  - it:Ipotesi di Riemann
+  - en:Riemann hypothesis
+  - it:Bernhard Riemann
+image:
+  key: 92e1199be12e80585353f371.webp
+  w: 800
+  h: 523
+  credit: Googolplexian1221
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PrimeDuality.svg
+  article: it:Ipotesi di Riemann
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.471Z

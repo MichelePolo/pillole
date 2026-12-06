@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché si misura il tempo di un algoritmo contando operazioni invece che secondi?
   a: Perché il conteggio delle operazioni in funzione della dimensione dell'input dà una previsione valida per esecuzioni future, mentre il cronometro dipende dalla macchina e dalle condizioni del momento.
+image_subjects:
+  - it:Analisi degli algoritmi
+  - en:Analysis of algorithms
+image:
+  key: 7a0398d6bfe39ed494186b06.webp
+  w: 800
+  h: 800
+  credit: Cmglee
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg
+  article: en:Analysis of algorithms
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.260Z

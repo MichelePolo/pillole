@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la somiglianza stilistica non basta a dimostrare che due account appartengono alla stessa persona?
   a: Perché molte persone diverse possono avere uno stile di scrittura simile, e i profili con poco testo sono poco affidabili.
+image_subjects:
+  - en:Sock puppet account
+  - en:Stylometry
+  - it:Stilometria
+image:
+  key: 6fc8ee55f4fcdcb615c37706.webp
+  w: 800
+  h: 600
+  credit: Alexbrn
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Sock_puppet_and_keyboard.jpg
+  article: en:Sock puppet account
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.053Z

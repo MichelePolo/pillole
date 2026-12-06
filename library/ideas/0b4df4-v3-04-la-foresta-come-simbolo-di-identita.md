@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la foresta di Witkiewicz può essere letta come simbolo nazionale?
   a: Perché la Polonia era spartita e sotto dominio straniero, e la natura esprime in modo discreto lo spirito polacco.
+image_subjects:
+  - en:Witkiewicz
+  - it:Simbolismo
+image:
+  key: 958801a4d0f9e3294c0baab1.webp
+  w: 800
+  h: 1128
+  credit: McLeod
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Mort_du_fossoyeur.jpg
+  article: it:Simbolismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.182Z

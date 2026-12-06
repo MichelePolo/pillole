@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché l'inflazione può essere considerata una forma di tassa?
   a: Perché riduce il potere d'acquisto dei redditi e trasferisce risorse alle casse dello stato, come farebbe una tassa.
+image_subjects:
+  - it:Inflazione
+  - it:Tito Boeri
+image_miss: "it:Inflazione: immagine già usata da 3 idee · it:Tito Boeri: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.439Z

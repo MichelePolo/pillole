@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lo stesso primo piano può trasmettere emozioni diverse?
   a: Perché l'emozione percepita dipende dalle inquadrature che lo precedono e lo seguono nel montaggio.
+image_subjects:
+  - it:Effetto Kulešov
+  - en:Kuleshov effect
+  - it:Montaggio cinematografico
+image:
+  key: 6ed5b44defb36d494e5e931b.webp
+  w: 526
+  h: 799
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_pk_0000165_012.jpg
+  article: en:Film editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.330Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché misurare vicino al secondo picco di oscillazione può dare più informazione su δ-CP?
   a: Perché piccole differenze nel valore di δ-CP hanno un effetto molto più forte sulla probabilità che il neutrino cambi sapore in quel punto.
+image_subjects:
+  - en:Neutrino oscillation
+  - en:Neutrino
+image:
+  key: 5510bfb22565f86957ab207c.webp
+  w: 800
+  h: 738
+  credit: Lucas Taylor / CERN
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
+  article: en:Neutrino oscillation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.433Z

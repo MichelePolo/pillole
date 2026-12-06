@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la calibrazione accurata del simulatore non basta a garantire il trasferimento alla realtà?
   a: Perché è costosa e i parametri fisici della macchina variano nel tempo per temperatura, usura e altri fattori.
+image_subjects:
+  - en:System identification
+  - en:Simulation
+  - en:Calibration
+image:
+  key: 256abaaab847890dd2a61a32.webp
+  w: 800
+  h: 574
+  credit: U.S. Army photo by Spc. Jennifer McFadden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Vehicle_simulator.jpg
+  article: it:Simulazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.997Z

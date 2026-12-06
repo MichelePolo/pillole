@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la produzione nucleare della guerra fredda viene considerata più grande di quella del Progetto Manhattan?
   a: Perché per dimensioni, scala, personale e spesa superò di molto la produzione bellica della prima fase.
+image_subjects:
+  - en:Manhattan Project
+  - en:Nuclear weapons arms race
+  - en:Nuclear arms race
+image:
+  key: 0ece0a74ed42a32bb105be18.webp
+  w: 800
+  h: 434
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor or not provided
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Time,_3-22_p.m,_December_2,_1942._Place,_Racquets_Court_under_West_Stands_of_Stagg_Field,_University_of_Chicago...._-_NARA_-_542144.tif
+  article: en:Manhattan Project
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.331Z

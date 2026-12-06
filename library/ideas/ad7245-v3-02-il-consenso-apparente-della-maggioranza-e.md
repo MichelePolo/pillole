@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la domanda giusta, secondo l'autore, per capire se una regola è davvero chiara?
   a: Se persone diverse producono le stesse risposte, non se la risposta appare chiara a chi la dà.
+image_subjects:
+  - en:Opinion poll
+  - it:Sondaggio d'opinione
+  - en:Dan Luu
+image:
+  key: 85ec1d321e041ad6ac74b92d.webp
+  w: 800
+  h: 1039
+  credit: User:RadioFan
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Voter_poll.jpg
+  article: en:Opinion poll
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.945Z

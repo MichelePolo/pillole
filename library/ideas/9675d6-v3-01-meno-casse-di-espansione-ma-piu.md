@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli esperti, conviene preferire poche casse grandi a molte casse piccole?
   a: Perché i costi fissi, soprattutto gli espropri, pesano in modo sproporzionato sulle casse piccole.
+image_subjects:
+  - it:Cassa di espansione
+image:
+  key: bbde446ff32e0326eda7382e.webp
+  w: 743
+  h: 374
+  credit: US EPA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dry_pond.jpg
+  article: it:Bacino di espansione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

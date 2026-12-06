@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Harris, i medici antichi preferivano sostanze disgustose come rimedi?
   a: Perché il loro effetto scioccante sul paziente era considerato utile, e il disgusto stesso segnalava una potenza curativa.
+image_subjects:
+  - en:Ancient Greek medicine
+  - it:Medicina nell'antica Grecia
+  - it:Ippocrate
+image:
+  key: ce09ccf010998ff24ab15f53.webp
+  w: 800
+  h: 720
+  credit: Clinic Painter (name-piece)
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Medicine_aryballos_Louvre_CA1989-2183_n2.jpg
+  article: en:Ancient Greek medicine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.417Z

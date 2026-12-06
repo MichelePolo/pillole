@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra skill performance e skill possession?
   a: La skill performance è la qualità del risultato ottenuto con l'IA, mentre la skill possession è la competenza che la persona possiede davvero da sola.
+image_subjects:
+  - it:Competenza
+  - en:Competence (human resources)
+  - it:Intelligenza artificiale
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.782Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come va letto, secondo la fonte, l'uso ludico di un monumento della memoria?
   a: Come una forma, magari maldestra, di interpretazione dello spazio e non come semplice vandalismo.
+image_subjects:
+  - en:Memorial to the Murdered Jews of Europe
+  - it:Memoriale dell'Olocausto di Berlino
+  - it:Monumento alle vittime dell'Olocausto
+image:
+  key: aecb82e4bb0a53035787566c.webp
+  w: 800
+  h: 450
+  credit: Alexander Blum
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europeabove.jpg
+  article: en:Memorial to the Murdered Jews of Europe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

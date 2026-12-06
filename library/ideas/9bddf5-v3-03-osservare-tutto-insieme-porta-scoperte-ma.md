@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio e quale svantaggio ha la rilevazione senza selezione a priori?
   a: Amplia la possibilità di scoperte inattese, ma gli spettri si sovrappongono e la ricostruzione diventa più complessa.
+image_subjects:
+  - en:Euclid (spacecraft)
+  - it:Telescopio spaziale James Webb
+  - it:Spettroscopia
+image:
+  key: 3d115f56a8219aad4950e5a9.webp
+  w: 800
+  h: 803
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:JWST_decal.svg
+  article: it:Telescopio spaziale James Webb
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.377Z

@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio di includere esempi avversari nel riaddestramento del classificatore?
   a: Il modello diventa più robusto contro gli attacchi che prima riusciva a eludere.
+image_subjects:
+  - en:Language model
+  - en:Machine learning
+image_miss: "voce senza immagine libera: en:Language model · en:Machine learning: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.375Z

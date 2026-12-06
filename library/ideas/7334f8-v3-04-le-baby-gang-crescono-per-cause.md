@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i cambiamenti di maturità non bastano a spiegare la recente crescita di alcuni reati minorili?
   a: Perché cambiamenti di maturità richiederebbero tempi molto più lunghi dei pochi anni trascorsi dal Covid, mentre fattori economici e sociali spiegano meglio la ripresa.
+image_subjects:
+  - it:Baby gang
+  - en:Youth gang
+  - en:Gang
+image:
+  key: ad962562e881428fc141ebd6.webp
+  w: 800
+  h: 553
+  credit: Le Petit Journal
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Apachesvspolicebastille.jpg
+  article: en:Gang
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

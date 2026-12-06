@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa intende il formalismo russo per straniamento?
   a: Un procedimento che rende strano il familiare, rallentando la percezione per farci vedere di nuovo ciò che l'abitudine ha reso invisibile.
+image_subjects:
+  - en:Defamiliarization
+  - it:Formalismo russo
+image_miss: "voce senza immagine libera: en:Defamiliarization · voce senza immagine libera: it:Formalismo russo, e voce senza immagine libera: en:Russian formalism"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.525Z

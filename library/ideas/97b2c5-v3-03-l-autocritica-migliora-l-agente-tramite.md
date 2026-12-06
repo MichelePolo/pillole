@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Come fa un agente a migliorare grazie alla propria autocritica?
   a: Riesamina le azioni passate, individua gli errori e li evita nelle decisioni successive, memorizzando le riflessioni come contesto.
+image_subjects:
+  - en:Reflexion (artificial intelligence)
+  - en:Large language model
+  - it:Intelligenza artificiale
+image_miss: "voce inesistente: en:Reflexion (artificial intelligence) · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 13 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.717Z

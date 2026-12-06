@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché due cellule con lo stesso DNA possono essere diverse?
   a: Perché differiscono per i regolatori che controllano quali geni vengono espressi.
+image_subjects:
+  - en:Single-cell sequencing
+  - en:Gene expression
+image:
+  key: 4e3e8d352513e62f7ba166b8.webp
+  w: 650
+  h: 506
+  credit: mitopencourseware
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:MIT_HST.951J_-_6.873J_Medical_Decision_Support,_Fall_2005_-_Gene_Expression_-_4815083151.jpg
+  article: en:Gene expression
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.459Z

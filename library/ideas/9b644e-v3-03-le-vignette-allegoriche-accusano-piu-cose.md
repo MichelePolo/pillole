@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché una vignetta allegorica può essere più efficace di una caricatura di un solo avversario?
   a: Perché unisce più bersagli in un'unica figura e rende evidenti i legami tra loro, senza bisogno di spiegazioni.
+image_subjects:
+  - it:Walter Crane
+  - en:Walter Crane
+image_miss: "it:Walter Crane: immagine già usata da un'idea della stessa fonte · en:Walter Crane: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.114Z

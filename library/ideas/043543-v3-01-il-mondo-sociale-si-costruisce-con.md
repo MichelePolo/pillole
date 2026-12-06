@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa forma lo "stock di conoscenza" di una persona secondo Schutz?
   a: Un insieme di tipizzazioni e rilevanze, interrelate e socialmente trasmesse, con cui si danno senso alle esperienze.
+image_subjects:
+  - it:Alfred Schutz
+  - en:Alfred Schutz
+image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.140Z

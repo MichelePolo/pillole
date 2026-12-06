@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa accade, nella fusione di orizzonti, quando comprendiamo qualcosa di estraneo?
   a: Si forma un nuovo contesto di significato in cui l'estraneo diventa integrabile e in cui entrambe le posizioni ne escono modificate.
+image_subjects:
+  - it:Verità e metodo
+  - it:Hans-Georg Gadamer
+  - it:Orizzonte (filosofia)
+image_miss: "voce senza immagine libera: it:Verità e metodo, e voce senza immagine libera: en:Truth and Method · it:Hans-Georg Gadamer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Orizzonte (filosofia)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.926Z

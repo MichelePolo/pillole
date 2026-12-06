@@ -20,6 +20,16 @@ anchor_check: exact
 quiz:
   q: Perché una dimostrazione proposta non equivale ancora a un risultato accettato?
   a: Perché serve la verifica indipendente, la peer review e il vaglio della comunità scientifica.
+image_subjects:
+  - en:Peer review
+image:
+  key: 670b333d2bd87cc0495237a8.webp
+  w: 800
+  h: 451
+  credit: Center for Scientific Review [2]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:ScientificReview.jpg
+  article: en:Peer review
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.234Z

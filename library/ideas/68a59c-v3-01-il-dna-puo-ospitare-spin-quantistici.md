@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il DNA permette di posizionare gli spin con più precisione rispetto ai centri NV nel diamante?
   a: Perché la struttura del DNA può essere progettata con precisione atomica, mentre i centri NV nel diamante sono distribuiti in modo casuale.
+image_subjects:
+  - en:DNA nanotechnology
+  - en:Nitrogen-vacancy center
+  - en:Quantum sensor
+image:
+  key: 74af9ae7bc38853a7028445a.webp
+  w: 800
+  h: 800
+  credit: Antony-22
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:DNA_tetrahedron_white.png
+  article: en:DNA nanotechnology
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.355Z

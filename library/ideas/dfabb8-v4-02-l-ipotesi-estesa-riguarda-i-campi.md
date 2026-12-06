@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale caso particolare della congettura estesa coincide con l'ipotesi di Riemann originale?
   a: Il caso in cui il campo K è quello dei numeri razionali, perché la funzione di Dedekind diventa la zeta di Riemann.
+image_subjects:
+  - en:Dedekind zeta function
+  - en:Algebraic number field
+  - en:Riemann hypothesis
+image_miss: "voce senza immagine libera: en:Dedekind zeta function · voce senza immagine libera: en:Algebraic number field, e voce senza immagine libera: it:Campo di numeri · en:Riemann hypothesis: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.874Z

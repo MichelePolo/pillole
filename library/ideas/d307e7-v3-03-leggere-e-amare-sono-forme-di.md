@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Quali esempi di attenzione umana l'autore contrappone all'attenzione cibernetica?
   a: La lettura e l'amore, che richiedono un'attenzione difficile da misurare ma centrale nell'esperienza umana.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.225Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la longitudine era più difficile da determinare della latitudine?
   a: Perché richiedeva di confrontare l'ora solare con quella di un punto di riferimento, e gli orologi in mare non erano abbastanza precisi.
+image_subjects:
+  - it:Longitudine
+  - it:Cronometro marino
+  - en:Longitude
+image:
+  key: f1c89939c5c6c64adadeea24.webp
+  w: 800
+  h: 769
+  credit: Pearson Scott Foresman
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Longitude_(PSF).png
+  article: it:Longitudine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.875Z

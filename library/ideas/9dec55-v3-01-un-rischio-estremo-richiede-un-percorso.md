@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, un allarme generico sull'IA non è utile per decidere cosa fare?
   a: Perché senza un meccanismo specifico non si individuano azioni concrete da intraprendere.
+image_subjects:
+  - en:Existential risk from artificial general intelligence
+  - en:Centre for the Study of Existential Risk
+image_miss: "voce senza immagine libera: en:Existential risk from artificial intelligence · voce senza immagine libera: en:Centre for the Study of Existential Risk"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.545Z

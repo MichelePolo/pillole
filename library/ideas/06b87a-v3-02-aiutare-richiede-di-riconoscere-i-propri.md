@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa conta di più nel decidere un intervento di cura, secondo Halifax?
   a: Riconoscere i limiti, non solo ciò che è ottenibile.
+image_subjects:
+  - en:Nepal
+  - en:Joan Halifax
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.212Z

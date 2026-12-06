@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i vittoriani oscillavano tra repulsione e attaccamento verso i morti?
   a: Perché il defunto era al tempo stesso una persona cara e un corpo in decomposizione, capace di generare sia paura sia venerazione.
+image_subjects:
+  - en:Victorian mourning customs
+  - en:Highgate Cemetery
+  - en:Victorian era
+image:
+  key: 16bf3cbfb836d762923edafd.webp
+  w: 800
+  h: 533
+  credit: Panyd at English Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_East.JPG
+  article: en:Highgate Cemetery
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.723Z

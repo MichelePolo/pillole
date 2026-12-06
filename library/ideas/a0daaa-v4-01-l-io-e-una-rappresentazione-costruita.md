@@ -20,6 +20,18 @@ anchor_check: near
 quiz:
   q: Perché, secondo Metzinger, il senso dell'io non è un dato fisso della realtà?
   a: Perché è una rappresentazione costruita dal cervello nel corso dell'evoluzione, utile a orientarsi nell'ambiente.
+image_subjects:
+  - it:Thomas Metzinger
+  - en:Thomas Metzinger
+  - it:Io (filosofia)
+image:
+  key: 1afce94b17da0769c309a489.webp
+  w: 800
+  h: 885
+  credit: Thomas Metzinger
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Thomas_Metzinger_speaking.jpg
+  article: it:Thomas Metzinger
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.397Z

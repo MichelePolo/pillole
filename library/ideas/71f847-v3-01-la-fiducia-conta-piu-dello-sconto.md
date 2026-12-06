@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché uno sconto fiscale da solo non basta a far investire chi tiene ferma la liquidità?
   a: Perché chi non investe teme il rischio e non si fida di banche e mercati, ostacoli che il fisco non rimuove.
+image_subjects:
+  - it:BTP Italia
+  - en:Savings account
+  - it:Buoni del Tesoro Poliennali
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.803Z

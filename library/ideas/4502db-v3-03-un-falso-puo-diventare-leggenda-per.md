@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il testo attribuito a Nicolas Flamel non può essere considerato autentico?
   a: Perché era un falso seicentesco, pubblicato come se fosse la sua opera originale.
+image_subjects:
+  - it:Nicolas Flamel
+  - en:Nicolas Flamel
+  - it:Alchimia
+image:
+  key: 260f7aee23c2584d2d94ef1e.webp
+  w: 381
+  h: 655
+  credit: Étienne François Villain
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nicolas_Flamel_Histoire_critique.jpg
+  article: en:Nicolas Flamel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

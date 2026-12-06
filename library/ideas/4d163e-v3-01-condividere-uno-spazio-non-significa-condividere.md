@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché due persone nello stesso vagone possono percepire lo stesso odore in modo diverso?
   a: Perché lo spazio fisico condiviso non garantisce una percezione sensoriale identica, e le differenze nei recettori o nella sensibilità restano spesso invisibili.
+image_subjects:
+  - it:Shinkansen
+  - en:Shinkansen
+  - it:Giappone
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.455Z

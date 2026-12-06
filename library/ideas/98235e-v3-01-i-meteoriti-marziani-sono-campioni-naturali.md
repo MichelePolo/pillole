@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come arrivano sulla Terra le rocce di Marte?
   a: Un impatto le stacca dalla superficie di Marte, poi entrano in orbita attorno al Sole e alcune vengono catturate dalla gravità terrestre.
+image_subjects:
+  - it:Meteorite marziano
+  - en:Shergottite
+  - it:Marte (pianeta)
+image:
+  key: 7669c889e74f4257aeee90bf.webp
+  w: 800
+  h: 627
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:EETA79001_S80-37631.jpg
+  article: it:Meteorite marziano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.811Z

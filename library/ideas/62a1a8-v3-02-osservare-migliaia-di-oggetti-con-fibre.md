@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio principale di un sistema di fibre ottiche in uno strumento spettroscopico multi-oggetto?
   a: Permette di ottenere gli spettri di moltissime sorgenti nello stesso momento, ampliando molto il numero di oggetti studiabili.
+image_subjects:
+  - en:4MOST
+  - it:Fibra ottica
+image:
+  key: b2ca2dc9f18cb5a439c00098.webp
+  w: 350
+  h: 529
+  credit: BigRiz
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg
+  article: it:Fibra ottica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.073Z

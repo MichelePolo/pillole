@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché un alimento surgelato resta sicuro finché rimane a -18 gradi?
   a: Perché a quella temperatura gran parte dell'acqua è congelata e i batteri non possono usarla per moltiplicarsi.
+image_subjects:
+  - it:Surgelazione
+  - it:Batteri
+  - it:Congelamento
+image:
+  key: df2715617667547d46a262a7.webp
+  w: 800
+  h: 1423
+  credit: Matt.Ve
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Abbattitore_di_temperatura_commerciale.jpg
+  article: it:Surgelazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.439Z

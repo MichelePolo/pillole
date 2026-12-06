@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i film possono influenzare la percezione pubblica di un'istituzione?
   a: Perché le immagini ricorrenti di un'istituzione diventano il modo in cui il pubblico la immagina, plasmando la sua comprensione.
+image_subjects:
+  - it:Cinema
+  - en:Asylum (film)
+  - it:Ospedale psichiatrico
+image:
+  key: 6e2ad4c3ea9ffdf895c7dbdd.webp
+  w: 800
+  h: 1082
+  credit: First National
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid.jpg
+  article: it:Cinema
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

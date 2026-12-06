@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché il video permette contenuti approfonditi che il testo gratuito fatica a sostenere?
   a: Perché il video monetizza meglio del testo, e quindi chi lo produce può farne un lavoro a tempo pieno.
+image_subjects:
+  - it:YouTube
+  - it:Automobilismo
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.100Z

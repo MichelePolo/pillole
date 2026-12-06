@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa intende l'autore per sovranità sonora?
   a: È il diritto di una comunità di definire il paesaggio sonoro del proprio territorio.
+image_subjects:
+  - en:Coquí
+  - it:Puerto Rico
+  - en:Puerto Rico
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.635Z

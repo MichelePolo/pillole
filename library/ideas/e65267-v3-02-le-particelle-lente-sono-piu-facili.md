@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché una particella di materia oscura lenta può essere catturata da un pianeta o da una stella?
   a: Perché in un urto perde una quantità modesta di energia e non riesce a sfuggire alla gravità del corpo.
+image_subjects:
+  - en:Dark matter
+  - en:Gravitational capture
+  - en:Weakly interacting massive particle
+image_miss: "en:Dark matter: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Gravitational capture · formato non gestito (application/pdf): Dark_matter_candidates.pdf"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.933Z

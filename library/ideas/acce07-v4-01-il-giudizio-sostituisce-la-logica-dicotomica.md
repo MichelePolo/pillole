@@ -20,6 +20,18 @@ anchor_check: near
 quiz:
   q: Che cosa cambia quando si privilegia l'ottica del giudizio rispetto alla logica dicotomica?
   a: Si guarda la realtà da più punti di vista invece di dividerla in due campi contrapposti, riducendo la semplificazione ideologica.
+image_subjects:
+  - it:Cristian Mungiu
+  - en:Cristian Mungiu
+  - it:Emmanuel Lévinas
+image:
+  key: 2115c9c0b9fd05f85795d6d3.webp
+  w: 800
+  h: 1068
+  credit: LucaFazPhoto
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cristian_Mungiu_at_82nd_Venice_International_Film_Festival_(1_of_1)_(cropped).jpg
+  article: it:Cristian Mungiu
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.906Z

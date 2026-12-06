@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché l'autore ritiene che la promessa dei fossili come emancipazione sia ingannevole?
   a: Perché le infrastrutture fossili si collocano spesso nei territori di antico sfruttamento, perpetuando il dominio sotto altre forme e causando danni ambientali e sanitari.
+image_subjects:
+  - it:Zona di sacrificio
+  - en:Sacrifice zone
+image:
+  key: d0616f9da2ee0621f5f42c84.webp
+  w: 640
+  h: 971
+  credit: D. Hardesty, USGS Columbia Environmental Research Center. [2]
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Iron_hydroxide_precipitate_in_stream.jpg
+  article: it:Zona di sacrificio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.229Z

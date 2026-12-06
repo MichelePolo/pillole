@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la maggior parte dei linciaggi di afroamericani non ebbe risonanza nazionale?
   a: Perché la stampa ne parlò raramente, e spesso li presentò come semplici fatti di cronaca.
+image_subjects:
+  - it:Linciaggio
+  - it:Ida B. Wells
+  - it:Giornalismo
+image_miss: "it:Linciaggio: immagine già usata da un'idea della stessa fonte · it:Ida B. Wells: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): CBC_journalists_in_Montreal.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.305Z

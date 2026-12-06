@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Arasse, il nostro presente è uno dei tempi che entrano nella lettura di un'opera?
   a: Perché l'opera è situata nel presente e agisce su chi la guarda e la studia oggi.
+image_subjects:
+  - it:Daniel Arasse
+  - en:Daniel Arasse
+  - it:Storia dell'arte
+image:
+  key: 5655726bad878b4c116ed311.webp
+  w: 800
+  h: 621
+  credit: Adert
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Collage_Arte.jpg
+  article: it:Storia dell'arte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.243Z

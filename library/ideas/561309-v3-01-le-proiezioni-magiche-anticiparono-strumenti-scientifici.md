@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché lo strumento di Zöllner usava tecniche prese dalle lanterne magiche?
   a: Perché permetteva di creare una stella artificiale sovrapposta al cielo, da confrontare con una stella reale.
+image_subjects:
+  - en:Magic lantern
+  - en:Zöllner photometer
+  - en:Photometry (astronomy)
+image:
+  key: 328056d18a6d5f376a9c7ddd.webp
+  w: 800
+  h: 1067
+  credit: Andrei Niemimäki
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg
+  article: en:Magic lantern
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

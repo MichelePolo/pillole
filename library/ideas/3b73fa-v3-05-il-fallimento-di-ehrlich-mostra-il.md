@@ -22,6 +22,17 @@ quiz:
   a: Perché senza ammettere gli sbagli non si può rivedere la visione, e si tende a ricordare solo le previsioni azzeccate.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:The Population Bomb
+  - en:Paul R. Ehrlich
+image:
+  key: 090f7372d7276f75bad1fd71.webp
+  w: 509
+  h: 659
+  credit: Ilka Hartmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_-_1974.jpg
+  article: en:Paul R. Ehrlich
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.520Z

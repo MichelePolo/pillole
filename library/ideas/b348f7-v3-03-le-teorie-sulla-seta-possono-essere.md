@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le diverse teorie sulla formazione della seta potrebbero non essere in conflitto?
   a: Perché micelle, condensati e cristalli liquidi potrebbero essere fasi diverse della stessa transizione, avvenute in parallelo.
+image_subjects:
+  - en:Spider silk
+  - en:Micelle
+  - en:Liquid crystal
+image:
+  key: 859c674b8eb58046364052de.webp
+  w: 800
+  h: 983
+  credit: Mariana Ruiz Villarreal, LadyofHats
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Phospholipids_aqueous_solution_structures.svg
+  article: en:Micelle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.738Z

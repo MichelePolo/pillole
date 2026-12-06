@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quale percentuale di vermicompost ha dato i risultati migliori nell'esperimento?
   a: Il 30 per cento di vermicompost, con rese paragonabili a quelle terrestri.
+image_subjects:
+  - en:Vermicompost
+  - en:Compost
+image:
+  key: 71c3e038e8c3955be7e0c742.webp
+  w: 800
+  h: 557
+  credit: photography taken by Christophe.Finot
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Lombri-compostage.JPG
+  article: en:Vermicompost
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.116Z

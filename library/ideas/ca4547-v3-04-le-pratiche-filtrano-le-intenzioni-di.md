@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, uno scienziato che vuole far progredire la scienza dovrebbe evitare frode e minacce?
   a: Perché la pratica scientifica si regge sulla selezione di contributi eccellenti, e mezzi scorretti ne corromperebbero il funzionamento.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.681Z

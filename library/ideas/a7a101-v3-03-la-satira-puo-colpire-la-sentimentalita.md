@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Come usa Kalvach il genere del biglietto augurale nelle sue cartoline?
   a: Lo rovescia con ironia, deformando i soggetti rassicuranti in figure grottesche e satiriche.
+image_subjects:
+  - en:Rudolf Kalvach
+  - it:Cartolina
+  - en:Greeting card
+image:
+  key: fe89da38ab2895d329dfe429.webp
+  w: 800
+  h: 530
+  credit: Raysonho @ Open Grid Scheduler / Grid Engine
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:GreetingCards3.jpg
+  article: en:Greeting card
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.623Z

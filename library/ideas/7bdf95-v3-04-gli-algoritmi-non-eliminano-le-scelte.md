@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un algoritmo non è neutrale nella scelta dei risultati?
   a: Perché le scelte di valore su quali risultati mostrare e per quale scopo restano, anche se diventano meno visibili.
+image_subjects:
+  - en:Algorithmic bias
+  - en:Big data
+  - en:Filter bubble
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.449Z

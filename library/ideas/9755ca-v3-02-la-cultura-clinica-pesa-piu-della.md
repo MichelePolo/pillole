@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che cosa, secondo lo studio citato, distingue i paesi con molti parti vaginali dopo cesareo da quelli con pochi?
   a: Soprattutto la cultura del parto, cioè le convinzioni dei medici e l'idea di parto vaginale come prima opzione.
+image_subjects:
+  - it:Taglio cesareo
+  - en:Cesarean section
+  - it:Parto
+image_miss: "it:Taglio cesareo: immagine già usata da un'idea della stessa fonte · licenza non ammessa (FAL): Cesarian_the_moment_of_birth3.jpg · it:Parto: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.853Z

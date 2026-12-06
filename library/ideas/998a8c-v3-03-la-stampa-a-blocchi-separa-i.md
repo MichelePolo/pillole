@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Come si otteneva il colore nelle stampe ukiyo-e?
   a: Con l'incisione di più blocchi, ognuno dedicato a un colore, stampati in sequenza sulla stessa carta.
+image_subjects:
+  - it:Ukiyo-e
+  - it:Utagawa Hiroshige
+image_miss: "it:Ukiyo-e: immagine già usata da un'idea della stessa fonte · it:Utagawa Hiroshige: immagine già usata da 3 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.177Z

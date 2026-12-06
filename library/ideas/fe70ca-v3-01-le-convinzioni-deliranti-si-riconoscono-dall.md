@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Quali sono i tre aspetti che aiutano a distinguere un delirio da una convinzione comune?
   a: Il grado di convinzione e la capacità di considerare altre spiegazioni, la frequenza e intensità con cui la convinzione occupa la mente, e l'impatto sulla vita quotidiana.
+image_subjects:
+  - en:Delusion
+image_miss: "voce senza immagine libera: en:Delusion, e voce senza immagine libera: it:Delirio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.141Z

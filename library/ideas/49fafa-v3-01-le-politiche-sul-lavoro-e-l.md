@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché collegare insieme più tipi di dati aiuta a orientare le politiche sul lavoro?
   a: Perché permette di capire quali professioni cambiano davvero e dove servono corsi mirati, invece di una formazione generica uguale per tutti.
+image_subjects:
+  - it:Mercato del lavoro
+  - it:Istituto nazionale di statistica
+image:
+  key: 216ed435d413325bb0c92cc2.webp
+  w: 800
+  h: 600
+  credit: Aimaimyi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Job_Advertisement_Board_in_Shenzhen_-01.jpg
+  article: it:Mercato del lavoro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.924Z

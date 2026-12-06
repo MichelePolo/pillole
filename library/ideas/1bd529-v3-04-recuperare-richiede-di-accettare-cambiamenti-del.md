@@ -17,6 +17,8 @@ anchor_check: exact
 quiz:
   q: Perché recuperare dall'amenorrea sportiva è difficile anche sul piano psicologico?
   a: Perché richiede di accettare un possibile aumento di peso e un cambiamento della forma fisica, che molte atlete vivono come inaccettabili.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.385Z

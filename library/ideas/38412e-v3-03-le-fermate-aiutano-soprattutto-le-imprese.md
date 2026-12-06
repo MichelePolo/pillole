@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quali imprese traggono il beneficio maggiore dalla fermata secondo lo studio?
   a: Quelle inizialmente meno produttive, in particolare le piccole imprese e quelle nel quarto più basso della distribuzione di produttività.
+image_subjects:
+  - it:Alta velocità ferroviaria
+  - en:High-speed rail
+  - it:Stazione di Reggio Emilia Mediopadana
+image:
+  key: eb9f143552b55caf3cdf59fb.webp
+  w: 800
+  h: 533
+  credit: MaedaAkihiko
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:N700a-Mt.Fuji.jpg
+  article: en:High-speed rail
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.105Z

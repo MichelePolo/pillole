@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il principio di minimizzazione è importante nel recupero crediti?
   a: Perché far circolare meno dati riduce il rischio di perdite di riservatezza e di errori sul debitore.
+image_subjects:
+  - it:Recupero crediti
+  - it:Garante per la protezione dei dati personali
+  - it:Privacy
+image:
+  key: 1ecf3c4bd8379c76eafd4867.webp
+  w: 800
+  h: 543
+  credit: Olaf Meister
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Assicurazioni_Generali_in_Rom.jpg
+  article: it:Garante per la protezione dei dati personali
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.332Z

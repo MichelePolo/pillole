@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Secondo l'autore, cosa definisce l'intelligenza?
   a: La capacità di fare la cosa giusta in situazioni non familiari, senza che serva un pensiero di tipo umano.
+image_subjects:
+  - it:Intelligenza artificiale
+  - it:Intelligenza
+  - en:Chicken (animal)
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.571Z

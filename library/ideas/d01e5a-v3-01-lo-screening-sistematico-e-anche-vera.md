@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché lo screening sistematico può essere considerato un contributo scientifico?
   a: Perché ha portato a scoperte importanti, come l'artemisinina e il prontosil, anche quando è stato svolto da esseri umani.
+image_subjects:
+  - it:Artemisinina
+  - en:Penicillin
+  - it:Prontosil
+image:
+  key: 01244fbae1677c98f1416ea7.webp
+  w: 800
+  h: 903
+  credit: Fvasconcellos 23:05, 12 April 2007 (UTC)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Artemisinin_skeletal.svg
+  article: it:Artemisinina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.642Z

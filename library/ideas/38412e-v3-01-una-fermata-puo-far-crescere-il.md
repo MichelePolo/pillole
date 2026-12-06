@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo gli autori una fermata ad alta velocità non basta da sola a produrre sviluppo?
   a: Perché i benefici dipendono dalle condizioni locali, come il tessuto produttivo e l'accessibilità reale della stazione.
+image_subjects:
+  - it:Stazione di Reggio Emilia Mediopadana
+  - it:Alta velocità ferroviaria
+  - en:Reggio Emilia–Mediopadana railway station
+image:
+  key: e8e26cc9cdb79f6d178a6a16.webp
+  w: 800
+  h: 344
+  credit: Enrico Cartia
+  license: CC-BY-SA-2.0
+  page: https://en.wikipedia.org/wiki/File:Stazione_Mediopadana_alta_velocit%C3%A0_Reggio_Emilia_(15918560268).jpg
+  article: en:Reggio Emilia AV Mediopadana railway station
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.104Z

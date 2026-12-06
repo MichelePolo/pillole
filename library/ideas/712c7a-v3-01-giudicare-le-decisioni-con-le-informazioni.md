@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché giudicare una decisione passata solo con i dati successivi può essere scorretto?
   a: Perché chi decideva in un'emergenza aveva evidenze incomplete e non poteva conoscere ciò che si è scoperto dopo, quindi va valutata con le informazioni di allora.
+image_subjects:
+  - it:Senno di poi
+  - it:Processo decisionale
+  - it:Gestione delle emergenze
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.161Z

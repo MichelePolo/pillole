@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché anche un piccolo risparmio energetico è prezioso per una sonda come Voyager?
   a: Perché la potenza dei generatori cala costantemente nel tempo e i margini energetici sono ormai molto ridotti, quindi pochi watt possono prolungare la missione di anni.
+image_subjects:
+  - en:Radioisotope thermoelectric generator
+  - en:Voyager 1
+  - it:Plutonio
+image:
+  key: 4a5ae4bc5714d273432baa1a.webp
+  w: 576
+  h: 400
+  credit: "original JPG version: NASA recreated PNG version without compression artifacts in text labels: Nyq"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cutdrawing_of_an_GPHS-RTG.png
+  article: en:Radioisotope thermoelectric generator
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.390Z

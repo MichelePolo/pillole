@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è, secondo l'autore, tra libertà negativa e libertà sostanziale?
   a: La libertà negativa è assenza di vincoli e vale per pochi, mentre la libertà sostanziale dipende dall'accesso di tutti alle risorse materiali e sociali.
+image_subjects:
+  - it:Libertà
+  - en:Liberty
+image:
+  key: 3de48e8cd30f067715b41df3.webp
+  w: 800
+  h: 1200
+  credit: Coyau / Wikimedia Commons
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_-_Libert%C3%A9.jpg
+  article: it:Libertà
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.120Z

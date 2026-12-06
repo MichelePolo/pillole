@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, conviene cambiare sé stessi invece del contesto?
   a: Quando l'ambiente lavora contro di noi e non è realistico cambiarlo, allora è meglio modificare i propri desideri e le proprie strategie.
+image_subjects:
+  - it:Mario Juarez-Garcia
+  - en:Desert
+  - en:Adaptation
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.856Z

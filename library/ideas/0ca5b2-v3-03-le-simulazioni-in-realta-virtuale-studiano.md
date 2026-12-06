@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché i ricercatori hanno usato pesci virtuali che fuggivano senza alcuno stimolo minaccioso?
   a: Per verificare se i pesci reali si basassero davvero sui segnali dei compagni invece che sul rilevamento diretto della minaccia.
+image_subjects:
+  - en:Virtual reality
+  - en:Shoaling and schooling
+image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): Reality_check_ESA384313.jpg · en:Shoaling and schooling: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.896Z

@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché il monaco faticava ad abbandonare il testo anche dopo averne riconosciuto il pericolo?
   a: Perché la promessa di sapere rapido lo attirava così fortemente da rendere quasi impossibile rinunciarvi del tutto.
+image_subjects:
+  - en:Ars notoria
+  - en:Giovanni di Morigny
+image_miss: "voce inesistente: en:Ars notoria · voce inesistente: en:Giovanni di Morigny"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.700Z

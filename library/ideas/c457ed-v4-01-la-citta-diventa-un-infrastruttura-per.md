@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Che cosa significa, secondo Granata, che una città può perdere capacità di ospitare abitanti pur avendo lo stesso numero di case?
   a: Significa che le case diventano alloggi turistici sottratti all'abitare stabile, quindi restano sulla carta ma non ospitano più residenti.
+image_subjects:
+  - en:Overtourism
+  - en:Airbnb
+image:
+  key: 950660e8e38dd44507c27611.webp
+  w: 800
+  h: 600
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
+  article: en:Overtourism
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.170Z

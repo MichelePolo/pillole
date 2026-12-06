@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando, secondo Avempace, un corpo mosso con violenza si ferma?
   a: Quando la potenza motrice cessa di agire, per esaurimento, perché la causa scompare o perché il movimento è completo.
+image_subjects:
+  - it:Impetus
+  - en:Theory of impetus
+  - it:Moto (fisica)
+image:
+  key: 3df786d4610af7b4200a24aa.webp
+  w: 800
+  h: 776
+  credit: Paroll
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Traiettoria_freccia_da_arco.png
+  article: it:Teoria dell'impeto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.618Z

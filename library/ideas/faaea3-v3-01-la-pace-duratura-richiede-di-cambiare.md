@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autrice gli accordi di pace tradizionali non bastano a prevenire nuove guerre?
   a: Perché si concentrano sulla fine della violenza diretta senza trasformare le ingiustizie strutturali, economiche e sociali che hanno causato il conflitto.
+image_subjects:
+  - it:Johan Galtung
+  - it:Pace positiva
+  - it:Cooperativa
+image:
+  key: c3fa50f5fe61b00059319936.webp
+  w: 800
+  h: 1002
+  credit: Niccolò Caranti
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Johan_Galtung_-_Trento.JPG
+  article: it:Johan Galtung
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.790Z

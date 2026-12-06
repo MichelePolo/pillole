@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra la ricerca sul benessere dei bambini rispetto ai fattori legati alla nascita e alla struttura familiare?
   a: Che né il modo di nascere, né il numero dei genitori, il loro orientamento o se siano madri o padri predicono il benessere dei figli.
+image_subjects:
+  - it:Gestazione per altri
+  - it:Procreazione medicalmente assistita
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.998Z

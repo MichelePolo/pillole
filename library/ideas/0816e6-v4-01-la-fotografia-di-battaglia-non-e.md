@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'articolo, le fotografie di Letizia Battaglia non sono una registrazione neutrale della realtà?
   a: Perché la fotografa sollecita i soggetti e contribuisce con la sua presenza a determinare ciò che prende forma davanti all'obiettivo.
+image_subjects:
+  - it:Letizia Battaglia
+  - en:Letizia Battaglia
+  - it:Fotografia
+image:
+  key: 042adda5f3f9fed140cc8dff.webp
+  w: 800
+  h: 1283
+  credit: Tato Grasso
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Letizia_Battaglia_e_Franco_Zecchin.jpg
+  article: it:Letizia Battaglia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

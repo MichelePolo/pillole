@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché il ricordo di Simenon differisce dai fatti reali?
   a: Perché tratta i fatti come materia creativa da rimodellare, privilegiando l'efficacia narrativa.
+image_subjects:
+  - it:Georges Simenon
+image_miss: "it:Georges Simenon: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.191Z

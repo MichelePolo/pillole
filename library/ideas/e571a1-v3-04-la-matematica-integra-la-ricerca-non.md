@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il ruolo che il modello matematico può avere nella ricerca sull'Alzheimer secondo le autrici?
   a: Orientare la sperimentazione, suggerendo quali esperimenti e terapie meritano di essere provati, senza sostituire il lavoro di laboratorio e clinico.
+image_subjects:
+  - en:Mathematical modelling
+  - it:Alzheimer
+  - en:Alzheimer's disease
+image:
+  key: 6600d2aba36795d49c5decbb.webp
+  w: 800
+  h: 597
+  credit: G YassineMrabet Talk ✉
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Maxwell%27sEquations.svg
+  article: it:Modello matematico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.714Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra ciò che un segnale indica e ciò che un termine significa?
   a: Il segnale porta informazione su altro, come il fumo che indica il fuoco, mentre il termine ha un contenuto semantico proprio, come la parola fumo che significa fumo.
+image_subjects:
+  - en:Jerry Fodor
+  - en:Smoke
+image:
+  key: a02de05c1c7ce6b23a51e900.webp
+  w: 800
+  h: 579
+  credit: "© 2005 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ognisko_ubt_0126.jpeg
+  article: en:Smoke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.960Z

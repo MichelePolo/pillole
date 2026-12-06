@@ -17,6 +17,11 @@ anchor_check: exact
 quiz:
   q: Che cosa deve avere in mente chi scrive una digressione, secondo Peacham?
   a: Deve sapere in anticipo come si svilupperà la frase o la trama, così da poter tornare al filo principale.
+image_subjects:
+  - en:Henry Peacham
+  - it:Parentesi
+  - en:Parenthesis
+image_miss: "pagina di disambiguazione: en:Henry Peacham · it:Parentesi: immagine già usata da un'idea della stessa fonte · en:Parenthesis: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.825Z

@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, per un'app che incassa dalle transazioni, l'ottimizzazione del calcolo conta meno?
   a: Perché il costo del team di ingegneri domina quello dei sistemi, e il carico di calcolo per unità di ricavo è basso.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.905Z

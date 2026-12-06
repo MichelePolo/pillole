@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la stessa azienda può ottenere tassi di difetti diversi in paesi diversi?
   a: Perché le differenze culturali nel modo di lavorare pesano anche quando processi e incentivi sono gli stessi.
+image_subjects:
+  - it:Controllo di qualità
+  - en:Quality control
+  - it:Manifattura
+image:
+  key: 7f47d46330318fa6d2f4b3e9.webp
+  w: 798
+  h: 800
+  credit: Deutsche Fotothek‎
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
+  article: en:Quality control
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

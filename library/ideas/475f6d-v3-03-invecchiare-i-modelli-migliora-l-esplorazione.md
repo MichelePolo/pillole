@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'evoluzione regolarizzata elimina il modello più vecchio anche se è buono?
   a: Per evitare di restringere la ricerca troppo presto su soluzioni già buone e favorire l'esplorazione dello spazio.
+image_subjects:
+  - en:AmoebaNet
+  - en:Neural architecture search
+  - en:Evolutionary algorithm
+image:
+  key: 4ead6d4a1ae524ebb92200f5.webp
+  w: 640
+  h: 480
+  credit: Pasimi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Estimation_of_Distribution_Algorithm_animation.gif
+  article: en:Evolutionary algorithm
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

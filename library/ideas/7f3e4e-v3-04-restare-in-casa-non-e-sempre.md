@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché la permanenza di un anziano in una zona pericolosa non va letta automaticamente come ostinazione?
   a: Perché la casa custodisce abitudini, legami e ricordi, e spesso restare è l'unica possibilità concreta per la persona.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.862Z

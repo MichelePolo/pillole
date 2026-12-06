@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i campi elettrici molto intensi negli atomi esotici sono utili per la fisica?
   a: Perché permettono di mettere alla prova l'elettrodinamica quantistica in condizioni estreme che non si possono ottenere facilmente altrimenti.
+image_subjects:
+  - en:Exotic atom
+  - it:Elettrodinamica quantistica
+  - en:Quantum electrodynamics
+image:
+  key: afb36e1c5dfe1aaa765f7ebe.webp
+  w: 800
+  h: 500
+  credit: Joel Holdsworth ( Joelholdsworth )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Feynman_Diagram_Gluon_Radiation.svg
+  article: en:Quantum electrodynamics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

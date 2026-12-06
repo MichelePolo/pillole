@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale rischio segnala l'autore nel ricostruire la vita dei Neanderthal?
   a: Proiettare su di loro categorie e comportamenti propri di Homo sapiens, invece di limitarsi a ciò che i dati permettono di affermare.
+image_subjects:
+  - it:Uomo di Neanderthal
+  - en:Neanderthal
+image_miss: "it:Uomo di Neanderthal: immagine già usata da un'idea della stessa fonte · en:Neanderthal: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.120Z

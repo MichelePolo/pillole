@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è il vantaggio delle memorie personali per chi studia la storia della scienza?
   a: Permettono di chiarire questioni di priorità e fatti che altrimenti resterebbero confusi.
+image_subjects:
+  - en:Neuroscience
+  - en:Autobiography
+  - en:Scientific priority
+image:
+  key: ad2baa58e188e7cad27cbc6e.webp
+  w: 611
+  h: 715
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg
+  article: en:Neuroscience
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.096Z

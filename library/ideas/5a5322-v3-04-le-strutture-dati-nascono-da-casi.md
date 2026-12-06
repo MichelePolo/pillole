@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quali due criteri usava l'autore per decidere se inserire una nuova funzionalità in Redis?
   a: L'aderenza a casi d'uso reali e la coerenza con il design interno del sistema.
+image_subjects:
+  - en:Redis
+  - en:Salvatore Sanfilippo
+image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · en:Salvatore Sanfilippo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.146Z

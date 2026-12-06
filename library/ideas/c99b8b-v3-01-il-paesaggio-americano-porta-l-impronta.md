@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Secondo Lutz, che cosa ha influenzato il nostro senso della natura?
   a: Il petrolio, la ricchezza che ne deriva e le tecnologie stradali.
+image_subjects:
+  - it:Palisades Interstate Park
+  - en:Palisades Interstate Park
+  - it:Petrolio
+image:
+  key: 88cec7d5d9f03ebaedc95cc2.webp
+  w: 800
+  h: 600
+  credit: Mwanner at the English-language Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Kanawauke.jpg
+  article: en:Palisades Interstate Park Commission
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.688Z

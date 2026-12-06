@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Perché, secondo i critici citati, un risultato ottenuto con un potenziamento vale meno?
   a: Perché il valore di un'attività dipende anche dai processi che premia, e il potenziamento ne altera il percorso.
+image_subjects:
+  - en:Doping in sport
+image:
+  key: 19ea7cb3f6dccdc2bcce9452.webp
+  w: 800
+  h: 488
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Marathon_Hicks1904.jpg
+  article: it:Doping
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.299Z

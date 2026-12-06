@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il cambiamento dell'orrore cinematografico descritto nell'articolo?
   a: Dagli orrori dell'istituzione psichiatrica si passa a quelli di un mondo senza istituzioni e senza protezione pubblica.
+image_subjects:
+  - it:Cinema
+  - en:Ronald Reagan
+  - it:Ospedale psichiatrico
+image:
+  key: 6ae22fb0e26c488cbe6423d8.webp
+  w: 800
+  h: 1001
+  credit: Michael Evans
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg
+  article: en:Ronald Reagan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.851Z

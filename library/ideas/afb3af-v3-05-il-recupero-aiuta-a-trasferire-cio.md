@@ -20,6 +20,11 @@ quiz:
   a: Esercizi di recupero ampi, spiegazioni significative dei concetti e domande di complessità varia che richiedano inferenza.
 warnings:
   - corpo di 55 parole (60-120)
+image_subjects:
+  - en:Testing effect
+  - en:Transfer of learning
+  - en:Learning
+image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Transfer of learning · en:Learning: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.066Z

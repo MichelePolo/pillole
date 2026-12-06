@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo Mancuso è importante evitare l'analogia tra piante ed esseri umani?
   a: Perché attribuire alle piante sentimenti o pensieri umani può deformare la comprensione di capacità che vanno descritte nei loro termini.
+image_subjects:
+  - it:Stefano Mancuso
+  - it:Pianta
+  - it:Neurobiologia vegetale
+image:
+  key: 7b878716df3d6458c318819d.webp
+  w: 800
+  h: 800
+  credit: Editori Laterza
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Stefano_Mancuso_2018_Laterza.png
+  article: it:Stefano Mancuso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.306Z

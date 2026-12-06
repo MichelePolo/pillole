@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il Re del grano può far salire il prezzo del pane?
   a: Perché ha accumulato quasi tutto il grano sul mercato, e così può decidere a quale prezzo venderlo.
+image_subjects:
+  - en:A Corner in Wheat
+  - en:James Patten
+  - en:D. W. Griffith
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.137Z

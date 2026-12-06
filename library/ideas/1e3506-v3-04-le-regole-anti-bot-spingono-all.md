@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che effetto possono avere le politiche anti-bot sul comportamento degli ascoltatori?
   a: Possono spingerli a limitare spontaneamente i propri ascolti ripetuti per non essere penalizzati, anche quando sono legittimi.
+image_subjects:
+  - en:Spotify
+  - en:Internet bot
+  - en:Music streaming
+image:
+  key: f7a70a94d8305f0301247cc3.webp
+  w: 800
+  h: 1067
+  credit: Goombah
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg
+  article: en:Spotify
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

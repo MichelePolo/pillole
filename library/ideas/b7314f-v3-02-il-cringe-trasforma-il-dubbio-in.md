@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa fa il cringe con il dubbio che nasce quando un altro non sente come noi?
   a: Lo trasforma nell'assunto che l'altro manchi di una conoscenza che lo allineerebbe ai nostri sentimenti.
+image_subjects:
+  - en:Cringe
+  - en:Second-hand embarrassment
+image_miss: "pagina di disambiguazione: en:Cringe · voce senza immagine libera: en:Vicarious embarrassment"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.522Z

@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la Cina tende a fare più di quanto promette?
   a: Per proteggersi dagli scossoni del mercato energetico e mantenere un equilibrio tra aspettative interne ed esterne, senza impegnarsi in promesse troppo ambiziose.
+image_subjects:
+  - en:Paris Agreement
+  - en:Carbon intensity
+image_miss: "en:Paris Agreement: immagine già usata da 4 idee · en:Carbon intensity: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.797Z

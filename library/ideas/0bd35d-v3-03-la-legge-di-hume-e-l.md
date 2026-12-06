@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Che cosa afferma, in sintesi, la legge di Hume?
   a: Non si può ricavare un dovere da premesse che descrivono soltanto come stanno le cose.
+image_subjects:
+  - en:Is–ought problem
+  - en:David Hume
+image:
+  key: 58782bda11f0d0c2e47e0667.webp
+  w: 800
+  h: 970
+  credit: Allan Ramsay
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:David_Hume.jpg
+  article: en:Is–ought problem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.921Z

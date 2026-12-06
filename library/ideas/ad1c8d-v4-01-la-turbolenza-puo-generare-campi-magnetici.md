@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la turbolenza, pur essendo disordine, può far nascere un campo magnetico?
   a: Perché il moto turbolento mette in movimento le cariche elettriche, e le cariche in moto creano correnti e quindi campi magnetici.
+image_subjects:
+  - en:Plasma (physics)
+  - en:Magnetic field
+  - en:Turbulence
+image:
+  key: 05078900a46e1dd9d08272f0.webp
+  w: 800
+  h: 676
+  credit: U.S. Air Force photo by Edward Aspera Jr.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lightning3.jpg
+  article: en:Plasma (physics)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

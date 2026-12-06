@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché il titolo Language as Liberation non implica che ogni linguaggio sia già liberatorio?
   a: Perché il linguaggio diventa liberatorio solo se letto criticamente, mentre spesso nei testi analizzati non lo è.
+image_subjects:
+  - it:Toni Morrison
+  - en:Toni Morrison
+  - it:Scuola di Francoforte
+image:
+  key: 1ac990de42283be733c221cd.webp
+  w: 800
+  h: 599
+  credit: Jjshapiro di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:AdornoHorkheimerHabermasbyJeremyJShapiro2.png
+  article: it:Scuola di Francoforte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

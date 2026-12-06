@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché un dipinto con figure anonime può comunque documentare un'epoca?
   a: Perché le figure generiche, pur non ritraendo persone precise, incarnano i rapporti sociali e i valori di un momento storico preciso.
+image_subjects:
+  - it:Hendrick Avercamp
+  - en:Hendrick Avercamp
+image_miss: "immagine troppo piccola (250 px): Hendrick_Avercamp.jpg · immagine troppo piccola (250 px): Hendrick_Avercamp.jpg"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.324Z

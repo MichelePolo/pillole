@@ -20,6 +20,18 @@ quiz:
   a: Perché gli studi mostrano che le tecniche di regolarizzazione aiutano poco e nessuna è decisiva da sola, quindi non sono la causa principale.
 warnings:
   - corpo di 49 parole (60-120)
+image_subjects:
+  - en:Regularization (mathematics)
+  - en:Dropout (neural networks)
+  - en:Deep learning
+image:
+  key: 93ae35d44ccba594ba6e9483.webp
+  w: 800
+  h: 773
+  credit: Nicoguaro
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Regularization.svg
+  article: en:Regularization (mathematics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.257Z

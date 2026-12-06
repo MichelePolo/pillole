@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: In che cosa il parallelismo tensoriale differisce dal parallelismo a modello diviso per strati?
   a: Divide il calcolo di una singola operazione all'interno di uno strato, invece di assegnare interi strati a dispositivi diversi.
+image_subjects:
+  - en:Parallel computing
+  - en:Transformer (deep learning architecture)
+image_miss: "en:Parallel computing: immagine già usata da un'idea della stessa fonte · en:Transformer (deep learning architecture): immagine già usata da 5 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.096Z

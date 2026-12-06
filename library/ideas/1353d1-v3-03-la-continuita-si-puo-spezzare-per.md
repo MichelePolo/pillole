@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quale effetto ha, secondo il testo, l'incertezza sul tempo trascorso creata dalle ellissi?
   a: Lo spettatore condivide la disorientata condizione emotiva del personaggio.
+image_subjects:
+  - it:Anne-Marie Miéville
+  - en:Anne-Marie Miéville
+image_miss: "voce inesistente: it:Anne-Marie Miéville · voce senza immagine libera: en:Anne-Marie Miéville"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

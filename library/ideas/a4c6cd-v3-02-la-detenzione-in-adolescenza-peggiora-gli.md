@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quale effetto hanno, secondo il commento, i programmi di diversione nella comunità rispetto alla detenzione minorile?
   a: Si associano a tassi di recidiva più bassi, anche per reati violenti, e a esiti psicologici migliori rispetto alla detenzione.
+image_subjects:
+  - en:Juvenile detention
+  - en:Prison
+image:
+  key: 0ee1bf84760c680ff292f000.webp
+  w: 800
+  h: 600
+  credit: WhisperToMe ( WhisperToMe )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:HarrisCoJuvenileDetentionCenter.JPG
+  article: en:Youth detention center
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.464Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come mostra la ricerca sugli anoli che il comportamento può influenzare l'evoluzione?
   a: I lucertoloni si sono adattati al freddo prima con cambiamenti di comportamento, come esporsi al sole, e poi con cambiamenti anatomici che ne hanno favorito la sopravvivenza.
+image_subjects:
+  - it:Anolis
+  - it:Selezione naturale
+  - it:Martha Muñoz
+image:
+  key: e79fa97eaaa182bfb13636f0.webp
+  w: 800
+  h: 600
+  credit: PiccoloNamek
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Anolis_carolinensis.jpg
+  article: it:Anolis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

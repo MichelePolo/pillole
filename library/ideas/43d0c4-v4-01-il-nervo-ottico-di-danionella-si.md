@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa permette a Danionella di recuperare la vista dopo una lesione al nervo ottico?
   a: La rigenerazione degli assoni delle cellule gangliari della retina, che forma nuovi tratti nervosi.
+image_subjects:
+  - en:Danionella
+  - it:Danionella cerebrum
+image:
+  key: f69c10597a599e7d8548f6c1.webp
+  w: 800
+  h: 465
+  credit: Beta Mahatvaraj
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Danionella_priapus_(cropped).jpg
+  article: en:Danionella
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.431Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa può rivelare, secondo il podcast, l’osservazione dei processi di ragionamento?
   a: Come gli studenti apprendono, più del solo risultato finale.
+image_subjects:
+  - en:Formative assessment
+  - en:Mathematics education
+image:
+  key: c1dad09f2f8ad153cec01a22.webp
+  w: 800
+  h: 566
+  credit: U9000
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Formative_vs_Summative_Assessments.png
+  article: en:Formative assessment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.546Z

@@ -20,6 +20,9 @@ quiz:
   a: Aumentare la tassazione sui canoni liberi, così da accrescere la differenza fiscale tra le due tipologie.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Irpef
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Ibáñez, le pratiche anarchiche devono cambiare nel tempo?
   a: Perché combattono i domini specifici del loro tempo, che cambiano continuamente.
+image_subjects:
+  - it:Anarchismo
+  - it:Tomás Ibáñez
+  - en:Anarchism
+image:
+  key: 3349473377721d873ff620ba.webp
+  w: 800
+  h: 800
+  credit: Linuxerist , Froztbyte , Arcy
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Anarchy-symbol.svg
+  article: it:Anarchismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

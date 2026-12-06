@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché delegare a un agente la pianificazione del lavoro può essere un problema per lo studente?
   a: Perché le competenze di pianificazione, controllo e correzione si sviluppano praticandole, e delegarle sistematicamente impedisce di acquisirle.
+image_subjects:
+  - it:Funzioni esecutive
+  - en:Executive functions
+image:
+  key: bc4f8fb24b8a4792fe9281e9.webp
+  w: 800
+  h: 572
+  credit: Henry Vandyke Carter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg
+  article: en:Executive functions
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.334Z

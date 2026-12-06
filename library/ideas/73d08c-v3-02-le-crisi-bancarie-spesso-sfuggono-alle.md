@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il bail-in è stato usato così poco, secondo l'autore?
   a: Perché le procedure nazionali permettono aiuti pubblici e risparmiano ai governi la scelta dolorosa di colpire correntisti e obbligazionisti ordinari.
+image_subjects:
+  - it:Bail-in
+  - it:Unione bancaria europea
+  - it:Banca
+image_miss: "voce senza immagine libera: it:Salvataggio interno · voce senza immagine libera: it:Unione bancaria, e voce senza immagine libera: en:European banking union · it:Banca: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.333Z

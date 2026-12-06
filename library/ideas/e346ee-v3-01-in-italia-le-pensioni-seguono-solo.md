@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Su quale indicatore si basa la rivalutazione delle pensioni pubbliche italiane dal 1992?
   a: Sull'indice dei prezzi al consumo (Foi) stimato dall'Istat, non sulla produttività dei lavoratori attivi.
+image_subjects:
+  - it:Pensione
+  - it:Istituto nazionale di statistica
+  - it:Indice dei prezzi al consumo
+image:
+  key: e4f4b827fe57b8d240dabdc0.webp
+  w: 800
+  h: 406
+  credit: HudecEmil
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Consumer_price_index_2024_relative_to_2010.svg
+  article: en:Consumer price index
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

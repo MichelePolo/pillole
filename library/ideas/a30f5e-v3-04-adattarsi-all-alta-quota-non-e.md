@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché avere antenati dell'altopiano non basta a possedere tutte le varianti genetiche per vivere in alta quota?
   a: Perché l'adattamento è fatto di varianti distinte, che possono essere presenti o assenti indipendentemente dall'ascendenza complessiva.
+image_subjects:
+  - en:High-altitude adaptation in humans
+  - en:Tibetan Plateau
+  - en:Ladakh
+image:
+  key: 00db3167b0797a82a976020f.webp
+  w: 800
+  h: 403
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg
+  article: en:Tibetan Plateau
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.532Z

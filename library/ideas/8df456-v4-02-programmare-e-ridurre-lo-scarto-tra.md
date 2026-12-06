@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, l'essenza della programmazione?
   a: Trasferire le idee dalla mente alla macchina riducendo lo scarto tra ciò che si vuole e ciò che la macchina esegue.
+image_subjects:
+  - en:Debugging
+  - it:Debugging
+  - en:Computer programming
+image:
+  key: 256f3684368e7c2d45eeb9c8.webp
+  w: 800
+  h: 533
+  credit: Matthew (WMF)
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg
+  article: it:Debugging
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.341Z

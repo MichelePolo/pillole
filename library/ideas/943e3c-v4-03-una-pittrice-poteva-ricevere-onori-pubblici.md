@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la commissione ricevuta da Ginevra Cantofoli era considerata eccezionale?
   a: Perché per una donna del Seicento era quasi inaudito ricevere una pala d'altare con una processione e una benedizione.
+image_subjects:
+  - it:Basilica di San Giacomo Maggiore
+  - it:Ginevra Cantofoli
+  - en:Ginevra Cantofoli
+image:
+  key: 4a08c48421c064b94b554a74.webp
+  w: 800
+  h: 533
+  credit: Mongolo1984
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Piazza_Rossini_(Bologna)_01.jpg
+  article: it:Basilica di San Giacomo Maggiore
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.844Z

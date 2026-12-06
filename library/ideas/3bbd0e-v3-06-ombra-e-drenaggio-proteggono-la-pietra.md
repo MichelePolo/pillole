@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un idrorepellente può peggiorare il danno da sali nella pietra?
   a: Perché l'acqua continua a evaporare sotto lo strato trattato, e il sale si deposita e cristallizza lì, fratturando la superficie.
+image_subjects:
+  - it:Efflorescenza
+  - en:Efflorescence
+  - en:Sodium sulfate
+image:
+  key: e53d6cd568ecb007b1f9e062.webp
+  w: 800
+  h: 600
+  credit: Achim Hering
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Robert_moses_secondary_efflorescence_2.jpg
+  article: en:Efflorescence
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

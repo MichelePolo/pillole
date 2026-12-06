@@ -20,6 +20,17 @@ quiz:
   a: Uno squilibrio che attribuisce a qualcuno poteri maggiori e impunità, mentre all'altro non è concesso lo stesso margine.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Donald Trump
+  - en:Donald Trump
+image:
+  key: 5ad8cd8f69feab1f0ad6f827.webp
+  w: 800
+  h: 1000
+  credit: Daniel Torok
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg
+  article: it:Donald Trump
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.948Z

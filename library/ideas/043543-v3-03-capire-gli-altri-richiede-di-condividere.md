@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché secondo Schutz è più facile comprendere un coetaneo presente di persona che un anonimo lontano nel tempo?
   a: Perché chi condivide tempo e spazio partecipa del flusso di coscienza altrui e può correggere subito l'interpretazione, mentre con gli altri occorre inferire da lettere o resoconti.
+image_subjects:
+  - it:Alfred Schutz
+  - en:Alfred Schutz
+image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.141Z

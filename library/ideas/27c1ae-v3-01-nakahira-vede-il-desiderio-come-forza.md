@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, il tema più ricorrente nei film di Nakahira Kō?
   a: La forza erotica e spesso distruttiva della passione, che i personaggi non riescono a controllare.
+image_subjects:
+  - it:Kō Nakahira
+  - en:Kō Nakahira
+image:
+  key: 13b9f96f85675407cec0f1cf.webp
+  w: 800
+  h: 943
+  credit: 森脇文庫 撮影者不明
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:K%C5%8D_Nakahira01.jpg
+  article: it:Kō Nakahira
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.806Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché l'autorità descritta nelle società studiate si può definire accumulata?
   a: Perché si costruisce nel corso di decenni su reti familiari e conoscenze, e dipende dalla fiducia altrui.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.392Z

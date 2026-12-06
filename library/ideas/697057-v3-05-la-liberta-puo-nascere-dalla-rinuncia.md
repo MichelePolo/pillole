@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, lo stile di vita francescano era un'alternativa radicale?
   a: Perché rinunciava alla ricchezza e offriva grande libertà in un'epoca di forti disuguaglianze.
+image_subjects:
+  - it:Francesco d'Assisi
+  - it:Ordine dei frati minori
+  - en:Franciscans
+image:
+  key: 510b1cce55466ee0d21abd13.webp
+  w: 735
+  h: 1024
+  credit: Parzi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg
+  article: it:Francesco d'Assisi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.978Z

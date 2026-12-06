@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale funzione attribuisce alle lacrime il Control-Arousal Signal Model?
   a: "Una funzione interpersonale: segnalare agli altri che le nostre risorse non bastano per un momento."
+image_subjects:
+  - it:Pianto
+  - en:Crying
+  - it:Emozione
+image:
+  key: 79fb277bf78a326a59988647.webp
+  w: 800
+  h: 600
+  credit: Laci3
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Dolorosa,_de_Pedro_de_Mena_-_Real_Monasterio_de_San_Joaqu%C3%ADn_y_Santa_Ana_-_Valladolid_(10).jpg
+  article: it:Pianto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

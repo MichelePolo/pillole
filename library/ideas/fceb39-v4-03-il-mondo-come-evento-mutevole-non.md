@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Come guardavano il mondo molti artisti giapponesi del tempo di Hiroshige?
   a: Come un evento mutevole, in cui luce e stagioni cambiano, e non come un'esperienza costante.
+image_subjects:
+  - it:Utagawa Hiroshige
+  - it:Impressionismo
+image:
+  key: 9c06bdceecdbc8af1618255e.webp
+  w: 800
+  h: 621
+  credit: Claude Monet
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+  article: it:Impressionismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.088Z

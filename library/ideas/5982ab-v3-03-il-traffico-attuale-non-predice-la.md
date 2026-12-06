@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché un'analisi statica del traffico può essere fuorviante nei mercati digitali?
   a: Perché non considera come un canale dominante possa spostare gli utenti nel tempo, erodendo i concorrenti anche se oggi la loro quota sembra piccola.
+image_subjects:
+  - en:Yelp
+  - en:Google Search
+image:
+  key: 489c7494edc88c9b4d5df6d7.webp
+  w: 800
+  h: 323
+  credit: Yelp, Inc.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Yelp_Logo.svg
+  article: en:Yelp
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.546Z

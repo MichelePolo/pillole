@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale vantaggio e quale rischio presenta un'azione climatica svolta da coalizioni volontarie?
   a: Il vantaggio è agire senza attendere ogni produttore di petrolio; il rischio è lasciare ai margini i Paesi con meno risorse.
+image_subjects:
+  - en:Multilateralism
+  - en:Conference of the Parties
+image_miss: "voce senza immagine libera: en:Multilateralism, e voce senza immagine libera: it:Multilateralismo · pagina di disambiguazione: en:Conference of the Parties"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.620Z

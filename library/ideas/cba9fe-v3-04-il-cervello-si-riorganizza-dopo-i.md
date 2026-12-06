@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: In che modo la plasticità aiuta a recuperare dopo un danno cerebrale?
   a: Riorganizzando o spostando la funzione compromessa, oppure sostituendola con strategie comportamentali apprese.
+image_subjects:
+  - it:Plasticità sinaptica
+  - it:Neuroplasticità
+  - it:Cervello
+image:
+  key: c40f294f9d7b4fa3ddac1673.webp
+  w: 402
+  h: 466
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Human_brain.png
+  article: it:Cervello
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.394Z

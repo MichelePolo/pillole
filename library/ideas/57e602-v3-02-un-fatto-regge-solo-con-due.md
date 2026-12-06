@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché Ramljak richiede almeno due testimoni per ogni affermazione?
   a: Perché un ricordo isolato può essere sbagliato, parziale o interessato, e la conferma incrociata aiuta a distinguere il probabile dal semplice racconto.
+image_subjects:
+  - it:Ivan Ramljak
+  - en:Documentary film
+  - it:Documentario
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.841Z

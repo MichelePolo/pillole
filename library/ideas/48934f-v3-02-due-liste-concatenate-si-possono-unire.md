@@ -20,6 +20,10 @@ quiz:
   a: Perché il buffer era una lista concatenata, che si può unire a un'altra lista in tempo costante.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Linked list
+  - en:Redis
+image_miss: "voce senza immagine libera: en:Linked list, e voce senza immagine libera: it:Lista concatenata · voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.276Z

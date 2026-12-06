@@ -20,6 +20,18 @@ quiz:
   a: Ispezionare le modifiche introdotte dai nuovi commit e identificare quali parti potrebbero essere influenzate.
 warnings:
   - titolo di 9 parole (max 8)
+image_subjects:
+  - en:Regression testing
+  - it:Test di regressione
+  - en:Version control
+image:
+  key: c60cb969f7f7f4dcd84953fb.webp
+  w: 800
+  h: 1964
+  credit: "Revision_controlled_project_visualization.svg : * Subversion_project_visualization.svg : Traced by User:Stannered , o…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
+  article: it:Controllo versione
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.338Z

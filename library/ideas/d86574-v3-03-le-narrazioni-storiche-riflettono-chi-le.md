@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché il restauro della casa Varner-Hogg ha lasciato fuori la storia della schiavitù?
   a: Perché la curatrice aveva scelto di escluderla, basandosi sull'idea errata che non interessasse agli afroamericani.
+image_subjects:
+  - en:Varner–Hogg Plantation State Historic Site
+  - it:Piantagione
+  - it:Schiavitù negli Stati Uniti d'America
+image:
+  key: 254e9faaf74659439445ed87.webp
+  w: 800
+  h: 551
+  credit: Renelibrary
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:VarnerHoggHouse_(1_of_1).jpg
+  article: en:Varner–Hogg Plantation State Historic Site
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

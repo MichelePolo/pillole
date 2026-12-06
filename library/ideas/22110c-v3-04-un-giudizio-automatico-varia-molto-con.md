@@ -20,6 +20,11 @@ quiz:
   a: Perché la stessa valutazione può cambiare tra ripetizioni e tra modelli di valutazione, producendo esiti sbagliati in una quota rilevante dei casi.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Large language model
+  - it:Modello linguistico di grandi dimensioni
+  - en:Automated essay scoring
+image_miss: "en:Large language model: immagine già usata da 40 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 40 idee · voce senza immagine libera: en:Automated essay scoring"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.763Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Da che cosa dipende soprattutto il successo di un modello di meta-learning basato su metriche?
   a: Dipende dalla capacità di apprendere una buona funzione di similarità, quindi una buona rappresentazione dei dati.
+image_subjects:
+  - en:Few-shot learning
+  - en:Siamese neural network
+  - en:Embedding
+image_miss: "en:Few-shot learning: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Siamese neural network · voce senza immagine libera: en:Embedding, e voce senza immagine libera: it:Immersione (matematica)"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.333Z

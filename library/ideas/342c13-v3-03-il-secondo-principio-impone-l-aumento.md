@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché un sistema isolato non riduce spontaneamente la propria entropia?
   a: Perché le configurazioni disordinate sono le più probabili, quindi l'entropia può solo aumentare o restare costante.
+image_subjects:
+  - en:Second law of thermodynamics
+  - it:Entropia
+  - en:Entropy
+image_miss: "en:Second law of thermodynamics: immagine già usata da un'idea della stessa fonte · it:Entropia: immagine già usata da un'idea della stessa fonte · en:Entropy: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.134Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché due studi sull'AI e il lavoro possono dare risultati molto diversi pur essendo corretti?
   a: Perché misurano aspetti diversi, come l'esposizione potenziale delle attività, i salari, l'uso effettivo o le adozioni dichiarate.
+image_subjects:
+  - en:ChatGPT
+  - it:Mercato del lavoro
+image:
+  key: baff511bc14ce8b225be3e5d.webp
+  w: 800
+  h: 793
+  credit: OpenAI
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
+  article: en:ChatGPT
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.924Z

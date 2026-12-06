@@ -20,6 +20,11 @@ anchor_check: near
 quiz:
   q: In che modo il film di Watson e Webber si rapporta al racconto di Poe?
   a: Non ne riprende la trama ma cerca di trasmettere la stessa atmosfera di sogno spezzato e claustrofobia, traducendola in linguaggio visivo.
+image_subjects:
+  - en:The Fall of the House of Usher
+  - en:Edgar Allan Poe
+  - it:Edgar Allan Poe
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.002Z

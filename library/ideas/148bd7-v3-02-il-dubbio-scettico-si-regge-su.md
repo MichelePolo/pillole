@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché l'argomento scettico cartesiano mette in crisi la chiusura epistemica?
   a: Perché, se la chiusura vale, dal sapere di avere le mani seguirebbe il sapere di non essere un cervello in una vasca, che non sembra conoscibile.
+image_subjects:
+  - en:Brain in a vat
+  - en:René Descartes
+image:
+  key: d3c8c1f6e6b9f640c09a7739.webp
+  w: 800
+  h: 646
+  credit: "Original: Alexander Wivel Vector: Pduive23"
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Braininvat.svg
+  article: en:Brain in a vat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.740Z

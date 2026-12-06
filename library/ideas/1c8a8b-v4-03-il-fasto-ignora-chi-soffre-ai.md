@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa mostrano le ali del trittico Metropolis in contrasto con il pannello centrale?
   a: Reduci di guerra e persone emarginate, che il centro festoso non mostra.
+image_subjects:
+  - en:Metropolis (Otto Dix)
+  - it:Otto Dix
+  - en:Otto Dix
+image_miss: "voce inesistente: en:Metropolis (Otto Dix) · it:Otto Dix: immagine già usata da un'idea della stessa fonte · en:Otto Dix: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.163Z

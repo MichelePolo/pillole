@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la sicurezza di un consiglio medico generato dall'AI non può essere lasciata al giudizio del paziente?
   a: Perché i pazienti faticano a distinguere i consigli corretti da quelli sbagliati e possono fidarsi anche di quelli dannosi.
+image_subjects:
+  - it:Diabete
+  - en:Artificial intelligence in healthcare
+image:
+  key: 892e5ebf41d2f6f918ea6d5b.webp
+  w: 800
+  h: 1053
+  credit: Setzner1337
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:X-ray_of_hand,_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg
+  article: en:Artificial intelligence in healthcare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rese notevole la carriera di Elisabetta Sirani nonostante le barriere sociali?
   a: Aprì una scuola per artiste e completò oltre cento dipinti, pur con limiti imposti alle donne.
+image_subjects:
+  - it:Elisabetta Sirani
+  - en:Elisabetta Sirani
+  - it:Pittura barocca
+image:
+  key: a079457138145f03b2ada7f4.webp
+  w: 595
+  h: 861
+  credit: Da Elisabetta Sirani
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Siraniportrait_stich.JPG
+  article: it:Elisabetta Sirani
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.843Z

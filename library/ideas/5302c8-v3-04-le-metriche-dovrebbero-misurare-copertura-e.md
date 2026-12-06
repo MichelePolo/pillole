@@ -17,6 +17,9 @@ anchor_check: exact
 quiz:
   q: Perché l'autore propone di valutare i sistemi con una coppia di misure invece di un solo punteggio?
   a: Perché un punteggio unico nasconde il compromesso tra quanto ampio è l'ambito coperto e quanto il sistema è affidabile in quell'ambito.
+image_subjects:
+  - en:Benchmark (computing)
+image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.948Z

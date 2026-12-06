@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che cosa dovrebbe contenere, secondo l'autore, un file DESIGN.md per ogni struttura dati?
   a: Una descrizione in linguaggio umano delle idee che la struttura contiene, dei trucchi implementativi e del suo progetto.
+image_subjects:
+  - en:Software design
+  - en:Salvatore Sanfilippo
+image_miss: "voce senza immagine libera: en:Software design, e voce senza immagine libera: it:Progettazione (ingegneria del software) · en:Salvatore Sanfilippo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.116Z

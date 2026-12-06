@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Perché lasciare fuori la vita privata di un personaggio può aumentarne l'interesse?
   a: Perché lo spettatore resta con domande aperte e il desiderio di saperne di più.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.713Z

@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, contrastare la propaganda sulle piattaforme digitali è così difficile?
   a: Perché le piattaforme permettono una diffusione rapidissima e le camere dell'eco fanno sì che molte persone ricevano solo la stessa versione dei fatti.
+image_subjects:
+  - it:Propaganda
+  - en:Propaganda
+image:
+  key: 7e5d624e53f2697570087334.webp
+  w: 800
+  h: 1195
+  credit: Eybl, Plakatmuseum Wien/Wikimedia Commons
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg
+  article: it:Propaganda
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.944Z

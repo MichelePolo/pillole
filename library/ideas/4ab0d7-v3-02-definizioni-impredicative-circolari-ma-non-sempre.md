@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra autoapplicazione e definizione impredicativa secondo la fonte?
   a: L'autoapplicazione è vietata dalla teoria dei tipi semplici, mentre le definizioni impredicative, che quantificano su una totalità, sono ammesse pur restando circolari.
+image_subjects:
+  - en:Bertrand Russell
+  - it:Paradosso di Russell
+  - en:Type theory
+image:
+  key: aaad792ed5a7631703a4dfd0.webp
+  w: 640
+  h: 800
+  credit: Bassano Ltd
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Bertrand_Russell_in_1936.jpg
+  article: en:Bertrand Russell
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.140Z

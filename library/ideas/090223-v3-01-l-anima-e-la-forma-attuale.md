@@ -19,6 +19,17 @@ anchor_check: near
 quiz:
   q: Perché, per Aristotele, chiedersi se anima e corpo siano una cosa sola non è una domanda particolarmente urgente?
   a: Perché anima e corpo stanno nello stesso rapporto di forma e materia che lega la forma di una statua al bronzo, e in quel quadro la domanda sull'unità non si pone in modo speciale.
+image_subjects:
+  - it:De anima
+  - it:Aristotele
+image:
+  key: ae12ded34ae68a69c7f863f0.webp
+  w: 360
+  h: 560
+  credit: Johannes Buridanus
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aristotelis_De_anima.jpg
+  article: it:Sull'anima (Aristotele)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.536Z

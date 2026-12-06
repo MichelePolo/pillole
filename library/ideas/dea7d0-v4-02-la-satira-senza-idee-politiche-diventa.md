@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende una provocazione satirica più di un semplice spettacolo?
   a: Una chiara consapevolezza politica, cioè una visione forte di ciò che si critica e del perché.
+image_subjects:
+  - it:Giullare
+  - it:Satira
+  - en:Satire
+image:
+  key: 95ad2c97665eb877849487bf.webp
+  w: 800
+  h: 1036
+  credit: Diego Velázquez
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_El_Buf%C3%B3n_Calabacillas_(Museo_del_Prado,_1636-37).jpg
+  article: it:Giullare
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

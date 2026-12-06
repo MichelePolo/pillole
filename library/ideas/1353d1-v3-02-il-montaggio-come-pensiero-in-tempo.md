@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché i film del periodo collaborativo di Godard e Miéville appaiono come un pensiero in atto?
   a: Perché sembrano costruiti mentre i registi riflettono attraverso immagini e suoni, con voci fuori campo e associazioni visive.
+image_subjects:
+  - it:Jean-Luc Godard
+  - en:Jean-Luc Godard
+image:
+  key: 646c614f8eb652803d22f4d6.webp
+  w: 600
+  h: 800
+  credit: Gary Stevens
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jean-Luc_Godard_at_Berkeley,_1968.jpg
+  article: it:Jean-Luc Godard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

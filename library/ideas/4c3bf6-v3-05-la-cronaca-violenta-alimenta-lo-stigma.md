@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa dicono le evidenze sul rapporto tra disturbi mentali gravi e violenza?
   a: Le persone con disturbi mentali gravi sono più spesso vittime di violenza che autori di violenza.
+image_subjects:
+  - it:Stigma (sociologia)
+  - it:Salute mentale
+  - it:Cronaca nera
+image_miss: "voce senza immagine libera: it:Stigmatizzazione (scienze sociali), e immagine non adatta a tutti (Category:Bisexual community): Social_Stigma_and_Discrimination_against_Bisexuals.jpg · licenza non ammessa (Attribution): The_prevalence_of_mental_illness_is_higher_in_more_unequal_rich_countries.jpg · voce senza immagine libera: it:Cronaca (giornalismo)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.706Z

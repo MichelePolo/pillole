@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Quali sono le tre vie per la conoscenza di sé che, secondo Boghossian, falliscono?
   a: L'osservazione interiore non coglie gli stati relazionali, mentre inferenza e nulla non danno un accesso davvero privilegiato.
+image_subjects:
+  - en:Self-knowledge (philosophy)
+image_miss: "en:Self-knowledge (philosophy): immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.366Z

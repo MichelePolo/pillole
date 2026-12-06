@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quali esperienze artistiche precedenti resero possibile l'impressionismo?
   a: Il Romanticismo e il Realismo, che avevano già rotto con la tradizione accademica.
+image_subjects:
+  - it:Romanticismo
+  - it:Realismo (arte)
+image:
+  key: 3255ba47d1e1276248975f92.webp
+  w: 800
+  h: 997
+  credit: Francesco Hayez
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:El_Beso_(Pinacoteca_de_Brera,_Mil%C3%A1n,_1859).jpg
+  article: it:Romanticismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.245Z

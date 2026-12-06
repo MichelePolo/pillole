@@ -20,6 +20,11 @@ quiz:
   a: Perché dipendeva dalla composizione del team e dal miglioramento delle decisioni locali, difficili da quantificare con calcoli semplici o sperimentazioni.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - it:Dracunculosi
+  - it:Eradicazione della dracunculosi
+  - it:Organizzazione Mondiale della Sanità
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.927Z

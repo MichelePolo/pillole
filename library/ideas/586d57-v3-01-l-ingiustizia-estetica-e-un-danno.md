@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa si intende per ingiustizia estetica nel testo?
   a: È il trattamento ingiusto di una persona basato sul suo aspetto esteriore, che la fa considerare meno degna di rispetto e considerazione.
+image_subjects:
+  - en:Homelessness
+  - en:Aesthetics
+  - en:Social exclusion
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.949Z

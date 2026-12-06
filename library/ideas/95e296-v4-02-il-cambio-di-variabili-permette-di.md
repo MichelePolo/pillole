@@ -18,6 +18,9 @@ anchor_check: near
 quiz:
   q: Che cosa serve per calcolare la densità di una variabile ottenuta da un'altra con una trasformazione invertibile?
   a: Serve la densità della variabile originale moltiplicata per il valore assoluto del determinante dello Jacobiano dell'inversa.
+image_subjects:
+  - en:Jacobian matrix and determinant
+image_miss: "voce senza immagine libera: en:Jacobian matrix and determinant, e voce senza immagine libera: it:Matrice jacobiana"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.156Z

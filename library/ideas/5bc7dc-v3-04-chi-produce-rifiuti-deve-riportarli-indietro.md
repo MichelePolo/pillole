@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quale principio ispira l'idea di riportare indietro ciò che si porta in un parco?
   a: Chi introduce un oggetto in un ambiente condiviso è responsabile di rimuoverlo al termine del suo uso.
+image_subjects:
+  - en:Space debris
+  - en:Satellite
+  - en:Outer space
+image:
+  key: 16d0fdbcea7d2ab83912ce5d.webp
+  w: 755
+  h: 838
+  credit: NASA
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite_(cropped).jpg
+  article: en:Space debris
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.673Z

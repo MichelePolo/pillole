@@ -21,6 +21,18 @@ quiz:
   a: Solo un altoparlante, un microfono e una qualche forma di comunicazione tra dispositivi.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - en:BeepBeep (ranging)
+  - it:Microfono
+  - it:Altoparlante
+image:
+  key: c40b2b1e5f7efcb1eb7b201b.webp
+  w: 800
+  h: 1246
+  credit: Michielderoo
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Various-microphones.JPG
+  article: it:Microfono
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.487Z

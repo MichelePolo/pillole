@@ -19,6 +19,8 @@ anchor_check: exact
 quiz:
   q: Quando uno studio che non trova rischi può essere usato per rassicurare?
   a: Solo quando ha potenza statistica adeguata, buona ricostruzione delle esposizioni e dati sanitari di qualità, altrimenti le basi per rassicurare sono deboli.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.159Z

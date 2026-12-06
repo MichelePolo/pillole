@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché un autore potrebbe far parlare degli edifici invece di esprimere direttamente un'opinione?
   a: Perché il ventriloquio attraverso gli edifici permette di criticare o satireggiare senza esporre apertamente il proprio nome e le proprie posizioni.
+image_subjects:
+  - en:Church of Saint Eleftherios
+  - en:Athens
+  - en:Little Metropolis
+image:
+  key: 44da5b013009571fba0c3942.webp
+  w: 800
+  h: 450
+  credit: Andrew Parlette
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg
+  article: en:Athens
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.047Z

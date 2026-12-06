@@ -21,6 +21,11 @@ quiz:
   a: Esempi interessanti, né troppo facili né troppo difficili.
 warnings:
   - titolo di 13 parole (avviso oltre 10)
+image_subjects:
+  - en:Curriculum learning
+  - it:Yoshua Bengio
+  - en:Reinforcement learning
+image_miss: "voce senza immagine libera: en:Curriculum learning · immagine troppo piccola (278 px): Yoshua_Bengio_2019_(cropped).jpg · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.470Z

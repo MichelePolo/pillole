@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Quale rischio corre un romanzo che si propone apertamente di fare politica?
   a: Trasformarsi in un romanzo a tesi o in populismo, semplificando la realtà e piegandola alle intenzioni dell'autore.
+image_subjects:
+  - it:Letteratura impegnata
+  - it:Silvia Dai Pra'
+  - it:Romanzo a tesi
+image_miss: "voce inesistente: it:Letteratura impegnata · voce inesistente: it:Silvia Dai Pra' · voce inesistente: it:Romanzo a tesi"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

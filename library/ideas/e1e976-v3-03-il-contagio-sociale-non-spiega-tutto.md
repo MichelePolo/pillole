@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale alternativa al contagio sociale propone l'autore per spiegare l'aumento di identificazioni trans?
   a: "La maggiore visibilità: persone che prima erano costrette a nascondersi ora possono esprimere la propria identità."
+image_subjects:
+  - en:Transgender
+  - en:Mass psychogenic illness
+  - en:Social contagion
+image:
+  key: 902067dfbb7ee35e4c12ae3e.webp
+  w: 800
+  h: 480
+  credit: SVG file Dlloyd based on Monica Helms design
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg
+  article: en:Transgender
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

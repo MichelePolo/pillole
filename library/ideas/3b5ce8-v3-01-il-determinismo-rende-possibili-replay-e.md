@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché una simulazione di gioco deve essere deterministica per supportare il replay?
   a: Perché deve riprodurre esattamente la stessa partita a partire dagli stessi input, senza divergenze tra un calcolo e l'altro.
+image_subjects:
+  - en:Real-time strategy
+  - en:Multiplayer video game
+image:
+  key: 25ee967bd9d7bce0384e2914.webp
+  w: 800
+  h: 511
+  credit: Nessun autore leggibile automaticamente. Jonnylinuxnerd presunto (secondo quanto affermano i diritti d'autore).
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:KBattleship_Screenshot.png
+  article: it:Multigiocatore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

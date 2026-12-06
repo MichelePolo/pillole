@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Perché la significatività statistica non basta a stabilire se un rischio è reale?
   a: Perché un risultato significativo può non avere una causa comune e uno non significativo può celare un rischio reale non rilevato dallo studio.
+image_subjects:
+  - en:Statistical significance
+image_miss: "voce senza immagine libera: en:Statistical significance, e voce senza immagine libera: it:Significatività"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.157Z

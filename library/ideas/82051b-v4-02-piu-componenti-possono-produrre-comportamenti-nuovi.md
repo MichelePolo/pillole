@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché conoscere le singole parti di un sistema non basta a spiegarlo nel suo insieme?
   a: Perché a grandi salti di scala compaiono comportamenti collettivi che richiedono concetti assenti al livello delle singole parti.
+image_subjects:
+  - en:More is different
+  - it:Philip Warren Anderson
+  - it:Termodinamica
+image:
+  key: b02d46096f8c9246c56c110d.webp
+  w: 800
+  h: 353
+  credit: Eric Gaba ( Sting - fr:Sting )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
+  article: en:Thermodynamics
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.261Z

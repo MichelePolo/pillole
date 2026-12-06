@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa cerca di ottenere Borromini guidando la luce attraverso lo spazio nelle sue architetture?
   a: Far percepire qualcosa che non si coglie semplicemente guardando, andando oltre l'apparenza.
+image_subjects:
+  - it:Francesco Borromini
+  - it:San Carlo alle Quattro Fontane
+  - it:Sant'Ivo alla Sapienza
+image:
+  key: df1099137bb6813523fd2e55.webp
+  w: 800
+  h: 1151
+  credit: Architas
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg
+  article: it:Chiesa di San Carlo alle Quattro Fontane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.033Z

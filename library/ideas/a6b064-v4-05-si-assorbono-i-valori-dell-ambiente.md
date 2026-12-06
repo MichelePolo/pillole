@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la scelta del primo ambiente di lavoro è importante?
   a: Perché i valori che si respirano lì si assorbono e restano anche quando si cambia lavoro.
+image_subjects:
+  - it:Ambiente di lavoro
+  - en:Workplace
+  - it:Lavoro
+image:
+  key: 83f1f05f337d8ff4c2b23f19.webp
+  w: 800
+  h: 1113
+  credit: Lewis Hine
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg
+  article: it:Lavoro
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.393Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché le dune di Terra e Marte possono formarsi con meccanismi simili nonostante le differenze tra i due pianeti?
   a: Perché il processo dipende da sedimenti non cementati abbondanti e da venti la cui frequenza diminuisce all'aumentare dell'intensità, condizioni presenti su entrambi.
+image_subjects:
+  - it:Duna
+  - en:Dune
+  - it:Marte
+image:
+  key: cf99db9dd5a39c7cefe40a64.webp
+  w: 800
+  h: 440
+  credit: Himarerme
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas.jpg
+  article: en:Dune
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.940Z

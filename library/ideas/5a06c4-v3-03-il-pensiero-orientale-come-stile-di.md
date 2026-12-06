@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: In che cosa differisce la filosofia orientale, secondo il testo, da quella occidentale?
   a: La filosofia orientale è un insieme di stili di vita e regole pratiche che uniscono azione e contemplazione, mentre quella occidentale è prevalentemente teoria, logica e metafisica.
+image_subjects:
+  - it:Buddhismo
+  - it:Taoismo
+  - en:Buddhism
+image:
+  key: 93d4afb0cdf7c2764d6dfa12.webp
+  w: 800
+  h: 1032
+  credit: Wilfredo Rodríguez (Wilfredor)
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Hong_Kong_Budha.jpg
+  article: it:Buddismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

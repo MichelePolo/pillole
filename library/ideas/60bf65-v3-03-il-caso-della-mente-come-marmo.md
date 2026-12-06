@@ -20,6 +20,17 @@ anchor_check: near
 quiz:
   q: Che differenza c'è tra una capacità innata di acquisire concetti e un concetto innato?
   a: La capacità innata è una predisposizione ad apprendere, mentre il concetto innato sarebbe un contenuto già presente nella mente.
+image_subjects:
+  - it:Gottfried Wilhelm von Leibniz
+  - it:Razionalismo
+image:
+  key: f1972937579fdfbcdd2d83c2.webp
+  w: 600
+  h: 724
+  credit: Andreas Scheits
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Leibniz_Hannover.jpg
+  article: it:Gottfried Wilhelm von Leibniz
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.369Z

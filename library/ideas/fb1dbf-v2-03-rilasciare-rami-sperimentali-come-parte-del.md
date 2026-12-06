@@ -20,6 +20,17 @@ quiz:
   a: La comunità può provarlo, perfezionarlo e valutare collettivamente se merita di essere integrato nel progetto.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Salvatore Sanfilippo
+  - en:Git
+image:
+  key: 9c2800dc8178dc1c563ebe72.webp
+  w: 800
+  h: 334
+  credit: Jason Long
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Git-logo.svg
+  article: en:Git
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

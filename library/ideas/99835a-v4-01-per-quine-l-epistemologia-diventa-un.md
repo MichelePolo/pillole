@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché Quine propone di affidarsi alla psicologia invece di ricostruire la conoscenza in modo logico?
   a: Perché le ricostruzioni logiche sono artificiali e conviene studiare come la scienza si sviluppa davvero.
+image_subjects:
+  - it:Willard Van Orman Quine
+  - it:Epistemologia naturalizzata
+image:
+  key: e30180db037fa6eb8bcd5f53.webp
+  w: 649
+  h: 829
+  credit: Maryclaire Quine
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Willard_Van_Orman_Quine_on_Bluenose_II_in_Halifax_NS_harbor_1980.jpg
+  article: it:Willard Van Orman Quine
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.371Z

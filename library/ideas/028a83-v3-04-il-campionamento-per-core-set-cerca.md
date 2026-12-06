@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'approccio core-set tende a perdere efficacia con molte classi o dati ad alta dimensionalità?
   a: Perché la copertura rappresentativa dello spazio diventa più difficile con molte classi e alta dimensionalità, per via della maledizione della dimensionalità.
+image_subjects:
+  - en:Coreset
+  - it:Apprendimento automatico
+  - it:Insieme di dati
+image_miss: "voce senza immagine libera: en:Coreset · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Insieme di dati"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.410Z

@@ -20,6 +20,18 @@ quiz:
   a: Perché la distinzione tra disturbo e oggetto di studio dipende dagli interessi e dagli obiettivi di chi conduce l'indagine.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Cosmic microwave background
+  - en:Pulsar
+  - en:Interstellar medium
+image:
+  key: 3729a65c4dccd049c592292b.webp
+  w: 800
+  h: 400
+  credit: ESA and the Planck Collaboration
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
+  article: en:Cosmic microwave background
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.467Z

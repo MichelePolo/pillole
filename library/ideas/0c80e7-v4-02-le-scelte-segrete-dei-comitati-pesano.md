@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Che ruolo avevano i presidenti dei comitati nella scelta dei vincitori della medaglia Fields?
   a: Potevano influenzare molto l'esito, perché selezionavano e presentavano al resto del comitato i messaggi e i pareri.
+image_subjects:
+  - it:Laurent Schwartz
+  - it:André Weil
+  - it:Harald Bohr
+image_miss: "immagine troppo piccola (152 px): LaurentSchwartz.jpg · immagine troppo piccola (272 px): Weil.jpg · voce senza immagine libera: it:Harald Bohr, e voce senza immagine libera: en:Harald Bohr"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

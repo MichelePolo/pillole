@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Come usavano la scienza gli autori di romanzi di mondi perduti?
   a: Ne prendevano nuove creature e scoperte per dare credibilità alle loro storie fantastiche.
+image_subjects:
+  - en:Tyrannosaurus
+  - en:Dinosaur
+image:
+  key: f98ced926d9c9e60025e1398.webp
+  w: 800
+  h: 530
+  credit: ScottRobertAnselmo
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg
+  article: en:Tyrannosaurus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.388Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché alcuni argomenti contro lo status di credenza dei deliri sono considerati problematici?
   a: Perché si basano su un'idealizzazione della credenza che molte credenze normali non soddisfano.
+image_subjects:
+  - it:Delirio (psichiatria)
+  - it:Lisa Bortolotti
+  - it:Filosofia della mente
+image:
+  key: 814c1cbe3217c9d04d3e8aa4.webp
+  w: 450
+  h: 529
+  credit: scanned by de:Benutzer:Summi
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Phrenology1.jpg
+  article: it:Filosofia della mente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.060Z

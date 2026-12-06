@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra rischio percepito e rischio misurato?
   a: Il rischio percepito è quello che le persone sentono, mentre il rischio misurato è quello calcolato dai tecnici.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.666Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come può un ensemble di due modelli scegliere quale risposta usare senza combinarne i pesi?
   a: Sceglie la continuazione con perplessità più bassa, cioè quella generata dal modello più sicuro di sé.
+image_subjects:
+  - en:Ensemble learning
+  - en:Mixture of experts
+  - en:Perplexity
+image_miss: "voce senza immagine libera: en:Ensemble learning, e voce senza immagine libera: it:Apprendimento d'insieme · voce senza immagine libera: en:Mixture of experts, e voce senza immagine libera: it:Mistura di esperti · voce senza immagine libera: en:Perplexity, e voce senza immagine libera: it:Perplessità"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.568Z

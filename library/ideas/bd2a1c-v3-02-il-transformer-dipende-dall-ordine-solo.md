@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché l'auto-attenzione ha bisogno di codifiche posizionali?
   a: Perché l'auto-attenzione è invariante rispetto alle permutazioni e quindi, senza di esse, non distinguerebbe l'ordine degli elementi della sequenza.
+image_subjects:
+  - en:Transformer (deep learning architecture)
+  - en:Positional encoding
+  - en:Attention Is All You Need
+image_miss: "en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Positional encoding · en:Attention Is All You Need: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

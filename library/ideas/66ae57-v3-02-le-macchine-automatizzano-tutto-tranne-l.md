@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la composizione a mano rappresentava un collo di bottiglia nella stampa industriale?
   a: Perché era l'unica fase ancora manuale in un processo per il resto già meccanizzato, quindi limitava la produzione complessiva.
+image_subjects:
+  - en:Linotype machine
+  - en:Typesetting
+  - en:Printing press
+image:
+  key: 3863c604669e69c59694631d.webp
+  w: 800
+  h: 575
+  credit: Mergenthaler Linotype Company
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_Linotype.webp
+  article: en:Linotype machine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.842Z

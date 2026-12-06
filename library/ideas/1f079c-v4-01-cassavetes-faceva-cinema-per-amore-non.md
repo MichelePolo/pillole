@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché Cassavetes non seguiva le norme professionali nella lavorazione di Minnie e Moskowitz?
   a: Perché per lui il cinema non era una professione, e lo scopo era stare a proprio agio circondato da amici.
+image_subjects:
+  - en:John Cassavetes
+  - en:Minnie and Moskowitz
+  - en:New Hollywood
+image:
+  key: 511272891686556204094ec9.webp
+  w: 630
+  h: 812
+  credit: NBC Television
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:John_Cassavetes_Johnny_Staccato_1959.jpg
+  article: en:John Cassavetes
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.153Z

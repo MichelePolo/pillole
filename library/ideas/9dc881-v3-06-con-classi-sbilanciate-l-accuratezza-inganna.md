@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché l'accuratezza può essere fuorviante con dati molto sbilanciati?
   a: Perché un classificatore che predice sempre la classe maggioritaria ottiene un'accuratezza alta pur non imparando nulla di utile.
+image_subjects:
+  - en:Confusion matrix
+  - en:Accuracy and precision
+image_miss: "voce senza immagine libera: en:Confusion matrix, e voce senza immagine libera: it:Matrice di confusione · licenza non ammessa (GFDL): Accuracy_and_precision.svg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.409Z

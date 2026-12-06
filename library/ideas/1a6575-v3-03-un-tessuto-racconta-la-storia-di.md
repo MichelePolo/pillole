@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra un tessuto ikat di Bukhara oltre al disegno?
   a: La diversità etnica della regione, perché ogni gruppo svolgeva una fase diversa della lavorazione.
+image_subjects:
+  - en:Ikat
+  - en:Bukhara
+image:
+  key: 61043561f3ed206a04a9783b.webp
+  w: 800
+  h: 383
+  credit: Euyasik
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Kalon-Ensemble_Buchara.jpg
+  article: en:Bukhara
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.628Z

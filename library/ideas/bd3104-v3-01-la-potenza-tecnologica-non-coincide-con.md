@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la scienza non può da sola decidere quali usi della tecnologia sono giusti?
   a: Perché la scienza può dire cosa è possibile e quali rischi sono prevedibili, ma non quali obiettivi perseguire né come distribuire costi e benefici, che sono scelte politiche.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.940Z

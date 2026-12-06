@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Quando iniziano le cure palliative secondo la definizione dell'Organizzazione mondiale della sanità?
   a: Al momento della diagnosi, e proseguono anche se il paziente riceve trattamenti diretti contro la malattia.
+image_subjects:
+  - it:Cure palliative
+  - it:Ospedale pediatrico
+image:
+  key: 410e5d71bb34f68e40e71e39.webp
+  w: 800
+  h: 1057
+  credit: Cecil Beaton
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_London_Blitz,_1940_MH26395_2.jpg
+  article: it:Ospedale pediatrico
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.901Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché impegnarsi troppo presto su una soluzione è un problema per un agente che apprende?
   a: Perché senza esplorazione sufficiente l'agente può restare bloccato in minimi locali o fallire completamente.
+image_subjects:
+  - en:Multi-armed bandit
+  - en:Reinforcement learning
+  - en:Exploration-exploitation dilemma
+image:
+  key: 9b682909740e73c8c657fafb.webp
+  w: 800
+  h: 558
+  credit: Yamaguchi先生
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg
+  article: en:Multi-armed bandit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.927Z

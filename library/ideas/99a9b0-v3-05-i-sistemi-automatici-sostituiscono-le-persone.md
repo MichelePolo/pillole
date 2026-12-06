@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché le aziende preferiscono spesso sistemi automatici scadenti agli operatori umani?
   a: "Perché il rapporto prezzo-prestazioni è buono: il costo del sistema automatico è molto inferiore, anche se la qualità è peggiore."
+image_subjects:
+  - it:Risponditore automatico
+  - en:Interactive voice response
+image_miss: "voce inesistente: it:Risponditore automatico · voce senza immagine libera: en:Interactive voice response, e voce senza immagine libera: it:Interactive Voice Response"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.402Z

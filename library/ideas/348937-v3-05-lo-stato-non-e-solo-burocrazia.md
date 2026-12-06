@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la burocrazia non può definire lo Stato?
   a: Perché la burocrazia è solo lo strumento amministrativo di un potere sovrano; lo Stato è una relazione di sovranità, non un apparato di funzionari.
+image_subjects:
+  - en:Bureaucracy
+  - en:Max Weber
+  - en:Sovereignty
+image:
+  key: 9e7378a556ff38be900bf781.webp
+  w: 800
+  h: 555
+  credit: Trikosko, Marion S.
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:IRS,_Phila,_Pa.jpg
+  article: en:Bureaucracy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.402Z

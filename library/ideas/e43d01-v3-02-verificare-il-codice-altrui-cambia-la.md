@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che effetto ha sulla cooperazione la possibilità per i programmi di leggere il codice l'uno dell'altro?
   a: Cambia le interazioni, e può rovesciare l'intuizione su quale strategia favorisca la cooperazione.
+image_subjects:
+  - en:Prisoner's dilemma
+  - en:Computer program
+  - en:Cooperation
+image:
+  key: e44155a6d0f4d8da7f351e38.webp
+  w: 800
+  h: 532
+  credit: Lionel Rowe
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:JavaScript_code.png
+  article: en:Computer program
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.723Z

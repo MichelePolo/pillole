@@ -22,6 +22,18 @@ quiz:
   a: Lo stato piccolo è efficiente ma può perdere informazioni; lo stato grande è più efficace ma costoso in memoria e calcolo.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:State-space model
+  - en:Mamba (deep learning architecture)
+  - en:Recurrent neural network
+image:
+  key: 9abb958c66fb1ce306a8f42e.webp
+  w: 800
+  h: 267
+  credit: fdeloche
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Recurrent_neural_network_unfold.svg
+  article: it:Rete neurale ricorrente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

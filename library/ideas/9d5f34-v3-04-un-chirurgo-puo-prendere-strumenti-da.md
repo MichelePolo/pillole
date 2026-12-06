@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Quale atteggiamento verso i saperi altrui emerge dalla riflessione di Ten Rhijne?
   a: Che la medicina può trarre strumenti e tecniche anche da mestieri diversi, senza considerarsi un sistema chiuso.
+image_subjects:
+  - en:Willem ten Rhijne
+image_miss: "en:Willem ten Rhijne: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.863Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché il fatto che esistano molte copie di una stampa non ne riduce il valore?
   a: Perché il suo valore artistico sta nel disegno e nella cura dell'esecuzione, non nella rarità del singolo foglio.
+image_subjects:
+  - it:Utagawa Hiroshige
+  - it:Ukiyo-e
+image:
+  key: 213dcf20f9f35de1a103e648.webp
+  w: 800
+  h: 548
+  credit: Da Katsushika Hokusai
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
+  article: it:Ukiyo-e
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.089Z

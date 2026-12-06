@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che cosa propone Boehm per rendere coerente il principio del «mai più»?
   a: Estenderlo a tutte le vittime, senza eccezioni legate alla nazionalità o alla politica.
+image_subjects:
+  - en:Omri Boehm
+  - en:Never again
+image:
+  key: 933e1c88e308bccb60c059d0.webp
+  w: 800
+  h: 533
+  credit: Omri Boehm
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Omri_Boehm.jpg
+  article: en:Omri Boehm
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.369Z

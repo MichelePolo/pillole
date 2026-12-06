@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Secondo Montesarchio, che cosa manca oggi per sconfiggere davvero l'HIV?
   a: Manca soprattutto la volontà delle istituzioni e della società, perché gli strumenti scientifici per farlo esistono già.
+image_subjects:
+  - en:Human immunodeficiency virus 1
+  - it:AIDS
+  - en:HIV/AIDS
+image:
+  key: a3b6f3a8c731a42893890a65.webp
+  w: 800
+  h: 728
+  credit: Thomas Splettstoesser ( www.scistyle.com )
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:HIV-SIV-phylogenetic-tree_straight.svg
+  article: en:Subtypes of HIV
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.385Z

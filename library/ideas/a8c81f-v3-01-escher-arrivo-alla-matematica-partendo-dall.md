@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'osservazione della natura portò Escher verso la matematica anche senza una formazione formale?
   a: Perché analizzando le sue osservazioni sugli enigmi del mondo naturale si trovò a porsi domande di natura matematica.
+image_subjects:
+  - it:M. C. Escher
+  - en:M. C. Escher
+  - it:Matematica
+image:
+  key: 2d7d47f3096e6497094652b1.webp
+  w: 800
+  h: 1067
+  credit: Hans Peters per Anefo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Maurits_Cornelis_Escher.jpg
+  article: it:Maurits Cornelis Escher
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.866Z

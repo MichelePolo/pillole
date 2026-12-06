@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è il primo passo da compiere prima di valutare un rischio?
   a: Definire esattamente di quale rischio si parla, includendo chi è coinvolto e i tempi.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.683Z

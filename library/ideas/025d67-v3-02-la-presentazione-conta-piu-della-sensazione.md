@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché la derealizzazione è rilevante per la teoria dell'intuizione proposta nel testo?
   a: Perché mostra che una fenomenologia normale non basta a rendere un'esperienza una rivelazione del reale, quindi la giustificazione dipende dall'apprensione e non dal modo in cui l'esperienza si sente.
+image_subjects:
+  - it:Derealizzazione
+  - it:Epistemologia
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.897Z

@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché il film di Pontecorvo sfugge a una classificazione di genere netta?
   a: Perché mescola riprese da documentario, cronaca e una sceneggiatura preordinata, unendo realtà e finzione.
+image_subjects:
+  - it:La battaglia di Algeri
+  - it:Neorealismo
+  - it:Gillo Pontecorvo
+image_miss: "licenza non ammessa (Copyrighted): La_battaglia_di_Algeri.png · pagina di disambiguazione: it:Neorealismo · it:Gillo Pontecorvo: immagine già usata da un'idea della stessa fonte"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.192Z

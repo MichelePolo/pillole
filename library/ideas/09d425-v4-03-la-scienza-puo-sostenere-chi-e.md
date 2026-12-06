@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Che ruolo ha la ricerca scientifica per Kropotkin durante la prigionia?
   a: È un sollievo dagli orrori della detenzione e un modo per restare fedele a sé stesso.
+image_subjects:
+  - en:Peter and Paul Fortress
+  - en:Peter Kropotkin
+image:
+  key: aa4d44f30d0714cc4daeb36e.webp
+  w: 800
+  h: 458
+  credit: Andrew Shiva / Wikipedia
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg
+  article: en:Peter and Paul Fortress
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.212Z

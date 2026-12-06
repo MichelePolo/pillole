@@ -22,6 +22,11 @@ quiz:
   a: Perché il processo spontaneo porta verso la miscela uniforme, mentre separare l'inchiostro dall'acqua richiede energia esterna.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Entropia
+  - en:Arrow of time
+  - en:Second law of thermodynamics
+image_miss: "it:Entropia: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): Arthur_Stanley_Eddington.jpg · en:Second law of thermodynamics: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.134Z

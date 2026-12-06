@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Quando una supervisione umana sull'IA è solo formale?
   a: Quando la persona approva molti output senza accesso alle evidenze né possibilità reale di contestare il sistema.
+image_subjects:
+  - it:Supervisione
+  - en:Human-in-the-loop
+  - it:Intelligenza artificiale
+image_miss: "voce inesistente: it:Supervisione · voce senza immagine libera: en:Human-in-the-loop · it:Intelligenza artificiale: immagine già usata da 11 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.783Z

@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra un saggio e un pezzo promozionale, secondo Maren?
   a: Il saggio esplora domande senza sapere dove andrà a finire, mentre il pezzo promozionale è costruito per portare il lettore ad acquistare un libro.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.437Z

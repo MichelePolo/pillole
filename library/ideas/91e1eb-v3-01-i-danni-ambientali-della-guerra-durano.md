@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i danni ambientali di una guerra non finiscono con i combattimenti?
   a: Perché molte conseguenze, come l'avvelenamento del suolo e la distruzione di infrastrutture, si protraggono nel medio e lungo termine.
+image_subjects:
+  - it:Battaglia di Verdun
+  - en:Battle of Verdun
+  - it:Verdun
+image:
+  key: c89658ad5c64460756a5c408.webp
+  w: 800
+  h: 619
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Verdun_and_Vincinity_-_Map.jpg
+  article: it:Battaglia di Verdun
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.195Z

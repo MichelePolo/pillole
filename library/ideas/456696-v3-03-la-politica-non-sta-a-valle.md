@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Marasco, la politicizzazione diffusa non è il problema principale?
   a: "Perché il problema reale è l'impotenza: la politicizzazione offre opportunità, mentre manca la capacità di trasformare le passioni in potere."
+image_subjects:
+  - it:Antonio Gramsci
+  - en:Antonio Gramsci
+image_miss: "licenza non ammessa (Public domain): Gramsci_(9_×_11).png · licenza non ammessa (Public domain): Gramsci.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

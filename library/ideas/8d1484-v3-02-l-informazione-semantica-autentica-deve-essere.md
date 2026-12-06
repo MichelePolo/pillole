@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Floridi, una contraddizione non contiene informazione semantica autentica?
   a: Perché l'informazione semantica in senso forte deve essere vera, e una contraddizione non può esserlo.
+image_subjects:
+  - en:Luciano Floridi
+  - it:Luciano Floridi
+image:
+  key: 625689332d3616ffe37ca57d.webp
+  w: 800
+  h: 533
+  credit: Bigum12
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Luciano_Floridi_a_Milano.jpg
+  article: en:Luciano Floridi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

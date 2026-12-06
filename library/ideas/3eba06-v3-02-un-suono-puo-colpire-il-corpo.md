@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, nel testo, che un affetto colpisce in modo pre-razionale?
   a: Che ci colpisce prima che la mente elabori un significato o un giudizio consapevole.
+image_subjects:
+  - en:Smashing Pumpkins
+  - en:Affect (psychology)
+  - en:Affect theory
+image:
+  key: 387ab4ca8e8d612210ca0441.webp
+  w: 800
+  h: 533
+  credit: Sven Mandel
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:The_Smashing_Pumpkins_-_2019158213436_2019-06-07_Rock_am_Ring_-_2115_-_AK8I7465.jpg
+  article: en:The Smashing Pumpkins
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.041Z

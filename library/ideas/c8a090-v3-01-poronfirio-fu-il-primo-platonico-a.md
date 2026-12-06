@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché il lavoro di Porfirio su Aristotele segna una svolta nella storia del platonismo?
   a: Perché è il primo platonista a scrivere commenti completi alle opere di Aristotele, aprendo la strada alla convinzione che Platone e Aristotele concordino nelle dottrine essenziali.
+image_subjects:
+  - en:Porphyry (philosopher)
+  - en:Neoplatonism
+image:
+  key: 440f8057c3b2ebf365f5401c.webp
+  w: 800
+  h: 968
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Portrait_of_Porphyry_of_Tyre_from_Les_vrais_pourtraits_et_vies_des_hommes_illustres_grecz,_latins_et_payens.jpg
+  article: en:Porphyry of Tyre
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.567Z

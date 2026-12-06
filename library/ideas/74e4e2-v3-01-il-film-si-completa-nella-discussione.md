@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, un film può considerarsi davvero completo?
   a: Quando apre uno spazio di discussione con il pubblico.
+image_subjects:
+  - it:Festival internazionale del cinema di Karlovy Vary
+  - en:Karlovy Vary International Film Festival
+  - en:Film festival
+image:
+  key: 67c41c1cc3b07eda568634d3.webp
+  w: 800
+  h: 600
+  credit: Mary Kar
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:%C2%AB%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%B2%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0%C2%BB_46-%D0%B3%D0%BE_%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8F_%D0%B2_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D1%8B%D1%85_%D0%92%D0%B0%D1%80%D0%B0%D1%85_(2011).jpg
+  article: it:Festival internazionale del cinema di Karlovy Vary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.477Z

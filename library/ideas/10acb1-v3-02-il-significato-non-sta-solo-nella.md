@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché due gemelli identici dentro possono pensare a sostanze diverse?
   a: Perché il riferimento dei termini per specie naturali dipende dalla struttura microscopica dell'ambiente, che può differire anche se lo stato interno è identico.
+image_subjects:
+  - en:Twin Earth
+  - en:Hilary Putnam
+  - en:Semantic externalism
+image:
+  key: cf8ebdafc6cfbf8020ea80c5.webp
+  w: 800
+  h: 1145
+  credit: Autore sconosciutoauthor Autore sconosciutoauthor
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Hilary_Putnam.jpg
+  article: en:Hilary Putnam
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.695Z

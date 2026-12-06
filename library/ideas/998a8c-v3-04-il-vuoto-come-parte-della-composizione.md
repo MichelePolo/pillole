@@ -21,6 +21,10 @@ quiz:
   a: Lo spazio vuoto è parte della composizione e aiuta a concentrare l'attenzione sugli elementi essenziali.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Kamisaka Sekka
+  - it:Ukiyo-e
+image_miss: "voce inesistente: it:Kamisaka Sekka · it:Ukiyo-e: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.178Z

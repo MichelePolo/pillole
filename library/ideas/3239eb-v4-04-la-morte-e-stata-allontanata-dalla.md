@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Dove avveniva per lo più la morte in passato, secondo Testoni?
   a: In casa, circondati dai propri familiari.
+image_subjects:
+  - it:Hospice
+  - it:Cure palliative
+image_miss: "voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care · voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.903Z

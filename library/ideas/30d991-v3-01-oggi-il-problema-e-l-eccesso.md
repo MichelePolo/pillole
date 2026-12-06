@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché, nell'era digitale, la decisione più importante riguarda la rimozione e non la conservazione?
   a: Perché l'informazione digitale si accumula per default, quindi la gestione richiede di decidere cosa eliminare.
+image_subjects:
+  - en:Information overload
+  - en:Data erasure
+image:
+  key: de723cac420962617284ba73.webp
+  w: 800
+  h: 533
+  credit: Jorge Franganillo
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Information_overload1.jpg
+  article: en:Information overload
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.938Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché usare troppe parole frequenti può peggiorare l'analisi dello stile?
   a: Perché le parole molto frequenti includono anche argomenti tipici, quindi il confronto riflette il tema e non lo stile di scrittura.
+image_subjects:
+  - it:Stilometria
+  - en:Stylometry
+  - en:Burrows's Delta
+image_miss: "voce senza immagine libera: it:Stilometria, e voce senza immagine libera: en:Stylometry · voce senza immagine libera: en:Stylometry, e voce senza immagine libera: it:Stilometria · voce inesistente: en:Burrows's Delta"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.052Z

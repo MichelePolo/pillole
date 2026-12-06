@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, il codice generato con l'IA può considerarsi proprio?
   a: Perché chi lo produce sa cosa sta succedendo e lo guida, e perché i dati di addestramento sono un patrimonio umano collettivo.
+image_subjects:
+  - en:Automatic programming
+  - en:Salvatore Sanfilippo
+image:
+  key: ac27161d7f45812347d2992c.webp
+  w: 544
+  h: 763
+  credit: dotconferences
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Salvatore_Sanfilippo.png
+  article: en:Salvatore Sanfilippo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.889Z

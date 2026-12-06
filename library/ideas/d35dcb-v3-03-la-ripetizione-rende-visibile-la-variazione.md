@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la ripetizione può far emergere una differenza nella poesia seriale?
   a: Perché, quando una struttura si ripete, la variazione minima diventa percepibile rispetto al termine di confronto costituito dalle occorrenze precedenti.
+image_subjects:
+  - it:Ripetizione (arte)
+  - it:Minimalismo
+  - en:Minimalism
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.579Z

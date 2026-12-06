@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché i buchi neri primordiali sono considerati candidati a costituire la materia oscura?
   a: Perché non richiedono materia ordinaria già organizzata in stelle per nascere, e quindi potrebbero essersi formati nei primi istanti dell'universo.
+image_subjects:
+  - en:Primordial black hole
+  - en:Dark matter
+  - en:Black hole
+image:
+  key: e46e69a5e544b35d1d2dd10a.webp
+  w: 800
+  h: 436
+  credit: European Space Agency
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:PBHs-formation.png
+  article: en:Primordial black hole
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.245Z

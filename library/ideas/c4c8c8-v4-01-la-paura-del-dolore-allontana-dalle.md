@@ -17,6 +17,17 @@ anchor_check: exact
 quiz:
   q: Perché alcune persone saltano lo screening cervicale?
   a: Perché temono che l'esame sia doloroso, come mostra un sondaggio britannico.
+image_subjects:
+  - en:Pap test
+  - en:Vaginal speculum
+image:
+  key: 344032bb79a80780b3940aec.webp
+  w: 800
+  h: 847
+  credit: Nephron
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:High-grade_squamous_intraepithelial_lesion.jpg
+  article: en:Pap test
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.326Z

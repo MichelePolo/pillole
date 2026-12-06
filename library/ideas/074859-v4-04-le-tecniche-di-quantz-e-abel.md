@@ -22,6 +22,17 @@ quiz:
   a: Perché offriva standard elevatissimi di lavoro d'insieme, in cui affinare tecnica e sensibilità.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - en:Johann Joachim Quantz
+  - en:Carl Friedrich Abel
+image:
+  key: aa4393cef46fdcc7de8e1bfd.webp
+  w: 600
+  h: 800
+  credit: Johann Friedrich Gerhard
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Quantz_by_Gerhard.jpg
+  article: en:Johann Joachim Quantz
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

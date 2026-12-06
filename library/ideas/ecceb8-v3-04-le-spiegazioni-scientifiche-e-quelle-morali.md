@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché i fenomeni naturali insoliti attiravano l'interesse scientifico nel Seicento, secondo l'autore?
   a: Perché, nel paradigma di Bacon, le anomalie offrivano una visione più chiara della natura rispetto alle sue regolarità quotidiane.
+image_subjects:
+  - en:Francis Bacon
+  - it:Francis Bacon
+  - en:Millenarianism
+image:
+  key: 5f39f4e4fedaea6c7b928452.webp
+  w: 800
+  h: 983
+  credit: Paul van Somer I / Formerly attributed to Frans Pourbus the Younger
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg
+  article: en:Francis Bacon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.529Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue una sinapsi elettrica da una sinapsi chimica?
   a: La sinapsi elettrica trasmette la corrente direttamente tra due cellule attraverso canali gap junction, senza un neurotrasmettitore che attraversi una fessura.
+image_subjects:
+  - en:Electrical synapse
+  - en:Gap junction
+image:
+  key: 04511c82eb4dce4bd87d761b.webp
+  w: 800
+  h: 563
+  credit: Mariana Ruiz LadyofHats
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gap_cell_junction-en.svg
+  article: en:Electrical synapse
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.480Z

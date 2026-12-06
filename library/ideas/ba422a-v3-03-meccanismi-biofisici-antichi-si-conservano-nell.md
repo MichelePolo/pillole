@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa suggerisce la somiglianza tra il senso magnetico di uccelli e insetti?
   a: Che un meccanismo biofisico antico si è conservato nell'evoluzione di gruppi diversi.
+image_subjects:
+  - en:Eric Warrant
+  - en:Bogong moth
+image_miss: "voce inesistente: en:Eric Warrant · en:Bogong moth: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.463Z

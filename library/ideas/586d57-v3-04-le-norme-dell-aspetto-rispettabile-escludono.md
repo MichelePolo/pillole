@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Come si manifesta l'ingiustizia estetica nelle politiche urbane?
   a: Attraverso leggi anti-bivacco e arredi urbani ostili che allontanano i senzatetto dalle aree di pregio.
+image_subjects:
+  - en:Homelessness
+  - en:Anti-homeless architecture
+  - en:Social exclusion
+image:
+  key: 4bc288ea39eb1305bd7d3700.webp
+  w: 800
+  h: 530
+  credit: DC
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Boulons_anti-sdf_sur_un_perron_(Marseille,_France).jpg
+  article: en:Hostile architecture
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

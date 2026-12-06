@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché affidare all'IA un lavoro esattamente uguale a quello di prima dà un guadagno modesto?
   a: Perché, secondo la legge di Amdahl, la parte del lavoro che non viene accelerata limita il miglioramento complessivo.
+image_subjects:
+  - en:Amdahl's law
+  - it:Legge di Amdahl
+image:
+  key: 9eb263bdc79dfe733a3c83b5.webp
+  w: 800
+  h: 625
+  credit: Daniels220 at English Wikipedia
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:AmdahlsLaw.svg
+  article: en:Amdahl's law
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.615Z

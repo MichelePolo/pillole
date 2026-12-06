@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il teorema dell'area di Hawking, i buchi neri lenti di norma non si dividono?
   a: Perché la divisione ridurrebbe l'entropia totale, un esito termodinamicamente sfavorevole.
+image_subjects:
+  - en:Stephen Hawking
+  - it:Buco nero
+  - en:Black hole thermodynamics
+image:
+  key: 65c991d760b460e44f4a3397.webp
+  w: 800
+  h: 633
+  credit: JRennocks
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Stephen_Hawking%27s_grave_at_Westminster_Abbey.jpg
+  article: en:Black hole thermodynamics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.353Z

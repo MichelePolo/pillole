@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il credito bancario non basta a finanziare la crescita di molte imprese?
   a: Perché il prestito prevede rimborsi e garanzie che progetti rischiosi e lontani nel tempo raramente possono offrire.
+image_subjects:
+  - en:Venture capital
+  - it:Venture capital
+  - en:Growth equity
+image_miss: "voce senza immagine libera: en:Venture capital, e voce senza immagine libera: it:Venture capital · voce senza immagine libera: it:Venture capital, e voce senza immagine libera: en:Venture capital · voce senza immagine libera: en:Growth capital"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.335Z

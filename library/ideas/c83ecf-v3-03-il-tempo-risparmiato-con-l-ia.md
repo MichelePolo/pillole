@@ -22,6 +22,8 @@ quiz:
   a: Perché il tempo risparmiato su alcune operazioni viene assorbito dalla verifica, dalla correzione e dal controllo dei risultati.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.936Z

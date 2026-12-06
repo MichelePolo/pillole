@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i numeri esatti non sarebbero una capacità universale del cervello, secondo Everett?
   a: Perché sono strumenti inventati in certe condizioni storiche e ambientali, non dati dalla biologia.
+image_subjects:
+  - en:Pirahã people
+  - en:Daniel Everett
+image:
+  key: cfbd9220692e1322ebf65d97.webp
+  w: 800
+  h: 509
+  credit: Mariana PA Vasconcelos
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Aqui_Mora_o_Povo_Ind%C3%ADgena_Pirah%C3%A3.jpg
+  article: en:Pirahã people
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

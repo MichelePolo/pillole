@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando secondo l'articolo due poligoni si considerano equivalenti in questo contesto?
   a: Quando si può tagliare uno dei due in pezzi e riassemblarli per ottenere l'altro.
+image_subjects:
+  - en:Scissors congruence
+  - en:Beach ball
+  - en:Torus
+image:
+  key: 91fd641a2c2a8a2ff2073973.webp
+  w: 800
+  h: 417
+  credit: Phidauex
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Triangledissection.svg
+  article: en:Wallace–Bolyai–Gerwien theorem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.250Z

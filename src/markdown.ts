@@ -3,6 +3,7 @@ import path from 'node:path';
 import YAML from 'yaml';
 import { IDEAS_DIR } from './config.js';
 import type { AnchorCheck } from './anchor.js';
+import type { ImageMeta } from './images.js';
 import type { Source } from './extract.js';
 import type { IdeaDraft } from './schema.js';
 import type { Kind, Lang, Subtopic, Topic } from './vocabulary.js';
@@ -20,6 +21,11 @@ export interface IdeaMeta {
   anchor_check: AnchorCheck;
   quiz: { q: string; a: string };
   warnings?: string[];
+  // L'immagine (dicembre 2026, npm run images): le voci di Wikipedia candidate, in ordine, e
+  // quella trovata; image_miss dice perché nessuna andava bene. Lista vuota = idea senza immagine.
+  image_subjects?: string[];
+  image?: ImageMeta;
+  image_miss?: string;
   prompt_version: string;
   model: string;
   created: string;
@@ -81,6 +87,30 @@ export async function writeIdea(
   const file = path.join(IDEAS_DIR, `${id}.md`);
   await writeFile(file, content);
   return file;
+}
+
+// Aggiunge, sostituisce o toglie (undefined) chiavi di primo livello del frontmatter senza
+// riscrivere il resto: le idee sono riviste a mano e il diff deve mostrare solo ciò che cambia.
+// Le chiavi nuove vanno prima di prompt_version, dove l'ordine di writeIdea le metterebbe.
+export function setFrontKeys(content: string, entries: Record<string, unknown>): string {
+  if (!content.startsWith('---\n')) throw new Error('frontmatter mancante');
+  const end = content.indexOf('\n---\n', 3);
+  if (end < 0) throw new Error('frontmatter non chiuso');
+  let lines = content.slice(4, end).split('\n');
+  for (const key of Object.keys(entries)) {
+    const at = lines.findIndex((l) => l.startsWith(`${key}:`));
+    if (at < 0) continue;
+    let stop = at + 1;
+    while (stop < lines.length && /^[ \t-]/.test(lines[stop])) stop++; // le righe rientrate sono il valore
+    lines = [...lines.slice(0, at), ...lines.slice(stop)];
+  }
+  const present = Object.fromEntries(Object.entries(entries).filter(([, v]) => v !== undefined));
+  if (Object.keys(present).length) {
+    const added = YAML.stringify(present, { lineWidth: 0 }).trimEnd().split('\n');
+    const before = lines.findIndex((l) => l.startsWith('prompt_version:'));
+    lines.splice(before < 0 ? lines.length : before, 0, ...added);
+  }
+  return `---\n${lines.join('\n')}${content.slice(end)}`;
 }
 
 export function parseIdea(content: string, file: string): IdeaFile {

@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Perché la beatitudine come fine ultimo non basta a guidare le scelte morali concrete?
   a: Perché è un bene troppo generale e non specifica i principi da cui derivano i giudizi morali particolari.
+image_subjects:
+  - en:Practical reason
+image_miss: "voce senza immagine libera: en:Practical reason"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.586Z

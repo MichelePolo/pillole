@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa indicherebbero le lacrime emotive, secondo la review citata nel testo?
   a: Quanto una persona, un rapporto o un obiettivo contino per noi.
+image_subjects:
+  - it:Lacrima
+  - en:Crying
+image:
+  key: cab4ddaa64aed101d0bd9b2b.webp
+  w: 800
+  h: 1068
+  credit: Miika Silfverberg (MiikaS) da Vantaa, Finland
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Crying_boy.jpg
+  article: it:Lacrima
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.907Z

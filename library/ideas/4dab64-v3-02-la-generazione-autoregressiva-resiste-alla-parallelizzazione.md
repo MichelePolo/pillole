@@ -22,6 +22,11 @@ quiz:
   a: Perché ogni token dipende dai precedenti, quindi non può essere generato in parallelo agli altri.
 warnings:
   - corpo di 51 parole (60-120)
+image_subjects:
+  - en:Autoregressive model
+  - en:Transformer (deep learning architecture)
+  - it:Intelligenza artificiale generativa
+image_miss: "voce senza immagine libera: en:Autoregressive model, e voce senza immagine libera: it:Modello autoregressivo · en:Transformer (deep learning architecture): immagine già usata da 9 idee · it:Intelligenza artificiale generativa: immagine già usata da 5 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.320Z

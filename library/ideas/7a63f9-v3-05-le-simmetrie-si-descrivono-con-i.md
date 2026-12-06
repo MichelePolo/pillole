@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché il ridimensionamento di un'immagine non è una simmetria in senso matematico?
   a: "Perché non esiste un'operazione inversa ben definita: molte immagini diverse danno la stessa immagine ridotta."
+image_subjects:
+  - en:Group (mathematics)
+  - en:Symmetry
+  - en:Rotation (mathematics)
+image:
+  key: 18ed77831a7e9dc410235d77.webp
+  w: 800
+  h: 833
+  credit: This image was created by me, Booyabazooka
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
+  article: en:Group (mathematics)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, il governo dell'esempio morale è più efficace di quello della legge?
   a: Perché la legge ottiene solo obbedienza esteriore, mentre l'esempio morale produce coscienza e adesione interiore.
+image_subjects:
+  - it:Confucio
+  - en:Analects
+image:
+  key: 94d3e7bc50d875fbf5410717.webp
+  w: 712
+  h: 540
+  credit: Confucius and his disciples,
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Rongo_Analects_02.jpg
+  article: en:Analects
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.064Z

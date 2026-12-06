@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra obbedire per coscienza e obbedire per paura, secondo Locke?
   a: Chi obbedisce per coscienza riconosce un'autorità legittima e trae piacere dal dovere compiuto, chi obbedisce per paura lo fa solo per timore della forza.
+image_subjects:
+  - it:John Locke
+  - it:Coscienza
+  - it:Obbedienza
+image:
+  key: 79bfbf218335ba4e966f8492.webp
+  w: 450
+  h: 648
+  credit: Wiiliam Holman Hunt
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:The_awakening_conscience,_William_Holman_Hunt_(1851-1853).jpg
+  article: it:Coscienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

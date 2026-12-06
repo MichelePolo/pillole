@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché la posizione bassa della macchina da presa conta nel cinema giapponese classico?
   a: Perché è un segno di stile che lega il film alla tradizione del cinema classico giapponese.
+image_subjects:
+  - en:Yasujirō Ozu
+  - en:Tatami
+image:
+  key: 198382645541f5f60c5e1ba5.webp
+  w: 800
+  h: 533
+  credit: Ita140188
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Enk%C5%8D-ji,_Kyoto_Inside.jpg
+  article: en:Tatami
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.480Z

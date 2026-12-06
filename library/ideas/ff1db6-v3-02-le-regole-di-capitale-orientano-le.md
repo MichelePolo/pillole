@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché una regola sul capitale può influenzare le scelte di investimento?
   a: Perché il capitale da tenere fermo è un costo implicito, e modificarlo cambia la convenienza relativa dei diversi investimenti.
+image_subjects:
+  - it:Solvibilità II
+  - en:Solvency II
+  - it:Assicurazione
+image_miss: "voce inesistente: it:Solvibilità II · voce senza immagine libera: en:Solvency II, e voce senza immagine libera: it:Solvency II · voce senza immagine libera: it:Assicurazione, e licenza non ammessa (No restrictions): Coast_review_(1910)_(14760820941).jpg"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.591Z

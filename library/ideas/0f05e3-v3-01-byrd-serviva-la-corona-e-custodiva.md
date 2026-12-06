@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la posizione di Byrd alla corte di Elisabetta I era pericolosa?
   a: Perché era un cattolico praticante che lavorava per una corte protestante, quindi rischiava persecuzioni per la sua fede.
+image_subjects:
+  - it:William Byrd
+  - en:William Byrd
+  - it:Cappella Reale
+image:
+  key: 05cb2223e169c305c71353eb.webp
+  w: 800
+  h: 1163
+  credit: Gerard van der Guch, d'après une peinture de Nicola Francesco Haym du British Museum
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:William_Byrd.jpg
+  article: it:William Byrd
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.215Z

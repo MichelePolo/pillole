@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: In che cosa la sufficienza si distingue dall'efficienza?
   a: L'efficienza riguarda quante risorse servono per un'operazione, la sufficienza riguarda quali operazioni siano davvero necessarie e utili.
+image_subjects:
+  - en:Sufficiency (sustainability)
+  - en:Data center
+  - en:Energy efficiency in computing
+image:
+  key: 9841f0dc94675e7cb1058e4f.webp
+  w: 800
+  h: 351
+  credit: Swilsonmc
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg
+  article: en:Data center
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

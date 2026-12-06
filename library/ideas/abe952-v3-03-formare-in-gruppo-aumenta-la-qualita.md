@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un programma di formazione di qualità può migliorare anche istituzioni che non vi partecipano?
   a: Perché le buone pratiche vengono condivise e chi non le adotta rischia di perdere attrattività verso gli studenti.
+image_subjects:
+  - it:National Institutes of Health
+  - it:Neuroscienze
+  - it:Dottorato di ricerca
+image:
+  key: e6c2b84163b2d770b7bc6e9f.webp
+  w: 800
+  h: 800
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:NIH_logo.svg
+  article: it:National Institutes of Health
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.568Z

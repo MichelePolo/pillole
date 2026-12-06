@@ -22,6 +22,18 @@ quiz:
   a: Il possesso delle parole come patria, libertà e cultura, usate per legittimarsi.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - it:Fatherland (film)
+  - it:Thomas Mann
+  - it:Guerra fredda
+image:
+  key: d7f7a46e3023f5cef985dd9b.webp
+  w: 503
+  h: 600
+  credit: AlexTref871
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Infobox_collage_for_Cold_War.png
+  article: it:Guerra fredda
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

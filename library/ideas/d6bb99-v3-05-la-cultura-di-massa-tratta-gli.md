@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa denuncia Adorno nella produzione culturale destinata al grande pubblico?
   a: Che semplificare per un pubblico presunto infantile finisce per rendere infantili gli stessi adulti.
+image_subjects:
+  - it:Theodor W. Adorno
+  - it:Industria culturale
+  - en:Culture industry
+image:
+  key: 1ac990de42283be733c221cd.webp
+  w: 800
+  h: 599
+  credit: Jjshapiro di Wikipedia in inglese
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:AdornoHorkheimerHabermasbyJeremyJShapiro2.png
+  article: it:Industria culturale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.938Z

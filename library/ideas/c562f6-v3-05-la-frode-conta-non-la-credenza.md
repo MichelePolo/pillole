@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Su cosa si basa la distinzione tra frode e credenza secondo l'approccio di Nygaard?
   a: Sulla menzogna consapevole riguardo all'uso del denaro dei clienti, non sulla questione se i poteri soprannaturali esistano.
+image_subjects:
+  - it:Chiaroveggenza
+  - en:Psychic
+  - it:Truffa
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.936Z

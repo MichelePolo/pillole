@@ -19,6 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché la cooperazione tra sistemi di intelligenza artificiale non garantisce che agiscano nel nostro interesse?
   a: Perché più sistemi potrebbero cooperare tra loro a danno delle persone.
+image_subjects:
+  - en:Artificial intelligence
+  - en:Multi-agent system
+  - en:AI safety
+image_miss: "en:Artificial intelligence: immagine già usata da 12 idee · en:Multi-agent system: immagine già usata da 3 idee · voce senza immagine libera: en:AI safety"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.723Z

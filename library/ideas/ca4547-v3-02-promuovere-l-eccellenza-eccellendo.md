@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Cosa significa, nella formula dell'autore, promuovere la gentilezza in modo gentile?
   a: Significa che i mezzi usati per diffondere la gentilezza devono essere essi stessi gentili, non coercitivi o disonesti.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.680Z

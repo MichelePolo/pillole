@@ -20,6 +20,18 @@ anchor_check: missing
 quiz:
   q: Perché la teoria dei tipi semplici impedisce di formulare il paradosso di Russell?
   a: Perché vieta a un predicato di essere applicato a se stesso, bloccando la costruzione della classe R che non appartiene a se stessa.
+image_subjects:
+  - it:Paradosso di Russell
+  - en:Russell's paradox
+  - en:Bertrand Russell
+image:
+  key: 6c42dc596c567b89fc1badef.webp
+  w: 800
+  h: 1185
+  credit: Photographer not identified
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Honourable_Bertrand_Russell.jpg
+  article: it:Paradosso di Russell
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.139Z

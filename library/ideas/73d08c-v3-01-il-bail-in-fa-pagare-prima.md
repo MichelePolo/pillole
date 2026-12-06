@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Chi paga per primo le perdite di una banca in crisi secondo il bail-in?
   a: Gli azionisti, che perdono le loro azioni, e poi i creditori come gli obbligazionisti.
+image_subjects:
+  - it:Bail-in
+  - it:Banca
+  - it:Obbligazione (finanza)
+image:
+  key: 3d6492d5882009137ee4363c.webp
+  w: 800
+  h: 788
+  credit: Paolo Monti
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Serie_fotografica_-_BEIC_6336964.jpg
+  article: it:Banca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.332Z

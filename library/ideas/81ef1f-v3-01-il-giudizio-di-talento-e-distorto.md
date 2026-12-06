@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché gli scout di baseball sbagliavano così spesso nel valutare i giovani giocatori?
   a: Si affidavano a intuizioni distorte da pregiudizi consci e inconsci, come l'aspetto fisico, invece di misurare le prestazioni.
+image_subjects:
+  - en:Baseball scout
+  - en:Baseball
+  - en:Dan Luu
+image:
+  key: 675f9f8d542d421dbf322038.webp
+  w: 800
+  h: 600
+  credit: Chris J. Nelson
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Scouts.jpg
+  article: en:Scout (sport)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

@@ -22,6 +22,18 @@ quiz:
   a: Il lavoro umano necessario per addestrare il modello può restare non riconosciuto né retribuito, e la perdita di competenze esperte può indebolire il sistema nel tempo.
 warnings:
   - corpo di 58 parole (60-120)
+image_subjects:
+  - en:Automation
+  - en:Unpaid labor
+  - en:Labor economics
+image:
+  key: d9aff6eb40d64ddae9de4132.webp
+  w: 800
+  h: 551
+  credit: Achim Hering
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
+  article: en:Automation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.306Z

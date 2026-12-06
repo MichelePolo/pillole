@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Quali scenari di rischio meritano la priorità, secondo il ragionamento dell'autore?
   a: Quelli che sono insieme dannosi e probabili, perché hanno il rischio atteso più alto.
+image_subjects:
+  - it:Asteroide
+  - it:Inquinamento atmosferico
+image:
+  key: 44fd350e2807f70801d15c2c.webp
+  w: 800
+  h: 579
+  credit: NASA/JPL
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:243_ida.jpg
+  article: it:Asteroide
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.503Z

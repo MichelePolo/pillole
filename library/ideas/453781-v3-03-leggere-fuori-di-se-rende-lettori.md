@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autrice, i lettori cresciuti fuori dal canone occidentale tendono a essere più attenti?
   a: Perché hanno dovuto colmare da soli i vuoti della letteratura e quindi leggono sempre anche fuori dalla propria esperienza.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.678Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, l'immagine del docente nella canzone italiana è poco complessa?
   a: Perché mancano insegnanti che nelle canzoni raccontino dubbi, contraddizioni e la crudezza del ruolo, lasciando dominare la voce degli ex studenti.
+image_subjects:
+  - it:Insegnante
+  - it:Canzone italiana
+  - en:Teacher
+image:
+  key: cd62e6f56ab37aa569233952.webp
+  w: 800
+  h: 533
+  credit: ЦЭМИ РАН
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Alexey_Savvateev_gives_a_lecture_on_mathematics.jpg
+  article: it:Docente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.178Z

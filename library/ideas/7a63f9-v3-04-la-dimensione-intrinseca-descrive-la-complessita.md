@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa misura la dimensione intrinseca di un dataset?
   a: Il numero di modi indipendenti in cui i dati variano, cioè la dimensione della varietà su cui vivono.
+image_subjects:
+  - en:Manifold
+  - en:Intrinsic dimension
+  - en:Dimension
+image:
+  key: cfce21643ffba41581b13c56.webp
+  w: 800
+  h: 400
+  credit: User:RokerHRO
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Polar_stereographic_projections.jpg
+  article: en:Manifold
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

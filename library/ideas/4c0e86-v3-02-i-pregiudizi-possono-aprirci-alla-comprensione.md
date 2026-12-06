@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è il senso originario del termine pregiudizio recuperato da Gadamer?
   a: Quello di giudizio anticipato, una pre-comprensione che può essere rivista e che apre alla comprensione.
+image_subjects:
+  - it:Hans-Georg Gadamer
+  - it:Verità e metodo
+  - it:Ermeneutica
+image:
+  key: b55c1392747ad5dc38087ebe.webp
+  w: 800
+  h: 1034
+  credit: Leena Ruuskanen
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Hans-Georg_Gadamer.jpg
+  article: it:Hans-Georg Gadamer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.923Z

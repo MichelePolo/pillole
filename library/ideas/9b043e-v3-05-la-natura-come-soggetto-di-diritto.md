@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra la natura come oggetto di diritto e come soggetto di diritto?
   a: Come oggetto è solo tutelata o sfruttata; come soggetto è titolare di diritti propri riconosciuti dalla legge.
+image_subjects:
+  - it:Diritti della natura
+  - en:Rights of nature
+image:
+  key: f1a51e437d395ceb09f0adb8.webp
+  w: 800
+  h: 532
+  credit: CIAT
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Amazon4.jpg
+  article: en:Rights of nature
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.372Z

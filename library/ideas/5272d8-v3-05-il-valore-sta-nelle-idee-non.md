@@ -20,6 +20,9 @@ anchor_check: exact
 quiz:
   q: Dove si gioca oggi il vantaggio competitivo nel software, secondo l'autore?
   a: Nelle idee, nella progettazione e nella qualità del prodotto, non nella semplice riscrittura del codice.
+image_subjects:
+  - en:Open-source software
+image_miss: "licenza non ammessa (GPL): Debian_13_with_FOSS_software_open.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.702Z

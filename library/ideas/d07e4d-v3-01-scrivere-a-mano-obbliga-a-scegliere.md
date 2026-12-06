@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la lentezza della scrittura a mano può migliorare l'apprendimento?
   a: Perché obbliga a selezionare le informazioni più importanti e a elaborarle mentalmente mentre si scrive.
+image_subjects:
+  - it:Appunti
+  - en:Note-taking
+  - it:Scrittura a mano
+image:
+  key: d2c3c5a29b1d52ef67a68ef6.webp
+  w: 700
+  h: 669
+  credit: User:Mattes
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Notiz.JPG
+  article: it:Appunto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.693Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Chadbourne, il diavolo illustrato da Boaistuau porta una corona a tre livelli?
   a: Era un avvertimento contro i mali del papismo, cioè del cattolicesimo, secondo l'interpretazione dell'autrice.
+image_subjects:
+  - en:Pierre Boaistuau
+  - en:Histoires prodigieuses
+  - it:Mostro (mitologia)
+image:
+  key: 6b5566667f47b2bd50071661.webp
+  w: 800
+  h: 1001
+  credit: "https://wellcomeimages.org/indexplus/obf_images/d0/4a/0a2701da097f008a910223f086fc.jpg Gallery: https://wellcomeimage…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Histoires_prodigieuses;_Histoire_d%27un_prestre..._WMS_136_Wellcome_L0025557.jpg
+  article: en:Pierre Boaistuau
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.404Z

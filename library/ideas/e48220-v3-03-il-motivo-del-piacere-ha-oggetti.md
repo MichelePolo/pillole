@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché la teoria che il piacere sia l'unico oggetto dei nostri desideri è difficile da difendere?
   a: Perché i desideri umani hanno oggetti molto vari, e rendere la teoria compatibile con ogni caso la rende difficilmente verificabile.
+image_subjects:
+  - en:Psychological hedonism
+  - en:Joseph Butler
+  - en:David Hume
+image_miss: "en:Psychological hedonism: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (302 px): Joseph_Butler,_Bp_of_Bristol.jpg · en:David Hume: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

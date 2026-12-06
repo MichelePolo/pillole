@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa caratterizza la struttura di molti film indipendenti rispetto al modello hollywoodiano?
   a: I picchi drammatici sono omessi o ridotti, e la crisi non viene necessariamente risolta con una riconciliazione o una conclusione.
+image_subjects:
+  - en:Shadows (1959 film)
+  - en:John Cassavetes
+  - en:Independent film
+image:
+  key: c5f063fd8d4e8e8232a32491.webp
+  w: 800
+  h: 1218
+  credit: Lion International Films
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:John_Cassavetes%27_Shadows_-_Now_at_Embassy_Theater_Broadway.jpg
+  article: en:Shadows (1958 film)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.154Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Su quali problemi matematici si basano RSA ed ECC?
   a: Sulla fattorizzazione di interi e sul logaritmo discreto.
+image_subjects:
+  - en:RSA (cryptosystem)
+  - en:Elliptic-curve cryptography
+  - en:Shor's algorithm
+image:
+  key: b91bacd9308617eacb3f579c.webp
+  w: 800
+  h: 889
+  credit: "derivative work: Pbroks13 Elliptic_curve_simple.png : Created by Sean κ . + 23:33, 27 May 2005 (UTC)"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.svg
+  article: en:Elliptic-curve cryptography
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.212Z

@@ -17,6 +17,10 @@ anchor_check: exact
 quiz:
   q: Perché aumentare la quota di elettricità nei consumi non basta, da sola, a ridurre le emissioni?
   a: Perché l'elettricità riduce le emissioni solo se è prodotta con fonti a basse emissioni; altrimenti le emissioni si spostano nella centrale.
+image_subjects:
+  - en:Electrification
+  - it:Centrale elettrica
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.175Z

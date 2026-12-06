@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché le persone attribuiscono spesso più valore a un oggetto fisico che a uno digitale?
   a: Perché gli oggetti materiali rafforzano il senso di possesso, e l'esperienza fisica offre socialità e piacere che il digitale non sempre replica.
+image_subjects:
+  - it:Cinema
+  - it:Streaming
+  - it:Musica digitale
+image:
+  key: 6e2ad4c3ea9ffdf895c7dbdd.webp
+  w: 800
+  h: 1082
+  credit: First National
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid.jpg
+  article: it:Cinema
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.376Z

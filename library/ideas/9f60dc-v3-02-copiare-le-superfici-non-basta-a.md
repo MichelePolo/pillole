@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché imitare i gesti di un esperto spesso non funziona?
   a: Perché si copiano gli aspetti superficiali senza capire i fondamenti che li rendono efficaci.
+image_subjects:
+  - it:Dan Luu
+  - en:Dan Luu
+  - it:Imitazione
+image:
+  key: 0b5f7893c71b91fb0decc91c.webp
+  w: 800
+  h: 307
+  credit: see Source
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Makak_neonatal_imitation.png
+  article: it:Imitazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.090Z

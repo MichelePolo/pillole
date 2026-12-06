@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Moses Crane voleva una palla più grande nel football americano?
   a: Perché era difficile seguire la palla piccola e scura, e una palla grande avrebbe catturato l'interesse degli spettatori.
+image_subjects:
+  - en:Pushball
+  - en:Moses Crane
+  - en:American football
+image:
+  key: 7f31777241e6d093f74d4551.webp
+  w: 669
+  h: 540
+  credit: New York World's Fair (1939-1940) -- Creator
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pushball.jpg
+  article: en:Pushball
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.877Z

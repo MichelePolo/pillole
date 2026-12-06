@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché la firma del firmware è un punto critico per i dispositivi longevi?
   a: Perché, se la radice di fiducia non può essere sostituita, nemmeno gli aggiornamenti possono correggere la vulnerabilità.
+image_subjects:
+  - it:Internet delle cose
+  - en:Internet of things
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.700Z

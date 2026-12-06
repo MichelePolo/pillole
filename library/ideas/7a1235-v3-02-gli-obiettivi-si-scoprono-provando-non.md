@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra scegliere una meta e partire dai mezzi disponibili?
   a: Nel primo caso la meta determina i mezzi; nel secondo sono i mezzi disponibili a determinare la meta, che emerge con l'improvvisazione.
+image_subjects:
+  - en:Saras Sarasvathy
+  - it:Imprenditorialità
+  - en:Entrepreneurship
+image:
+  key: 576a727d92bdb58145af6796.webp
+  w: 800
+  h: 478
+  credit: CalicoJack1682
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Saras_Sarasvathy_Photo.jpg
+  article: en:Saras Sarasvathy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.855Z

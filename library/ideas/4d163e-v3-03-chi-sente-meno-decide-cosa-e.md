@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la persona più sensibile viene spesso accusata di esagerare?
   a: Perché chi percepisce lo stimolo come tollerabile tende a credere che lo sia per tutti e giudica la reazione altrui con il proprio metro.
+image_subjects:
+  - it:Misofonia
+  - en:Misophonia
+  - it:Termostato
+image:
+  key: b74b5d3f1f23946d9b491b07.webp
+  w: 800
+  h: 566
+  credit: "File:Misophonie Abgrenzung.jpg : Nico Remmert derivative work: Sebastian Wallroth"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Misophonie_Abgrenzung.svg
+  article: it:Misofonia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.462Z

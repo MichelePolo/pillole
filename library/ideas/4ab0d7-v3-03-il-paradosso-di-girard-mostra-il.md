@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: "Perché assumere U : U rende incoerente la teoria dei tipi?"
   a: Perché produce una contraddizione indiretta, dimostrata da Girard, che rende ogni proposizione dimostrabile.
+image_subjects:
+  - en:Jean-Yves Girard
+  - en:Type theory
+  - en:System U
+image:
+  key: a4f33aabc3f3f4023fa5d07a.webp
+  w: 480
+  h: 360
+  credit: UTLS
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Girard.jpg
+  article: en:Jean-Yves Girard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.141Z

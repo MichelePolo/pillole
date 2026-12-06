@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché i modelli di diffusione latente sono più efficienti di quelli che operano sui pixel?
   a: Perché eseguono la diffusione su una rappresentazione compressa, riducendo costi di addestramento e tempi di inferenza.
+image_subjects:
+  - en:Latent diffusion model
+  - en:Autoencoder
+  - en:Stable Diffusion
+image:
+  key: 978f58afb96a6763152c2482.webp
+  w: 800
+  h: 728
+  credit: Michela Massi
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png
+  article: en:Autoencoder
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.331Z

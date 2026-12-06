@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rischia di succedere quando un progetto creativo diventa molto importante per altri?
   a: Le richieste di manutenzione possono prendere il posto del piacere di creare, fino a far perdere il motivo originale del lavoro.
+image_subjects:
+  - it:Redis
+  - en:Salvatore Sanfilippo
+  - it:Open source
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.419Z

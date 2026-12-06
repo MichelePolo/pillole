@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, le soluzioni solo ML-specifiche rischiano di essere al livello sbagliato?
   a: Perché il problema del bias esiste anche senza ML, quindi soluzioni limitate all'ML lavorano sul livello sbagliato.
+image_subjects:
+  - en:Algorithmic bias
+  - en:Brotli
+  - en:Automation
+image:
+  key: d9aff6eb40d64ddae9de4132.webp
+  w: 800
+  h: 551
+  credit: Achim Hering
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
+  article: en:Automation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.660Z

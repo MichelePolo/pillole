@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale strategia propone Hume per rendere uniformi i giudizi morali nonostante la distanza dalle persone giudicate?
   a: Adottare un punto di vista comune, immaginando gli effetti del tratto su tutte le persone coinvolte.
+image_subjects:
+  - en:Impartial spectator
+  - it:David Hume
+image_miss: "voce inesistente: en:Impartial spectator · it:David Hume: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.602Z

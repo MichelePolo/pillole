@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché la simpatia non dovrebbe essere la misura con cui giudichiamo i bambini?
   a: Perché la simpatia è spesso ipocrita e cade alla prima divergenza, mentre il rispetto e l'ironia permettono di vedere i bambini come sono.
+image_subjects:
+  - it:Shirley Jackson
+  - en:We Have Always Lived in the Castle
+image:
+  key: de2a7ba7db1f4da11835e219.webp
+  w: 800
+  h: 930
+  credit: Eric Hartmann
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Shirley_Jackson_1940s.png
+  article: it:Shirley Jackson
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.310Z

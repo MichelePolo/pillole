@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Che cosa mette in relazione una curva di fragilità?
   a: Un indicatore di intensità, come la velocità della corrente, con la probabilità che si verifichi un danno.
+image_subjects:
+  - it:Ponte
+image:
+  key: 8adf7219be68ee90d433e3b1.webp
+  w: 800
+  h: 533
+  credit: Osvaldo Gago ( OsvaldoGago )
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_Bridge_03.JPG
+  article: it:Ponte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.667Z

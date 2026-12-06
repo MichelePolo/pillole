@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Che cosa significa, secondo la ricerca, la capacità di 'anomaly detection' dei modelli linguistici?
   a: Significa accorgersi che nella propria elaborazione interna è avvenuto qualcosa di insolito, senza riuscire a dire con precisione di che cosa si tratti.
+image_subjects:
+  - en:Large language model
+  - en:Neural network (machine learning)
+image_miss: "en:Large language model: immagine già usata da 68 idee · en:Neural network (machine learning): immagine già usata da 8 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.662Z

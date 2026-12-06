@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché secondo l'autore il film non è mai una registrazione fedele del reale?
   a: Perché ogni film viene tradotto, tagliato e ricomposto attraverso tecnica e montaggio.
+image_subjects:
+  - en:L'Arrivée d'un train en gare de La Ciotat
+  - en:Lumière brothers
+  - en:Film editing
+image:
+  key: 8348bd0e23df15bec9481abb.webp
+  w: 800
+  h: 1106
+  credit: Henri Brispot
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Cinematograph_Lumiere_advertisement_1895.jpg
+  article: en:L'Arrivée d'un train en gare de La Ciotat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.947Z

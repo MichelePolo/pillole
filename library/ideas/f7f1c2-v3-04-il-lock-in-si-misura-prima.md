@@ -19,6 +19,9 @@ anchor_check: exact
 quiz:
   q: Quando, secondo l'autore, va misurato il lock-in tecnologico?
   a: Prima dell'appalto, valutando costi di migrazione, accesso alle configurazioni e licenze indispensabili.
+image_subjects:
+  - en:Vendor lock-in
+image_miss: "voce senza immagine libera: en:Vendor lock-in, e voce senza immagine libera: it:Vendor lock-in"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.446Z

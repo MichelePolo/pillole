@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, sono nati i pursuit test?
   a: Sono nati per rispondere al problema dell'attenzione dei piloti, cioè per misurare la loro capacità di restare concentrati sotto pressione.
+image_subjects:
+  - en:Cybernetics
+  - en:Aviation psychology
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.223Z

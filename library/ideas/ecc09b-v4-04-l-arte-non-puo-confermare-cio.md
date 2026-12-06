@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché un'opera d'arte non può essere la fonte ultima della verità che propone?
   a: "Perché non può confermare le proprie affermazioni: la verifica viene dal mondo esterno."
+image_subjects:
+  - en:Jerome Stolnitz
+image_miss: "voce inesistente: en:Jerome Stolnitz"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.312Z

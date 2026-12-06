@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Che cosa rivela il cratere di Dimorphos sul comportamento dell'asteroide sotto un impatto?
   a: Mostra come il corpo si deforma e si frattura dopo la collisione, informazione che le misure orbitali da sole non danno.
+image_subjects:
+  - en:Dimorphos
+  - en:Double Asteroid Redirection Test
+image:
+  key: 9e3399b940d3b3a44615396e.webp
+  w: 560
+  h: 560
+  credit: NASA/Johns Hopkins APL
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_0401929889_03770_crop.png
+  article: it:65803 Didymos
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.311Z

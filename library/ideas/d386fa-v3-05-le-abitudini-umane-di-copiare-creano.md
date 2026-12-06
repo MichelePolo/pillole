@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un'imitazione poco fedele può comunque sostenere l'accumulo culturale?
   a: Perché l'influenza di molti maestri e modelli compensa il rumore e gli errori di copia.
+image_subjects:
+  - en:Cumulative cultural evolution
+  - it:Evoluzione culturale
+  - en:Cultural evolution
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.112Z

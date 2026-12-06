@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa distingue un'allucinazione estrinseca da una allucinazione rispetto al contesto fornito?
   a: L'allucinazione estrinseca riguarda contenuti non ancorati alla conoscenza del mondo, mentre quella in-context contraddice il testo fornito.
+image_subjects:
+  - en:Hallucination (artificial intelligence)
+  - en:Large language model
+image_miss: "formato non gestito (video/webm): Photoreal-train.webm · en:Large language model: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.630Z

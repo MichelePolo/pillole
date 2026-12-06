@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la precisione delle immagini non basta a restituire l'esperienza di chi ha osservato gli animali?
   a: Perché le immagini mostrano il risultato ma non il tempo, la fatica e le attese vissute da chi ha cercato quegli animali.
+image_subjects:
+  - it:Il canto della foresta
+  - en:Vincent Munier
+  - it:Documentario
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.280Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Quando, secondo il diritto dei conflitti, un edificio civile può diventare un obiettivo militare?
   a: Quando per natura, ubicazione, scopo o uso contribuisce all'azione militare, e in quel caso la funzione militare prevale su quella civile.
+image_subjects:
+  - it:Ospedale
+  - en:Protocols Additional to the Geneva Conventions
+  - it:Convenzioni di Ginevra
+image:
+  key: 95e647d238afab64f2f5b86b.webp
+  w: 800
+  h: 600
+  credit: Albertomos
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Monza-Ospedale-San-Gerardo-nuovo.jpg
+  article: it:Ospedale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.923Z

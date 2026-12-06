@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra osservazione e interpretazione secondo il metodo descritto?
   a: L'osservazione riguarda ciò che è direttamente visibile, l'interpretazione ciò che si inferisce o si presume a partire da quel che si vede.
+image_subjects:
+  - it:Osservazione
+  - en:Observation
+  - it:Scienza
+image:
+  key: eec243246a87edbdf1e445c3.webp
+  w: 800
+  h: 941
+  credit: Raffaello Sanzio
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Sanzio_01_Euclid.jpg
+  article: it:Scienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.939Z

@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Quale ruolo causale svolge la rete della salienza rispetto alle altre reti cerebrali?
   a: Funziona come un centro di uscita che guida l'attività della rete di controllo centrale e della rete di default, permettendo al cervello di alternarle.
+image_subjects:
+  - it:Rete della salienza
+  - en:Salience network
+image:
+  key: 4cedf7a8c4ccec6d5028a148.webp
+  w: 800
+  h: 599
+  credit: Nekovarova, Fajnerova, Horacek, Spaniel
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Fnbeh-08-00171-g002.jpg
+  article: en:Salience network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.349Z

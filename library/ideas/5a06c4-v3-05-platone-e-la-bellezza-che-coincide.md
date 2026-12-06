@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Platone quando lega la bellezza all'etica?
   a: Intende che il bello e il buono coincidono, cioè che la bellezza include una qualità morale e non riguarda solo l'aspetto esteriore.
+image_subjects:
+  - it:Platone
+  - en:Kalokagathia
+  - it:Fedro
+image:
+  key: 0f10fae8320bf2a5d83baad1.webp
+  w: 800
+  h: 1200
+  credit: © Marie-Lan Nguyen / Wikimedia Commons
+  license: CC BY 2.5
+  page: https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg
+  article: it:Platone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.442Z

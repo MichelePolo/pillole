@@ -22,6 +22,18 @@ quiz:
   a: "Dix è per la pittura ciò che Remarque è per la letteratura: un narratore preciso e spietato degli orrori della guerra."
 warnings:
   - titolo di 12 parole (avviso oltre 10)
+image_subjects:
+  - it:Otto Dix
+  - it:Erich Maria Remarque
+  - en:Erich Maria Remarque
+image:
+  key: 1db1683017b3b540530ea3fa.webp
+  w: 406
+  h: 683
+  credit: Bundesarchiv, Bild 183-R04034 / Autore sconosciuto / CC-BY-SA 3.0
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg
+  article: it:Erich Maria Remarque
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.145Z

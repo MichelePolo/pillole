@@ -22,6 +22,18 @@ quiz:
   a: Il mutualismo e l'autoproduzione, in una microeconomia di tipo circolare.
 warnings:
   - corpo di 57 parole (60-120)
+image_subjects:
+  - it:Beghinaggio
+  - en:Beguinage
+  - it:Cohousing
+image:
+  key: de2ce6030054f6c8343cf376.webp
+  w: 800
+  h: 596
+  credit: J Buijs
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Begijnhof.jpg
+  article: it:Beghinaggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.978Z

@@ -20,6 +20,10 @@ quiz:
   a: Erano primi lettori, editor e sostenitori del lavoro dello scrittore, con un contributo intellettuale reale.
 warnings:
   - corpo di 52 parole (60-120)
+image_subjects:
+  - en:Amanuensis
+  - en:Typewriter
+image_miss: "tolta in revisione: non adatta a tutti"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.145Z

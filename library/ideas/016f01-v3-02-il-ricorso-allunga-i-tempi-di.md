@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Quanto tempo in più richiedono, in media, le gare contestate prima dell'aggiudicazione?
   a: Circa 165 giorni in più rispetto a procedure comparabili senza contenzioso.
+image_subjects:
+  - it:Appalto
+  - it:Pubblica amministrazione
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

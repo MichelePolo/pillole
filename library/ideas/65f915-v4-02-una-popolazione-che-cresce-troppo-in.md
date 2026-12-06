@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Che cosa resta quasi costante nell'equazione di von Foerster e dei suoi colleghi?
   a: Il prodotto tra la popolazione e il tempo che manca al giorno del giudizio, intorno ai 180 miliardi.
+image_subjects:
+  - en:Doomsday argument
+  - en:Heinz von Foerster
+  - en:World population
+image:
+  key: 228edc87ad933fd7ef78fdac.webp
+  w: 800
+  h: 486
+  credit: El T
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Population_curve.svg
+  article: en:Doomsday argument
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.421Z

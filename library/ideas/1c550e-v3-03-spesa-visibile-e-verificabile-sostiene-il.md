@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché la rendicontazione della spesa può contare nel contrasto all'elusione?
   a: Perché rendere visibili i benefici delle imposte può far percepire come più accettabile pagarle, riducendo la tentazione di eluderle.
+image_subjects:
+  - en:Tax compliance
+  - it:Evasione fiscale
+  - en:Taxation
+image:
+  key: 4120a06d8a1774c69aa54915.webp
+  w: 800
+  h: 520
+  credit: Pieter Brueghel il Giovane
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg
+  article: it:Imposta
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.811Z

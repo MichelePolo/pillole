@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Che cosa può offrire la letteratura popolare, secondo la lettura proposta del romanzo?
   a: Uno strumento di auto-analisi che aiuta a riconoscere gli stereotipi e a vedere la realtà.
+image_subjects:
+  - it:Margaret Atwood
+  - en:Lady Oracle
+image_miss: "it:Margaret Atwood: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Lady Oracle"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

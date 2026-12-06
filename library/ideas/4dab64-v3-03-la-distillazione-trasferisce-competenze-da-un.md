@@ -20,6 +20,18 @@ quiz:
   a: "La compatibilità dello spazio di output: lo studente può avere un'architettura diversa purché imiti le uscite dell'insegnante."
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Knowledge distillation
+  - en:BERT (language model)
+  - it:Rete neurale artificiale
+image:
+  key: 436e4886dd0257328fe7d292.webp
+  w: 800
+  h: 1067
+  credit: Wiso
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Neural_network_example_it.svg
+  article: it:Rete neurale artificiale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.320Z

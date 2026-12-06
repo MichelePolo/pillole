@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Di quanto cresce lo sforzo per attaccare una chiave quando la sua lunghezza aumenta di un bit?
   a: Raddoppia, perché ogni bit in più richiede il doppio del calcolo.
+image_subjects:
+  - en:Key size
+  - en:Advanced Encryption Standard
+  - en:Brute-force attack
+image:
+  key: 3a4ed30db90b4cc89cbe9ef3.webp
+  w: 640
+  h: 960
+  credit: John Savard
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:AES_(Rijndael)_Round_Function.png
+  article: en:Advanced Encryption Standard
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.323Z

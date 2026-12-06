@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la correttezza dimostrata di un algoritmo può non bastare in un'applicazione reale?
   a: Perché se l'algoritmo viene eseguito su input sbagliati o semplificati male, il risultato può essere inutile anche se è corretto.
+image_subjects:
+  - en:Vehicle routing problem
+  - en:Shortest path problem
+image:
+  key: 8dc3afc5685bc23a4677ab72.webp
+  w: 800
+  h: 800
+  credit: Zootos
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Illustration_of_the_Vehicle_Routing_Problem.svg
+  article: en:Vehicle routing problem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.676Z

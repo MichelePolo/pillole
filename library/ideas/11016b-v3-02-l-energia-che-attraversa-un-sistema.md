@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale fenomeno fisico, secondo Morowitz, spinge le reti chimiche verso reazioni auto-sostenute?
   a: L'energia proveniente dall'ambiente, come quella del Sole o dei processi geologici, che rende favorite termodinamicamente certe reazioni.
+image_subjects:
+  - en:Harold J. Morowitz
+  - en:Thermodynamics
+  - en:Self-organization
+image:
+  key: b02d46096f8c9246c56c110d.webp
+  w: 800
+  h: 353
+  credit: Eric Gaba ( Sting - fr:Sting )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
+  article: en:Thermodynamics
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

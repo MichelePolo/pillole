@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa succede alle crepe quando la membrana interna del guscio si strappa?
   a: Le crepe si propagano facilmente dai coni, e il guscio si indebolisce fino a spezzarsi.
+image_subjects:
+  - it:Uovo
+  - it:Guscio d'uovo
+  - it:Pulcino
+image:
+  key: 79b6918e7c37ef43b9d90d2a.webp
+  w: 800
+  h: 533
+  credit: Scratchcradle
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Basque_Hen_(Euskal_Oiloa)_chick_1.jpg
+  article: it:Pulcino
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

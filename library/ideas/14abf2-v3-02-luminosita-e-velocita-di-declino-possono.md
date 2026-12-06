@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Che cosa rende anomala Sn 2024vjm rispetto alle supernove di tipo Ia standard?
   a: È molto debole ma la sua luminosità diminuisce lentamente, mentre nelle supernove Ia meno luminose il declino è più rapido.
+image_subjects:
+  - en:Type Ia supernova
+  - en:Nova
+  - it:Supernova
+image:
+  key: 29f2fdcc5e9974aa8738947b.webp
+  w: 800
+  h: 520
+  credit: International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick, M. Zamani
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_(noirlab2509a).jpg
+  article: en:Nova
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.235Z

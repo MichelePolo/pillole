@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Qual è, secondo l'autore, la qualità di un buon agente educativo?
   a: Saper ridurre progressivamente il proprio intervento quando lo studente diventa più competente, anziché sostituirlo.
+image_subjects:
+  - it:Agente intelligente
+  - en:Intelligent agent
+image_miss: "it:Agente intelligente: immagine già usata da un'idea della stessa fonte · en:Intelligent agent: immagine già usata da 3 idee"
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.337Z

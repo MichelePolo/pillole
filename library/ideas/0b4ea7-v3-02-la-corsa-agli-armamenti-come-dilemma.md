@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Quale elemento del dilemma del prigioniero si applica alla corsa agli armamenti?
   a: La scelta di armarsi per ciascuna potenza è razionale individualmente, ma produce un esito non ottimale per entrambe.
+image_subjects:
+  - en:Arms race
+  - en:Cold War
+image_miss: "tolta in revisione: illeggibile in una card"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.087Z

@@ -21,6 +21,11 @@ quiz:
   a: Perché non richiede un gruppo di controllo di territori non esposti, che sarebbero difficili da individuare.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Counterfactual conditional
+  - en:Machine learning
+  - en:Causal inference
+image_miss: "voce senza immagine libera: en:Counterfactual conditional · en:Machine learning: immagine già usata da 3 idee · voce senza immagine libera: en:Causal inference"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.056Z

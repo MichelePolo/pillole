@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: In che cosa differisce lo statuto morale dallo status morale?
   a: Lo statuto morale è non comparativo e riguarda il contare moralmente di per sé, mentre lo status è comparativo e misura quanto gli interessi contino.
+image_subjects:
+  - en:Moral status
+image_miss: "voce senza immagine libera: en:Moral patienthood"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.300Z

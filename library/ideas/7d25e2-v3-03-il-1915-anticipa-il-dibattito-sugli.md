@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quale logica riconosceva Einaudi all'imposta sui sovrapprofitti di guerra?
   a: Evitare che alcuni si arricchissero con la guerra mentre altri ne sopportavano i costi.
+image_subjects:
+  - it:Luigi Einaudi
+  - it:Imposta sui profitti di guerra
+  - en:Excess profits tax
+image:
+  key: d753698bf20f036cca87e717.webp
+  w: 800
+  h: 1078
+  credit: Fotografo Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Luigi_Einaudi_1948_portrait.jpg
+  article: it:Luigi Einaudi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.423Z

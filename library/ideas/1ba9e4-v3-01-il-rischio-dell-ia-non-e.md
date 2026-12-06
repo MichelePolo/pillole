@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché, secondo gli autori, un miglioramento degli output non basta a garantire la qualità della ricerca?
   a: Perché la ricerca forma il giudizio di chi la svolge, e questa formazione può degradarsi anche quando i risultati migliorano.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.983Z

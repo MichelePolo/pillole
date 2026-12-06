@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché eliminare i valori negativi del fattore di conversione può rendere la stima del rischio meno accurata?
   a: Perché alcuni valori negativi riflettono riduzioni reali del debito, e azzerarli distorce la media e quindi la stima del capitale.
+image_subjects:
+  - it:Basilea III
+  - it:Rischio di credito
+image_miss: "voce inesistente: it:Basilea III · voce senza immagine libera: it:Rischio di credito, e voce senza immagine libera: en:Credit risk"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.037Z

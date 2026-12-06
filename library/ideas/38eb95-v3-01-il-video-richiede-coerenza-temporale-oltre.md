@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché generare video è più difficile che generare immagini con i modelli di diffusione?
   a: Perché i fotogrammi devono restare coerenti nel tempo, richiedendo più conoscenza del mondo, e i dati video di alta qualità sono più difficili da raccogliere.
+image_subjects:
+  - en:Stable Video Diffusion
+  - en:Diffusion model
+  - en:Text-to-video model
+image_miss: "voce inesistente: en:Stable Video Diffusion · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.471Z

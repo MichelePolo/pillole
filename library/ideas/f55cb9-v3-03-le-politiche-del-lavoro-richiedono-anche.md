@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché le politiche attive del lavoro devono includere anche l'accesso alla casa?
   a: Perché un lavoro disponibile in un luogo non è accessibile a chi non può permettersi di vivere lì.
+image_subjects:
+  - en:Affordable housing
+  - it:Mercato del lavoro
+image:
+  key: 23ffbef561c226aad30df082.webp
+  w: 800
+  h: 462
+  credit: U.S. Dept. of Housing and Urban Development (HUD)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Memphis_Tennessee-2014.jpg
+  article: en:Affordable housing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.195Z

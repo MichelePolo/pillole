@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché l'accordo con gli esperimenti non basta a garantire che una teoria sia matematicamente solida?
   a: Perché previsioni corrette e coerenza logica sono verifiche distinte, e la seconda può mancare anche quando la prima riesce.
+image_subjects:
+  - en:Yang–Mills theory
+  - en:Quantum chromodynamics
+  - en:Yang–Mills existence and mass gap
+image:
+  key: afb36e1c5dfe1aaa765f7ebe.webp
+  w: 800
+  h: 500
+  credit: Joel Holdsworth ( Joelholdsworth )
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Feynman_Diagram_Gluon_Radiation.svg
+  article: en:Yang–Mills theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.906Z

@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Che cosa rende possibile produrre un mezzo in grandi quantità in poco tempo?
   a: Un progetto semplice e ripetibile, standardizzato in modo da poter essere costruito in molti stabilimenti.
+image_subjects:
+  - en:Jeep
+  - it:Jeep
+  - en:Assembly line
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.247Z

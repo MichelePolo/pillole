@@ -18,6 +18,17 @@ anchor_check: near
 quiz:
   q: Che cosa limita la rotazione massima dei buchi neri astrofisici secondo l'intervista?
   a: La radiazione emessa dal gas che cade nel buco nero, che impone il cosiddetto limite di Thorne.
+image_subjects:
+  - it:Buco nero
+  - en:Kerr metric
+image:
+  key: 3a9e5286a8a8f925e1336cef.webp
+  w: 494
+  h: 494
+  credit: Yukterez (Simon Tyran, Vienna)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Ergosphere_and_event_horizon_of_a_rotating_black_hole_(no_animation).gif
+  article: en:Kerr metric
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.460Z

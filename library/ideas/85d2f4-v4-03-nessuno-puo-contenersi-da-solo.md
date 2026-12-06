@@ -18,6 +18,16 @@ anchor_check: exact
 quiz:
   q: Che cosa offre il terzo analitico a un terapeuta secondo il libro di Tatti?
   a: Offre uno spazio mentale condiviso, nella supervisione e nel confronto tra colleghi, in cui vedere ciò che da solo non si vedrebbe.
+image_subjects:
+  - it:Ugo Morelli
+image:
+  key: ad8b597afd8810e1153b550d.webp
+  w: 800
+  h: 533
+  credit: Serena Aldi
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Ugo_Morelli.JPG
+  article: it:Ugo Morelli
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.185Z

@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché due terapie che funzionano da sole possono dare un risultato migliore se usate insieme?
   a: Perché agiscono su meccanismi diversi dell'aggregazione, cioè sottraendo i metalli e impedendo alle proteine di legarsi, e si rinforzano a vicenda.
+image_subjects:
+  - en:Amyloid beta
+  - en:Chelation therapy
+  - en:Alzheimer's disease
+image:
+  key: 31a18e1a060e0ea186bdcabd.webp
+  w: 800
+  h: 480
+  credit: Fvasconcellos 16:41, 1 November 2007 (UTC)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Deferasirox%E2%80%93iron(III)_complex.png
+  article: en:Chelation therapy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.713Z

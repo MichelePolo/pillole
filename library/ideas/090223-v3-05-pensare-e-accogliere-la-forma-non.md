@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Quando pensiamo a una pietra, che cosa accoglie la nostra mente secondo Aristotele?
   a: La forma della pietra, non la pietra stessa.
+image_subjects:
+  - it:De anima
+  - it:Aristotele
+image_miss: "it:De anima: immagine già usata da un'idea della stessa fonte · it:Aristotele: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.538Z

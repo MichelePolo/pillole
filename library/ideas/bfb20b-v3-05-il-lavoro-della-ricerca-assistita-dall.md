@@ -20,6 +20,8 @@ anchor_check: exact
 quiz:
   q: Perché è importante distinguere i passaggi suggeriti dall'AI da quelli verificati dagli esseri umani?
   a: Per garantire riproducibilità, attribuzione del merito e affidabilità tecnica, e per sapere chi si assume la responsabilità scientifica.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.234Z

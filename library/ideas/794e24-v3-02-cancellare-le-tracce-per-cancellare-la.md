@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il testo, distruggere le tracce fisiche di un luogo incide sulla memoria?
   a: Perché senza evidenze materiali il ricordo si indebolisce e chi conosceva quel luogo non lo riconosce più.
+image_subjects:
+  - en:Forensic architecture
+  - en:Eyal Weizman
+  - it:Architettura
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.674Z

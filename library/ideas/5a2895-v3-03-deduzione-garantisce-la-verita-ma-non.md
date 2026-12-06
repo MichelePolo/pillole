@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché la deduzione viene definita non ampliativa e quale problema ne deriva?
   a: Perché la conclusione non va oltre ciò che è contenuto nelle premesse, e ciò fa dubitare che un argomento deduttivo possa essere anche informativo.
+image_subjects:
+  - en:Deductive reasoning
+  - en:Logic
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.061Z

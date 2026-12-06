@@ -20,6 +20,17 @@ anchor_check: exact
 quiz:
   q: Perché la simulazione non basta per prevedere desideri molto diversi dai nostri?
   a: Perché la nostra mente è un modello poco adatto a desideri irrazionali o incoerenti con le nostre convinzioni, e servono conoscenze generali sulle persone.
+image_subjects:
+  - it:Desiderio
+  - en:Desire
+image:
+  key: 8c6620d24f151cd8dee4f364.webp
+  w: 800
+  h: 847
+  credit: Aristide Maillol
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Aristide_Maillol_-_D%C3%A9sir.jpg
+  article: en:Desire
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

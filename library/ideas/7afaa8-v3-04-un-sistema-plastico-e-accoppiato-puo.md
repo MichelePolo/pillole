@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Quali due condizioni deve soddisfare un meccanismo perché la cultura possa modellarlo?
   a: Deve essere plastico, cioè riconfigurabile dall'esperienza, e accoppiato, cioè sensibile al contenuto culturale.
+image_subjects:
+  - en:Neuronal plasticity
+  - en:Visual cortex
+  - en:Reading
+image:
+  key: b68a65a5cfb1abd8112153d3.webp
+  w: 800
+  h: 800
+  credit: Klügmann Painter
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg
+  article: en:Reading
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

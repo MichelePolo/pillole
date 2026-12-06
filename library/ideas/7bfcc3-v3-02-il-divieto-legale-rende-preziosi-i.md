@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché la scarsità di corpi per la dissezione fece nascere un mercato illegale?
   a: Perché la domanda delle scuole di anatomia superava di molto l'offerta legale di cadaveri, e il prezzo alto spinse alla riesumazione clandestina.
+image_subjects:
+  - en:Body snatching
+  - en:Burke and Hare
+  - en:Anatomy Act 1832
+image:
+  key: b5a65054e9e4edbeb0e45f30.webp
+  w: 800
+  h: 1069
+  credit: Kim Traynor
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Body_snatchers_at_work,_Old_Crown_Inn,_Penicuik.JPG
+  article: en:Body snatching
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.391Z

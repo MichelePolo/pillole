@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è, secondo Bianchi, tra un dubbio legittimo e uno strumentale?
   a: Il dubbio legittimo mira a migliorare la conoscenza, quello strumentale a ritardare o evitare decisioni.
+image_subjects:
+  - it:Dubbio
+  - en:Doubt
+image_miss: "voce senza immagine libera: it:Dubbio, e voce senza immagine libera: en:Doubt · voce senza immagine libera: en:Doubt, e voce senza immagine libera: it:Dubbio"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.898Z

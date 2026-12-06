@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Come funziona l'aggiornamento di Reptile per ogni compito?
   a: Si campiona un compito, si eseguono più passi di gradiente su di esso e poi si spostano i pesi verso i parametri ottenuti.
+image_subjects:
+  - en:Reptile (algorithm)
+  - en:Model-agnostic meta-learning
+  - en:Gradient descent
+image_miss: "voce inesistente: en:Reptile (algorithm) · voce inesistente: en:Model-agnostic meta-learning · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.334Z

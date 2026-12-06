@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Secondo l'autrice, cosa presuppongono tutti gli scenari di rischio esistenziale dell'IA?
   a: Una società che ha deciso di affidare la responsabilità delle decisioni importanti a un algoritmo.
+image_subjects:
+  - en:AI alignment
+  - en:Artificial intelligence
+image_miss: "voce senza immagine libera: en:AI alignment · en:Artificial intelligence: immagine già usata da 9 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.576Z

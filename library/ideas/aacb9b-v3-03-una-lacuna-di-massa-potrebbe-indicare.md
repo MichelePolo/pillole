@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché la rarità dei buchi neri di 12-16 masse solari è interessante per gli astrofisici?
   a: Perché potrebbe indicare che alcuni buchi neri si sono formati per collasso diretto senza supernova, come previsto dal modello delle supernove fallite.
+image_subjects:
+  - en:Black hole
+  - it:Buco nero
+  - en:Supernova
+image:
+  key: e39df953548adee55c7d2875.webp
+  w: 652
+  h: 652
+  credit: NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:SN1994D.jpg
+  article: en:Supernova
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

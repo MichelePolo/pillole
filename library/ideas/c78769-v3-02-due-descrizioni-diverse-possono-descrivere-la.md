@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché la dualità olografica è utile per studiare sistemi di elettroni fortemente interagenti?
   a: Perché offre una descrizione alternativa, basata su un sistema gravitazionale con un buco nero, che può catturare lo stesso comportamento universale.
+image_subjects:
+  - en:AdS/CFT correspondence
+  - en:Holographic principle
+image_miss: "voce senza immagine libera: en:AdS/CFT correspondence, e voce senza immagine libera: it:AdS/CFT · voce senza immagine libera: en:Holographic principle, e voce senza immagine libera: it:Principio olografico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.966Z

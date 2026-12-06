@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il problema della fortuna, l'agente non sarebbe responsabile di una decisione indeterminata?
   a: Perché la differenza tra la decisione presa e quella alternativa sarebbe solo questione di fortuna, senza nulla nel passato che la spieghi.
+image_subjects:
+  - it:Libero arbitrio
+  - it:Determinismo
+  - it:Caso (filosofia)
+image:
+  key: ec8bdaea9b9a524ee105ac10.webp
+  w: 800
+  h: 679
+  credit: Cartesio
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Descartes_magnetic_field.jpg
+  article: it:Determinismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

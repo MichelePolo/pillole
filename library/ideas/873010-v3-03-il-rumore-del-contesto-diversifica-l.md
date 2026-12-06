@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché scegliere token di buona qualità in punti con più candidati può comunque produrre varietà nel testo?
   a: Perché ogni token scelto cambia il contesto successivo e perturba il modello, rendendo più probabili versioni alternative del testo.
+image_subjects:
+  - en:Butterfly effect
+  - en:Large language model
+image_miss: "formato non gestito (application/ogg): Double_pendulum_simultaneous_realisations.ogv · en:Large language model: immagine già usata da 7 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.496Z

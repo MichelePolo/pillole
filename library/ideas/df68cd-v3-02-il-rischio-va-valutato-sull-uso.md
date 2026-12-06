@@ -20,6 +20,11 @@ anchor_check: exact
 quiz:
   q: Perché un divieto scritto nelle istruzioni non basta a escludere un rischio?
   a: Perché se il percorso di installazione rende facile l'uso vietato, il rischio resta e va riesaminato il progetto.
+image_subjects:
+  - en:Cyber Resilience Act
+  - en:Risk assessment
+  - en:Software
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.170Z

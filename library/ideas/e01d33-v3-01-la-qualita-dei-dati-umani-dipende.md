@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché la qualità dei dati umani dipende da più fasi e non da una sola?
   a: Perché ogni fase, dalla progettazione del compito alla selezione degli annotatori fino all'aggregazione, contribuisce alla qualità complessiva dei dati.
+image_subjects:
+  - it:Annotazione dei dati
+  - en:Data annotation
+  - it:Dati
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.783Z

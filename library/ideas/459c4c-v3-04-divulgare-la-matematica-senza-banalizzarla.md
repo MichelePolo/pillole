@@ -18,6 +18,8 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra semplificare e banalizzare un'idea matematica?
   a: Semplificare significa rendere accessibile l'idea senza perderne il nucleo; banalizzare significa svuotarla fino a renderla falsa o insignificante.
+image_subjects: []
+image_miss: nessun soggetto adatto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.545Z

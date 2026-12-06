@@ -18,6 +18,17 @@ anchor_check: exact
 quiz:
   q: Perché i dati cifrati oggi possono essere a rischio in futuro?
   a: Perché un attaccante può conservarli adesso e decifrarli quando sarà disponibile un computer quantistico adeguato.
+image_subjects:
+  - en:Post-quantum cryptography
+  - it:Crittografia
+image:
+  key: d113b72949b6281a934748fa.webp
+  w: 800
+  h: 594
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg
+  article: it:Crittografia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.698Z

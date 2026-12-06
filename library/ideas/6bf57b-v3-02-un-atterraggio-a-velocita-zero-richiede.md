@@ -20,6 +20,17 @@ quiz:
   a: Perché solo arrivando in salita verticale la velocità può azzerarsi nel punto esatto del posatoio.
 warnings:
   - corpo di 56 parole (60-120)
+image_subjects:
+  - en:Harris's hawk
+  - en:Bird flight
+image:
+  key: a6451ca6c9920656042719c7.webp
+  w: 683
+  h: 1024
+  credit: Alan Vernon
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Harris%27s_Hawk_(Parabuteo_unicinctus)_3_of_4_in_set.jpg
+  article: en:Harris's hawk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.122Z

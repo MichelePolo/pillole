@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché, secondo l'autore, la singolarità non può precedere la serie?
   a: "Perché singolarità e serialità emergono insieme: una differenza specifica diventa percepibile solo dentro un sistema di ricorrenze."
+image_subjects:
+  - it:Serialità
+  - it:Poesia
+  - en:Serialism
+image:
+  key: 9118d0f5f5ad561e81fc0023.webp
+  w: 800
+  h: 739
+  credit: Raphael
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Poesia_-_Numine_Afflatur_-_Raffaello.jpg
+  article: it:Poesia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.577Z

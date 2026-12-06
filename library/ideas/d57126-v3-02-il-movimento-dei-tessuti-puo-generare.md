@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Come può un materiale piezoelettrico produrre elettricità in un corpo in movimento?
   a: Converte la deformazione meccanica causata dal movimento o dalla contrazione dei tessuti in corrente elettrica.
+image_subjects:
+  - en:Piezoelectricity
+  - en:Energy harvesting
+image:
+  key: 45ff51e515093b769fad678f.webp
+  w: 800
+  h: 1202
+  credit: Stephencdickson
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin,_Hunterian_Museum,_Glasgow.jpg
+  article: en:Piezoelectricity
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.243Z

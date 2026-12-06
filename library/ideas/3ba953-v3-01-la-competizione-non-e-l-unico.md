@@ -20,6 +20,18 @@ anchor_check: exact
 quiz:
   q: Perché Lynn Margulis si opponeva all'idea che la competizione fosse il motore principale dell'evoluzione?
   a: Perché riteneva che la simbiosi e il mutualismo tra organismi fossero una base più importante per le nuove possibilità evolutive.
+image_subjects:
+  - it:Lynn Margulis
+  - en:Lynn Margulis
+  - it:Teoria endosimbiotica
+image:
+  key: 7912543964b4572a93b9a2be.webp
+  w: 600
+  h: 900
+  credit: Jpedreira
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Lynn_Margulis.jpg
+  article: it:Lynn Margulis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.662Z

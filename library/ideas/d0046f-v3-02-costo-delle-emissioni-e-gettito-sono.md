@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché conviene separare il costo delle emissioni dalla quantità di gettito che lo Stato deve incassare?
   a: Perché si tratta di due obiettivi diversi, che oggi vengono sovrapposti e possono essere decisi separatamente.
+image_subjects:
+  - it:Imposta sul consumo
+  - en:Carbon tax
+  - it:Gettito fiscale
+image:
+  key: a6f6316e39df6fd4978d6acb.webp
+  w: 800
+  h: 600
+  credit: luchegorsk.ru
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
+  article: en:Carbon tax
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.648Z

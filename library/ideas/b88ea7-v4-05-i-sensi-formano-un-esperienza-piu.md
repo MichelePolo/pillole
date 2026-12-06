@@ -22,6 +22,17 @@ quiz:
   a: Perché lo sguardo isola, mentre il suono e gli altri sensi incorporano chi osserva nello spazio.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - it:Castello di Sammezzano
+  - en:Juhani Pallasmaa
+image:
+  key: a223c24df490b912aef1eb7c.webp
+  w: 800
+  h: 943
+  credit: Soppakanuuna
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Juhani_Pallasmaa.jpg
+  article: en:Juhani Pallasmaa
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.952Z

@@ -19,6 +19,10 @@ anchor_check: exact
 quiz:
   q: Perché l'associazione non può spiegare l'oggettività delle nostre rappresentazioni, secondo Kant?
   a: Perché produce ordinamenti contingenti, dipendenti dalle circostanze, mentre l'oggettività richiede necessità e universalità.
+image_subjects:
+  - it:Immanuel Kant
+  - it:David Hume
+image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · it:David Hume: immagine già usata da 4 idee"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

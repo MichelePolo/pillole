@@ -18,6 +18,10 @@ anchor_check: exact
 quiz:
   q: Perché il contenzioso si concentra sulle gare di maggior valore?
   a: Perché le gare grandi e competitive coinvolgono più concorrenti, che hanno più interesse a contestarne gli esiti.
+image_subjects:
+  - it:Appalto
+  - it:Contratto pubblico
+image_miss: "voce senza immagine libera: it:Appalto · voce inesistente: it:Contratto pubblico"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

@@ -18,6 +18,18 @@ anchor_check: exact
 quiz:
   q: Perché un concetto facile da riassumere aiuta un romanzo a circolare?
   a: Perché si può comunicare in una riga e favorisce altri prodotti come serie, film o fumetti, anche se la qualità della scrittura resta un'altra questione.
+image_subjects:
+  - en:Emily St. John Mandel
+  - en:Station Eleven
+  - it:Romanzo
+image:
+  key: b3bc316abec41fcf7d76cf80.webp
+  w: 800
+  h: 807
+  credit: librairie mollat
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:Emily_St_John_Mandel_-_2017.jpg
+  article: en:Emily St. John Mandel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

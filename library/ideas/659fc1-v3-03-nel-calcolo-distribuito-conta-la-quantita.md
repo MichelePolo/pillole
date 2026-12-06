@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché il parallelismo tensoriale è difficile da usare tra due computer collegati in rete?
   a: Richiede di scambiare molti dati tra le macchine a ogni passo, e la comunicazione tra computer è troppo lenta rispetto ai collegamenti interni alle GPU.
+image_subjects:
+  - en:Tensor parallelism
+  - en:Distributed computing
+  - en:NVLink
+image_miss: "voce inesistente: en:Tensor parallelism · voce senza immagine libera: en:Distributed computing, e voce senza immagine libera: it:Calcolo distribuito · immagine troppo piccola (120 px): NVidia_NVLink_two_lines_of_text.png"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.569Z

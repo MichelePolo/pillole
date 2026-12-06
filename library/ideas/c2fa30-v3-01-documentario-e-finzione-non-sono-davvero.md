@@ -19,6 +19,17 @@ anchor_check: exact
 quiz:
   q: Perché, secondo il libro, il documentario non può essere una semplice registrazione neutra della realtà?
   a: Perché arrivare alla verità politica richiede un'oscillazione continua tra documentazione e artificio.
+image_subjects:
+  - it:Documentario
+  - en:Documentary film
+image:
+  key: 563a146b4d37b6e9901596ae.webp
+  w: 714
+  h: 594
+  credit: Robert J. Flaherty
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Robert_Flaherty_Nyla_1920.jpg
+  article: it:Documentario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.521Z

@@ -18,6 +18,11 @@ anchor_check: exact
 quiz:
   q: Perché nelle grandi aziende i problemi trascurati spesso restano irrisolti?
   a: Perché nessuno vuole occuparsi di problemi che non rientrano nel mandato del proprio team.
+image_subjects:
+  - it:Responsabilità
+  - en:Accountability
+  - it:Organizzazione aziendale
+image_miss: "voce senza immagine libera: it:Responsabilità, e pagina di disambiguazione: en:Responsibility · voce senza immagine libera: en:Accountability, e voce senza immagine libera: it:Accountability · voce inesistente: it:Organizzazione aziendale"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.393Z

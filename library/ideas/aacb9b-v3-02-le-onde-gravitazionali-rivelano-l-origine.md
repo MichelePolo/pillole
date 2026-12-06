@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Perché le proprietà delle coppie di buchi neri possono rivelare la loro origine?
   a: Perché portano i segni sia del processo di formazione delle stelle progenitrici sia dell'ambiente in cui il sistema si è formato ed evoluto.
+image_subjects:
+  - it:Buco nero
+  - en:Gravitational wave
+  - it:Onde gravitazionali
+image:
+  key: c1b35d05f35f247a4fe02a33.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
+  article: it:Buco nero
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

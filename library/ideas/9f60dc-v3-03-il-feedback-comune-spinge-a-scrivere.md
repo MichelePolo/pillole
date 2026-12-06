@@ -18,6 +18,18 @@ anchor_check: near
 quiz:
   q: Come suggerisce l'autore di distinguere un feedback utile da uno inutile?
   a: "Affidarsi a persone di cui ci si fida e osservare come danno feedback sul lavoro altrui: chi dà feedback sbagliato lo fa in modi sempre uguali."
+image_subjects:
+  - it:Editing
+  - en:Editing
+  - it:Scrittura
+image:
+  key: 113d502cde9358ac1addb7da.webp
+  w: 468
+  h: 503
+  credit: Herkulaneischer Meister
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Herkulaneischer_Meister_002b.jpg
+  article: it:Scrittura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.091Z

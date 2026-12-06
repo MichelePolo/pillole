@@ -20,6 +20,11 @@ quiz:
   a: Perché l'apprendimento dagli altri esempi della stessa classe spinge il modello verso la risposta giusta, in contrasto con l'etichetta sbagliata.
 warnings:
   - corpo di 59 parole (60-120)
+image_subjects:
+  - en:Mislabeled data
+  - it:Apprendimento automatico
+  - en:Confusion matrix
+image_miss: "tolta in revisione: non pertinente o troppo generica"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.786Z

@@ -18,6 +18,9 @@ anchor_check: exact
 quiz:
   q: Perché le nanosfere formano isole discontinue anziché uno strato continuo?
   a: Perché una rete discontinua lascia percorsi liberi per l'estrazione delle cariche, mentre una barriera continua li bloccherebbe.
+image_subjects:
+  - en:Perovskite solar cell
+image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.295Z

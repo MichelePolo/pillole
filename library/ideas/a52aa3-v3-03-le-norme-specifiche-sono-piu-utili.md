@@ -20,6 +20,10 @@ anchor_check: exact
 quiz:
   q: Perché i richiami generici al rischio di estinzione hanno poca utilità pratica, secondo l'autore?
   a: Perché non indicano cosa osservare né cosa fare ora per proteggersi dal rischio.
+image_subjects:
+  - it:Regolamento sull'intelligenza artificiale
+  - it:Unione europea
+image_miss: "voce inesistente: it:Regolamento sull'intelligenza artificiale · it:Unione europea: immagine già usata da un'idea della stessa fonte"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.504Z

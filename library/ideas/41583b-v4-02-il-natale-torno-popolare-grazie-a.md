@@ -19,6 +19,18 @@ anchor_check: exact
 quiz:
   q: Che cosa permise al Natale di diffondersi davvero nell'Inghilterra vittoriana?
   a: Tradizioni più economiche, grazie a tariffe postali più basse e a stampe meno costose.
+image_subjects:
+  - it:Penny Post
+  - it:Natale
+  - en:Christmas
+image:
+  key: 26f15ed1b66ae7eb45528894.webp
+  w: 800
+  h: 1121
+  credit: Agnolo Bronzino
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Worship_of_the_shepherds_by_bronzino.jpg
+  article: it:Natale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z
