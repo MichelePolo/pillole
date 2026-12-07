@@ -33,6 +33,8 @@ image:
     x: 0.49
     y: 0.45
   subject: Stoicismo
+deep: "Il testo non promette sollievo dalle perdite: corpo, fama e fortuna restano esposti a ciò che accade. Il riparo sta nel tenere la ragione così pulita che nessun evento esterno possa alterarla. Ne deriva un modo diverso di guardare alla morte, che secondo l'autore non è altro che il ritorno degli elementi alla loro forma naturale. Chi teme la fine trova qui un'argomentazione precisa, più che una consolazione generica."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

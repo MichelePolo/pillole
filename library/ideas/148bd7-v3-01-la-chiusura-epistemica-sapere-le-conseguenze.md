@@ -24,6 +24,8 @@ image_subjects:
   - en:Epistemic closure
   - en:Epistemology
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il principio collega due stati: sapere una premessa e credere una conseguenza che ne deriva. Stabilisce che la conoscenza si trasmetta lungo l'inferenza, ma la domanda è in quale momento questo passaggio avviene. Chi accetta la versione sincronica guarda allo stato in cui si trova la credenza, non alla strada percorsa per arrivarci. Dubitare della chiusura significa quindi ammettere che una conoscenza possa non trasmettersi a conseguenze ovvie."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.738Z

@@ -34,6 +34,8 @@ image:
     x: 0.51
     y: 0.22
   subject: Musikalische Exequien
+deep: "La collocazione dei cantanti nello spazio è una scelta compositiva, non un dettaglio di esecuzione. Nelle Musikalische Exequien, un trio di solisti in lontananza sopra il coro fa sentire voci come se venissero da molto lontano, e chi ascolta immagina angeli. Così la musica rappresenta l'aldilà senza nominarlo: il suono costruisce l'immagine attraverso la distanza."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

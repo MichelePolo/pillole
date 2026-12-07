@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Schema_di_Gerrymandering.svg
   article: it:Gerrymandering
   subject: Gerrymandering
+deep: "Disegnare i collegi elettorali può diventare uno strumento per assegnare un vantaggio a una parte prima ancora che si voti. Il legame con la matematica è decisivo: se una mappa segue regole numeriche verificabili, la manipolazione smette di essere un'impressione e diventa qualcosa che un tribunale può esaminare. Il libro richiama casi in cui questi strumenti sono stati portati in giudizio, a dimostrazione che il disegno di un collegio può essere provato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.944Z

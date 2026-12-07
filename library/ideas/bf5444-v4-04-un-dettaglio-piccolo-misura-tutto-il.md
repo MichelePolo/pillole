@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:The Magpie (Monet)
 image_miss: "en:The Magpie (Monet): immagine già usata da un'idea della stessa fonte"
+deep: "Quando si osserva una scena, il primo riferimento per stimare le dimensioni è spesso l'oggetto più familiare. Nel dipinto la gazza diventa quel riferimento: basta confrontarla con la casa per farsi un'idea dell'altezza degli alberi e dello spessore della neve. Senza un soggetto conosciuto, lo spazio resterebbe privo di scala e ogni misura sembrerebbe arbitraria."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.272Z

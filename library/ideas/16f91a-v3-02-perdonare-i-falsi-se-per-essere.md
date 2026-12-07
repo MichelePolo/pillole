@@ -20,6 +20,8 @@ quiz:
   a: Perdonarle, e anche riconoscerne la follia, perché la falsità fa parte della natura umana.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il passaggio propone un'alternativa alla separazione netta tra autentico e artificiale. Scrivendo sul New York Times, Buchanan invita a riconoscere il falso sé come parte del vero, fino a lodarne la follia. Ne segue che le proprie costruzioni, le abitudini di presentazione e i ruoli non vanno vissuti con vergogna. Come criterio pratico, serve a guardarsi senza durezza, senza trasformare ogni maschera in una colpa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.758Z

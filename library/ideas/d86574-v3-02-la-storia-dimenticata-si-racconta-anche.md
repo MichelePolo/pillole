@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_4_293.jpg
   article: it:Archeologia
   subject: Archeologia
+deep: "Chi scava insieme alla comunità non si limita a raccogliere reperti: cambia chi decide cosa valga la pena sapere del passato. Se il sapere resta tra specialisti, la comunità ne resta esclusa anche quando il territorio è suo. Coinvolgere chi vive sul posto offre un accesso concreto alla storia, dove discutere e portare le proprie conoscenze, invece di ricevere soltanto i risultati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - en:Algorithmic trading
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Gli utili, il momentum e lo squilibrio del book d'ordine agiscono su scale di tempo molto diverse, dai mesi ai secondi. Un sistema che prevede solo il periodo successivo ignora il modo in cui questi effetti si sommano nel tempo. Secondo il testo, i transformer attuali hanno proprio questo limite, perché guardano un solo passo in avanti, mentre la previsione dovrebbe coprire l'intera traiettoria dei rendimenti attesi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.748Z

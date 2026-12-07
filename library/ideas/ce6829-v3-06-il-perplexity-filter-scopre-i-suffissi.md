@@ -24,6 +24,8 @@ image_subjects:
   - en:Perplexity
   - en:Adversarial machine learning
 image_miss: "voce senza immagine libera: en:Perplexity, e voce senza immagine libera: it:Perplessità · voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning"
+deep: "Un filtro sulla perplessità funziona contro i suffissi più grezzi, ma impone all'attaccante una scelta: rendere la sequenza più credibile per sfuggire al filtro e pagare in efficacia. Così la difesa non elimina l'attacco, sposta il costo dal lato di chi difende a quello di chi attacca. Il confine tra le due parti si ridisegna a ogni nuova ottimizzazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.879Z

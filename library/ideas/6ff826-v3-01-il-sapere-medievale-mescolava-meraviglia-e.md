@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Alexander_in_a_submarine_-_British_Library_Royal_MS_15_E_vi_f20v_(detail).jpg
   article: it:Romanzo di Alessandro
   subject: Romanzo di Alessandro
+deep: Leggere un'enciclopedia medievale come un repertorio di dati verificati porta a fraintenderla. Il criterio che oggi separa il documentato dal favoloso non coincideva con quello di allora, e chi legge una fonte antica deve prima chiedersi quale fosse la sua regola di credibilità. Solo così il testo diventa comprensibile, invece di apparire semplicemente ingenuo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.896Z

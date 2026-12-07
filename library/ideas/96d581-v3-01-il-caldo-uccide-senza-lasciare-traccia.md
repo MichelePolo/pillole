@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Ondata di calore
 image_miss: "voce senza immagine libera: it:Ondata di calore, e voce senza immagine libera: en:Dead of Summer (film)"
+deep: "Se il caldo compare raramente sul certificato, il conteggio delle sue vittime dipende da scelte statistiche e non da un dato raccolto alla fonte. Ne deriva che due stime sulla stessa estate possono differire senza che una sia sbagliata in senso assoluto: cambia la domanda posta al modello, e cambia il numero. Per leggere una cifra sulle morti da caldo conviene sapere con quale metodo è stata calcolata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.651Z

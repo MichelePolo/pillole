@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto_1532.jpg
   article: it:Ludovico Ariosto
   subject: Ludovico Ariosto
+deep: Chi si convince che il mondo sia già tutto nelle immagini non ha più motivo di uscire a verificarlo. Nel palazzo di Atlante i cavalieri restano fermi proprio perché ogni cosa appare credibile. Astolfo, invece, non si fida dell'apparenza e torna a muoversi. Il rischio non sta nell'inganno in sé, ma nella rinuncia a cercare ciò che sta fuori dalla rappresentazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.518Z

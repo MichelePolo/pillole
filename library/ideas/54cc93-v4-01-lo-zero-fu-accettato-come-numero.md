@@ -32,6 +32,8 @@ image:
   article: en:Positional notation
   bg: "#ffffff"
   subject: Notazione posizionale
+deep: "Il rifiuto dello zero come numero mostra che le difficoltà di oggi hanno radici antiche, e non dipendono da una mancanza personale. Il sistema posizionale ha reso lo zero indispensabile, ma per secoli è stato accettato a fatica: nel 1299 a Firenze i banchieri vietarono nei registri le cifre indo-arabiche. Chi fatica con il nulla segue, in piccolo, un percorso che anche la storia ha dovuto compiere."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.225Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BNF_Fr_4274_8v_knight_detail.jpg
   article: en:Feudalism
   subject: Feudalesimo
+deep: "Chiamare feudale un padrone che tratta male i dipendenti sembra un giudizio netto, ma nasconde tre fenomeni distinti: la logica di governo delle élite, l'ordine del lavoro nei campi e le reti democratiche con cui i contadini cercavano di sopravvivere. Quando un'etichetta copre tutto, non si capisce più quale meccanismo sia in gioco e dunque quale correzione servirebbe. Precisare il livello significa poter dire con esattezza che cosa non va."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.604Z

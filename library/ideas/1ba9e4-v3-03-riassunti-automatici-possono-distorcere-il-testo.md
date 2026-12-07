@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Automatic summarization
 image_miss: "voce senza immagine libera: en:Automatic summarization"
+deep: "Lo studio citato riguarda 4.900 riassunti di testi scientifici prodotti da dieci modelli diffusi. La maggioranza tendeva a generalizzare le conclusioni oltre quanto le fonti permettevano, anche quando si chiedeva accuratezza esplicita. Il dato conta perché un riassunto non è una copia neutra: può spostare il peso di un'affermazione. Chi legge solo la sintesi rischia di prendere per acquisita una conclusione più ampia di quella originale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.984Z

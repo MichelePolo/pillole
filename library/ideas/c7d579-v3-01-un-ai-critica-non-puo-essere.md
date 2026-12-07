@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da 57 idee"
+deep: Far girare un modello sulla propria macchina riguarda soprattutto il controllo su ciò che si può fare con esso, più che la velocità. Chi dipende da un servizio accetta le condizioni, i tempi e le scelte di chi lo gestisce. La comodità di un servizio già pronto ha un peso reale, e per questo la scelta tra le due strade non è solo tecnica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.431Z

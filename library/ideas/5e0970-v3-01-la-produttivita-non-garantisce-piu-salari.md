@@ -20,6 +20,8 @@ quiz:
   a: Perché dopo l'inflazione del 2022-2023 i salari reali sono diminuiti anche dove la produttività è cresciuta, quindi serve che i benefici arrivino ai lavoratori.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il legame tra produttività e salari, a lungo usato per spiegare la stagnazione italiana, si è incrinato. Dopo il 2022 il potere d'acquisto è sceso anche dove la produttività ha tenuto, come nel manifatturiero, perché i prezzi sono saliti più delle retribuzioni. Il guadagno prodotto da un'azienda non arriva in busta paga da sé: dipende dalla ripartizione e dalle istituzioni che la regolano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.115Z

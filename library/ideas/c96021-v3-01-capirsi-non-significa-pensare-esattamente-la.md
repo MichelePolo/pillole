@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.31
   subject: Comunicazione
+deep: Una conseguenza pratica riguarda le aspettative con cui ci accostiamo agli altri. Se pretendiamo che chi ascolta senta ciò che proviamo, ogni incomprensione sembra un fallimento. Il racconto di una giornata storta arriva invece come informazione parziale, filtrata dall'esperienza di chi parla e di chi ascolta. Accettare questa distanza permette di chiedere meno e di ascoltare meglio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.397Z

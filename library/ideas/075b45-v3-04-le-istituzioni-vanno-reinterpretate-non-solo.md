@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:School
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se una tecnologia nuova rende più rapido un processo vecchio, il risultato può essere una scuola che produce compiti più in fretta senza chiedersi a cosa serva. Chiedersi che cosa vogliamo davvero da un'istituzione, come il pensiero critico o la responsabilità civica nel caso della scuola, costringe a ripensarne i fini prima dei mezzi. Non si tratta di abbandonare ciò che esiste, ma di riscriverne il senso alla luce di ciò che è cambiato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

@@ -36,6 +36,8 @@ image:
     x: 0.46
     y: 0.33
   subject: Joseph Schumpeter
+deep: "Un'idea diventa innovazione quando qualcuno ci investe risorse e reputazione e convince altri a seguirlo. Schumpeter notava che l'imprenditore non inventa, ma attua nuove combinazioni: convince i finanziatori, riunisce i collaboratori, supera le resistenze. Anche se l'intelligenza artificiale moltiplica le idee quasi a costo zero, per l'autore resta necessaria questa azione umana che trasforma l'invenzione in realtà economica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.378Z

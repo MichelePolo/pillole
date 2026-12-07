@@ -22,6 +22,8 @@ image_subjects:
   - it:Poesia visiva
   - it:Lamberto Pignotti
 image_miss: "voce senza immagine libera: it:Poesia visiva, e voce senza immagine libera: en:Visual poetry · voce senza immagine libera: it:Lamberto Pignotti, e voce senza immagine libera: en:Lamberto Pignotti"
+deep: "Quando una frase accompagna una fotografia, il primo impulso è pensare che la spieghi. Qui accade l'opposto: ciascun elemento giudica l'altro, e chi legge resta nell'attrito tra i due. La conseguenza è che l'opera non chiude il senso ma lo tiene in tensione, e proprio per questo può leggere la realtà sociale e politica invece di abbellire una pagina. Per l'autore, la fusione perfetta tra parola e segno visivo non è raggiungibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.933Z

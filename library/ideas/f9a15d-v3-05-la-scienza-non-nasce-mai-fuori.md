@@ -23,6 +23,8 @@ image_subjects:
   - it:Max Horkheimer
   - it:Scuola di Francoforte
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Non esiste una posizione da cui osservare i fatti senza un contesto alle spalle, e questo vale anche per chi fa ricerca empirica. Ignorare le radici sociali di un'indagine non la rende più oggettiva, ma la lascia cieca rispetto agli effetti che può produrre fuori dai laboratori. Per questo la ricerca va collocata dentro una cornice che tenga conto della società in cui opera e del suo possibile miglioramento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.027Z

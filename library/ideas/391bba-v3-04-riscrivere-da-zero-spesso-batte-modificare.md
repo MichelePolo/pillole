@@ -24,6 +24,8 @@ image_subjects:
   - en:Software development
   - it:Programmazione
 image_miss: "en:Large language model: immagine già usata da 33 idee · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software · pagina di disambiguazione: it:Programmazione"
+deep: Quando un agente ha già accumulato tentativi nel contesto, ogni modifica eredita anche gli errori precedenti, e cancellare il contesto non rimuove un file già rovinato. Ripartire da una base vuota evita questo trascinamento. Il prezzo è il consumo di token, che cresce con ogni tentativo; per questo, se l'esito è incerto, generare più versioni e scegliere la migliore è un compromesso ragionevole.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.840Z

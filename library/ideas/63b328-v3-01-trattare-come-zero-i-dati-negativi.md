@@ -22,6 +22,8 @@ image_subjects:
   - it:Basilea III
   - it:Rischio di credito
 image_miss: "voce inesistente: it:Basilea III · voce senza immagine libera: it:Rischio di credito, e voce senza immagine libera: en:Credit risk"
+deep: Quando le riduzioni di debito precedenti all'inadempienza vengono trattate come zero, la media usata per stimare il credito non utilizzato al momento del default cresce anche senza un reale aumento del rischio. La misura che ne esce appare più alta del dovuto e meno aderente alla situazione del portafoglio. Il problema sta nel metodo che registra un dato come assenza di informazione, più che nella cautela che lo sostiene.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.037Z

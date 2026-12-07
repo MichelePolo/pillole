@@ -36,6 +36,8 @@ image:
     x: 0.22
     y: 0.52
   subject: Banda (criminalità)
+deep: "Se l'aumento dei reati fosse legato a una maturità diversa della generazione attuale, servirebbero tempi molto più lunghi di pochi anni per vederla comparire. La ripresa successiva alle restrizioni pesa meno del contesto: condizioni economiche delle famiglie, percezione di disuguaglianza e pene inasprite da alcune leggi. Il fenomeno si legge meglio come effetto di pressioni esterne che come difetto dei singoli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

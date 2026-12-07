@@ -34,6 +34,8 @@ image:
   article: it:Event Horizon Telescope
   bg: "#0a0603"
   subject: Event Horizon Telescope
+deep: "Un'immagine ricostruita da dati incompleti contiene in parte una scelta, perché più ricostruzioni diverse restano coerenti con le stesse misure. Se si parte da una forma attesa, il procedimento tende a rafforzarla, e l'immagine finale somiglia alla previsione più che all'oggetto osservato. Per questo conta che il controllo usi metodi costruiti senza quelle ipotesi: solo così una somiglianza con l'attesa diventa un indizio e non un effetto del metodo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.267Z

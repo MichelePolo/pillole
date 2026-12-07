@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg
   article: en:Perovskite solar cell
   subject: Cella fotovoltaica perovskitica
+deep: Le celle solari flessibili a perovskite perdono efficienza per una ragione che non riguarda solo l'elettronica. Materiali con elasticità e dilatazione termica diverse, sottoposti ogni giorno al calore del sole e al freddo della notte, accumulano tensioni che producono microfratture. Quando lo strato che assorbe la luce si stacca da quello che trasporta le cariche, il dispositivo smette di funzionare bene. Per migliorarlo bisogna quindi considerare insieme meccanica ed elettricità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.290Z

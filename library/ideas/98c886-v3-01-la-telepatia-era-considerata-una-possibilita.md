@@ -24,6 +24,8 @@ image_subjects:
   - it:Telepatia
   - it:Unione Sovietica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Ciò che oggi viene archiviato come pseudoscienza si collocava allora dentro un'attesa generale verso la scienza. Il confine tra ricerca e superstizione non era tracciato con la nettezza di oggi, perché si pensava che la spiegazione sarebbe arrivata con gli strumenti giusti. Questo spiega perché il tema potesse comparire in contesti di ricerca. Per leggere quelle indagini bisogna ricostruire le domande di allora, non il giudizio che ne diamo adesso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.586Z

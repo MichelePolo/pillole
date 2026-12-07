@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Georges Simenon
 image_miss: "it:Georges Simenon: immagine già usata da un'idea della stessa fonte"
+deep: "Le parti più vere di un libro autobiografico sono spesso quelle dove l'autore inventa di più, come mostra il caso in cui una scena mattutina diventa una notte di Natale dopo uno spettacolo di marionette. Il vero, nel ricordo, non coincide con la cronologia: conta la tenuta narrativa della scena. Di conseguenza, la memoria personale va letta come materia da dare forma, non come archivio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.191Z

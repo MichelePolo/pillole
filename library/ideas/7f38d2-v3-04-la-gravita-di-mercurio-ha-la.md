@@ -30,6 +30,8 @@ image:
   article: en:Geology of solar terrestrial planets
   bg: "#000000"
   subject: Geology of solar terrestrial planets
+deep: Un corpo che si raffredda e si restringe comprime la propria superficie, come una mela che avvizzisce. Le creste di Mercurio mostrano questo effetto, e le fratture più giovani suggeriscono che il pianeta non sia immobile come si pensava. Quanto il nucleo si sia ritirato resta dibattuto, quindi conviene distinguere ciò che si osserva dalla stima della sua entità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.998Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
   article: it:Memoria
   subject: Memoria
+deep: "Formare nuovi ricordi costa poco dal punto di vista energetico, e così lo è anche conservarli a lungo a certe condizioni. Da qui si capisce perché l'interferenza non cancelli i ricordi duraturi: mantenere quelli vecchi costa tanto poco che la sinapsi può conservarli mentre ne forma di nuovi. Un modello ciclico, con transizioni a velocità diverse che non raggiungono l'equilibrio, rende coerente questo quadro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.093Z

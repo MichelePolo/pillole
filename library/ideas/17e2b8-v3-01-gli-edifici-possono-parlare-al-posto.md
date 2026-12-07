@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg
   article: en:Athens
   subject: Atene
+deep: "Quando la realtà politica si fa tesa, il costruito diventa un personaggio: nei pamphlet, nelle vignette e negli articoli un palazzo o un monumento commenta al posto di chi scrive. Il vantaggio è dare voce a opinioni scomode senza firmarle in prima persona. La tradizione del dialogo tra edifici è più antica dell'Ottocento, e l'architettura, così, porta con sé le tensioni del proprio tempo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.047Z

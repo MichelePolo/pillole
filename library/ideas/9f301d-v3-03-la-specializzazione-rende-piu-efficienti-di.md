@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Generalist and specialist species
 image_miss: "voce senza immagine libera: en:Generalist and specialist species, e voce senza immagine libera: it:Specie generaliste e specialiste"
+deep: "Se una risorsa è molto specifica, chi non ne trae vantaggio non resta fermo: cambia nicchia. L'autrice sostiene che da questo derivi una conclusione precisa, cioè che la specializzazione conviene più della generalizzazione, perché ogni gruppo sfrutta ciò che sa fare meglio. Il contrasto tra il lupo più selvatico e quello più docile mostra come due tratti opposti possano coesistere, ciascuno efficace nel proprio spazio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.274Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Taste
   - it:Nicola Perullo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se il gusto fosse un riconoscimento, basterebbe un buon occhio per distinguere il valore di una cosa. Trattandolo invece come relazione, la qualità diventa qualcosa che accade dentro una pratica, insieme a chi ci vive accanto. Ne segue che un giudizio dato da fuori, senza essere coinvolti nella situazione, resta sterile. Chi mangia, ascolta o guarda deve esserci davvero, altrimenti la qualità non si fa vedere.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.134Z

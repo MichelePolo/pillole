@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: it:Fisica delle particelle
   subject: Fisica delle particelle
+deep: "Quando l'obiettivo cambia, cambia anche la direzione in cui si cerca, anche se gli strumenti restano gli stessi. Un criterio che privilegia la riduzione delle operazioni aritmetiche porta a percorsi diversi da uno che punta a semplificare il formalismo di partenza. Ne deriva che un progresso non richiede necessariamente invenzioni nuove: spesso basta scegliere con precisione cosa si vuole ottimizzare, e questa scelta pesa quanto la tecnica usata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.030Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Dark matter
   - en:Atomic clock
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "A lungo la particella massiccia debolmente interagente, detta WIMP, è stata il candidato principale, ma i test ne hanno escluso progressivamente le caratteristiche. La conseguenza è pratica: la ricerca si sposta verso particelle molto più leggere, che si comportano come onde estese nello spazio. Così cambiano anche gli strumenti, perché orologi atomici nucleari, interferometri atomici e magnetometri sostituiscono i grandi rivelatori sotterranei usati per le WIMP."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.315Z

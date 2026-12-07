@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world
   subject: Ipotesi del mondo a RNA
+deep: "Una teoria non viene abbandonata per intero quando i dati la contraddicono: può ridursi a una versione più stretta, come quando si sposta l'attenzione su pozze di sorgenti termali. Le critiche sulle strutture minerali o sulle goccioline senza membrana hanno costretto l'ipotesi dei lipidi a precisarsi, senza cancellarne l'intuizione centrale. Chi discute oggi l'origine della vita lavora dentro questa tensione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.301Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Internet
   - en:Surveillance capitalism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il modello di business è ciò che collega il tema alla vita di tutti i giorni: se i ricavi dipendono dai clic, il sistema ha un interesse preciso a capire che cosa ci spinge a cliccare. Prevedere e modellare il comportamento è diverso dal semplice tracciare le tracce di una persona, perché il sistema non si limita a registrare una scelta, ma prepara quella successiva. La distanza tra osservare e orientare è la differenza che conta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.768Z

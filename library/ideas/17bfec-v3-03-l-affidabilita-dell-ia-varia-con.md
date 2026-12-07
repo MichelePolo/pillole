@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Maeneo_penye_wasemaji_wa_Kiswahili.png
   article: en:Swahili
   subject: Lingua swahili
+deep: "Il dato più concreto è che la stessa domanda può ricevere una risposta più o meno affidabile a seconda della lingua scelta. Il divario non si esaurisce nella tecnica: chi scrive in una lingua poco presente online si ritrova con strumenti peggiori, e il vantaggio finisce per concentrarsi dove i testi sono già abbondanti. Un servizio presentato come globale produce così accessi diseguali, anche quando nessuno ha voluto escludere nessuno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.658Z

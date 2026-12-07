@@ -22,6 +22,8 @@ quiz:
   a: Perché la casa custodisce abitudini, legami e ricordi, e spesso restare è l'unica possibilità concreta per la persona.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Restare in una zona pericolosa viene spesso letto come ostinazione, ma per molte persone anziane è l'unica possibilità concreta. La casa custodisce abitudini, legami e ricordi, e ciò rende la scelta comprensibile. Capire questa decisione richiede di ascoltare le paure e valutare ciò che è davvero possibile. Secondo l'autore, anche quando lasciare la casa è necessario per salvarsi, la perdita resta reale e merita ascolto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.862Z

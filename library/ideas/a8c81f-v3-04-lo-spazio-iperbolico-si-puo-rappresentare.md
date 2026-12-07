@@ -34,6 +34,8 @@ image:
   article: en:Hyperbolic geometry
   bg: "#ffffff"
   subject: Geometria iperbolica
+deep: Le figure che si rimpiccioliscono verso il bordo senza mai raggiungerlo rendono concreto un piano in cui le rette parallele divergono. Il diagramma ricevuto da Coxeter forniva la struttura, ma la trasformazione in immagine è una scelta visiva che porta una geometria non euclidea dentro un'opera da guardare. Così la matematica non resta nel testo ma entra nella superficie del disegno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.869Z

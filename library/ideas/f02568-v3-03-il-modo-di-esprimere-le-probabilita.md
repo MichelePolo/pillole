@@ -21,6 +21,8 @@ quiz:
   a: Perché la frequenza espressa come "1 su 50" è più concreta e facile da immaginare per molte persone.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il numero 2% e la frase '1 su 50' descrivono lo stesso fatto, ma il secondo rende più facile immaginare casi concreti. Anche il termine di paragone pesa: confrontare un evento molto raccontato con uno più comune distorce la percezione. Per questo i confronti funzionano meglio quando usano tassi riferiti alla stessa base, così che le differenze tra rischi restano leggibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.684Z

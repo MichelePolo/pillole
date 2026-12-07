@@ -26,6 +26,8 @@ image_subjects:
   - it:Abbandono scolastico
   - it:Piano nazionale di ripresa e resilienza
 image_miss: "voce senza immagine libera: it:Tasso di abbandono scolastico · voce senza immagine libera: it:Piano nazionale di ripresa e resilienza"
+deep: Un dato a portata di mano non coincide sempre con ciò che un intervento può spostare. Quando la platea dell'indicatore è molto più ampia di quella raggiunta dal programma, anche un buon risultato resta nascosto nel numero complessivo. Conviene quindi cercare una misura che cambi quando cambia davvero il fenomeno trattato, e che lo faccia con tempi ragionevoli, così da poter giudicare l'efficacia con un legame chiaro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.969Z

@@ -20,6 +20,8 @@ quiz:
   a: Perché una soluzione deve essere fattibile prima di poter essere imposta come obbligo, altrimenti la regola può ridursi a un divieto.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una regola che chiede l'impossibile non produce comportamenti: resta inapplicabile, e chi la subisce non sa che cosa fare. Il principio «dover fare implica poter fare», tratto da logica e diritto, diventa quindi un test da applicare alle soluzioni proposte. Se l'alternativa richiesta non è tecnicamente realizzabile, la conseguenza concreta non è trovare un modo nuovo di fare la stessa cosa, ma smettere di farla. Il vincolo di possibilità limita così ciò che una norma può ragionevolmente pretendere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.940Z

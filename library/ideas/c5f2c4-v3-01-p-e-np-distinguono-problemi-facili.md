@@ -35,6 +35,8 @@ image:
   article: it:Classi di complessità P e NP
   bg: "#ffffff"
   subject: Classi di complessità P e NP
+deep: La differenza tra cercare e controllare è ciò che rende la distinzione concreta. Chi riceve una soluzione già pronta può verificarla in poco tempo, anche quando trovarla richiederebbe un lavoro enorme. Se ogni problema facile da controllare fosse anche facile da risolvere, le due classi coinciderebbero e il confine che oggi organizza la ricerca cadrebbe, cambiando il modo in cui si misura la difficoltà.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.644Z

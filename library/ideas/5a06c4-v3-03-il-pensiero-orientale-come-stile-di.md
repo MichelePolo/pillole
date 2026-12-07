@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hong_Kong_Budha.jpg
   article: it:Buddismo
   subject: Buddismo
+deep: Una filosofia intesa come regola di vita chiede di essere verificata nei comportamenti quotidiani, non soltanto nella coerenza di un discorso. Questo spiega perché i precetti buddhisti riguardano l'ira e l'ubriachezza, cioè abitudini che si vedono nelle azioni. La distanza dalla filosofia occidentale come sistema teorico sta proprio nel criterio con cui si giudica un pensiero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

@@ -33,6 +33,8 @@ image:
   article: en:Positron emission tomography
   bg: "#ffffff"
   subject: Tomografia a emissione di positroni
+deep: "Un'asimmetria trovata nei topi sarebbe facile da liquidare come peculiarità del modello animale. Qui invece le immagini di PET e risonanza funzionale su persone mostrano la stessa lateralizzazione, e questo sposta la questione: il circuito potrebbe essere condiviso dai mammiferi. Ne segue che il lato sinistro andrebbe considerato anche nello studio dell'essere umano, non solo nel topo, e che il fenomeno non è un'anomalia del modello."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.338Z

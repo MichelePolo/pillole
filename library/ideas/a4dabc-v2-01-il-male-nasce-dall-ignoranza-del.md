@@ -32,6 +32,8 @@ image:
   article: en:Meditations
   bg: "#ffffff"
   subject: Colloqui con sé stesso
+deep: "Per Marco Aurelio chi offende gli altri non distingue ciò che è moralmente bello da ciò che è brutto. Da questo segue una conseguenza precisa: chi conosce la vera natura del bene non può essere privato dell'essenziale da qualcun altro, perché nessuno può costringerlo a essere disonesto. La stessa ragione che rende capace di giudicare è condivisa anche da chi sbaglia, quindi il torto non lo rende un estraneo. L'ostilità tra persone appare così contraria alla natura umana, fatta per aiutarsi a vicenda."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.356Z

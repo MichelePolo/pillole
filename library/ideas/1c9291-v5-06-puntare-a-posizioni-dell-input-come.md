@@ -28,6 +28,8 @@ image_subjects:
   - en:Travelling salesman problem
   - en:Oriol Vinyals
 image_miss: "qualita: punti sparsi illeggibili a dimensione di card"
+deep: "Quando la risposta è una posizione dell'input, il modello non ha bisogno di un vocabolario fisso: il numero di scelte cambia con la lunghezza della sequenza. Invece di generare un valore, l'attenzione indica quale elemento riprendere. Questo evita di mescolare i contenuti in un riassunto e rende la risposta verificabile, perché ogni passo corrisponde a un punto preciso dell'ingresso."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.425Z

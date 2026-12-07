@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gender_studies_grey_literature.jpg
   article: en:Grey literature
   subject: Letteratura grigia
+deep: "Il fatto che un rapporto esca dalle riviste accademiche non dice nulla, da solo, sulla sua solidità. La conseguenza è spostare l'attenzione dal canale di pubblicazione al modo in cui il testo è stato verificato: metodi e procedure di revisione. Per chi valuta un documento è quindi più utile chiedersi come è stato controllato, più che dove è apparso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.931Z

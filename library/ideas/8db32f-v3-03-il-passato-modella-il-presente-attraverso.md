@@ -35,6 +35,8 @@ image:
     x: 0.56
     y: 0.46
   subject: Alice Munro
+deep: "Mettere la propria paura accanto a un tempo che si misura in millenni cambia la proporzione delle cose. Il pensiero si sposta dal nodulo alla roccia e alla sua stratificazione, e il dolore immediato perde il suo peso assoluto. Non si tratta di negarlo: la storia lunga offre una misura diversa, che può alleggerire o, al contrario, rendere più pesante un timore, a seconda di come la si guarda."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.074Z

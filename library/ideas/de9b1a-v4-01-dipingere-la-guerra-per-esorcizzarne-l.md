@@ -33,6 +33,8 @@ image:
     x: 0.46
     y: 0.44
   subject: Otto Dix
+deep: "Se l'arte è esorcismo, il suo valore si misura prima di tutto da ciò che accade a chi dipinge. Il quadro diventa il luogo dove un'esperienza viene messa fuori di sé, invece di restare dentro. Giudicare queste opere come strumenti di prevenzione le guarda dalla parte sbagliata: il loro peso riguarda l'elaborazione di chi le ha fatte, più che l'effetto sul pubblico."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.144Z

@@ -26,6 +26,8 @@ image_subjects:
   - en:Non-well-founded set theory
   - en:Principle of sufficient reason
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: In una struttura non ben fondata un nodo può coincidere con l'intero insieme di dipendenze, e così la spiegazione si chiude su se stessa. Si perde una garanzia familiare, cioè che ogni catena di dipendenze poggi su un punto di partenza. Chi accetta questa mossa deve riconoscere che le strutture di dipendenza si comportano diversamente da quanto si supponeva, e questo ha conseguenze per la ragion sufficiente.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.254Z

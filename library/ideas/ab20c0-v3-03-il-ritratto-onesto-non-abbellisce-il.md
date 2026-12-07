@@ -23,6 +23,8 @@ image_subjects:
   - it:Richard Avedon
   - en:Richard Avedon
 image_miss: "voce inesistente: it:Ritratto (pittura) · it:Richard Avedon: immagine già usata da un'idea della stessa fonte · en:Richard Avedon: immagine già usata da un'idea della stessa fonte"
+deep: Un ritratto che non abbellisce il soggetto rinuncia alla scorciatoia del bel viso, e per questo può diventare una presenza. Rughe, denti e stanchezza restano visibili, e lo spettatore non trova un'immagine da catalogare ma una persona che lo guarda. È questa franchezza a trasformare il volto in un punto di contatto con chi guarda.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.742Z

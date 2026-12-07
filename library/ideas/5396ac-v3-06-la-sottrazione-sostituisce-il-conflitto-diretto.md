@@ -36,6 +36,8 @@ image:
     x: 0.61
     y: 0.82
   subject: Boicottaggio
+deep: Il boicottaggio e la diserzione puntano a sottrarsi più che a confliggere. Il boicottaggio è antico, già usato nella Rivoluzione americana e nel movimento antiglobalizzazione. Nei femminismi recenti, rompere ogni rapporto con chi esercita violenza è diventata una risposta diffusa. La tesi è che si tratti di un conflitto negativo, che mette la sottrazione al posto della presenza, rischiando di affidare alla scelta individuale ciò che dovrebbe essere collettivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.011Z

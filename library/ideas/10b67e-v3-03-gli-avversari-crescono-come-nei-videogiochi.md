@@ -23,6 +23,8 @@ image_subjects:
   - en:Rocky IV
   - it:Ivan Drago
 image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Ivan_Drago.png"
+deep: Quando ogni avversario supera il precedente, la sfida perde il rapporto con la persona che la affronta e diventa una scala di livelli. Secondo l'autore, il passaggio da Rocky III a Rocky IV porta dal buffone Hulk Hogan al robot Ivan Drago, cioè da figure caricaturali a supernemici di fumetto. Se l'aspetto degli antagonisti si fa così pittoresco, il conflitto tende a diventare intensità pura, e i personaggi vengono letti più per la loro funzione nella sequenza che per il loro spessore interiore.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.122Z

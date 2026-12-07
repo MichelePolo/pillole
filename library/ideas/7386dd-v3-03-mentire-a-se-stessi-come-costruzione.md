@@ -23,6 +23,8 @@ image_subjects:
   - it:Autoinganno
   - en:Self-deception
 image_miss: "voce inesistente: it:Paradosso dello scommettitore · voce senza immagine libera: it:Autoinganno, e voce senza immagine libera: en:Self-deception · voce senza immagine libera: en:Self-deception, e voce senza immagine libera: it:Autoinganno"
+deep: "Chi si racconta una storia su di sé tende a difenderla anche quando i fatti la smentiscono. Il paradosso dello scommettitore aiuta a capirlo: dopo una perdita ci si convince che la seconda sia improbabile, e così si continua a puntare. Il romanzo mostra questo meccanismo nei consumi e nelle abitudini, dove l'immagine di sé si costruisce quasi senza accorgersene."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.607Z

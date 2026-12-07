@@ -32,6 +32,8 @@ image:
   article: en:Group theory
   bg: "#ffffff"
   subject: Teoria dei gruppi
+deep: "Se ogni gruppo si lascia leggere come insieme di simmetrie, un risultato sui gruppi diventa un'affermazione sulle forme che possono essere simmetriche in quel modo. Il grafo di Cayley fa da ponte: prende un gruppo astratto e lo traduce in una figura concreta, così che le sue operazioni risultino visibili come movimenti. Chi pensa ai gruppi solo come strutture algebriche perde questo collegamento con la geometria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

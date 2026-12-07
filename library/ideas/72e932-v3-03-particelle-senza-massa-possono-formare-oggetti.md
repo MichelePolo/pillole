@@ -32,6 +32,8 @@ image:
   article: en:Glueball
   bg: "#ffffff"
   subject: Glueball
+deep: "Il passaggio da costituenti senza massa a composti con massa non è solo un dettaglio contabile: è il meccanismo che tiene la forza forte confinata nel nucleo. Il problema del salto di massa chiede di dimostrare che le palline di colla non possano diventare leggere quanto si vuole. Le simulazioni al computer sostengono il fenomeno da decenni, ma sul piano matematico la conclusione resta aperta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

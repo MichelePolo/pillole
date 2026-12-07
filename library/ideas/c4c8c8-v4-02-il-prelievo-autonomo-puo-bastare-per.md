@@ -30,6 +30,8 @@ image:
   article: en:Human papillomavirus infection
   bg: "#fffaf9"
   subject: Virus del papilloma umano
+deep: Il tampone raccolto dalla paziente può contenere materiale sufficiente per il test HPV, quindi il medico non deve usare lo speculum per raschiare la cervice. Il prelievo autonomo toglie l'elemento più sgradito della visita e rende lo screening raggiungibile anche per chi la evita. A Bologna l'AUSL distribuisce dal 2021 kit in farmacia alle donne tra i 30 e i 64 anni, che li riportano per le analisi dopo l'uso domestico.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.329Z

@@ -36,6 +36,8 @@ image:
     x: 0.57
     y: 0.16
   subject: Seconda scuola di Vienna
+deep: Quando tradizioni lontane convivono nella stessa opera, il risultato non è una miscela sfocata. Nel caso di Britten, la disciplina inglese ricevuta da Bridge si è incontrata con la sperimentazione della Scuola di Vienna, e da quell'incontro è nata una voce riconoscibile. Ne segue che un ascolto ampio può rafforzare un'identità musicale invece di indebolirla, perché obbliga a definire con più precisione ciò che si conserva e ciò che si cambia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

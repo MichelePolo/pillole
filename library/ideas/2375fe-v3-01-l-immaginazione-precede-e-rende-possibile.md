@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.38
   subject: Jules Verne
+deep: "Immaginare un risultato lontano non è solo un esercizio letterario: nel racconto dell'autore, un'idea a lungo immaginata finisce per guidare la ricerca reale. Il passaggio da Verne a Ciolkovskij fino a von Braun mostra questa successione, in cui la visione precede gli strumenti. Anche una meta che sembra irraggiungibile diventa un orientamento per le scelte di ogni giorno. Il valore sta nel dare una direzione prima ancora di avere i mezzi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.483Z

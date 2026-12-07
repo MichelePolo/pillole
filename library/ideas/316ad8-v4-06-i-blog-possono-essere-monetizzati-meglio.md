@@ -24,6 +24,8 @@ image_subjects:
   - en:Patreon
   - it:Patreon
 image_miss: "voce senza immagine libera: en:Patreon, e voce senza immagine libera: it:Patreon · voce senza immagine libera: it:Patreon, e voce senza immagine libera: en:Patreon"
+deep: La stima di partenza si basava su autori di contenuti tecnici, e questo confronto ha portato a sottovalutare il potenziale della scrittura lunga. Quando Patreon è stata resa più visibile, il reddito è cresciuto, segno che i lettori erano disposti a pagare direttamente per testi riflessivi. Un'analisi fatta sui pari può essere sbagliata proprio quando il genere di scrittura è diverso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.195Z

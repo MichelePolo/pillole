@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anolis_carolinensis.jpg
   article: it:Anolis
   subject: Anolis
+deep: Negli anoli la risposta al freddo è arrivata prima dalla ricerca del sole sulle rocce, mentre arti più corti e teste più piatte sono comparsi in un secondo momento. Questo ordine suggerisce che la selezione può essere orientata da scelte individuali già esistenti. Secondo Martha Muñoz, il comportamento è uno dei principali architetti dell'evoluzione, cioè una forza che incide direttamente sul percorso evolutivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

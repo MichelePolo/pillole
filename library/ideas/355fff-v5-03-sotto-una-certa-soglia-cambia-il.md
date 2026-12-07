@@ -23,6 +23,8 @@ quiz:
   a: Oltre certe soglie del tempo di iterazione il modo di lavorare cambia radicalmente, con più pianificazione, appunti e attenzione divisa.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il tempo di ciclo di un esperimento agisce come una soglia e non in modo graduale: sotto un certo limite cambia il tipo di pensiero applicato al problema. Con esperimenti da pochi secondi si prova senza calcolare, mentre con cicli di minuti prendono il posto dell'esplorazione la pianificazione e la prudenza. Questo spiega perché due persone con la stessa abilità possano ottenere risultati molto diversi se i loro tempi di prova differiscono di molto."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.510Z

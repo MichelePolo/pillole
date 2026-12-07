@@ -34,6 +34,8 @@ image:
     x: 0.22
     y: 0.3
   subject: Guerra cibernetica
+deep: "In queste minacce non basta colpire: anche rendere incerta l'identità di chi ha colpito fa parte della strategia. Gli episodi tra supermercati, sanità e aeroporti non hanno, per ora, una regia unica dimostrata, e la rivendicazione dei gruppi filorussi resta da verificare. L'incertezza rende più difficile reagire in modo coordinato e sicuro. Chi analizza questi fatti deve separare ciò che è provato da ciò che è solo rivendicato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.443Z

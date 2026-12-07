@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
   article: it:Scacchi
   subject: Scacchi
+deep: "Conoscere le regole non dà ancora un criterio per scegliere. Il principiante a scacchi muove pezzi legali che gli paiono equivalenti, e solo la pratica prolungata fa emergere la differenza tra una mossa coerente e una casuale. Per la scrittura vale lo stesso: finché una frase non si sa giudicare, ogni scelta resta arbitraria, e la coerenza arriva soltanto con il tempo speso a provare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.941Z

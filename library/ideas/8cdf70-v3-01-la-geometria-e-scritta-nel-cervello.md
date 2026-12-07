@@ -33,6 +33,8 @@ image:
     x: 0.54
     y: 0.25
   subject: Stanislas Dehaene
+deep: "Una geometria innata sposta l'invenzione dal momento in cui si misura un campo a quello in cui si scrive un simbolo, che diventerebbe la traduzione di un riconoscimento già presente. Dehaene presenta questa tesi come forte e la collega alla nascita del simbolo. Che rette e angoli retti manchino in natura rende la questione più netta: un riconoscimento del genere non può venire dall'ambiente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.652Z

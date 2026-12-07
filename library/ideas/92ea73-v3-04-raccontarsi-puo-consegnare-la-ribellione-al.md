@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Easter_chocolate_in_suburban_food_store_in_Brisbane,_Australia_in_2018.jpg
   article: it:Mercificazione
   subject: Mercificazione
+deep: "Ogni racconto di una scena alternativa, per quanto fedele, costruisce una forma riconoscibile e quindi trasmissibile. Ciò che serve a farla circolare può anche renderla comprensibile a chi vorrebbe venderla. Archivi, mappe ed elenchi possono quindi diventare il catalogo con cui un mercato sceglie cosa esporre. Il problema non riguarda soltanto la censura: significa accettare che la memoria di una cultura passi per forme che altri possono leggere e impacchettare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

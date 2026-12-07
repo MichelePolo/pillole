@@ -32,6 +32,8 @@ image:
   article: en:Advanced Encryption Standard
   bg: "#ffffff"
   subject: Advanced Encryption Standard
+deep: Se ogni bit raddoppia la fatica, la differenza tra 128 e 256 bit non è il doppio ma un fattore pari a 2 elevato alla centoventottesima potenza. Da qui deriva perché una chiave lunga qualche bit in più cambi davvero la sicurezza, mentre le piccole differenze numeriche nascondono distanze enormi. La scala logaritmica è il modo naturale di misurare la resistenza di un sistema, perché solo così i valori vicini restano confrontabili.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.323Z

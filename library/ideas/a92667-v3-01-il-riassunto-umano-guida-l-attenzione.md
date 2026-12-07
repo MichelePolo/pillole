@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Git_session.svg
   article: en:Distributed version control
   subject: Controllo versione distribuito
+deep: Chi legge un resoconto lungo deve prima decidere quali parti meritano attenzione, e questo lavoro ricade su di lui. Affidare a una persona poche frasi iniziali sposta questa selezione dal lettore a chi ha già il materiale sotto gli occhi. Il dettaglio resta accessibile per chi vuole approfondire, quindi nulla viene perso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.419Z

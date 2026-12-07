@@ -25,6 +25,8 @@ image_subjects:
   - it:Redis
   - en:Redis
 image_miss: "voce senza immagine libera: it:Redis, e voce senza immagine libera: en:Redis · voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
+deep: "Invece di cancellare subito le voci invalidate, il client rimanda il controllo al momento in cui serve davvero una chiave. Così il costo della verifica si distribuisce sulle letture e non arriva tutto insieme alla notifica. Il meccanismo si regge su un confronto semplice: una chiave memorizzata prima dell'invalidazione del suo slot non è più affidabile, e viene richiesta di nuovo al server solo quando la si incontra."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.466Z

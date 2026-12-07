@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Phenylketonuria_testing.jpg
   article: en:Newborn screening
   subject: Screening neonatale
+deep: Alla nascita il bambino non mostra segni, e questo rende il test neonatale l'unico modo di intercettare la malattia prima che faccia danni. La terapia genica perde efficacia se arriva dopo la comparsa dei sintomi, perché a quel punto il danno neurologico è spesso già avvenuto. Lo screening serve quindi a spostare l'intervento a un momento in cui può ancora cambiare il decorso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.335Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Artificial intelligence
   - en:Gospel music
 image_miss: "en:Artificial intelligence: immagine già usata da 8 idee · en:Gospel music: immagine già usata da un'idea della stessa fonte"
+deep: Quando la voce non ha un nome dietro, la responsabilità si sposta dal compositore al sistema che produce il brano. Un ghostwriter lasciava comunque una persona da cui risalire alla fede o all'intenzione del testo. Senza quel legame, una formula emotiva può essere rimescolata e ripubblicata senza che qualcuno si senta autore. Il rischio pratico è che il gospel resti come involucro sonoro, mentre si perde la funzione sociale che un tempo lo teneva unito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

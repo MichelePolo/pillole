@@ -36,6 +36,8 @@ image:
     x: 0.56
     y: 0.53
   subject: Brian De Palma
+deep: "Il caso di un film che supera il romanzo tocca una convinzione diffusa: che l'adattamento sia per forza una versione minore. Se il linguaggio visivo può ottenere effetti che la pagina non raggiunge, la valutazione dipende dal risultato e non dalla distanza dal testo. Ne segue che essere fedeli alle parole non basta a garantire un buon film."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.964Z

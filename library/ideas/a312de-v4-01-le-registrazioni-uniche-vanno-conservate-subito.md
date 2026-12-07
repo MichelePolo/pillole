@@ -34,6 +34,8 @@ image:
     x: 0.44
     y: 0.47
   subject: Charles Amirkhanian
+deep: "Una registrazione d'archivio non è un prodotto venduto in migliaia di copie: è un documento primario, e ogni nastro perso lascia un vuoto che nessuna ristampa può colmare. Il valore sta anche nei materiali secondari, come le trasmissioni radiofoniche, dove la voce dell'autore racconta il proprio lavoro in modo diverso da un libro. Rimandare la cura di questi supporti significa accettare che possano sparire prima di essere ascoltati."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.175Z

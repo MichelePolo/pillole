@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - it:Arthur Honegger
 image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
+deep: "Chi pensa che l'emozione in musica richieda un racconto alle spalle trova qui un'obiezione. Rinunciare alla ripresa finale, costruire temi riconoscibili e lasciare che il sentimento emerga dall'andamento stesso del brano significa affidare l'effetto alla forma. Il rigore non smorza quindi la commozione: ne diventa il mezzo, e l'ascoltatore non ha bisogno di un programma per seguirla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.105Z

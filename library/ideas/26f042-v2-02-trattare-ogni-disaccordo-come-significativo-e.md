@@ -22,6 +22,8 @@ image_subjects:
   - en:Disagreement among annotators
   - it:Annotazione
 image_miss: "voce inesistente: en:Disagreement among annotators · pagina di disambiguazione: it:Annotazione"
+deep: Il consenso tradizionale scarta il dissenso e conserva una sola risposta. L'approccio prospettivista fa il contrario e vede nel disaccordo un'informazione utile. Il rischio è trattare allo stesso modo una vera differenza di interpretazione e un disaccordo nato da ambiguità o contesto mancante. Serve quindi un'annotazione che registri le prove testuali dietro ogni giudizio.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:20.153Z

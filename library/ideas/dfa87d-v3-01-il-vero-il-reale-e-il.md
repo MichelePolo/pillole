@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.47
   subject: Nathan Fielder
+deep: "Secondo l'autrice il film confonde tre piani: il vero, cioè l'interpretazione di un fatto; il reale, cioè i fatti con le loro concatenazioni; il giusto, cioè responsabilità e giustizia. Un'opera sulla manipolazione dovrebbe chiarire questi confini, perché interpretare un fatto non lo cancella. Negare il contesto rende impossibile giudicare, anche quando la verità interiore di una persona resta inconoscibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.184Z

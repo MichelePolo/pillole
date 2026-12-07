@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.56
   subject: Maurits Cornelis Escher
+deep: Un artista che a scuola faticava in matematica può arrivarci attraverso ciò che vede. Riflessi distorti e immagini sovrapposte gli ponevano domande concrete, e gli strumenti formali arrivavano dopo, come risposta. Questo ordine inverte l'idea che la teoria debba venire prima, e spiega perché i matematici trovarono nel suo lavoro qualcosa di inatteso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.866Z

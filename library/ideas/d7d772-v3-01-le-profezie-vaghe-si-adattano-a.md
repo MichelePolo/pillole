@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brahan_Seer_Stone_in_Craig_Wood_(geograph_5898096).jpg
   article: en:Brahan Seer
   subject: Brahan Seer
+deep: "Una previsione abbastanza ampia da coprire molte situazioni resiste alla smentita, perché nessun fatto la contraddice in modo netto. La nube nera ha cambiato significato secondo i timori del momento: nucleare, petrolio, piogge acide. Ogni lettura sembra confermare la profezia, e proprio questo ne allunga la vita senza che qualcuno ne verifichi l'esattezza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

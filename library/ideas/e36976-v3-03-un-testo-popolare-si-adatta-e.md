@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PopupCinderella.gif
   article: en:Pop-up book
   subject: Libro animato
+deep: "Il libro animato Metamorphosis discende da un foglio volante del Seicento, rimaneggiato per due secoli in Inghilterra e negli Stati Uniti. Ogni edizione cambia immagini, testi e destinatari, fino a includere un abbecedario. La forza di un contenuto popolare sta nella sua capacità di adattarsi: la traduzione tedesca del 1833, per esempio, aggiunge nuove figure e persino una poesia in lode del contadino. Chi cercasse una versione immutabile di un testo così non la troverebbe, perché la sua continuità passa proprio dai cambiamenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.809Z

@@ -32,6 +32,8 @@ image:
   article: en:Fair division
   bg: "#ffffff"
   subject: Fair division
+deep: "Una divisione EFX richiede che nessuno invidi la parte altrui anche dopo aver tolto un oggetto: un criterio che per anni si è cercato di garantire in ogni caso. Mostrare che esistono casi in cui non si può ottenere cambia la domanda, perché l'equità perfetta non è più un ideale garantito. Resta aperto quanto questi casi capitino nella realtà, e il lavoro obbliga a riconsiderare che cosa significhi dividere in modo giusto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.253Z

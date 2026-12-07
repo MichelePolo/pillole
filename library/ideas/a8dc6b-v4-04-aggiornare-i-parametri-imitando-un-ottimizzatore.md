@@ -32,6 +32,8 @@ image:
   article: en:Long short-term memory
   bg: "#ffffff"
   subject: Memoria a lungo e breve termine
+deep: Qui l'attenzione si sposta dal modello al modo in cui il modello cambia. Una rete separata, spesso una LSTM, apprende la regola di aggiornamento dei pesi a partire da pochi esempi, invece di affidarsi solo alla discesa del gradiente. Poiché può usare la storia dei gradienti come fa il momento, l'algoritmo di aggiornamento diventa a sua volta qualcosa che si impara.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.333Z

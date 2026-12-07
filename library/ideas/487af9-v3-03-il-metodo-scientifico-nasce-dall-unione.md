@@ -36,6 +36,8 @@ image:
     x: 0.46
     y: 0.31
   subject: Galileo Galilei
+deep: Il valore dello strumento non sta solo nel misurare meglio, ma nel diventare parte del modo di conoscere. Quando un apparecchio serve a verificare una teoria, il sapere pratico degli artigiani entra nel ragionamento scientifico con una funzione precisa. Zilsel collega questa saldatura alla nascita della scienza moderna, che si distingue così dal semplice commento di testi antichi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.902Z

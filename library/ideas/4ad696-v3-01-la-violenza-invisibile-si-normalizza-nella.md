@@ -33,6 +33,8 @@ image:
     x: 0.53
     y: 0.43
   subject: Biljana Srbljanović
+deep: Spostare l'attenzione dalle guerre e dai crimini alle abitudini di ogni giorno cambia il problema. Se la violenza si normalizza, il fatto grave non è solo chi la compie, ma che nessuno la riconosca più come tale. Chi cresce in questo clima la considera parte dell'ordinario. Mettere sullo stesso piano notizie di peso diverso mostra come il linguaggio quotidiano possa rendere normale ciò che non lo è.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.201Z

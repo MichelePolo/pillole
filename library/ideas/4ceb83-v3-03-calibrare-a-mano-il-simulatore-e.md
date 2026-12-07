@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vehicle_simulator.jpg
   article: it:Simulazione
   subject: Simulazione
+deep: Il simulatore fedele richiede una taratura che non si esaurisce con il primo lavoro. I parametri fisici di una stessa macchina si spostano con temperatura, umidità, posizionamento e usura, quindi un modello calibrato oggi può risultare impreciso domani. La conseguenza è che l'accuratezza della simulazione va rinnovata nel tempo, e questo rende il metodo più oneroso di quanto appaia a prima vista.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.997Z

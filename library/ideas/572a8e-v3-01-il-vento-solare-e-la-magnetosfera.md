@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cusp-animation.gif
   article: en:Magnetosphere
   subject: Magnetosfera
+deep: Il vento solare non si può riprodurre in laboratorio, ma la magnetosfera offre un luogo dove il plasma si comporta in condizioni reali e vicine a casa. La conseguenza pratica è che lo studio della fisica dei plasmi può avvenire direttamente attorno al pianeta, senza doverla inseguire nello spazio profondo. Lo stesso scudo che devia il vento solare diventa così un banco di prova, e le sue interazioni più intense mostrano, con effetti visibili come le aurore, quanto il sistema sia sensibile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.078Z

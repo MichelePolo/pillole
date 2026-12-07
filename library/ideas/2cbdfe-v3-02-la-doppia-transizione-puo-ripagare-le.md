@@ -24,6 +24,8 @@ image_subjects:
   - it:Transizione ecologica
   - it:Sostenibilità
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il dato che conta è il divario: chi ha investito in entrambe le transizioni ha più probabilità di reggere i cali e di crescere rispetto a chi non ha investito in nessuna delle due. Questo cambia il modo di leggere la spesa, che non va letta solo come voce di costo. Resta però una correlazione tra gruppi di aziende, che non dimostra da sola che siano stati gli investimenti a produrre il risultato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.411Z

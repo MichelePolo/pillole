@@ -23,6 +23,8 @@ image_subjects:
   - en:Self-play
   - it:Apprendimento per rinforzo
 image_miss: "en:Reinforcement learning: immagine già usata da 6 idee · voce senza immagine libera: en:Self-play · it:Apprendimento per rinforzo: immagine già usata da 6 idee"
+deep: "Il dettaglio decisivo è il premio di Alice: cresce quando Bob impiega più tempo, ma non quando il compito diventa impossibile, perché in quel caso lei stessa lo avrebbe risolto. Così la difficoltà aumenta da sola, restando entro compiti che possono essere completati. Il metodo dipende però da ambienti reversibili o ripristinabili, perché Bob deve poter riportare lo stato iniziale: senza questa condizione la competizione non produce una serie di compiti utili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.472Z

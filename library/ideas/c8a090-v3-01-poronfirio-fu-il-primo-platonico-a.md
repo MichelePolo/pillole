@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.23
   subject: Porfirio
+deep: "Il dato decisivo è l'ordine di studio che ne deriva. Se le Categorie di Aristotele diventano il primo gradino per arrivare a Platone, la logica non è più un sapere separato o rivale della metafisica platonica, ma la sua porta d'ingresso. Chi immagina platonismo e aristotelismo come scuole nemiche trova qui un'origine precisa: l'accordo tra i due maestri era una scelta di metodo, prima che una tesi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.567Z

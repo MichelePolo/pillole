@@ -33,6 +33,8 @@ image_subjects:
   - en:Hallucination (artificial intelligence)
   - en:Large language model
 image_miss: "formato non gestito (video/webm): Photoreal-train.webm · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Definire l'allucinazione come affermazione non sostenuta dalle fonti sposta il problema dal controllo dei singoli errori alla struttura del modello. Se il criterio è che l'output stia dentro ciò che una persona informata ricaverebbe dalle fonti, ogni frase fuori da quell'insieme è un fallimento di implicazione. Da questa lettura segue che correggere la sola implementazione non basta a eliminarli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.005Z

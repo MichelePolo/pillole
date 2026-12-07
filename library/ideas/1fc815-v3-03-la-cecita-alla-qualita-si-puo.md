@@ -25,6 +25,8 @@ image_subjects:
   - en:Software testing
   - en:Software bug
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La segnalazione paziente dei difetti ha effetto solo su chi accetta di ascoltare: dopo qualche settimana di esempi il suo sguardo cambia e i bug cominciano a comparire anche dove prima non si vedevano. Per chi rifiuta, invece, la cecità resta una scelta ripetuta. Ne deriva che la riuscita di una critica dipende molto da chi la riceve."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.542Z

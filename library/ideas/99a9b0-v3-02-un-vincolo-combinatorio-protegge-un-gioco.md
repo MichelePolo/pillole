@@ -24,6 +24,8 @@ image_subjects:
   - en:Codenames (board game)
   - en:Codenames
 image_miss: "en:Codenames (board game): immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Code name, e licenza non ammessa (Attribution): ChicagoPileTeam.png"
+deep: Il confronto è tra un elenco fisso di termini, che si esaurisce con l'uso, e una combinazione di associazioni che cresce molto più in fretta. Se le parole sono poche, un giocatore assiduo le impara tutte e il gioco si svuota. Con molte più combinazioni possibili, la memorizzazione completa richiede uno sforzo che non si ripaga facilmente. Secondo la tesi dell'autore, il gioco resta vario per più tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.401Z

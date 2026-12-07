@@ -22,6 +22,8 @@ image_subjects:
   - it:Fresco (alimentazione)
   - en:Semiotics
 image_miss: "voce inesistente: it:Fresco (alimentazione) · voce senza immagine libera: en:Semiotics, e voce senza immagine libera: it:Semiotica"
+deep: "Una parola non si consuma da sola: si svuota quando il suo legame con le cose si allenta. Il caso di fresco mostra come un'etichetta possa restare in uso dopo che il prodotto ha già fatto giorni di viaggio, tra camion e autogrill, e continui a rassicurare senza descrivere nulla di preciso. Un termine simile suona rassicurante finché nessuno verifica a quale realtà corrisponda davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.601Z

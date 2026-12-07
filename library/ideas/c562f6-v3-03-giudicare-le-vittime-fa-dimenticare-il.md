@@ -33,6 +33,8 @@ image:
     x: 0.42
     y: 0.32
   subject: Mantica
+deep: Chi giudica chi cade nell'inganno guarda nella direzione sbagliata, perché lo sguardo si ferma sulla debolezza di chi è stato colpito. Il disprezzo verso le vittime dà una sensazione di distanza che non corrisponde a nessuna difesa reale. Un manipolatore abile lavora proprio sulle emozioni e sulla fiducia, quindi capire quanto sia persuasivo chi inganna serve più di qualunque sentenza su chi ci casca.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.935Z

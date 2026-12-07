@@ -24,6 +24,8 @@ image_subjects:
   - en:Bayes' theorem
   - en:Conditional probability
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi confonde la probabilità di un effetto dato la causa con quella della causa dato l'effetto commette un errore molto comune, e il teorema serve proprio a evitarlo. La conseguenza pratica è che un risultato positivo di un test non equivale automaticamente a una malattia certa, perché dipende anche da quanto la malattia è diffusa. Ricostruire la direzione inversa di un legame richiede di tenere insieme entrambe le probabilità, non una sola.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.202Z

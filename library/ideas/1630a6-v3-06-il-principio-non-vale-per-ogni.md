@@ -24,6 +24,8 @@ image_subjects:
   - it:Principio di indeterminazione di Heisenberg
   - en:Uncertainty principle
 image_miss: "it:Principio di indeterminazione di Heisenberg: immagine già usata da un'idea della stessa fonte · en:Uncertainty principle: immagine già usata da un'idea della stessa fonte"
+deep: Il principio ha un ambito preciso, e saperlo evita un'estensione indebita. Sono vincolate soltanto le coppie di osservabili con commutatore diverso da zero, per le quali la precisione congiunta ha un limite. Una grandezza presa da sola, come l'energia, non è soggetta al vincolo, e lo stesso vale per coppie compatibili come posizione e carica. Usare il principio come regola generale della fisica quantistica significa andare oltre ciò che il principio afferma.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.128Z

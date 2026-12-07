@@ -36,6 +36,8 @@ image:
   article: en:Photometry (astronomy)
   bg: "#ffffff"
   subject: Fotometria (astronomia)
+deep: Il fotometro non tolse di mezzo l'occhio umano, e questo cambia il modo di intendere la misura astronomica. Chi lo usava doveva allenare il proprio giudizio visivo, controllarlo e correggerlo, perché il risultato dipendeva ancora da come si vedeva. Lo strumento riduceva le differenze tra un osservatore e l'altro, senza però annullarle. Il dato nasce quindi da una competenza che si impara, non da una lettura automatica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

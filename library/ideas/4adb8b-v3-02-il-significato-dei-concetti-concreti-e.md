@@ -25,6 +25,8 @@ image_subjects:
   - en:Grounded cognition
   - en:Concept
 image_miss: "en:Embodied cognition: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Grounded cognition · voce senza immagine libera: en:Concept, e voce senza immagine libera: it:Concetto"
+deep: "La differenza con la visione classica sta nel tipo di rappresentazione ipotizzata. Se i simboli sono amodali, resta da spiegare come si riferiscano a un oggetto preciso. La versione modale risolve il problema facendo del pensiero una riattivazione parziale dell'esperienza: richiamare un lago significa rivivere in parte la vista e il suono dell'acqua, con il movimento trattenuto. Il significato sta nello stesso tessuto neurale che serve a percepire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.378Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Origin of life
   - it:Origine della vita
 image_miss: "en:Origin of life: immagine già usata da un'idea della stessa fonte · it:Origine della vita: immagine già usata da 3 idee"
+deep: Se la funzione conta più della materia, un esperimento riuscito non deve assomigliare alla biologia attuale in ogni dettaglio. Basta che il sistema si replichi, metabolizzi e cambi per adattarsi. Il criterio di successo diventa la capacità di evolvere, e questo sposta la domanda dall'elenco delle molecole a ciò che quelle molecole fanno insieme nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.091Z

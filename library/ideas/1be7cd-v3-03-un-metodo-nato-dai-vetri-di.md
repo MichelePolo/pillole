@@ -35,6 +35,8 @@ image:
   article: en:Spin glass
   bg: "#ffffff"
   subject: Vetro di spin
+deep: Quando si giudica il lavoro di uno scienziato si tende a contare le scoperte, ma un metodo può durare più di un risultato. Il caso dei vetri di spin mostra come un metodo sviluppato in un ambito possa poi servire in biologia o in informatica. Lo stesso Parisi ha riconosciuto che, all'epoca, non attribuiva a quei risultati tutta l'importanza che hanno avuto dopo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.264Z

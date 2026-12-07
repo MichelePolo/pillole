@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg
   article: en:Clinical trial
   subject: Studio clinico
+deep: Pianificare la valutazione insieme alla misura cambia il tipo di domande che si possono porre. Se una misura viene introdotta a scaglioni, le aziende che la ricevono più tardi diventano il termine di confronto naturale per quelle che l'hanno già ricevuta. In questo modo il disegno di valutazione nasce insieme alla politica, invece di essere costruito dopo, quando i dati utili potrebbero non esistere più. Non serve un esperimento randomizzato per ottenere una stima credibile.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

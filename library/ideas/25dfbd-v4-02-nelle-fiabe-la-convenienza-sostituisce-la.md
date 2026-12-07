@@ -34,6 +34,8 @@ image:
     x: 0.62
     y: 0.33
   subject: Ursula K. Le Guin
+deep: "Nella fiaba l'eroe non ha un modo giusto di comportarsi: ciò che nella vita sarebbe inaccettabile può essere conveniente. Per Le Guin strega e Gretel non sono persone ma due parti della psiche: la vecchia arcaica che divora e la bambina indifesa. Solo distruggendo la prima la seconda può crescere. Bene e male restano intrecciati e nessuno dei due prevale. Giudicarli con la morale quotidiana non porta lontano."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

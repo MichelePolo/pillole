@@ -34,6 +34,8 @@ image:
     x: 0.35
     y: 0.27
   subject: Cartella clinica
+deep: Quando un sistema di intelligenza artificiale entra nel percorso di cura, ricostruire le decisioni del medico non basta. Bisogna sapere quale output ha prodotto il software, su quali dati e con quali controlli. La cartella clinica resta centrale, ma da sola può non bastare. Accanto alla storia clinica va costruita una storia tecnologica, in cui registri e sorveglianza umana diventano parte della prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.735Z

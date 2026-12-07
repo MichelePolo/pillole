@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
   article: it:Programmazione (informatica)
   subject: Programmazione (informatica)
+deep: La distinzione tra artigiani e pragmatici tocca un'obiezione antica in etica. Il consequenzialismo giudica un'azione dai suoi effetti, mentre l'etica delle virtù riconosce che certe attività hanno valore in sé, come dire la verità. Applicato al codice, scriverlo a mano diventa una pratica che conta anche quando l'IA arriva prima, perché la comprensione del software e il piacere di costruirlo non sono soltanto mezzi per un risultato.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.342Z

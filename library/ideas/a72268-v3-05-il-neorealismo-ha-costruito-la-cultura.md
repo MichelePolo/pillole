@@ -34,6 +34,8 @@ image:
     x: 0.47
     y: 0.5
   subject: Satyajit Ray
+deep: Un movimento nato in un luogo e in un momento preciso ha lasciato tracce in cinematografie molto distanti, dal Brasile all'India, dalla Francia al Giappone. Questo significa che il modello italiano è stato usato da registi con storie molto diverse per raccontare le proprie realtà. Una scuola locale diventa così un riferimento comune, e la sua origine non ne limita la portata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.246Z

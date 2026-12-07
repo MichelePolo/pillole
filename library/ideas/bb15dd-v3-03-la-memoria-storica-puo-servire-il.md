@@ -33,6 +33,8 @@ image:
     x: 0.51
     y: 0.27
   subject: Tom Segev
+deep: "Ogni memoria collettiva seleziona, e la selezione può diventare uno strumento del presente. Se il ricordo di una tragedia serve a rafforzare il consenso interno, il passato viene piegato alle esigenze di oggi. Il rischio non riguarda una sola nazione: qualunque comunità che custodisce una storia dolorosa può usarla per legittimarsi, e per questo il modo in cui viene ricordata va osservato con attenzione costante."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.370Z

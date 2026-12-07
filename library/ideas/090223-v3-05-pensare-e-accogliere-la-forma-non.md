@@ -23,6 +23,8 @@ image_subjects:
   - it:De anima
   - it:Aristotele
 image_miss: "it:De anima: immagine già usata da un'idea della stessa fonte · it:Aristotele: immagine già usata da un'idea della stessa fonte"
+deep: "La mente che pensa una pietra non diventa pietra: accoglie ciò che la rende pietra, e per questo i suoi contenuti sono generali. La percezione, invece, si rivolge a questa pietra particolare. Ne segue che la mente non riceve la forma come la riceve il corpo, cioè la sua ricezione non è letterale. Più che copia materiale, la mente appare come una rappresentazione strutturale dell'oggetto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.538Z

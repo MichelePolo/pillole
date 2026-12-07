@@ -36,6 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Quantization_error.png
   article: en:Quantization (signal processing)
   subject: Quantizzazione (elettronica)
+deep: "Ridurre la precisione numerica dei transformer non fa perdere lo stesso tipo di informazione ovunque: le attivazioni, con intervalli ampi e valori anomali, reggono male questo passaggio. Il problema cresce con la dimensione del modello, perché compaiono feature di magnitudo molto superiore alle altre. Per questo i metodi efficaci trattano separatamente pesi e attivazioni, oppure spostano parte della difficoltà dalle attivazioni verso i pesi, dove si presenta in forma diversa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.321Z

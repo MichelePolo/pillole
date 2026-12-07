@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg
   article: en:OpenAI
   subject: OpenAI
+deep: "Un'azienda giudicata dal primato sul mercato ha ragioni concrete per investire in capacità e poche per rallentare la propria corsa. Dichiarazioni di intenti restano parole finché non cambia ciò che conviene fare. Da qui la proposta di enti indipendenti che verifichino i modelli: chi controlla non dipende dagli stessi premi di chi sviluppa. Il vincolo sta nella struttura degli incentivi, più che nella buona volontà dei dirigenti."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.114Z

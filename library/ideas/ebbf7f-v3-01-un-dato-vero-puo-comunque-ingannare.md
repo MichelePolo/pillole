@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eco_MOL_(solar_powered)_petrol_station._-_Budapest,_XII._distr._Istenhegyi_St.,_55.JPG
   article: en:Greenwashing
   subject: Greenwashing
+deep: "Il dato può essere esatto e l'impressione sbagliata: se “100 per cento plastica riciclata” vale solo per il flacone, il consumatore che lo applica a tutto l'imballaggio ne trae una conclusione falsa. La cifra non cambia, cambia il riferimento. Per le autrici la disciplina sul greenwashing copre proprio questa zona, dove parole come “verde” o “sostenibile” vanno valutate nel contesto in cui compaiono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.479Z

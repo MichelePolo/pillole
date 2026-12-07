@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ta%C5%9Fk%C3%B6pr%C3%BCzadepages.jpg
   article: it:Kalām
   subject: Kalām
+deep: "Saadya usa la ragione come strumento di difesa della fede: se rivelazione e logica non si contraddicono, un argomento razionale può confermare ciò che la religione insegna. Il limite è però dichiarato, perché alcune verità restano fuori dalla portata della mente. Si tratta di una via intermedia tra la fede senza argomenti e la ragione che pretende di spiegare tutto, utile proprio davanti a chi contesta la religione con la logica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

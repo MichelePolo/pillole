@@ -24,6 +24,8 @@ image_subjects:
   - it:Omeostasi
   - en:Samuel Butler (novelist)
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Quando un organismo rischia di non sopravvivere, il danno non è un dato esterno da registrare: colpisce direttamente la sua capacità di continuare. Omeostasi, energia, difesa dai danni e riproduzione sono quindi parte di ciò che lo tiene in vita. Un'intelligenza artificiale attuale segue un obiettivo fissato da fuori, come una funzione di perdita o una ricompensa. La differenza sta nell'avere una posta in gioco propria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.365Z

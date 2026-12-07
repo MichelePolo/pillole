@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Titelblatt_Sch%C3%BCtz_Geistliche_Chormusik.jpg
   article: en:Geistliche Chor-Music
   subject: Geistliche Chor-Music
+deep: Un manuale di contrappunto può sembrare un gesto marginale in tempi di guerra, ma qui il contrappunto serve a riportare alla pratica una generazione interrotta. La raccolta del 1648, pubblicata nell'anno della pace di Westfalia, è presentata dal compositore come manuale per giovani musicisti la cui formazione il conflitto aveva spezzato. Il valore sta nel ricostruire competenze, non solo nel produrre brani da eseguire.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.255Z

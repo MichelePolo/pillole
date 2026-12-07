@@ -22,6 +22,8 @@ image_subjects:
   - en:Epistemic closure
   - en:Epistemology
 image_miss: "voce senza immagine libera: en:Epistemic closure, e voce senza immagine libera: it:Chiusura epistemica · en:Epistemology: immagine già usata da un'idea della stessa fonte"
+deep: "La differenza sta nel perché si conosce la conclusione. Con la chiusura basta che la conclusione sia inferita da una premessa nota; con la trasmissione occorre che sia proprio quell'inferenza a darci la conoscenza. Ne segue che un principio può reggere mentre l'altro cade: una conclusione resta conosciuta per altre strade, e il passaggio logico non la trasferisce. Chi confonde i due principi rischia di abbandonare la chiusura per un difetto che riguarda solo la trasmissione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.748Z

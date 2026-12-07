@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:School_Strike_4_Climate_Brisbane_099_(48769651073).jpg
   article: en:Eco-anxiety
   subject: Ecoansia
+deep: "Negazionismo e catastrofismo sembrano opposti, ma producono lo stesso effetto: chi li adotta non trova un modo per intervenire. Il volume propone di guardare il problema anche dal lato psicologico, accanto alle competenze tecniche. Ne deriva che dati più completi non bastano da soli. Serve capire che cosa rende così difficile guardare il clima fino in fondo, cioè quali resistenze entrano in gioco."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.889Z

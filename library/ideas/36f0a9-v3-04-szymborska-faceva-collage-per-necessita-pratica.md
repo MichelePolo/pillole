@@ -36,6 +36,8 @@ image:
     x: 0.52
     y: 0.46
   subject: Wisława Szymborska
+deep: "Il collage nasce qui da un bisogno banale: mandare agli amici qualcosa che piaccia a chi lo scrive. Per quarant'anni i ritagli hanno sostituito le cartoline che non la convincevano, e il gesto è diventato un'abitudine di una vita. Ne deriva un rapporto tra mezzi e desideri: un problema pratico, risolto con carta e forbici, può produrre qualcosa di personale senza attendere un'ispirazione speciale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

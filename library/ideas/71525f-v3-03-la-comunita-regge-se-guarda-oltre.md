@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
   article: it:Utopia
   subject: Utopia
+deep: Una comunità fondata solo su affetto reciproco e crescita personale non ha un motivo che la tenga in piedi quando la fatica supera ciò che restituisce. Orientare lo sguardo verso un progetto più ampio sposta il peso su un obiettivo comune, così i legami reggono anche quando il piacere di stare insieme si assottiglia. La visione condivisa del bene diventa così un fondamento, non un contorno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.706Z

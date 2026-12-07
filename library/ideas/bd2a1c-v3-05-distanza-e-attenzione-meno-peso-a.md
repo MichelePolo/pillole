@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
   subject: Attention (machine learning)
+deep: Quando la penalità cresce con la distanza, il modello è spinto a guardare il contesto vicino senza doverlo imparare dai dati. Il dettaglio interessante è che ogni testa ha un'inclinazione diversa, quindi alcune guardano lontano e altre solo a ciò che è appena passato. La tesi è che la stessa struttura possa reggere sequenze più lunghe di quelle viste in addestramento, e che l'approccio ricordi nello spirito le codifiche posizionali relative.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.451Z

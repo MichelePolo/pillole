@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Moral hazard
 image_miss: "voce senza immagine libera: en:Moral hazard, e voce senza immagine libera: it:Rischio morale"
+deep: "Presentare un sistema generalista come pienamente affidabile può portare a dichiarazioni troppo sicure e a un azzardo morale: chi lo usa può credere di non avere né responsabilità né possibilità di errore. Una regolazione più realistica, secondo l'autore, chiederebbe di misurare il rischio residuo e di gestirlo, invece di pretendere zero errori. Ammettere l'incertezza non toglie ambizione, ma sposta l'attenzione su controlli, audit e meccanismi di ripiego."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.947Z

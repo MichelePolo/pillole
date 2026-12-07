@@ -24,6 +24,8 @@ image_subjects:
   - it:Artrite
   - en:Externalism (philosophy of mind)
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Per Burge, il contenuto dei pensieri dipende in parte dalla deferenza verso gli esperti, che stabiliscono cosa includono i concetti. Chi crede di avere l'artrite al polpaccio, ignorando che la malattia colpisce solo le articolazioni, pensa comunque con un contenuto fissato dalla comunità. Questo vale, secondo l'autore, non solo per il significato delle parole ma per la natura stessa dei pensieri, che così risultano larghi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.695Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Double-strand break
   - en:DNA repair
 image_miss: "licenza con attribuzione ma senza autore: Brokechromo.jpg · licenza con attribuzione ma senza autore: Brokechromo.jpg"
+deep: Una rottura che coinvolge entrambi i filamenti non lascia una copia di riserva sulla stessa posizione, quindi l'informazione può andare perduta da tutti e due i lati. Per questo la risposta della cellula è più ampia di quella per una singola base danneggiata e blocca temporaneamente processi essenziali. La differenza con una lesione a un solo nucleotide riguarda la struttura stessa del problema, non soltanto la sua entità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.236Z

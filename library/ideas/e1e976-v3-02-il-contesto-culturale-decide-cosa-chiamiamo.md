@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dance_at_Molenbeek.jpg
   article: en:Mass psychogenic illness
   subject: Mass psychogenic illness
+deep: "Se il criterio diagnostico dipende dal consenso, una stessa credenza può cambiare nome senza cambiare contenuto: ciò che è condiviso passa per normale, ciò che è isolato rischia l'etichetta di malattia. Il punto critico è che il numero di persone che crede a qualcosa non ne certifica la verità. Un errore collettivo resta un errore, anche quando nessuno lo chiama delirio e nessuno lo contesta apertamente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

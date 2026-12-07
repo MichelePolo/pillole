@@ -22,6 +22,8 @@ image_subjects:
   - it:Consequenzialismo
   - en:Consequentialism
 image_miss: "voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism · voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo"
+deep: "Una teoria che permette solo il bene massimo finisce per chiedere il sacrificio di chi agisce. L'esempio della doppia compressa di oppioide mostra un caso diverso: assumerla tutta, oppure darne una a testa a due sconosciuti, sono entrambe scelte permesse, anche se la seconda produce più dolore. Alcune versioni dell'atto-consequenzialismo riescono a spiegare questa intuizione, mentre le teorie che ammettono solo opzioni sacrificali non ci riescono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

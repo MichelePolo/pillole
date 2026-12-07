@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Monumento_a_Lorenzo_Calogero.jpg
   article: it:Lorenzo Calogero
   subject: Lorenzo Calogero
+deep: Una vita aiuta a leggere un'opera solo se resta un dato da verificare, non una chiave universale. Quando la biografia diventa spiegazione, il critico sceglie gli episodi che gli sembrano decisivi e il poeta non può replicare. Se è l'opera a registrare la vita, le date si confrontano e le ipotesi si smentiscono. Nel caso di Calogero, questo significa datare ogni testo, invece di leggerlo solo tra i ricoveri.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.459Z

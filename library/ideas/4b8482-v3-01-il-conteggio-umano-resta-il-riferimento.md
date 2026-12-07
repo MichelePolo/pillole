@@ -36,6 +36,8 @@ image:
   article: en:Salmon
   bg: "#ffffff"
   subject: Salmone
+deep: Se un regolamento impone un conteggio fatto da persone, il dato umano diventa il metro con cui giudicare qualsiasi macchina. Un sistema automatico che sostituisse del tutto quei controlli perderebbe la possibilità di accorgersi dei propri errori nel tempo. Il riferimento umano non è quindi un residuo da eliminare, ma la condizione per sapere quanto il sistema sbaglia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.301Z

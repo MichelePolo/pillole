@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
   article: en:Fossil fuel subsidies
   subject: Fossil fuel subsidies
+deep: "Chi sostiene di tagliare i sussidi dal lato della produzione ragiona sull'ordine delle mosse: colpire il consumo significa far sentire subito il costo a famiglie e imprese, mentre intervenire alla fonte lascia le persone meno esposte. Il vantaggio pratico è che le risorse liberate restano nelle casse pubbliche e possono sostenere le rinnovabili, invece di perdersi lungo la catena fino al prezzo finale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.228Z

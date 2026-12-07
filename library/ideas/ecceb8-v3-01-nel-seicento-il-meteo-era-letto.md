@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:British_fleet_sinking_in_the_sea_during_the_Great_Storm_in_1703_(cropped).jpg
   article: en:Great storm of 1703
   subject: Grande tempesta del 1703
+deep: Dopo la Riforma, in Inghilterra, un'alluvione o una tempesta veniva letta come avvertimento divino contro la corruzione dei costumi. Il meteo diventava così una chiave per leggere la società. Questa lettura passava anche dai pamphlet, che collegavano luoghi precisi a vizi precisi, e un fenomeno fisico portava così con sé un giudizio sociale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.528Z

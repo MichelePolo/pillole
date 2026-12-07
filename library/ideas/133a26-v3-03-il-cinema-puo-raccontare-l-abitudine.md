@@ -22,6 +22,8 @@ image_subjects:
   - it:Lou n'a pas dit non
   - en:Lou n'a pas dit non
 image_miss: "voce inesistente: it:Lou n'a pas dit non · voce inesistente: en:Lou n'a pas dit non"
+deep: "Una scena può durare una notte o riassumere molte notti simili, e il montaggio lascia aperte entrambe le letture. Il tempo verbale offre un paragone utile: l'imperfetto dice che qualcosa accadeva ripetutamente, mentre il passato remoto colloca un fatto in un punto preciso. Il cinema, con inquadrature che si ripetono, può usare questa differenza per rendere le abitudini visibili come tali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.676Z

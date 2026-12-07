@@ -24,6 +24,8 @@ image_subjects:
   - it:Contenuto mentale
   - en:Mental content
 image_miss: "voce inesistente: en:Narrow content · voce inesistente: it:Contenuto mentale · voce senza immagine libera: en:Mental world"
+deep: Il contenuto stretto è fissato interamente da ciò che appartiene all'individuo, senza alcun riferimento all'ambiente. Ne segue che due duplicati perfetti lo condividono in qualunque mondo si trovino, e che non può cambiare senza che cambi l'individuo. Il contenuto ordinario, invece, spesso è largo, perché dipende anche da ciò che sta fuori. Il concetto serve a separare la parte che resta uguale nei gemelli da quella che varia con il contesto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.692Z

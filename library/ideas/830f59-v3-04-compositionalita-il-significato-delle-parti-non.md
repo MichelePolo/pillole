@@ -24,6 +24,8 @@ image_subjects:
   - it:Semantica formale
   - it:Pesce domestico
 image_miss: "voce senza immagine libera: it:Composizionalità, e voce senza immagine libera: en:Principle of compositionality · voce senza immagine libera: it:Semantica formale, e voce senza immagine libera: en:Semantics (programming languages) · voce inesistente: it:Pesce domestico"
+deep: Un'espressione composta come «pesce domestico» porta inferenze che nessuna delle due parti, presa da sola, garantisce. Questo significa che, per l'olismo, il senso di una frase complessa non si ottiene sommando i pezzi, e le inferenze vanno seguite nel loro insieme. L'argomento contro l'olismo, però, dà per scontato che il significato debba essere composizionale, cioè proprio ciò che andrebbe dimostrato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.733Z

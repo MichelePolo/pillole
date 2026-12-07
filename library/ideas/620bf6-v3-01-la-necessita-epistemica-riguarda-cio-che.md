@@ -24,6 +24,8 @@ image_subjects:
   - en:A priori and a posteriori
   - en:Epistemic modal logic
 image_miss: "voce senza immagine libera: en:A priori and a posteriori, e voce senza immagine libera: it:A priori e a posteriori · voce senza immagine libera: en:Epistemic modal logic, e voce senza immagine libera: it:Logica modale epistemica"
+deep: "Una proposizione è epistemicamente necessaria per un agente se le prove che ha, unite al ragionamento ideale, escludono che sia falsa. Il criterio dipende quindi da chi valuta: una verità può essere necessaria per chi ha molte evidenze e restare aperta per chi ne ha poche. Con zero evidenze empiriche il criterio si riduce all'apriorità, e ciò che non è a priori resta a posteriori, cioè dipende dall'esperienza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.995Z

@@ -32,6 +32,8 @@ image:
   article: en:Chatbot
   bg: "#23272a"
   subject: Chat bot
+deep: "Un chatbot funziona meglio quando la conversazione ha un traguardo chiaro, come organizzare un viaggio o scrivere una funzione. Il dialogo a più turni permette di passare solo le informazioni utili, proprio come in una trattativa che si affina mossa dopo mossa, e questo porta a risultati migliori di una proposta da accettare o rifiutare. Anche per il codice la logica resta la stessa: la macchina collabora meglio se entrambe le parti puntano allo stesso obiettivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.575Z

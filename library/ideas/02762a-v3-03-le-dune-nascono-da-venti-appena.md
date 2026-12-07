@@ -23,6 +23,8 @@ image_subjects:
   - en:Sand dune
   - it:Vento
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il vento che trasporta più sabbia nel tempo non è quello più forte, ma quello che supera di poco la soglia di innesco dei granelli. Questo ribalta un'intuizione comune, secondo cui le tempeste modellano il paesaggio. Una duna registra soprattutto le brezze persistenti, mentre le raffiche eccezionali pesano meno nella sua forma complessiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.941Z

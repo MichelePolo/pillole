@@ -23,6 +23,8 @@ image_subjects:
   - en:La Monte Young
   - en:Drone metal
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Se il drone è un'idea e non un genere, la sua presenza si riconosce dalla struttura del suono più che dalle etichette. Un brano può appartenere al minimalismo colto e al metal insieme, purché il suono si estenda nel tempo e il ritmo si dissolva. Chi cerca il drone soltanto tra i generi rischia di perdere molte musiche che condividono la stessa logica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.398Z

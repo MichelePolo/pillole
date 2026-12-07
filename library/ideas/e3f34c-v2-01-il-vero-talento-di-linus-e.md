@@ -37,6 +37,8 @@ image:
     x: 0.49
     y: 0.41
   subject: Linus Torvalds
+deep: Scrivere un kernel richiede abilità che molti programmatori possiedono già, quindi il valore di Linus Torvalds non sta lì. Smettere presto di scrivere codice gli ha permesso di occuparsi della direzione del progetto, delle scelte di design e del rapporto con i manutentori dei sottosistemi. Il mestiere di chi guida è diverso da quello di chi implementa, e richiede competenze che non si improvvisano a partire dalla bravura tecnica.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.569Z

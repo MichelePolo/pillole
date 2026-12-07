@@ -25,6 +25,8 @@ image_subjects:
   - en:Boston
   - en:Trade union
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un risultato misurato dovrebbe reggere da solo, ma il giudizio sociale può prevalere sul dato. Nel caso di Boston la prestazione delle concorrenti era documentata, eppure non bastò a farla accettare. La barriera non era di abilità ma di appartenenza: sindacati e redazioni chiudevano l'accesso per ragioni economiche e culturali. Il merito, da solo, non garantisce riconoscimento quando il gruppo dominante ha interesse a restare chiuso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.852Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Risk assessment
   - en:Software
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un'analisi del rischio che parte da un uso ideale finisce per non coprire ciò che accade davvero. Se il percorso di installazione porta con facilità all'impiego vietato, il divieto scritto resta una dichiarazione senza effetto pratico. Ne discende che il progetto va confrontato con gli usi ragionevolmente prevedibili e con le condizioni effettive, anche quando il fabbricante ha escluso un impiego nel fascicolo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.170Z

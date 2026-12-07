@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.2
   subject: Chador
+deep: Il velo è diventato un campo di battaglia perché i capelli sono la cosa che si vede per prima, a colpo d'occhio. Nel 1936 le donne della famiglia dello scià furono mostrate senza velo, mentre altre subivano lo stesso gesto per strada. Più tardi il clero trasformò quella stessa visibilità in una sfida da chiudere con un obbligo. Chi governa tende così a misurare il proprio potere proprio da lì.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.891Z

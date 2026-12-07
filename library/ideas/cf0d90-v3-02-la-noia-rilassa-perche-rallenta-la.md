@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.33
   subject: Sonno
+deep: Se l'effetto sta nella cadenza e non nel contenuto, la trama avvincente diventa un ostacolo per chi vuole addormentarsi, perché tiene sveglia l'attenzione. Chi legge a letto dovrebbe quindi cercare testi dal passo regolare, anche quando non sono particolarmente interessanti, invece di scegliere il libro più coinvolgente della settimana.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

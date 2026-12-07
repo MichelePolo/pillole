@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.39
   subject: Jean Cocteau
+deep: "Nel Libro bianco la colpa non sta in un atto ma in una tendenza, ed è questo a rendere la condanna sociale così pesante: chi non può cambiare ciò che prova deve nascondersi o fingere. Parlare di crimine al posto di diversità significa spostare l'accusa dalla società a chi ne è escluso. La stessa tensione tra desiderio e norma torna nelle canzoni di Amours interdites, dove chi ama fuori dagli schemi appare sempre in attesa di un giudizio."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.157Z

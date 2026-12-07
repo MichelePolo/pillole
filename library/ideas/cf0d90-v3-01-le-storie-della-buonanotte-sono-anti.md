@@ -34,6 +34,8 @@ image:
     x: 0.61
     y: 0.32
   subject: Bedtime story
+deep: "Qui il criterio di valore si rovescia: un testo riuscito è quello che non lascia traccia, mentre la letteratura chiede di restare nella memoria. Per l'autore, questa rinuncia è un gesto radicale, perché toglie allo scrivere la sua promessa più comune, quella di far desiderare la fine. Il racconto diventa uno strumento per spegnere l'attenzione, non per accenderla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

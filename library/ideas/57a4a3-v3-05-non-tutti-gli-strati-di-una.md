@@ -34,6 +34,8 @@ image:
   article: en:Residual neural network
   bg: "#ffffff"
   subject: Rete neurale residuale
+deep: Riportare uno strato al valore iniziale mostra che solo i primi, vicino all'ingresso, sono davvero critici, mentre i superiori contano poco. Ne segue che una rete sovra-capacitata tende a usare pochi strati decisivi. Nelle reti residuali, invece, le connessioni di scorciatoia spalmano questa sensibilità lungo tutta la profondità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.258Z

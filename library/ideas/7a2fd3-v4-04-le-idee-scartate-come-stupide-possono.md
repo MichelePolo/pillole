@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg
   article: en:Brainstorming
   subject: Brainstorming
+deep: Chi cerca una soluzione tra quelle ovvie entra in una gara affollata, dove la concorrenza è altissima. Le proposte scartate come sciocche restano fuori dal campo di prova, quindi nessuno ne misura il rendimento. Così il problema resta aperto non per mancanza di talento, ma perché un giudizio rapido ha chiuso in anticipo la porta a un test che costerebbe poco.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Lottery paradox
   - en:Probability
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il paradosso nasce da un'implicazione che sembra innocua: se ogni biglietto ha una probabilità altissima di perdere, e la chiusura vale per le inferenze, allora si dovrebbe poter concludere che tutti i biglietti perderanno. Ma questa congiunzione è falsa, perché la probabilità di vincere esiste davvero. Chi difende le teorie probabilistiche deve quindi scegliere dove rinunciare: alla chiusura, alla soglia oppure all'intuizione stessa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.747Z

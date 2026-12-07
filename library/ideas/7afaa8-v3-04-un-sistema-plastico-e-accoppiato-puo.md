@@ -36,6 +36,8 @@ image:
     x: 0.55
     y: 0.25
   subject: Lettura
+deep: "Una riconfigurazione interna non basta da sola a far cambiare un sistema con la cultura: il sistema deve anche essere collegato al contenuto culturale. Un circuito plastico ma chiuso su se stesso resterebbe uguale anche in un ambiente ricco di simboli. La lettura è un caso concreto: imparare a leggere modifica le aree visive del cervello, segno che il contenuto culturale può riorganizzare i circuiti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

@@ -35,6 +35,8 @@ image:
   article: it:Microfono
   bg: "#ffffff"
   subject: Microfono
+deep: Una misura di distanza fatta con un altoparlante e un microfono comuni dipende dal modo in cui si conta il tempo. Se il sistema registra i suoni in entrambe le direzioni e corregge gli errori di campionamento, il risultato può essere affidabile anche su telefoni economici. La precisione nasce dal metodo applicato a componenti già presenti in molti apparecchi di uso quotidiano, senza bisogno di strumenti dedicati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.487Z

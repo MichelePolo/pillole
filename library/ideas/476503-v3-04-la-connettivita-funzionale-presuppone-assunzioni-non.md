@@ -36,6 +36,8 @@ image:
     x: 0.61
     y: 0.47
   subject: Risonanza magnetica funzionale
+deep: Chi interpreta dati di attivazione assume spesso, senza dichiararlo, che i segnali si propaghino da un'area all'altra in un certo modo. Se queste ipotesi restano implicite, le conclusioni ereditano limiti che nessuno ha verificato. Affidare l'inferenza al machine learning sposta il problema anziché risolverlo, perché un modello addestrato può essere difficile da interpretare quanto erano opache le assunzioni di partenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

@@ -34,6 +34,8 @@ image:
     x: 0.58
     y: 0.54
   subject: Carnevale
+deep: "Il rovesciamento non è un eccesso tollerato ai margini della festa, ma la sua funzione: per una sera le gerarchie di classe e di genere si scambiano. Il ballo di Monaco del 1862, con corte ed élite artistica vestite da animali parlanti, rende visibile quanto la maschera permetta di assumere un ruolo diverso da quello abituale. Leggere il carnevale così significa vederlo come un momento regolato, in cui l'ordine sociale si sospende senza crollare."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.205Z

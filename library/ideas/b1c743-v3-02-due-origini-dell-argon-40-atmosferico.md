@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:The_Mysterious_Case_of_the_Disappearing_Dust.jpg
   article: en:Formation and evolution of the Solar System
   subject: Formazione ed evoluzione del sistema solare
+deep: Un dato misurato in superficie può avere più cause, e confonderle porta a conclusioni sbagliate sull'interno. Una parte dell'argon risale al gas da cui si è formato il Sistema solare, l'altra alla lenta trasformazione del potassio presente nelle rocce. Solo la seconda parte racconta quanta roccia c'è, quindi separarle diventa la condizione per usare l'argon come misura. Senza questa separazione, il gas dice poco sulla massa rocciosa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

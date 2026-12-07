@@ -32,6 +32,8 @@ image:
   article: en:Dropout (neural networks)
   bg: "#ffffff"
   subject: Dropout (neural networks)
+deep: Il principio è che una piccola alterazione dell'input non dovrebbe cambiare la risposta del modello, e questa richiesta non ha bisogno di conoscere la risposta giusta. Da qui deriva la possibilità di imparare anche da dati senza etichetta, perché la coerenza tra versioni diverse della stessa osservazione diventa il segnale di addestramento. Lo stesso impulso, secondo la tesi riportata, sostiene anche una parte dell'apprendimento auto-supervisionato, e collega due famiglie di metodi che sembrano separate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.185Z

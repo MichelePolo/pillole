@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lights_of_Old_Broadway_(1925)_Handschiegl_color.jpg
   article: en:Film colorization
   subject: Colorizzazione
+deep: Colorare un'immagine in scala di grigi obbliga il modello a sapere che cosa rappresenta ogni zona, perché la sola luminosità non basta a stabilire la tinta. Un oggetto può avere più colori plausibili, e predire un singolo valore con errore quadratico costringe a scegliere una risposta che può non esistere. Predire una distribuzione su colori discretizzati, con la cross-entropia, tiene conto di questa pluralità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.172Z

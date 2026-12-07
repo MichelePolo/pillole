@@ -31,6 +31,8 @@ image:
   article: it:Modello standard
   bg: "#000000"
   subject: Modello standard
+deep: Una teoria può essere molto precisa nelle previsioni e restare incompleta nella sua forma matematica. Il calcolo per piccole correzioni regge finché le interazioni sono deboli, ma quando diventano forti lascia scoperta una parte della teoria. Il problema, quindi, non sta nei dati sperimentali, che coincidono bene con le previsioni, bensì nel modo in cui la teoria viene scritta e calcolata. La mancanza di una formulazione completa indica dove il linguaggio matematico si ferma.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.232Z

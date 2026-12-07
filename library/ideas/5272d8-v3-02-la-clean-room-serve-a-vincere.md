@@ -22,6 +22,8 @@ image_subjects:
   - en:Clean room design
   - it:Diritto d'autore
 image_miss: "voce senza immagine libera: en:Clean-room design · voce senza immagine libera: it:Diritto d'autore, e voce senza immagine libera: en:Authors' rights"
+deep: "Nella pratica la clean room funziona come una prova: chi riscrive senza aver letto il codice originale può mostrare di non averne preso l'espressione. Leggere il sorgente per capire un comportamento resta quindi un passaggio diverso dal riprodurlo. Ciò che pesa è la somiglianza del testo, e una traduzione automatica da un linguaggio all'altro la rende molto più evidente di una riscrittura partita dalle sole idee."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.701Z

@@ -19,6 +19,8 @@ quiz:
   a: Significa che, secondo il modello, la mortalità a quella temperatura è del 43 per cento superiore a quella di riferimento.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un rapporto di 1,43 va letto come una variazione di proporzione, non come un numero di persone. Non contiene né la popolazione né i giorni osservati, quindi da solo non dice quante vite siano in gioco. Per capire quante morti rappresenti il 43 per cento in più, bisogna applicarlo alla mortalità di base di quel giorno e di quella fascia d'età.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.653Z

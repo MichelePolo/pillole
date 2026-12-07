@@ -34,6 +34,8 @@ image:
   article: en:Reductionism
   bg: "#ffffff"
   subject: Riduzionismo (filosofia)
+deep: Scomporre un sistema in parti via via più piccole ha prodotto risultati solidi, come capire che il calore è il moto degli atomi. Ma spiegare un'elezione guardando gli atomi nel cervello degli elettori non aggiunge nulla, perché economia, psicologia e scienza politica hanno strumenti propri. Il valore della fisica, secondo l'autore, sta nel fornire un modo di orientarsi tra i sistemi, non nel ridurre ogni fenomeno ai suoi mattoni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

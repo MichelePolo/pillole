@@ -31,6 +31,8 @@ image:
   article: it:65803 Didymos
   bg: "#000000"
   subject: 65803 Didymos
+deep: "Un cratere visibile trasforma un dato indiretto in un'osservazione diretta. Fino a quel momento la risposta dell'asteroide si ricavava dai cambiamenti dell'orbita, mentre la superficie mostrava poco di come il materiale cede. Un corpo poco coeso, come appare Dimorphos, reagisce in modo diverso da uno compatto anche a parità di spinta, e questo cambia il modo di interpretare le future deviazioni: la struttura interna pesa quanto la velocità con cui arriva l'impatto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.311Z

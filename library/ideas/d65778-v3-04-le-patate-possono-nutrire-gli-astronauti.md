@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Mannheim.jpg
   article: it:Solanum tuberosum
   subject: Solanum tuberosum
+deep: "Il dato che conta qui non è solo la resa: le patate cresciute nel suolo simulato non hanno accumulato in misura significativa i glicoalcaloidi, sostanze tossiche che tendono a formarsi nei tuberi esposti alla luce. Il valore nutrizionale si mantiene e il rischio di tossicità non cresce in modo rilevante. Su una base lunare, dove ogni razione pesa, un alimento con queste caratteristiche diventa un'opzione concreta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.116Z

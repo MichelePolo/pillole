@@ -32,6 +32,8 @@ image:
   article: en:Mittelstand
   bg: "#ebd9ac"
   subject: Mittelstand
+deep: "Il punto critico non è la proprietà familiare in sé: la famiglia può restare proprietaria affidando la gestione a manager scelti sul mercato, come nel Mittelstand tedesco. Il nodo nasce quando capitale e posizioni dirigenziali coincidono. Crescere di scala richiede allora di passare da una guida centrata sul fondatore a una fondata su deleghe, sistemi informativi e controllo dei risultati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.334Z

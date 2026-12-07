@@ -22,6 +22,8 @@ image_subjects:
   - it:Fattorizzazione
   - it:Teoria dei numeri
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La notazione serve a confrontare algoritmi quando i numeri da fattorizzare diventano molto grandi, e lo fa con un'espressione che non dipende dal singolo calcolo. Due metodi con lo stesso α appartengono alla stessa classe, e la differenza sta tutta nella costante c. A parità di α, un valore più piccolo di c porta a tempi migliori al crescere di N, anche se per numeri piccoli l'ordine potrebbe non essere quello.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.069Z

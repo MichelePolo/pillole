@@ -34,6 +34,8 @@ image:
   article: en:Super 8 film
   bg: "#ffffff"
   subject: Super 8 millimetri
+deep: Ciò che per il cinema ufficiale era un difetto da correggere, copie uniche, pellicola che si consuma, sonoro sfasato, può diventare in un regime autoritario una scelta di campo. Il Super 8 brasiliano mostra come lo sporco e l'imperfetto rifiutino il modello del buon cinema senza dichiararlo. La precarietà materiale, anche quando non è voluta, finisce per dire qualcosa sul potere che la circonda.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.419Z

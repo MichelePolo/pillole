@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati
   subject: Centro elaborazione dati
+deep: Pensare in termini annuali confonde due domande diverse. Un impianto che lavora senza interruzioni ha bisogno che la potenza arrivi ogni ora, quindi un pareggio su dodici mesi non garantisce nulla per una singola notte o un singolo pomeriggio. La pianificazione dell'approvvigionamento va misurata su scale temporali fini, dove i surplus di un momento non compensano i deficit di un altro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.798Z

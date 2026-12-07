@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lorenz_emotions.png
   article: en:Dog behavior
   subject: Dog behavior
+deep: La differenza tra un cane di famiglia e un cane libero non è solo di ambiente ma di rete di relazioni. Un animale che vive con persone e che incontra altri cani solo in situazioni controllate ha poche occasioni di costruire legami. Ciò che i cani liberi mostrano sulle proprie regole sociali suggerisce che la solitudine di molti animali domestici sia una condizione imposta dalla vita in casa.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.912Z

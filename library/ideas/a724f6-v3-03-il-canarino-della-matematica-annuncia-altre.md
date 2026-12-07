@@ -36,6 +36,8 @@ image:
     x: 0.34
     y: 0.27
   subject: Matematica
+deep: Il canarino nella miniera serve a dare l'allarme prima dei minatori, e il suo segnale vale solo se qualcuno lo legge in tempo. Nella lettura proposta, la matematica è la prima disciplina a dare questo segnale davanti ai nuovi modelli linguistici, e diritto, politiche pubbliche e arte potrebbero seguirla. Un avvertimento anticipato vale solo se chi lo riceve lo interpreta in tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.531Z

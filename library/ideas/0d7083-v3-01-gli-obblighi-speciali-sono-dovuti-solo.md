@@ -33,6 +33,8 @@ image:
     x: 0.53
     y: 0.42
   subject: Amicizia
+deep: "Gli obblighi speciali si distinguono dai doveri naturali perché valgono solo verso persone con cui si ha una relazione particolare. Un amico, un collega o chi ha ricevuto una promessa ha una pretesa che gli altri non hanno. Questo spiega perché la questione è centrale nell'etica: se un dovere dipende dalla relazione, bisogna chiarire quali relazioni lo generano e con quale intensità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.823Z

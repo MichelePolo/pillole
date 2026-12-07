@@ -23,6 +23,8 @@ image_subjects:
   - en:Cyber Resilience Act
   - en:Software verification and validation
 image_miss: "en:Software testing: immagine già usata da 3 idee · en:Cyber Resilience Act: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software verification and validation"
+deep: "Chi collauda un dispositivo con il solo pacchetto corretto ottiene un risultato che vale per quell'unico ingresso. Il comportamento davanti a un pacchetto alterato o a un'interruzione resta fuori dalla prova, quindi non autorizza a dire che il dispositivo regga in quei casi. Conta anche il perimetro: la conclusione non può essere più ampia dell'insieme di scenari effettivamente verificati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.171Z

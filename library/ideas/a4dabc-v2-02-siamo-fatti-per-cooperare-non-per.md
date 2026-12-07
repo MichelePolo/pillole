@@ -34,6 +34,8 @@ image:
     x: 0.47
     y: 0.24
   subject: Marco Aurelio
+deep: "Il paragone con le membra regge finché si pensa a un organismo unico: un piede che morde una mano sarebbe un guasto, non una scelta. Da qui la forza dell'argomento, che colloca il conflitto tra persone fuori dall'ordine naturale. Chi sostiene che l'ostilità sia un istinto dovrebbe spiegare perché le parti di un corpo non si fanno la guerra."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

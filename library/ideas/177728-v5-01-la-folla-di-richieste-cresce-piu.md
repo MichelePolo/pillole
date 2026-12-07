@@ -25,6 +25,8 @@ image_subjects:
   - en:Salvatore Sanfilippo
   - en:Redis
 image_miss: "en:Salvatore Sanfilippo: immagine già usata da 3 idee · voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
+deep: "La differenza tra domanda e capacità di esame ha una conseguenza pratica: una coda di segnalazioni non si smaltisce con un colpo di forbici. Chiudere quelle vecchie sembra ordine, ma lascia intatto il problema di fondo, cioè che i revisori competenti restano pochi. Dove la comunità cresce più in fretta dei suoi esperti, la lentezza diventa una condizione strutturale del progetto, non una questione di pulizia."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.338Z

@@ -32,6 +32,8 @@ image:
   article: en:Abiogenesis
   bg: "#ffffff"
   subject: Abiogenesis
+deep: Se un ciclo di reazioni può sostenersi con l'energia disponibile, la vita potrebbe aver avuto un inizio di tipo chimico prima di qualsiasi informazione. In questa lettura, molecole come RNA e DNA sarebbero arrivate dopo, a conservare un ordine già esistente. Da una reazione capace di fornire energia da sola deriva la possibilità di produrre molecole grandi e complesse. Così l'informazione ereditaria non sarebbe il primo mattone, ma un perfezionamento successivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

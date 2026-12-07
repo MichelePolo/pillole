@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto_1532.jpg
   article: it:Ludovico Ariosto
   subject: Ludovico Ariosto
+deep: Il meccanismo del «che cosa succederebbe se» apre una scelta alla volta, e ogni bivio sposta la storia su un altro percorso. Accostare elementi lontani, come fa il pensiero per coppie, produce la stessa rete di associazioni che regge il racconto ariostesco. Leggere il poema con gli strumenti della Grammatica della fantasia aiuta a vedere la sua struttura come una sequenza di scelte, non come accumulazione di episodi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.507Z

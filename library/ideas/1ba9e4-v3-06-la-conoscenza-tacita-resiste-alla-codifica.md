@@ -25,6 +25,8 @@ image_subjects:
   - en:Tacit knowledge
   - en:Michael Polanyi
 image_miss: "immagine troppo piccola (252 px): Michael_Polanyi.png · voce senza immagine libera: en:Tacit knowledge, e voce senza immagine libera: it:Conoscenza tacita · immagine troppo piccola (252 px): Michael_Polanyi.png"
+deep: La conoscenza tacita, che Polanyi descrive come ciò che sostiene il giudizio restando sullo sfondo, non si lascia ridurre a un elenco di istruzioni scritte. Chi pensa che basti archiviare i manuali per trasmettere un mestiere sottovaluta la parte di sapere che vive nella pratica condivisa. Il legame con la comunità spiega perché un nuovo arrivato impara davvero solo lavorando accanto agli altri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.987Z

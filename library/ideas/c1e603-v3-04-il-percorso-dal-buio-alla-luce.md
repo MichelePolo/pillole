@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Arthur Honegger
 image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
+deep: "Disposte in sequenza, le sinfonie formano una specie di parabola: si passa dalle opere segnate dalla guerra e dall'Occupazione alla Quarta, nata dalla gioia di tornare alla vita, fino a una chiusura che lascia un senso di vuoto. Questa lettura trasforma una raccolta di pezzi in un discorso unico. Il ciclo appare così come una reazione alle circostanze storiche, più che come un insieme di opere indipendenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.106Z

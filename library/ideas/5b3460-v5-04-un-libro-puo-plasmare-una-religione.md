@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:GeraldBrosseauGardnerPlaque.jpg
   article: it:Gerald Gardner
   subject: Gerald Gardner
+deep: Pensare che una tradizione debba poggiare su un documento originale e verificato porta a sottovalutare il ruolo di chi legge e riprende i testi. Qui il valore di Aradia sta nell'uso che ne fece Valiente, che lo adoperò per riscrivere i rituali ereditati da Gardner. Un testo entra nella storia quando qualcuno lo mette al lavoro, anche se la sua origine resta discussa.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.586Z

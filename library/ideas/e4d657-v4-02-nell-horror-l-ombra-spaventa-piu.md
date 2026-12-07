@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_(1922).jpg
   article: en:Horror film
   subject: Cinema dell'orrore
+deep: Lo spavento costruito con ombre e allusioni può restare più a lungo di un'immagine esplicita, perché chi guarda completa la scena con la propria immaginazione. Quando le figure inquietanti sono troppe, però, l'effetto rischia di diluirsi. Il valore di questa scelta sta nel lasciare lo spazio dell'orrore allo spettatore, anziché riempirlo con quello che il film mostra.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.223Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Meridione
   - it:Contadino
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Dichiarare la propria distanza è diverso dal rinunciarvi: chi parla per altri non deve fingere di appartenere al loro mondo, ma nemmeno scomparire in esso. Questo chiarisce un obbligo concreto, cioè lavorare perché chi è rappresentato diventi capace di parlare da sé. La stessa logica vale in ogni situazione in cui qualcuno parla a nome di altri, dalla politica alle professioni che fanno da tramite. Quando manca questa consapevolezza, la delega diventa una forma di tutela permanente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.680Z

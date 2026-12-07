@@ -22,6 +22,8 @@ image_subjects:
   - it:Liceo scientifico
   - it:Analisi matematica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il liceo costringe a scegliere tra due modi di stare nella matematica, ma la scelta viene spesso vissuta come alternativa definitiva. Senza il calcolo la teoria resta priva di applicazioni verificabili, e senza la teoria il calcolo diventa una sequenza di procedure di cui non si sa perché funzionino. Chi sa collegare le due cose capisce quando una regola vale e quando smette di valere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.185Z

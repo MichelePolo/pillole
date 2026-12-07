@@ -21,6 +21,8 @@ quiz:
   a: Rischia di attribuire ogni fenomeno a ciò che il catalogo prevede, perdendo la possibilità di scoprire cause diverse.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un sistema che confronta i segnali con un catalogo di previsioni può classificare tutto secondo ciò che già conosce. Se la sorgente reale manca dal catalogo, il risultato è una risposta plausibile ma sbagliata, perché l'ipotesi nuova non può nemmeno essere formulata. Per questo gli autori sostengono che il catalogo vada allargato, includendo anche ipotesi speculative che oggi sembrano lontane dalla realtà osservata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.728Z

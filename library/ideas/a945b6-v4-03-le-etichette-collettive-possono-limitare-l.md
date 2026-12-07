@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Sergei Prokofiev
 image_miss: "en:Sergei Prokofiev: immagine già usata da un'idea della stessa fonte"
+deep: Le tre sonate di Prokofiev vengono spesso chiamate War Sonatas, un nome che il compositore non usava. Antonina Suhanova lo evita perché un'etichetta collettiva può orientare la percezione del pubblico. Raggruppare opere diverse sotto un unico contesto storico rischia di oscurarne la ricchezza musicale. Ascoltare ciascuna sonata come un mondo autonomo, con umorismo e lirismo propri, significa partire dalla musica stessa e non dal titolo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.838Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Transformer (deep learning architecture)
 image_miss: "en:Transformer (deep learning architecture): immagine già usata da 4 idee"
+deep: Il costo del Transformer classico cresce con il quadrato della lunghezza della sequenza, e per questo le sequenze molto lunghe diventano impraticabili. Limitando le connessioni di attenzione a un sottoinsieme di posizioni, con schemi che permettono comunque di raggiungere ogni elemento attraverso un percorso, il calcolo si contiene. Così diventa possibile addestrare reti profonde con centinaia di strati su sequenze che altrimenti non si potrebbero trattare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.492Z

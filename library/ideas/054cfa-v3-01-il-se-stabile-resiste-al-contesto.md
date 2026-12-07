@@ -22,6 +22,8 @@ image_subjects:
   - en:Personality psychology
   - en:Self-esteem
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se i tratti personali restano stabili, il comportamento non dipende soltanto dal contesto in cui una persona si trova. Chi descrive l'essere umano come un guscio guidato dall'ambiente trascura una parte della spiegazione. Autostima e abitudini, del resto, cambiano lentamente, e questo rende difficile pensare che basti cambiare la situazione per cambiare la persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

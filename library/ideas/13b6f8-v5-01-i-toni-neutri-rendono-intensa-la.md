@@ -24,6 +24,8 @@ image_subjects:
   - en:Impressionism
   - it:Impressionismo
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: "Togliere i colori vivaci lascia spazio a ciò che resta: la neve, il fiato dei passanti, le tinte scure. Con una tavolozza così ristretta ogni differenza di grigio o di bruno pesa di più, perché non può appoggiarsi al contrasto tra colori. Il freddo non viene aggiunto come elemento in più: emerge da ciò che è stato tolto."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.558Z

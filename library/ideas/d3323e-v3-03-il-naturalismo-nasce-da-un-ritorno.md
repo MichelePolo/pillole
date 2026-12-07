@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:MissJulie1906.jpg
   article: en:Naturalism (theatre)
   subject: Naturalismo (teatro)
+deep: "Il naturalismo come ritorno alla realtà significa osservare i gesti dove vengono usati davvero, non solo nelle forme consacrate dell'arte. La conseguenza è curiosa: un metodo nato per avvicinare il palco alla vita reale può irrigidirsi a sua volta in schema, e così essere percepito come artificiale proprio dai suoi sostenitori. Il malinteso da evitare è pensare che l'osservazione produca di per sé naturalezza, perché la trasforma in procedura."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.136Z

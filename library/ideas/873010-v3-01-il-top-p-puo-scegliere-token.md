@@ -22,6 +22,8 @@ image_subjects:
   - en:Nucleus sampling
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Top-p sampling · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Il problema non è la soglia in sé, ma il fatto che la somma cumulativa ignora quanto un token sia lontano dal migliore. Se la coda della distribuzione è piatta, si possono ammettere molti candidati deboli, e alcuni hanno probabilità così piccole da sembrare irrilevanti, eppure entrano nel sorteggio con un peso non trascurabile. Manca quindi un limite alla qualità del peggior token ammesso, e questa lacuna può spingere il testo verso scelte poco sensate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.495Z

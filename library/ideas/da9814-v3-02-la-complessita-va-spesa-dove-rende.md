@@ -22,6 +22,8 @@ quiz:
   a: Solo quando esiste una ragione forte, cioè quando la complessità porta un vantaggio reale per il business.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il lavoro che un team può dedicare a sistemi difficili è limitato, e ogni ora spesa su un'infrastruttura complicata è un'ora tolta ad altro. Il caso di Wave mostra che la complessità non va evitata in blocco: va concentrata dove i ricavi la ripagano. Tenere semplice il nucleo del software fa sì che la fatica tecnica si accumuli solo in un punto preciso, quello in cui il business la giustifica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.903Z

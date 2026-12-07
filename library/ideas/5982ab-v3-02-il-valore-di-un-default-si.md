@@ -26,6 +26,8 @@ image_subjects:
   - en:Google Search
   - en:Google
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il dato che Google pagasse Apple decine di miliardi di dollari per restare motore di ricerca predefinito smentisce l'idea che le impostazioni iniziali contino poco. Se un'azienda accetta una spesa simile, significa che il default è una leva di mercato forte, capace di orientare l'accesso degli utenti. Trascurarlo vuol dire perdere di vista il vantaggio strutturale di chi controlla il punto di ingresso verso gli utenti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.543Z

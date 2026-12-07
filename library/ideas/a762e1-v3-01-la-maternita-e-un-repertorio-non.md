@@ -25,6 +25,8 @@ image_subjects:
   - en:Motherhood
   - en:Mothers
 image_miss: "voce senza immagine libera: en:Midterm election · licenza non ammessa (Public domain): Portrait_of_a_woman_holding_a_baby_(I0024828).jpg · licenza non ammessa (Public domain): Portrait_of_a_woman_holding_a_baby_(I0024828).jpg"
+deep: Chi associa la maternità a una posizione politica fissa dimentica che la stessa retorica della cura serve anche a schieramenti opposti. Quando la difesa dei figli diventa un argomento d'autorità, la domanda utile non è chi parla da madre, ma quale obiettivo il discorso sostiene. Così si evita di trattare il ruolo materno come un indicatore automatico di opinioni, e si può valutare ogni rivendicazione per il suo contenuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.662Z

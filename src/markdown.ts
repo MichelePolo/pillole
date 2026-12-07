@@ -14,6 +14,10 @@ export interface IdeaMeta {
   lang: Lang; // lingua dell'idea: sempre 'it' dal prompt v2
   kind: Kind;
   context?: string; // l'occhiello, dal prompt v5: il soggetto concreto dell'idea
+  // «In profondità» (dicembre 2026): dal prompt v6 scritto dalla fonte; per le idee precedenti
+  // scritto dalla sola idea con npm run deep (deep_from: idea).
+  deep?: string;
+  deep_from?: 'idea';
   topics: Topic[];
   subtopics: Subtopic[];
   source: { id: string; lang?: Lang; title: string; author?: string; site?: string; url?: string };
@@ -77,6 +81,7 @@ export async function writeIdea(
     anchor: draft.anchor.trim(),
     anchor_check: ctx.anchorCheck,
     quiz: { q: draft.quiz_question.trim(), a: draft.quiz_answer.trim() },
+    deep: draft.deep.trim(),
     ...(ctx.warnings.length ? { warnings: ctx.warnings } : {}),
     prompt_version: ctx.promptVersion,
     model: ctx.model,

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ceramic_Tile_Tessellations_in_Marrakech.jpg
   article: en:Tessellation
   subject: Tassellatura
+deep: "Il problema di riempire un piano con forme ripetute senza lasciare vuoti ha una storia visiva prima che matematica: i mosaici dell'Alhambra lo mostrano già. Quando la regola geometrica diventa un sistema proprio, le figure non restano decorative ma si incastrano come pezzi di un linguaggio. Pesci, uccelli e pipistrelli mostrano che un vincolo geometrico può generare immagini riconoscibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.867Z

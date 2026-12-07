@@ -34,6 +34,8 @@ image:
   article: en:Graph theory
   bg: "#ffffff"
   subject: Teoria dei grafi
+deep: "Un risultato negativo chiarisce più di molti esempi positivi, perché indica con precisione dove smette di valere una regola. Nel caso delle reti, sapere che esistono strutture in cui nessuna scelta di regole evita ogni guasto cambia la domanda: non serve più cercare la regola giusta, ma capire quanto spesso si incontrano queste reti. Il lavoro successivo ha cercato di descrivere per intero quando il limite si presenta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.978Z

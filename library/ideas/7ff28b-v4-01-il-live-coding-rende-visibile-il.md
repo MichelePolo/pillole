@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Live_Coding_performance_at_Miscellania.jpg
   article: en:Live coding
   subject: Live coding
+deep: "Se il codice resta sullo schermo, chi ascolta può seguire le scelte che producono il suono e capire quando una modifica cambia la musica. Ne deriva che il brano non appare già finito: resta aperto fino all'ultimo momento, e il pubblico partecipa alla decisione invece di riceverne solo l'esito. Il confronto con il teatro, dove le prove restano di solito nascoste, rende evidente quanto questa scelta sposti il punto di vista di chi assiste."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.171Z

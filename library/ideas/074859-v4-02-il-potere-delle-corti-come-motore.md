@@ -24,6 +24,8 @@ image_subjects:
   - it:Dresda
   - en:Dresden Court
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Quando la musica dipende da una sola fonte di denaro, la sua sopravvivenza coincide con la durata di quella fonte. A Dresda compagnie, teatri e compositori potevano scomparire insieme al sostegno della corte, come accadde all'opera italiana dopo l'esaurimento delle finanze. Il caso mostra che la cultura non si regge da sola: un'istituzione politica che smette di pagare può cancellare un intero ambiente creativo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.376Z

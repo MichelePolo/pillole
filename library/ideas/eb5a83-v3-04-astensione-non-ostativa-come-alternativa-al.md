@@ -32,6 +32,8 @@ image:
     x: 0.71
     y: 0.53
   subject: Metodo del consenso
+deep: Nell'astensione non ostativa il dissenso resta visibile senza bloccare la decisione. Il paese obiettore chiede che le sue riserve siano verbalizzate, e la decisione procede. Ne deriva che il documento finale non presenta un'unanimità inesistente, e il confronto con la minoranza continua anche dopo il voto. La proposta sposta il punto di equilibrio dal diritto di veto alla possibilità di essere ascoltati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.477Z

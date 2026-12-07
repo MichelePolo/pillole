@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eduskunta1907.jpg
   article: en:Liberal democracy
   subject: Democrazia liberale
+deep: "La separazione tra Chiesa e Stato, in questa prospettiva, trova un fondamento che riguarda la psicologia delle credenze. Se una politica poggia su credenze che non rispondono alle prove, non può essere corretta con il ragionamento condiviso, cuore della democrazia. Allo stesso tempo, le credenze compartimentate si possono vivere in privato senza imporle agli altri, e così la libertà di culto diventa ragionevole. Resta però una distinzione: la motivazione privata di una fede non coincide con la giustificazione che si può offrire in pubblico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.602Z

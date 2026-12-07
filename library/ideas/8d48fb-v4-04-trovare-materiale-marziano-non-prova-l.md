@@ -31,6 +31,8 @@ image:
   article: en:Deimos (moon)
   bg: "#020201"
   subject: Deimos (astronomia)
+deep: Trovare frammenti di Marte su una luna non dice da solo come quella luna sia nata. Il materiale può essere arrivato molto dopo la formazione, depositato da un asteroide catturato che lo ha accumulato nel tempo. Ne consegue che la superficie registra due storie insieme, quella della costruzione e quella degli arrivi successivi. Per attribuire ogni frammento alla fase giusta serve un confronto con altri indizi, non una sola scoperta.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

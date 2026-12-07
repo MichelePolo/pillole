@@ -33,6 +33,8 @@ image:
     x: 0.47
     y: 0.33
   subject: Arthur Schopenhauer
+deep: Chi cerca una ragione per un teorema geometrico aspetta un tipo di spiegazione diverso da quello che userebbe per l'urto di due palle da biliardo. Mescolarli è facile, perché entrambe le domande cominciano con lo stesso perché. Tenere separate le forme permette di notare il passaggio scorretto, quando un argomento sposta una prova da un terreno all'altro senza dirlo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.372Z

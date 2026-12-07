@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.5
   subject: Carolee Schneemann
+deep: Bruno scorge in Schneemann un tentativo di abolire il confine fra esistenza e opera. Un'artista che dispone su una parete liste, biglietti e fotografie della quotidianità non separa più il racconto di sé dal lavoro, e il corpo diventa il luogo della ricerca. Le accuse di autoindulgenza nascono da questa scelta, ma per Bruno ne sono un prezzo coerente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.649Z

@@ -33,6 +33,8 @@ image:
   article: it:Linguistica
   bg: "#fefefe"
   subject: Linguistica
+deep: "Le tre tendenze non si limitano a dare risposte diverse: scelgono prima quali dati meritano attenzione. Chi parte dai corpora guarda alle regolarità delle espressioni, chi cerca cause cognitive guarda alle capacità che il linguaggio condivide con altre funzioni della mente, chi cerca universali guarda a ciò che resta uguale in ogni lingua. Per questo un confronto tra studiosi comincia spesso dalla domanda su cosa conti come spiegazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.568Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Starship_S20.jpg
   article: en:SpaceX Starship (spacecraft)
   subject: SpaceX Starship (spacecraft)
+deep: Se un veicolo costa molto e vola una volta sola, ogni missione porta con sé l'intero costo del mezzo. Riutilizzarlo permette di distribuire quella spesa su più voli, e così il costo del singolo lancio diminuisce. Secondo l'autrice, il progetto di Starship segue questa logica, con lanciatore e navetta pensati come un sistema unico da riutilizzare. Il recupero del secondo stadio dopo un volo orbitale mostra che la stessa logica vale anche per la parte che raggiunge l'orbita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.409Z

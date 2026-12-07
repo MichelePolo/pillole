@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.31
   subject: Hijab
+deep: Abrogare il velo significherebbe ammettere una resa, quindi la norma sopravvive sulla carta mentre la sua applicazione si ritira verso spazi meno costosi per il potere, come i caffè e la rete. La regola non cambia formalmente, ma il controllo si sposta. Un cambiamento così non ha un momento riconoscibile, perché nessuno può dichiarare una vittoria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.885Z

@@ -26,6 +26,8 @@ image_subjects:
   - it:Teorema di impossibilità di Arrow
   - en:Arrow's impossibility theorem
 image_miss: "immagine troppo piccola (200 px): Kenneth_Arrow,_Stanford_University.jpg · voce inesistente: it:Teorema di impossibilità di Arrow · voce senza immagine libera: en:Arrow's impossibility theorem, e immagine troppo piccola (200 px): Kenneth_Arrow,_Stanford_University.jpg"
+deep: "Il teorema di Arrow toglie l'illusione che esista un metodo di voto neutro e senza costi. Ogni sistema, dal maggioritario al punteggio, dovrà sacrificare almeno uno dei requisiti considerati equi, e la scelta tra i sistemi diventa una scelta tra rinunce diverse. Il risultato non fornisce una graduatoria dei metodi: obbliga a dichiarare quale proprietà si è disposti a perdere e perché."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.242Z

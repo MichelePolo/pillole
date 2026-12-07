@@ -33,6 +33,8 @@ image:
     x: 0.42
     y: 0.42
   subject: Mercenario
+deep: "La doppiezza della figura pesa anche sul piano economico: la paga guadagnata in campagna poteva evaporare in taverne e bische, lasciando al rientro un uomo senza mezzi. Il costo di questo ciclo ricadeva sulle comunità d'origine, che dovevano sostenere i reduci invalidi e la manodopera perduta. Il mercenario diventa così un simbolo di un'epoca in cui promozione e declino procedevano insieme."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

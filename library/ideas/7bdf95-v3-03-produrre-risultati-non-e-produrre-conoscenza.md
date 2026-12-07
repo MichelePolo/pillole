@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Spurious_correlations_-_spelling_bee_spiders.svg
   article: en:Data dredging
   subject: Data dredging
+deep: "Una macchina che trova regolarità in grandi quantità di dati produce risultati, non spiegazioni. La differenza sta nel passaggio successivo: il metodo scientifico mette alla prova un'ipotesi, controlla che la relazione non dipenda da un errore o da una causa diversa, e solo allora la considera acquisita. Un'associazione scelta dopo averla trovata e presentata come certezza somiglia a una scoperta senza esserlo. L'esplorazione dei dati resta utile per generare domande da verificare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

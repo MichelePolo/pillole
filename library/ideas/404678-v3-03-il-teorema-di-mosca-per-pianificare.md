@@ -23,6 +23,8 @@ image_subjects:
   - en:Post-quantum cryptography
   - it:Crittografia
 image_miss: "voce senza immagine libera: en:Post-quantum cryptography · it:Crittografia: immagine già usata da un'idea della stessa fonte"
+deep: Mettere in relazione la durata della riservatezza con il tempo necessario alla migrazione trasforma un allarme generico in una domanda con risposta numerica. Se la somma supera la scadenza stimata per un computer capace di rompere la crittografia attuale, la data di inizio dei lavori è già passata. Il calcolo va quindi fatto in anticipo, perché i sistemi crittografici richiedono anni per essere sostituiti in modo affidabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.698Z

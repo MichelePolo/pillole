@@ -32,6 +32,8 @@ image:
   article: it:Luminaria
   bg: "#0b0402"
   subject: Luminaria
+deep: Le luci e gli addobbi, gesti minimi e familiari, possono trasformarsi in un giudizio sociale. Esporli in modo appariscente, in strada o davanti alla porta di casa, viene letto come un segnale della posizione di chi lo fa. Il disprezzo per la visibilità mostra quanto la distinzione di classe passi anche dai gusti più semplici, e quanto sia difficile sottrarsi a questo sguardo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.191Z

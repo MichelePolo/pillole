@@ -23,6 +23,8 @@ image_subjects:
   - it:Puerto Rico
   - en:Puerto Rico
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Riconoscere a chi vive un luogo il diritto di definirne il suono cambia il modo di intendere l'ascolto turistico. Il canto del coquí, che segna il territorio, mostra che la voce di una terra è già una forma di presenza e di autorità, e non un semplice sfondo. Ne discende che l'ospite non è escluso, ma deve confrontarsi con un paesaggio sonoro che non gli appartiene.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.635Z

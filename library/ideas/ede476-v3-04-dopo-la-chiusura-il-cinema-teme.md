@@ -36,6 +36,8 @@ image:
     x: 0.6
     y: 0.36
   subject: Ronald Reagan
+deep: "Un film che non crede più nella cura non deve difendere il manicomio per colpire le sue colpe: gli basta mostrare che cosa resta quando l'istituzione scompare. La paura si sposta dalle mura al vuoto che le sostituisce, dove il pericolo arriva senza preavviso e nessuno è incaricato di proteggere. Così il sospetto verso il ricovero non diventa nostalgia per il ricovero, ma sfiducia verso chi dovrebbe prendersi cura."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.851Z

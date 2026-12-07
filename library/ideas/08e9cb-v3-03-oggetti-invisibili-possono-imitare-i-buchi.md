@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
   article: it:Buco nero
   subject: Buco nero
+deep: Un oggetto che non emette e non riflette luce può comunque lasciare un anello luminoso attorno a sé, simile a quello che si attribuisce ai buchi neri. Osservare quell'anello non basta quindi a stabilire di che cosa si tratti. Secondo l'autore, alcuni oggetti ritenuti buchi neri potrebbero essere altro, e la verifica dipenderà da osservazioni che oggi non sono ancora disponibili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.728Z

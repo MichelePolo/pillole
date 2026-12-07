@@ -33,6 +33,8 @@ image:
     x: 0.53
     y: 0.72
   subject: Sports fandom
+deep: Chi guarda solo la qualità del gioco rischia di applaudire anche la squadra che ha violato lo spirito della partita, mentre chi tifa per la propria squadra a prescindere perde ogni distacco dal risultato. Una posizione intermedia tiene insieme la fedeltà ai propri colori con il rifiuto di sostenere chi non rispetta le regole. Così la lealtà non diventa cieca e il giudizio estetico non si riduce a freddezza.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.223Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NSA_DIANA_one_time_pad.tiff
   article: en:One-time pad
   subject: Cifrario di Vernam
+deep: "Il piano consiste nel preparare le chiavi simmetriche in anticipo, consegnandole di persona su due chiavette con lo stesso elenco di chiavi AES. Una volta condivise, i messaggi restano protetti anche se la crittografia a chiave pubblica venisse meno, perché la loro sicurezza non passa più da quel meccanismo. Il mezzo di trasporto dei messaggi conta poco, dalla posta elettronica ai piccioni viaggiatori. Il costo è pratico: serve organizzare lo scambio e custodire le chiavette."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.227Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Multilateralism
   - en:Conference of the Parties
 image_miss: "voce senza immagine libera: en:Multilateralism, e voce senza immagine libera: it:Multilateralismo · pagina di disambiguazione: en:Conference of the Parties"
+deep: Lavorare con le coalizioni disponibili permette di non attendere il consenso dei produttori restii, e quindi di muoversi in fretta. Il prezzo è che le regole sugli investimenti possono essere decise da un gruppo ristretto, lasciando fuori chi ha meno risorse. La credibilità di questi gruppi dipende da obiettivi misurabili e da un legame esplicito con l'impianto comune di Parigi. Senza questi ancoraggi, l'accelerazione rischia di diventare esclusione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.620Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NIH_logo.svg
   article: it:National Institutes of Health
   subject: National Institutes of Health
+deep: Le pratiche che rendono buoni questi programmi, come la rotazione tra laboratori, la commissione con più docenti e le presentazioni periodiche, non restano chiuse dentro il finanziamento. Un'istituzione che le adotta diventa più attraente per gli studenti, e le altre sono spinte a imitarle per restare competitive. Così l'effetto si estende a un numero di studenti molto maggiore di quelli che ricevono i fondi direttamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.568Z

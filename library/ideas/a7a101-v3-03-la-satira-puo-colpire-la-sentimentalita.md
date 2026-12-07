@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:GreetingCards3.jpg
   article: en:Greeting card
   subject: Biglietto di auguri
+deep: "Deformare i soggetti in figure allungate e grottesche cambia il senso del biglietto augurale: il gesto affettuoso diventa osservazione critica. Il fondo nero e i colori primari tolgono morbidezza, e il legame con temi come matrimonio e famiglia viene messo sotto accusa. Il bersaglio principale sembra la vita familiare stessa, e la satira funziona perché usa la forma di un oggetto sentimentale per smontarne le aspettative."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.623Z

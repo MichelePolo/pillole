@@ -23,6 +23,8 @@ image_subjects:
   - it:Ipotesi di Riemann
   - it:Teoria dei numeri
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Un risultato incondizionato non lascia parti del ragionamento appese a ipotesi future. Se una dimostrazione poggia su una congettura, la sua validità resta sospesa finché quella non viene provata, come è accaduto con l'ipotesi di Riemann generalizzata. Chi usa un algoritmo condizionato accetta quindi un rischio logico che il risultato non mostra. Un algoritmo incondizionato, anche se più lento, offre una garanzia che non dipende da ciò che si crede vero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.068Z

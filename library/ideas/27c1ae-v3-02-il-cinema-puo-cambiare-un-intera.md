@@ -24,6 +24,8 @@ image_subjects:
   - en:Crazed Fruit
   - it:Kō Nakahira
 image_miss: "voce senza immagine libera: en:Crazed Fruit, e voce senza immagine libera: it:La stagione del sole · it:Kō Nakahira: immagine già usata da un'idea della stessa fonte"
+deep: Un esordio può aprire un filone e diventare punto di partenza per più movimenti. Con Crazed Fruit il filone dei Sun Tribe prende forma in Giappone, ma l'opera arriva anche in Francia, dove Truffaut la prende come modello per un cinema d'autore nuovo. L'effetto non resta dentro un solo genere né un solo paese, e questo è ciò che rende il caso istruttivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Posterous
   - en:Blogger
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Su una piattaforma altrui il valore accumulato dai propri testi dipende da decisioni prese da altri, e la chiusura di un servizio può spezzare in un colpo solo i link che sostengono quei contenuti. Le chiusure e i cambiamenti di servizio mostrano che l'affidabilità va verificata, non data per scontata. Chi scrive in uno spazio proprio conserva il controllo sull'indirizzo e sulla continuità di ciò che ha pubblicato nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.093Z

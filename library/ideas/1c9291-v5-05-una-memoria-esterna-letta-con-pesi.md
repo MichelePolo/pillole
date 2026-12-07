@@ -36,6 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg
   article: en:Turing machine
   subject: Macchina di Turing
+deep: "La memoria esterna non viene letta cella per cella con un indirizzo netto, ma come miscela di tutte le righe, ciascuna con un peso. Così ogni operazione è una funzione continua, e l'errore può risalire fino ai pesi della rete lungo il gradiente. Il paragone con la macchina di Turing regge sul piano dei compiti, ma la memoria resta finita: non c'è un nastro infinito, solo una matrice di dimensione fissata."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.424Z

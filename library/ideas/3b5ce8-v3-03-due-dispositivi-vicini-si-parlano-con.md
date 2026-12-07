@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Acoustic_coupler_20041015_175456_1.jpg
   article: en:Acoustic coupler
   subject: Accoppiatore acustico
+deep: "Il collegamento acustico elimina la necessità di un server per il gioco locale, e quindi di un backend da mantenere. Il limite è fisico: funziona solo entro la portata del microfono, e i toni acuti possono dare fastidio, come mostrano i mal di testa segnalati. Per il gioco online, invece, l'autore ha aggiunto un server relay leggero. Il caso mostra che il suono può sostituire una rete solo in un raggio ristretto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

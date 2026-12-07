@@ -24,6 +24,8 @@ image_subjects:
   - en:Psychotherapy
   - it:Psicoterapia
 image_miss: "voce senza immagine libera: en:Dodo bird verdict · en:Psychotherapy: immagine già usata da 3 idee · it:Psicoterapia: immagine già usata da 3 idee"
+deep: "Se terapie con teorie opposte producono esiti simili, la spiegazione più economica sta in ciò che hanno in comune. Alleanza, aspettative e contesto sono presenti in ogni percorso, quindi scuole diverse possono avere risultati vicini. Ne discende che l'efficacia di una terapia non certifica la verità della dottrina da cui proviene: un trattamento può andare bene per ragioni che la teoria non descrive."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.152Z

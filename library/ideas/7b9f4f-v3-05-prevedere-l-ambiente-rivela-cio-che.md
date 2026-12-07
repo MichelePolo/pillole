@@ -24,6 +24,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:Deepak Pathak
 image_miss: "en:Intrinsic motivation: immagine già usata da un'idea della stessa fonte · en:Reinforcement learning: immagine già usata da 10 idee · voce inesistente: en:Deepak Pathak"
+deep: "L'errore con cui un modello anticipa le conseguenze delle proprie azioni funziona da misura della familiarità: più è alto, meno la situazione è nota. Se però l'errore scende in fretta, l'agente sta imparando, e il progresso può diventare premio. Pathak e colleghi, autori del modulo ICM, propongono di prevedere in uno spazio di caratteristiche che escluda ciò che l'agente non controlla, così il rumore non viene premiato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.930Z

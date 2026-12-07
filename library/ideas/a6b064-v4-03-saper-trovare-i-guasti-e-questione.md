@@ -34,6 +34,8 @@ image:
     x: 0.33
     y: 0.11
   subject: Debugging
+deep: Un buon atteggiamento pesa quanto la tecnica quando si cerca un guasto difficile. Chi si arrende dopo pochi tentativi interrompe il lavoro prima di aver imparato qualcosa di utile sul sistema. Chi invece si abitua a lavorare per settimane su un bug accumula tecniche pratiche che poi riutilizza, e la differenza si vede col tempo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

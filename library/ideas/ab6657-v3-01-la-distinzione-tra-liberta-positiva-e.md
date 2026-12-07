@@ -34,6 +34,8 @@ image:
     x: 0.54
     y: 0.46
   subject: Isaiah Berlin
+deep: Chiamare libertà sia l'assenza di ostacoli sia la capacità di darsi le proprie regole produce due questioni diverse, che spesso vengono scambiate. Nel primo caso conta quanto nessuno interferisca; nel secondo conta chi decide la propria vita. Secondo Berlin la distinzione è diventata il punto da cui partire per parlare di libertà politica, anche se discutibile nei dettagli. Mescolarle porta a rivendicare una cosa con argomenti validi per l'altra.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.719Z

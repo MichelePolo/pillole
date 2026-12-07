@@ -36,6 +36,8 @@ image:
     x: 0.48
     y: 0.48
   subject: Platone
+deep: "Legare la bellezza alla qualità morale significa che un volto o un corpo possono perdere il loro valore estetico quando cambia ciò che una persona è diventata. Il padre alcolizzato del romanzo mostra questo slittamento: la sua figura non appare più bella perché la sua condizione morale si è deteriorata. Il giudizio sull'aspetto dipende quindi da un giudizio sull'essere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.442Z

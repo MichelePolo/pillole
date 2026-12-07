@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kolbenluftpumpe_hg.jpg
   article: en:Vacuum
   subject: Vuoto (fisica)
+deep: Se il mezzo oppone solo resistenza, la differenza di velocità tra una pietra in aria e una in acqua dipende dalla densità e non dalla natura del mezzo. Il caso più sorprendente è quello dei cieli, dove non ci sono né violenza né resistenza, eppure le sfere si muovono a velocità diverse. Secondo l'autore questa tesi annuncia un risultato che Galileo confermerà, e la colloca in una linea di pensiero che va oltre Aristotele.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.621Z

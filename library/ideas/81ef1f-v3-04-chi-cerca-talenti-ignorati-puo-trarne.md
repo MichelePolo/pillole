@@ -25,6 +25,8 @@ image_subjects:
   - en:Talent acquisition
   - en:Baseball scout
 image_miss: "voce senza immagine libera: en:Internship, e voce senza immagine libera: it:Tirocinio · voce senza immagine libera: en:Acqui-hiring · en:Baseball scout: immagine già usata da un'idea della stessa fonte"
+deep: Cercare fuori dai criteri standard funziona perché il mercato del lavoro usa gli stessi filtri e lascia scoperte le persone che non vi rientrano. Gli stage, con requisiti meno rigidi, aprono una porta che il colloquio tradizionale chiude, e il periodo di prova permette di vedere il valore prima dell'assunzione. Il vantaggio resta finché il settore non adotta criteri migliori, e l'autore ritiene che questo cambiamento avverrà lentamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.642Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Human_genome_to_genes-it.png
   article: it:Genoma umano
   subject: Genoma umano
+deep: "Dire che l'eredità neandertaliana sia stata tutta neutra o tutta utile sarebbe una semplificazione. Alcune sequenze sono scomparse, altre sono rimaste senza effetti visibili, altre ancora possono aver favorito chi le portava. Il dato più notevole riguarda certe regioni del genoma, che contengono meno DNA neandertaliano del previsto: secondo gli autori, potrebbe dipendere da ibridi meno fecondi o meno vitali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

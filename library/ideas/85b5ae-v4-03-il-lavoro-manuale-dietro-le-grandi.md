@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg
   article: en:Eiffel Tower
   subject: Torre Eiffel
+deep: Guardare la torre attraverso questi operai significa attribuire il suo valore alle giornate di lavoro di chi trasportava e assemblava il ferro, più che al progetto di un nome solo. La conseguenza è che la firma di un'opera pubblica diventa un elenco di mestieri. Lo stesso vale oggi per ponti, dighe e stazioni, dove il nome dell'architetto copre squadre di cantiere che non compaiono in nessuna targa.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.354Z

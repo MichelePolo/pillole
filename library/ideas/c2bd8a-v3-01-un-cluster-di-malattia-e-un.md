@@ -22,6 +22,8 @@ image_subjects:
   - en:Cancer cluster
   - en:Epidemiology
 image_miss: "voce senza immagine libera: en:Cancer cluster · en:Epidemiology: immagine già usata da 3 idee"
+deep: Una concentrazione di casi in una comunità attira giustamente l'attenzione, ma non prova da sola un eccesso di rischio, e ancor meno un nesso con un'esposizione ambientale. Delimitare area e periodo, scegliere gli esiti, lavorare con pochi casi e tenere conto del caso e dei tempi di latenza sono passaggi che possono cambiare la lettura. Per questo il cluster va esaminato con prudenza, senza trarne allarmi né rassicurazioni premature.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.147Z

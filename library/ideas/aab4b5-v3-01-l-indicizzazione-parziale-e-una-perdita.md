@@ -22,6 +22,8 @@ image_subjects:
   - it:Pensione
   - it:Inflazione
 image_miss: "pagina di disambiguazione: it:Pensione · it:Inflazione: immagine già usata da un'idea della stessa fonte"
+deep: "Se ogni adeguamento parziale riduce la base del successivo, la perdita non è un ritardo che si recupera col tempo, ma uno scarto che si somma agli anni. Chi è pensionato o lavoratore con un reddito fisso lo sente come una discesa lenta e costante del potere d'acquisto. La differenza rispetto a un taglio una tantum è tutta qui: il danno non si ferma quando finisce il periodo di sacrificio dichiarato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.111Z

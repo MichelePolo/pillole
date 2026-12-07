@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eurosta_solidaginis_larva.jpg
   article: en:Larva
   subject: Larva
+deep: Se uno stimolo si diffonde in molti circuiti, la percezione non può essere assegnata a un'area fissa. Ne segue che una lesione in un punto potrebbe alterare una funzione lontana, perché il percorso passa per le connessioni. Nelle larve, una minaccia simulata come l'attacco di una vespa attiva neuroni in regioni dell'olfatto e dell'apprendimento di ordine superiore.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

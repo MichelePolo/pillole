@@ -27,6 +27,8 @@ image_subjects:
   - en:Program optimization
   - en:Moore's law
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il guadagno di prestazioni che per anni arrivava dai nuovi processori non richiede più solo di aspettare: oggi serve saper ottimizzare il codice. Quando un sito consuma molta CPU su un dispositivo ordinario, la causa sta nelle scelte del software, non nel silicio. Attribuire la lentezza all'hardware sposta la responsabilità su altri e lascia fuori ciò che chi scrive può cambiare davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.481Z

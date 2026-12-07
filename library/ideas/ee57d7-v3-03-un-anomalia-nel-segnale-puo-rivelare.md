@@ -23,6 +23,8 @@ image_subjects:
   - it:Pianeta extrasolare
   - en:Radial velocity
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "La parola chiave è deviazione: il pianeta invisibile non si vede, ma si rivela dal modo in cui perturba il ritmo di ciò che si vede. Un transito che arriva con qualche minuto di anticipo o di ritardo diventa un indizio, perché il corpo che lo causa deve esistere per fornire la spinta necessaria. Un'ipotesi così costruita resta vincolata ai dati di partenza e può essere smentita da una nuova osservazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Hierarchical navigable small world
   - en:Serialization
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Reinserire ogni elemento dal disco obbliga a cercare i vicini ogni volta, un lavoro che si ripete a ogni caricamento. Salvare i nodi con i loro vicini permette invece di allocare gli oggetti e trasformare gli identificativi in puntatori. Nel caso descritto il miglioramento è di circa cento volte. Il principio vale in generale: conviene salvare ciò che è già costruito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

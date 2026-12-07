@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG
   article: en:University
   subject: Università
+deep: "Quando i finanziamenti seguono la vendibilità immediata dei risultati, a rimetterci sono le materie che non portano a una qualifica per un settore preciso. Il costo di un corso si confronta allora con il lavoro che promette, e chi non ha un percorso professionale chiaro parte svantaggiato. La tesi di Ikpe è che questo criterio non resta confinato ai bilanci: cambia il peso relativo dei saperi dentro gli atenei."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.127Z

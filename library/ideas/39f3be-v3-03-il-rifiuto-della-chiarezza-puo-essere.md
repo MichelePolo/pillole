@@ -22,6 +22,8 @@ image_subjects:
   - en:The Unconsoled
   - it:Kazuo Ishiguro
 image_miss: "voce senza immagine libera: en:The Unconsoled · it:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte"
+deep: Il disagio di un romanzo può dipendere dalla struttura, non da un'oscurità voluta per sembrare difficile. Ishiguro dice di aver reso il libro chiaro quanto poteva, e il senso di blocco di The Unconsoled, con il protagonista che non riesce ad arrivare al concerto, è costruito nella forma stessa del racconto. Il lettore che si sente bloccato non ha sbagliato lettura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

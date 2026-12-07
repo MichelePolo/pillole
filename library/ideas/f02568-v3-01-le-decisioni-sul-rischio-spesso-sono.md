@@ -19,6 +19,8 @@ quiz:
   a: Perché chi la compie deve confrontare il rischio con altri rischi concreti della propria vita, come la mancanza di cibo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Quando la sicurezza di una scelta si misura con il lavoro e il cibo, il rischio smette di essere un numero isolato e diventa un equilibrio tra pericoli diversi. Chi osserva da lontano vede soltanto la probabilità di un danno e può concludere che la scelta sia un errore. Tenendo conto anche di ciò che si perde rinunciando al reddito, la stessa decisione appare coerente con la situazione di chi la prende.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.683Z

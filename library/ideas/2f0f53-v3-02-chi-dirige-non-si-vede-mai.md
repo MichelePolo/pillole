@@ -35,6 +35,8 @@ image:
     x: 0.56
     y: 0.27
   subject: Documentario
+deep: "Quando la persona filmata sembra parlare liberamente, la spontaneità è un effetto della messinscena, e chi guarda la prende per realtà. Mostrare il regista, come accade quando si sente la voce di Godard sul set, cambia il patto con lo spettatore: la manipolazione smette di essere un segreto del mestiere. Il documentario diventa così un'opera che dichiara la propria costruzione, invece di presentarla come trasparenza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.574Z

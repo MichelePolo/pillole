@@ -32,6 +32,8 @@ image:
   article: en:Surface (topology)
   bg: "#ffffff"
   subject: Superficie
+deep: Per le superfici un solo numero decide la possibilità di trasformazione, mentre nello spazio ne servono due. La caratteristica di Eulero di una palla è 2 e quella di un anello doppio è −2, quindi insieme danno 0, come un anello singolo. Il risultato trasforma un'idea intuitiva, la forma, in un calcolo su numeri interi. Conoscere questo valore permette di sapere in anticipo quali superfici sono compatibili tra loro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

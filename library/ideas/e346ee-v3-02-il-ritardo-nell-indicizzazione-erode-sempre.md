@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
   subject: Inflazione
+deep: "Un anno di ritardo vuol dire che la rivalutazione arriva dopo il rincaro che dovrebbe compensare. Quando i prezzi salgono, il pensionato paga beni più cari con un adeguamento calcolato sui prezzi dell'anno prima. Lo scarto non segnala un errore del sistema: si accumula proprio nei periodi di inflazione crescente, quando la compensazione conta di più."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

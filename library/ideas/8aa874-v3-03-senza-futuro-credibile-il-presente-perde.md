@@ -33,6 +33,8 @@ image:
     x: 0.48
     y: 0.32
   subject: Mark Fisher
+deep: "Quando il futuro smette di essere credibile, il presente fatica a definirsi, perché non ha una direzione rispetto a cui essere letto. Ne deriva un paradosso pratico: le proposte artistiche e politiche del passato continuano a occupare lo spazio di oggi, come alternative che nessuno ha ancora realizzato. In questa lettura il declino dello Stato sociale spiega la malinconia collettiva più della psicologia individuale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.538Z

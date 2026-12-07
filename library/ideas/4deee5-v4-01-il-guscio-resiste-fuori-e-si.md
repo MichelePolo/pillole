@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg
   article: it:Dromaius novaehollandiae
   subject: Dromaius novaehollandiae
+deep: La resistenza di un guscio dipende dalla sua geometria e dal modo in cui distribuisce il carico, non soltanto dalla durezza del materiale. La cupola e i coni collaborano per diffondere la pressione sulla superficie, così che un punto sollecitato non porti al collasso dell'uovo. Lo stesso assetto che protegge dall'esterno è quindi quello che il pulcino deve poter vincere dall'interno, e il guscio risulta un compromesso tra due richieste opposte.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

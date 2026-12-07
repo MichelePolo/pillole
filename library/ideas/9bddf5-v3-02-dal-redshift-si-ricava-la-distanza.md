@@ -33,6 +33,8 @@ image:
   article: it:Spostamento verso il rosso
   bg: "#ffffff"
   subject: Spostamento verso il rosso
+deep: La riga dell'idrogeno funziona come un riferimento fisso, perché in laboratorio se ne conosce con precisione la posizione. Lo scarto che si osserva nelle galassie lontane diventa quindi una misura. Quello spostamento indica quanto l'universo si sia dilatato durante il viaggio di quella luce, e da esso si ricava la distanza. Senza questo passaggio il cielo resterebbe una superficie piatta di punti, non un volume con profondità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

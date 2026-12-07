@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Export_hell_seidel_steiner.png
   article: it:Birra
   subject: Birra
+deep: La birra è stata a lungo un prodotto domestico, talvolta più sicuro dell'acqua disponibile, e la produzione in serie ha cambiato il rapporto tra chi beve e ciò che beve. Il movimento dei microbirrifici è nato come rifiuto di bevande giudicate insipide. Ne segue che la birra artigianale non è una moda recente, ma il ritorno a una pratica che la standardizzazione aveva interrotto, e i nanobirrifici di oggi ne conservano la scala ridotta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.408Z

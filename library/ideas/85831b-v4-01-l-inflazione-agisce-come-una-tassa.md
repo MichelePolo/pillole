@@ -22,6 +22,8 @@ image_subjects:
   - it:Inflazione
   - it:Tito Boeri
 image_miss: "it:Inflazione: immagine già usata da 3 idee · it:Tito Boeri: immagine già usata da un'idea della stessa fonte"
+deep: Quando i prezzi salgono, il reddito perde potere d'acquisto e lo Stato incassa di più, come succederebbe con un prelievo fiscale. Secondo questa lettura, un intervento che tutela pienamente alcuni redditi e solo in parte altri ha un effetto di natura tributaria. Pesa ciò che il provvedimento fa al reddito delle persone. Il criterio guarda agli effetti economici, non alla forma giuridica.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.439Z

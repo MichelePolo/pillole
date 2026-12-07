@@ -33,6 +33,8 @@ image:
   article: it:Classificazione statistica
   bg: "#ffffff"
   subject: Classificazione statistica
+deep: "Un modello non invecchia da solo: resta uguale mentre il mondo che misura cambia, come la chiarezza dell'acqua o la composizione delle migrazioni. Dove le soglie sono fissate per legge, uno scarto piccolo nelle prestazioni può produrre effetti concreti. Per questo il controllo non si esaurisce con la consegna del sistema, ma accompagna ogni fase del suo uso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.305Z

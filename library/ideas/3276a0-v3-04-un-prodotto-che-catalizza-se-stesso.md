@@ -33,6 +33,8 @@ image:
   article: en:Soai reaction
   bg: "#ffffff"
   subject: Soai reaction
+deep: "Qui il prodotto non è un risultato finale ma il catalizzatore del proprio stesso ritorno: ogni molecola formatasi con una certa configurazione favorisce la nascita di altre con la stessa. Un eccesso minimo, anche solo casuale, si moltiplica a ogni passaggio. Il sistema parte quasi simmetrico e finisce dominato da una sola forma, il che lega l'origine dell'asimmetria a un meccanismo di amplificazione interno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.958Z

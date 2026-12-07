@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Map_of_unitary_and_federal_states.svg
   article: en:Federalism
   subject: Federalismo
+deep: Se un principio stabilisce che ogni stato risponde dei propri debiti, chi presta sa in anticipo a chi chiedere il conto. Questo riduce l'azzardo morale, perché né i governi né gli investitori possono contare su un salvataggio comune. Secondo l'autore, una regola simile applicata all'Europa renderebbe credibile la responsabilità nazionale del debito. Non si tratta di sanzionare, ma di sapere con anticipo chi paga.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.669Z

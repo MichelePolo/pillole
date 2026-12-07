@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Magnetic_Dip.svg
   article: en:Magnetic dip
   subject: Inclinazione magnetica
+deep: L'angolo di inclinazione magnetica, cioè quello tra il campo terrestre e il suolo, cambia con la posizione sulla Terra. Nell'emisfero australe, dove vivono queste falene, cresce spostandosi verso sud e diminuisce verso nord. Chi percepisce questa variazione ottiene quindi un'informazione sulla direzione del proprio spostamento, utile a mantenere la rotta su lunghe distanze.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.463Z

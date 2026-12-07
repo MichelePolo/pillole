@@ -36,6 +36,8 @@ image:
     x: 0.46
     y: 0.11
   subject: Filosofia del corpo
+deep: Se il corpo plasma il contenuto dei concetti, cambia anche la domanda su cosa significhi capire qualcosa. Organismi con sensi o movimenti diversi non avrebbero solo un linguaggio diverso per le stesse idee, ma idee diverse. Questo sposta il pensiero dalla mente astratta alla relazione con l'ambiente fisico. La tesi, secondo l'autore, si regge su metafore e su studi neuroscientifici sull'attivazione sensomotoria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.371Z

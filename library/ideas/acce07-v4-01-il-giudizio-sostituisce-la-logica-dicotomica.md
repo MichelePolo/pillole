@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.31
   subject: Cristian Mungiu
+deep: Passare dal noi contro loro al giudizio cambia il punto da cui si guarda un conflitto. Se ogni gruppo può essere, a seconda della prospettiva, il noi o il loro, la storia non si lascia ridurre a una colpa collettiva. Il riferimento a Levinas, che fa dell'etica un'ottica, spiega perché giudicare richieda di assumere più posizioni insieme, cosa che l'ideologia tende a evitare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.906Z

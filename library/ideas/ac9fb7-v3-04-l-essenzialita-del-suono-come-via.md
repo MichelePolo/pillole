@@ -36,6 +36,8 @@ image:
     x: 0.6
     y: 0.33
   subject: Éliane Radigue
+deep: Ridurre la musica a pochi suoni fissi sposta l'attenzione dall'evento alla materia. Quando il suono non cambia, si notano l'imperfezione di un'esecuzione, il legno o il metallo dello strumento, piccole variazioni che in un brano complesso passerebbero inosservate. Lo smarrimento che il drone provoca nasce quindi da un ascolto più fine, non dalla mancanza di contenuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.401Z

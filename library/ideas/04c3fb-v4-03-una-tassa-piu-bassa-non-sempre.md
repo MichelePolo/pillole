@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - it:Irpef
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Chi vuole spostare un comportamento può agire su due leve: premiare la scelta desiderata oppure rendere più costosa quella alternativa. Nel caso dei canoni, alzare la tassa sul libero mercato cambia il confronto tra le due opzioni anche senza toccare il concordato. È il divario tra le aliquote a fare la differenza, più del valore assoluto di ciascuna."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

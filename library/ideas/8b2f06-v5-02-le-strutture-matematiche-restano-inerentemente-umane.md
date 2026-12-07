@@ -24,6 +24,8 @@ image_subjects:
   - it:Assioma
   - it:Matematica
 image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
+deep: "Negli scacchi e nel go le regole chiudono un campo preciso, e le macchine le sfruttano ormai meglio di noi. In matematica si parte dagli assiomi, che lasciano più libertà: le strutture derivate riflettono le scelte di chi le costruisce. Per Maurizio Codogno, anche un'IA capace di produrre strutture del tutto aliene giocherebbe un altro gioco, che non ci coinvolgerebbe direttamente."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.227Z

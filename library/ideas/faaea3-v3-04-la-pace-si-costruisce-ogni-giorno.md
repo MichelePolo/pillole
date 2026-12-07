@@ -36,6 +36,8 @@ image:
   article: it:Pace
   bg: "#ffffff"
   subject: Pace
+deep: "Un documento firmato chiude una trattativa, ma non dice come si vive dopo. Qui la pace è intesa come pratica di ogni giorno: decidere del proprio tempo, dei bisogni e delle relazioni, e domandarsi come si vuole stare insieme. Le risposte arrivano dalla deliberazione collettiva, non da un testo fissato una volta per tutte. Lo sguardo passa così dalle intese formali alla vita concreta delle comunità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

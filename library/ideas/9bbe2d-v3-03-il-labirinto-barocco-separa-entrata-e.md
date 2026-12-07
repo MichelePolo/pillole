@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Laberinto11.JPG
   article: it:Labirinto
   subject: Labirinto
+deep: Il labirinto greco aveva una meta, e la fatica di arrivarci dava senso al percorso. Nel labirinto barocco chi entra conta le svolte più che la distanza dal centro, perché perdersi fa parte del gioco. È una logica che somiglia a una rete in cui nessun nodo domina gli altri, e questo cambia il modo stesso di muoversi dentro la forma.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.517Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Michael Polanyi
   - it:Videoconferenza
 image_miss: "voce senza immagine libera: en:Tacit knowledge, e voce senza immagine libera: it:Conoscenza tacita · immagine troppo piccola (252 px): Michael_Polanyi.png · licenza non ammessa (Attribution): Tandberg_Image_Gallery_-_telepresence-t3-side-view-hires.jpg"
+deep: Polanyi chiamava conoscenza tacita il sapere che non passa per le parole, perché sappiamo più di quanto riusciamo a dire. Negli esperimenti di Melanie Brucks e Jonathan Levav le coppie in videoconferenza producevano meno idee creative di quelle in presenza. Un'ampia analisi di articoli scientifici e brevetti mostra che i gruppi a distanza producono meno innovazioni di rottura. Per l'autore il sapere non verbale fatica ad attraversare uno schermo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.378Z

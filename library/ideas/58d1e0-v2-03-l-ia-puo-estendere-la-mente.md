@@ -33,6 +33,8 @@ image:
   article: it:Calcolatrice
   bg: "#ffffff"
   subject: Calcolatrice
+deep: "Trattare un sistema di IA come una calcolatrice o uno strumento di misura sposta il confine del soggetto che conosce: la conoscenza appartiene all'insieme formato dalla persona e dall'apparecchio. Un medico che si affida a un programma diagnostico diventa così parte di un sistema cognitivo più ampio. La lettura aiuta a descrivere come lavora davvero la ricerca, ma lascia aperta una domanda pratica: quanto si può delegare a uno strumento prima di perdere la capacità di verificarne le indicazioni?"
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.775Z

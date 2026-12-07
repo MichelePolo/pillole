@@ -25,6 +25,8 @@ image_subjects:
   - en:Theory of forms
   - en:Infinite regress
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Quando la stessa catena di principi produce sia una regressione sia un'autocontraddizione, la discussione sulla regressione passa in secondo piano. Una teoria che si contraddice non ha bisogno di ulteriori obiezioni per essere messa da parte. Nel caso platonico la regressione del Terzo Uomo nasce dagli stessi presupposti che portano all'autocontraddizione, quindi il difetto è uno solo, visto da due lati.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.252Z

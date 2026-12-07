@@ -35,6 +35,8 @@ image:
     x: 0.42
     y: 0.41
   subject: Socrate
+deep: "Tersite offre la sfrontatezza, Esopo l'intelligenza, Odisseo l'inganno: Socrate tiene insieme queste qualità in un unico gesto. Fingendo di non sapere, invita l'interlocutore a esporre le sue convinzioni e poi lascia che le proprie domande ne mostrino le incoerenze. La cortesia del metodo non attenua il colpo: chi viene smontato se ne accorge soltanto dopo, quando la contraddizione è già sua. L'ironia diventa così un modo per indagare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

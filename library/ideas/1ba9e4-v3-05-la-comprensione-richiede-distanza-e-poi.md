@@ -38,6 +38,8 @@ image:
     x: 0.48
     y: 0.44
   subject: Paul Ricœur
+deep: "Richiamando Ricoeur, gli autori distinguono due momenti: la distanziazione, in cui il lettore lavora sul testo attraverso un mediatore, e l'appropriazione, in cui fa propria l'interpretazione e la difende senza di lui. La prima è una tappa legittima ma un punto d'arrivo difettoso: senza appropriazione, l'interpretazione resta quella del modello."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.985Z

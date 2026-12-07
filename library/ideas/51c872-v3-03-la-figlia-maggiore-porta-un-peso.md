@@ -34,6 +34,8 @@ image:
     x: 0.52
     y: 0.32
   subject: Igbo
+deep: "Il ruolo dell'ada somiglia a un compito che nessuno ha mai formalmente assegnato: accudire, guidare, fare da riferimento. Il rispetto che ne deriva ha un costo, perché lascia poco spazio ai bisogni personali. Il peso comincia presto e si fa sentire nella possibilità di avere una vita propria. Nelle opere di amanze, la protagonista trova invece un abbraccio che la sostiene, e mostra che la cura può includere anche un momento di riposo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

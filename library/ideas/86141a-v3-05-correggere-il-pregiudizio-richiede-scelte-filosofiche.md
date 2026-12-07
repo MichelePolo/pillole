@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Algorithmic bias
 image_miss: "en:Algorithmic bias: immagine già usata da un'idea della stessa fonte"
+deep: "Dire che un modello va corretto presuppone una risposta a una domanda più antica: il sistema deve descrivere il mondo com'è, o come dovrebbe essere? Scegliere la prima strada tende a fissare gli stereotipi esistenti, la seconda può produrre rappresentazioni che non corrispondono né ai fatti storici né alle culture reali. Nessuna delle due è neutra, e per questo la scelta va dichiarata apertamente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.646Z

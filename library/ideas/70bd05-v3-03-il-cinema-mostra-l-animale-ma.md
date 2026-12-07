@@ -23,6 +23,8 @@ image_subjects:
   - en:Vincent Munier
   - it:Documentario
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un'immagine nitida di un animale è il risultato di una ricerca lunga, ma non ne mostra il costo. Lo spettatore vede la precisione del ritratto e non il freddo, le attese e gli anni di osservazione che l'hanno resa possibile. La conseguenza è che il film rischia di essere giudicato solo per la bellezza dell'immagine. Secondo l'autore, la distanza tra chi cercava e ciò che lo schermo mostra è ciò che dà forza all'opera.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.280Z

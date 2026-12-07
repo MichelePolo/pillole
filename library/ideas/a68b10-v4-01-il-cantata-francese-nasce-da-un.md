@@ -35,6 +35,8 @@ image:
     x: 0.43
     y: 0.21
   subject: Louis-Nicolas Clérambault
+deep: "Adattare una forma straniera non significa copiarla: la cantata italiana, arrivata in Francia, perse parte della sua drammaticità per guadagnare chiarezza nel testo. Il confronto con i modelli italiani rende visibile una differenza di gusto nazionale. Nelle cantate di Clérambault l'alternanza di recitativi e arie più liriche mostra questo equilibrio, pensato per un ascolto raccolto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.179Z

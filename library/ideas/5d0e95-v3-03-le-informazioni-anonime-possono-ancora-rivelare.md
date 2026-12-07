@@ -23,6 +23,8 @@ image_subjects:
   - en:Big data
   - en:Data re-identification
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Un dato anonimo non basta a proteggere: incrociando abbastanza informazioni si può ipotizzare qualcosa su una persona che non ha fornito nulla. La tutela, quindi, dipende anche da ciò che si può dedurre, non solo da ciò che è stato raccolto. Per questo il consenso al riuso diventa difficile, perché chi lo dà non sa quali inferenze seguiranno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.335Z

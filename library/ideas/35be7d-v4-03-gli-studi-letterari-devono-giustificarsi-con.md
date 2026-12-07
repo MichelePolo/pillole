@@ -23,6 +23,8 @@ image_subjects:
   - it:Consiglio europeo della ricerca
   - it:Scienze umane
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La storia non deve dimostrare la propria utilità per ottenere attenzione, mentre la ricerca letteraria si presenta spesso con un curriculum prestato da altre aree. Quando un progetto sulla poesia cita la pedagogia, la banca dati o la fisica, il messaggio implicito è che il sapere sulle opere non basti da solo. Chi valuta le domande finisce per leggerle come accessorie, e la domanda propriamente letteraria rischia di perdere spazio.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.870Z

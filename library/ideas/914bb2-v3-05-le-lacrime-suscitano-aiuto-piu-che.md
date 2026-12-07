@@ -34,6 +34,8 @@ image:
     x: 0.56
     y: 0.29
   subject: Empatia
+deep: Il dato di settemila persone in quarantuno Paesi riguarda volti a cui sono state aggiunte lacrime, quindi uno stimolo visivo isolato. Nella vita reale però chi piange di solito è qualcuno che conosciamo, e lì il legame pesa più del segnale. Ne discende che il pianto agisce soprattutto sulla disponibilità di chi ci sta vicino, più che sul nostro stato d'animo immediato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.909Z

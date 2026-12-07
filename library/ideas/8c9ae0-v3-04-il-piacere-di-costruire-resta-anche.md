@@ -24,6 +24,8 @@ image_subjects:
   - en:Software development
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software · en:Large language model: immagine già usata da 41 idee"
+deep: "Ciò che portava l'autore a programmare fino a notte era la voglia di far funzionare qualcosa, non il gesto di scrivere righe. L'AI non cancella questa spinta: chi la usa bene può costruire di più e meglio, e il divertimento resta nel creare. Il piacere, in questa visione, sopravvive al cambio degli strumenti anche quando cambia il modo di lavorare ogni giorno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.736Z

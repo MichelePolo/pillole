@@ -24,6 +24,8 @@ image_subjects:
   - en:Existential risk from artificial general intelligence
   - en:Centre for the Study of Existential Risk
 image_miss: "voce senza immagine libera: en:Existential risk from artificial intelligence · voce senza immagine libera: en:Centre for the Study of Existential Risk"
+deep: Un'affermazione così forte sull'estinzione chiede un percorso causale preciso, cioè un passaggio concreto che porti dal sistema al disastro. Secondo l'autore, né gli elenchi di scenari nelle petizioni né le otto categorie del Centre for AI Safety indicano un cammino simile. Senza un meccanismo specifico resta un allarme generico, che non suggerisce né misure né priorità. La questione, quindi, è rendere il rischio abbastanza descrivibile da poterci lavorare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.545Z

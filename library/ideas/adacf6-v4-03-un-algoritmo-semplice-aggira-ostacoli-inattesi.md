@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bubblesort-edited-color.svg
   article: en:Bubble sort
   subject: Bubble sort
+deep: Il bubble sort, pensato per ordinare, può peggiorare temporaneamente la lista per aggirare un blocco e poi procedere. Il risultato non era stato programmato, eppure discende dai passi semplici dell'algoritmo e dalla selezione. Levin lo legge come una forma di attesa, Walker come un comportamento deterministico. La differenza tra le due letture riguarda proprio quanto si debba attribuire a un'intenzione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.397Z

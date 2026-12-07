@@ -34,6 +34,8 @@ image:
     x: 0.44
     y: 0.41
   subject: Charlotte Perkins Gilman
+deep: Un'utopia può nascere da un rifiuto più che da un desiderio. Gilman aveva descritto la maternità vittoriana come una prigione in The Yellow Wallpaper, e in Herland immagina figli cresciuti collettivamente, con un legame madre-figlio meno esclusivo. La costruzione nasce quindi come risposta alla società in cui l'autrice vive, e il sogno porta in sé la critica di quella società.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.140Z

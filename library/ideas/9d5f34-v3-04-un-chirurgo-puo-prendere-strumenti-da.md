@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Willem ten Rhijne
 image_miss: "en:Willem ten Rhijne: immagine già usata da un'idea della stessa fonte"
+deep: Affiancare il chirurgo al falegname e al sarto sposta l'attenzione dal sapere teorico alla mano che lavora. Se un campo ha bisogno di attrezzi presi da mestieri lontani, la sua competenza non coincide con i propri confini. Ne deriva che la pratica chirurgica conserva un debito verso saperi artigianali, e che chi la studia non può limitarsi ai testi della propria disciplina per capire come si opera davvero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.863Z

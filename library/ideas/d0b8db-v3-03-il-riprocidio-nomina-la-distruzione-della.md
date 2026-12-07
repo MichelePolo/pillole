@@ -23,6 +23,8 @@ image_subjects:
   - it:Genocidio
   - en:Forced sterilization
 image_miss: "voce senza immagine libera: en:Reproductive rights, e voce senza immagine libera: it:Diritti riproduttivi · licenza non ammessa (No restrictions): Raphael_Lemkin,_Photograph_6_(cropped).jpg · voce senza immagine libera: en:Compulsory sterilization, e voce senza immagine libera: it:Sterilizzazione obbligatoria"
+deep: Il termine serve a nominare un bersaglio che le parole già disponibili non coprono, perché la distruzione riguarda non solo il numero delle nascite ma anche la possibilità di crescere figli in condizioni dignitose. Il concetto ha origine nelle sterilizzazioni forzate di donne nere e native negli Stati Uniti. Applicarlo a Gaza è una lettura interpretativa proposta dagli autori, e come tale va tenuta distinta dalla definizione stessa del termine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.925Z

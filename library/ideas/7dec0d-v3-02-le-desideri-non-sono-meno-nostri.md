@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.39
   subject: Friedrich von Hayek
+deep: Galbraith sosteneva che le imprese creano i desideri che poi cercano di soddisfare, mentre Hayek riteneva che l'origine di un desiderio conti meno dei suoi effetti sulla vita di chi lo prova. Anche chi diffida delle posizioni libertarie di Hayek può trovare più convincente questo criterio. Spostare la domanda dall'origine all'effetto permette di distinguere un bisogno indotto da uno che migliora davvero l'esistenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.324Z

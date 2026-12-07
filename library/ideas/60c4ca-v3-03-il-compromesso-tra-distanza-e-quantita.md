@@ -22,6 +22,8 @@ image_subjects:
   - en:Neutrino
   - en:CP violation
 image_miss: "en:Neutrino: immagine già usata da un'idea della stessa fonte · en:CP violation: immagine già usata da un'idea della stessa fonte"
+deep: "Per Patrick Huber il secondo picco ha un prezzo pratico: essendo più lontano dalla sorgente, il rivelatore riceve meno neutrini, e raccogliere dati sufficienti richiede più tempo. Anche la materia attraversata pesa, perché può agire in modo diverso su neutrini e antineutrini e confondersi con una vera violazione della simmetria CP. Un'informazione presente in teoria non è quindi per questo accessibile nella pratica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.434Z

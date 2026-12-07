@@ -36,6 +36,8 @@ image:
     x: 0.72
     y: 0.22
   subject: Talent scout
+deep: Quando un criterio errato viene ripetuto per anni, nessuno lo sente più come una scelta, e diventa il modo normale di vedere le persone. Negli stessi meccanismi entrano i colloqui di lavoro e le promozioni nel settore tecnologico, dove una prima impressione può pesare più dei risultati misurabili. Il danno si vede solo confrontando le decisioni con ciò che le persone hanno poi prodotto, perché chi valuta tende a confermare il proprio giudizio iniziale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

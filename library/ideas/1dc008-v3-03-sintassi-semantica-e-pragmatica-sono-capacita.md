@@ -34,6 +34,8 @@ image:
   article: en:Colorless green ideas sleep furiously
   bg: "#ffffff"
   subject: Colorless green ideas sleep furiously
+deep: Tenere distinte sintassi, semantica e pragmatica cambia il modo di leggere un testo ben scritto. Una frase grammaticalmente impeccabile può non dire nulla, come mostra l'esempio delle idee verdi incolori. Nell'uomo questi livelli si uniscono nella comprensione, ma restano sostenuti da sistemi in parte diversi. Ne segue che la fluidità di un modello nel produrre frasi corrette non autorizza a concludere che abbia un'intelligenza generale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.321Z

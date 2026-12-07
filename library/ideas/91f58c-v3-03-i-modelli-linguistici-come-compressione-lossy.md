@@ -23,6 +23,8 @@ image_subjects:
   - it:Internet Archive
   - en:Lossy compression
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Internet Archive: immagine già usata da un'idea della stessa fonte · licenza non ammessa (GPLv2): Comparison_of_JPEG_and_PNG.png"
+deep: "Trattare un modello linguistico come una compressione con perdita sposta la domanda: non si chiede se riproduce fedelmente i testi, ma quanto della loro sostanza sopravvive. Le imprecisioni, le lacune e le invenzioni diventano il prezzo di questa forma di memoria. Secondo l'autore, il valore sta nel fatto che, senza questa sintesi approssimata, ciò che resta del testo originale andrebbe comunque perso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.412Z

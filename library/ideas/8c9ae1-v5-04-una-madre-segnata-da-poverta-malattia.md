@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.31
   subject: Ludwig van Beethoven
+deep: La povertà e le malattie di quella casa non erano uno sfondo, ma condizioni che pesavano sulla vita di tutti. Con soltanto tre dei sette figli sopravvissuti all'infanzia, il lutto diventava un'esperienza ricorrente, mentre un marito duro rendeva l'ambiente domestico ancora più difficile. Guardare il genio da questo lato sposta il ritratto dal talento isolato alla fatica quotidiana.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z

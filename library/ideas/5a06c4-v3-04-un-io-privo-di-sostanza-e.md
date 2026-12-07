@@ -25,6 +25,8 @@ image_subjects:
   - it:Buddhismo
   - it:Taoismo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Togliere al soggetto una sostanza stabile cambia il modo di descrivere le persone nei romanzi. Un personaggio non è più un nucleo fisso che attraversa la storia, ma un insieme di relazioni che si modificano continuamente. Così il dolore e l'identità dei personaggi di Morante si possono leggere come effetti di legami, più che come tratti di un carattere immutabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

@@ -32,6 +32,8 @@ image:
     x: 0.57
     y: 0.27
   subject: George Miller Beard
+deep: "Il riflesso dei jumpers mostra un'azione che nasce nella mente senza passare dalla volontà: si salta o si ripete una parola prima ancora di decidere di farlo. Beard attribuiva questa prontezza a un autocontrollo inibitorio più debole della media, e questa resta la sua interpretazione. La brevità dell'episodio, che non lascia traccia, indica quanto il controllo cosciente arrivi tardi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.667Z

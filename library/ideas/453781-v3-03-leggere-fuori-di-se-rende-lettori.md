@@ -20,6 +20,8 @@ quiz:
   a: Perché hanno dovuto colmare da soli i vuoti della letteratura e quindi leggono sempre anche fuori dalla propria esperienza.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Se la scuola non racconta la tua storia, la lettura diventa un esercizio di traduzione continua: chi cresce così si abitua a immaginare mondi che non lo includono. Da questa necessità nasce una competenza che si vede poco, perché la scuola non la dichiara come obiettivo. Il risultato è un'attenzione che passa dal testo a sé stessi e torna indietro, e che l'editoria tende a non valutare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.678Z

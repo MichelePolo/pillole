@@ -38,6 +38,8 @@ image:
     x: 0.51
     y: 0.38
   subject: Fiducia
+deep: Fidarsi di un sistema in proporzione alla sua affidabilità reale per quel compito è più difficile che fidarsi molto o poco in generale. Un affidamento calibrato non coincide con il controllo totale, che annullerebbe il vantaggio della delega, né con l'accettazione cieca. Chiede di alzare la guardia dove un errore costerebbe caro, dove è difficile da individuare o dove non si può più correggere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.781Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Energiaberriztagarriak.jpg
   article: it:Fonti di energia rinnovabili
   subject: Fonti di energia rinnovabili
+deep: Una dichiarazione annuale del 100% può reggersi su garanzie d'origine acquistate altrove, mentre le ore in cui il consumo non coincide con la produzione restano senza un riscontro diretto. Il dato annuale risulta così corretto nei conti e silenzioso sulla realtà oraria. Secondo la Commissione europea, il criterio futuro dovrebbe includere la corrispondenza temporale, rendendo visibile proprio quella distanza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.800Z

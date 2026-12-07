@@ -24,6 +24,8 @@ image_subjects:
   - it:Sorveglianza di massa
   - it:Privacy
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il pensiero non nasce dal solo risultato finale, ma dai passaggi intermedi: cercare, annotare, discutere. Se ogni passo lascia una traccia che potrà essere riletta, le persone tendono a non compierlo, o a compierlo in modo più prudente. Il danno quindi colpisce la formazione dell'opinione prima ancora della sua espressione, e per questo la privacy è una condizione della libertà di pensare, oltre che di parlare."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.427Z

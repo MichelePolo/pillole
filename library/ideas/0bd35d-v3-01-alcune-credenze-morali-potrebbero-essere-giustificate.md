@@ -23,6 +23,8 @@ image_subjects:
   - en:Moral epistemology
   - en:A priori and a posteriori
 image_miss: "voce senza immagine libera: en:Metaethics, e voce senza immagine libera: it:Metaetica · voce senza immagine libera: en:A priori and a posteriori, e voce senza immagine libera: it:A priori e a posteriori"
+deep: "La questione è se i fatti morali siano conoscibili senza passare dall'esperienza sensibile. L'argomento della regressione epistemica sostiene di sì per una ragione logica: una catena di giustificazioni deve fermarsi da qualche parte, e nel campo etico il punto di arresto va cercato in proposizioni conosciute direttamente. Il legame con l'intuizione segue da qui, perché chi nega questo passaggio deve spiegare come altrimenti si arrivi a un fondamento morale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.918Z

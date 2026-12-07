@@ -22,6 +22,8 @@ image_subjects:
   - en:Incongruent counterparts
   - it:Immanuel Kant
 image_miss: "immagine troppo piccola (265 px): 2_parallel_footprints.png · it:Immanuel Kant: immagine già usata da un'idea della stessa fonte"
+deep: L'esempio dei guanti destro e sinistro, secondo la fonte, mostra che lo spazio non si esaurisce in un insieme di rapporti tra le parti. I due guanti possono avere le stesse relazioni interne e restare diversi. Per Kant la distinzione si fonda sull'orientamento di un soggetto senziente e incarnato, e lo spazio non appartiene quindi alle cose in sé. L'autrice definisce la tesi difficile, ma la considera una critica decisiva alla concezione relazionale di Leibniz.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.130Z

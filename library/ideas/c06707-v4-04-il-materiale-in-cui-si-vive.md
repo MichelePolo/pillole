@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Properties_of_regolith_on_Eros.jpg
   article: en:Regolith
   subject: Regolite
+deep: Lo stesso agente può risultare più o meno letale a seconda del terreno in cui si trova l'organismo. Una dose molto più bassa di quella necessaria nella sabbia terrestre bastava a uccidere metà degli animali immersi nella regolite simulata, quindi il substrato modifica sensibilmente l'effetto. Anche il semplice lavaggio dei minerali con acqua cambiava in modo marcato la sopravvivenza. Il luogo in cui si vive, insomma, non è un contenitore neutro ma parte del destino dell'organismo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.245Z

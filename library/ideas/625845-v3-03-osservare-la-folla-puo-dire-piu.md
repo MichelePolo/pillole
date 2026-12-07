@@ -22,6 +22,8 @@ image_subjects:
   - it:Stadio Giuseppe Meazza
   - it:Delio Tessa
 image_miss: "it:Stadio Giuseppe Meazza: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (140 px): Delio_Tessa.jpg"
+deep: Delio Tessa, che non conosceva bene le regole, guardava la folla per capire come andasse la partita. Il colore degli impermeabili e le reazioni dei volti diventavano così un modo di leggere la situazione. Lo stadio appare qui come luogo in cui una comunità si mostra, rivelando i propri umori e le proprie abitudini, e non soltanto come teatro per chi segue il gioco con competenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.492Z

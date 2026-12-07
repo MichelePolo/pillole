@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BachFugueBar.png
   article: it:Contrappunto
   subject: Contrappunto
+deep: Nel sistema tonale l'armonia è fissata da regole precise, mentre nella dodecafonia viene lasciata all'orecchio e al gusto del compositore. La conseguenza è che ogni accordo emerge dall'incontro delle linee, non da un modello verticale dato in anticipo. Il richiamo alla musica fiamminga serve a indicare questo primato del contrappunto, in cui la costruzione delle voci decide ciò che suona insieme.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.929Z

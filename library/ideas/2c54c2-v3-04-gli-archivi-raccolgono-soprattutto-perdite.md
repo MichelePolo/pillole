@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fondos_archivo.jpg
   article: it:Archivio
   subject: Archivio
+deep: Un archivio sembra un'accumulazione, ma ogni scelta di conservazione implica un'esclusione. Chi raccoglie carte o ricordi decide cosa trattenere e cosa lasciare andare, e questo produce vuoti che la ricerca può scoprire solo in seguito. La fiducia nell'idea di un archivio completo, familiare o pubblico, si scontra con questo limite strutturale. Ripensare gli archivi significa accettare che la memoria è anche selezione, e che ciò che manca fa parte della sua forma.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.210Z

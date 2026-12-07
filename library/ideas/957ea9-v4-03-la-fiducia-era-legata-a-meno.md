@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
   article: it:Pandemia di COVID-19
   subject: Pandemia di COVID-19
+deep: Il dato suggerisce che, nelle emergenze, la disponibilità a rispettare le regole dipende più dalla fiducia che dalla qualità dei servizi sanitari. Quando la fiducia tra le persone è alta, il comportamento collettivo si coordina meglio, e questo pesa sul numero di contagi. Il riferimento alla Danimarca serve a rendere concreta la misura, ma resta una stima degli autori, non un fatto accertato per ogni paese.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.392Z

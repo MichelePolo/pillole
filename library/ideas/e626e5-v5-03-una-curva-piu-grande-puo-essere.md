@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Edward-curves.svg
   article: en:Edwards curve
   subject: Edwards curve
+deep: "Una chiave più lunga non implica un calcolo più lento: dipende dalla forma matematica della curva. Le curve di Edwards si implementano in modo più efficiente, e per questo le operazioni con Ed448 risultano più veloci di quelle con P-384, nonostante la chiave da 448 bit. Ed448 appartiene anche alle Safe Curves, pensate per ridurre gli errori di implementazione, cosa che P-384 non fa secondo Cook."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.335Z

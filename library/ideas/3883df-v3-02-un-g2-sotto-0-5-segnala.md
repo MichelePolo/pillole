@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:LASER.jpg
   article: it:Fotone
   subject: Fotone
+deep: "Un emettitore singolo ideale darebbe zero rivelazioni simultanee a ritardo nullo, ma le misure reali non arrivano a quel valore. Serve quindi una soglia operativa: sotto 0,5 l'emissione viene considerata dominata da una sorgente sola. Questo criterio non dimostra l'assenza di altre sorgenti in senso assoluto, però permette di confrontare la luce di un singolo emettitore con quella di più sorgenti su basi numeriche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.962Z

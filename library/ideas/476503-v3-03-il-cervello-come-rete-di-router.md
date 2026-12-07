@@ -34,6 +34,8 @@ image:
   article: en:Hippocampus
   bg: "#ffffff"
   subject: Ippocampo (anatomia)
+deep: Un modello con regole di instradamento semplici può produrre flussi che non si leggono direttamente dalla forza delle connessioni. Se un'area come l'ippocampo riceve più traffico del previsto, la sua importanza dipende da come i messaggi vengono instradati, non solo da quanti collegamenti ha. Il modello resta una simulazione, e la sua utilità si misura confrontando le previsioni con dati reali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

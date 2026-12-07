@@ -24,6 +24,8 @@ warnings:
   - titolo di 10 parole (max 8)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: La fiducia verso una persona poggia sulla sua disposizione a dire il vero, cioè sul carattere e sulle motivazioni che la guidano. Un sistema attuale non ha né l'uno né l'altra, quindi la fiducia piena in senso stretto sembra non valere per lui. Resta però la possibilità di affidarsi ai suoi risultati, accettandoli come credibili. La questione pratica è stabilire in quali condizioni questo affidamento sia giustificato.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.776Z

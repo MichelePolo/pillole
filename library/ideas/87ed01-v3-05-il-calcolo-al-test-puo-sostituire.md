@@ -24,6 +24,8 @@ image_subjects:
   - en:Neural scaling law
   - en:Large language model
 image_miss: "licenza non ammessa (OGL 3): Performance_of_AI_models_on_various_benchmarks_from_1998_to_2024.png · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: "Investire il calcolo al momento della risposta può rendere più che aumentare i parametri, e un modello piccolo ben guidato può competere sul costo. Questo non colma però i grandi divari di capacità: per quelli resta necessario un modello base ben addestrato. Il vantaggio è chiaro solo quando i token di inferenza restano molto meno di quelli di pre-addestramento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.418Z

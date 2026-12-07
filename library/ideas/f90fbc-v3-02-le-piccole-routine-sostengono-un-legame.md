@@ -23,6 +23,8 @@ image_subjects:
   - it:Telefonata
   - it:Famiglia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Una telefonata di due minuti ogni giorno non trasmette molto di nuovo, eppure tiene viva la relazione. La quantità di informazione conta meno della regolarità, perché il ritmo condiviso fa sentire la presenza dell'altro. Parlare di cucina, di mercato o di faccende di casa diventa così un modo di restare vicini quando la distanza impedisce il resto. Quando quella cadenza si interrompe, a mancare è proprio la banalità quotidiana.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.014Z

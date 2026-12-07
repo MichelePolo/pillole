@@ -23,6 +23,8 @@ image_subjects:
   - en:Logistic function
   - it:Curva logistica
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Una crescita che sembra esponenziale spesso è solo la fase iniziale di una curva a S, destinata a rallentare fino alla stasi. Questo conta quando si prolunga un trend nel futuro: senza tener conto dei limiti, si arriva a conclusioni assurde, come i tacchini grandi quanto il pianeta. La legge di Moore offre un esempio concreto, perché i componenti non possono ridursi all'infinito, e la curva cambia forma proprio quando incontra quei confini."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.968Z

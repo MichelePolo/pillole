@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.39
   subject: Orologio
+deep: Il confronto tra vita lunga e breve perde peso davanti a ciò che resta in mano. Il passato non si può toccare e il futuro non è ancora arrivato, quindi l'unico spazio su cui si esercita il possesso è l'adesso. Spostare l'attenzione dagli anni alla qualità di ogni momento cambia il modo di giudicare una vita. La tesi qui è dell'autore, che la lega all'andamento ciclico del tutto.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

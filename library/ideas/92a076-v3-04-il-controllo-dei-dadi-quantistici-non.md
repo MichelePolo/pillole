@@ -38,6 +38,8 @@ image:
     x: 0.48
     y: 0.39
   subject: Meccanica quantistica
+deep: "La meccanica quantistica entra nel dibattito come possibile fonte di indeterminazione, ma non basta a risolverlo. Una teoria ben confermata può infatti avere interpretazioni diverse, e nessuna di queste è condivisa. Inoltre, sappiamo poco del cervello per dire dove una casualità del genere dovrebbe trovarsi. Il risultato è una sospensione: mancano prove del determinismo, ma manca anche la prova dell'indeterminazione richiesta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Filosofia
   - en:Philosophy
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un obiettivo scelto con ingenuità non va giudicato solo dal suo esito. Se ci permette di scoprire che cosa sappiamo fare e che cosa ci attrae, ha già svolto il suo compito, anche quando lo abbandoniamo. Il fallimento diventa così un'informazione sulle nostre capacità, e la ricerca di un fine stabile si riapre ogni volta che cambiano le circostanze e noi con loro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.856Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flat_earth.png
   article: en:Modern flat Earth beliefs
   subject: Modern flat Earth beliefs
+deep: "Un metodo che parte dai primi principi valuta un argomento dalla qualità delle prove, non dal consenso di esperti o istituzioni. Ma dichiararsi indipendenti non protegge dall'errore: se gli esperimenti sono scelti o letti in modo parziale, il metodo può portare a conclusioni false. La garanzia sta nel controllo continuo delle prove, non nella diffidenza verso il sapere consolidato in quanto tale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

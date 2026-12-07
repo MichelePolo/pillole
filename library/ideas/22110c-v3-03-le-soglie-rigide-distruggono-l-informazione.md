@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:StepFunctionExample.png
   article: en:Step function
   subject: Funzione gradino
+deep: "Con una soglia netta, la distanza tra due casi quasi identici viene trasformata in un salto drastico: uno passa, l'altro no. Quando il punteggio è già rumoroso, questo salto aggiunge instabilità invece di chiarire la decisione. Una funzione continua mantiene le differenze proporzionate a quelle dei dati e rende esplicite le scelte sui pesi, che altrimenti restano nascoste dietro il taglio. Secondo l'autore, le discontinuità sono spesso adottate proprio per questo: mascherano l'arbitrarietà dei pesi dietro una regola dall'aria oggettiva."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.763Z

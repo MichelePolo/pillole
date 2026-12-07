@@ -23,6 +23,8 @@ image_subjects:
   - en:Regulatory compliance
   - en:Cruise (company)
 image_miss: "voce senza immagine libera: en:Regulatory compliance, e voce senza immagine libera: it:Compliance normativa · voce inesistente: en:Cruise (company)"
+deep: Quando il premio arriva solo dal rispetto della norma, lo sforzo si concentra sulla conformità e non sull'efficacia. Uno strumento che non funziona può restare in uso perché previsto, e la sicurezza percepita sembra intatta. Per questo sicurezza reale e conformità formale possono divergere, e chi vuole migliorare davvero deve guardare oltre ciò che la regola chiede.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.427Z

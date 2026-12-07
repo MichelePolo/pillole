@@ -22,6 +22,8 @@ image_subjects:
   - it:Consenso informato
   - it:Cure palliative
 image_miss: "voce senza immagine libera: it:Consenso informato, e formato non gestito (image/vnd.djvu): PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu · voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care"
+deep: Il silenzio viene spesso scambiato per una forma di tutela, ma lascia il bambino a interpretare da solo ciò che accade intorno a lui. Quando le paure restano senza parole, diventano più grandi e più confuse. Parlare con un linguaggio adatto all'età non significa caricare il minore di dettagli clinici, ma riconoscergli un ruolo nelle decisioni che riguardano il suo corpo e la sua vita.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.902Z

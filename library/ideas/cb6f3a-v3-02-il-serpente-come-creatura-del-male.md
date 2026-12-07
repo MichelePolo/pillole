@@ -25,6 +25,8 @@ image_subjects:
   - it:Zoroastrismo
   - en:Zahhak
 image_miss: "voce inesistente: en:Mar-Nameh · immagine troppo piccola (213 px): CIMRM_44-Mithraic_pater_(Dura_Europos).jpg · immagine troppo piccola (300 px): Mir_Musavvir_002_(Zahhak).jpg"
+deep: Classificare il serpente tra i khrafstar significa collocarlo dentro una cosmologia precisa, dove ogni creatura appartiene a uno dei due campi opposti. Uccidere quell'animale diventava quindi un gesto che partecipava alla lotta contro il male, e il bastone portato dai credenti ne era lo strumento quotidiano. Nello Shahnameh la stessa avversione passa nella letteratura, dove il serpente è legato a un sovrano malvagio come Zahhak.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.459Z

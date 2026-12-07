@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
   article: it:Angoscia
   subject: Angoscia
+deep: "Il meccanismo descritto è un trasferimento: il conflitto interno viene attribuito a ciò che sta fuori, che così sembra contenerlo. Il sollievo che ne deriva è reale ma breve, perché l'angoscia resta dove era. Dire che la difesa è psicologica prima che tecnologica significa che un intervento sul mondo esterno non basta, se il modo di sentire la paura resta invariato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

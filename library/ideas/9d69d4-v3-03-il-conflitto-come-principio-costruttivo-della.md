@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kant-KdrV-1781.png
   article: it:Critica della ragion pura
   subject: Critica della ragion pura
+deep: Contro Leibniz, Kant sostiene che la realtà non sia un insieme armonioso privo di veri contrasti. Nella fisica le forze attrattive e repulsive producono la materia; nella morale il contrasto tra principi buoni e cattivi genera la moralità; nella storia l'antagonismo porta pace e progresso. Il principio di contraddizione, in questa prospettiva, sottostima l'estensione del conflitto e il suo ruolo costruttivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.130Z

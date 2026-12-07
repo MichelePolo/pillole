@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.71
   subject: Oud
+deep: La differenza tra plettro e polpastrelli non è un dettaglio tecnico, perché cambia il suono di ciascuna corda. Con le dita si può dosare ogni nota con più precisione, e il timbro diventa più morbido. Per questo il liuto europeo si presta alla musica da camera e a quella cortese, più che a un suono scandito dal plettro. La tecnica spiega una parte della sua identità sonora.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

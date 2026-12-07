@@ -34,6 +34,8 @@ image:
     x: 0.36
     y: 0.34
   subject: Friedrich Schiller
+deep: Lo sguardo ingenuo di Schiller, quello che cerca di nuovo il mondo incantato, ha bisogno di un contrappeso preciso. Senza complessità, il racconto di un Nord pieno di fantasmi scivola in una visita guidata di emozioni generiche, utile soprattutto a chi si sente smarrito. La complessità va costruita con metodo, con fatti e ricerca, e non si improvvisa con un tono suggestivo. Così la meraviglia resta, ma ha un terreno su cui reggersi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

@@ -34,6 +34,8 @@ image:
     x: 0.36
     y: 0.3
   subject: Giorno del ringraziamento
+deep: Una festa che sembra immutata da secoli può essere il risultato di una scelta collettiva recente, e questo cambia il modo di trattarla. Se il rito è stato composto nell'Ottocento unendo celebrazioni diverse, la sua forma attuale non è l'unica possibile e può essere riletta o cambiata. Il malinteso più diffuso è credere che la continuità sia la prova dell'origine, mentre spesso è l'effetto di una costruzione che ha avuto successo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

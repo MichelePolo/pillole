@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Guido Morselli
 image_miss: "immagine troppo piccola (192 px): Guido_Morselli.jpg"
+deep: Il saggio per Morselli non è una tappa separata dal romanzo, ma la sua fase di preparazione. Prima di inventare un mondo studiava il tema con letture aggiornate, e solo dopo lo collocava in una finzione precisa, come il lago svizzero o la Roma senza papa. Il metodo, nella lettura di Comparini, chiarisce perché la finzione, in lui, parta da una ricerca.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.469Z

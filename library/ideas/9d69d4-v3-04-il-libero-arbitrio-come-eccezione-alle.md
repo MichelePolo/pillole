@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Critique_of_Practical_Reason_(German_edition).jpg
   article: it:Critica della ragion pratica
   subject: Critica della ragion pratica
+deep: "Qui la libertà non è una prova ma un'ipotesi necessaria. Se la morale chiede di resistere agli impulsi e di rispondere del proprio agire, quella richiesta perderebbe senso in un mondo in cui ogni gesto è soltanto l'effetto di una causa precedente. Kant non chiede di dimostrarla con i dati dell'esperienza: basta che non sia escluso il potere di cominciare da sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

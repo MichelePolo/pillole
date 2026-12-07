@@ -23,6 +23,8 @@ image_subjects:
   - en:Isekai
   - it:Isekai
 image_miss: "voce senza immagine libera: en:Isekai, e licenza non ammessa (): Re_Zero_-_Starting_Life_in_Another_World_-_Una_settimana_alla_magione_Volume_1.jpg · licenza non ammessa (): Re_Zero_-_Starting_Life_in_Another_World_-_Una_settimana_alla_magione_Volume_1.jpg"
+deep: Leggere l'isekai come meccanismo significa guardarne la struttura prima dei contenuti. Quando le regole del trasporto in un altro mondo restano fisse, le variabili diventano il terreno su cui una storia può dire qualcosa. Per questo, secondo la lettura proposta, alcune opere restano una trovata, mentre altre usano lo stesso schema per parlare di società e potere.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.187Z

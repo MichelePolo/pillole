@@ -32,6 +32,8 @@ image:
   article: en:Group (mathematics)
   bg: "#ffffff"
   subject: Gruppo (matematica)
+deep: "Quando una simmetria si lascia comporre e invertire, smette di essere un'impressione visiva e diventa una struttura precisa. Il gruppo è proprio questa struttura, e permette di trattare le trasformazioni come oggetti che si combinano tra loro. Il caso del ridimensionamento chiarisce il limite: rimpicciolire può far coincidere immagini diverse, quindi non si torna indietro, e senza inversa non c'è gruppo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

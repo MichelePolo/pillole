@@ -23,6 +23,8 @@ image_subjects:
   - en:Model-agnostic meta-learning
   - en:Gradient descent
 image_miss: "voce inesistente: en:Reptile (algorithm) · voce inesistente: en:Model-agnostic meta-learning · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
+deep: "Reptile sposta i pesi verso i parametri trovati dopo pochi passi su ciascun compito, e così il modello si avvicina alle soluzioni di molti compiti insieme. L'idea somiglia a MAML, ma evita il calcolo delle derivate seconde. La differenza pesa sul costo: senza quelle derivate il metodo resta semplice e molto meno oneroso da eseguire."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.334Z

@@ -34,6 +34,8 @@ image:
     x: 0.55
     y: 0.37
   subject: Carlo VI di Francia
+deep: "Il delirio del corpo di vetro mostra che il sintomo usa il vocabolario disponibile in un'epoca. Quando la cultura smette di riconoscere quel linguaggio, la sofferenza non sparisce: prende un'altra forma. Togliere a un disagio la sua forma simbolica non lo elimina, ma lo costringe a cercarne una nuova, spesso meno leggibile sia per chi lo vive sia per chi gli sta intorno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.572Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:BERT (language model)
   - en:Multimodal learning
 image_miss: "voce inesistente: en:VisualBERT · voce senza immagine libera: en:BERT (language model), e voce senza immagine libera: it:BERT · voce senza immagine libera: en:Multimodal learning"
+deep: Nel caso di VisualBERT, secondo gli esperimenti di ablazione riportati, l'effetto maggiore dipende dal punto in cui le informazioni visive entrano nei livelli del transformer, più che dal punto di partenza del modello. Un'integrazione precoce, unita al pre-addestramento su didascalie, pesa più dell'inizializzazione da BERT o dell'obiettivo frase-immagine, che incidono relativamente poco.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.725Z

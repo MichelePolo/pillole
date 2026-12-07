@@ -33,6 +33,8 @@ image:
     x: 0.51
     y: 0.31
   subject: Gusto
+deep: "Aggettivi come fragrante, dolce o piccante, secondo le ricerche citate, non si limitano a descrivere il cibo: attivano in parte una simulazione dell'atto di mangiare. Leggere dolce mette in moto la mente come se si stesse assaggiando qualcosa. Il linguaggio, quindi, va oltre l'informazione e può evocare esperienze quasi corporee. Per chi scrive di cucina o di prodotti alimentari, la scelta di un aggettivo pesa sul lettore."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

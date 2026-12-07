@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beam_search.gif
   article: en:Beam search
   subject: Beam search
+deep: Una sequenza di parole molto probabili, scelta passo dopo passo, risulta spesso piatta e prevedibile. Le parole usate dalle persone hanno invece una probabilità più variabile, e proprio questa variazione le rende sorprendenti. Secondo i ricercatori citati, filtrare le opzioni che sorprendono troppo produce testi più naturali, in linea con l'ipotesi della densità informativa uniforme.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

@@ -27,6 +27,8 @@ image_subjects:
   - en:Gaslighting
   - en:Predictive coding
 image_miss: "en:Gaslighting: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Predictive coding"
+deep: "Il modello collega il gaslighting a un meccanismo che tutti conosciamo: quando una previsione fallisce, cerchiamo di spiegare la sorpresa. Se la fonte è una persona di cui ci fidiamo, il segnale di errore pesa di più e finiamo per correggere noi stessi invece che l'altro. Il fatto che il modello non sia ancora verificato non lo rende inutile, perché le sue previsioni possono essere messe alla prova: se la fiducia cambia la reazione all'errore, la differenza dovrebbe essere misurabile."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.194Z

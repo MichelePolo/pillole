@@ -23,6 +23,8 @@ image_subjects:
   - en:Software testing
   - en:Software bug
 image_miss: "licenza non ammessa (Apache License 2.0): American_fuzzy_lop's_afl-fuzz_running_on_a_test_program.png · en:Software testing: immagine già usata da 4 idee · en:Software bug: immagine già usata da un'idea della stessa fonte"
+deep: "Fuzzer e generatori di test casuali sono strumenti accessibili, e bastano circa un'ora di spiegazione per iniziare a usarli. Il collo di bottiglia è quindi economico, non tecnico: se le conseguenze di un prodotto difettoso ricadono sul cliente, il test non entra nel bilancio. Quando il costo dell'errore non torna all'azienda, rinunciare ai test diventa una scelta conveniente nel breve periodo. La mancanza di test è una decisione organizzativa, non un ostacolo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.663Z

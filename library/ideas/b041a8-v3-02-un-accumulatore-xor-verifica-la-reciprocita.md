@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Venn0110.svg
   article: en:Exclusive or
   subject: Disgiunzione esclusiva
+deep: "Il trucco sta nella proprietà dello XOR: applicato due volte allo stesso valore, lo annulla. Così il registro funziona come un conteggio degli squilibri senza dover memorizzare la lista dei collegamenti. Applicare prima un hash con seme casuale serve a evitare che configurazioni diverse diano lo stesso risultato per caso, cosa che renderebbe il controllo meno affidabile. Il vantaggio è evitare sia il confronto a coppie sia le tabelle in memoria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.610Z

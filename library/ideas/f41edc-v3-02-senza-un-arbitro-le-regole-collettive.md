@@ -24,6 +24,8 @@ image_subjects:
   - en:Labour court
   - en:Collective bargaining
 image_miss: "voce senza immagine libera: en:Labor court, e voce senza immagine libera: it:Processo del lavoro · licenza non ammessa (Public domain): Chicago_Tenants_Win_Rent_Strike,_Collective_Bargaining_Agreement_(cropped).png"
+deep: "Quando due contratti collettivi si sovrappongono, una regola generale da sola non basta: serve un soggetto che decida quale prevale. Un organismo che può soltanto proporre soluzioni lascia i conflitti tra settori nella stessa condizione di prima. In altri paesi europei la funzione è affidata a un'autorità pubblica, a una commissione tecnica o a un criterio automatico, e il contenuto dei contratti non resta affidato a ogni singola controversia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.177Z

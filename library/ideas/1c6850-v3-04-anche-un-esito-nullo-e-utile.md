@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg
   article: en:Radio telescope
   subject: Radiotelescopio
+deep: Chi pensa che una ricerca senza risultati non serva a nulla trascura il fatto che ogni campagna lascia una mappa precisa di ciò che ha potuto vedere. Sapere quali trasmissioni sarebbero state rilevate, e quali no, significa conoscere le zone del cielo già esaminate e quelle ancora scoperte. Un dato negativo ben misurato toglie ipotesi dal tavolo, e le indagini successive possono partire da lì invece che da zero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.527Z

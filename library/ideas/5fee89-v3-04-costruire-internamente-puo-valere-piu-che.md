@@ -33,6 +33,8 @@ image:
   article: en:Outsourcing
   bg: "#ffffff"
   subject: Esternalizzazione
+deep: La regola di restare sul proprio core business ed esternalizzare il resto presuppone che i fornitori funzionino. Quando un prodotto esterno perde o corrompe dati per un difetto di progetto, avere competenze interne, anche su attività apparentemente marginali, può costare meno e dare servizi più rapidi e affidabili. Esternalizzare resta una scelta da valutare caso per caso, in base alla fiducia tra le organizzazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.438Z

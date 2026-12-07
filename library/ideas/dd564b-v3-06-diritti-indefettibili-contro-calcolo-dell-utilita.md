@@ -33,6 +33,8 @@ image:
     x: 0.45
     y: 0.3
   subject: John Stuart Mill
+deep: "Un vincolo che non si lascia pesare contro i vantaggi collettivi cambia il modo in cui si discute una politica. Quando la vita e la libertà non entrano nel bilancio, nessun guadagno generale può giustificare una loro violazione, e il calcolo perde il ruolo di arbitro finale. La differenza con Mill conta proprio qui: ammettere eccezioni rende la teoria più flessibile, ma anche più facile da piegare alle circostanze."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.685Z

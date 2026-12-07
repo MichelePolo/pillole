@@ -23,6 +23,8 @@ image_subjects:
   - en:Stellar evolution
   - en:Supernova
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Se il rimescolamento è avvenuto, la stella non ha conservato la struttura a strati che i modelli di solito le attribuiscono, e ciò che si vede dall'esterno non corrisponde più all'ordine interno di partenza. Il modello a una dimensione considera un solo asse, quindi non può escludere effetti che nella realtà variano nello spazio. Per questo la conferma richiede simulazioni tridimensionali, che rappresentano il passo successivo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.917Z

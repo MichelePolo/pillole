@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Libano
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il muro che torna liscio non è una soluzione ma un'apparenza, perché la crepa si ripresenta ogni volta che viene nascosta. Letta come metafora del Libano, la frattura non è un'irregolarità superficiale: è un difetto strutturale che attraversa il paese. Lo scenario delle crisi che si succedono senza una pace duratura rende evidente che intonacare non basta. Chi guarda il film vede quindi un'immagine dell'instabilità, più che del singolo episodio."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.233Z

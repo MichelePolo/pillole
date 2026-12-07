@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NIGU_transmision_line_near_Te_Kauwhata.JPG
   article: en:Natural monopoly
   subject: Monopolio naturale
+deep: Quando una rete non può essere duplicata, la concorrenza non riguarda il percorso dei cavi ma la scelta di chi la gestisce. Una gara permette di fissare nel bando gli investimenti richiesti e di confrontare candidati diversi, invece di riconfermare il gestore uscente per abitudine. Ogni proroga senza gara conserva l'assetto attuale, con i suoi limiti, e rende più difficile verificare se un'alternativa avrebbe fatto meglio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

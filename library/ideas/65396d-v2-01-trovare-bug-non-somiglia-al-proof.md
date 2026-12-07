@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bitcoin.svg
   article: it:Bitcoin
   subject: Bitcoin
+deep: "Nel proof of work la collisione si trova con abbastanza lavoro, quindi chi ha più risorse prima o poi vince. Nella scoperta di bug, secondo l'autore, il meccanismo è diverso: le esecuzioni di un modello seguono rami differenti, ma lo spazio dei rami possibili nel codice è finito e prima o poi si satura. Oltre quel punto nuovi tentativi non servono, e conta solo quanto il modello capisce il problema. La potenza di calcolo, da sola, non stabilisce chi trova le vulnerabilità."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.459Z

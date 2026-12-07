@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - it:Laboratorio
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un modello chiuso, non pubblicato, resta un insieme di file di pochi terabyte; basta che una persona con accesso e cattive intenzioni lo copi perché la situazione torni quella dei modelli aperti. Ne discende che i rilasci pubblici, avvenuti dopo i test, pesano meno delle fughe di dati. Le fughe avvengono dentro le aziende di frontiera, quindi la sicurezza va costruita al loro interno, con regole comuni.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.237Z

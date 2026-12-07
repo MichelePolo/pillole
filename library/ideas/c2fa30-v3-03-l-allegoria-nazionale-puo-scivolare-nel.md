@@ -33,6 +33,8 @@ image:
     x: 0.49
     y: 0.45
   subject: Nagisa Ōshima
+deep: Quando un film usa il corpo sofferente di una donna per rappresentare la nazione, la metafora colpisce, ma può anche riprodurre gli stessi valori che denuncia. Il simbolo rischia di fissare un'identità collettiva nei termini di un'appartenenza etnica, e la figura femminile diventa un supporto muto più che una persona. Valutare un'allegoria significa chiedersi cosa fa succedere nel pubblico, non soltanto quanto è efficace sul piano artistico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.523Z

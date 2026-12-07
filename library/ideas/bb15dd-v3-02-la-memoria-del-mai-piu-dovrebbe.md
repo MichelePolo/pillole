@@ -35,6 +35,8 @@ image:
     x: 0.48
     y: 0.42
   subject: Omri Boehm
+deep: "Una memoria che si dichiara universale mette in discussione chi la custodisce, perché obbliga a estendere lo stesso riconoscimento anche a sofferenze diverse da quella di partenza. Se il principio vale solo per alcune vittime, diventa una scelta selettiva e non un impegno. La domanda che resta aperta riguarda la coerenza: chi stabilisce quali dolori meritano di essere ricordati, e secondo quale criterio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.369Z

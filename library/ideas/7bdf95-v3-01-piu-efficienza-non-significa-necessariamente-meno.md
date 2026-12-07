@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg
   article: en:Jevons paradox
   subject: Paradosso di Jevons
+deep: "Il risparmio ottenuto su una singola operazione può sparire se quell'operazione diventa molto più frequente. Così il miglioramento tecnico, da solo, dice poco sul consumo totale, che dipende anche da quanto si decide di fare. Questo corregge l'idea che efficienza e sostenibilità coincidano automaticamente: un sistema più parsimonioso può pesare di più sull'ambiente. Per questo conta chiedersi quali attività siano necessarie, non solo come compierle con meno energia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

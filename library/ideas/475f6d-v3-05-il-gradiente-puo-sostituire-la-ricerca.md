@@ -25,6 +25,8 @@ image_subjects:
   - en:Neural architecture search
   - en:Reinforcement learning
 image_miss: "formato non gestito (video/webm): Gradient_Descent_in_2D.webm · voce senza immagine libera: en:Neural architecture search · en:Reinforcement learning: immagine già usata da 12 idee"
+deep: Quando la scelta tra operazioni diventa continua, la ricerca dell'architettura smette di procedere per tentativi isolati e segue la stessa logica dell'addestramento di una rete. Il prezzo è che tutte le operazioni candidate restano in memoria insieme, perché il gradiente deve attraversarle. Il limite pratico non è quindi la velocità del calcolo, ma lo spazio necessario per tenere in piedi il supergrafo durante la ricerca.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.095Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Variational autoencoder
   - en:Autoencoder
 image_miss: "en:Variational autoencoder: immagine già usata da un'idea della stessa fonte · en:Autoencoder: immagine già usata da un'idea della stessa fonte"
+deep: "Il coefficiente β agisce come una pressione sulla capacità: più alto è, più la rappresentazione deve essere essenziale. Ne deriva un effetto preciso, cioè variabili che si separano per fattore, come il colore dei capelli o gli occhiali in un volto. Il costo si paga nella ricostruzione, che può diventare meno fedele, quindi la scelta di β è un compromesso tra ordine e dettaglio."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.277Z

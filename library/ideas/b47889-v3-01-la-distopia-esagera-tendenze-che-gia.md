@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg
   article: en:Dystopia
   subject: Distopia
+deep: "La conseguenza è che la distopia va letta come un ingrandimento del presente, non come una profezia: chi guarda riconosce il proprio mondo nei dettagli che il film spinge oltre. Nel caso di Villalobos Brenes basta spostare di poco posti di blocco, proteste e muri tra ricchi e poveri perché il quadro diventi inquietante. Il genere mostra dove una società può finire se certe linee restano senza correzione, più che quello che accadrà davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.953Z

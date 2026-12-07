@@ -25,6 +25,8 @@ image_subjects:
   - en:Yi Yi
   - it:Edward Yang
 image_miss: "licenza non ammessa (Copyrighted): Yi_Yi_-_e_uno..._e_due....png · voce senza immagine libera: en:Yi Yi, e licenza non ammessa (Copyrighted): Yi_Yi_-_e_uno..._e_due....png · immagine troppo piccola (237 px): 第31屆金馬「最佳原著劇本獎」得主楊德昌.jpg"
+deep: "Le due forme di solitudine si distinguono per la direzione dello sguardo: una resta aperta a ciò che accade intorno, l'altra si chiude e allontana gli altri. Se il comportamento degli adulti si legge alla luce della seconda, la loro difficoltà a risolvere i propri problemi appare meno come un difetto di carattere e più come una forma di ritiro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.835Z

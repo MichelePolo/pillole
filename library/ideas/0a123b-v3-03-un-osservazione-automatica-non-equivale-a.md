@@ -33,6 +33,8 @@ image:
   article: en:Reverse transcriptase
   bg: "#ffffff"
   subject: DNA polimerasi (RNA-dipendente)
+deep: "Un risultato prodotto da un sistema automatico può sembrare una scoperta, ma il caso ART mostra la differenza. Una sequenza ripetuta vicina a un gene è una segnalazione: non prova alcun editing e non spiega il meccanismo, e il fatto che la trascrittasi inversa fosse già nota ne ridimensiona ulteriormente la novità. La verifica resta un lavoro di esperimenti successivi, condotti da persone competenti in grado di decidere che cosa merita di essere approfondito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.170Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Benchmark (computing)
   - en:Load testing
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "In un benchmark a ciclo chiuso la velocità dello strumento dipende dal sistema che misura: quando il sistema rallenta, il carico si riduce da solo. Nella produzione questo non accade, perché le richieste continuano ad arrivare anche mentre le precedenti aspettano. Le code di attesa non compaiono quindi nella misura, e i percentili alti risultano più bassi di quanto sarebbero. Il confronto corretto richiede un ritmo di invio indipendente dalle risposte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.263Z

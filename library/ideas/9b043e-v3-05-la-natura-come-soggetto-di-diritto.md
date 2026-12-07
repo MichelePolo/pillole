@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Amazon4.jpg
   article: en:Rights of nature
   subject: Diritti della natura
+deep: "Riconoscere un fiume o una foresta come titolare di diritti sposta la domanda giuridica: non si tratta più soltanto di stabilire quanto un bene valga per gli esseri umani, ma di chiedersi chi possa essere parte in un processo. I tribunali dedicati ai Diritti della Natura, in Ecuador e altrove, mostrano che la proposta non è rimasta teorica. Il diritto, da strumento di regolazione tra persone, diventa così un linguaggio con cui si può rappresentare anche ciò che persone non sono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.372Z

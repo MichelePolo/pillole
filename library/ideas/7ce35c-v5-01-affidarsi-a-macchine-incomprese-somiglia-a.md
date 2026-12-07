@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:JohnFrumCrossTanna1967.jpg
   article: en:Cargo cult
   subject: Culto del cargo
+deep: "La metafora non riguarda la mancanza di conoscenze degli isolani, ma il gesto di chi si affida a qualcosa che non sa spiegare. Quando una dimostrazione arriva senza che nessuno riesca a seguirla, il sapere diventa una fiducia cieca verso lo strumento che la produce. Il rovesciamento finale pesa: chi accetta ciò che non comprende occupa la posizione che si attribuiva ai popoli del culto."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.252Z

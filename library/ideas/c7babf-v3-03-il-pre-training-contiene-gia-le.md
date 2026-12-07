@@ -22,6 +22,8 @@ image_subjects:
   - en:Large language model
   - en:Reinforcement learning
 image_miss: "en:Large language model: immagine già usata da 12 idee · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
+deep: Se bastano circa mille esempi perché emergano passaggi di ragionamento, gran parte del lavoro deve essere già avvenuta prima, nella semplice previsione della parola successiva. Il ragionamento non si costruisce quindi con l'addestramento finale, che lavora su una base già presente. Resta da capire quanto quella base sia davvero generale e quanto dipenda dai dati di partenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.911Z

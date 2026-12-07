@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG
   article: it:Università
   subject: Università
+deep: Se la libertà accademica nasce come autonomia dell'università, la sua tutela riguarda soprattutto l'istituzione e le sue regole interne, non il singolo docente. Il privilegio del giudizio tra pari e la mobilità degli studiosi servivano a proteggere il corpo collettivo. Pensare la libertà solo come diritto individuale fa dimenticare questa origine e fa passare per ovvio un significato che si è formato in un secondo momento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.861Z

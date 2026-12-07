@@ -24,6 +24,8 @@ image_subjects:
   - en:Genevieve Stebbins
   - en:François Delsarte
 image_miss: "licenza non ammessa (Public domain): Genevieve_Stebbins_Astley_1902.jpg · en:François Delsarte: immagine già usata da un'idea della stessa fonte"
+deep: Se il sistema Delsarte è un allenamento e non un prontuario, il gesto dell'attore dipende da un'abitudine costruita prima, non da una regola da ricordare sul momento. La conseguenza pratica è che la spontaneità in scena poggia su un lungo esercizio già assorbito, e l'attore che improvvisa senza preparazione non ha nulla da cui deviare. La tecnica diventa così la condizione dell'ispirazione, che senza di essa resterebbe confusa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.134Z

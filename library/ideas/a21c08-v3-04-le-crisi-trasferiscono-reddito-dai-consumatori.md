@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Petroleum_sample.jpg
   article: it:Petrolio
   subject: Petrolio
+deep: "Quando un bene essenziale costa molto più di quanto costa produrlo, la differenza finisce in tasca a qualcuno, e chi la incassa non deve per forza aver provocato il rincaro. Chi compra paga di più senza che la bolletta riveli il motivo. Il punto di frizione non è tanto stabilire di chi sia la colpa, quanto decidere dove debba andare quella differenza: restare ai produttori o tornare a chi paga il conto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.613Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg
   article: it:Alpi
   subject: Alpi
+deep: "Il dato più utile è la localizzazione del calo: la perdita non è uniforme sulle montagne, ma si concentra dove la neve è già al limite. Alle quote più basse un leggero riscaldamento basta a trasformare un accumulo in pioggia o in uno strato che sparisce in fretta, mentre più in alto la neve regge meglio. Per chi pensa alla montagna solo come paesaggio invernale, il quadro cambia: la neve non scompare ovunque allo stesso modo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.114Z

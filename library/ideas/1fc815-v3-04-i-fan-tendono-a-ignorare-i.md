@@ -26,6 +26,8 @@ image_subjects:
   - en:Cognitive dissonance
   - en:Motivated reasoning
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi ama un prodotto tende a leggerne i difetti come eccezioni marginali, e lo stesso vale per chi ci lavora dentro. Il meccanismo è che l'affetto filtra le informazioni sfavorevoli, come mostrano i forum dei proprietari di auto che respingono dati di affidabilità poco lusinghieri. Ne discende che la valutazione di un prodotto va fatta anche da chi non ne è tifoso, perché l'affetto non spiega da solo tutti i casi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.543Z

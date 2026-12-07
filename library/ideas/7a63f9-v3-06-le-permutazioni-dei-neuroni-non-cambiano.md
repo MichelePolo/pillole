@@ -25,6 +25,8 @@ image_subjects:
   - en:Neural network
   - en:Loss landscape
 image_miss: "en:Permutation: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Neural network · voce inesistente: en:Loss landscape"
+deep: Il fatto che le attivazioni di uno strato si possano riordinare senza cambiare la funzione lascia intendere che un modello non corrisponda a un solo insieme di pesi. Lo stesso comportamento si può ottenere in un numero enorme di configurazioni diverse. Secondo questa lettura, la superficie della perdita potrebbe apparire più complicata di quanto sia davvero, perché reti diverse per pesi possono essere unite da un percorso a bassa perdita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.388Z

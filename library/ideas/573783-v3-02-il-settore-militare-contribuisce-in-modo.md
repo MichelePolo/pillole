@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BrennendeOelquellenKuwait1991.jpg
   article: en:Environmental impact of war
   subject: Impatto ambientale della guerra
+deep: "Il contributo militare alle emissioni non riguarda soltanto le guerre: la produzione di armamenti e le attività ordinarie degli eserciti pesano anche in tempi tranquilli. Questo sposta la questione, perché chi discute di clima non può considerare la difesa soltanto come una vittima dei disastri ambientali. Il paragone con uno Stato rende concreta una quota che altrimenti resterebbe astratta, mostrando quanto la preparazione militare sia parte del problema."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.258Z

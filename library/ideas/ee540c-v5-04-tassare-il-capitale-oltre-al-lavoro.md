@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.45
   subject: Joseph Stiglitz
+deep: "Chi pensa che tassare anche il risparmio sia una correzione naturale della tassa sul lavoro trova qui un controesempio: nel modello, la tassa sul capitale non aggiunge equità e distorce due decisioni insieme. Il lavoro stesso si piega verso il risparmio, perché molti lavorano per poter accumulare. Il risultato dipende però da ipotesi che il mondo reale non sempre rispetta, e il confronto con i casi concreti lascia aperti dubbi che il modello non chiude."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.538Z

@@ -38,6 +38,7 @@ function show(idea: IdeaFile, i: number, n: number, review?: Review): void {
   console.log(dim(`fonte: ${c(m.source.title)}${m.source.url ? ` — ${c(m.source.url)}` : ''}`));
   console.log('\n' + (m.context ? dim(c(m.context)) + '\n' : '') + b(c(idea.title)) + '\n');
   console.log(c(idea.body).replace(/==(.+?)==/g, (_, s: string) => b(s)));
+  if (m.deep) console.log('\n' + dim(`in profondità${m.deep_from === 'idea' ? " (dall'idea)" : ''}: `) + c(m.deep));
   console.log('\n' + dim(`anchor ${anchorMark}: "${c(m.anchor)}"`));
   console.log(dim(`quiz: ${c(m.quiz.q)} → ${c(m.quiz.a)}`));
   if (m.warnings?.length) console.log(`\x1b[33mavvisi: ${m.warnings.join('; ')}\x1b[0m`);

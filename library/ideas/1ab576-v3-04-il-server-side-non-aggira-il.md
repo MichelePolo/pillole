@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:General Data Protection Regulation
 image_miss: "en:General Data Protection Regulation: immagine già usata da 9 idee"
+deep: "La tesi dell'autore è che la misurazione lato server non serva a ottenere dati che il banner ha escluso, e che i tag debbano rispettare la scelta fatta. Da qui la conseguenza: chi rifiuta i cookie non viene seguito di nascosto, e i numeri mancanti si ricostruiscono con stime, non recuperando dati esclusi. Il vincolo di partenza resta la privacy, e la misurazione si adatta a esso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.155Z

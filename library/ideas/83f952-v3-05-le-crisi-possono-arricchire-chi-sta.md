@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
   article: it:Pandemia di COVID-19
   subject: Pandemia di COVID-19
+deep: "Durante la pandemia la stessa emergenza ha avuto costi molto diversi: chi lavorava da casa spesso ha guadagnato, mentre commessi, infermieri e autisti esponevano il proprio corpo senza ricompense. Non tutti hanno sofferto allo stesso modo, e la frase siamo tutti sulla stessa barca può nascondere queste differenze. Il richiamo alla crisi del 2008 mostra che lo schema si ripete."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

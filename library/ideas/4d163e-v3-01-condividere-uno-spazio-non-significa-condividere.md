@@ -23,6 +23,8 @@ image_subjects:
   - en:Shinkansen
   - it:Giappone
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Stare nello stesso ambiente e respirare la stessa aria porta a credere che l'altro senta esattamente come noi. Lo spazio condiviso non garantisce una percezione condivisa, e gli stessi odori possono essere avvertiti in modo diverso da due persone. Immaginare come sta chi ci è accanto aiuta anche la cortesia quotidiana, perché ci permette di adeguarci senza chiedere. Il guaio nasce quando la differenza resta invisibile a entrambi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.455Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Alfred Schutz
   - en:Alfred Schutz
 image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
+deep: La differenza tra mondo fisico e mondo sociale ha una conseguenza di metodo. Un elettrone non ha un'interpretazione di ciò che fa, mentre una persona o un'istituzione ne ha una, e lo scienziato deve partire da quella. Applicare al sociale i metodi delle scienze naturali senza verificarne l'adeguatezza significa dare per scontato proprio ciò che andrebbe chiarito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.142Z

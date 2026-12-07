@@ -32,6 +32,8 @@ image:
   article: en:Military dictatorship in Brazil
   bg: "#009440"
   subject: Dittatura militare brasiliana
+deep: Un regime che ritiene irrilevante ciò che non controlla lascia spazi che non sorveglia. Nel caso del Super 8 la scarsa attenzione dei militari brasiliani permise a studenti e anarchici di sperimentare e di dissentire, mentre la censura si concentrava sui film più visibili. La conseguenza è che il controllo si applica dove appare il rischio, e il resto resta fuori portata proprio perché sembra innocuo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

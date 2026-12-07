@@ -23,6 +23,8 @@ image_subjects:
   - en:Web analytics
   - en:Web server
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Spostare la raccolta su un server proprio cambia anche il modo in cui si legge il sito: il sottodominio fa apparire le richieste come parte del sito stesso, non come chiamate a terzi. Il costo si sposta però sul mantenimento: un server che raccoglie tutto il traffico deve reggere i picchi e restare disponibile, altrimenti la misurazione si interrompe proprio quando il traffico è più alto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.154Z

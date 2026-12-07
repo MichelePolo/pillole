@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
   article: it:Impressionismo
   subject: Impressionismo
+deep: Il paesaggio inteso come evento mette in discussione l'idea che un luogo abbia un aspetto proprio e stabile. Se la luce e il meteo cambiano ciò che si vede, la stessa veduta diventa una serie di apparenze diverse, e l'immagine smette di essere un ritratto definitivo. Lo stesso sguardo sul mutare riunisce le stampe giapponesi e la pittura francese, che altrimenti sembrerebbero lontanissime per tecnica e cultura.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.088Z

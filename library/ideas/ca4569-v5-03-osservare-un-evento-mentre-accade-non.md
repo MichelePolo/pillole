@@ -33,6 +33,8 @@ image:
   article: en:James Webb Space Telescope
   bg: "#ffffff"
   subject: Telescopio spaziale James Webb
+deep: Ricostruire una fusione a ritroso significa lavorare su tracce vecchie di centinaia o milioni di anni, senza poter verificare un'ipotesi mentre l'evento accade. Seguire Bao dal 2023, quando già compariva come oggetto variabile nei dati Neowise, ha permesso di condurre analisi e osservazioni durante la fusione. Il James Webb ha osservato il sistema a quarantasette giorni dal picco, un tempismo che cambia il tipo di domande possibili. Vedere le fasi, non solo i resti, è ciò che rende diversa la conoscenza.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.589Z

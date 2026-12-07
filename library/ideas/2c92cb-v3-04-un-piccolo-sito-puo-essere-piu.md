@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Digg_logo_2025.svg
   article: en:Digg
   subject: Digg
+deep: La responsabilità di una persona può valere più di molti strumenti automatici, quando la scala lo consente. Chi legge i messaggi, decide e risponde delle conseguenze ha un vincolo che un algoritmo non sente. Il caso di Digg, dove un moderatore contrastava le manipolazioni meglio di sistemi complessi, e quello di Craigslist, con un fondatore che inseguiva gli spammer, vanno letti in questo senso. Non si tratta di preferire il piccolo in sé.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

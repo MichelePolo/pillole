@@ -22,6 +22,8 @@ image_subjects:
   - en:ELMo
   - en:Word embedding
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Se strati diversi rispondono a domande diverse, scegliere un solo strato significa scartare parte dell'informazione disponibile. La sintassi tende a stare più in basso e il significato più in alto, secondo lo studio di Peters su ELMo. Lasciare che ogni compito decida quanto peso dare a ciascuno strato trasforma la struttura interna della rete in una risorsa che si adatta al problema.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.148Z

@@ -32,6 +32,8 @@ image:
   article: it:Cometa
   bg: "#000000"
   subject: Cometa
+deep: "Il dato di partenza è la datazione: i nuclei si sono formati insieme al disco da cui è nato il Sistema solare. Questo fa di una cometa un oggetto che non ha subito la fusione e il rimescolamento dei pianeti, e quindi conserva una traccia delle condizioni iniziali. Ma la stessa vicinanza al Sole che rende interessanti le comete le consuma, e quindi lo studio deve tenere insieme la memoria e la perdita."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.090Z

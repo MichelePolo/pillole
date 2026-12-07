@@ -36,6 +36,8 @@ image:
     x: 0.56
     y: 0.36
   subject: Jean-Yves Girard
+deep: "La contraddizione arriva per via indiretta: nessun paradosso alla Russell si presenta direttamente tra i tipi, eppure ammettere che l'universo dei tipi appartenga a se stesso basta a far crollare il sistema. Il vantaggio di un universo autocontenuto viene pagato in coerenza. Per questo le teorie più recenti ricorrono a una successione di universi, ciascuno contenuto nel successivo, anziché a un unico universo di tutti i tipi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.141Z

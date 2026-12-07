@@ -35,6 +35,8 @@ image:
     x: 0.48
     y: 0.27
   subject: Walter Siti
+deep: "Un delitto, secondo Siti, ripreso da Gadda, non risponde a una causa sola ma a un intreccio di motivi che si annodano tra loro. Chi indaga deve quindi tenere insieme più fili, senza fermarsi al colpevole e a una spiegazione lineare. La stessa logica vale per molti fatti che non riguardano il crimine: quando una spiegazione unica ne ignora le concause, finisce per semplificarli fino a travisarli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.339Z

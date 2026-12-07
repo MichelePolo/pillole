@@ -35,6 +35,8 @@ image:
     x: 0.46
     y: 0.44
   subject: Steve Ballmer
+deep: Il giudizio su un dirigente cambia molto a seconda della finestra temporale scelta. Ricavi e profitti in forte crescita sotto la sua guida rendono difficile attribuire tutto il merito successivo a chi è arrivato dopo. Scommesse che sembravano azzardate allora, come Azure e Office 365, hanno poi retto. Chi valuta deve separare ciò che è stato costruito in un periodo da ciò che è emerso più tardi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.372Z

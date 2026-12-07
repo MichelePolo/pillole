@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Kozai mechanism
 image_miss: "voce senza immagine libera: en:Kozai mechanism, e voce senza immagine libera: it:Meccanismo di Kozai"
+deep: "Un oggetto molto lontano può cambiare la forma di un'orbita stretta senza toccarla. La conseguenza è che la storia di un sistema non dipende solo da ciò che gli sta vicino: un corpo distante, se inclinato abbastanza, scandisce lentamente l'allungarsi e il restringersi dell'orbita interna. Il meccanismo resta un'ipotesi che spiega il passato del sistema, da verificare con altre osservazioni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.990Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Gilbert Ryle
   - en:Gilbert Ryle
 image_miss: "voce senza immagine libera: it:Gilbert Ryle, e voce senza immagine libera: en:Gilbert Ryle · voce senza immagine libera: en:Gilbert Ryle, e voce senza immagine libera: it:Gilbert Ryle"
+deep: "Per sapere se desideriamo davvero qualcosa, non basta registrare il pensiero che ci attraversa. Un'idea come avere un altro figlio resta ambigua finché non la leggiamo alla luce di come ci fa sentire. Il paragone di Ryle, che ci conosce come conosciamo gli altri origliando i nostri monologhi interiori, prende quindi una forma diversa: l'interpretazione funziona come per gli altri, ma con un vantaggio, perché le esperienze interne ci sono accessibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.367Z

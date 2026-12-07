@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Legal_Systems_-_Global.svg
   article: en:Common law
   subject: Common law
+deep: Se il diritto feudale continua a regolare il possesso dei beni, il modo in cui si forma una famiglia e il ricorso alla giustizia, allora il medioevo non è un capitolo chiuso alle nostre spalle. Anche università e chiese conservano strutture di origine feudale, e il common law affonda le radici in precedenti medievali. Dire che il feudalesimo non sia mai esistito, o che sia finito del tutto, impedisce di capire da dove arrivano le regole che usiamo ogni giorno.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.605Z

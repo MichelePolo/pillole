@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Skoda_03_T_roof.jpg
   article: it:Freno rigenerativo
   subject: Freno rigenerativo
+deep: Il passaggio dal superare all'usare cambia la domanda che si fa ai materiali e ai sistemi. Nella frenata rigenerativa l'energia che si disperderebbe come calore viene recuperata in forma elettrica, e questo mostra come una perdita possa diventare un ingresso. Il ragionamento si estende a processi biologici e medici, dove controllare una dinamica può significare sfruttare la resistenza invece di eliminarla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.772Z

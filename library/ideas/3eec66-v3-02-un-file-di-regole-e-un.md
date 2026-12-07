@@ -27,6 +27,8 @@ image_subjects:
   - en:Large language model
   - en:Z80
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Conviene inserire nel progetto un file con le regole di lavoro, come eseguire i test prima dei commit, scrivere commenti chiari e non chiedere conferme, insieme a un registro che elenchi cosa è stato fatto e cosa manca. Va riletto spesso, perché l'agente tende a dimenticare le istruzioni quando il contesto viene compattato. Il registro rende il lavoro verificabile passo dopo passo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.947Z

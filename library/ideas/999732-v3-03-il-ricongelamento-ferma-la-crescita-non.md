@@ -24,6 +24,8 @@ image_subjects:
   - it:Surgelazione
   - en:Freezing
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il freddo ferma una situazione senza ripristinarla: quando il prodotto si scongela, i microrganismi riprendono a moltiplicarsi e il nuovo gelo li lascia dove sono. Segnali come brina, ghiaccio o confezione bagnata indicano che il prodotto ha già attraversato questo passaggio e possono essere letti come informazione sulla sua storia. Non si tratta di un divieto assoluto, ma di una differenza concreta tra un alimento integro e uno che ha subito un'interruzione della catena del freddo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.440Z

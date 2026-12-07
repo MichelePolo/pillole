@@ -34,6 +34,8 @@ image:
   article: en:Mass for Four Voices
   bg: "#ffffff"
   subject: Mass for Four Voices
+deep: "La sobrietà contrappuntistica, senza virtuosismi, serve a una preghiera raccolta destinata a piccoli gruppi, e l'intensità viene dalla condotta delle voci più che dagli effetti. Anche la stampa senza frontespizio fa parte del messaggio: il segreto entra nella forma stessa del libro, non solo nel contenuto. Così la clandestinità diventa un tratto della scrittura musicale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

@@ -34,6 +34,8 @@ image:
   article: it:Pupilla
   bg: "#000000"
   subject: Pupilla
+deep: Un modello vale quanto le sue sorprese verificabili. Se prevede qualcosa che nessuno aveva osservato e l'esperimento la conferma, il modello smette di essere un semplice riassunto dei dati e diventa un modo per guardare il cervello. Il caso della dilatazione pupillare e dei neuroni visivi mostra come la previsione possa essere messa alla prova in vivo. Un'accuratezza elevata, da sola, non basta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.355Z

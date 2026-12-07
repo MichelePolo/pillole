@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cloth_embroidered_by_a_schizophrenia_sufferer.jpg
   article: it:Schizofrenia
   subject: Schizofrenia
+deep: Una diagnosi può esistere senza che esista un indicatore fisico capace di confermarla. La schizofrenia è relativamente recente, coniata in Svizzera all'inizio del Novecento, e oggi nessuno psichiatra può accertarla con un esame del sangue, una risonanza o un altro segno biologico oggettivo. La diagnosi si appoggia quindi al racconto dei sintomi e all'osservazione clinica, con le incertezze che ne derivano sulla natura del disturbo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.985Z

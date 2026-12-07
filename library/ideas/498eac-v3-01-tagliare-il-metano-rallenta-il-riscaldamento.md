@@ -30,6 +30,8 @@ image:
   article: en:Methane
   bg: "#ffffff"
   subject: Metano
+deep: A parità di massa il metano trattiene molto più calore della CO2, ma resta nell'atmosfera per molto meno tempo. Ridurlo produce quindi effetti rapidi sul riscaldamento, mentre i benefici della CO2 si accumulano nel tempo. Non sostituisce la riduzione della CO2, che resta necessaria per stabilizzare il clima. La differenza di orizzonte temporale spiega entrambe le conclusioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.174Z

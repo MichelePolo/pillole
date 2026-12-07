@@ -24,6 +24,8 @@ image_subjects:
   - en:Hedonism
   - en:Food security
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando il cibo viene valutato solo per purezza o per origine, il piacere quotidiano sparisce dal discorso politico. L'edonismo democratico chiede invece che il gusto semplice sia garantito a chi ha meno risorse, e questo cambia il criterio con cui giudicare un sistema alimentare. Non conta soltanto quanto sia puro ciò che viene prodotto, ma quante persone possono accedere a ciò che dà piacere nella vita di ogni giorno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.995Z

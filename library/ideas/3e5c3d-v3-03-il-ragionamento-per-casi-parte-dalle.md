@@ -32,6 +32,8 @@ image:
   article: en:Casuistry
   bg: "#e8e8e8"
   subject: Casistica (teologia)
+deep: "La casuistica non parte da una teoria per scendere ai casi: davanti a una questione nuova cerca il caso già affrontato che le somiglia e ne riprende il ragionamento. Il metodo poggia sull'idea che i giudizi su casi precisi siano più solidi delle formule generali. Ne deriva che persone con impostazioni teoriche diverse possono convergere sulla stessa decisione, come nelle commissioni di bioetica ricordate da Toulmin."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.934Z

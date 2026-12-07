@@ -24,6 +24,8 @@ image_subjects:
   - it:Pipistrello
   - it:Illusione
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Chi passa molto tempo da solo ha meno occasioni di mettere alla prova le proprie convinzioni. Il paragone con l'ecolocalizzazione dei pipistrelli rende l'idea: ci orientiamo ascoltando voci e osservando volti, e così ricaviamo un'immagine più accurata di ciò che ci circonda. Senza questi riscontri il quadro si deforma senza che ce ne accorgiamo, e il rapporto con gli altri diventa un controllo continuo sulla realtà."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.708Z

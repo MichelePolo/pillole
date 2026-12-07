@@ -22,6 +22,8 @@ image_subjects:
   - en:Error
   - it:Errore
 image_miss: "voce senza immagine libera: en:Error, e voce senza immagine libera: it:Errore (filosofia) · pagina di disambiguazione: it:Errore"
+deep: Un numero passato di mano in mano ha l'autorità della fonte, ma non la verifica di chi lo misura. Quando i dati reali risultano sbagliati di più ordini di grandezza, un argomento costruito su di essi cambia significato senza che nulla nella forma del ragionamento sembri diverso. Confrontare direttamente la misura prima di trarne conclusioni è l'unico modo per sapere se la scala regge davvero.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.193Z

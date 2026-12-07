@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Stephen_Hawking%27s_grave_at_Westminster_Abbey.jpg
   article: en:Black hole thermodynamics
   subject: Termodinamica dei buchi neri
+deep: Se un buco nero si dividesse, la somma delle aree dei suoi orizzonti scenderebbe, e con essa l'entropia che esso contiene. Un calo del genere andrebbe contro il secondo principio della termodinamica, che chiede il contrario. Così la stabilità non appare come una coincidenza di forma, ma come una conseguenza di una legge più generale della fisica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.353Z

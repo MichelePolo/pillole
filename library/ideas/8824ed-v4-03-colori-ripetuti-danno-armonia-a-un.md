@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
   article: it:Impressionismo
   subject: Impressionismo
+deep: "Quando lo stesso gruppo di grigi torna in punti diversi della tela, l'occhio collega le parti senza fermarsi su una sola. La conseguenza è che l'unità non dipende dalla varietà dei colori: bastano pochi toni ripetuti con coerenza. Il quadro risulta equilibrato perché nessuna zona catalizza l'attenzione, e questo rende il grigio e il bianco più ricchi di quanto sembrino a prima vista."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

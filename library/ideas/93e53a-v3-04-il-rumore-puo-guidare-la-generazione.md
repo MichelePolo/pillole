@@ -24,6 +24,8 @@ image_subjects:
   - en:Diffusion model
   - en:Contrastive Language-Image Pre-training
 image_miss: "voce inesistente: en:Classifier-free guidance · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · licenza non ammessa (MIT): Contrastive_Language-Image_Pretraining.png"
+deep: "Il modello non condizionato fa da riferimento: la differenza tra le sue predizioni e quelle condizionate indica quanto la condizione stia contando, e il peso di questa differenza regola l'equilibrio tra fedeltà e qualità. Secondo l'autrice, la guida tramite CLIP tende invece a sfruttare esempi avversari: è una sua valutazione, da tenere distinta dal dato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.330Z

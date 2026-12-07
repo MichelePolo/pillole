@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Stock option
 image_miss: "voce senza immagine libera: en:Option (finance), e voce senza immagine libera: it:Opzione (finanza)"
+deep: Il numero che si legge in una notizia dipende dal perimetro del calcolo. Includere le stock option dei dipendenti, le restricted stock unit e i warrant, cioè strumenti che possono diventare azioni, fa salire il valore. Senza regole condivise e con una moltiplicazione di strumenti finanziari, due fonti possono descrivere la stessa società con cifre distanti. Prima di confrontare due valutazioni conviene chiedersi quali titoli sono stati conteggiati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.971Z

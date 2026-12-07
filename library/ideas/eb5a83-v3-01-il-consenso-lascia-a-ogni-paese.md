@@ -32,6 +32,8 @@ image:
     x: 0.81
     y: 0.38
   subject: United Nations Climate Change Conference
+deep: "Il potere di blocco non richiede un veto esplicito: basta che nessuno si opponga formalmente. Da questo deriva che un solo paese, anche piccolo, può fermare un accordo che gli altri sostengono. Il sistema protegge chi non ha peso negoziale, ma la stessa regola permette ai più restii di frenare misure incisive. Il dilemma nasce dalla stessa caratteristica, che tutela e blocca insieme."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.475Z

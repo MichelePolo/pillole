@@ -24,6 +24,8 @@ image_subjects:
   - it:Propaganda
   - en:Propaganda
 image_miss: "it:Propaganda: immagine già usata da un'idea della stessa fonte · en:Propaganda: immagine già usata da un'idea della stessa fonte"
+deep: "Lo spostamento del confine avviene a piccoli passi: ogni messaggio estremo, introdotto gradualmente, diventa dopo poco un argomento come gli altri. Il caso del terrorismo di Breivik mostra la conseguenza più inquietante, perché un fatto che sembrava fuori dal discorso pubblico è stato in parte assorbito dalle piattaforme di alcuni partiti. Secondo questa lettura, il silenzio intorno a quegli eventi ha facilitato il processo. Quando tutto diventa opinione, nulla appare più davvero inaccettabile, ed è questo il rischio indicato."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.946Z

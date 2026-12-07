@@ -24,6 +24,8 @@ image_subjects:
   - en:Evidence lower bound
   - en:Variational autoencoder
 image_miss: "voce senza immagine libera: en:Evidence lower bound · en:Variational autoencoder: immagine già usata da un'idea della stessa fonte"
+deep: "Dietro la perdita c'è una garanzia precisa: la divergenza KL non scende sotto zero, quindi l'ELBO resta al di sotto della log-verosimiglianza. Abbassare la perdita significa alzare questo limite inferiore, senza calcolare la probabilità esatta. Il modello lavora quindi con una stima per difetto, ma ottimizzabile, della probabilità di generare dati reali."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.277Z

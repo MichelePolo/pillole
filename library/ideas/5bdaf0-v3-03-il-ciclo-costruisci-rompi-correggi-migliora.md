@@ -22,6 +22,8 @@ image_subjects:
   - en:Language model
   - en:Machine learning
 image_miss: "voce senza immagine libera: en:Language model · en:Machine learning: immagine già usata da 4 idee"
+deep: Il ciclo prevede che persone cerchino di ingannare il classificatore, e che i messaggi riusciti entrino nei dati di addestramento successivi. Così il modello si irrobustisce proprio sugli errori che fa. Il rovescio è che, dopo un certo numero di round, il compito standard può peggiorare per overfitting, quindi una ripetizione infinita non è vantaggiosa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.375Z

@@ -35,6 +35,8 @@ image:
     x: 0.53
     y: 0.46
   subject: Donald Trump
+deep: "Applicare misure morali diverse a situazioni identiche produce un effetto preciso: chi gode di legittimazione può sbagliare senza conseguenze, mentre l'avversario risponde anche di ciò che non ha mai fatto. L'esempio dell'intervista a Trump nel 2016 rende visibile questa asimmetria, perché lo stesso errore viene concesso a uno e negato all'altra. In questo modo la responsabilità si sposta dai fatti alla posizione di chi parla, e i potenti restano di fatto al riparo."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.948Z

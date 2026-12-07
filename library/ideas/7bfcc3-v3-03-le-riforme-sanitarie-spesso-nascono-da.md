@@ -25,6 +25,8 @@ image_subjects:
   - en:Spa Fields burial ground
   - en:Old St Pancras churchyard
 image_miss: "voce inesistente: en:Burial reform · voce inesistente: en:Spa Fields burial ground · voce inesistente: en:Old St Pancras churchyard"
+deep: Il declino dei cimiteri londinesi si rese visibile attraverso testimonianze di becchini, vicini e medici, e non solo attraverso teorie. Questo spiega perché un disagio quotidiano, una volta documentabile, pesi più di un principio astratto. Il caso di Spa Fields, con un incendio nel deposito di ossa e decine di migliaia di corpi ammassati, portò il problema sulla stampa nazionale. Una prova concreta è più difficile da ignorare di un argomento generale, ed è ciò che può far muovere chi decide.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.393Z

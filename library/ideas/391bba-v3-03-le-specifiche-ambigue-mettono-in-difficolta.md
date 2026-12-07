@@ -25,6 +25,8 @@ image_subjects:
   - en:Ambiguity
   - it:Gioco da tavolo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una regola scritta in linguaggio naturale non è un programma: chi la legge deve colmare i vuoti con il buon senso su ciò che il gioco voleva ottenere. Quando un modello corregge una regola ambigua, spesso crea una contraddizione in un'altra parte del testo, e così si ferma davanti a un limite che non riesce a superare. Lo stesso vale per le specifiche reali, che raramente sono scritte con rigore."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.839Z

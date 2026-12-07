@@ -34,6 +34,8 @@ image:
     x: 0.51
     y: 0.31
   subject: Cristian Mungiu
+deep: "Quando manca un vocabolario comune, anche una parola pronunciata in buona fede può diventare un'accusa, e la distanza tra le parti si allarga per effetto del linguaggio stesso. L'autrice insiste su un punto preciso: la mediazione spesso non fallisce, perché non viene nemmeno cercata. Un conflitto privo di terreno condiviso si chiude dentro le proprie parole, e il film di Mungiu mostra questo esito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.115Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Diavolo
   - it:Virtù
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Una figura fatta solo di virtù risulterebbe insopportabilmente noiosa, come sostiene Carus. Se la vita perdesse satira, battute e piccole diavolerie, perderebbe quel sapore pieno che la rende viva. Ne segue che l'imperfezione rende le persone simpatiche, mentre una morale senza ombre appare lontana e poco credibile. Anche un grande uomo, secondo lui, resta umano grazie ai propri vizi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.767Z

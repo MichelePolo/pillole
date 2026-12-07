@@ -35,6 +35,8 @@ image:
     x: 0.6
     y: 0.39
   subject: Facial recognition system
+deep: "Le medie generali nascondono le situazioni peggiori. Se si guarda solo al genere, si perde la differenza tra chi cumula più condizioni di svantaggio e chi ne ha una sola, e l'errore massimo può restare invisibile. Per questo la valutazione va costruita sulle intersezioni, incrociando più caratteristiche insieme: un sistema che sembra equo nel complesso può fallire proprio nei sottogruppi più esposti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

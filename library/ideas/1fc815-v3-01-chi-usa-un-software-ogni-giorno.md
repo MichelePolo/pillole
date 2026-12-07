@@ -34,6 +34,8 @@ image:
   article: en:Software bug
   bg: "#000000"
   subject: Bug
+deep: "Chi usa ogni giorno un programma impara a evitare i suoi difetti senza accorgersene, e così smette di segnalarli a se stesso. Il bug non sparisce: si sposta nel territorio delle abitudini, dove chi lo convive non lo vede più. Per questo gli sviluppatori, che conoscono bene il proprio software, possono restare ciechi a errori che un utente nuovo noterebbe subito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.540Z

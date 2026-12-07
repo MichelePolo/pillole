@@ -25,6 +25,8 @@ image_subjects:
   - en:HTTP cookie
   - en:Safari (web browser)
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il dato mancante non è casuale: a sparire sono le conversioni di chi blocca script o nega il consenso, quindi i report sottostimano un pezzo preciso del pubblico. Quando ogni piattaforma stima la propria parte con criteri diversi, le differenze tra i numeri nascono dal metodo di ciascuna più che dagli errori nei dati, e confrontarli diventa un esercizio fragile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.153Z

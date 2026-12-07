@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.2
   subject: Coscienza
+deep: Obbedire per coscienza e obbedire per paura producono due rapporti diversi con la regola, anche quando il comportamento visibile è identico. Nel primo caso chi obbedisce riconosce un'autorità legittima; nel secondo cede alla forza. Anche in una psicologia fondata sul piacere, il dovere adempiuto porta una soddisfazione propria, che non dipende da ricompense esterne. Chi compie un atto di generosità, per esempio, può trarne una gioia più durevole di quella di chi riceve l'aiuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

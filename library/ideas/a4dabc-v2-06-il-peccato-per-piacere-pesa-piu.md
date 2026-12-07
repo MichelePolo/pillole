@@ -24,6 +24,8 @@ image_subjects:
   - it:Teofrasto
   - it:Etica nicomachea
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: La differenza sta nel punto di partenza. Chi si adira reagisce a un torto subito, e nella collera la ragione si offusca come per un colpo ricevuto. Chi cede al piacere si avvicina alla colpa con un movimento che nasce dentro di lui. Ne viene che l'errore dettato dal desiderio sia più grave, perché nessuno lo subisce dall'esterno. La tesi si appoggia su un antico filosofo.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.360Z

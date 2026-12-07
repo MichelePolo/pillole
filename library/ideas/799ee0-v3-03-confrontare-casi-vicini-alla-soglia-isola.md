@@ -31,6 +31,8 @@ image:
   article: it:Disegni con regressione discontinua
   bg: "#ffffff"
   subject: Disegni con regressione discontinua
+deep: Quando un esito dipende da una soglia, chi sta appena sopra e chi sta appena sotto è spesso molto simile, e questa somiglianza permette di isolare l'effetto del trattamento. Un salto netto proprio alla soglia può essere attribuito all'evento con cautela. Il metodo, detto regressione sulla discontinuità, regge solo se i casi vicini sono davvero confrontabili, e con pochi comuni vicini alla soglia le stime restano incerte.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg
   article: en:Navier–Stokes existence and smoothness
   subject: Esistenza e regolarità delle soluzioni delle equazioni di Navier-Stokes
+deep: "Il calcolo al computer non produce da solo una dimostrazione: la trasforma quando ogni passaggio numerico è accompagnato da disuguaglianze verificabili. L'aritmetica intervallare serve proprio a impedire che gli arrotondamenti annullino la garanzia. Il risultato è una prova che altri possono controllare, purché il certificato sia pubblico e il calcolo ripetibile. Il rigore si sposta così dalla mente del matematico alla correttezza del programma e dei dati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.076Z

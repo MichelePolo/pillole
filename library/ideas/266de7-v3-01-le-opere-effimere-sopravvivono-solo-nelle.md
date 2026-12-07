@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sand_art_of_Ratha_Yatra_by_Sudarsan_Pattnaik.jpg
   article: en:Sand art and play
   subject: Sculture di sabbia
+deep: "Una scultura di sabbia svanisce con la marea e non lascia quasi nulla da toccare. Restano le immagini scattate per le cartoline del lungomare di Atlantic City, pensate per vendere e diventate testimonianza unica. Quando l'opera è effimera, il documento non accompagna il ricordo: ne prende il posto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.731Z

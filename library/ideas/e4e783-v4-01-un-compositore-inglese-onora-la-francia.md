@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.34
   subject: Charles Villiers Stanford
+deep: La dedica di un'opera può essere una forma di riconoscenza verso un intero paese, non solo verso una persona. Nel caso di Stanford, il riferimento al sacrificio francese a Verdun e alla distruzione di Reims rende l'omaggio preciso, legato a eventi precisi. Il gesto mostra che la musica può prendere posizione sulla storia, anche quando chi la scrive appartiene a una nazione diversa da quella che onora.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.378Z

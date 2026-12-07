@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Saliencymap_example.jpg
   article: en:Saliency map
   subject: Saliency map
+deep: "Un'accuratezza alta può nascondere una scorciatoia: la rete potrebbe riconoscere uno sfondo tipico invece dell'oggetto da individuare. Esaminare le zone che la rete considera rilevanti serve a vedere questo errore prima che produca decisioni sbagliate fuori dal campione di prova. È un controllo che può costare meno dell'addestramento avversariale, e che dice qualcosa sulla capacità del modello di reggere condizioni nuove."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.408Z

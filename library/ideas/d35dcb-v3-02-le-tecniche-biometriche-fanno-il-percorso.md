@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg
   article: it:Impronta digitale
   subject: Impronta digitale
+deep: "I sistemi biometrici cercano l'individuale per misurarlo e renderlo controllabile, trasformando ciò che è irripetibile in un dato che si può archiviare. La poesia, almeno nelle intenzioni, fa il cammino inverso: parte da sillabe, accenti e riprese, cioè da elementi ripetibili, e arriva a una singolarità che accade nella forma. Il confronto regge per il verso del movimento, non per gli strumenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.578Z

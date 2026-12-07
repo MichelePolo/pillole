@@ -24,6 +24,8 @@ image_subjects:
   - en:Microtransaction
   - en:Virtual currency
 image_miss: "voce senza immagine libera: en:Microtransaction · voce senza immagine libera: en:Virtual currency"
+deep: Un prezzo in euro per un oggetto comprato con valuta di gioco può sembrare un'informazione chiara, ma dipende da quale pacchetto e quale promozione si scelgono. Il prezzo pieno, usato come riferimento, può superare la spesa effettiva e dare un'impressione sbagliata del costo. La norma pensata per proteggere il consumatore finisce così per produrre un'informazione fuorviante, e questo è il paradosso da tenere presente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.110Z

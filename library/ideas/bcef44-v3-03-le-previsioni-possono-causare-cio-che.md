@@ -25,6 +25,8 @@ image_subjects:
   - en:Karl Popper
   - en:Self-fulfilling prophecy
 image_miss: "voce senza immagine libera: en:Self-fulfilling prophecy, e voce senza immagine libera: it:Profezia che si autoadempie · licenza non ammessa (No restrictions): Karl_Popper.jpg · voce senza immagine libera: en:Self-fulfilling prophecy, e voce senza immagine libera: it:Profezia che si autoadempie"
+deep: "Una previsione economica può modificare il comportamento che vuole descrivere, e così contribuire a produrre l'evento annunciato. Popper la chiamava effetto Edipo, Merton profezia che si autoavvera. Algoritmi e virtualizzazione amplificano questa circolarità: i mercati diventano più efficienti, ma anche più volatili. Per l'autore serve quindi chi mantiene una valutazione indipendente, perché senza di essa il mercato finisce per ragionare come se avesse una sola mente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.377Z

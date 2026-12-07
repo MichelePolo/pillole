@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:FourMetricInstruments.JPG
   article: en:Metric system
   subject: Metric system
+deep: Un sistema di misura comune non dipende dalla volontà di un singolo produttore, perché coinvolge fornitori, governi ed eserciti. Nel caso del metrico, la resistenza negli Stati Uniti e in Gran Bretagna durò oltre un secolo, nonostante leggi e trattati, perché ogni settore aveva macchinari e abitudini costruiti sulle misure esistenti. Il costo sta soprattutto nel coordinamento e nell'inerzia, più che nelle idee.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.879Z

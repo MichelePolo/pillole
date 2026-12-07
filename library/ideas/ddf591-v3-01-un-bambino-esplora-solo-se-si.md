@@ -22,6 +22,8 @@ image_subjects:
   - it:John Bowlby
   - en:Attachment theory
 image_miss: "voce senza immagine libera: it:John Bowlby, e voce senza immagine libera: en:John Bowlby · licenza non ammessa (Public domain): Eskimo_Family_NGM-v31-p564-2.jpg"
+deep: "Il legame tra curiosità e sicurezza è meno ovvio di quanto sembri: l'esplorazione non parte da sola, ma appoggiata alla certezza di poter tornare indietro. Due sistemi lavorano insieme, quello che spinge verso l'ignoto e quello che richiama alle persone quando si ha paura. Se il secondo non funziona, il primo si blocca o si trasforma in una perlustrazione tesa, che guarda soprattutto ai pericoli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.156Z

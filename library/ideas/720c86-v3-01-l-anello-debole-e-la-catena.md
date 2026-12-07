@@ -23,6 +23,8 @@ image_subjects:
   - en:Critical infrastructure
   - en:Network and Information Systems Directive
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il punto più fragile non è sempre il bersaglio principale: spesso è il fornitore esterno che ha accesso ai sistemi. Nel caso dell'ente francese per il sangue, a essere compromessa è stata l'azienda che gestiva le celle frigorifere, non l'ente stesso. Il danno si trasmette a chi dipende da quel fornitore, e per questo la direttiva NIS2 chiede di proteggere l'intera catena, non solo il perimetro interno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.443Z

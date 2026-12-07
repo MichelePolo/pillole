@@ -36,6 +36,8 @@ image:
     x: 0.43
     y: 0.52
   subject: Pianto
+deep: Un sorriso forzato o un tono di voce costruito si possono produrre a piacere, mentre le lacrime non arrivano facilmente su richiesta. Proprio questa scarsa controllabilità potrebbe aver reso il pianto credibile agli occhi degli altri, perché un segnale che non si finge pesa di più. L'ipotesi evolutiva è interessante per spiegare la fiducia che riponiamo nel pianto altrui, ma resta una possibile spiegazione, non una prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

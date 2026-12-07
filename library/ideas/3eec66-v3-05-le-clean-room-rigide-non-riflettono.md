@@ -25,6 +25,8 @@ image_subjects:
   - en:Reverse engineering
   - en:ZX Spectrum
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Leggere a fondo un'implementazione esistente e poi scriverne una propria, senza copiare alla lettera, è il modo in cui il software è spesso cresciuto. Pretendere un isolamento totale da ogni fonte mette quindi alla prova un'abilità diversa da quella del lavoro reale. Lo scambio di idee ha accelerato l'evoluzione dell'informatica, quindi un esperimento senza accesso a nulla di esterno misura certe capacità, non come nasce davvero il software.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.948Z

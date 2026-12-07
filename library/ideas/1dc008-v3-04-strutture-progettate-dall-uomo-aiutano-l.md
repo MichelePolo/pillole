@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
   subject: Attention (machine learning)
+deep: "Secondo l'autore, la lezione amara viene letta male se si pensa che ogni struttura sia un ostacolo. Le reti convoluzionali hanno incorporato l'invarianza alla traslazione, e l'attenzione ha modellato relazioni a lunga distanza tra simboli. Queste scelte nascono dall'osservazione di come è fatto il problema. Una struttura vale però solo dove corrisponde ai dati reali: non in ogni dominio possibile, ma in quelli che le persone hanno raccolto e interpretato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.322Z

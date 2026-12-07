@@ -33,6 +33,8 @@ image:
     x: 0.62
     y: 0.35
   subject: Discriminazione
+deep: Regole identiche non producono da sole esiti identici, perché nella pratica conta chi risponde al telefono e quanto spazio lascia alla propria discrezione. Un accento può cambiare l'indicazione ricevuta anche senza un rifiuto esplicito, e una risposta vaga o domande inutili possono trattenere una persona prima ancora di arrivare alle cure. Il primo contatto diventa così un filtro reale, più decisivo di quanto appaia leggendo il regolamento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.900Z

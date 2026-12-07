@@ -20,6 +20,8 @@ quiz:
   a: Perché un numero senza motivazioni può nascondere pregiudizi del modello che non si riescono a individuare né a correggere.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Un punteggio senza spiegazioni rende visibile l'esito ma non il percorso che lo ha prodotto. Se una selezione scarta alcuni candidati, nessuno può verificare se il criterio regge o se riflette una distorsione del modello. Il confronto con i modelli linguistici mostra la differenza: anche una giustificazione poco affidabile offre almeno un bersaglio da esaminare, mentre un numero non offre nulla da contestare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.951Z

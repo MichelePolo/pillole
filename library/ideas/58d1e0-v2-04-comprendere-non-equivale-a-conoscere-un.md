@@ -22,6 +22,8 @@ quiz:
   a: Perché conoscere un risultato non implica capire le connessioni che lo rendono vero; la comprensione richiede abilità inferenziali e di generalizzazione.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Sapere che una cosa è vera e capirla sono risultati diversi. Una previsione giusta può arrivare senza che chi la riceve ne colga i nessi. La comprensione nasce dal lavoro ripetuto con lo strumento, quando si esplora un gran numero di casi e si ricavano collegamenti che valgono anche altrove. A quel punto il sapere non dipende più dalla macchina, e il contributo dell'IA va misurato su questo passaggio.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.776Z

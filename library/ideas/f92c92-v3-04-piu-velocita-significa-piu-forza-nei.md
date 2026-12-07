@@ -25,6 +25,8 @@ image_subjects:
   - it:Elo (sistema di valutazione)
   - it:Intelligenza artificiale nei giochi
 image_miss: "voce inesistente: it:Azul (gioco da tavolo) · voce inesistente: it:Elo (sistema di valutazione) · voce inesistente: it:Intelligenza artificiale nei giochi"
+deep: "Quando la velocità di calcolo raddoppia, la forza di un'intelligenza artificiale per il gioco cresce di circa cento punti Elo, una misura che dà un ordine di grandezza del vantaggio. Il dato conta perché i guadagni si sommano: piccoli miglioramenti tecnici possono portare un programma davanti a un avversario più potente. Nei giochi, però, un'ottimizzazione spesso cambia anche le mosse scelte, quindi la sola velocità non dice se il programma gioca meglio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.779Z

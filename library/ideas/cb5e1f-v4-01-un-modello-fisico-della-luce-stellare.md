@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Triple-star_sunset.jpg
   article: it:Pianeta extrasolare
   subject: Pianeta extrasolare
+deep: "Un alone di luce che sovrasta un pianeta è un problema di modellazione prima ancora che di osservazione: finché il modello dell'alone è approssimato, il segnale del pianeta resta sepolto. Simulare il percorso della luce dentro lo strumento equivale a ricostruire la causa del fenomeno invece di copiarne l'effetto da stelle vicine, e questo cambia cosa si può sottrarre con precisione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.881Z

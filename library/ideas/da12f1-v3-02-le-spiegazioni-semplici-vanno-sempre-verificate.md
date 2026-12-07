@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Rasoio di Occam
 image_miss: "immagine troppo piccola (271 px): William_of_Ockham.png"
+deep: "Prima di attribuire a un sistema una capacità profonda, vale la pena chiedersi se una spiegazione ordinaria basti a produrre lo stesso effetto. Nel caso dei modelli linguistici, la domanda era se le descrizioni vivide dipendessero solo dalla spinta applicata al modello. Le verifiche su ipotesi separate hanno escluso alcune spiegazioni alternative, ma non tutte, e questa parzialità conta: ogni interpretazione va controllata una per una."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.662Z

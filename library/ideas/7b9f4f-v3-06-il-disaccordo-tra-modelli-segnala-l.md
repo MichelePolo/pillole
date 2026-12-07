@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comparison_standard_deviations.svg
   article: en:Variance
   subject: Varianza
+deep: "Un insieme di previsioni che non concordano mostra dove il sistema non sa abbastanza, e questo è un'informazione utile in sé. Chi deve scegliere dove concentrare le prove può usare quella dispersione come criterio, invece di affidarsi alla media, che nasconde proprio le zone più incerte. Il vantaggio è che non serve sapere in anticipo quale modello abbia ragione: basta osservare dove si separano le stime e spostare lì l'attenzione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.931Z

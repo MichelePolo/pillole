@@ -20,6 +20,8 @@ quiz:
   a: Perché si costruisce nel corso di decenni su reti familiari e conoscenze, e dipende dalla fiducia altrui.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se l'autorità dipende dalla fiducia, perdere quella fiducia con un solo errore può far crollare anni di credito accumulato. È una differenza pratica rispetto al potere basato sul ruolo, che resta in piedi anche quando chi lo esercita non è più stimato. Le attività di cura e coordinamento, spesso invisibili, diventano così la base di una leadership che si costruisce giorno per giorno.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.392Z

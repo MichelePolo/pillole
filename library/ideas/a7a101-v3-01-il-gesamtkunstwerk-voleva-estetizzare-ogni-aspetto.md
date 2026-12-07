@@ -32,6 +32,8 @@ image:
   article: it:Wiener Werkstätte
   bg: "#ffffff"
   subject: Wiener Werkstätte
+deep: "Un'arte che entra nei piatti e nei tessuti smette di stare solo nei musei, e il confine con l'artigianato perde la sua funzione di gerarchia. Le cartoline del Wiener Werkstätte mostrano bene questo progetto: opere piccole e alla portata di tutti, pensate per la vita di ogni giorno. Il programma mirava a estetizzare l'ambiente intero, non a produrre un singolo oggetto di pregio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.621Z

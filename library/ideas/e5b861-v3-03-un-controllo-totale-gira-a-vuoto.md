@@ -34,6 +34,8 @@ image:
     x: 0.6
     y: 0.29
   subject: William S. Burroughs
+deep: "Se il controllo non serve a nulla oltre sé stesso, non ha un obiettivo esterno che lo tenga in vita, e finisce per girare su di sé. Il caso dei sacerdoti mostra la conseguenza: finché il calendario resta invisibile la loro autorità regge, ma quando il meccanismo si scopre il potere crolla. Il limite nasce dalla stessa logica del controllo quando non ha una direzione pratica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.753Z

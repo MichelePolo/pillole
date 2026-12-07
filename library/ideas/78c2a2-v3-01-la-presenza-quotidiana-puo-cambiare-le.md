@@ -36,6 +36,8 @@ image:
     x: 0.45
     y: 0.44
   subject: Asef Bayat
+deep: Una protesta occupa una piazza per una notte e può essere sgombrata in fretta. Un modo di vivere praticato da molte persone, ogni giorno e per lungo tempo, offre allo Stato un bersaglio che non si lascia isolare. La forza sta nella quantità e nella continuità, non nello scontro. È la differenza che il sociologo Asef Bayat chiama «l'arte della presenza».
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.884Z

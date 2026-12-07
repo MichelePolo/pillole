@@ -37,6 +37,8 @@ image:
     x: 0.53
     y: 0.4
   subject: Juhani Pallasmaa
+deep: Spesso l'architettura si giudica con gli occhi, e Juhani Pallasmaa chiama ocularcentrismo questo primato dello sguardo. La vista tiene le cose a distanza, mentre suono e odore avvolgono chi li percepisce. Nel castello di Sammezzano, acque correnti e profumi costruiscono un ambiente che la sola vista non restituirebbe. Progettare uno spazio significa quindi considerare ciò che si sente e si respira, non solo ciò che si vede.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.952Z

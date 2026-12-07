@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Guido Morselli
 image_miss: "immagine troppo piccola (192 px): Guido_Morselli.jpg"
+deep: "Un diario che non registra confidenze obbliga a leggerlo per quello che contiene: idee in prova, temi, forme. La differenza con il diario alla maniera di Pavese è netta, perché lo zibaldone non chiede di ricostruire una vita, ma di seguire un lavoro. Chi cerca il Morselli privato nelle pagine resta deluso, mentre chi cerca il laboratorio trova il punto da cui nascono i romanzi."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.484Z

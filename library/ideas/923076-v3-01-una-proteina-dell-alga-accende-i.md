@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png
   article: en:Optogenetics
   subject: Optogenetica
+deep: Una proteina che serve a un'alga per orientarsi diventa, portata in cellule animali, un interruttore controllato dalla luce. Il percorso dall'orientamento di un organismo semplice fino alla medicina mostra come una scoperta di base possa aprire usi non previsti in partenza. Dall'optogenetica, oggi tra neuroscienze e prime applicazioni mediche, nasce uno strumento che nessuno aveva descritto prima di quella scoperta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.372Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg
   article: en:Court
   subject: Organo giurisdizionale
+deep: Non consegnare le prove richieste dal giudice, senza un motivo valido, indebolisce la propria posizione. Il giudice può trarre argomenti dalla mancata collaborazione e, per la documentazione indicata dalla norma, ritenere ammessi i fatti allegati dalla controparte. L'effetto però non scatta in automatico per ogni documento mancante, perché dipende dalla valutazione del resto. Conviene quindi decidere in anticipo chi custodisce i registri e come acquisirli dopo un incidente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

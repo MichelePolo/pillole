@@ -34,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cycladic_idol_02.JPG
   article: en:Cycladic art
   subject: Arte cicladica
+deep: Il fatto che una figurina sia stata deposta in una tomba racconta l'ultimo passaggio della sua storia, non il primo. Se gli oggetti circolavano nella vita di ogni giorno e solo dopo finivano con i morti, la sepoltura informa sul destino dell'oggetto e non sulla sua funzione. Le fonti disponibili, soprattutto necropoli e pochi insediamenti, non bastano a ricostruire come fosse usato. Il termine rituale, ripetuto nei cataloghi, copre una domanda aperta invece di rispondere.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.178Z

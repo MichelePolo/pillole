@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg
   article: en:Human enhancement
   subject: Potenziamento umano
+deep: "Un intervento biomedico non porta con sé la sua destinazione: la stessa operazione può curare un infortunio o dare un vantaggio a un atleta sano. Cercare di riconoscere le tecnologie di potenziamento dalla loro natura porta quindi a regole sfuggenti. Il criterio più solido sta nel modo in cui l'intervento viene usato, e questo rende la distinzione chiara in linea di principio ma difficile da applicare caso per caso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.296Z

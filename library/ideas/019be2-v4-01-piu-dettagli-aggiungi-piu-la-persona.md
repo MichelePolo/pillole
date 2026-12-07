@@ -30,6 +30,8 @@ image:
   page: https://en.wikipedia.org/wiki/File:Hammersmith_Ghost.PNG
   article: en:Ghost
   subject: Fantasma
+deep: "Ogni traccia in più sembra avvicinare la persona cercata, eppure il ritratto che ne esce è sempre più indistinto. L'accumulo di prove non equivale a conoscenza: senza un centro che tenga insieme i frammenti, ricordi e avvistamenti contraddittori si disperdono attorno a un vuoto. Vale per chiunque provi a ricomporre qualcuno assente partendo da scarti di memoria e di dati."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.437Z

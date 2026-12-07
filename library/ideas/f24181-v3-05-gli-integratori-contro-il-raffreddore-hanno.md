@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rhinovirus_isosurface.png
   article: en:Common cold
   subject: Raffreddore comune
+deep: Chi compra integratori per prevenire il raffreddore paga per un effetto che le prove non confermano. Lo zinco, il caso più studiato, sembra incerto e forse utile solo se preso subito all'inizio dell'infezione, quindi il momento conta più della dose. La tisana calda agisce per il calore e per i liquidi, non per sostanze speciali, e questo spiega perché sembri più efficace di quanto sia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.595Z

@@ -22,6 +22,8 @@ quiz:
   a: Quando fa parte di uno schema ricorrente di opere, insieme alle strutture sociali che riprende.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una finzione, letta come finzione, non prescrive le reazioni che provoca: mostra una prospettiva senza chiedere di farla propria nel mondo reale. Il giudizio morale cambia quando lo stesso gesto ritorna in molte opere, come uno stereotipo che si ripete di testo in testo. A quel punto la colpa non appartiene al singolo libro ma al ruolo che occupa nella serie."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.313Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg
   article: en:Thought experiment
   subject: Esperimento mentale
+deep: "Secondo DeGrazia, le argomentazioni morali più convincenti non hanno bisogno di una teoria completa. Partono da una norma condivisa, come un'analogia o un principio plausibile, e ne ricavano conclusioni significative. Il caso del violinista di Judith Jarvis Thomson mostra come funziona: un giudizio sicuro su una situazione viene esteso a una situazione simile, e la conclusione che ne esce è difficile da respingere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.935Z

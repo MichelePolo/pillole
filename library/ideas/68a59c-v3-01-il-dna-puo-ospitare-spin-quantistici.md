@@ -34,6 +34,8 @@ image:
   article: en:DNA nanotechnology
   bg: "#ffffff"
   subject: Nanotecnologia del DNA
+deep: "Il DNA può fare da impalcatura: permette di collocare molecole con spin in posizioni precise, leggibili tramite fluorescenza. Il sistema risponde a campi magnetici locali e alle risonanze di specie radicaliche, quindi può segnalare molecole o sequenze specifiche. Il vantaggio sta nel controllo della posizione a scala atomica, che nei centri NV nel diamante non si ottiene, perché quei centri sono distribuiti in modo casuale. La precisione del posizionamento è ciò che rende il sensore progettabile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.355Z

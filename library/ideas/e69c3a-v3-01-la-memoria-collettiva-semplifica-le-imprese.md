@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Davis_Cup_Trophy.svg
   article: it:Coppa Davis
   subject: Coppa Davis
+deep: Quando un successo sportivo diventa un racconto di nazione, la sequenza degli eventi si accorcia e i protagonisti acquistano tratti eroici. La vittoria appare allora come frutto del carattere, mentre organizzazione, finanziamenti e condizioni sociali scompaiono dalla memoria. Ricostruirle non toglie valore all'impresa; ne mostra le basi concrete, che il racconto tende a lasciare fuori.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.093Z

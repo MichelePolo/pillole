@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Democracy_Index_2022.svg
   article: it:Democrazia
   subject: Democrazia
+deep: Se il disaccordo fosse un difetto da correggere, ogni voto contrario sembrerebbe una minaccia da neutralizzare. Trattarlo come condizione normale sposta l'attenzione dal vincere al restare insieme mentre si perde. Per questo la tenuta di un sistema democratico si misura nei gesti ordinari, come leggere i bilanci del proprio comune o ascoltare chi irrita, più che nei momenti di crisi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.329Z

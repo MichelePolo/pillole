@@ -36,6 +36,8 @@ image:
     x: 0.58
     y: 0.3
   subject: Karl Marx
+deep: Il lavoro alienato non esprime le capacità umane ma le consuma, trasformando corpo e tempo in merci, come notava Marx. La conseguenza è che le domande su cosa produrre, per chi e come vivere vengono risposte dal mercato, non dalle persone. Riprenderle in forma collettiva vuol dire tornare a decidere del proprio tempo, e in questo senso è una forma di pace quotidiana.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

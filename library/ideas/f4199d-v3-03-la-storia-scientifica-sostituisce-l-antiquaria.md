@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Historiography
 image_miss: "voce senza immagine libera: en:Historiography, e voce senza immagine libera: it:Storiografia"
+deep: Il giudizio su un metodo storico non nasce solo dal suo risultato, ma dal quadro di regole che una generazione considera valido. Chi oggi legge la critica novecentesca all'antiquaria trova un confronto tra standard diversi, non un errore isolato di qualche studioso. Per questo la distinzione tra testimonianze, manoscritti e affermazioni dubbie diventa un criterio datato, da confrontare con la storia della disciplina stessa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.203Z

@@ -34,6 +34,8 @@ image:
     x: 0.52
     y: 0.3
   subject: Cartesio
+deep: "Se la garanzia delle intuizioni dipende da un Dio che non inganna, e quella stessa garanzia si appoggia su intuizioni, il ragionamento gira su se stesso: serve la fiducia nelle intuizioni per fondare la fiducia nelle intuizioni. La difficoltà si somma alla memoria, che può non conservare fedelmente i passaggi di una deduzione lunga. Così la ragione viene chiamata a giustificare se stessa su due fronti insieme."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.370Z

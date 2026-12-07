@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.37
   subject: Pubblicità
+deep: Per Sinisgalli la pubblicità era un mestiere nuovo, quindi poteva riuscire geniale o sciocca, bella o brutta. Il messaggio che cerca complici tra i lettori tratta chi legge come un interlocutore capace di giudicare, invece di un bersaglio da colpire. La differenza sta nel rivolgersi alla mente prima che alle emozioni, un criterio che vale ancora per valutare un annuncio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.952Z

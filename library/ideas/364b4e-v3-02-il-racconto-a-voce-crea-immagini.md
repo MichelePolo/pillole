@@ -34,6 +34,8 @@ image:
     x: 0.28
     y: 0.49
   subject: Teatro
+deep: "Quando la parola è l'unico strumento, l'ascoltatore deve costruire la scena con la propria immaginazione, e il risultato può essere più intenso di una scenografia completa. Per il teatro la scena vuota non è una rinuncia: lo spazio del dolore si apre dentro chi ascolta. Gli attori hanno però un compito preciso, perché senza interpreti capaci di passare da un ruolo all'altro la narrazione si spegne. Poche sedie e un tavolo nero bastano quando la voce sa dove portare chi ascolta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.085Z

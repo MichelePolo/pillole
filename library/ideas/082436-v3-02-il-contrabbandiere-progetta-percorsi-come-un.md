@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Architect.png
   article: it:Architetto
   subject: Architetto
+deep: "Un progetto di viaggio ha la stessa struttura di un edificio: prima si disegnano i passaggi, poi si verifica che reggano. Se il contrabbando si pensa così, la rotta diventa un oggetto da costruire, con le sue tappe, e non un spostamento clandestino. Ne deriva che la competenza pratica non è improvvisazione: nasce dalla capacità di immaginare un collegamento prima che esista, dove lo Stato vede solo barriere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.348Z

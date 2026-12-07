@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
   article: it:Ukiyo-e
   subject: Ukiyo-e
+deep: Chi giudica un'opera dalla rarità del singolo esemplare porta con sé un criterio pensato per oggetti unici. Quando l'immagine è prodotta in serie, il pregio si sposta su disegno ed esecuzione, cioè su ciò che l'immagine mostra e su come è realizzata. La tiratura numerosa, quindi, non toglie nulla alla qualità, e confrontare le stampe per rarità porta fuori strada.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.089Z

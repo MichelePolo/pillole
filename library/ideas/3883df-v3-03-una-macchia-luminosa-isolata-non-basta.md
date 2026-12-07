@@ -23,6 +23,8 @@ image_subjects:
   - it:Fotone
   - en:Single-photon source
 image_miss: "immagine troppo piccola (222 px): QD_S.jpg · it:Fotone: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Single-photon source"
+deep: "Vedere una macchia luminosa e capire che cosa la produce sono due domande diverse. Il lavoro si divide quindi in due fasi: prima si individuano i candidati nello spazio, poi si controlla che la luce emessa abbia la statistica di un fotone singolo. Questa distinzione conta per ogni materiale che si propone per le tecnologie quantistiche, perché un punto luminoso può nascondere più sorgenti vicine."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.963Z

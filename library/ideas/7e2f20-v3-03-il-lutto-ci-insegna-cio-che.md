@@ -22,6 +22,8 @@ image_subjects:
   - it:Lutto
   - en:Grief
 image_miss: "it:Lutto: immagine già usata da un'idea della stessa fonte · en:Grief: immagine già usata da un'idea della stessa fonte"
+deep: "Il lutto è anche un modo di conoscere. Ciò che amiamo si rivela con chiarezza quando manca, perché la sua assenza ci obbliga a riconoscerne il valore. Secondo Francis Weller, amore e perdita sono legati fin dall'inizio: non esiste amore senza una perdita. Ne deriva che impedire a qualcuno di piangere lo priva della possibilità di capire che cosa contava per lui."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.602Z

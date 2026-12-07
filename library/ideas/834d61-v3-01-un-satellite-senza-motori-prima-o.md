@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Entry.jpg
   article: it:Rientro atmosferico
   subject: Rientro atmosferico
+deep: Senza motori che compensino la discesa, la quota di un satellite diminuisce a poco a poco e lo avvicina alla Terra. Per questo una missione pensata per un tempo limitato, una volta estesa, ha davanti un finale già scritto. Quando il tentativo di correggere l'orbita fallisce, il rientro negli strati più densi dell'atmosfera diventa inevitabile, e il satellite si distrugge.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.861Z

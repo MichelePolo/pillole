@@ -33,6 +33,8 @@ image:
   article: it:Norma (scienze sociali)
   bg: "#ffffff"
   subject: Norma (scienze sociali)
+deep: "Il cringe funziona come un rilevatore: scatta quando un comportamento altrui non corrisponde a ciò che il gruppo considera normale, e così mostra regole che restano nascoste. Notare il disagio prima di reagire permette di capire da dove nasce la propria idea di naturale. Il rischio è che quello stesso disagio spinga a evitare chi è diverso, restringendo le occasioni di provare altri modi di stare al mondo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.522Z

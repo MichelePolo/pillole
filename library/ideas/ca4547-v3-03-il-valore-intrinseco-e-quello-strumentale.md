@@ -21,6 +21,8 @@ quiz:
   a: Perché suggerisce che quelle eccellenze fanno parte di un insieme organico e non sono semplici mezzi per altro, quindi il loro valore non è mera utilità.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "La distinzione tra valore come mezzo e valore come fine sembra netta solo finché si guarda un singolo caso. Una scoperta sulla fisica quantistica che produce applicazioni utili non perde per questo il suo peso: il rapporto tra i due aspetti va letto come un legame reciproco. Quando le eccellenze si sostengono a vicenda, il loro valore appare sostanziale. L'autore propone questa lettura come tesi, e la sua estensione alla filosofia della scienza resta aperta alla discussione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.681Z

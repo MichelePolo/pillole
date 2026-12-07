@@ -31,6 +31,8 @@ image:
   article: en:Idle scan
   bg: "#ffffff"
   subject: Idle scan
+deep: Il trucco sta nel far credere al bersaglio che a parlare sia un altro computer. Chi scansiona non compare nei pacchetti ricevuti, e può dedurre lo stato delle porte osservando il contatore di identificazione dell'intermediario. Un dettaglio che sembrava marginale diventa così il canale con cui si legge la rete. Il caso mostra che anche un campo pensato per altri scopi può trasformarsi in un punto debole.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.961Z

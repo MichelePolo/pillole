@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:JaneSchoenbrun-byPhilipRomano_(cropped).jpg
   article: en:Jane Schoenbrun
   subject: Jane Schoenbrun
+deep: Il film I Saw the TV Glow non ricostruisce con precisione la vita degli anni Novanta. Costruisce piuttosto uno spazio fantasmatico in cui il passato ritorna come possibilità perdute, più che come fatti accurati. Questa forma spettrale offre ai giovani un terreno dove interrogare identità e appartenenza, domande che il presente tende a chiudere in anticipo. Così una rappresentazione può essere più vera emotivamente che storicamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.041Z

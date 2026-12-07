@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Phylogenetic_Tree_of_Life.png
   article: en:Last universal common ancestor
   subject: Ultimo antenato comune universale
+deep: Immaginare il primo antenato come una cellula solitaria cambia molto il quadro. Se LUCA aveva già membrana, metabolismo e forse difese immunitarie, e dipendeva da altre cellule, allora l'evoluzione precedente si è svolta dentro una rete di organismi. La storia della vita inizia quindi con un ecosistema già strutturato, e non con un singolo organismo semplice che si moltiplica da solo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

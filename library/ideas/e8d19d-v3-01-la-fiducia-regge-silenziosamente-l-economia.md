@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.46
   subject: Donald Trump
+deep: Quando le aspettative condivise sul futuro si indeboliscono, il rallentamento di investimenti e consumi non resta confinato ai mercati e si traduce in tensioni politiche. Ne segue che un gesto che appare come follia personale può avere una logica collettiva. Prima di giudicare una scelta come individuale, conviene chiedersi quale fiducia si sia incrinata intorno a chi la compie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.761Z

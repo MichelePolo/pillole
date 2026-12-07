@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Perovskite solar cell
 image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
+deep: Invece di coprire l'interfaccia con uno strato unico, si può usare una rete di piccole isole, come suggerito dal gruppo guidato da Dong-Mei Li. Le nanosfere polimeriche da 50 nanometri occupano circa il 12% della superficie e lasciano libere molte vie per le cariche. Le sfere, elastiche, assorbono anche le tensioni dovute alle flessioni ripetute e agli sbalzi di temperatura. La protezione meccanica arriva quindi senza bloccare il passaggio dell'elettricità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.295Z

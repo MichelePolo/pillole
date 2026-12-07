@@ -35,6 +35,8 @@ image:
     x: 0.44
     y: 0.17
   subject: Giamblico
+deep: La differenza tra Porfirio e Giamblico passa dalla divisione dell'anima. Il rito può purificare la parte spirituale, ma non basta per la parte intellettiva, che si innalza soltanto con il sapere filosofico. Ne segue che la salvezza piena non è affidata a una pratica che chiunque possa compiere, bensì a un percorso che richiede studio e che pochi raggiungono davvero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

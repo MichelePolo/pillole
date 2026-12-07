@@ -32,6 +32,8 @@ image:
   article: en:Word embedding
   bg: "#ffffff"
   subject: Word embedding
+deep: "Le analogie tra parole funzionano come un test silenzioso: se la relazione tra uomo e programmatore porta alla casalinga per la donna, il vettore ha registrato un'associazione che nessuno ha scritto esplicitamente. Il sessismo qui non è una scelta del sistema, ma una proprietà dei testi da cui è partito. Per questo le applicazioni che usano questi vettori, dall'analisi del sentiment al ranking dei documenti, ereditano lo stesso sbilanciamento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.644Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Histoires_prodigieuses;_Histoire_d%27un_prestre..._WMS_136_Wellcome_L0025557.jpg
   article: en:Pierre Boaistuau
   subject: Pierre Boaistuau
+deep: "Un mostro disegnato in un libro del Cinquecento porta con sé il timore di chi lo guarda: la lettura di Chadbourne suggerisce che un dettaglio come la corona del diavolo non fosse decorativo ma polemico. Questo cambia il modo di leggere le meraviglie, che vanno interpretate come documenti della società che le ha prodotte. Per chi studia la letteratura di viaggio, significa chiedersi cosa il testo voleva dire ai suoi lettori prima ancora di cosa descriveva."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.404Z

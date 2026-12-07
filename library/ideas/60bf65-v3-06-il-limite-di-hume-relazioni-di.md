@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.33
   subject: David Hume
+deep: Il confine tracciato qui separa ciò che si scopre col solo pensiero da ciò che dipende da come va il mondo. Ne segue che una dimostrazione può garantire una verità di geometria, ma non dice nulla sull'esistenza di qualcosa, perché il contrario di un fatto resta pensabile senza contraddizione. Chi legge Locke come se ammettesse già questa separazione rischia di attribuirgli una prova dell'esistenza di Dio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.371Z

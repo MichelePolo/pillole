@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Red_wolf_(4531335218).jpg
   article: en:Red wolf
   subject: Canis lupus rufus
+deep: "Il metodo sposta l'effetto dalla caccia alla riproduzione: l'animale resta sul territorio, ma non lascia discendenti. Così il territorio è occupato senza che nascano nuove cucciolate ibride, e il flusso genetico si ferma alla fonte. Il dato del 4 per cento dice che il passaggio di geni è stato contenuto, non azzerato. Resta però una condizione sociale: il metodo regge solo se chi vive nella zona accetta di lasciare quegli animali tranquilli."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.150Z

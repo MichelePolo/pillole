@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rongo_Analects_02.jpg
   article: en:Analects
   subject: Dialoghi (Confucio)
+deep: "Confucio ritiene più efficace il governo fondato sull'esempio morale di chi comanda, più della legge e della minaccia della punizione. La legge può ottenere obbedienza, ma non produce una vera coscienza morale: la differenza sta nell'origine dell'ordine. Chi governa con la virtù viene obbedito anche quando la forza non si vede, perché l'obbedienza non dipende più dalla sorveglianza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.064Z

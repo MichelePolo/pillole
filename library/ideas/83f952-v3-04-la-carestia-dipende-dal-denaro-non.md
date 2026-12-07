@@ -33,6 +33,8 @@ image:
     x: 0.5
     y: 0.35
   subject: Annalee Newitz
+deep: Newitz sostiene che la fame si decide spesso prima dei campi, nel portafoglio di chi deve comprare il cibo. Un ecosistema fragile e poco diversificato aumenta il rischio, ma il rischio diventa carestia soprattutto per chi non può permettersi alternative. La domanda sulla sopravvivenza collettiva si sposta così dal clima alla distribuzione del reddito, e richiede risposte economiche oltre che ambientali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

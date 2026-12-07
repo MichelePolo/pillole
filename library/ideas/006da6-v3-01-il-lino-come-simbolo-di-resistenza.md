@@ -25,6 +25,8 @@ image_subjects:
   - it:Tassa sul tè
   - it:Rivoluzione americana
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Nelle colonie il boicottaggio non passava solo dai comizi: entrava nei gesti di ogni giorno, nel guardaroba e nella dispensa. Un abito di lino fatto in casa diceva da chi era stato prodotto e contro chi si schierava, senza bisogno di parole. Così la protesta contro una tassa poteva coinvolgere chi non combatteva, e la politica si misurava anche in ciò che si indossava."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.209Z

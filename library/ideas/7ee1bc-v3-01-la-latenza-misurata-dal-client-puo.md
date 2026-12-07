@@ -24,6 +24,8 @@ image_subjects:
   - en:Latency (engineering)
   - en:Linux kernel
 image_miss: "voce senza immagine libera: en:Latency (engineering), e voce senza immagine libera: it:Latenza · licenza non ammessa (Attribution): Tux.svg"
+deep: Un allarme costruito solo sui dati del server misura una parte del percorso e tace sul resto. La differenza tra i due valori, nel caso descritto, indica che il tempo perso nello stack di rete e del kernel può diventare la componente dominante della lentezza percepita. Per questo la misura va fatta anche dal lato del client, dove si trova davvero l'utente, soprattutto quando il carico aumenta e i numeri del server sembrano rassicuranti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.261Z

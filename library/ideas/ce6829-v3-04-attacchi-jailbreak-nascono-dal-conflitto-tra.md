@@ -22,6 +22,8 @@ image_subjects:
   - en:Large language model
   - en:Adversarial machine learning
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning"
+deep: "La debolezza ha due origini distinte: un modello che obbedisce bene può essere spinto contro la propria regola di sicurezza, e una protezione costruita su certi linguaggi o formati può lasciare scoperti gli altri. Difendersi da uno dei due fronti non chiude automaticamente l'altro, perché le cause sono diverse e richiedono controlli separati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.878Z

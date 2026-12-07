@@ -22,6 +22,8 @@ quiz:
   a: Perché i modelli non ragionano bene su come variare gli input per far emergere i bug, e la loro copertura è spesso scarsa.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il confronto tra tecniche mostra che un metodo più semplice può rendere meglio di uno più sofisticato. Il fuzzing, cioè l'invio di input generati a caso, tende a trovare più errori con meno falsi positivi rispetto a chiedere a un modello di cercarli. La variabilità dei modelli fa sì che una singola richiesta possa riuscire, ma in media vince il metodo casuale. Anche i fuzzer scritti da un modello coprono poco, perché non sanno variare gli input in modo efficace.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.806Z

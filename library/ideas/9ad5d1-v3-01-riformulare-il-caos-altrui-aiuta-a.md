@@ -22,6 +22,8 @@ image_subjects:
   - it:Ascolto attivo
   - en:Active listening
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Un discorso confuso non è necessariamente privo di ordine: spesso l'ordine esiste ma si nasconde nel passaggio dalla voce alla scrittura, che costringe a mettere le frasi una dopo l'altra e a vedere quali si reggono a vicenda. Chi ascolta una persona in difficoltà, dunque, può trattare le sue parole come un testo da ricostruire, cercando la trama prima di giudicarne la coerenza, e accorgersi che il tono e le pause portano spesso più senso del lessico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.471Z

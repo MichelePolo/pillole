@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Image_of_a_ghost,_produced_by_double_exposure_in_1899.jpg
   article: it:Fantasma
   subject: Fantasma
+deep: "Il lutto fallito cambia il senso dell'infestazione: il dolore non si chiude perché qualcosa di possibile non è mai stato vissuto. Ne discende che il fantasma non va liquidato come superstizione, ma letto come sintomo di un'alternativa rimasta senza forma. Chi si sente perseguitato da un'epoca passata potrebbe in realtà percepire la mancanza di un domani credibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.537Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Carbon_intensity_electricity,_World,_2024_(cropped).svg
   article: en:Emission intensity
   subject: Fattore di emissione
+deep: Un indicatore è un'osservazione insieme a una definizione, e cambiando la definizione cambia anche il verdetto, senza che nulla nel mondo sia cambiato. Includere il cemento e togliere alcuni usi dei combustibili fossili sposta il conto in modo sostanziale. Per leggere un dato di questo tipo conviene controllare quale perimetro sia stato usato nel tempo, prima di giudicare l'andamento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.799Z

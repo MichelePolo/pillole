@@ -33,6 +33,8 @@ image:
   article: it:Neurone
   bg: "#ffffff"
   subject: Neurone
+deep: "Una classificazione dei neuroni funziona finché non arrivano cellule che non ci stanno dentro. Quando le due sottoclassi usate dagli anni Novanta vengono sfumate da tipi ibridi, il problema non è solo tassonomico: cambia anche quali esperimenti sembrano confrontabili. Trattare una tassonomia come provvisoria significa leggerla come un'ipotesi di lavoro, da rivedere quando i dati cambiano, e non come un inventario chiuso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

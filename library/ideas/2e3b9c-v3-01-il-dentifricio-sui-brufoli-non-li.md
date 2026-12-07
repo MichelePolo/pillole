@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg
   article: it:Dentifricio
   subject: Dentifricio
+deep: Il dentifricio è pensato per i denti, e questo spiega perché sulla pelle non fa ciò che si spera. Il suo effetto di asciugare la superficie non raggiunge il follicolo ostruito né l'infiammazione sottostante. Quando un brufolo si riduce da solo dopo il picco, chi ha applicato il dentifricio in quel momento tende ad attribuire al prodotto un miglioramento che sarebbe comunque arrivato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.637Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Rete neurale convoluzionale
   - en:Visual cortex
 image_miss: "voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale · voce senza immagine libera: it:Rete neurale convoluzionale, e voce senza immagine libera: en:Convolutional neural network · immagine troppo piccola (256 px): Brodmann_areas_17_18_19.png"
+deep: Migliorare in un compito e somigliare al cervello sono due traguardi distinti. Più un modello diventa bravo a riconoscere oggetti, più può allontanarsi dalle risposte neurali, come se seguisse una strada propria. Da qui la scelta di addestrarlo direttamente sulle registrazioni, soprattutto nelle fasi intermedie della visione, dove il confronto con il cervello è più diretto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.354Z

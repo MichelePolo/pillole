@@ -20,6 +20,8 @@ quiz:
   a: Perché ciò che non si concretizza rende l'esistenza accettabile, sottraendola all'imperativo del successo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Letta così, la rinuncia smette di essere una mancanza e diventa uno spazio in cui ciò che non si realizza rende la vita accettabile sul piano estetico e filosofico. In una cultura che fa del successo l'unico orizzonte di senso, ogni passo indietro viene vissuto come sconfitta, e ritirarsi dalla corsa alla visibilità resta senza valore. È una tesi dell'autrice della recensione, ripresa da un'intervista a Francesca Valente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.394Z

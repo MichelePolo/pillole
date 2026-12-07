@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Genetic genealogy
 image_miss: "voce senza immagine libera: en:Genetic genealogy"
+deep: Un test genetico misura frammenti di DNA, non rapporti sociali. Un'ascendenza lontana può comparire in un risultato senza che esista alcun legame con una comunità né con una famiglia che la trasmetta. Nella maggior parte dei gruppi tribali il criterio resta la parentela, non la percentuale genetica. Chi confonde i due piani scambia una traccia biologica per un'appartenenza che si costruisce nelle relazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.140Z

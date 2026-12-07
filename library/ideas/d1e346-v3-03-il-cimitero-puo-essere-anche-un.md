@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_entr%C3%A9e_principale_01.jpg
   article: it:Cimitero di Père-Lachaise
   subject: Cimitero di Père-Lachaise
+deep: "Il cimitero come paesaggio cambia la domanda da porsi davanti a una tomba: non solo come ricordare i morti, ma dove possono stare i vivi. Lo spazio suburbano o rurale sostituisce il memento mori dei cortili medievali con un'idea di riposo e rinnovamento. Il commento di un visitatore dell'epoca, che parlava di un giardino capace di far desiderare la morte, mostra quanto il progetto puntasse sul sentimento di chi guardava."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

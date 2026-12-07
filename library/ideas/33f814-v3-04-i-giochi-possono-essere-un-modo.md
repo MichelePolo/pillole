@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Avventura_nel_castello.jpg
   article: it:Avventura testuale
   subject: Avventura testuale
+deep: "Se la filosofia si affida solo al testo lineare, alcune cose restano difficili da mostrare, come il modo in cui una scelta cambia percezione man mano che la si compie. Un artefatto interattivo può far provare quella esperienza invece di descriverla. L'autore non propone di abbandonare la scrittura, ma di non considerarla l'unico veicolo possibile per il pensiero: è una questione di mezzi, non di gerarchia tra media."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.081Z

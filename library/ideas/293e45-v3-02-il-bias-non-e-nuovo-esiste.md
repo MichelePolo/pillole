@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
   article: en:Automation
   subject: Automazione
+deep: Il machine learning non ha inventato i pregiudizi nei sistemi automatici, li ha resi più evidenti. Prima di questi modelli, anche le regole scritte a mano e i dizionari integrati potevano trasmettere preferenze nascoste. Conviene quindi cercare un criterio generale per il software, non una cura valida solo per l'IA. Se il problema è vecchio, anche le soluzioni devono riguardare ogni programma che prende decisioni al posto di una persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.660Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg
   article: it:Computer quantistico
   subject: Computer quantistico
+deep: Chi immagina il quantum come una versione più veloce di ogni computer rischia di sovrastimarne l'uso quotidiano. Limitarlo a simulazioni chimiche, ottimizzazione e certi algoritmi crittografici significa che la maggior parte delle decisioni informatiche di un'azienda resta sugli strumenti attuali, e che l'attenzione va distribuita con criterio, senza inseguire una rivoluzione generale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.697Z

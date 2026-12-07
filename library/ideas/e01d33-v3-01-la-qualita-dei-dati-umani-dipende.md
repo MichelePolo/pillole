@@ -23,6 +23,8 @@ image_subjects:
   - en:Data annotation
   - it:Dati
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se i dati annotati da persone nascono da più fasi, un errore in una qualsiasi di esse si trascina fino al risultato finale. Progettare il compito, scegliere e formare gli annotatori, raccogliere e aggregare le risposte: ogni passaggio incide sulla qualità. Ne segue che la cura dei dettagli non è un lavoro preliminare da sbrigare in fretta, ma una parte del prodotto. Eppure, nota l'autrice, si preferisce spesso concentrarsi sui modelli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.783Z

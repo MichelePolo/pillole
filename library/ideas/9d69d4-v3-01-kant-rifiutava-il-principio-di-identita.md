@@ -33,6 +33,8 @@ image:
     x: 0.46
     y: 0.3
   subject: Immanuel Kant
+deep: "Per Kant due oggetti possono avere tutte le proprietà interne uguali e distinguersi comunque per la posizione che occupano nello spazio. Leibniz, al contrario, sosteneva che due cose non possano essere identiche sotto ogni aspetto interno. Kant respingeva il principio perché lo riteneva fondato su una confusione: le proprietà dei concetti venivano trattate come se valessero anche per gli oggetti percepiti, che sono sempre collocati nello spazio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.129Z

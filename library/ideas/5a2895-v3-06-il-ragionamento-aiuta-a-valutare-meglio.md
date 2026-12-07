@@ -35,6 +35,8 @@ image:
     x: 0.82
     y: 0.62
   subject: Dan Sperber
+deep: "Secondo Mercier e Sperber, citati nel testo, il ragionamento servirebbe prima di tutto a valutare le ragioni altrui e a proteggersi dalle informazioni non vagliate. Ne discende una conseguenza pratica: un errore che sfugge a chi lo commette può essere colto subito da un interlocutore. Il confronto diventa quindi un correttivo, più che un passatempo, perché affida la verifica a chi non è coinvolto nella stessa idea."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.075Z

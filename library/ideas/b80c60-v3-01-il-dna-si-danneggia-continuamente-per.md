@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png
   article: en:DNA
   subject: DNA
+deep: Pensare al danno come a un'eccezione porta a immaginare il DNA come un oggetto fragile da proteggere e basta. Invece la molecola lavora di continuo a contatto con sostanze reattive, quindi le lesioni fanno parte del suo funzionamento ordinario. Ne segue che la riparazione non è un intervento occasionale, ma un'attività costante senza la quale la cellula non potrebbe mantenere la propria informazione nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.235Z

@@ -35,6 +35,8 @@ image:
     x: 0.52
     y: 0.13
   subject: Cesarismo
+deep: "Un potere di questo tipo non nasce da un consenso largo: si regge sulla fragilità della forza progressista avversaria e su una repressione che entra nella vita di tutti i giorni. Da qui la differenza tra un sistema di polizia e uno militare: il primo controlla il tessuto sociale in modo capillare, il secondo interviene in modo puntuale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

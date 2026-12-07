@@ -23,6 +23,8 @@ image_subjects:
   - it:Giustizia retributiva
   - en:Retributive justice
 image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
+deep: "Il limite qui non è morale ma conoscitivo: anche se si accetta che la colpa meriti una pena, nei casi concreti sappiamo poco dei fatti che la rendono reale. La teoria può essere corretta in astratto e tuttavia produrre condanne ingiuste, perché l'accertamento della responsabilità è fragile. La questione si sposta quindi dai principi alle prove, e chi difende la retribuzione deve dire come affrontare questa incertezza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.980Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Jaegwon Kim
   - it:Epistemologia naturalizzata
 image_miss: "voce inesistente: it:Jaegwon Kim · voce inesistente: it:Epistemologia naturalizzata"
+deep: Se la giustificazione scompare, non resta una versione più scientifica della stessa disciplina, ma qualcosa di diverso. Sapere che una credenza è vera non basta a distinguere un'opinione fortunata da una conoscenza, perché la differenza passa per le ragioni che la sostengono. Descrivere come si forma una credenza dice che cosa accade nella mente, non se meriti di essere accettata.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

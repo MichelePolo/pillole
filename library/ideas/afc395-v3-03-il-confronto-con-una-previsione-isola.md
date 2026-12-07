@@ -26,6 +26,8 @@ image_subjects:
   - en:Machine learning
   - en:Causal inference
 image_miss: "voce senza immagine libera: en:Counterfactual conditional · en:Machine learning: immagine già usata da 3 idee · voce senza immagine libera: en:Causal inference"
+deep: Il metodo stima ciò che sarebbe accaduto senza l'evento, partendo dai dati mensili precedenti, e attribuisce lo scarto tra previsto e osservato all'evento stesso. Questa attribuzione regge solo se nessun altro fatto concomitante ha prodotto lo stesso effetto, un'assunzione da tenere presente. Il vantaggio è non dover trovare un'area di confronto rimasta fuori dalla notizia, cosa difficile quando l'attenzione riguarda tutto il Paese. Lo schema vale per qualsiasi evento che colpisca insieme un'intera popolazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.056Z

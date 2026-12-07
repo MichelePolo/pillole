@@ -24,6 +24,8 @@ image_subjects:
   - en:Synthetic data
   - en:Algorithmic trading
 image_miss: "voce senza immagine libera: en:Synthetic data · voce senza immagine libera: en:Algorithmic trading"
+deep: Un simulatore di prezzi permette di provare strategie di trading senza pagare il costo di ogni prova sul mercato. Il modello viene dalla robotica, dove i controllori imparano in ambienti simulati e poi vengono rifiniti con esperimenti costosi. La conseguenza è che i dati reali diventano una risorsa scarsa da spendere solo alla fine, e la qualità del simulatore decide quanto la fase preliminare valga davvero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.747Z

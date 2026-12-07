@@ -24,6 +24,8 @@ image_subjects:
   - it:Conferenza di Santa Marta
   - en:Santa Marta conference on transitioning away from fossil fuels
 image_miss: "voce inesistente: it:Conferenza di Santa Marta · voce inesistente: en:Santa Marta conference on transitioning away from fossil fuels"
+deep: Il consenso preventivo, libero e informato delle comunità riguarda chi vive vicino a un impianto fossile da dismettere o a una rinnovabile da costruire. Se il principio fosse applicato sul serio, le decisioni non resterebbero nelle mani dello Stato, lontane dalla trasparenza. Le popolazioni più esposte, spesso indigene, otterrebbero così un margine reale di negoziazione sul proprio territorio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.227Z

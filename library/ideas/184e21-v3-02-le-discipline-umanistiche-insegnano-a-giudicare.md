@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.28
   subject: Metodo socratico
+deep: "Il pensiero critico, nella descrizione di Franke, non consiste nel possedere molte nozioni ma nel saper formulare domande pertinenti. La differenza è concreta: chi ha imparato a chiedere prima di concludere cambia il modo in cui legge una notizia, un'istituzione o una decisione personale. Il richiamo a Socrate colloca questa abitudine in una tradizione molto antica, e la tesi che ne discende è che il metodo umanistico sia utile ben oltre l'università."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.126Z

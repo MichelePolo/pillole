@@ -25,6 +25,8 @@ image_subjects:
   - it:Domino (matematica)
   - it:Matematica ricreativa
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: "La dimostrazione per colorazione mostra perché il problema è impossibile senza ricalcolare ogni configurazione. Ogni tassello occupa due caselle adiacenti, quindi un colore per uno: il conteggio squilibrato basta a chiudere la questione. Chi impara la matematica da questi passaggi capisce che una buona prova è quella che rivela la struttura, non quella che esaurisce i casi."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.446Z

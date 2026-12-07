@@ -36,6 +36,8 @@ image:
     x: 0.53
     y: 0.42
   subject: Kṛṣṇa
+deep: Scambiarsi gli abiti toglie al rapporto amoroso ogni ruolo fisso, e questo cambia il modo di leggere l'amore. Secondo l'autrice, il gesto esprime il desiderio di comprendere l'altro fino in fondo, rifiutando la differenza imposta dalle convenzioni. Rispetto all'ideale di Rāma e Sītā, legato a costanza e fedeltà, questa immagine presenta una passione che nessun limite sociale riesce a contenere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.656Z

@@ -39,6 +39,8 @@ image:
     x: 0.51
     y: 0.53
   subject: Thomas Nagel
+deep: "Se il reddito di mercato dipende già da regole come quelle sulla proprietà, non può servire da punto neutro per giudicare le tasse: sarebbe come valutare una partita con il punteggio che le regole stesse hanno assegnato. Il vantaggio dell'argomento sta nel fatto che non richiede di scegliere prima tra egualitarismo, utilitarismo o altre teorie. Chi lo rifiuta deve indicare un'altra base indipendente da cui partire per giudicare il fisco."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.536Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Carbon tax
   - it:Gettito fiscale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se il totale incassato resta uguale, il prezzo relativo di un bene rispetto a un altro può comunque cambiare, e con lui la convenienza a produrre o consumare in un modo anziché in un altro. Chi dipende da una tecnologia più inquinante sente quindi il peso di un rincaro anche quando il gettito non cresce. Spostare il carico significa trasferirlo da qualcuno a qualcun altro, e chi paga di più in un settore lo percepisce come un aumento, anche se nel complesso nulla è stato aggiunto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.649Z

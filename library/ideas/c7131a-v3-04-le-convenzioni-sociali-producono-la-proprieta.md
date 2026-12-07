@@ -24,6 +24,8 @@ image_subjects:
   - en:Social contract
   - it:David Hume
 image_miss: "immagine troppo pesante anche in WebP (446328 byte): https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/960px-Leviathan_frontispiece_cropped_British_Library.jpg · it:David Hume: immagine già usata da un'idea della stessa fonte"
+deep: Il rispetto della proprietà può nascere spontaneamente, come esito di accordi tra persone che cercano vantaggi reciproci. Chi viola la regola perde l'accesso alla cooperazione, e questa esclusione è la sanzione che la mantiene in vita. Così la giustizia coincide con il rispetto della convenzione, mentre parole come furto non hanno senso prima che la convenzione esista. Questa genesi non impedisce di approvarla moralmente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.600Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
   article: it:Impressione, levar del sole
   subject: Impressione, levar del sole
+deep: Un giudizio ostile può diventare un'etichetta stabile, e l'impressionismo lo mostra con precisione. Leroy voleva schernire un quadro che sembrava incompiuto, eppure il gruppo finì per riconoscersi in quel nome. Ne deriva che la storia dell'arte conserva spesso le definizioni nate fuori dagli artisti stessi, con il loro carico di scherno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.240Z

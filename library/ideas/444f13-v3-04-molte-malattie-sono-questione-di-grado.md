@@ -31,6 +31,8 @@ image:
   article: it:Ipertensione arteriosa
   bg: "#ffffff"
   subject: Ipertensione arteriosa
+deep: Se l'ipertensione essenziale differisce dalla normalità per quantità e non per natura, la malattia non è una soglia netta ma un punto su una scala continua. Il ragionamento medico, abituato a distinguere presente e assente, fatica ad accettarlo, eppure la stessa prospettiva si è rivelata utile per il cancro e per il rischio di ictus e infarto legato alla pressione. La classificazione, quindi, dovrebbe descrivere gradi oltre che categorie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.438Z

@@ -21,6 +21,8 @@ image_subjects:
   - it:Sindrome di Ehlers-Danlos
   - it:Tessuto connettivo
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il tessuto connettivo sostiene tendini, legamenti, cartilagine e ossa, quindi un suo difetto non colpisce un solo organo. Questo spiega perché la flessibilità in eccesso si accompagni a instabilità e a una stanchezza che sembra sproporzionata. Nella POTS il problema sta invece nella regolazione della circolazione, e per questo l'ipermobilità vi ha un ruolo marginale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.040Z

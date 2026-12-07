@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
   article: en:Quality control
   subject: Controllo della qualità
+deep: Se la stessa azienda, con gli stessi processi e incentivi, ottiene tassi di difetti diversi nei suoi stabilimenti in paesi differenti, le regole non bastano a spiegare il divario. Ne segue che chi vuole ridurre i guasti solo cambiando procedure o premi lavora su una leva incompleta. Il modo quotidiano in cui le persone svolgono il lavoro entra nel conto, anche se è più difficile da modificare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

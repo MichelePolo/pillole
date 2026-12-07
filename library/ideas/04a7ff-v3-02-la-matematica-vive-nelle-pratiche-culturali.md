@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kalaha1.jpg
   article: it:Etnomatematica
   subject: Etnomatematica
+deep: "Studiare la matematica dentro una pratica significa guardare la forma prima della teoria: un ordine geometrico si riconosce nel modo in cui si traccia, si ripete e si trasmette. Il caso dei kolam, con la loro struttura geometrica complessa, mostra che il sapere matematico può trovarsi dentro un gesto ordinario. Ne discende che la geometria non è solo un oggetto di scuola, ma un sapere già presente nelle case, anche in chi non si considera un matematico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.596Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
   article: en:Redundancy (engineering)
   subject: Ridondanza (ingegneria)
+deep: "La ridondanza sembra una garanzia, ma ha una durata: ogni copia di riserva può guastarsi a sua volta, e prima o poi finisce. Per questo un progetto robusto non basta a tenere in vita un sistema complesso per decenni. Conta anche la capacità di individuare il problema e spostare le funzioni su ciò che resta, un'attività che si svolge nel tempo e non solo al momento del lancio. La durata dipende così dall'uso successivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.394Z

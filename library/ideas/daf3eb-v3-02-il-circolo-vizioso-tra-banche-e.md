@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eurozone_map_2026.png
   article: it:Zona euro
   subject: Zona euro
+deep: "Le banche custodiscono i titoli pubblici del proprio paese, quindi il loro bilancio dipende dal debito sovrano. Quando un salvataggio bancario pesa sul bilancio pubblico, il circolo si chiude. Per questo, secondo l'autore, una riforma che tratti separatamente i due problemi non basta: finché il legame resta, l'area euro resta esposta a crisi che passano dall'una all'altra."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.669Z

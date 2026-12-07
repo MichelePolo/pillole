@@ -23,6 +23,8 @@ image_subjects:
   - en:Individualism
   - it:Diritti umani
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se un diritto è una pretesa di non interferenza, la sua violazione ha una forma precisa: qualcuno ti impedisce di agire con la forza o con l'inganno. Questo chiarisce perché il diritto alla vita non possa obbligare altri a mantenerti. Chi confonde il diritto con la garanzia di un risultato finisce per chiedere agli altri un dovere che nessuno ha assunto, e la libertà di ciascuno si restringe per fare spazio a quella richiesta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

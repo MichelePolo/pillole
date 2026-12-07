@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dart-poster3.jpg
   article: en:Double Asteroid Redirection Test
   subject: Double Asteroid Redirection Test
+deep: "Il risultato rovescia l'idea che la traiettoria di un corpo celeste sia fuori dalla portata umana: un impatto a circa 6 km al secondo ha accorciato di circa 33 minuti il periodo orbitale della piccola luna Dimorphos. Anche il pennacchio di detriti, esteso per diecimila chilometri, mostra quanto materiale l'urto abbia spostato. È un fatto concreto per la difesa planetaria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.982Z

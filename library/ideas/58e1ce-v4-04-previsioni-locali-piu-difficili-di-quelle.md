@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intelligenter_zaehler-_Smart_meter.jpg
   article: en:Smart meter
   subject: Contatore intelligente
+deep: "A livello nazionale o regionale le variazioni dei singoli impianti tendono a compensarsi, perché l'aggregazione smorza gli scarti. Su un singolo trasformatore o su una sezione di rete questo effetto si indebolisce: pesano il fotovoltaico di quartiere, gli accumuli, le ricariche delle auto elettriche e le abitudini dei clienti. Per questo previsione e stima dello stato andrebbero progettate insieme, e la scelta di dove installare nuovi misuratori dovrebbe seguire la stessa logica."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.933Z

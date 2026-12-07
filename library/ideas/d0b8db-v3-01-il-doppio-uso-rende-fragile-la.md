@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Monza-Ospedale-San-Gerardo-nuovo.jpg
   article: it:Ospedale
   subject: Ospedale
+deep: La protezione speciale degli ospedali convive con una definizione di obiettivo militare abbastanza ampia da includere un edificio civile che svolga anche una funzione militare. Quando il doppio uso viene riconosciuto, la funzione militare prevale sulla tutela civile. La conseguenza indicata dall'autore è che basta sospettare la presenza di un comando in un ospedale perché l'edificio diventi un bersaglio, e così i civili che vi si trovano vengono esposti al pericolo. Il divario tra la regola scritta e il modo in cui viene applicata è dunque il nodo centrale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.923Z

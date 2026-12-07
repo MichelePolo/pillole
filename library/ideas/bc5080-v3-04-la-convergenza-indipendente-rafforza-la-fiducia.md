@@ -34,6 +34,8 @@ image:
   article: en:Messier 87
   bg: "#0d0e0e"
   subject: Galassia Virgo A
+deep: "Quando due percorsi indipendenti portano allo stesso esito, l'errore dovuto alle ipotesi di partenza diventa meno probabile, perché ciascun metodo avrebbe potuto sbagliare in modo diverso. Nel caso di M87 la stessa struttura ad anello emerge senza che le due ricostruzioni si appoggino l'una sull'altra. Questo conta anche per chi osserva da fuori: una conclusione sostenuta da strade diverse regge meglio di una sola verifica ripetuta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.269Z

@@ -33,6 +33,8 @@ image:
   article: en:Voyager program
   bg: "#010200"
   subject: Programma Voyager
+deep: "Un software riscrivibile a distanza cambia il senso di un guasto: ciò che in un satellite con circuiti fissi sarebbe irreparabile, qui può diventare una nuova sequenza di comandi. Chi lavora alla missione non deve soltanto prevedere gli imprevisti, ma può rispondere anche quando sono già accaduti, a miliardi di chilometri. È la differenza tra un oggetto che esegue un programma e un sistema che si può correggere nel tempo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

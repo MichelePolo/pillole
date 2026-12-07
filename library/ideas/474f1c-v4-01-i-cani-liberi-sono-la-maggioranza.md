@@ -34,6 +34,8 @@ image:
     x: 0.17
     y: 0.17
   subject: Canis lupus familiaris
+deep: Il dato sposta il cane fuori dal salotto e lo colloca nelle strade, nei campi e nei margini delle città. Chi pensa alle politiche per i cani, ai veterinari o alle leggi sull'anagrafe parte spesso da un animale che ha un proprietario identificabile. Se la maggior parte dei cani vive senza supervisione, quelle categorie descrivono solo una parte del problema, e le decisioni pubbliche devono tenerne conto.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.911Z

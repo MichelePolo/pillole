@@ -23,6 +23,8 @@ image_subjects:
   - it:Allegoria
   - it:Fëdor Dostoevskij
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Dostoevskij descrive il romanzo come allegoria della società contemporanea, ma il testo rifiuta una lettura simbolica troppo netta. La scena dell'icona spezzata viene prima negata come allegorica e poi riconosciuta come tale, e questo oscillare è il tratto più interessante. Un'allegoria che non si riduce a un messaggio lascia aperto il destino della ricerca di identità personale e nazionale. Chiedersi perché il libro resista all'interpretazione aiuta a capire la sua forza anche oggi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.980Z

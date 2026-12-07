@@ -25,6 +25,8 @@ image_subjects:
   - en:Critical thinking
   - it:Intelligenza artificiale
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Verificare richiede attenzione, e un sistema che di solito ha ragione rende poco conveniente controllarlo ogni volta. Così l'errore residuo viene intercettato via via più raramente, proprio perché il controllo si riduce gradualmente. Negli studi richiamati nel testo, più fiducia nell'output si accompagna a meno pensiero critico, mentre chi si sente più capace tende a verificare di più. Si tratta di una tendenza osservata nei dati, non di una legge.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.781Z

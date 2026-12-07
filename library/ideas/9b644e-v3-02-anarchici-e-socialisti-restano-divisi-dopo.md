@@ -34,6 +34,8 @@ image:
     x: 0.51
     y: 0.34
   subject: Pëtr Alekseevič Kropotkin
+deep: "Un'esclusione scritta in un documento non basta a tenere separati due movimenti: alcuni anarchici rientrarono come rappresentanti sindacali, e il contrasto esplose proprio lì, al congresso di Londra del 1896. La divisione che ne seguì non nacque da un unico atto, ma da scontri ripetuti che si sedimentarono. Ne deriva che le regole di un'organizzazione contano meno delle strade che gli attori trovano per aggirarle."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.113Z

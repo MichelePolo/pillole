@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Mandrillus_sphinx_(alpha_male).jpg
   article: en:Dominance hierarchy
   subject: Gerarchia di dominanza (zoologia)
+deep: "Un modello del rango costruito su una colonia perde gran parte della capacità predittiva su un'altra. Ne segue che i segnali di dominanza non hanno un significato fisso: lo stesso gesto può voler dire cose diverse a seconda del gruppo. Per chi studia il comportamento animale questo pesa sul metodo, perché un modello generale non può essere trasferito tra gruppi senza essere adattato. La generalizzazione richiede di conoscere il contesto in cui i dati sono stati raccolti."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.167Z

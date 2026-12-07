@@ -33,6 +33,8 @@ image:
     x: 0.47
     y: 0.11
   subject: Canon (basic principle)
+deep: "Il lettore occidentale ha ricevuto per decenni una letteratura già spiegata, mentre quello africano ha dovuto colmare da solo le distanze. Non corsivare una parola inglese in un romanzo multilingue sposta la fatica dal lettore al testo: è una scelta che dice da dove si guarda. Chi decide ciò che è spiegato stabilisce anche quale parte del mondo resta al centro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.678Z

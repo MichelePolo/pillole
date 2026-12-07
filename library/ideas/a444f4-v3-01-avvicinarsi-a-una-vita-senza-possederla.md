@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.4
   subject: Ingeborg Bachmann
+deep: "Il ritratto di una persona reale resta incompleto per definizione, e il film lo ammette invece di nasconderlo. Per chi racconta una vita altrui, la fedeltà non coincide con l'imitazione: significa lasciare visibile lo scarto tra l'attrice e la persona raccontata. Questo cambia il criterio con cui giudicare un film biografico. Non basta chiedersi se l'attrice assomigli alla protagonista, bisogna vedere se la rappresentazione sa dichiarare ciò che non può contenere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.383Z

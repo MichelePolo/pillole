@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Mort_du_fossoyeur.jpg
   article: it:Simbolismo
   subject: Simbolismo
+deep: "Un paesaggio può sembrare neutro e contenere invece un riferimento a una nazione privata di uno Stato. La lettura politica non sta in un simbolo dichiarato, ma nel modo in cui il bosco è costruito, con tronchi verticali e luce filtrata. Ne discende un criterio utile: davanti a un paesaggio ottocentesco conviene chiedersi quale condizione storica quell'immagine possa aver portato con sé, anche quando non lo dice."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.182Z

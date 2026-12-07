@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Christine_de_pisan.jpg
   article: it:Christine de Pizan
   subject: Christine de Pizan
+deep: "Il caso mostra un legame concreto tra mestiere e autonomia: vivere di scrittura, per una donna di quel tempo, era un'eccezione, e questa indipendenza economica le diede il margine per trattare. Quando il figlio fu trattenuto in Inghilterra, la penna fu lo strumento con cui ottenne il ritorno, al prezzo di alcuni manoscritti. Qui la parola scritta non è retorica, ma capacità di produrre un risultato materiale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.877Z

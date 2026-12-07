@@ -24,6 +24,8 @@ warnings:
   - corpo di 59 parole (60-120)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Se ogni risposta va letta, corretta e collegata al resto del lavoro, il tempo risparmiato su alcune operazioni riappare nella revisione. Il carico non sparisce, cambia forma: da produzione a controllo. Chi usa lo strumento deve quindi giudicare i risultati, riconoscere gli errori e ricostruire il ragionamento che l'output non mostra. Il conto va fatto sull'intero processo, non sul singolo passaggio accelerato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.936Z

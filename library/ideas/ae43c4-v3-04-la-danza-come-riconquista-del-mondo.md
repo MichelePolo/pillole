@@ -36,6 +36,8 @@ image:
     x: 0.57
     y: 0.27
   subject: Sinfonia n. 5 (Mahler)
+deep: Qui il corpo e il suono diventano un modo di dire ciò che la parola degli adulti non permette di dire. Il principio è che, quando il linguaggio verbale chiude ogni spiegazione, altri linguaggi restano disponibili per ricostruire uno spazio proprio. Resta una tesi dell'autore sul film, non un dato indiscutibile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.659Z

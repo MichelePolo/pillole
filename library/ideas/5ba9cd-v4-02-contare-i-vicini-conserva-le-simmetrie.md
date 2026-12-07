@@ -32,6 +32,8 @@ image:
   article: en:Symmetry
   bg: "#ffffff"
   subject: Simmetria
+deep: Una regola che guarda soltanto quanti vicini ha una cella, senza badare a dove si trovano, non introduce direzioni privilegiate. Ne deriva che una configurazione simmetrica resta simmetrica anche dopo molte generazioni. Il disegno che nasce da un segno più mantiene quindi rotazione e specchio, e questo spiega l'ordine visibile nei quadrati di Granny Life in ogni fase della loro evoluzione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.990Z

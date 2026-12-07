@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Acropolis_and_agora_of_Athens.jpg
   article: it:Sofistica
   subject: Sofistica
+deep: Distinguere le tre forme serve a porre domande precise a ogni discorso pubblico. Chi parla rivendica il diritto di farlo per nascita, oppure per una competenza appresa e messa al servizio della città, oppure da una posizione di estraneità che rifiuta le distanze. La retorica plebea, con insulto e parodia, mostra che la parola può essere un'arma anche senza credenziali. Conta quindi da dove viene la voce e a nome di chi parla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.352Z

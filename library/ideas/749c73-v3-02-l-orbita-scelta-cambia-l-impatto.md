@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Starlink_Logo_2024.svg
   article: it:Starlink
   subject: Starlink
+deep: "Il numero dei satelliti non basta a definire il danno per l'astronomia: conta anche la forma dell'orbita, perché questa stabilisce in quali ore della notte i corpi in movimento compaiono davanti agli strumenti. Un'orbita vicina alla linea tra giorno e notte produce effetti diversi da una inclinata, e la scelta ricade quindi sia sugli ingegneri sia sugli scienziati. Chi progetta una costellazione decide così anche quanto il cielo osservato ne risentirà, prima ancora di mettere in orbita il primo modulo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.127Z

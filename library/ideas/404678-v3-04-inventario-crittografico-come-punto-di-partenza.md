@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PublicKeyCertificateDiagram_It.svg
   article: it:Certificato digitale
   subject: Certificato digitale
+deep: Prima di cambiare qualsiasi algoritmo bisogna sapere dove viene usato, e questo vale anche per componenti che nessuno considera crittografici, come una libreria di terze parti. Una distinta dei componenti crittografici, costruita come la distinta del software, rende visibili le dipendenze nascoste. Senza di essa le priorità restano supposizioni, e un sistema vulnerabile può passare inosservato per anni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.699Z

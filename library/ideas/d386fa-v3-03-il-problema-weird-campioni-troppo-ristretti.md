@@ -24,6 +24,8 @@ image_subjects:
   - it:Psicologia
   - en:Psychology
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se gli studi raccolgono quasi solo persone di società occidentali e ricche, le conclusioni sulla mente umana riguardano una minoranza anche quando sembrano generali. Aggiungere altri partecipanti dello stesso tipo non cambia questo limite, perché il problema sta nella provenienza del campione. Ne deriva un vuoto concreto: non sappiamo bene quanto la cognizione vari da una società all'altra, né quanto la cultura la plasmi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.111Z

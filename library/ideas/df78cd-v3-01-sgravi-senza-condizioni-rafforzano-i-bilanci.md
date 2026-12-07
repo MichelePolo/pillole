@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Banca_d%27Italia_-_panoramio_(2).jpg
   article: it:Banca d'Italia
   subject: Banca d'Italia
+deep: Lo studio sulla Decontribuzione Sud registra più redditività e liquidità per le imprese, ma nessun effetto misurabile su occupazione, salari o investimenti. Secondo gli autori il risparmio resta nei bilanci come margine finanziario e non diventa da solo nuovi posti di lavoro o progetti di lungo periodo. Per trasformarlo in crescita servono condizioni precise, altrimenti lo sgravio sostiene soprattutto la tenuta delle aziende.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.165Z

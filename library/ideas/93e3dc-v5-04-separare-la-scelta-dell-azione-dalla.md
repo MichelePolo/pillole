@@ -26,6 +26,8 @@ image_subjects:
   - en:Hado van Hasselt
   - en:Q-learning
 image_miss: "voce inesistente: en:Double Q-learning · voce inesistente: en:Hado van Hasselt · voce senza immagine libera: en:Q-learning, e voce senza immagine libera: it:Q-learning"
+deep: "Quando la stessa rete sceglie il massimo e ne stima il valore, il rumore delle stime viene selezionato insieme all'azione migliore, e il risultato è un valore gonfiato. Separare i due ruoli interrompe questo circolo: l'azione scelta da una rete riceve una stima dall'altra, che non ha subito la stessa selezione. Nella DQN basta quindi che la rete principale scelga e la target valuti, senza introdurre un'architettura nuova."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.167Z

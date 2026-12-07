@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CouplingVsCohesion.svg
   article: en:Coupling (computer programming)
   subject: Accoppiamento (informatica)
+deep: Sapere che un componente è noto e di provenienza chiara non dice ancora nulla sulla sua sicurezza. Una funzione vulnerabile può non comparire nel programma compilato, mentre un'interfaccia poco considerata può renderla raggiungibile. La valutazione, quindi, deve seguire il componente fino al prodotto consegnato. Una distinta software leggibile automaticamente permette poi di ritrovare gli esemplari coinvolti quando arriva una segnalazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.172Z

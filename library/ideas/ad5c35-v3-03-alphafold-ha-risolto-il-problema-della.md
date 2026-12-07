@@ -25,6 +25,8 @@ image_subjects:
   - en:CASP
   - en:DeepMind
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il problema consisteva nel passare dalla sequenza di amminoacidi alla forma tridimensionale della proteina, un passaggio che per mezzo secolo ha resistito ai tentativi. Il fatto che una competizione biennale ne misurasse i progressi rende visibile il cammino compiuto. Il filo che unisce Hinton a questo risultato passa per la stessa famiglia di reti che apprendono dai dati, con AlphaFold come esempio concreto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

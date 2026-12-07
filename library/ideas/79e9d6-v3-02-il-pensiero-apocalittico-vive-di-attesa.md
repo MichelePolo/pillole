@@ -25,6 +25,8 @@ image_subjects:
   - en:Doomsday prepping
   - it:Apocalisse
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Trattare la catastrofe come un evento che arriverà in un giorno preciso sposta l'attenzione lontano da ciò che già si sta guastando. I kit di sopravvivenza e il godersi la vita rispondono al rischio senza toccarne le cause. Chi rinvia l'azione al giorno della fine smette di vedere il deterioramento in corso, che è graduale e proprio per questo più facile da trascurare, perché non ha una data.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.119Z

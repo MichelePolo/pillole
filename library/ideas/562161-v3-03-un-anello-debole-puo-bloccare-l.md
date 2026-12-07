@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:W87_MIRV.jpg
   article: en:Nuclear weapon
   subject: Arma nucleare
+deep: "In un sistema molto ridondante, l'intera rete può dipendere da un solo punto. Nel caso americano Rocky Flats era l'unico impianto capace di produrre in linea i dispositivi al plutonio, quindi i suoi guasti tecnologici e industriali si riversavano su tutta la catena. La solidità apparente del sistema non dice nulla sul suo punto più fragile. Lo stesso vale per qualunque infrastruttura complessa: dove tutto dipende da un nodo, quel nodo decide il destino del resto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.332Z

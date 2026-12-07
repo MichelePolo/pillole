@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Singapore_Yellow_Pages_2.jpg
   article: en:Telephone directory
   subject: Elenco telefonico
+deep: Un elenco di numeri consente di trovare un nome, ma non dice nulla su come quel nome si collega a una persona, a un luogo o a un bisogno. La distinzione di Licklider aiuta a spiegare perché la guida ha cambiato la vita di chi la consultava solo quando qualcuno ha iniziato a usarla per fare domande. Accedere a un dato e interagire con esso sono due cose diverse, anche quando il dato è lo stesso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.668Z

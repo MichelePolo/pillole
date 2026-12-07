@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:FirstNeutrinoEventAnnotated.jpg
   article: it:Neutrino
   subject: Neutrino
+deep: La sensibilità dei neutrini nasce dal rapporto tra distanza ed energia, più che da una singola misura. Un effetto che cresce con il cammino percorso diventa visibile dopo grandi distanze anche se è minuscolo alla partenza. Dunque, a parità di altre condizioni, la lunghezza del viaggio conta quanto l'energia della particella, e chi cerca una deviazione sottile guarda a sorgenti lontane e molto energetiche.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

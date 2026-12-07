@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Nuvola503.jpg
   article: it:Nuvola
   subject: Nuvola
+deep: Howard mostra che il caso apparente nasconde regolarità, purché l'osservazione sia paziente e ripetuta. Le forme principali delle nuvole si distinguono l'una dall'altra come un albero da una collina o da un lago, e questo rende possibile una classificazione. Prima di lui si riteneva impossibile ricavare tipi chiari da un cielo in mutamento.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.181Z

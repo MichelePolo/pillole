@@ -24,6 +24,8 @@ image_subjects:
   - en:Riemann hypothesis
   - it:Teoria dei campi di classi
 image_miss: "it:Ipotesi di Riemann: immagine già usata da 4 idee · en:Riemann hypothesis: immagine già usata da 3 idee · voce inesistente: it:Teoria dei campi di classi"
+deep: Se una dimostrazione breve sulla carta rinvia a campi come la teoria dei campi di classi, il suo peso reale si misura dalla quantità di matematica che dà per acquisita. Per chi legge un enunciato corto, questo significa che la novità dell'argomento è spesso una parte piccola di un edificio costruito da generazioni di lavori precedenti, e che capire la prova richiede di attraversare quell'edificio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.121Z

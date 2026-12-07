@@ -24,6 +24,8 @@ image_subjects:
   - en:Test-driven development
   - it:Sviluppo guidato dai test
 image_miss: "voce senza immagine libera: en:Test-driven development, e voce senza immagine libera: it:Test driven development · voce inesistente: it:Sviluppo guidato dai test"
+deep: Nel caso riportato, il test-driven development ha prodotto più test ma meno efficaci proprio sui casi difficili, come i quattro flussi Huffman. L'ipotesi discussa è che scrivere il test prima del codice renda difficile prevedere le situazioni complesse, trasformando la verifica in una prova a scatola nera, meno incisiva di quella a scatola bianca. La spiegazione, riconosce l'autore, resta incerta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.361Z

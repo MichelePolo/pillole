@@ -25,6 +25,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:Sim-to-real transfer
 image_miss: "en:Domain randomization: immagine già usata da un'idea della stessa fonte · en:Reinforcement learning: immagine già usata da 3 idee · voce inesistente: en:Sim-to-real transfer"
+deep: "Allargare troppo gli intervalli non rende la randomizzazione più prudente: possono comparire configurazioni irrealistiche o infattibili, che rendono più difficile trovare una strategia efficace. Scegliere gli intervalli a mano richiede competenza sul dominio e diversi tentativi. Per uscire da questo vicolo si passa a varianti guidate, che usano il feedback del compito, dati reali o il simulatore per selezionare le variazioni più utili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.998Z

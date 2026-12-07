@@ -24,6 +24,8 @@ image_subjects:
   - en:Euclid (spacecraft)
   - it:Spettroscopia
 image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): Euclid_looking_into_the_Universe_ESA24697255.jpeg · it:Spettroscopia: immagine già usata da un'idea della stessa fonte"
+deep: Un pixel può ricevere luce da più oggetti vicini, e questo dipende dal modo in cui lo strumento disperde la luce, non da un errore di misura. Acquisire lo spettro in quattro direzioni fa ruotare leggermente le strisce e fornisce un'informazione in più per separare i contributi. Il compito centrale resta stimare, pixel per pixel, quale parte di quella luce appartenga a ciascuna sorgente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.377Z

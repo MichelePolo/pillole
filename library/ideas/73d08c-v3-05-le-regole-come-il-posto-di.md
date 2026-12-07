@@ -38,6 +38,8 @@ image:
     x: 0.77
     y: 0.27
   subject: Etilometro
+deep: Il controllo educa quando chi guida si aspetta davvero di essere fermato, e questa attesa pesa più del singolo test. Basta che si diffonda la convinzione che esista una scappatoia perché la forza del sistema si consumi anche per chi non ha cercato eccezioni. Il paragone mostra che una regola vale per la sua tenuta nel tempo, non soltanto per il fatto di essere in vigore.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.337Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - en:Language model
 image_miss: "en:Large language model: immagine già usata da 11 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 11 idee · voce senza immagine libera: en:Language model"
+deep: Una rete che risponde solo con ciò che ha appreso nei pesi non ha un archivio consultabile né una traccia delle fonti. Correggere un fatto sbagliato richiede quindi di riaddestrare o intervenire sul modello, invece di aggiornare un documento. Per questo la memoria interna viene spesso affiancata a una ricerca su documenti esterni, che può essere modificata e controllata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.902Z

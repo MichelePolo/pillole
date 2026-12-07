@@ -31,6 +31,8 @@ image:
   article: it:Ipofisi
   bg: "#ffffff"
   subject: Ipofisi
+deep: Il blocco del ciclo nasce a monte delle ovaie, nel modo in cui il cervello interpreta la disponibilità di energia. Quando il segnale si indebolisce, la riduzione di FSH e LH si propaga lungo la catena e l'organo finale smette di ricevere lo stimolo. Chi cerca la causa solo nelle ovaie guarda l'ultimo anello di una sequenza che parte dal bilancio energetico del corpo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.383Z

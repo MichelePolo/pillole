@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - it:Modello linguistico di grandi dimensioni
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Modello linguistico di grandi dimensioni: immagine già usata da un'idea della stessa fonte"
+deep: "Ogni salto di capacità porta i modelli verso compiti che prima non erano alla loro portata, e lì tornano a sbagliare. Il guadagno non si traduce in lavoro più facile da controllare: cresce la distanza tra ciò che il sistema sa costruire e ciò che sa verificare senza una guida. Chi usa l'IA su progetti più grandi deve quindi tenere la verifica al passo con la produzione, altrimenti l'errore passa inosservato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.616Z

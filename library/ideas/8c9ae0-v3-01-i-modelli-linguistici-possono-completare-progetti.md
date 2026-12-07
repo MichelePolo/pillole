@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - en:Software development
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
+deep: "Il limite che l'autore indica è la forma del lavoro: più un compito è isolato e può essere descritto a parole, più il modello lo porta a termine. Per questo conta molto chi guida, perché deve avere in mente una rappresentazione del problema abbastanza chiara da comunicarla. La conseguenza dichiarata è netta: per la maggior parte dei progetti scrivere il codice a mano smette di avere senso, salvo come passatempo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.734Z

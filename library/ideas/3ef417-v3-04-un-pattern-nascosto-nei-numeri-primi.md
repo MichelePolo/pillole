@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lamprotornis_hildebrandti_-Tanzania-8-2c.jpg
   article: en:Starling
   subject: Sturnidae
+deep: La forma a nuvola deriva da una media insolita calcolata sui dati delle curve ellittiche, scelta che spiega perché nessuno l'avesse mai osservata. Gli stessi autori la ritenevano banale all'inizio, segno che un pattern può restare sotto gli occhi finché qualcuno non prova la media giusta. Se la regolarità valesse in generale, dovrebbe emergere anche in altri insiemi di dati, e le verifiche successive servono proprio a questo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.113Z

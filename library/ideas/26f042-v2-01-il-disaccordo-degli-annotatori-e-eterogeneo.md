@@ -20,6 +20,8 @@ quiz:
   a: "Perché può derivare da cause diverse: alcune correggibili, come ambiguità o contesto mancante, altre da una genuina differenza di interpretazione."
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il disaccordo tra annotatori ha più cause. Alcuni dissensi nascono da ambiguità della frase, contesto mancante, incertezza o errori di annotazione, e migliorando dati e compito possono sparire. Altri invece riflettono un'interpretazione diversa e reale. Trattarli allo stesso modo porta a scambiare difetti da correggere per punti di vista.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:20.152Z

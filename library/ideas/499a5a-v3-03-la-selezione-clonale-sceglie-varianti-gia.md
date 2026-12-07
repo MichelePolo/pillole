@@ -32,6 +32,8 @@ image:
   article: en:Clonal selection
   bg: "#ffffff"
   subject: Clonal selection
+deep: "Se la selezione avviene tra varianti già presenti, l'organismo non deve inventare una risposta a ogni nuovo antigene: gli basta un repertorio sufficientemente ampio. La differenza con un sistema istruito dall'esterno sta nel criterio, che qui è interno e filtra ciò che l'organismo già possiede. Il sistema immunitario, però, deve mantenere in vita l'organismo che lo ospita, e questo vincolo orienta ogni selezione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.365Z

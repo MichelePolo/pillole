@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Refugee_Convention_Signatories.svg
   article: en:Convention Relating to the Status of Refugees
   subject: Convenzione relativa allo statuto dei rifugiati
+deep: La protezione prevista dalla Convenzione del 1951 traccia anche un confine tra spostamenti legittimi e non legittimi, quindi la figura del rifugiato è definita dalle stesse regole che dovrebbero tutelarla. Quando la protezione statale viene meno, la persona dipende dalla disponibilità di un altro Stato a riconoscerla. Il sistema gestisce così la vulnerabilità, senza eliminarla, e i diritti restano legati alle decisioni dei singoli governi.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.132Z

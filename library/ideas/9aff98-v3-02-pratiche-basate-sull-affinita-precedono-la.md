@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voodoo_doll_Louvre_E27145a.jpg
   article: it:Magia simpatica
   subject: Magia simpatica
+deep: "Quando una cura si basa sulla somiglianza, una pianta che assomiglia a un organo viene usata per quell'organo, e il legame tra i due non richiede alcun meccanismo da descrivere. La scienza moderna ha dovuto imparare a esigere un percorso causale verificabile, e questo cambia il modo di valutare anche le spiegazioni di oggi: un nesso che non passa per nessun processo fisico ha, per una mente moderna, lo stesso statuto di un'analogia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.874Z

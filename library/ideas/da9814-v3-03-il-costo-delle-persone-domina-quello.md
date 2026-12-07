@@ -22,6 +22,8 @@ quiz:
   a: Perché il costo del team di ingegneri domina quello dei sistemi, e il carico di calcolo per unità di ricavo è basso.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando lo stipendio degli ingegneri pesa più dei server, ottimizzare il codice diventa soprattutto una questione di tempo umano. Un'app che incassa direttamente dalle transazioni può accettare codice poco efficiente, perché il carico di calcolo per ogni euro incassato resta basso. Una piattaforma che vive di pubblicità è in una situazione diversa: lì ogni millisecondo incide sul ricavo per utente, e conviene intervenire prima."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.905Z

@@ -34,6 +34,8 @@ image:
   article: it:Drum machine
   bg: "#fdfdfd"
   subject: Drum machine
+deep: "Se un uso imprevisto prende il posto di quello originario, la tecnica cambia natura senza cambiare forma. Il campionamento mostra che l'origine di uno strumento non ne definisce il destino: da mezzo per ampliare la tavolozza sonora è diventato linguaggio autonomo, fino a fondare l'hip hop. Chi pensa a una tecnologia solo per come è stata concepita perde di vista ciò che gli utenti ne fanno davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.768Z

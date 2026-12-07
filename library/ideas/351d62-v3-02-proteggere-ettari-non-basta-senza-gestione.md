@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Protected_areas_by_percentage_per_country.svg
   article: en:Protected area
   subject: Area protetta
+deep: Un ettaro in più sulla carta vale poco se non si sa quali ecosistemi vi rientrano. Una rete frammentata può isolare le specie tra un'area e l'altra, e così la tutela perde efficacia. Servono inoltre regole precise sulle pressioni da ridurre, altrimenti l'area esiste solo sulla mappa. Anche il coinvolgimento delle comunità locali e il rispetto dei loro diritti pesano sulla durata nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.369Z

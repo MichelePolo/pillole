@@ -25,6 +25,8 @@ image_subjects:
   - en:ArXiv
   - en:Grigori Perelman
 image_miss: "qualità: schermata fitta di testo illeggibile in una card (revisione della notte del 7 dicembre)"
+deep: Depositare un lavoro su arXiv mette il testo sotto gli occhi di chiunque prima del verdetto delle riviste, e così sposta il peso del giudizio. Uno stile molto denso, poi, si rivolge di fatto a pochi lettori capaci di seguirlo, e la pubblicazione diventa più una dichiarazione che un invito. La revisione tra pari serve proprio a rendere il testo leggibile per altri, quindi saltarla cambia il rapporto con il pubblico.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.219Z

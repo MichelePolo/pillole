@@ -36,6 +36,8 @@ image:
     x: 0.56
     y: 0.24
   subject: Thomas Metzinger
+deep: Se il senso di un io stabile è un modello costruito dal cervello, l'identità personale non va cercata come una cosa da scoprire, ma come un'organizzazione da spiegare. Il modello è utile perché permette di muoversi tra oggetti e persone, anche se non riproduce fedelmente ciò che accade dentro di noi. La conseguenza è che l'esperienza cosciente appare come un tunnel che filtra la realtà, non come una finestra trasparente su di essa.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.397Z

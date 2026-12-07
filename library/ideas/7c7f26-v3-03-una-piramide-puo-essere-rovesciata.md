@@ -36,6 +36,8 @@ image:
     x: 0.65
     y: 0.09
   subject: Partito Operaio Belga
+deep: "Chiamare la gerarchia piramide la presenta come una forma costruita, non come un ordine della natura. Una struttura così regge solo finché chi sta alla base continua a sostenerla, e il peso che sopporta diventa la sua debolezza. Il disegno e la strofa russa portano questa logica fino in fondo: la fatica di chi regge l'edificio diventa il gesto che può farlo cadere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

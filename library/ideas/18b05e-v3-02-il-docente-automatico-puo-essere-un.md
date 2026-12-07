@@ -25,6 +25,8 @@ image_subjects:
   - en:Reinforcement learning
   - it:Apprendimento per rinforzo
 image_miss: "voce senza immagine libera: en:Curriculum learning · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · it:Apprendimento per rinforzo: immagine già usata da un'idea della stessa fonte"
+deep: Affidare la scelta dei compiti a un insegnante trasforma il problema in un apprendimento per rinforzo sullo spazio dei compiti, non sull'architettura del modello. Il criterio diventa quanto in fretta lo studente progredisce oppure quanto rischia di dimenticare un compito, quindi l'insegnante deve misurare il progresso in modo esplicito. Campionare tutti i compiti con la stessa probabilità può reggere il confronto, e questo obbliga a giustificare ogni scelta del docente rispetto a una regola semplice.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.468Z

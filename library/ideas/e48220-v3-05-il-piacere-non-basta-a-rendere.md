@@ -23,6 +23,8 @@ image_subjects:
   - en:Hedonism
   - en:Nozick
 image_miss: "voce senza immagine libera: en:Experience machine, e voce senza immagine libera: it:Macchina dell'esperienza · en:Hedonism: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Nozick"
+deep: Se una vita piena di piacere non contiene memoria né consapevolezza di ciò che si prova, c'è qualcosa che manca anche quando sembra andare bene. Nozick aggiunge che vogliamo compiere certe azioni davvero, non soltanto averne l'impressione. Un edonista etico deve quindi spiegare perché l'esperienza piacevole, da sola, non basti a rendere buona una vita, e questo è un punto di fatica per la sua posizione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.032Z

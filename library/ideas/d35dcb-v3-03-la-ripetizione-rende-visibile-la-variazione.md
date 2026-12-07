@@ -25,6 +25,8 @@ image_subjects:
   - it:Minimalismo
   - en:Minimalism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando una struttura torna, ogni scarto diventa percepibile, perché chi legge ha un termine di confronto. La serialità sociale dominante produce profili riproducibili, mentre quella poetica può mostrare una ripetizione che lascia spazio a una differenza minima. Qualcosa differisce proprio perché ritorna. L'attenzione si sposta così dall'evento singolo alla durata, cioè a come il senso si deposita lungo una sequenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.579Z

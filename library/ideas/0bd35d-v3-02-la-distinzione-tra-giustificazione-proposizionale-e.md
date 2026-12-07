@@ -22,6 +22,8 @@ image_subjects:
   - en:Epistemic justification
   - en:Belief
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La distinzione separa due cose che nel parlare comune si confondono: avere buone ragioni e tenere una credenza in base a quelle ragioni. Ne segue che una credenza può essere giustificata senza che la persona la abbia formata davvero così. Per la morale il vantaggio è preciso: si può chiedere se una credenza etica sia sostenuta da premesse non morali senza assumere che il soggetto le usi di fatto per arrivarci."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.920Z

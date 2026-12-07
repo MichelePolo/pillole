@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Woman_working_at_ongoing_construction_of_St._Paul%27s_Hospital_Cardiac_center,_Ethiopia_18.jpg
   article: en:Working class
   subject: Classe lavoratrice
+deep: Il registro del profano, secondo Frost, serve a colpire chi ha potere e a scuotere una borghesia che il galateo rende immobile. La stessa parola cambia significato a seconda del bersaglio, e lasciarla a chi la usa contro i più deboli la svuota di senso. Usarla con giustizia contro corrotti e potenti è la sua proposta. Riviste e saggi accademici, da soli, non bastano a spostare i rapporti di forza.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

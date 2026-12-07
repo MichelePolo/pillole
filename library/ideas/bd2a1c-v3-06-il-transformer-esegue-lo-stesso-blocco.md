@@ -22,6 +22,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - en:Recurrent neural network
 image_miss: "en:Transformer (deep learning architecture): immagine già usata da 5 idee · en:Recurrent neural network: immagine già usata da 3 idee"
+deep: Ripetere lo stesso blocco su ogni posizione significa che un Transformer a più strati con pesi condivisi è un caso particolare di questa architettura, non un modello diverso. Il passo in più è lasciare che il numero di iterazioni vari da un token all'altro. Così i token che richiedono più elaborazione ricevono più calcolo, e la spesa computazionale si concentra dove serve invece di essere uguale per tutti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.452Z

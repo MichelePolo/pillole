@@ -34,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg
   article: en:Privacy
   subject: Privacy
+deep: "Leggere la privacy come un insieme di interessi distinti evita di applicare la stessa regola a situazioni diverse. Pensarla come un unico diritto porta a trattare allo stesso modo il dato su una persona e l'accesso al suo corpo. In ambito medico questa differenza sposta la domanda: non basta chiedere chi controlla le informazioni, ma anche chi può entrare nella sfera fisica di qualcuno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.311Z

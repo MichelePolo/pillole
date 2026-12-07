@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Polar_stereographic_projections.jpg
   article: en:Manifold
   subject: Varietà (geometria)
+deep: Se i dati occupano una superficie più piccola dello spazio in cui sono rappresentati, il numero che conta è quello della superficie, non quello dello spazio. Questo numero indica quanti gradi di libertà indipendenti hanno i dati, quindi misura la complessità reale del problema. Il legame con la capacità di generalizzare, e con le differenze tra domini come le immagini mediche, suggerisce che la stessa quantità di dati può valere molto diversamente a seconda di questa dimensione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

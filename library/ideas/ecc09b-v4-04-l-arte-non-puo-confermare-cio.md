@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Jerome Stolnitz
 image_miss: "voce inesistente: en:Jerome Stolnitz"
+deep: Se un romanzo non può verificare da sé le proprie affermazioni, la sua forza conoscitiva dipende da un controllo esterno, cioè dal confronto con i fatti. Chi legge per sapere come si vive in una certa condizione deve quindi misurare la pagina sulla realtà. La narrativa resta utile per vedere dall'interno una situazione, ma la sua accuratezza si decide altrove, e il valore dell'arte poggia su un altro piano.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.312Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Divina_Comedia,_Dante_Alighier,_Veneza,_1529.jpg
   article: it:Storia della letteratura italiana
   subject: Storia della letteratura italiana
+deep: "Una storia della letteratura non nasce mai neutra: chi la scrive sceglie un lettore prima ancora di scegliere gli autori. Nel caso italiano, la scuola e il sentimento nazionale hanno dato a questa disciplina una funzione precisa, che ha resistito anche a chi voleva superarla. Capire per quale pubblico è stata pensata aiuta a spiegare perché il canone appaia ancora come un patrimonio comune."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.886Z

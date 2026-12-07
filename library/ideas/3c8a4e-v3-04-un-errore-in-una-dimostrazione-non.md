@@ -24,6 +24,8 @@ image_subjects:
   - en:Classification of finite simple groups
   - en:Formal verification
 image_miss: "en:Classification of finite simple groups: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Formal verification, e voce senza immagine libera: it:Verifica formale"
+deep: Trentaquattro deviazioni rispetto agli argomenti pubblicati non equivalgono a trentaquattro teoremi falsi. Una lacuna di presentazione, un'ipotesi omessa o un passaggio da giustificare meglio non rendono necessariamente sbagliato il risultato finale. Il controesempio trovato nell'Unbalanced Group Theorem colpisce un passaggio di una dimostrazione precisa, senza smentire il teorema né la conclusione della proposizione di Walter.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.729Z

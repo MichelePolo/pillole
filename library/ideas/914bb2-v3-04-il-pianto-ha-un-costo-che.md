@@ -23,6 +23,8 @@ image_subjects:
   - en:Crying
   - it:Vulnerabilità
 image_miss: "it:Pianto: immagine già usata da un'idea della stessa fonte · en:Crying: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Vulnerabilità"
+deep: "Se piangere offusca la vista e rallenta la reazione, chi lo fa si espone proprio mentre dovrebbe difendersi. Un segnale che costa qualcosa è difficile da simulare, ed è da qui che nasce la sua credibilità: il pianto rende leggibile l'emozione attraverso ciò che toglie a chi la mostra. Questa è la lettura proposta da Hasson, e l'autrice la fa propria come chiave per interpretare il fenomeno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.909Z

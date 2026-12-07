@@ -32,6 +32,8 @@ image:
   article: en:Unit distance graph
   bg: "#ffffff"
   subject: Unit distance graph
+deep: "La congettura di Erdős riguardava il numero massimo di coppie di punti a distanza uno, e la stima attesa era quasi lineare nei punti. Una costruzione recente cade proprio qui: usa campi di numeri più ricchi delle coordinate intere e ottiene un esponente fisso sopra uno, per infiniti valori di n. Il risultato chiude la congettura, ma non dice ancora quale sia la crescita esatta del massimo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.341Z

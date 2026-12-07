@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Body_snatchers_at_work,_Old_Crown_Inn,_Penicuik.JPG
   article: en:Body snatching
   subject: Furto di cadaveri
+deep: "Quando la legge vieta un bene ma la domanda resta alta, chi lo fornisce può chiedere un prezzo molto più alto. Nell'anatomia britannica la Corona assegnava alle scuole mediche pochissimi corpi, quelli dei giustiziati, mentre la domanda cresceva. Il divieto non eliminò il bisogno: lo spostò verso un commercio clandestino, dove un corpo fresco poteva valere molte ghinee. Il meccanismo mostra come una regola possa creare proprio il mercato che intendeva impedire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.391Z

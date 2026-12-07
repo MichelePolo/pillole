@@ -36,6 +36,8 @@ image:
     x: 0.55
     y: 0.38
   subject: Violenza domestica
+deep: Dopo i casi molto noti crescono le denunce per maltrattamenti e stalking, ma più denunce possono dipendere sia da violenze prima sommerse sia da una violenza realmente in aumento. Per distinguere le due ipotesi conviene guardare ai femminicidi, che sfuggono alle statistiche più raramente di altri reati. Secondo l'analisi, questi non crescono dopo i casi più noti e, al più, calano. Ciò rende plausibile che la copertura mediatica porti a denunciare di più, non che produca nuovi delitti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.055Z

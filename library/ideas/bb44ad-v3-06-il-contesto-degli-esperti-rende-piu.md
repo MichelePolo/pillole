@@ -24,6 +24,8 @@ image_subjects:
   - it:Esperto
   - en:Productivity
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un modello che produce testi e codice molto simili a quelli reali rende più difficile accorgersi degli errori, a meno di saper riconoscere i dettagli sospetti. Chi ha già una competenza sa dove guardare e quali passaggi controllare, mentre chi parte da zero può prendere la forma plausibile per sostanza. Il vantaggio si concentra così su chi sa giudicare, e il giudizio resta la parte del lavoro che non si può delegare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.808Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Impartial spectator
   - it:David Hume
 image_miss: "voce inesistente: en:Impartial spectator · it:David Hume: immagine già usata da un'idea della stessa fonte"
+deep: Le simpatie seguono la vicinanza, ma un giudizio morale che cambiasse con la distanza non sarebbe affidabile. La correzione consiste nel mettersi in un punto di vista condiviso, da cui un carattere appare allo stesso modo a chiunque. Immaginare gli effetti che quel carattere produce su tutti i coinvolti sposta l'attenzione dal proprio interesse alle conseguenze reali, e così il giudizio diventa comunicabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.602Z

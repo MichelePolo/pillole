@@ -33,6 +33,8 @@ image:
     x: 0.81
     y: 0.38
   subject: United Nations Climate Change Conference
+deep: Un obiettivo fissato per una scadenza lontana rende difficile sapere se sarà raggiunto, e questo ne riduce il peso nel presente. Moltiplicare i target può quindi spostare l'attenzione da ciò che i governi potrebbero fare già quest'anno. Un obiettivo pesa davvero quando è legato ad azioni verificabili, mentre la sola formulazione lascia spazio al rinvio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.980Z

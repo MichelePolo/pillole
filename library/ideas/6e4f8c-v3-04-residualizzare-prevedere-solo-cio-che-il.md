@@ -33,6 +33,8 @@ image:
   article: en:Residual neural network
   bg: "#ffffff"
   subject: Rete neurale residuale
+deep: "Togliere la componente comune di mercato lascia nei rendimenti individuali solo ciò che il mercato non spiega, e così le previsioni diventano più precise e i dati meno correlati tra loro. Anche i transformer usano una logica affine nelle connessioni residuali: è più semplice apprendere lo scarto rispetto all'identità che l'intera trasformazione. Il filo comune è partire da ciò che è già noto e modellare solo la differenza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.748Z

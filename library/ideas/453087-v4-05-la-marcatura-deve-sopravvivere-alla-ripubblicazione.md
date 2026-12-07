@@ -32,6 +32,8 @@ image:
     x: 0.46
     y: 0.53
   subject: Watermark (informatica)
+deep: Un'etichetta sul margine dell'immagine sparisce al primo ritaglio, e il contenuto continua a girare senza il suo avviso. Per questo la marcatura tecnica deve reggere salvataggi, ritagli e ripubblicazioni, almeno entro i limiti che la tecnica consente. La tracciabilità vale solo se arriva intatta fino a chi legge, lontano dal luogo di creazione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.252Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Thomas Hill Green
   - en:Epistemology
 image_miss: "en:Thomas Hill Green: immagine già usata da un'idea della stessa fonte · en:Epistemology: immagine già usata da 5 idee"
+deep: Avere una percezione giusta, per Green, non trasforma automaticamente un'impressione in conoscenza. Un animale può percepire correttamente il mondo senza potersi domandare se deve dare il proprio assenso a ciò che gli appare. La conoscenza comincia quando si può sospendere l'assenso e valutare le ragioni. Anche il ragionamento richiede lo stesso sfondo, perché le deliberazioni passate diventano premesse solo se un unico sé le tiene insieme nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.830Z

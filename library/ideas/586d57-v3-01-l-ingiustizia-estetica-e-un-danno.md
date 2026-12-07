@@ -23,6 +23,8 @@ image_subjects:
   - en:Aesthetics
   - en:Social exclusion
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Parlare di povertà non basta a descrivere tutto ciò che subisce chi vive per strada, perché l'aspetto stesso diventa motivo di trattamento ingiusto. Il danno non riguarda solo ciò che manca, ma il posto che la persona occupa nell'immagine della città, come presenza da tenere lontana dal paesaggio. Riconoscerlo come danno a sé permette di vedere un ostacolo in più alla dignità, che la sola mancanza di denaro non spiega.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.949Z

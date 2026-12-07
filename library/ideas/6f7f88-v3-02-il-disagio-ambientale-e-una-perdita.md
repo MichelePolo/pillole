@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dies_Praeteritos.jpg
   article: it:Nostalgia
   subject: Nostalgia
+deep: "La parola unisce il latino solacium, consolazione, alla nostalgia, e descrive un paradosso: si soffre restando nel proprio luogo, perché il luogo è cambiato. Il lutto riguarda un paesaggio che esiste ancora ma non si riconosce più. Di conseguenza, la cura di un territorio riguarda anche chi ci vive, perché tocca il senso di appartenenza e di casa che quel territorio sostiene."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

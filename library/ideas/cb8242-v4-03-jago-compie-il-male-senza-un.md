@@ -23,6 +23,8 @@ image_subjects:
   - it:Iago
   - it:Giuseppe Verdi
 image_miss: "pagina di disambiguazione: it:Otello (opera) · voce senza immagine libera: it:Iago · it:Giuseppe Verdi: immagine già usata da un'idea della stessa fonte"
+deep: "Attribuire a Jago una motivazione precisa, come la vendetta, lo renderebbe un personaggio comprensibile e quindi rassicurante. Secondo l'autore, invece, la sua forza sta nel non avere un vero fine: il progetto distruttivo esiste per sé stesso e viene eseguito con indifferenza. Ne deriva un personaggio che inganna proprio perché appare onesto e gioviale, e questo lo rende vicino al male quotidiano, che spesso non chiede spiegazioni."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.290Z

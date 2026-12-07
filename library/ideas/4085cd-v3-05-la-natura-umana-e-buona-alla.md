@@ -34,6 +34,8 @@ image:
     x: 0.59
     y: 0.6
   subject: Mencio
+deep: Mencio sostiene che la mente nasce con i germi di compassione, giustizia, decoro e saggezza, quindi la natura umana è buona alla nascita. Il male compare quando questa bontà originaria viene abbandonata. Educare vuol dire quindi conservare la mente buona o, se la si è perduta, recuperarla. La bontà è una dotazione di partenza che si può perdere, non una qualità da costruire.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.064Z

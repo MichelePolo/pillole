@@ -24,6 +24,8 @@ image_subjects:
   - it:Libertà accademica
   - it:Philip Pettit
 image_miss: "voce inesistente: it:Libertà accademica · voce inesistente: it:Philip Pettit"
+deep: "Pensare la libertà come assenza di punizione non basta: un ricercatore che sa di dover piegare i risultati alle attese di chi detiene il potere è già condizionato, anche senza sanzioni. La questione si sposta dalla censura esplicita alla dipendenza dal contenuto delle conclusioni. I criteri che delimitano il lavoro dovrebbero quindi essere metodologici, capaci di separare il rigore dalla sua assenza, e non legati all'appartenenza di una tesi a una corrente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.862Z

@@ -31,6 +31,8 @@ image:
   page: https://it.wikipedia.org/wiki/File:Roma_EUR_Palazzo_uffici_ENI.jpg
   article: it:Eni
   subject: Eni
+deep: Un'impresa che affida il proprio messaggio ad architetti e grafici di alto livello non si limita a dichiarare la propria presenza, ma la rende visibile come esperienza. Quando il bello e l'utile convivono nello stesso spazio, il pubblico legge l'azienda attraverso la forma prima ancora che attraverso i numeri. Per chi progetta oggi spazi e oggetti, questo significa che la scelta estetica fa parte del messaggio industriale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.953Z

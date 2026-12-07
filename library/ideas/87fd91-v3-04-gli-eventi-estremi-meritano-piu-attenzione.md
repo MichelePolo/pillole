@@ -35,6 +35,8 @@ image:
     x: 0.44
     y: 0.32
   subject: Martin Weitzman
+deep: "Se la probabilità di un esito catastrofico è piccola ma non trascurabile, la media delle stime può nascondere il rischio più importante. Quando i danni sono enormi e irreversibili, la coda della distribuzione pesa più dello scenario centrale. Il ragionamento, sostenuto da Martin Weitzman, non è limitato al clima: ovunque un esito estremo cambi il quadro, il valore atteso non basta a descrivere la scelta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.885Z

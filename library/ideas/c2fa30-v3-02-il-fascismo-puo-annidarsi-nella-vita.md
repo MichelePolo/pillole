@@ -22,6 +22,8 @@ image_subjects:
   - it:Gilles Deleuze
   - it:Félix Guattari
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il concetto di microfascismo sposta l'attenzione dal regime alle abitudini quotidiane, ai legami familiari e persino a ciò che si percepisce con i sensi. Da qui deriva che l'antifascismo non si esaurisce nel rovesciamento dei governi, ma richiede di esaminare il modo in cui il potere si insinua nei gesti minuti. Un film che voglia opporsi a questa forma di potere deve quindi mostrare i rapporti di dominio là dove sembrano naturali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.522Z

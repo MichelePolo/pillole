@@ -23,6 +23,8 @@ image_subjects:
   - en:Brownian motion
   - en:Particle
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Un canale così stretto da impedire il sorpasso invita a trattare il moto come una sola dimensione, e in genere lo si fa. Il piccolo spostamento laterale delle particelle, però, cambia il modo in cui si muovono e fluttuano, quindi un modello unidimensionale perde un pezzo del fenomeno. La forma reale del canale entra nel trasporto allo stesso titolo della regola che vieta di superarsi, e non è un dettaglio da trascurare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.984Z

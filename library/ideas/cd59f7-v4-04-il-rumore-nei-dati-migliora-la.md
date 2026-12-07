@@ -32,6 +32,8 @@ image:
   article: en:Autoencoder
   bg: "#ffffff"
   subject: Autocodificatore
+deep: "Il rumore viene introdotto apposta, e cambia il compito: copiare l'input non basta più, bisogna ricostruire ciò che manca a partire dal contesto. Per riuscirci, il modello deve cogliere come le dimensioni dei dati si legano tra loro, invece di imparare una sola caratteristica isolata. È un'intuizione vicina alla percezione umana, che riconosce un oggetto anche quando è in parte nascosto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.278Z

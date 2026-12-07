@@ -35,6 +35,8 @@ image:
     x: 0.53
     y: 0.37
   subject: Wolfgang Amadeus Mozart
+deep: "Per Mila la differenza sta nel modo in cui la musica tiene in movimento la vicenda. Nei concertati mozartiani più voci cantano insieme e la trama avanza; in Otello il gruppo si ferma e il dramma diventa un quadro sonoro da guardare, più che un fatto che accade. Il giudizio vale anche come lettura: quando la psicologia parla da sola, la scena rallenta e la narrazione deve reggersi sulla musica stessa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.291Z

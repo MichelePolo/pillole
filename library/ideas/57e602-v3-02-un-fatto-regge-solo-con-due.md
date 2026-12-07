@@ -23,6 +23,8 @@ image_subjects:
   - en:Documentary film
   - it:Documentario
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Chi lavora su fatti passati tende a fidarsi del ricordo di una persona, soprattutto se è stata presente. La regola di Ramljak corregge questo automatismo: un racconto entra nel montaggio solo con una seconda voce che lo confermi. La conseguenza è che il materiale in conflitto non viene eliminato in fretta, ma messo a confronto, e il film è costretto a distinguere ciò che è solo probabile da ciò che è documentato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.841Z

@@ -22,6 +22,8 @@ quiz:
   a: "Perché i benefici si distribuiscono in modo diseguale: chi controlla le informazioni ne trae vantaggio, mentre chi ne resta escluso subisce una nuova subordinazione."
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Un software non arriva in un'organizzazione neutro: si innesta su ruoli già distribuiti in modo diseguale. Per i medici l'accesso alle informazioni si traduce in controllo, mentre per gli operatori socio-sanitari il cambiamento delle mansioni non porta con sé i flussi di dati. Chi resta ai margini dell'informazione può trovarsi subordinato a chi la gestisce. Il potere tecnico, in questo senso, ridisegna le distanze tra professioni già esistenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.465Z

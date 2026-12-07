@@ -24,6 +24,8 @@ image_subjects:
   - en:Hierarchical navigable small world
   - en:Vector quantization
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Scalare ogni vettore sul suo valore assoluto massimo permette di fare il prodotto scalare con aritmetica intera, più semplice e veloce, e di riportare il risultato alla virgola mobile solo alla fine. Il vantaggio tocca sia la memoria sia il tempo di calcolo, perché un vettore più piccolo si legge più in fretta. Chi vuole risparmiare in un indice simile ha qui il primo posto dove guardare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.325Z

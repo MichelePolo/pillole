@@ -20,6 +20,8 @@ quiz:
   a: Se a uscire sono i pazienti in condizioni migliori, il beneficio può risultare sovrastimato.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando chi esce da uno studio è distribuito in modo diverso tra i bracci, il confronto finale non misura più soltanto il farmaco. Se a uscire fossero stati pazienti in condizioni migliori, o idonei a terapie più aggressive, il vantaggio apparente del nuovo trattamento risulterebbe gonfiato. Burke non sa quantificare l'effetto, ma un distacco così ampio difficilmente sparirebbe del tutto: resta da stabilire quanto, e per questo serve un'analisi più precisa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Sofista (dialogo)
   - it:Platone
 image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
+deep: Dire che una cosa non è grande non la porta nel campo del piccolo, ma la sistema dentro un genere più ampio, quello della grandezza, come una delle sue forme possibili. Il non-essere smette così di apparire come un vuoto da evitare e diventa una relazione tra forme. Di conseguenza ogni enunciato negativo chiede prima quale genere condivide con ciò che nega, e solo dopo quale sia il suo contenuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.554Z

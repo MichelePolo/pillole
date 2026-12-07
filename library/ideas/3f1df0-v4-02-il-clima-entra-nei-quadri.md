@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Thomas_Wyke-_Thames_frost_fair.JPG
   article: it:Piccola era glaciale
   subject: Piccola era glaciale
+deep: Nel periodo della Piccola era glaciale, uno dei più freddi della storia documentata, l'inverno faceva parte della vita quotidiana, quindi dipingerlo significava ritrarre ciò che si viveva. Il pubblico di mercanti e della nuova classe media voleva quelle scene sulle pareti di casa. Il clima può quindi pesare quanto mode e committenze nella scelta dei soggetti. Per capire un dipinto conviene chiedersi quali condizioni materiali lo abbiano reso possibile.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.324Z

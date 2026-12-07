@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Used_car_dealers_on_the_Industrial_Estate_-_geograph.org.uk_-_766208.jpg
   article: en:The Market for Lemons
   subject: Il mercato dei limoni
+deep: Quando la qualità è invisibile a chi compra, chi produce cose migliori non riesce a farsi pagare di più e perde incentivo a investire. Nel caso delle auto, la sicurezza che va oltre i test standard resta fuori dalla vista dei consumatori, e così i costruttori hanno poche ragioni per migliorarla davvero. Secondo l'autore quasi ogni mercato, tra consumatori o imprese, ne è colpito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.432Z

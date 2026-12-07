@@ -22,6 +22,8 @@ quiz:
   a: Perché la conoscenza scientifica è per natura soggetta a revisione e controllo continuo alla luce di nuovi dati.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Capire la scienza come processo, e non come elenco di verità definitive, aiuta a valutare rischi e a prendere decisioni in condizioni di incertezza. Una raccomandazione cambiata dopo l'arrivo di nuovi dati non è una prova di incoerenza, ma il funzionamento normale del metodo. Senza questa consapevolezza, il cambio di rotta appare come una contraddizione. La tesi è che una democrazia sia tanto più fragile quanto minore è questa capacità cognitiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.941Z

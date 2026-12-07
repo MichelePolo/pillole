@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg
   article: en:Magic lantern
   subject: Lanterna magica
+deep: Una tecnica nata per divertire il pubblico diventò uno strumento per misurare il cielo. Lo strumento di Zöllner usava il trucco dei fantasmi luminosi sullo schermo per mettere a confronto la luce di una stella vera con quella di una stella artificiale. Un'illusione pensata per stupire serviva dunque a misurare con una precisione maggiore di quella dell'occhio nudo. Il confine tra spettacolo e scienza, in questo caso, era più sottile di quanto sembri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

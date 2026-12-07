@@ -33,6 +33,8 @@ image:
   article: it:Critica del giudizio
   bg: "#ffffff"
   subject: Critica del giudizio
+deep: Il vantaggio di questo approccio sta nel non dover scegliere in anticipo tra due spiegazioni opposte. Un biologo che cerca a cosa serve ogni parte di un organismo lavora come se la struttura avesse uno scopo, senza per questo affermare che lo scopo esista davvero nella natura. Così la domanda sulla funzione resta feconda per la ricerca, mentre la questione dell'origine ultima viene lasciata aperta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

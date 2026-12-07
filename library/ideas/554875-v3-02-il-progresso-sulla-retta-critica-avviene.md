@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis
   subject: Ipotesi di Riemann
+deep: "La differenza decisiva è tra due affermazioni: avere infiniti zeri sulla retta non significa averli tutti lì. Ogni quota dimostrata misura quanto del problema è già coperto e quanto resta fuori, quindi il progresso si legge come un restringimento dell'area dubbia. Il passaggio da un terzo a oltre due quinti mostra che il lavoro si accumula per parti, e che ogni parte chiude una porzione di incertezza senza offrire la prova generale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.472Z

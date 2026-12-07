@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fourier_Series.svg
   article: it:Analisi di Fourier
   subject: Analisi di Fourier
+deep: L'analisi di Fourier permette di vedere una somma come combinazione di oscillazioni semplici, e così di misurare quanto un risultato sia frequente. Applicata a somme casuali di numeri dell'insieme, mostra che nessun valore domina. Lo zero, che rovinerebbe la fila, compare dunque raramente. Come un dado non truccato con p facce, nessuna faccia esce troppo spesso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.628Z

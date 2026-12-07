@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
   article: en:Movable type
   subject: Stampa a caratteri mobili
+deep: Quando i libri diventano prodotti da fabbricare in serie, nasce un'attività economica distinta che prima non esisteva. Il libro smette di essere un oggetto raro e costoso e diventa merce da produrre, distribuire e vendere. Da questo passaggio prende forma l'editoria. Un'innovazione tecnica può quindi ridefinire anche mestieri e mercati, non solo il modo di stampare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

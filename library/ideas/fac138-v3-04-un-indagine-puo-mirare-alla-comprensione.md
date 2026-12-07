@@ -33,6 +33,8 @@ image:
     x: 0.5
     y: 0.13
   subject: Ermeneutica
+deep: "Chi studia la vita di una figura del passato non cerca un dato isolato da confermare, e lo stesso vale per chi riflette su una situazione morale intricata. Insistere che ogni ricerca sia una domanda con una risposta finale porta a trattare la comprensione come un sottoprodotto. Riconoscere un altro scopo cambia ciò che conta come risultato: non la chiusura del quesito, ma un quadro più ricco e più fedele ai casi concreti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.923Z

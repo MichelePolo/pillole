@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.32
   subject: Pappagallo stocastico
+deep: "La differenza tra prevedere testo e avere rappresentazioni del senso è centrale: un sistema può essere addestrato solo a indovinare la parola successiva e, per farlo bene, costruire comunque strutture interne che codificano significati. Chi sostiene che sia solo statistica senza contenuto deve spiegare perché queste strutture emergano e funzionino nei compiti. Il dibattito si sposta così dal se al come."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Piramide sociale
   - it:Capitalismo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Disporre la società come una piramide rende visibile che il peso dell'edificio poggia su chi sta alla base. Il sacco di denaro in cima e il plusvalore consumato dai ricchi mostrano che chi vive sopra dipende dal lavoro di chi sta sotto. Clero e apparato repressivo compaiono come sostegni dell'ordine esistente. L'immagine sposta la domanda su chi regge davvero la struttura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

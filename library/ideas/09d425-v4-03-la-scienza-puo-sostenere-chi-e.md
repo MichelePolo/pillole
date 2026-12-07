@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg
   article: en:Peter and Paul Fortress
   subject: Fortezza di Pietro e Paolo
+deep: "In una cella di fortezza la ricerca diventa qualcosa di più di un passatempo: occupa la mente e sostiene l'identità di chi è privato quasi di ogni cosa. Il lavoro sui ghiacciai, portato avanti in quelle condizioni, mostra che un'attività intellettuale esigente può offrire un appiglio concreto, perché assorbe l'attenzione e tiene viva la capacità di giudizio."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.212Z

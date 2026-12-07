@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Piero_del_Pollaiolo_temperance.jpg
   article: it:Temperanza
   subject: Temperanza
+deep: Cambiare le tecnologie lascia intatto il modo di pensare la vita comune, e le abitudini quotidiane finiscono per riprodurre gli stessi modelli. Le scelte su trasporti, plastica o acqua vengono lette come segnali di un'idea di collettività, quindi possono indicare una direzione. Le mini-utopie di Schinaia mostrano un'alternativa in azione prima che diventi un programma generale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.892Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:HR-diag-no-text-4.svg
   article: it:Nana bianca
   subject: Nana bianca
+deep: "Il ragionamento funziona come una prova per assenza: il segnale si spegne nel momento in cui il corpo che lo emette viene coperto. La sua sparizione durante l'occultazione indica quindi la sorgente senza bisogno di separare le due stelle nell'immagine. Lo stesso principio vale ogni volta che un fenomeno cessa di colpo: guardare quando si interrompe dice da dove viene, anche quando le immagini non bastano a distinguerli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.930Z

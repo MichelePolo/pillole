@@ -25,6 +25,8 @@ image_subjects:
   - it:Diritto dell'informatica
   - it:Etica dell'intelligenza artificiale
 image_miss: "it:Intelligenza artificiale: immagine già usata da 14 idee · voce inesistente: it:Diritto dell'informatica · voce senza immagine libera: it:Etica dell'intelligenza artificiale, e voce senza immagine libera: en:Ethics of artificial intelligence"
+deep: Una legge scritta su fantasie fantascientifiche rischia di regolare un oggetto diverso da quello che esiste davvero. Il paradigma dell'IA è cambiato, e una norma costruita sul funzionamento reale dei sistemi può essere verificata e corretta man mano che la tecnica avanza. Per questo il dibattito sui doveri verso l'IA ha bisogno di competenze diverse sulla stessa base, invece che di scenari apocalittici.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.579Z

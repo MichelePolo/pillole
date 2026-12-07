@@ -33,6 +33,8 @@ image:
   article: en:Supermassive black hole
   bg: "#0a0603"
   subject: Buco nero supermassiccio
+deep: "Il dato sorprendente non è solo la massa ma il tempo: quei buchi neri erano già enormi nei primi miliardi di anni. Con i modelli attuali di formazione il caso non torna, e questo mette in discussione il modo in cui si spiegano le strutture cosmiche su grande scala. Per Silvia Onorato, che ha guidato lo studio, nessuna spiegazione teorica è ancora definitiva su come sia potuto accadere così presto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.190Z

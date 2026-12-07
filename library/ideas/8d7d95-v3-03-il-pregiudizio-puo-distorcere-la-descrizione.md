@@ -23,6 +23,8 @@ image_subjects:
   - en:Jumping Frenchmen of Maine
   - en:George Miller Beard
 image_miss: "voce senza immagine libera: en:Jumping Frenchmen of Maine · en:George Miller Beard: immagine già usata da un'idea della stessa fonte"
+deep: Una descrizione scientifica può essere filtrata dai pregiudizi di chi osserva, e la marginalizzazione di chi è osservato può finire per entrare nella spiegazione. Nel 1878 un autore descrisse i jumpers come poco intelligenti, collegando questa presunta debolezza alla loro origine francocanadese. Il clima di discriminazione verso i francofoni, con insulti come «thick as frogs», potrebbe aver contribuito, ma non è possibile né escluderlo né confermarlo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.668Z

@@ -34,6 +34,8 @@ image:
     x: 0.35
     y: 0.19
   subject: Industria culturale
+deep: Se si decide che il pubblico è un bambino di undici anni, il risultato non è solo un prodotto più semplice ma un adulto trattato come tale. Adorno riporta le parole di produttori che dicono proprio questo, e il rovesciamento consiste nel fatto che chi semplifica finisce per abbassare chi ascolta. Per l'autore, l'unica risposta possibile è un pensiero critico che resti attivo in modo continuo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.938Z

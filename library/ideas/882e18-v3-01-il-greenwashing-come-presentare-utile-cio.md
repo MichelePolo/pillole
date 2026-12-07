@@ -31,6 +31,8 @@ image:
   article: it:Greenwashing
   bg: "#ffffff"
   subject: Greenwashing
+deep: Il greenwashing non dipende solo da ciò che chi agisce dichiara di voler fare. Per capire se la caccia rientra in questa definizione, secondo la lettura proposta, bisogna guardare all'effetto misurabile sulla natura e non alle buone intenzioni. La conseguenza è che un'attività può sembrare protettiva senza esserlo, e la prova va cercata nei dati. Le dichiarazioni, anche sincere, restano un punto di partenza insufficiente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.425Z

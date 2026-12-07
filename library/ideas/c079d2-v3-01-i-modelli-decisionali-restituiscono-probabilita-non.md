@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Spam filtering
 image_miss: "licenza non ammessa (GPL): Spammed-mail-folder.png"
+deep: "Il dato che il modello restituisce è un numero, non una frase: la differenza cambia il modo in cui il risultato entra in un sistema. Chi progetta un sistema di classificazione può usare quel valore come soglia o come criterio di ordinamento, senza doverlo leggere. Ma se la decisione non si può motivare, il risultato va accettato per quello che è, un giudizio numerico privo di ragioni esposte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.950Z

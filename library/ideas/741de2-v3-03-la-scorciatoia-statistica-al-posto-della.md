@@ -25,6 +25,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - it:Tastiera predittiva
 image_miss: "it:Modello linguistico di grandi dimensioni: immagine già usata da 53 idee · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Tastiera predittiva"
+deep: Quando le regole del linguaggio non si lasciano scrivere, la strada alternativa è accettare che il risultato conti più della spiegazione. Un modello che riconosce gli schemi nei dati può prevedere la parola successiva senza sapere perché quella parola arriva. Il legame con la tastiera del telefono aiuta a capire che la stessa logica, portata su scala molto più grande, regge anche i modelli linguistici di oggi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.577Z

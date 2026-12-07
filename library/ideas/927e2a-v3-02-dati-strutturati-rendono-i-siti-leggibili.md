@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rdf-graph2.png
   article: en:Semantic Web
   subject: Web semantico
+deep: Senza dichiarazioni esplicite la macchina deve dedurre il senso di una pagina dal suo aspetto, con margine di errore. Con uno schema leggibile il significato viene scritto insieme al contenuto. Così l'interpretazione smette di essere un'ipotesi e diventa un dato che l'agente può usare, e la chiarezza semantica si colloca accanto alla velocità e alla logica di navigazione come parte del progetto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

@@ -30,6 +30,8 @@ image:
   article: it:XXI Conferenza delle Parti dell'UNFCCC
   bg: "#ffffff"
   subject: XXI Conferenza delle Parti dell'UNFCCC
+deep: "Il negoziato tecnico procede dentro limiti che qualcun altro ha già fissato. Se i capi di governo non indicano obiettivi e margini, i negoziatori trattano senza un mandato chiaro e ogni concessione rischia di restare provvisoria. Il termine political impetus descrive proprio questo: una spinta dall'alto che dà direzione al lavoro tecnico e stabilisce, in pratica, fino a dove può spingersi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.960Z

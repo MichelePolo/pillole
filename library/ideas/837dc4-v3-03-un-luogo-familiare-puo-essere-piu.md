@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
   article: it:Venezia
   subject: Venezia
+deep: "Siti rovescia il modo classico di intendere l'esotico: non è ciò che sta lontano, ma ciò che, pur vicino e familiare, sfugge alla possibilità di essere conosciuto. Venezia diventa così un labirinto d'acqua in cui perdersi senza perdere la propria natura. La distanza geografica conta meno dell'estraneità che si prova davanti a un luogo che non si riesce a decifrare, anche quando è quello in cui si vive."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.341Z

@@ -32,6 +32,8 @@ image:
   article: en:Coronagraph
   bg: "#1f1f1f"
   subject: Coronografo
+deep: Il problema non è la debolezza del pianeta ma l'abbagliamento della stella, che copre tutto ciò che le sta vicino. Un coronografo non serve a guardare più forte, ma a togliere la luce che acceca, come si fa con una mano davanti al sole. Il fatto che la luce si comporti come un'onda spiega perché le maschere possano deviare quella dispersa senza cancellare il resto del segnale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.468Z

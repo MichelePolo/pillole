@@ -22,6 +22,8 @@ image_subjects:
   - it:Abbandono scolastico
   - it:Piano nazionale di ripresa e resilienza
 image_miss: "voce senza immagine libera: it:Tasso di abbandono scolastico · voce senza immagine libera: it:Piano nazionale di ripresa e resilienza"
+deep: Quando un obiettivo viene raggiunto prima del previsto, la tentazione è attribuirne il merito alla politica appena avviata. Se però una parte del calo dipende da altri fattori, il successo va ridimensionato di conseguenza. Separare gli abbandoni effettivi dagli effetti di altre iniziative permette di capire quanto del risultato sia dovuto all'intervento e quanto a cause che il programma non controlla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.970Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg
   article: en:Advertising
   subject: Pubblicità
+deep: La misurazione dell'attenzione è nata per contare chi ascolta o guarda una pubblicità, e da lì ha preso la forma di un mercato. Quando lo sguardo ha un prezzo, l'attenzione diventa qualcosa che si può vendere a chi acquista spazi pubblicitari. Il collegamento con i laboratori militari mostra che la stessa logica di misura è passata da una selezione di persone a un uso commerciale. Così l'attenzione appare come una risorsa da estrarre, e il suo valore dipende da chi la compra.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.225Z

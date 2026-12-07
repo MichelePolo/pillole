@@ -34,6 +34,8 @@ image:
   article: it:Voyager 1
   bg: "#000000"
   subject: Voyager 1
+deep: "Il rilevamento di un segnale così debole mostra che la somma di più antenne può contare più della potenza di una sola. Un radiotelescopio pensato per osservare il cielo diventa così parte di una rete, non un'eccezione isolata. Il vantaggio di questo lavoro comune sta nel coordinamento: un'antenna grande guida l'elaborazione e quelle più piccole aggiungono copertura, e questo cambia il modo di seguire le sonde spaziali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.981Z

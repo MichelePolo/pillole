@@ -22,6 +22,8 @@ quiz:
   a: Perché molti problemi non dipendono da una mancanza di calcolo, quindi una tecnologia più potente non basta a risolverli.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Molti problemi non dipendono da una carenza di calcolo, quindi un computer più potente non li risolve da sé. L'errore nasce spesso dal guardare solo i vantaggi di una tecnologia, senza mettere in conto costi, fragilità ed effetti collaterali. Una previsione credibile dovrebbe quindi chiedersi quali problemi resteranno irrisolti, anche con più calcolo a disposizione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.055Z

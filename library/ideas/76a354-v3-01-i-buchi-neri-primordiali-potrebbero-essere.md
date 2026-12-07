@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PBHs-formation.png
   article: en:Primordial black hole
   subject: Buco nero primordiale
+deep: Nascere nei primissimi istanti dopo il Big Bang significa non dipendere dalla materia già organizzata in stelle, e questa origine è ciò che rende l'ipotesi così attraente. Le osservazioni hanno già chiuso la porta agli estremi, sia leggerissimi sia pesantissimi. Resta aperta una fascia di masse intermedie dove questi oggetti potrebbero costituire una parte significativa della materia oscura, o perfino tutta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.245Z

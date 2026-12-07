@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.43
   subject: Gillo Pontecorvo
+deep: "Un film può essere giudicato dal suo rapporto con il presente, non solo con i fatti che racconta. Quando la forma coincide con la scelta di campo, il racconto smette di essere neutrale e diventa un modo di agire. Così l'opera appare dura e compromessa: rinuncia alla distanza dello storico per entrare nella contesa. Chi guarda deve confrontarsi con questa presa di posizione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.192Z

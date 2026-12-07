@@ -36,6 +36,8 @@ image:
     x: 0.53
     y: 0.35
   subject: Luigi Einaudi
+deep: "Nel 1915 la tassa sui profitti di guerra nacque come misura di emergenza, ma la domanda su cosa fosse davvero un profitto di guerra era già lì. Il problema pratico di separare i guadagni dovuti al conflitto da quelli ordinari non è un difetto recente delle imposte straordinarie: ogni volta che si tassa l'eccesso bisogna definire che cosa sia l'eccesso. Chi oggi discute di extraprofitti eredita quindi una questione con più di un secolo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.423Z

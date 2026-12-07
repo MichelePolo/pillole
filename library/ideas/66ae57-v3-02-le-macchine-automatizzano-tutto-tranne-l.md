@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:The_Linotype.webp
   article: en:Linotype machine
   subject: Linotype
+deep: "Quando un processo è meccanizzato quasi ovunque, l'ultima fase manuale diventa il punto che determina il ritmo di tutto il resto. Questo rovescia l'idea comune che basti automatizzare la parte grande: il lavoro residuo pesa più di quanto la sua quota lasci credere, perché ogni attesa si propaga a monte e a valle. La pressione a eliminarlo cresce proprio quando il mestiere sembra più solido."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.842Z

@@ -36,6 +36,8 @@ image:
     x: 0.55
     y: 0.45
   subject: Francesco Guccini
+deep: Il dato più interessante della disputa non è la stroncatura in sé, ma l'idea che l'artista avesse venduto la propria musica. In quegli anni «commerciale» serviva a liquidare un disco non apprezzato, mentre un disco amato non veniva definito così, anche se vendeva molto. Il giudizio si spostava così dal disco all'autore. Il caso mostra quanto la critica di allora potesse essere rigida.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

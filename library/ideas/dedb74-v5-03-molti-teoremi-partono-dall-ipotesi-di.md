@@ -33,6 +33,8 @@ image:
   article: it:Ipotesi di Riemann
   bg: "#ffffff"
   subject: Ipotesi di Riemann
+deep: "Chi lavora su un risultato condizionale ne accetta il costo: il teorema vale soltanto dentro l'ipotesi, e la sua solidità dipende da quella congettura. Il caso di Goldbach mostra che la via condizionale può restare percorribile finché il problema non viene chiuso del tutto, come accadde poi senza ipotesi aggiuntive. Dimostrare la congettura di Riemann toglierebbe la condizione a tutti questi enunciati in un colpo solo."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.435Z

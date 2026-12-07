@@ -32,6 +32,8 @@ image:
   article: it:Combustibile fossile
   bg: "#ffffff"
   subject: Combustibile fossile
+deep: Il costo di importare energia non compare solo nelle bollette, perché il prezzo di petrolio e gas si forma in mercati dove il Paese importatore ha poca voce. Una crisi lontana può quindi arrivare in casa senza alcun cambiamento nel clima, e questo rende la dipendenza un rischio finanziario e politico che si ripete ogni anno nel bilancio pubblico, accanto ai danni ambientali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

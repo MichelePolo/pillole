@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg
   article: en:Olympic Games
   subject: Giochi olimpici
+deep: La cerimonia è regolata dal CIO, che ne rivendica la neutralità politica, ma quella neutralità si interpreta in modo elastico. Così i riferimenti storici e culturali del paese ospitante entrano comunque nello spettacolo. Chi guarda dovrebbe chiedersi chi ha scelto ogni scena e a quale racconto serve, perché nessuna immagine arriva davvero senza una scelta alle spalle.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.430Z

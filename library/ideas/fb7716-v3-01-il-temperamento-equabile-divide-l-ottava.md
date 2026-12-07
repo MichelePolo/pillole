@@ -24,6 +24,8 @@ image_subjects:
   - it:Temperamento equabile
   - en:Equal temperament
 image_miss: "voce senza immagine libera: it:Temperamento equabile, e voce senza immagine libera: en:Equal temperament · voce senza immagine libera: en:Equal temperament, e voce senza immagine libera: it:Temperamento equabile"
+deep: Dividere l'ottava in dodici parti identiche fa coincidere diesis e bemolli, e quindi rende ogni tonalità accessibile con la stessa qualità. Il prezzo lo paga quasi ogni intervallo giusto, che viene alterato di poco. La scala guadagna un'uniformità che nessuna tonalità naturale possiede, ma la rinuncia a parte della purezza è strutturale e non dipende da un difetto di esecuzione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.960Z

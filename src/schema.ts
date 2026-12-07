@@ -21,6 +21,7 @@ export const OUTPUT_JSON_SCHEMA = {
           context: { type: 'string', description: "Occhiello di 2-7 parole: il soggetto concreto dell'idea (opera, persona, studio, sistema, luogo)" },
           title: { type: 'string', description: 'Affermazione in italiano di massimo 8 parole' },
           body: { type: 'string', description: 'Prosa in italiano di 60-120 parole, un solo concetto' },
+          deep: { type: 'string', description: "«In profondità»: 40-70 parole dalla fonte che il corpo non dice (esempio, meccanismo, limite)" },
           kind: { type: 'string', enum: [...KINDS] },
           anchor: { type: 'string', description: 'Frase copiata alla lettera dalla fonte, nella sua lingua originale, 5-25 parole' },
           topics: { type: 'array', items: { type: 'string', enum: [...TOPICS] } },
@@ -28,7 +29,7 @@ export const OUTPUT_JSON_SCHEMA = {
           quiz_question: { type: 'string' },
           quiz_answer: { type: 'string' },
         },
-        required: ['context', 'title', 'body', 'kind', 'anchor', 'topics', 'subtopics', 'quiz_question', 'quiz_answer'],
+        required: ['context', 'title', 'body', 'deep', 'kind', 'anchor', 'topics', 'subtopics', 'quiz_question', 'quiz_answer'],
         additionalProperties: false,
       },
     },
@@ -42,6 +43,7 @@ const IdeaDraft = z.object({
   context: z.string().min(1),
   title: z.string().min(1),
   body: z.string().min(1),
+  deep: z.string().min(1),
   kind: z.enum(KINDS),
   anchor: z.string(),
   topics: z.array(z.enum(TOPICS)).min(1),
@@ -80,6 +82,8 @@ export function normalizeRaw(raw: unknown): unknown {
 
 const TITLE_WARN_WORDS = 10;
 const CONTEXT_WARN_WORDS = 8; // il prompt chiede 2-7 parole
+// Il prompt chiede 40-70 parole: l'avviso lascia un po' di margine.
+export const DEEP_WORDS = [30, 90] as const;
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 
@@ -94,6 +98,8 @@ export function softWarnings(idea: IdeaDraft): string[] {
   const k = words(idea.context);
   if (k > CONTEXT_WARN_WORDS) w.push(`occhiello di ${k} parole (avviso oltre ${CONTEXT_WARN_WORDS})`);
   if (b < 60 || b > 120) w.push(`corpo di ${b} parole (60-120)`);
+  const d = words(idea.deep);
+  if (d < DEEP_WORDS[0] || d > DEEP_WORDS[1]) w.push(`«In profondità» di ${d} parole (${DEEP_WORDS.join('-')})`);
   if (idea.topics.length > 2) w.push(`${idea.topics.length} argomenti (max 2)`);
   if (idea.subtopics.length > 3) w.push(`${idea.subtopics.length} sotto-argomenti (max 3)`);
   if (/<[a-z][\s\S]*>/i.test(idea.body)) w.push('HTML nel corpo');

@@ -33,6 +33,8 @@ image:
   article: en:Turing test
   bg: "#ffffff"
   subject: Test di Turing
+deep: "Ciò che il bambino impara è che l'altro può cambiare per effetto suo. Un dissenso programmato è un'opposizione prevedibile, che non lascia traccia nel sistema. Da qui si capisce perché la reciprocità pesi più della franchezza: senza due centri che si modificano a vicenda, la relazione resta un'eco di sé stessi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.157Z

@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fermi_Gamma-ray_Space_Telescope_spacecraft_model.png
   article: en:Fermi Gamma-ray Space Telescope
   subject: Fermi Gamma-ray Space Telescope
+deep: Un algoritmo che produce una lista ordinata per lunghezza mette in cima ciò che è più semplice, non ciò che è vero. Nel caso della pulsar, oltre seimila candidati precedevano quello giusto, e molti erano coincidenze prive di senso fisico. Per questo il criterio di selezione deve essere un test separato, costruito su una misura indipendente, invece di fidarsi dell'ordine in cui escono i risultati.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.243Z

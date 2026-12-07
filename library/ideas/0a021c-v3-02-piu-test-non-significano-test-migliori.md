@@ -24,6 +24,8 @@ image_subjects:
   - en:Software testing
   - it:Test del software
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un numero maggiore di test non equivale a una verifica più solida: i test generati spesso controllano casi ovvi e copiano nel risultato atteso ciò che il programma già restituisce. Con input e output fissi si tende a fissare il comportamento esistente. Generare input e chiedersi quale sia l'output corretto costringe invece a definire che cosa significhi funzionare, e questo tocca proprio i comportamenti rischiosi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.359Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Triple-star_sunset.jpg
   article: it:Pianeta extrasolare
   subject: Pianeta extrasolare
+deep: "Quando un pianeta sembra sparire, la prima ipotesi è che si sia spostato, ma le osservazioni raccontano una storia diversa: il suo passaggio davanti alla stella si è disallineato gradualmente, fino a scomparire. Il cambiamento delle orbite nel tempo è normale in un sistema con più corpi, perché si influenzano a vicenda. Un allineamento favorevole alle osservazioni è quindi temporaneo, e la scomparsa diventa un'informazione sulla gravità di un vicino."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.971Z

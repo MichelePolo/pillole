@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
   article: en:Fossil fuel subsidies
   subject: Fossil fuel subsidies
+deep: Se i sussidi dannosi per l'ambiente superano di oltre dieci volte la spesa per le soluzioni basate sulla natura, il bilancio pubblico lavora contro la conservazione prima ancora che parta. Una politica di tutela può quindi fallire non per mancanza di fondi, ma perché altri incentivi spingono nella direzione opposta. Chi pensa che basti aumentare la spesa verde dovrebbe considerare che, senza rimuovere questi sussidi, il saldo resta negativo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.369Z

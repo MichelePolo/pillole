@@ -33,6 +33,8 @@ image:
     x: 0.26
     y: 0.42
   subject: Pronto soccorso
+deep: Un'armatura funziona finché regge l'urto, e la compassione ha fatto questo per anni. Il cedimento non dipende dalla mancanza di sensibilità, ma dal fatto che il sistema smette di lasciare lo spazio in cui la cura si esercita. Ne deriva un senso di inadeguatezza che nasce dalla distanza tra ciò che i pazienti chiedono e ciò che il tempo permette di dare, e che pesa su chi quel lavoro lo fa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.578Z

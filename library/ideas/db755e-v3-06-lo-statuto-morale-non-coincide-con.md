@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Moral status
 image_miss: "voce senza immagine libera: en:Moral patienthood"
+deep: Tenere separati statuto e status evita di trattare ogni essere rilevante come pari agli altri. Chi ha statuto morale, come un pollo, entra nel calcolo morale; lo status, invece, stabilisce quanto i suoi interessi pesino rispetto a quelli di altri. Secondo l'autore, pollo e uomo restano entrambi senzienti, ma le capacità superiori dell'uomo rendono diverso il peso dei loro interessi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.300Z

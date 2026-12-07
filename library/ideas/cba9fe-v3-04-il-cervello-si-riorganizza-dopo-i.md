@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Human_brain.png
   article: it:Cervello
   subject: Cervello
+deep: "Recuperare una funzione dopo un danno può significare cose diverse: ritrovarla nello stesso punto, spostarla in un'altra area, affidarla all'emisfero opposto o aggirarla con strategie apprese. Il recupero non dipende solo dal tessuto che si ripara, ma anche dalla capacità di costruire modi nuovi di fare le cose. La rigenerazione degli assoni, più facile nei giovani, è solo una delle vie possibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.394Z

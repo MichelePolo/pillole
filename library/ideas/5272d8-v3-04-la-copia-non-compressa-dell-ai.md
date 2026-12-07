@@ -30,6 +30,8 @@ image:
   article: en:Software bug
   bg: "#000000"
   subject: Bug
+deep: Una copia esatta richiede un processo ordinato, e lo sviluppo reale raramente lo è. Il software viene riscritto più volte, cambia struttura e accumula correzioni suggerite da chi lo usa, e ogni passaggio sposta il risultato un po' più lontano dall'originale. Anche partendo dallo stesso sorgente, la divergenza non si azzera da sola. Per l'autore questa è una di quelle rassicurazioni che, guardate da vicino, non reggono.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.701Z

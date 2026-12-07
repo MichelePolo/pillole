@@ -36,6 +36,8 @@ image:
   article: it:Budget
   bg: "#b7b2aa"
   subject: Budget
+deep: Contare le posizioni come unità di costo porta a valutare una persona per quanto costa, non per quanto produce. Quando una riduzione di stipendio dipende dalla sede, il criterio resta geografico e non tocca il contributo reale. Un sistema di conteggio registra bene ciò che costa e non vede ciò che vale.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.926Z

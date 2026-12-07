@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png
   article: en:Plasmodium falciparum
   subject: Plasmodium falciparum
+deep: "Nell'eterosi l'eterozigote non è una via di mezzo: ha una fitness superiore a entrambi gli omozigoti, e quindi nessuna delle due forme viene eliminata. Il caso dell'anemia falciforme nelle zone con malaria mostra come due pressioni selettive opposte possano agire insieme. Il risultato è un polimorfismo bilanciato, che la selezione da sola non farebbe sparire facilmente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.198Z

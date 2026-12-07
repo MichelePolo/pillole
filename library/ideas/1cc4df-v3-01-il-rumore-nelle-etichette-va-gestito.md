@@ -32,6 +32,8 @@ image:
   article: en:Regularization (mathematics)
   bg: "#ffffff"
   subject: Regolarizzazione (matematica)
+deep: "Più dati non significano più istruzione se le etichette sbagliate vengono prese per buone, perché la rete finisce per imparare anche gli errori. Per questo conta il modo in cui l'addestramento tratta le etichette dubbie: regolarizzare, usare funzioni di perdita meno sensibili agli errori o scegliere gli esempi più affidabili. L'obiettivo non è un insieme privo di errori, ma un modello che non li scambi per verità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.689Z

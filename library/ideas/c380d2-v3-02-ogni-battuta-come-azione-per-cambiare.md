@@ -24,6 +24,8 @@ image_subjects:
   - en:Speech act
   - en:J. L. Austin
 image_miss: "voce senza immagine libera: en:Speech act, e voce senza immagine libera: it:Teoria degli atti linguistici · voce senza immagine libera: en:J. L. Austin, e voce senza immagine libera: it:John Langshaw Austin"
+deep: "Dire qualcosa, in questa prospettiva, equivale a fare qualcosa: chiedere, promettere, convincere. Se ogni battuta mira a riorganizzare ciò che l'altro crede del mondo, il dialogo diventa un terreno di mosse e contromosse, dove contano anche gli obiettivi che nessuno dichiara. Per questo la sola capacità di indovinare la parola successiva non basta a descrivere una conversazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.575Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Punk ideology
   - it:Subcultura punk
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il caso ricorda che una parola può conservare la sagoma di un significato dopo averne perso la sostanza. Un termine che indicava un'intersezione con la criminalità e il rifiuto delle regole, passato poi a designare una musica e pratiche libertarie, oggi può ridursi a un repertorio di estetiche. Così chi lo indossa può sentirsi trasgressivo mentre le istituzioni non ne ricevono alcun danno concreto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.485Z

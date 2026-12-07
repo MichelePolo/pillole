@@ -34,6 +34,8 @@ image:
     x: 0.83
     y: 0.19
   subject: Satellite artificiale
+deep: "Un materiale più leggero a parità di resistenza cambia il conto del lancio, perché ogni chilo risparmiato sulla struttura diventa carico utile disponibile. La questione però non si chiude con il peso: un materiale di origine naturale può cambiare nel tempo alle condizioni dello spazio, e le sue prestazioni in orbita vanno provate, non date per scontate."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.140Z

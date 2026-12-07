@@ -32,6 +32,8 @@ image:
   article: it:Linciaggio
   bg: "#e1c7a8"
   subject: Linciaggio
+deep: Il linciaggio perde il suo carattere di faccenda locale quando coinvolge uno Stato straniero. Con tre vittime ancora sudditi del re d'Italia, l'intervento dell'ambasciata trasforma la violenza in una crisi tra governi, e le élite americane si trovano costrette a rispondere. Secondo Seguin e Nardin, il rifiuto del linciaggio nasce così dai rapporti tra Stati più che dalla violenza in sé.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.304Z

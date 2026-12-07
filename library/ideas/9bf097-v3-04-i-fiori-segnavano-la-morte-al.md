@@ -20,6 +20,8 @@ quiz:
   a: Segnavano la morte della monaca al mondo materiale e la sua ascesa in Paradiso.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il rito funebre delle monache mostra che la separazione dal mondo non arrivava solo alla fine. La professione aveva già sancito il distacco, e la morte fisica ne ripeteva il gesto con i fiori e la musica. Così la vita religiosa appare come un percorso unico, in cui la rinuncia e la fine si toccano. Chi osserva oggi quei funerali vede una continuità che il calendario non lascia intravedere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.805Z

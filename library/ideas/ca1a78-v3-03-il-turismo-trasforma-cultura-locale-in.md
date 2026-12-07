@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
   article: en:Overtourism
   subject: Iperturismo
+deep: "Quando le decisioni sullo sviluppo passano agli investitori, la cultura non sparisce ma cambia funzione: diventa qualcosa da esporre e vendere. Il vantaggio economico può restare altrove, mentre chi vive sul posto paga con i prezzi delle case e con il diritto di restare. Per questo il tema non si esaurisce nei soldi: conta chi decide cosa un territorio deve essere per chi ci abita."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.638Z

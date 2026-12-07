@@ -32,6 +32,8 @@ image:
   article: en:Airborne transmission
   bg: "#ffffff"
   subject: Airborne transmission
+deep: Lavarsi le mani basterebbe a fermare il contagio se il virus passasse soprattutto dalle superfici; la presenza di goccioline sospese nell'aria cambia la prevenzione. In una stanza piccola, affollata e con poco ricambio d'aria le particelle si accumulano, mentre la ventilazione le disperde. Secondo gli studi della pandemia, la trasmissione per via aerea è molto più frequente di quella dalle superfici per molte malattie respiratorie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.593Z

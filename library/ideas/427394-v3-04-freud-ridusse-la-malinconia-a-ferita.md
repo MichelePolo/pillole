@@ -24,6 +24,8 @@ image_subjects:
   - it:Sigmund Freud
   - en:Mourning and Melancholia
 image_miss: "it:Sigmund Freud: immagine già usata da 4 idee · voce senza immagine libera: en:Mourning and Melancholia, e voce senza immagine libera: it:Lutto e melanconia"
+deep: La distinzione tra lutto e melanconia dipende dalla presenza di una causa riconoscibile, e questo sposta il problema dal mondo alla persona. Se nel lutto il mondo si impoverisce, nella melanconia è l'io a svuotarsi, e così la condizione diventa qualcosa da correggere. Il punto che Földényi contesta è che, trasformando il mondo in oggetto neutro, questa lettura abbia perso la profondità che la malinconia aveva accumulato in due secoli di cultura europea.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.991Z

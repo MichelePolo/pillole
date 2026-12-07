@@ -33,6 +33,8 @@ image:
     x: 0.52
     y: 0.54
   subject: Shirley Jackson
+deep: Un personaggio infantile non deve piacerci per essere letto con interesse. La simpatia che chiediamo ai bambini si accende quando ci restituiscono un'immagine gradevole di noi e svanisce alla prima divergenza. Jackson guarda i suoi piccoli con rispetto e ironia, li vediamo per quello che sono, non per quello che vorremmo. I bambini capricciosi o vendicativi diventano osservatori lucidi di un mondo adulto che si racconta bugie.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.310Z

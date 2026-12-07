@@ -36,6 +36,8 @@ image:
     x: 0.59
     y: 0.58
   subject: L'occhio più azzurro
+deep: Se il canone fosse un elenco chiuso, il romanzo di Morrison sarebbe dovuto restare fuori. Il fatto che sia entrato, nonostante i rifiuti e le censure, mostra che l'inclusione avviene per pressione dall'esterno. Una volta entrata la nuova voce, anche i testi già riconosciuti vanno riletti alla luce di ciò che rivelano sui loro autori, e così il senso dell'elenco cambia nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.105Z

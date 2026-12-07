@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anishinaabe-Anishinini_Distribution_Map.svg
   article: en:Anishinaabe
   subject: Anishinaabeg
+deep: "Il sintering descrive come fiocchi separati si uniscano in una massa compatta, e Simpson lo usa come immagine di una comunità. Il legame non nasce dall'uniformità: ogni elemento resta quello che è, mentre la rete si irrobustisce con scambi continui. Per questo la solidità si costruisce con un lavoro costante, senza omologazione. Dietro l'immagine ci sono, per l'autrice, la condivisione del cibo e i viaggi tra insediamenti."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.139Z

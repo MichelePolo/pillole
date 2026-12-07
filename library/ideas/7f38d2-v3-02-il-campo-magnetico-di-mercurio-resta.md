@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Mercury_Magnetic_Field_NASA.jpg
   article: en:Mercury's magnetic field
   subject: Magnetosfera di Mercurio
+deep: "Il campo magnetico di Mercurio contraddice un'aspettativa: un pianeta piccolo e raffreddato dovrebbe averlo perso da tempo. Il meccanismo proposto, il moto del ferro liquido nel nucleo esterno, è lo stesso che si invoca per la Terra, ma i dati non tornano del tutto. Un campo più debole di cento volte e spostato di quasi 500 chilometri verso nord indicano che il modello generale richiede correzioni. L'anomalia ricorda che una teoria valida in un caso può non bastare in un altro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.997Z

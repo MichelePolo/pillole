@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg
   article: it:Amore
   subject: Amore
+deep: "Il riconoscimento dell'altro come realtà separata da sé richiede di abbandonare fantasie e convenzioni che filtrano lo sguardo. Chi ci riesce vede con più precisione, e questa precisione è una forma di conoscenza. Nella vita in comune la disciplina diventa quotidiana: ogni piccolo conflitto chiede di rinunciare alla versione comoda dell'altro per incontrare quella vera."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.707Z

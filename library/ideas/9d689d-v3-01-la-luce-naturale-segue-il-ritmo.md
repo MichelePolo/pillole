@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg
   article: en:Cinematography
   subject: Cinema
+deep: "Girare con la luce naturale vuol dire accettare che la scena cambi ogni dieci minuti, senza poterla fermare. Il set non impone i propri tempi ma si adatta a quelli del cielo, e ciò rende il lavoro più lento. Allo stesso tempo la semplificazione è reale: gran parte del compito diventa attendere ciò che arriva, senza dover costruire artificialmente ogni condizione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.378Z

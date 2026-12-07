@@ -35,6 +35,8 @@ image:
     x: 0.43
     y: 0.23
   subject: Robert Boyle
+deep: La scienza moderna non nasce da un rifiuto netto dell'alchimia, perché nello stesso secolo la chimica riapre la possibilità della trasmutazione. Il contrasto tra vecchio e nuovo perde nettezza quando si vede che Bacon e Boyle lavoravano su entrambi i fronti. Secondo Newman, il metodo sperimentale eredita dagli alchimisti qualcosa che non è un residuo da lasciarsi alle spalle, ma una parte della sua origine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.849Z

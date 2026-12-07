@@ -33,6 +33,8 @@ image_subjects:
   - en:Large language model
   - it:Luciano Floridi
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Luciano Floridi: immagine già usata da 3 idee"
+deep: "Affermare qualcosa presuppone un impegno: chi parla si fa carico di ciò che dice e può essere chiamato a risponderne. Un modello che genera una frase plausibile non assume questo impegno, e la responsabilità ricade su chi lo progetta, lo gestisce e decide di leggere l'output come un fatto. Per questo parlare di menzogna per una macchina porta fuori strada, mentre l'errore resta un problema di chi la usa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.005Z

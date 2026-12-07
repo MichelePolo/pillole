@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Tierra_del_Fuego.jpg
   article: it:Costruzione di nicchia
   subject: Costruzione di nicchia
+deep: "Se gli organismi plasmano i contesti in cui vivono, la selezione non agisce su specie isolate in ambienti fissi: il rapporto diventa reciproco. Un nido o una diga modifica le condizioni che, a loro volta, favoriscono certi tratti. Per Odling-Smee, studiare la coevoluzione tra organismi e ambienti offre quindi una cornice più completa della sola selezione naturale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

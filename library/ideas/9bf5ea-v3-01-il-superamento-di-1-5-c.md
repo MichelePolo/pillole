@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature.svg
   article: it:Riscaldamento globale
   subject: Riscaldamento globale
+deep: "Pensare alla soglia come a un muro netto porta a valutazioni sbagliate. Se il superamento è ormai dato, conta la sua altezza e la sua durata, perché ogni grado sopra la soglia pesa sul tempo necessario a riportare la temperatura indietro. Il calendario diventa quindi lo strumento principale: ridurre le emissioni in fretta accorcia la permanenza sopra 1,5°C e abbassa il picco, che è la misura concreta del danno da evitare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.442Z

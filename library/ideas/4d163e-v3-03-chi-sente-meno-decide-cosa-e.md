@@ -32,6 +32,8 @@ image:
   article: it:Misofonia
   bg: "#ffffff"
   subject: Misofonia
+deep: "Chi percepisce meno un disturbo tende a giudicare la situazione con il proprio metro: se lo stimolo gli pare tollerabile, lo considera tollerabile per tutti. Così chi è più sensibile viene trattato da esagerato, quando il peso non è condiviso. La misofonia, in cui il rumore di chi mastica può provocare un disagio intenso, mostra il meccanismo. Il criterio di ragionevolezza non appartiene solo a chi sente meno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.462Z

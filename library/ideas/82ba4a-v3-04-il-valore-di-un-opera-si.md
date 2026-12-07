@@ -34,6 +34,8 @@ image:
     x: 0.57
     y: 0.37
   subject: Giovanni Verga
+deep: "Il caso di Verga mostra la distanza tra intenzioni e risultato: politicamente reazionario, ha lasciato alcune delle immagini più dure del proletariato postunitario. Le dichiarazioni di un autore pesano meno di ciò che la sua opera rivela. Per questo un testo va giudicato dopo che la sua forza si è vista, non dalle sue premesse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

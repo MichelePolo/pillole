@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Art_of_Cookery_frontispiece.jpg
   article: en:The Art of Cookery Made Plain and Easy
   subject: The Art of Cookery Made Plain and Easy
+deep: Un libro di cucina pubblicato nel 1747 ha continuato a circolare per quasi un secolo, perché era scritto in modo semplice e rivolto a chi sapeva leggere ma non aveva una formazione professionale. Il fatto mostra che un manuale pratico può trasmettere competenze a molte persone e cambiare le abitudini di casa per più generazioni. Il valore non sta solo nelle ricette, ma nella scelta di parlare a un pubblico ampio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.215Z

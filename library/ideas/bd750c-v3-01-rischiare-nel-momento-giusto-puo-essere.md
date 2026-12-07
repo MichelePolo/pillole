@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cards_royalflushhearts.jpg
   article: it:Poker
   subject: Poker
+deep: Nei giochi di probabilità, come il poker, ogni mano parte da una puntata obbligatoria presa prima di vedere le carte, quindi evitare il rischio ha un costo reale. Chi si tiene lontano dalla posta vede i gettoni scivolare via poco alla volta e arriva alle mani buone senza fiches per sfruttarle. In certi momenti ha quindi senso puntare l'intera posta su una mano promettente. La tesi è che la prudenza assoluta possa trasformare una perdita lenta in una perdita certa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.594Z

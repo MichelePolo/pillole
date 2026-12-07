@@ -22,6 +22,8 @@ image_subjects:
   - en:AdS/CFT correspondence
   - en:Holographic principle
 image_miss: "voce senza immagine libera: en:AdS/CFT correspondence, e voce senza immagine libera: it:AdS/CFT · voce senza immagine libera: en:Holographic principle, e voce senza immagine libera: it:Principio olografico"
+deep: Due descrizioni molto diverse possono coincidere nei comportamenti che contano. Da un lato elettroni fortemente interagenti, dall'altro un sistema gravitazionale a più dimensioni con un buco nero. La conseguenza pratica è che un problema difficile da affrontare direttamente può essere studiato nell'altra immagine, dove diventa trattabile, perché il comportamento universale resta lo stesso. Il vantaggio sta nel cambiare linguaggio, non nel cambiare fisica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.966Z

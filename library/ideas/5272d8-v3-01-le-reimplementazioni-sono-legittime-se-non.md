@@ -32,6 +32,8 @@ image:
   article: en:Copyright
   bg: "#ffffff"
   subject: Copyright
+deep: "Secondo l'autore, il copyright tutela l'espressione concreta del codice e non le idee né i comportamenti di un programma. Da qui discende che riscrivere un software con codice nuovo, a partire da come si comporta, può essere lecito anche se il risultato somiglia all'originale. Il confine passa dalla copia letterale del testo: è quella, più che la reimplementazione, a costituire il problema legale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.700Z

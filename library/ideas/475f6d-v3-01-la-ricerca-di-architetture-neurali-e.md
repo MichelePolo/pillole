@@ -25,6 +25,8 @@ image_subjects:
   - en:Artificial neural network
   - it:Rete neurale artificiale
 image_miss: "voce senza immagine libera: en:Neural architecture search · en:Artificial neural network: immagine già usata da un'idea della stessa fonte · it:Rete neurale artificiale: immagine già usata da 3 idee"
+deep: Chi giudica il risultato di una ricerca automatica guarda spesso solo all'algoritmo, ma le scelte fatte prima determinano l'orizzonte. Se le operazioni disponibili sono poche e ben scelte, anche una ricerca casuale può trovare buone soluzioni. Di conseguenza il risultato non dipende solo dagli strumenti di esplorazione, e chi progetta lo spazio incide più di quanto appaia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.093Z

@@ -20,6 +20,8 @@ quiz:
   a: Perché, non potendo leggere le motivazioni del modello, bisogna verificarne il comportamento con prove controllate e ripetute.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: La fiducia non può poggiare sulla lettura del risultato, perché un output che sembra plausibile può comunque sbagliare in modo sistematico. Il controllo passa per casi scelti in anticipo e confronti tra risposte attese e risposte ottenute. Quando questi test costano poco, come accade con i modelli linguistici, si può ripeterli in gran numero e trasformare il dubbio in una misura concreta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.951Z

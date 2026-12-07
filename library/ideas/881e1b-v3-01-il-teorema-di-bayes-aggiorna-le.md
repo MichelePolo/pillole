@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bayes%27_Theorem_MMB_01.jpg
   article: it:Teorema di Bayes
   subject: Teorema di Bayes
+deep: Il teorema di Bayes dice come rivedere una stima iniziale quando arriva una prova nuova. La probabilità a priori è la stima prima del dato, la verosimiglianza indica quanto quel dato è atteso in ogni ipotesi, e il risultato è la probabilità a posteriori. Così l'aggiornamento segue una regola precisa, invece di affidarsi all'intuizione su come dovrebbe finire.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.201Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Word embedding
   - en:Gradient descent
 image_miss: "en:Word embedding: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
+deep: "Il dettaglio decisivo è che il metodo non richiede accesso alla struttura interna del modello: basta interrogarlo, come una scatola nera. Ogni ciclo corregge un'ipotesi già vicina, e la ripetizione fa un lavoro che un singolo passo non farebbe. Così il recupero del testo diventa un problema di ottimizzazione iterativa, in cui il progresso si misura dalla distanza che si riduce a ogni passaggio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.813Z

@@ -32,6 +32,8 @@ image:
   article: it:Diaspora africana
   bg: "#ffffff"
   subject: Diaspora africana
+deep: "Il termine disbelonging descrive un legame che non rinuncia a sé ma non obbedisce alle regole del gruppo. Akinbola lo intende come attaccamento generativo, che apre spazi invece di chiuderli. L'amicizia di Ogunji e amanze, che sfugge al modello della famiglia eterosessuale, produce una nuova idea di casa e di femminilità diasporica. Il concetto vale anche per chi vive tra più culture: appartenere senza accettare i criteri che definiscono chi si è."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

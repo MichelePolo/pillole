@@ -34,6 +34,8 @@ image:
     x: 0.52
     y: 0.49
   subject: Anna Magnani
+deep: "Quando un'interprete ha una presenza così dominante, la regia rischia di diventare una cornice che asseconda il suo passo invece di guidarlo. Il giudizio sul film come Visconti minore dipende quindi da una domanda precisa: chi dà il ritmo alla scena? Se la macchina da presa segue l'attrice anziché anticiparla, lo sguardo del regista si indebolisce. Il tema si collega a una tensione comune nel cinema, quella tra autore e interprete, che qui si decide davanti alla cinepresa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.855Z

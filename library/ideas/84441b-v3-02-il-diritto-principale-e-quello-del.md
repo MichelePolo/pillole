@@ -24,6 +24,8 @@ image_subjects:
   - it:Neonato
   - it:Congedo di maternità
 image_miss: "immagine non adatta a tutti (Category:Nude female babies): HumanNewborn.JPG · voce inesistente: it:Congedo di maternità"
+deep: "Se il titolare principale del diritto è il neonato, il congedo cambia significato: diventa una misura per la salute del bambino più che una concessione legata al ruolo della donna. Anche l'anticipo del congedo per alcune attività segue questa logica, perché il rischio biologico riguarda soprattutto feto e neonato. La tutela si spiega così senza ricorrere a una presunta natura femminile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.181Z

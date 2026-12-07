@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Paradosso_di_Monty_Hall.gif
   article: it:Problema di Monty Hall
   subject: Problema di Monty Hall
+deep: "Il caso della porta mette alla prova un'intuizione che sembra solida: davanti alle due porte rimaste, molti le trattano come equivalenti. Ciò che il teorema rende visibile è che un'informazione nuova può spostare la probabilità anche quando nessuna porta cambia di posizione. La scelta iniziale conserva il suo terzo di probabilità, e l'apertura di una porta modifica il quadro complessivo, con conseguenze concrete su quale porta convenga scegliere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.203Z

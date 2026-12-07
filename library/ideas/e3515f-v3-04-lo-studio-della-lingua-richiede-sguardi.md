@@ -33,6 +33,8 @@ image:
   article: it:Isoglossa
   bg: "#ffffff"
   subject: Isoglossa
+deep: La storia della lingua attraversa campi diversi, e ciascuno apporta un proprio strumento. La chimica fornisce il termine allotropo, la geografia le isoglosse che delimitano i fenomeni linguistici sul territorio. La psicanalisi suggerisce la nozione di represso linguistico, mentre l'iconologia permette di leggere le didascalie dipinte, come quelle scurrili dell'affresco romano di San Clemente. Ogni disciplina porta un contributo che la sola linguistica non saprebbe dare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.243Z

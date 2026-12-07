@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:EllipticCurveCatalog.svg
   article: en:Elliptic curve
   subject: Curva ellittica
+deep: "Il rango misura quante soluzioni razionali ha una curva: se è zero sono in numero finito, se è uno formano un insieme infinito che si comporta come i numeri interi. Poiché è difficile da calcolare, il rango non si ricava con facilità da un'equazione. La congettura di Birch e Swinnerton-Dyer, che riguarda proprio questo legame, resta ancora aperta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.118Z

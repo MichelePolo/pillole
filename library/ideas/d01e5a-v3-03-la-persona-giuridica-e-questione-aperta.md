@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.25
   subject: Alfred Nobel
+deep: "Il testamento di Nobel usa il termine persona, mentre il premio per la pace può andare anche a istituzioni e associazioni, quindi la parola non coincide con il singolo individuo. Il collegamento con l'intelligenza artificiale passa da qui: la categoria può essere estesa a un sistema non umano? La risposta dipende dal diritto oltre che dalla tecnica, perché conta se l'ordinamento riconosca alle macchine una personalità. Una parola scritta nel 1895 si trova così a dover rispondere a una questione nuova."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.644Z

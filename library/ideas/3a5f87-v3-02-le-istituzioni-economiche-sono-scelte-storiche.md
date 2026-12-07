@@ -34,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg
   article: it:Mercato
   subject: Mercato
+deep: "Quando si considerano il mercato o il lavoro come dati di natura, le domande si restringono a ciò che quelle forme permettono. Riconoscerle come costruzioni sociali cambia il punto di partenza: diventa possibile chiedersi come sarebbero altre organizzazioni e quali effetti avrebbero. Un'economia smette così di essere un vincolo fisso e diventa un insieme di scelte che qualcuno ha fatto e che qualcun altro potrebbe rifare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.085Z

@@ -33,6 +33,8 @@ image:
   article: en:Graph theory
   bg: "#ffffff"
   subject: Teoria dei grafi
+deep: Senza archi reciproci un nodo cancellato resta raggiungibile dai vicini che lo puntano, quindi la memoria non si libera davvero. Con la reciprocità ogni puntatore verso il nodo eliminato si conosce e si rimuove, e i vicini rimasti si ricollegano tra loro per somiglianza. Secondo l'autore il richiamo regge anche dopo aver rimosso il 95% degli elementi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

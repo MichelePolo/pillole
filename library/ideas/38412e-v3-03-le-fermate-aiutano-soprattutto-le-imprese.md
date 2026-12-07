@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:N700a-Mt.Fuji.jpg
   article: en:High-speed rail
   subject: Alta velocità ferroviaria
+deep: "Quando un vantaggio si concentra nelle imprese più deboli, la media può nascondere il cambiamento più importante: la distribuzione si stringe. Un collegamento che aiuta chi partiva indietro lavora sul divario, non solo sul risultato medio di tutti. Leggere solo la crescita media porterebbe a perdere questa differenza, che riguarda chi sta in fondo alla graduatoria produttiva."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.105Z

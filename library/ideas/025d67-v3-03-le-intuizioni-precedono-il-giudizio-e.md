@@ -22,6 +22,8 @@ image_subjects:
   - it:Intuizione (filosofia)
   - it:Giudizio
 image_miss: "voce inesistente: it:Intuizione (filosofia) · pagina di disambiguazione: it:Giudizio"
+deep: "Applicare un concetto è già giudicare, e un giudizio privo di ancoraggio resta vuoto: etichettare un personaggio come traditore senza ragioni non dice nulla. Il fondamento sta nell'apprensione che precede il giudizio. L'intuizione quindi non rivaleggia con l'uso dei concetti, ma li rende possibili. Riconoscere un tradimento in un romanzo mostra bene questo passaggio, che avviene quasi senza che ce ne accorgiamo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.897Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Contratto didattico
   - en:Didactic contract
 image_miss: "voce inesistente: it:Contratto didattico · voce inesistente: en:Didactic contract"
+deep: "Lo studente che cerca subito un'operazione non sta sbagliando per ignoranza: sta obbedendo a un patto implicito con l'insegnante. Il patto dice che il problema ha una soluzione, e così la domanda sul fatto che i dati bastino non viene posta. Ne segue che la scuola premia il calcolo rapido e lascia fuori dall'esercizio il dubbio che una risposta non ci sia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.219Z

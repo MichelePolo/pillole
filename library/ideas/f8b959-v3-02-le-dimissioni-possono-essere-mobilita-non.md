@@ -32,6 +32,8 @@ image:
   article: en:Great Resignation
   bg: "#ffffff"
   subject: Grandi dimissioni
+deep: Le dimissioni in aumento possono indicare che molte persone cambiano lavoro, anziché lasciare il mercato. Lo si vede dal fatto che chi cerca attivamente un'alternativa cresce insieme alle dimissioni registrate, mentre le uscite dall'occupazione vanno in direzione opposta. Dove i contratti stabili offrono molte tutele, però, lasciare un impiego senza una proposta in mano comporta un rischio concreto che non va sottovalutato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.850Z

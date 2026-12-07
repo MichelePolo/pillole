@@ -24,6 +24,8 @@ image_subjects:
   - en:Cesarean section
   - it:Parto
 image_miss: "it:Taglio cesareo: immagine già usata da un'idea della stessa fonte · licenza non ammessa (FAL): Cesarian_the_moment_of_birth3.jpg · it:Parto: immagine già usata da un'idea della stessa fonte"
+deep: "Se due paesi con necessità cliniche simili hanno percentuali molto diverse di parti vaginali dopo cesareo, la spiegazione va cercata altrove. Secondo l'autore, la cultura del parto pesa più delle condizioni cliniche: dove il vaginale è la scelta predefinita, il cesareo resta per casi particolari, mentre altrove contano le convinzioni del singolo medico e il turno di servizio in cui capita la donna. Ne deriva che un'opzione praticabile può restare fuori portata per semplice consuetudine."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.853Z

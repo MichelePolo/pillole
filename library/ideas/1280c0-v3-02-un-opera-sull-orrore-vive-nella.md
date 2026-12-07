@@ -36,6 +36,8 @@ image:
     x: 0.36
     y: 0.23
   subject: Carrie (romanzo)
+deep: "Il male, in King, non appartiene a pochi personaggi malvagi: nasce dentro la comunità, dove desideri e pulsioni si alimentano a vicenda. Secondo l'autore, anche gli adulti, i coetanei e le istituzioni contribuiscono alla tragedia, spesso senza volerlo. Così l'orrore diventa un problema collettivo, non la colpa di un singolo individuo isolato. Leggere così King significa guardare il contesto prima del mostro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.963Z

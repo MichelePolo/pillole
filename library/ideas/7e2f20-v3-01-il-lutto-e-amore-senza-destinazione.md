@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.38
   subject: Lutto
+deep: Dire che il lutto è amore rimasto senza un oggetto a cui rivolgersi significa togliere alla morte il monopolio della perdita. Un legame che si spezza mentre la persona è ancora viva, o la salute che se ne va, producono la stessa struttura emotiva, anche se con gravità diverse. Il confronto tra le perdite conta meno che riconoscere la forma comune del dolore.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.601Z

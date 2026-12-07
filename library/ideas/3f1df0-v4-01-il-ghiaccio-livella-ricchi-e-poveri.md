@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.26
   subject: Simon Schama
+deep: Glover chiama il ghiaccio un «grande livellatore» perché vi convivono ricchi e poveri con lo stesso diritto allo spazio pubblico. La scena rispecchia una società in cui la terra era stata strappata all'acqua e cresceva una classe media con potere d'acquisto. Schama la giudica un idillio, ma non lontano dal vero, cioè un'immagine che ha un fondamento nella realtà sociale.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.323Z

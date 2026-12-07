@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vacca_Podolica_con_vitello_a_Cancellara.jpg
   article: en:Podolica
   subject: Podolica
+deep: Una razza autoctona porta con sé un patrimonio genetico legato al suo territorio, e questo la rende una risorsa per tutti, non solo per chi la alleva. Con il clima che cambia, la varietà offre margini di adattamento che una sola razza selezionata per la produttività non possiede. Perdere una razza significa quindi ridurre la gamma di strumenti disponibili per l'agricoltura di domani, un danno che ricade sulla collettività.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.021Z

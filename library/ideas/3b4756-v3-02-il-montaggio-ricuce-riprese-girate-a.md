@@ -34,6 +34,8 @@ image:
     x: 0.41
     y: 0.31
   subject: Montaggio
+deep: "Il montaggio non è un passaggio tecnico dopo le riprese: è il punto in cui la continuità viene costruita. Due inquadrature girate in momenti e lati diversi diventano un unico percorso solo grazie alla scelta di come accostarle. Ne deriva che la credibilità di un documentario può dipendere da una ricomposizione fatta in studio. Lo spettatore non vede il punto di giunzione, ma ne sente gli effetti sul senso del viaggio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.712Z

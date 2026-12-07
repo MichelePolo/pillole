@@ -31,6 +31,8 @@ image:
   article: it:Tardigrada
   bg: "#ffffff"
   subject: Tardigrada
+deep: "La criptobiosi è un modo di sospendere la vita più che di resistere al danno: l'organismo abbassa quasi a zero il metabolismo e perde gran parte dell'acqua. Così il corpo non ha processi attivi da proteggere quando arrivano temperature estreme o il vuoto. Il ritorno dell'acqua riattiva le funzioni, e l'animale riprende la normale attività. La sopravvivenza dipende quindi dal fermarsi in tempo, non dal combattere ogni stress con la stessa forza."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.244Z

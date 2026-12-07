@@ -35,6 +35,8 @@ image:
     x: 0.47
     y: 0.27
   subject: Benessere
+deep: Se il benessere diventa il criterio, la domanda su un'AI si sposta da ciò che produce a ciò che accade nella vita delle persone. Democrazia, istruzione e PIL restano utili solo nella misura in cui migliorano l'esperienza concreta. Questo offre una base comune a campi diversi, dalla lotta alle discriminazioni alla salute mentale, e rende l'obiettivo abbastanza preciso da poter essere tradotto in codice o in regole.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.838Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:European Central Bank
   - it:Banca centrale europea
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Un'impresa che non sa quanto costerà l'energia il mese prossimo tende a rimandare le decisioni, e i rinvii si sommano. Il freno non nasce dal prezzo alto in sé, ma dall'impossibilità di fare conti affidabili su un ritorno lontano nel tempo. Le aziende più esposte, quelle che consumano molta energia e hanno poco margine, sono le prime a fermarsi. Un'instabilità passeggera può quindi lasciare tracce sugli investimenti anche dopo che i prezzi tornano a scendere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.613Z

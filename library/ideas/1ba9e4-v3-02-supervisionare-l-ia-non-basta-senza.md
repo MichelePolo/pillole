@@ -22,6 +22,8 @@ quiz:
   a: Riconoscere richiede una competenza più ristretta; la capacità generativa è quella che la formazione costruisce, e la delega la lascia inutilizzata.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Nella tesi degli autori, dire 'l'umano resta nel ciclo' non garantisce che qualcuno sappia davvero valutare. Giudicare un risultato richiede una competenza più ristretta di quella necessaria a produrlo, ma anche questa va costruita prima. Chi delega tutta la produzione smette di esercitare la capacità generativa, che è quella che forma il giudizio. Senza una competenza già radicata, la supervisione diventa un controllo formale, privo di contenuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.983Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Alfred Schutz
   - en:Alfred Schutz
 image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
+deep: Una conseguenza pratica è che la conoscenza degli altri non ha tutte le stesse fonti. Davanti a qualcuno che si trova nello stesso luogo nello stesso momento, l'interpretazione si può correggere mentre avviene; con contemporanei lontani, predecessori e successori si lavora su lettere e resoconti, dove l'errore è più difficile da correggere. Più un interlocutore è anonimo, più capire diventa un'inferenza e meno un incontro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.141Z

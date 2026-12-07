@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.41
   subject: Walter Benjamin
+deep: "Se la traduzione è un rinnovamento, il giudizio su una versione poetica non va misurato sulla fedeltà parola per parola, ma su quanto il testo riesce a vivere di nuovo nella lingua d'arrivo. Il sonetto tradotto non sostituisce l'originale: ne prolunga la vita in un'altra lingua, come le versioni di Sambi da Shakespeare, che abitano lo spazio tra le due lingue."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.085Z

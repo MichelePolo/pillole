@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gaumont1902.jpg
   article: en:Sound film
   subject: Cinema sonoro
+deep: "Quando il suono arriva in ritardo o fuori sincrono rispetto ai corpi, la scena perde il suo punto di riferimento temporale. Sincronizzare significa collocare chi parla nel tempo e nello spazio, un lavoro che somiglia a ricordare. Letto così, lo scarto tecnico diventa un segnale: il racconto appare frammentato proprio perché manca quell'ancoraggio. Il collegamento tra montaggio e struttura emotiva si regge su questa analogia, più che su una dimostrazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.658Z

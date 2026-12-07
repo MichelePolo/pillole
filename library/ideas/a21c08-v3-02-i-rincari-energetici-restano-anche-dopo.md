@@ -32,6 +32,8 @@ image:
   article: en:Inflation
   bg: "#ffffff"
   subject: Inflazione
+deep: Un rincaro dell'energia si distribuisce lungo una catena lunga, dalla produzione di fertilizzanti fino ai materiali da costruzione, e il prezzo finale arriva con ritardo rispetto alla crisi che lo ha generato. Se i prezzi non scendono quando scendono le quotazioni, la crisi lascia un livello più alto stabile, e il consumatore paga anche dopo che l'evento è finito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

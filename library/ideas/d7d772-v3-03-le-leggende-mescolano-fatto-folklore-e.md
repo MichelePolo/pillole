@@ -23,6 +23,8 @@ image_subjects:
   - it:Coinneach Odhar
   - it:Scozia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando una figura è più un'immagine che una persona, il racconto nasce dai luoghi e dalle comunità che la ricordano. Una condanna documentata per un uomo bruciato per stregoneria nel Cinquecento, voluta da una donna potente, può aver offerto la base remota di una storia molto più ampia. Riconoscere questo intreccio permette di separare ciò che si può documentare da ciò che il gusto romantico ha aggiunto nei secoli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.830Z

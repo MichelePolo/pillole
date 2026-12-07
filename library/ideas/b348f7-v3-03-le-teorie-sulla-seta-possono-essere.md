@@ -32,6 +32,8 @@ image:
   article: en:Micelle
   bg: "#ffffff"
   subject: Micella
+deep: "Quando teorie diverse descrivono lo stesso passaggio, la domanda utile diventa se possano convivere nello stesso sistema. Se micelle, cristalli liquidi e condensati si formano insieme, la transizione non segue una sola strada netta. Questo cambia il modo di studiarla: bisogna osservare miscele eterogenee invece di cercare una sequenza unica di stadi. Resta però una tesi da verificare fino in fondo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.738Z

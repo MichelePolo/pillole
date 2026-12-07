@@ -20,6 +20,8 @@ quiz:
   a: Una libertà negativa, cioè dai vincoli dei professionisti, e una libertà positiva, cioè il bisogno di esplorare e creare.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: La libertà del dilettante si vede nel movimento, non in una posizione fissa. Esiste una libertà dai vincoli che pesano sui professionisti, e una libertà positiva, il bisogno di esplorare e di lasciare un segno. Quando il dilettante passa da una pratica all'altra, o si muove dentro la stessa, la sua mobilità sembra disimpegno, ma è una forma di vitalità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

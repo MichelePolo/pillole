@@ -37,6 +37,8 @@ image:
     x: 0.48
     y: 0.48
   subject: Fratelli Grimm
+deep: La lepre e il riccio mostrano come un'immagine di tradizione remota possa nascere in pochi decenni. Il racconto, ascoltato in Bassa Sassonia attorno al 1840 e trascritto da un giornale locale, comparve nella raccolta dei Grimm del 1843, prima del ballo del 1862. Chi associa un costume a un passato lontano rischia di prendere per antica una tradizione che si è fissata da poco, e che quindi ha ancora una storia leggibile.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.204Z

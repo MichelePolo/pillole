@@ -22,6 +22,8 @@ image_subjects:
   - it:Plusvalenza
   - it:Imposta di successione
 image_miss: "it:Plusvalenza: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Imposta di successione, e voce senza immagine libera: en:Inheritance tax"
+deep: "Nel modello canadese la morte del proprietario equivale a una vendita: il bene si valuta al prezzo di mercato e si tassa la differenza rispetto al costo riconosciuto. Applicato in Italia, eviterebbe che i guadagni maturati in una vita restino invisibili al fisco. L'erede riparte poi dal valore stimato, quindi lo stesso incremento non paga due volte. Restano da definire le eccezioni, come i trasferimenti al coniuge."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.850Z

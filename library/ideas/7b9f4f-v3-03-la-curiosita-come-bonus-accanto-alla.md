@@ -25,6 +25,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:Curiosity (psychology)
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Accanto alla ricompensa dell'ambiente si può aggiungere un segnale interno, dosato da un parametro che bilancia sfruttamento ed esplorazione. Il legame con la motivazione intrinseca, studiata in psicologia, sta nell'idea che esplorare sia gratificante in sé. Il bonus cresce con curiosità, sorpresa e novità dello stato, e così spinge verso comportamenti utili anche quando i premi esterni sono rari.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.929Z

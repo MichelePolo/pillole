@@ -24,6 +24,8 @@ image_subjects:
   - en:Nvidia A100
   - en:Graphics processing unit
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il limite non è il calcolo ma la memoria: oltre ai pesi, anche gradienti e stati dell'ottimizzatore devono stare sui dispositivi, e spesso occupano più spazio dei pesi stessi. Ne deriva che aggiungere una singola GPU non risolve il problema di un modello grande. Serve distribuire questi dati tra più macchine."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.095Z

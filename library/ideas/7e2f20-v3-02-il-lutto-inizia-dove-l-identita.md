@@ -22,6 +22,8 @@ image_subjects:
   - it:Lutto
   - en:Grief
 image_miss: "it:Lutto: immagine già usata da un'idea della stessa fonte · en:Grief: immagine già usata da un'idea della stessa fonte"
+deep: Il dolore per una penna perduta resta fastidio, perché il lutto riguarda ciò che tocca il tessuto della vita. Quando svaniscono le possibilità future intrecciate con la nostra identità, perdiamo una versione di noi stessi e ci ritroviamo in un mondo diverso. Per questo il lavoro del lutto coinvolge anche il corpo, l'ambiente quotidiano e la memoria, non solo le emozioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.602Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Zeno of Citium
   - it:Stoicismo
 image_miss: "en:Stoicism: immagine già usata da un'idea della stessa fonte · en:Zeno of Citium: immagine già usata da un'idea della stessa fonte · it:Stoicismo: immagine già usata da un'idea della stessa fonte"
+deep: Distinguere ciò che è preferibile da ciò che è bene in senso stretto evita una contraddizione che altrimenti peserebbe sull'etica stoica. Se salute e ricchezza fossero del tutto indifferenti, sceglierle non avrebbe senso; se fossero beni, la felicità dipenderebbe dalla fortuna. Collocarle nel mezzo permette di sceglierle con ragione, senza che la vita buona dipenda dal loro esito.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.728Z

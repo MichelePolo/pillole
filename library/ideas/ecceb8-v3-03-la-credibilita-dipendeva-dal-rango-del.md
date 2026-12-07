@@ -22,6 +22,8 @@ image_subjects:
   - en:Seventeenth-century Britain
   - it:Seicento
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La credibilità di un resoconto dipendeva dal rango di chi diceva di aver visto. Gli autori dei pamphlet citavano nomi e indirizzi di testimoni oculari, e più il testimone era in alto nella scala sociale, più il racconto sembrava attendibile. In questo modo l'affidabilità non nasceva dal controllo dei fatti, ma dal prestigio di chi li riferiva, e la fiducia seguiva le gerarchie sociali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.529Z

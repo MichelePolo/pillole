@@ -33,6 +33,8 @@ image:
     x: 0.58
     y: 0.5
   subject: Luna
+deep: Il costo di un'esplorazione lunga dipende da quanto cibo si deve portare dalla Terra. Se gli equipaggi possono trasformare scarti vegetali e alimentari in nuova materia organica, ogni rifornimento diventa meno decisivo e la base si regge su ciò che produce. Il peso del carico si sposta così dal cibo confezionato alle risorse che si rigenerano sul posto, con una logica che vale per qualsiasi viaggio di lunga durata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.117Z

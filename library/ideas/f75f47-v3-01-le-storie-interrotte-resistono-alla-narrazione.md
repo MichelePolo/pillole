@@ -33,6 +33,8 @@ image:
     x: 0.52
     y: 0.3
   subject: Zdenka Badovinac
+deep: "Se la storia dell'arte si racconta come un percorso coeso, secondo Zdenka Badovinac citata da Nace Zavrl, quel percorso è in realtà quello dell'Occidente. Ne deriva che i territori dell'ex Jugoslavia non entrano in quello schema: le loro vicende restano storie interrotte, racconti separati che non formano un insieme. Pensare la storia dell'Est post-comunista significa rinunciare al progresso lineare e accettare esitazioni e deviazioni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.846Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kirchhofer_Wahrheit_und_Dichtung_019.jpg
   article: en:Marginalia
   subject: Marginalia
+deep: Il contrasto tra l'ordine del testo sacro e le figure grottesche ai margini mostra una tensione che le storie sulla devozione medievale tendono a nascondere. Le aggiunte bizzarre dimostrano che la disciplina del lavoro non cancellava la fantasia di chi copiava. Il coniglio con l'ascia resta enigmatico, e proprio per questo ricorda che il senso di un gesto può sfuggire anche a chi lo compie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

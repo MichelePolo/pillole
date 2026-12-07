@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:DecoherenceQuantumClassical_en.svg
   article: en:Quantum decoherence
   subject: Decoerenza quantistica
+deep: "La coerenza è un budget: il qubit ha un tempo limitato in cui conserva le sue proprietà quantistiche, e ogni operazione ne consuma una parte. Il confronto tra tempo di coerenza e durata di un'operazione dice quante mosse entrano prima che l'informazione quantistica sia perduta. Qui la coerenza dura circa due millisecondi, mentre un'operazione di spin richiede meno di 50 nanosecondi. Vale per qualsiasi piattaforma di qubit."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.449Z

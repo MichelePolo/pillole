@@ -34,6 +34,8 @@ image:
     x: 0.61
     y: 0.29
   subject: Hayao Miyazaki
+deep: "Quando il tempo dell'infanzia viene sottratto, a perdere non sono solo i bambini: si perde il tempo in cui ogni giorno può essere una scoperta. Il diritto dei bambini a quel tempo non dipende dal fatto che diventeranno adulti. Trattare l'infanzia come fase di passaggio la riduce a una tappa, mentre per Miyazaki vale in sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.150Z

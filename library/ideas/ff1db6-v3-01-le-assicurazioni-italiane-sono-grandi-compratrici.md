@@ -23,6 +23,8 @@ image_subjects:
   - it:Debito pubblico italiano
   - en:Italian government bond
 image_miss: "voce senza immagine libera: it:Buono del tesoro poliennale · voce senza immagine libera: it:Dati macroeconomici italiani · voce inesistente: en:Italian government bond"
+deep: Le polizze vita richiedono impegni lunghi e in euro, quindi cercano titoli giudicati sicuri, e il Btp, con la stessa valuta e un rendimento superiore a quello dei titoli tedeschi, risponde a entrambe le esigenze. Ne deriva una domanda interna stabile, che incide direttamente sul modo in cui lo Stato italiano si finanzia. Il legame tra risparmio assicurato e costo del debito pubblico è così diretto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.590Z

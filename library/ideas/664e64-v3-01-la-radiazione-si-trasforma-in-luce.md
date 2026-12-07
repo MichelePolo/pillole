@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:SGCat24454-scint-gris.noirEtBlanc.jpg
   article: en:Scintillator
   subject: Scintillatore
+deep: "Il lampo di luce è un passaggio intermedio: l'energia della radiazione diventa fluorescenza, e da quella luce si ricava l'energia assorbita. Per questo lo scintillatore serve in campi molto diversi, dal controllo industriale alla diagnostica medica fino alla ricerca sulla materia oscura. Più luce emessa significa più informazione sulla particella che ha colpito il materiale, perché la misura passa sempre dalla luce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.944Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Acqua potabile
   - it:Siccità
 image_miss: "immagine troppo piccola (300 px): Drinking_water.jpg · it:Siccità: immagine già usata da un'idea della stessa fonte"
+deep: Chi può permettersi un filtro domestico o acqua in bottiglia smette di dipendere dal rubinetto, e così la sfiducia diventa un costo che pesa solo su chi non ha alternative. Nel Mezzogiorno la stessa diffidenza si accompagna a razionamenti e a invasi poco capienti, cioè a un servizio già fragile. La fiducia nell'acqua pubblica segue quindi la geografia della scarsità e del reddito, non soltanto quella delle tubature.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.359Z

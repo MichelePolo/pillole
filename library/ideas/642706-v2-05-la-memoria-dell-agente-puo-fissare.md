@@ -26,6 +26,8 @@ image_subjects:
   - en:Algorithmic bias
   - en:Intelligent agent
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Un profilo sbagliato non resta confinato a un dato: orienta le scelte successive, e ogni nuova attività viene calibrata su quell'etichetta. Il risultato è un circolo chiuso, in cui lo studente non riceve la prova che potrebbe smentirla. Per questo il diritto di correggere la memoria pesa quanto quello di conservarla: senza una via per contestare l'interpretazione, il passato digitale diventa un destino scolastico."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.337Z

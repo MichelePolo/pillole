@@ -22,6 +22,8 @@ image_subjects:
   - it:Rosalía
   - en:Rosalía
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Due parole possono distare molto nel significato e avvicinarsi nel suono, e l'orecchio le collega prima ancora che la mente le confronti. Nel testo analizzato, pneumatici e pianto restano lontani come senso ma vicini come suono. Secondo l'autrice, il rifiuto dei beni terreni si carica così di un lamento. È un effetto che lavora sotto la superficie del significato dichiarato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

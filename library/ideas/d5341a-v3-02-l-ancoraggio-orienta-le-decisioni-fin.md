@@ -25,6 +25,8 @@ image_subjects:
   - it:Bias cognitivo
   - it:Negoziazione
 image_miss: "voce senza immagine libera: en:Anchoring effect · it:Bias cognitivo: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Negoziazione"
+deep: La conseguenza pratica è che chi parla per primo fissa il terreno della discussione, anche quando la sua cifra è lontana dal valore reale. Chi negozia farebbe bene a riconoscere quel primo numero come un'ancora, non come un dato neutro. Lo stesso meccanismo agisce nelle diagnosi e nelle sentenze, dove una prima informazione può orientare il giudizio successivo prima ancora che venga valutato il resto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.666Z

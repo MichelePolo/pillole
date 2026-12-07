@@ -25,6 +25,8 @@ image_subjects:
   - it:Her (film)
   - en:Queer theory
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando il computer entra in una coppia, di solito la minaccia: separa, scioglie il legame. Nelle commedie più interessanti, però, finisce per essere accolto dentro la relazione, e la coppia cambia forma di conseguenza. Il legame con la teoria queer dell'antisocialità sta qui: una forza che sembra disgregare i rapporti può essere assorbita, senza che la trama perda la sua apparenza tradizionale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

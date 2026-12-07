@@ -34,6 +34,8 @@ image:
   article: en:Voyager 1
   bg: "#ffffff"
   subject: Voyager 1
+deep: "Spegnere un riscaldatore per risparmiare corrente può sembrare un gesto neutro, ma il calore che quel componente produceva non sparisce: si sposta altrove. Se la sonda perde un punto caldo, alcune zone scendono di temperatura mentre altre restano invariate, con effetti sul funzionamento. Per questo la scelta più sensata è spegnere più apparecchi insieme, in modo che il sistema conservi un equilibrio termico complessivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

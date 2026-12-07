@@ -25,6 +25,8 @@ image_subjects:
   - en:Big data
   - en:Filter bubble
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Quando si lavora con grandi quantità di dati, la scelta di quali risultati mostrare è già un giudizio su ciò che conta. Un algoritmo può nascondere questo giudizio dietro un elenco apparentemente neutro, rendendolo più difficile da discutere. Avere più risposte a disposizione non rende migliori le domande da cui si parte, né aiuta a capire che cosa significhino i risultati. Chi costruisce e usa questi strumenti risponde dei criteri con cui seleziona ciò che emerge.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.449Z

@@ -22,6 +22,8 @@ quiz:
   a: L'enorme differenza tra le energie necessarie per produrre un'opera e il numero molto ridotto di lettori che la acquista.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il confronto più utile è tra il lavoro che una storia richiede e il numero di copie che arriva davvero in libreria. Quando anche un buon titolo si ferma intorno alle cinquecento copie, la scrittura come professione diventa un fatto da mettere in conto prima di cominciare, non una sorpresa a libro uscito. Pochi settori hanno un'asimmetria così netta tra impegno e riscontro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.945Z

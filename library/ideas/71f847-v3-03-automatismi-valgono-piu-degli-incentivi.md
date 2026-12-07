@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Nudge_Toilet_1.jpg
   article: it:Teoria dei nudge
   subject: Teoria dei nudge
+deep: Per chi non vuole scegliere ogni volta, a muovere il denaro sono soprattutto i meccanismi automatici più che i premi. Versamenti mensili programmati, anche piccoli, abbassano il timore di sbagliare il momento giusto e rendono il gesto un'abitudine. Anche in un conto di risparmio e investimento la scelta predefinita pesa più della convenienza del prodotto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.807Z

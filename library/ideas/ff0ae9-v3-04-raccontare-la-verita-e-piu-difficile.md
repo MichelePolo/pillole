@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Georges Simenon
 image_miss: "it:Georges Simenon: immagine già usata da un'idea della stessa fonte"
+deep: Un delitto commesso da una persona che si conosce resiste alle spiegazioni ordinate, perché il perché si dissolve appena lo si formula. Quando la si guarda da vicino, la realtà sembra meno plausibile di una trama inventata. Il limite non sta nei dati mancanti, ma nel ridurre una persona intera a una causa sola. Per questo la finzione può apparire più credibile del vero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.191Z

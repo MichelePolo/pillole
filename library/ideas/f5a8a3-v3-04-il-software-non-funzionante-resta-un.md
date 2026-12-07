@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg
   article: it:Bug
   subject: Bug
+deep: La distinzione tra software personale e prodotto commerciale cambia il peso dell'errore. Chi scrive un programma per uso proprio conosce i suoi limiti e può tollerarli; chi lo vende o lo presenta come risolto a tutti non può farlo. Dichiarare chiuso un problema davanti a software che non funziona significa giudicare male la situazione. Per misurare servono indicatori concreti, come conversioni, abbandoni e soddisfazione degli utenti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

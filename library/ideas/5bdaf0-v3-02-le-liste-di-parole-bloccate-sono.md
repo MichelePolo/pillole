@@ -26,6 +26,8 @@ image_subjects:
   - en:Language model
   - en:Natural language processing
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una lista di parole vietate colpisce i casi espliciti, ma lascia passare contenuti tossici costruiti con termini che, presi uno per uno, non sembrano offensivi. Ne deriva che il filtro ha pochi falsi positivi e molti falsi negativi: quando segnala qualcosa, di solito ha ragione, ma non copre i casi più sottili. Conviene quindi trattarlo come un indizio da affiancare ad altri controlli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.374Z

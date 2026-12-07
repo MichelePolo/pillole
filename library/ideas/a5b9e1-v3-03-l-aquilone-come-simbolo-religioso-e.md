@@ -22,6 +22,8 @@ image_subjects:
   - it:Aquilone
   - en:Kite
 image_miss: "it:Aquilone: immagine già usata da un'idea della stessa fonte · en:Kite: immagine già usata da un'idea della stessa fonte"
+deep: La citazione attribuita alla filologa Nora K. Chadwick colloca l'aquilone tra i simboli religiosi, e lo collega all'anima più che al divertimento. Il confronto tra i miti di popoli dal Pacifico alla Thailandia e alla Corea mostra una funzione spirituale legata a riti e protezione. Oggi il gioco conserva un'eco di quel significato antico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.336Z

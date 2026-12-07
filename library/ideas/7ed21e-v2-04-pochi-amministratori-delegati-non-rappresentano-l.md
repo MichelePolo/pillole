@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.4
   subject: Sam Altman
+deep: "La legittimità di una decisione dipende da chi la prende e da chi ne subisce gli effetti, non solo da chi possiede i mezzi per attuarla. Quando i mezzi sono capitali e potenza di calcolo, il criterio che conta diventa il possesso, non la rappresentanza. Anche se la tesi è discutibile, il suo effetto sul dibattito è chiaro: sposta la domanda da come regolare i modelli a chi abbia titolo a decidere per tutti."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

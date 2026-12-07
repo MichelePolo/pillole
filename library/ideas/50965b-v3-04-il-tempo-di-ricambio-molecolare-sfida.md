@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sinapsi.gif
   article: it:Sinapsi
   subject: Sinapsi
+deep: "Le molecole di una sinapsi si rinnovano in pochi giorni, mentre alcuni ricordi restano per tutta la vita. Il problema è capire come un'informazione sopravviva in un sistema le cui parti vengono sostituite di continuo. La nave di Neurath, ricostruita tavola per tavola mentre è in mare, rende bene l'idea. Ne segue che la memoria non può stare nelle molecole specifiche: va descritta come uno stato mantenuto attivamente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.092Z

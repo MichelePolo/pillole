@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.37
   subject: David Wark Griffith
+deep: Nel montaggio parallelo il significato nasce dal rapporto tra due inquadrature diverse, non dal contenuto di ciascuna. Accostare il banchetto alla fame rende visibile una causa che sta in un altro luogo, e lo spettatore completa il collegamento da sé. Per questo il giudizio morale appare come una conclusione raggiunta, non come un'opinione dichiarata dal film. È una struttura che permette di raccontare rapporti di forza senza didascalie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.136Z

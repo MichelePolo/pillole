@@ -32,6 +32,8 @@ image:
   article: en:Medical malpractice
   bg: "#ffffff"
   subject: Malasanità
+deep: Nei contenziosi sull'IA nessun documento prova da solo l'errore, né il nesso tra errore e danno. Log, documentazione tecnica e informazioni sulla supervisione hanno valore probatorio, ma il peso di ciascuno dipende dagli altri elementi della vicenda clinica. La prova si costruisce mettendo in fila gli eventi, il ruolo del sistema e le decisioni umane successive. Chi chiede il risarcimento non può limitarsi a dire che l'algoritmo ha sbagliato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

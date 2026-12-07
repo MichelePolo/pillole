@@ -36,6 +36,8 @@ image:
   article: en:Transformer (deep learning)
   bg: "#ffffff"
   subject: Trasformatore (informatica)
+deep: Il costo cresce con il quadrato della lunghezza perché ogni nuovo token deve confrontarsi con tutti quelli precedenti, mentre la cache chiave-valore occupa memoria in modo lineare. Su contesti molto lunghi questo significa rallentamenti e spese crescenti, che non si risolvono con un semplice ritocco. Le soluzioni a finestra o a calcolo ottimizzato alleggeriscono il peso, ma non cambiano la logica del confronto tra tutti i token.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

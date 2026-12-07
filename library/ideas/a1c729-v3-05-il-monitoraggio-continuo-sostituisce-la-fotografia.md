@@ -34,6 +34,8 @@ image:
   article: en:Statistical process control
   bg: "#ffffff"
   subject: Statistical process control
+deep: Un controllo fatto una volta all'inizio fotografa lo stato del sistema in un momento preciso, mentre i dati reali cambiano nel tempo e possono allontanarsi da quelli usati per la validazione. Il monitoraggio continuo, con il riesame di un campione di pezzi con metodi di riferimento, produce una stima aggiornata degli errori veri, e questo cambia il tipo di fiducia che si può attribuire al sistema.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.406Z

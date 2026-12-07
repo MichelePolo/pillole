@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Argopecten_irradians.jpg
   article: en:Scallop
   subject: Pectinidae
+deep: Un'immagine nitida richiede che la luce converga, e una lente e uno specchio ci riescono con mezzi diversi. Le capesante scelgono lo specchio, come fanno i telescopi riflettori, senza che l'una strada derivi dall'altra. Il parallelo serve a vedere che un problema fisico fissa i limiti delle soluzioni possibili, e due percorsi indipendenti possono arrivare a forme simili.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.330Z

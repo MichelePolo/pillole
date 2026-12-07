@@ -23,6 +23,8 @@ image_subjects:
   - it:Favole di Fedro
   - it:Esopo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La favola non riguarda solo i lupi: chi ha già deciso di colpire cerca comunque un motivo che suoni giusto. Quando le accuse sono evidentemente false, però, lo sforzo di apparire ragionevole si ritorce contro chi lo compie. Il pretesto smaschera l'intenzione invece di nasconderla, e la forza che resta visibile appare nuda, senza il velo della giustizia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.346Z

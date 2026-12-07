@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg
   article: en:Folklore
   subject: Folclore
+deep: "Un horror che copia soltanto i classici del genere rischia di apparire prevedibile, perché il pubblico ne conosce già gli schemi. Radicare la paura nelle credenze di un luogo le dà un peso diverso: stregoneria, misticismo e vita rurale diventano materiale che lo spettatore riconosce anche senza averlo vissuto. Ogni cultura possiede case maledette e spiriti propri, e il terrore più efficace nasce da quella memoria condivisa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.223Z

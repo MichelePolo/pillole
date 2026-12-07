@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.23
   subject: Benedetto Croce
+deep: "Se ogni intuizione contiene già in piccolo ciò che fa un'opera, l'arte smette di essere un'isola separata dal resto della vita mentale. Lo scarabocchio e un pensiero passeggero diventano casi della stessa attività, solo meno intensi. Resta una domanda concreta: dove collocare il confine tra un'opera e un'impressione qualunque, se la differenza è soltanto di grado?"
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.251Z

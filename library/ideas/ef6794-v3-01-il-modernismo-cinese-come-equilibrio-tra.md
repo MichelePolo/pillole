@@ -25,6 +25,8 @@ image_subjects:
   - en:Shanghai
   - it:Cina
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il dosaggio tra due poli è qui il vero contenuto editoriale: la rivista non propone un modello alternativo, ma una misura intermedia da applicare alla vita quotidiana. Presentare la sintesi come cinese serve a rendere accettabile la novità, collocandola in una tradizione nazionale invece che in un modello straniero. Chi leggeva la rivista trovava quindi un criterio pratico per decidere quanto concedere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.450Z

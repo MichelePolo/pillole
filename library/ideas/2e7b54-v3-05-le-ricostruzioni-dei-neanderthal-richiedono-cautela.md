@@ -24,6 +24,8 @@ image_subjects:
   - it:Uomo di Neanderthal
   - en:Neanderthal
 image_miss: "it:Uomo di Neanderthal: immagine già usata da un'idea della stessa fonte · en:Neanderthal: immagine già usata da un'idea della stessa fonte"
+deep: "Più il DNA restituisce dettagli, più il rischio è riempire i vuoti con la nostra idea di normalità. Un ritratto preciso dei Neanderthal non è automaticamente un ritratto corretto: categorie come famiglia, lavoro o vita sociale possono essere nostre più che loro. Dubitare prima di fissare un'immagine significa prendere sul serio ciò che i reperti non dicono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.120Z

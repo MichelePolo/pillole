@@ -36,6 +36,8 @@ image:
     x: 0.4
     y: 0.3
   subject: Francis Herbert Bradley
+deep: "Una regressione non è viziosa o innocua in assoluto: il suo peso dipende dalla domanda che le si rivolge. La regressione di Bradley pesa molto per chi cerca un'analisi della predicazione, mentre pesa poco per chi chiede soltanto che cosa renda vere le predicazioni. Lo stesso vale per McTaggart, la cui valutazione cambia a seconda che si accetti la successione temporale."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.253Z

@@ -35,6 +35,8 @@ image:
     x: 0.5
     y: 0.27
   subject: Johann Wolfgang von Goethe
+deep: "Il giudizio di Goethe e Schiller sul dilettante dipende da un modello di arte come via verso il vero e il bello, e fuori da quel modello il dilettante smette di sembrare privo di scopo. Il criterio di valutazione cambia: non conta più quanto un'opera si avvicina a un canone, ma che cosa il fare procura a chi lo pratica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

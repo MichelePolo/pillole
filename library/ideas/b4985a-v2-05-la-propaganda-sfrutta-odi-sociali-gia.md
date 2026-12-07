@@ -34,6 +34,8 @@ image:
     x: 0.54
     y: 0.37
   subject: Pregiudizio
+deep: 'La propaganda seleziona e orienta ciò che già esiste, invece di inventarlo: il "noi" contro "loro" trova terreno in pregiudizi che restano nella società anche quando non sono al centro del dibattito. Secondo questa lettura, quei pregiudizi non scompaiono ma salgono e scendono con il clima politico. Il meccanismo più efficace devia la frustrazione verso bersagli facili, anziché affrontare cause concrete come il costo della vita o la privatizzazione dei servizi, che restano così senza risposta.'
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.947Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - en:Natural language processing
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se l'addestramento per massima verosimiglianza premia le parole frequenti più di quelle rare, il modello diventa più sicuro di sé del necessario. Una funzione di perdita che penalizza i token indesiderati, come gli n-grammi ripetuti, corregge questo squilibrio già in fase di apprendimento. L'effetto non dipende quindi solo da come il testo viene campionato alla fine, ma da come il modello è stato addestrato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.872Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg
   article: en:Shipwreck
   subject: Relitto
+deep: Le definizioni giuridiche di relitto galleggiante e di merce gettata in mare non nascono da una teoria completa, ma dalle decisioni dei tribunali, chiamati a stabilire chi potesse tenere cosa, caso dopo caso. Il risultato è un insieme di regole diverse da un luogo all'altro, in cui ogni naufragio poteva trasformarsi in una contesa tra interessi in conflitto. Così le norme più precise raccolgono la somma di casi concreti, e il diritto si modella sui problemi che deve risolvere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.032Z

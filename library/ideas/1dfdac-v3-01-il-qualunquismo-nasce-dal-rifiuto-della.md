@@ -36,6 +36,8 @@ image:
     x: 0.52
     y: 0.47
   subject: Guglielmo Giannini
+deep: "Il qualunquismo non si definisce per un programma, ma per una diffidenza che attraversa gli schieramenti: chi lo sostiene non sceglie una parte contro un'altra, guarda con sospetto la politica in quanto tale. Questo spiega perché il movimento possa ripresentarsi con volti diversi. Il testo considera questo tratto più importante di qualsiasi contenuto specifico e lo ritiene capace di tornare anche oggi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.718Z

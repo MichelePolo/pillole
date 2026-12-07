@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp
   article: en:ENIAC
   subject: ENIAC
+deep: "Il codice scritto è una tappa recente di un'attività che esisteva già con i fili e gli interruttori. Chi programmava l'ENIAC cambiava il programma spostando i cablaggi, quindi il programma era una disposizione fisica della macchina. Ne segue che il linguaggio non definisce la programmazione: cambia la forma delle istruzioni, mentre l'atto di indicare alla macchina cosa fare resta lo stesso, anche quando la configurazione diventa testo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.340Z

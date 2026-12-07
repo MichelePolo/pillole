@@ -25,6 +25,8 @@ image_subjects:
   - it:Riso amaro
   - it:Disoccupazione
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando un film mostra la fame e la disoccupazione in una strada reale, lo spettatore non può più considerare la miseria un fatto privato di qualche famiglia. Il cinema diventa così un modo di rendere pubblica una questione politica. Secondo la fonte, proprio questo sguardo diretto spiegherebbe il fastidio della classe politica di allora: un'immagine dell'Italia povera era difficile da ignorare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.244Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Notiz.JPG
   article: it:Appunto
   subject: Appunto
+deep: Sulla carta la velocità non basta a trascrivere tutto, quindi chi appunta deve selezionare mentre ascolta, e questa selezione è già un lavoro sul contenuto. Il computer invita invece a registrare ogni parola, e la scelta resta rimandata. La possibilità di muoversi tra i concetti e di disporli con frecce o schemi aiuta a vedere i rapporti tra le idee. Riformulare i punti principali, anche al computer, serve a recuperare quell'elaborazione che la copiatura tende a far saltare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.693Z

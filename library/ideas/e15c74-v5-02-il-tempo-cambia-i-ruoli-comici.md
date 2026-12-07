@@ -38,6 +38,8 @@ image:
     x: 0.48
     y: 0.34
   subject: Jay Roach
+deep: "Una battuta che torna uguale cambia significato quando cambia il tempo trascorso tra la prima volta e la successiva. Chi ha seguito la serie dall'inizio riconosce l'errore di allora e lo vede ora accanto alle conseguenze della vita: il personaggio non è cresciuto, ma la platea sì. Così la comicità sposta il peso dal gesto goffo alla distanza tra due momenti, e il riso contiene una nota di malinconia."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.550Z

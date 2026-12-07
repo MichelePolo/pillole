@@ -34,6 +34,8 @@ image:
     x: 0.54
     y: 0.29
   subject: Luigi Luca Cavalli-Sforza
+deep: Nei villaggi di montagna, piccoli e isolati, il caso pesa più che altrove. In una popolazione ridotta e senza nuovi arrivi, alcuni tratti si conservano o scompaiono per effetto della sorte, e così le differenze tra vallate vicine si accumulano. Lo studio di Cavalli-Sforza sulla Val di Parma mostra che la geografia lascia tracce non solo sul paesaggio o sulla lingua, ma anche nei geni, fino a rendere diversi due paesi a poca distanza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.531Z

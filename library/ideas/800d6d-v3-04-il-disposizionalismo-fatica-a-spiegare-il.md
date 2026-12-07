@@ -33,6 +33,8 @@ image:
   article: en:Semantics
   bg: "#ffffff"
   subject: Semantica
+deep: "Il disposizionalismo promette di ridurre il significato a qualcosa di osservabile, cioè alle risposte che una persona tende a dare. La conseguenza è che un errore sistematico finirebbe per diventare il significato stesso, come se chi sbaglia sempre intendesse un'altra cosa. Il limite più netto è la normatività: una disposizione dice cosa faremo, mentre il significato dovrebbe dire cosa dovremmo fare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Discovery of HIV as the cause of AIDS
   - it:Luc Montagnier
 image_miss: "licenza non ammessa (GFDL 1.2): Françoise_Barré-Sinoussi-press_conference_Dec_06th,_2008-1.jpg · voce inesistente: en:Discovery of HIV as the cause of AIDS · licenza non ammessa (GFDL 1.2): Luc_Montagnier-press_conference_Dec_06th,_2008-1_crop.jpg"
+deep: Il racconto della scoperta dell'HIV si concentra sulla disputa fra due protagonisti, ma il lavoro decisivo sarebbe stato di chi ha riesaminato i campioni in laboratorio. Per Montesarchio quel ruolo spetta a Françoise Barré-Sinoussi, premiata con il Nobel nel 2008. La memoria scientifica tende a privilegiare chi è più visibile, e a dimenticare chi lavora sui dati. Chi tocca davvero il materiale pesa più di chi rivendica la paternità.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.387Z

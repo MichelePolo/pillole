@@ -25,6 +25,8 @@ image_subjects:
   - it:Apprendimento automatico
   - it:Campionamento
 image_miss: "voce senza immagine libera: en:Active learning (machine learning), e voce senza immagine libera: it:Apprendimento attivo · it:Apprendimento automatico: immagine già usata da 8 idee · pagina di disambiguazione: it:Campionamento"
+deep: Puntare solo sugli esempi più incerti può far scegliere campioni quasi identici, che insegnano poco di nuovo al modello. Aggiungere la diversità serve a evitare questa ridondanza. Secondo gli autori di questi approcci ibridi, un lotto da etichettare rende di più quando unisce esempi informativi e rappresentativi. Il vantaggio sta nel non lasciare che un solo criterio domini la scelta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.412Z

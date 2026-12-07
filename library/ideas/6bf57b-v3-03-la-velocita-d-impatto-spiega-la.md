@@ -22,6 +22,8 @@ image_subjects:
   - en:Harris's hawk
   - en:Bird flight
 image_miss: "en:Harris's hawk: immagine già usata da un'idea della stessa fonte · en:Bird flight: immagine già usata da un'idea della stessa fonte"
+deep: "Se si pensa che la picchiata serva a sostare meno in stallo, si perde il punto: il tempo in stallo da solo porterebbe ad arrivi veloci e dannosi, senza alcuna discesa. È la velocità con cui si tocca il posatoio a generare la picchiata, da contenere insieme al tempo in stallo. Il modello che meglio descrive i dati dei falchi di Harris tiene insieme i due obiettivi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.122Z

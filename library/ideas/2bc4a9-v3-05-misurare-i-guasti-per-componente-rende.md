@@ -24,6 +24,8 @@ image_subjects:
   - it:Prova scientifica
   - it:Osservabilità
 image_miss: "voce inesistente: it:Prova scientifica · voce senza immagine libera: it:Osservabilità, e voce senza immagine libera: en:Observability"
+deep: "Una modifica all'harness può sembrare un miglioramento senza che si sappia perché funzioni. Secondo l'autore, lo studio AHE risolve il problema scomponendo il sistema in parti distinte: prompt di sistema, descrizioni e implementazioni degli strumenti, middleware, skill, sottoagenti e memoria a lungo termine. Ogni errore viene attribuito a una di queste parti e ogni cambiamento porta con sé una previsione da verificare al turno successivo. Così un guadagno si può ricondurre a una causa precisa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.593Z

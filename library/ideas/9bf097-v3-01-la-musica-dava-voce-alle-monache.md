@@ -35,6 +35,8 @@ image:
     x: 0.45
     y: 0.56
   subject: Rosalía (cantante)
+deep: Nei conventi della clausura la musica non era solo devozione, ma uno dei pochi spazi in cui una donna poteva farsi sentire. Cantare e recitare permetteva di costruire un'identità femminile entro i confini fissati dall'autorità ecclesiastica. Secondo l'autrice, è questa tradizione a fare da sfondo al modo in cui Rosalía riprende il rapporto tra donne, fede e spettacolo. La voce, in quel contesto, era anche una forma di scelta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

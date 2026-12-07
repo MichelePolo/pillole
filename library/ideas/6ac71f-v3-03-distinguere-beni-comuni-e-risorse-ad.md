@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vissersboot_op_de_Waddenzee_2021_4.jpg
   article: en:Common-pool resource
   subject: Common-pool resource
+deep: Un equivoco ricorrente nel dibattito è confondere due situazioni diverse. Nelle risorse ad accesso libero chiunque può usarle senza regole, mentre nelle risorse comuni la proprietà è condivisa e l'accesso riguarda solo i membri del gruppo. Secondo chi ha sollevato il punto, chiamare comune una risorsa senza istituzioni è contraddittorio. Tenere separati i due casi serve a capire quali soluzioni funzionano davvero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.699Z

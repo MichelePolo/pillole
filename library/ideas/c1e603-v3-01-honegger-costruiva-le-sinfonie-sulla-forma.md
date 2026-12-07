@@ -34,6 +34,8 @@ image:
     x: 0.44
     y: 0.4
   subject: Arthur Honegger
+deep: "Titoli come Pacific 231 non descrivono un programma da seguire passo per passo: fanno da spunto, mentre la musica resta costruita sulla forma. Per Honegger l'ossatura è il contrappunto di ascendenza bachiana, e la struttura interna guida l'ascolto più di qualsiasi vicenda evocata. Chi cerca una storia precisa nelle sinfonie rischia di perdere proprio ciò che l'autore metteva al centro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.102Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Artificial intelligence
   - en:Generative artificial intelligence
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Giudicare l'IA solo da ciò che fa oggi mette in ombra il suo ruolo nella scoperta, dove finora i risultati sono rari. Il confronto con strumenti come la scrittura di codice o la traduzione mostra un'utilità concreta, ma non una trasformazione generale del sapere. Spostare lo sguardo su ciò che potrebbe diventare cambia il criterio: non più un bilancio presente, bensì una traiettoria. Chi vuole convincere uno scettico deve partire da questa differenza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.216Z

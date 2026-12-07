@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_Cornacchiaia_1.jpg
   article: en:Spider silk
   subject: Seta di ragno
+deep: Pensare alle strutture cellulari solo come blocchi rigidi lascia fuori una parte del lavoro biologico. Un materiale che si raccoglie e si riorganizza senza solidificarsi può cambiare forma quando serve, mentre un solido non lo farebbe. Per una cellula questo significa poter gestire DNA, geni e proteine in spazi che si formano e si disfano secondo le necessità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.737Z

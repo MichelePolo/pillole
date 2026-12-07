@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lute_(by_Princess_Ruto,_2013-02-11).jpg
   article: en:Lute
   subject: Liuto
+deep: "Nel consort misto il liuto non impone il proprio ruolo di solista: si accosta ad archi, strumenti a pizzico e voci nello stesso brano. Questo significa che la musica da camera inglese di quel periodo non separava rigidamente le famiglie strumentali. Il liuto diventa così un elemento di un insieme, più che un protagonista isolato. Lo stesso principio riappare nei brani per viole e liuto del Seicento, dove timbri diversi si completano."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.383Z

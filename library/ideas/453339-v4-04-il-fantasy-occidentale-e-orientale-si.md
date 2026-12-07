@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Light_Novel_Bookstore_in_Macau.jpg
   article: it:Light novel
   subject: Light novel
+deep: Distinguere due filoni nel fantasy giapponese cambia la lettura di molte opere. Il filone occidentale ricalca in parte i canoni europei, ma sviluppa strutture proprie, soprattutto con le light novel. Quello orientale, senza creature nordeuropee, richiama figure come rōnin e cavalieri erranti cinesi. Il genere, in questa lettura, si modella su due culture insieme.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.187Z

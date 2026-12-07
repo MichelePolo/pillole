@@ -20,6 +20,8 @@ quiz:
   a: Quello di decidere il design del software, anche rifiutando modifiche che non si inseriscono nella sua visione.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Nel software libero la progettazione passa interamente per chi scrive il codice, e questo rende legittimo dire no a una modifica che non entra nel disegno generale. Il rifiuto non è un atto ostile se è motivato dal quadro complessivo. Chi evita di usare questo potere per timore di scontentare i contributori rischia di accumulare modifiche incoerenti. Separare un difetto da correggere da una modifica estranea al disegno è il gesto che tiene insieme apertura e coerenza.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.993Z

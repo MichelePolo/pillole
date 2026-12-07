@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Guide_for_the_Perplexed_by_Maimonides.jpg
   article: en:Saadia Gaon
   subject: Sa'Adyah ben Yōsēf al-Fayyūmī
+deep: Se la conoscenza parte dai sensi, ogni affermazione deve poter essere controllata da chiunque abbia gli stessi sensi, e questo toglie peso all'autorità di chi parla. La ragione, che scarta il superfluo e separa l'impossibile dal possibile e dal necessario, arriva dopo, come un vaglio. Ne segue che la verità non si riceve per tradizione ma si raggiunge per gradi, passando da ciò che tutti possono verificare a ciò che si deduce.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

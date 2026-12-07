@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beyaz%C4%B1tTower01.JPG
   article: en:Fire lookout tower
   subject: Torre antincendio
+deep: Il disegno era centrato sulla torre, quindi chi osservava non doveva tradurre la posizione di un fumo in direzioni astratte. Una carta uguale ma senza un centro fisso avrebbe richiesto calcoli difficili da fare in fretta. La differenza tra descrivere un territorio e poterlo usare durante un incendio sta proprio in questa scelta di punto di vista.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.400Z

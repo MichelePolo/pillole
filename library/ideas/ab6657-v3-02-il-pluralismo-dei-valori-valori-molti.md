@@ -23,6 +23,8 @@ image_subjects:
   - en:Two Concepts of Liberty
   - it:Valore (filosofia)
 image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Two Concepts of Liberty · voce inesistente: it:Valore (filosofia)"
+deep: Valori come libertà ed eguaglianza, misericordia e giustizia possono entrare in conflitto, e non è possibile stabilire in anticipo quale debba prevalere. Il conflitto, quando si presenta, non segnala un errore di comprensione da correggere. Per Berlin è un tratto strutturale della vita umana, quindi l'idea di una realizzazione piena e senza residui resta un'illusione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.720Z

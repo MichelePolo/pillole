@@ -23,6 +23,8 @@ image_subjects:
   - en:William S. Burroughs
   - en:Word virus
 image_miss: "voce senza immagine libera: en:Naked Lunch, e voce senza immagine libera: it:Pasto nudo · en:William S. Burroughs: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:The Electronic Revolution, e voce senza immagine libera: it:La rivoluzione elettronica"
+deep: Se la parola si replica come un contagio, il suo effetto non dipende dal fatto che chi ascolta la comprenda o la approvi. Passa tra frasi e immagini e raggiunge direttamente nervi e desideri, quindi può orientare un comportamento prima ancora che si formi un giudizio. Così il linguaggio smette di essere un mezzo neutro e il potere può insinuarsi senza consenso esplicito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.753Z

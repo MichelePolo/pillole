@@ -24,6 +24,8 @@ image_subjects:
   - en:Synthetic data
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Model collapse, e voce senza immagine libera: it:Collasso del modello · voce senza immagine libera: en:Synthetic data · en:Large language model: immagine già usata da 4 idee"
+deep: "Quando un modello viene addestrato sugli output di altri modelli, la varietà si consuma a ogni passaggio: le code della distribuzione, cioè le eccezioni e le voci meno comuni, sono le prime a sparire. Il rischio è una forma di autofagia informativa, in cui il sistema si impoverisce mangiando solo se stesso. Ne segue che la diversità delle fonti non è un dettaglio ma una condizione della qualità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.099Z

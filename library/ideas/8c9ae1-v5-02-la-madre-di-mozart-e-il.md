@@ -36,6 +36,8 @@ image:
     x: 0.48
     y: 0.34
   subject: Anna Maria Pertl
+deep: Il viaggio non era una scelta di comodo, ma un costo che ricadeva su chi partiva controvoglia. Nel Settecento la mobilità era la condizione stessa del lavoro musicale, e il peso degli spostamenti toccava anche chi accompagnava. La carriera appariva così come un'impresa condivisa, sostenuta da chi non ne raccoglieva la fama.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.578Z

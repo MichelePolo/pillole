@@ -22,6 +22,8 @@ quiz:
   a: Perché si preserva una conoscenza che altrimenti andrebbe persa e si rendono visibili schemi ricorrenti altrimenti invisibili.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "La memoria di un incidente sbiadisce più in fretta di quanto si pensi: i link a documenti vecchi si rompono, e le versioni che circolano sono spesso sbagliate. Un archivio unico, con criteri comuni, serve quindi a due cose insieme: conservare ciò che si sa e rendere visibili gli schemi che, guardando un incidente alla volta, restano nascosti. Senza questo, gli stessi errori rischiano di tornare sotto forme diverse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.285Z

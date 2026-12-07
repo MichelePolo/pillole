@@ -24,6 +24,8 @@ image_subjects:
   - en:Reward hacking
   - en:Judge (law)
 image_miss: "en:Large language model: immagine già usata da 63 idee · voce senza immagine libera: en:Reward hacking · voce inesistente: en:Judge (law)"
+deep: "Un valutatore automatico che cambia verdetto solo perché cambia l'ordine delle risposte non misura la qualità, ma la posizione in cui le risposte compaiono. La preferenza per i propri output introduce un secondo vincolo: il giudice diventa parte in causa. Le contromisure indicate, cioè più spiegazioni, più ordini e casi difficili affidati a persone, mirano a separare il giudizio dalle abitudini del modello."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.401Z

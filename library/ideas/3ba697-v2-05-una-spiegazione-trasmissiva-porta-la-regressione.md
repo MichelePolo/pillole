@@ -22,6 +22,8 @@ warnings:
   - titolo di 10 parole (max 8)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se la proprietà del fattore esplicativo è ciò che trasmette la proprietà spiegata, ogni anello rimanda al successivo senza mai fondare il fatto. Con spiegazioni di questo tipo la catena infinita non spiega nulla, perché non arriva mai a un punto che renda il fenomeno intelligibile. Le spiegazioni non trasmissive, come quelle di Hale e Klein, non soffrono dello stesso problema, perché l'anello successivo non serve a spiegare quello precedente.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.256Z

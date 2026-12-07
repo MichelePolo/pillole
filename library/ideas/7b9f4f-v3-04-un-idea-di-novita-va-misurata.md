@@ -34,6 +34,8 @@ image:
   article: en:Hash function
   bg: "#ffffff"
   subject: Funzione di hash
+deep: Quando gli stati sono continui o ad alta dimensione, contare le visite smette di funzionare, perché quasi nessuno stato risulta mai visto prima. Il conteggio va allora sostituito con una stima, uno pseudo-conteggio ottenuto da un modello di densità o da funzioni hash che raggruppano stati simili. In questo modo anche uno stato mai incontrato riceve un valore di novità significativo, invece di essere trattato come del tutto sconosciuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.930Z

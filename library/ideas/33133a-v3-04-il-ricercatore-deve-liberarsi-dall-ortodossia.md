@@ -24,6 +24,8 @@ image_subjects:
   - it:Libertà accademica
   - it:Wilhelm von Humboldt
 image_miss: "voce inesistente: it:Libertà accademica · immagine troppo piccola (303 px): WilhelmvonHumboldt.jpg"
+deep: Quando il professore diventa anche ricercatore, la sua autonomia deve assomigliare a quella dei filosofi indipendenti, cioè libera da vincoli imposti dall'esterno. La ricerca della verità funziona come argomento forte perché chiede un'indagine aperta e priva di interferenze. Nelle scienze naturali il sapere si accumula, e questo rende l'argomento convincente. Nelle discipline morali, politiche e sociali, dove il progresso non si somma allo stesso modo, la stessa difesa perde presa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.864Z

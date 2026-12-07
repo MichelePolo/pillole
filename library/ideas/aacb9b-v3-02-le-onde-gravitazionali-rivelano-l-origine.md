@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
   article: it:Buco nero
   subject: Buco nero
+deep: "Le onde gravitazionali permettono di leggere la storia dei buchi neri anche senza vederli, perché le fusioni trasmettono informazioni su massa e rotazione. La rotazione, in particolare, dipende da come il sistema binario si è formato: un'origine diversa può lasciare un'impronta diversa. Analizzando molte fusioni, si passa da singoli eventi a una statistica, ed è lì che emergono i tratti comuni a una stessa via di formazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

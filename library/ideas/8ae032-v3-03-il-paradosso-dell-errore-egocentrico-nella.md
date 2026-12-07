@@ -23,6 +23,8 @@ image_subjects:
   - en:Egocentric bias
   - it:Empatia
 image_miss: "voce senza immagine libera: en:Egocentric bias · it:Empatia: immagine già usata da un'idea della stessa fonte"
+deep: "Se attribuiamo agli altri ciò che proveremmo noi al loro posto, l'errore è il risultato prevedibile di un metodo che parte da sé. Il pregiudizio della maledizione della conoscenza ne è un esempio: crediamo che gli altri sappiano ciò che sappiamo noi. Per la teoria della simulazione l'errore è atteso, e la sua diffusione ne è un argomento. Correggerlo significa mettere da parte i propri stati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

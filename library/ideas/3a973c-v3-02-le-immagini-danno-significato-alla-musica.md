@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.46
   subject: Walt Disney
+deep: "Il film non usa le immagini come semplice sfondo: ogni scena aggiunge un senso al suono che accompagna. Secondo Clague, questo rende il brano accessibile a chi non ha grande preparazione, perché lo si ascolta attraverso ciò che si vede. La conseguenza è che un'immagine può cambiare il modo in cui sentiamo una musica, spesso senza che ce ne accorgiamo. La percezione di un brano dipende da ciò che lo accompagna, anche quando non se ne ha coscienza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

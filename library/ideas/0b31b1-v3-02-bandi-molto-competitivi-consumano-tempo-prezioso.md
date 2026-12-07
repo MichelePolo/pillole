@@ -22,6 +22,8 @@ image_subjects:
   - en:Grant (money)
   - it:Ricerca scientifica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando i finanziamenti sono pochi e la concorrenza alta, il costo nascosto di un bando sta nelle ore di scrittura e di replica alle valutazioni, che non producono dati. Il problema riguarda quindi il sistema e non solo i singoli ricercatori: se il tempo migliore finisce nelle domande, resta meno laboratorio per le domande vere. Da qui la difesa del finanziamento di base come sostegno ordinario, che lascia tempo per lavorare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.880Z

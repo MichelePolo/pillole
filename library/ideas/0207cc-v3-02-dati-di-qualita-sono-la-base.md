@@ -22,6 +22,8 @@ image_subjects:
   - it:Big data
   - it:Base di dati
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Prima di qualsiasi modello pesa lo stato degli archivi: dati vecchi, sistemi che non si parlano e formati incompatibili limitano ciò che si può costruire sopra. Modernizzare le basi informative significa creare un terreno comune, da cui nascono servizi diversi in momenti successivi. Le esperienze di Regno Unito e contea di Los Angeles seguono questa logica: infrastrutture condivise prima, applicazioni future dopo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.512Z

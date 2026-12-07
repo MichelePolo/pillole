@@ -33,6 +33,8 @@ image:
   article: en:Zoophyte
   bg: "#ffffff"
   subject: Zoophyte
+deep: "I coralli, a metà tra piante e animali, mostrano che la natura non si lascia sempre incasellare. Aristotele aveva notato che il passaggio dall'inanimato all'animato è graduale, quindi i confini tra le categorie restano sfumati. Lo zoofito nasce da questa stessa difficoltà: un organismo che tiene insieme qualità vegetali e animali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.283Z

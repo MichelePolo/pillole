@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Friction_Animation_2_Blocks.gif
   article: en:Friction
   subject: Attrito
+deep: Pensare all'attrito come condizione del movimento sposta la progettazione dal problema alla funzione. Un freno, una presa, la suola di una scarpa non sono difetti tollerati a fatica ma parti che rendono possibile ciò che vogliamo fare. Chi disegna un oggetto che deve muoversi o fermarsi dovrebbe chiedersi quale grado di resistenza serve, non come azzerarla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.771Z

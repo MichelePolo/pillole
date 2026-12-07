@@ -23,6 +23,8 @@ image_subjects:
   - it:Entropia (termodinamica)
   - it:Apprendimento automatico
 image_miss: "voce senza immagine libera: it:Fisica statistica, e voce senza immagine libera: en:Statistical mechanics · it:Entropia (termodinamica): immagine già usata da un'idea della stessa fonte · it:Apprendimento automatico: immagine già usata da 3 idee"
+deep: Come la termodinamica ha dovuto inventare calore ed entropia, la meccanica non bastava. Una teoria dell'apprendimento dovrà quindi introdurre grandezze proprie. Dovrà dire non solo quando i modelli riescono, ma con quale efficienza e quando falliscono. Le grandezze adatte non sono ancora state trovate, e il lavoro è appena iniziato.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.262Z

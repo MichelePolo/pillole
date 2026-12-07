@@ -24,6 +24,8 @@ image_subjects:
   - it:Dubbio
   - en:Doubt
 image_miss: "voce senza immagine libera: it:Dubbio, e voce senza immagine libera: en:Doubt · voce senza immagine libera: en:Doubt, e voce senza immagine libera: it:Dubbio"
+deep: "Un dubbio nasce per correggere il sapere, ma può anche essere impugnato per guadagnare tempo. Bianchi paragona l'uso difensivo del dubbio al lavoro di un avvocato che contesta i limiti di uno studio: lì non si cerca la verità ma una linea di difesa. Il criterio che separa i due usi, quindi, non sta nel contenuto del dubbio, bensì nell'intenzione con cui viene usato. Due persone possono sollevare la stessa obiezione con scopi opposti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.898Z

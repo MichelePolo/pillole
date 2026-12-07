@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
   article: en:Autism
   subject: Autismo
+deep: Quando il rapporto si riduce correggendo le diagnosi, una parte della differenza si rivela legata a come si osserva. Il residuo che persiste dopo queste correzioni è ciò che l'autore interpreta come possibile contributo biologico, una lettura che non si chiude con il dato da solo. Il divario si assottiglia, ma la sua permanenza è proprio ciò che richiede una spiegazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.381Z

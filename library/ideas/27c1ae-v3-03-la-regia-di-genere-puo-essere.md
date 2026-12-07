@@ -33,6 +33,8 @@ image:
     x: 0.45
     y: 0.48
   subject: Seijun Suzuki
+deep: Giudicare una filmografia lunga con il solo metro dell'autore significa pretendere da ogni film una trasformazione che non tutti i soggetti permettono. Un regista che lavora dentro un genere può essere preciso e affidabile senza lasciare un segno personale in ogni titolo. Separare questi due registri permette di valutare il lavoro per quello che è, senza scambiare la competenza per mancanza di ambizione né l'ambizione per un risultato garantito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Materia oscura
   - en:Dynamical friction
 image_miss: "immagine troppo piccola (140 px): Subrahmanyan_Chandrasekhar.gif · licenza non ammessa (): Mappa_3D_materia_oscura.jpg · voce senza immagine libera: en:Dynamical friction, e voce senza immagine libera: it:Attrito dinamico (astrofisica)"
+deep: Il caso riguarda il modo in cui una discrepanza si legge. Quando le orbite osservate non tornano con i calcoli, la prima reazione potrebbe essere sospettare l'errore; qui invece lo scarto diventa l'indizio di una componente mancante. Il metodo consiste nel trattare il residuo non come rumore da cancellare ma come informazione sulla forma di ciò che non si vede ancora.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.772Z

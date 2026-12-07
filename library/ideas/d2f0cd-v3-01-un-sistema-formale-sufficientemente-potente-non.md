@@ -37,6 +37,8 @@ image:
     x: 0.47
     y: 0.29
   subject: Kurt Gödel
+deep: Il risultato vale per qualsiasi sistema formale che contenga l'aritmetica elementare, quindi estendere una teoria con più ricchezza non fa sfuggire al problema. Aggiungere un assioma chiude una lacuna ma apre la possibilità di un nuovo enunciato indecidibile, e il processo non si ferma. Ne segue che la completezza non è raggiungibile per un sistema formale che esprima i numeri naturali, qualunque sia la sua estensione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.319Z

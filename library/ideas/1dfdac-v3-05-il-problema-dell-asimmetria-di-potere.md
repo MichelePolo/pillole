@@ -24,6 +24,8 @@ image_subjects:
   - en:Oligarchy
   - en:Plutocracy
 image_miss: "voce senza immagine libera: en:Oligarchy, e voce senza immagine libera: it:Oligarchia · voce senza immagine libera: en:Plutocracy, e voce senza immagine libera: it:Plutocrazia"
+deep: Una democrazia passiva, sostiene il testo, non riesce a contenere i grandi interessi. Quando i contropoteri democratici si indeboliscono, la ricchezza e le relazioni si concentrano, mentre gli interessi deboli e frammentati faticano a organizzarsi e a farsi sentire. Il declino della politica non distribuisce libertà a tutti, ma allarga la distanza tra chi detiene il potere e chi lo subisce senza poterlo trattenere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.720Z

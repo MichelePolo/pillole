@@ -33,6 +33,8 @@ image:
     x: 0.51
     y: 0.3
   subject: Willem ten Rhijne
+deep: "Un testo che passa attraverso più lingue accumula le scelte di chi traduce, e ogni passaggio può spostare un termine o far cadere un dettaglio. Quando il risultato è difficile da usare, il problema non sta solo nell'originale ma nella catena. Lo stesso accade a qualsiasi sapere tecnico che passa di mediatore in mediatore: conviene verificare quante volte è stato tradotto prima di fidarsi delle istruzioni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.854Z

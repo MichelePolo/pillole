@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati
   subject: Centro elaborazione dati
+deep: "Parlare di nuvola nasconde ciò che un data center richiede davvero: edifici di cemento, linee ad alta tensione, sistemi di raffreddamento e generatori diesel. Il digitale diventa così un'industria che occupa suolo, consuma energia e acqua, e incide sul territorio in modo concreto. Secondo la sociologa Simona Re, citando Giorgio Pirina, è proprio questa dimensione industriale a spiegare la nascita dei comitati di cittadini, e va valutata come ogni altra industria pesante."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.572Z

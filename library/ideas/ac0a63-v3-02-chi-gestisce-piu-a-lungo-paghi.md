@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
   article: it:Rete elettrica
   subject: Rete elettrica
+deep: Una proroga è un vantaggio concesso dallo Stato, e il costo di quel vantaggio non dovrebbe ricadere su chi non sceglie il distributore, come invece accade con il fornitore di energia, che si può cambiare. Se l'onere finisce in tariffa, a pagarlo sono proprio gli utenti. Un investimento migliora la rete, mentre una proroga le compra soltanto altri anni, e questa differenza dovrebbe guidare chi deve sostenere il prezzo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

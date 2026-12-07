@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brain-ALZH.svg
   article: en:Alzheimer's disease
   subject: Malattia di Alzheimer
+deep: Descrivere ogni singolo aggregato porterebbe a un sistema senza fine, perché la catena di proteine può allungarsi all'infinito. Raggruppare i dati in grandezze riassuntive sposta l'attenzione dal singolo oggetto alla popolazione intera, e rende possibili previsioni anche quando il dettaglio sfugge. La scelta delle grandezze da seguire decide quali fenomeni il modello riesce a vedere e quali restano fuori dal suo campo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.712Z

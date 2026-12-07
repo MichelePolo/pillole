@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Checksum.svg
   article: en:Checksum
   subject: Checksum
+deep: "Numeri di riga e checksum vanno letti come due chiavi che si controllano a vicenda: il numero dice dove cercare, l'etichetta dice se lì c'è ancora la riga giusta. Se qualcuno inserisce una riga sopra, il numero cambia ma il contenuto no, e l'agente deve sapere che il riferimento non è più valido. Il costo di quattro caratteri per riga è poca cosa rispetto a una modifica applicata alla riga sbagliata, che è il danno che il controllo evita."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

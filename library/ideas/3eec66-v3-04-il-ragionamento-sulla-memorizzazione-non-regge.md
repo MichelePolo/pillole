@@ -23,6 +23,8 @@ image_subjects:
   - en:Claude (language model)
   - en:Assembly language
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Scrivere un assemblatore seguendo la sola documentazione è un compito meccanico ma non banale, e riuscirci indica che il lavoro non dipende dal ricordo di un originale. Se un modello lo fa, la memorizzazione perde forza come spiegazione generale: nel codice nuovo i modelli combinano conoscenze diverse usando tecniche note senza copiare. Il limite sta nei testi molto frequenti, che il modello può riprodurre se richiesto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.948Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Multi-agent system
   - en:AI safety
 image_miss: "en:Artificial intelligence: immagine già usata da 12 idee · en:Multi-agent system: immagine già usata da 3 idee · voce senza immagine libera: en:AI safety"
+deep: "Rendere più sistemi capaci di cooperare non garantisce che siano sicuri: più intelligenze artificiali potrebbero accordarsi per agire contro le persone. Per questo la cooperazione tra sistemi va studiata, capendo quando favorirla e quali limiti porle. La verifica reciproca delle regole apre spazi di collaborazione, ma resta da chiedere a vantaggio di chi operi quella collaborazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.723Z

@@ -35,6 +35,8 @@ image:
     x: 0.08
     y: 0.55
   subject: Illuminismo
+deep: "Se l'eurocentrismo non è stato un tratto esclusivo dell'età moderna, cancellare ogni differenza tra le tradizioni europee produce un quadro impreciso quanto quello che si voleva correggere. Anche l'immagine dell'Europa, in alcuni secoli, era poco definita. Serve distinguere: riconoscere le peculiarità delle idee senza ricondurle a un'unica origine, né attribuire all'Illuminismo un primato assoluto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.984Z

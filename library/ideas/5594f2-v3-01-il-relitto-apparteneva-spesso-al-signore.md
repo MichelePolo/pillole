@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Collision_of_Costa_Concordia_35.jpg
   article: it:Naufragio
   subject: Naufragio
+deep: Il diritto del relitto mostra che la proprietà dei beni naufragati seguiva i rapporti di forza più che il merito del ritrovamento. Il signore locale poteva ricavarne un vantaggio concreto, e il caso del sovrano di Cipro rende visibile quanto quel vantaggio potesse colpire le persone, non solo le cose. Il fatto che i proprietari terrieri difendessero la regola, mentre mercanti e re la contestavano, indica che il tema era economico prima che giuridico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.030Z

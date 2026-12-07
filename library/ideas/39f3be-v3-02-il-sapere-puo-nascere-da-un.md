@@ -22,6 +22,8 @@ image_subjects:
   - it:Quel che resta del giorno
   - en:The Remains of the Day
 image_miss: "pagina di disambiguazione: it:Quel che resta del giorno · voce senza immagine libera: en:The Remains of the Day, e voce senza immagine libera: it:Quel che resta del giorno (romanzo)"
+deep: "Il nucleo di The Remains of the Day, secondo Ishiguro, nacque da una battuta della moglie: fingere di essere il maggiordomo di sé stesso durante un'intervista seria. Da quel gioco leggero lo scrittore arrivò al maggiordomo come metafora, e poi a un'opera intera. Ne deriva che l'origine di un'opera dice poco della sua profondità: conta la costanza con cui lo scrittore torna all'intuizione iniziale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

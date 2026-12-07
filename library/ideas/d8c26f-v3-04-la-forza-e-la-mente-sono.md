@@ -23,6 +23,8 @@ image_subjects:
   - en:Non-aggression principle
   - it:Libertarismo
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "La frase sulla pistola mette insieme due cose: la minaccia è già coercizione, anche senza sparo. Ne segue che il confine morale passa dal momento in cui si impone qualcosa a qualcuno, non dal danno materiale. Il governo, in questa lettura, non fa eccezione: la forza è legittima solo come risposta a una forza iniziata da altri. Lo scambio volontario diventa così l'unico modo accettabile di ottenere qualcosa dagli altri."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

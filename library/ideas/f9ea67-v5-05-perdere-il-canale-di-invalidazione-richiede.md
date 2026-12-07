@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Redis
 image_miss: "voce senza immagine libera: it:Redis, e voce senza immagine libera: en:Redis"
+deep: "Quando il collegamento delle invalidazioni cade, la cache perde il modo di sapere quali dati siano cambiati nel frattempo, e ogni lettura diventa un rischio. Le due strade indicate sono alternative: ricollegarsi e svuotare tutto, oppure tollerare per poco tempo dati un po' vecchi. I messaggi push che il server invia ai client che avevano reindirizzato le invalidazioni permettono di accorgersi del problema alla query successiva."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.467Z

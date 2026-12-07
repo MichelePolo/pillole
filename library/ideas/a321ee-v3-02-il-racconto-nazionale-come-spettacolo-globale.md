@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:1992_Summer_Olympics_logo.svg
   article: en:1992 Summer Olympics
   subject: Giochi della XXV Olimpiade
+deep: "Dopo Barcellona 1992 l'apertura olimpica ha cambiato forma: non basta più impressionare con scenografie e folle, perché conta il filo narrativo. Miti e simboli nazionali vengono organizzati in una storia lineare, pensata per un pubblico mondiale. Così il paese ospitante costruisce la propria immagine sotto gli occhi di tutti, e la narrazione diventa il cuore della presentazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.431Z

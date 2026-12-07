@@ -32,6 +32,8 @@ image:
   article: it:Evoluzione
   bg: "#ffffff"
   subject: Evoluzione
+deep: Studiare un organismo solo come modello porta a intuizioni che restano isolate, mentre il confronto tra specie diverse mostra quali tratti sono cambiati nel tempo e quali no. Per questo la scelta di un sistema nuovo, raccolto sul campo, cambia il tipo di domanda che si può porre, più che il metodo in sé. Il modello standard continua a servire, ma diventa un punto di riferimento da cui misurare la distanza evolutiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.169Z

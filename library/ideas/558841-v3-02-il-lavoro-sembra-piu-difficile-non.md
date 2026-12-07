@@ -22,6 +22,8 @@ quiz:
   a: Perché l'IA svolge le parti facili e restano solo quelle difficili, che richiedono più impegno intellettuale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando la parte facile viene delegata alle macchine, il lavoro rimasto si concentra sui passaggi che richiedono giudizio, e la fatica percepita aumenta invece di diminuire. Il termine Deep Blue descrive proprio questa svogliatezza, nata da una professione che cambia rapidamente: chi programma sente di avere meno lavoro manuale ma più peso nel decidere. Il caso mostra che l'automazione non alleggerisce il mestiere in blocco, ma ne cambia la composizione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.868Z

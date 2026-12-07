@@ -33,6 +33,8 @@ image:
     x: 0.58
     y: 0.21
   subject: Divine command theory
+deep: Guglielmo di Ockham nega una tendenza naturale al bene e fa dipendere le leggi morali dalla volontà divina, che potrebbe cambiarle. Il paradosso citato è che Dio potrebbe comandare persino di odiarlo, e quel precetto sarebbe comunque vincolante. Il criterio resta la conformità ai comandi divini, quindi non si tratta di relativismo. Il testo la presenta come una delle posizioni più lontane dall'idea kantiana di imperativi universali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.587Z

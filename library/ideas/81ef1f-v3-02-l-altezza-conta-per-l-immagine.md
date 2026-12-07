@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
   article: en:Chess
   subject: Scacchi
+deep: "Gli scacchi funzionano come controllo: lì la capacità mentale si misura direttamente, e l'altezza dei migliori non emerge. Se il vantaggio dei più alti nelle aziende dipendesse dall'intelligenza, dovrebbe comparire anche nel gioco. Il legame debole tra altezza e QI lascia spazio a una lettura sociale: statura e sicurezza vengono scambiate per competenza. Una correlazione così bassa spiega poco della differenza osservata, quindi il meccanismo va cercato altrove."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

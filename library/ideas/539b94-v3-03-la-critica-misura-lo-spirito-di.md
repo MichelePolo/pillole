@@ -24,6 +24,8 @@ image_subjects:
   - it:Critica letteraria
   - en:Literary criticism
 image_miss: "voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce senza immagine libera: en:Literary criticism, e voce senza immagine libera: it:Critica letteraria"
+deep: Se la critica serve a leggere una cultura attraverso le sue opere, un romanzo o un film diventano documenti di ciò che una società non dice apertamente. Le ansie e i desideri di un'epoca emergono proprio in ciò che quell'epoca produce, senza bisogno di interpretazioni esterne. Così la valutazione artistica e la comprensione sociale si intrecciano nello stesso gesto di lettura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.915Z

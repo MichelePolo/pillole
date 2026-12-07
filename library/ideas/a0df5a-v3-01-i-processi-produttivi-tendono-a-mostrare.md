@@ -35,6 +35,8 @@ image:
     x: 0.58
     y: 0.22
   subject: Jeremy Frey
+deep: Un film che mostra la fabbricazione di un oggetto senza scarti né tentativi costruisce una storia in cui ogni passaggio sembra necessario, e la forma finale appare come il suo esito naturale. Lo spettatore riceve così un'idea di oggetto come entità già definita fin dall'origine, mentre la produzione reale è fatta di prove, correzioni e materiali imperfetti che restano fuori campo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.299Z

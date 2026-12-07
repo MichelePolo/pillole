@@ -33,6 +33,8 @@ image:
   article: en:Quantum gravity
   bg: "#ffffff"
   subject: Gravità quantistica
+deep: "Il contrasto non riguarda solo la teoria: significa che la gravità resta fuori dal linguaggio con cui si descrivono le particelle. Per questo lo studio di come la gravità agisca su sistemi quantistici è il raccordo più diretto, anche se gli effetti attesi sono troppo piccoli per essere osservati direttamente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

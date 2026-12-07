@@ -35,6 +35,8 @@ image:
     x: 0.53
     y: 0.47
   subject: David Hilbert
+deep: Se l'aritmetica non può garantire la propria coerenza, la coerenza di sistemi più forti non può essere dimostrata al loro interno, per la stessa ragione. Il programma di Hilbert puntava a fondare tutta la matematica su una base verificabile dall'interno, e questo risultato ne mostra il limite. La conseguenza è che la garanzia di coerenza richiede un punto di appoggio esterno al sistema che si vuole controllare, e la scelta di tale punto resta aperta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.320Z

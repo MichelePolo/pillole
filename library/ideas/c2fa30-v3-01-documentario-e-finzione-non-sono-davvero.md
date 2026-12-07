@@ -34,6 +34,8 @@ image:
     x: 0.56
     y: 0.27
   subject: Documentario
+deep: Se la verità di un fatto politico si raggiunge alternando registrazione e messa in scena, il confine tra documentario e finzione diventa un problema di metodo più che di genere. Il film non può più presentarsi come testimone neutro, perché ogni scelta di montaggio o di ripresa orienta lo sguardo. La questione che resta aperta è quanto di costruito un'immagine possa contenere prima di smettere di essere una prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.521Z

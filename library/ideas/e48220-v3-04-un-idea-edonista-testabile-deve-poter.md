@@ -23,6 +23,8 @@ image_subjects:
   - en:Karl Popper
   - en:Falsifiability
 image_miss: "en:Psychological hedonism: immagine già usata da un'idea della stessa fonte · licenza non ammessa (No restrictions): Karl_Popper.jpg · licenza con attribuzione ma senza autore: Black_Swans.jpg"
+deep: Una teoria che può spiegare qualsiasi scelta come ricerca di piacere non esclude alcun comportamento, e così smette di dire qualcosa sul mondo. Per contare come ipotesi, deve indicare in anticipo un risultato che, se osservato, la smentirebbe. Solo allora le sue previsioni diventano un terreno su cui misurarsi, invece di una lettura valida per ogni caso possibile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

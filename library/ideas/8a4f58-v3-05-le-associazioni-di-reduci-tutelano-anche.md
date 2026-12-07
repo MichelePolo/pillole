@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Grand_Army_of_the_Republic_medal.svg
   article: en:Grand Army of the Republic
   subject: Grand Army of the Republic
+deep: "Un'associazione di reduci può essere assistenza e politica insieme: la Grand Army of the Republic, fondata nel 1866, chiedeva sussidi per reduci, vedove e orfani, ma non si fermava lì. Opporsi alla nomina di ex ribelli a incarichi pubblici significava contendere il significato della vittoria e chi dovesse esercitare il potere dopo il conflitto. La sua azione mostra che il welfare per i veterani era anche una questione di rappresentanza politica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.005Z

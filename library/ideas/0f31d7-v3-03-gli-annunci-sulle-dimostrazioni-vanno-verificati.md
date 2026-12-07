@@ -34,6 +34,8 @@ image:
   article: it:Ipotesi di Riemann
   bg: "#ffffff"
   subject: Ipotesi di Riemann
+deep: Un risultato che sembra chiudere un problema famoso non diventa acquisito per il solo fatto di essere annunciato, come mostra la lunga lista di tentativi poi ritirati. Anche i controlli formali parziali lasciano aperte domande su quali assiomi siano stati usati e su quanto siano affidabili. Il giudizio arriva quando altri specialisti ricontrollano il lavoro in modo indipendente, e può richiedere anni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.065Z

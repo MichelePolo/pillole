@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.38
   subject: Sylvester Stallone
+deep: Un racconto può guadagnare compattezza proprio perdendo materiale. Nel caso di questo film, la versione più breve ha lasciato pochi personaggi essenziali e un tono amaro che non si disperde. Per il recensore la brevità è un pregio in sé, non un ripiego. Chi lavora al montaggio di una storia malinconica può scoprire che una versione più lunga indebolisce l'effetto che voleva ottenere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.182Z

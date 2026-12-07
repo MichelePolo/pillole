@@ -24,6 +24,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - en:Large language model
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Nel miglioramento dei modelli l'attenzione cade di solito sul modello stesso. Qui il peso passa anche allo strato che lo collega al mondo reale: decide quali strumenti usa, quale contesto riceve, come conserva la memoria e come valuta i propri risultati. Se questo strato incide quanto l'intelligenza del modello, migliorarlo diventa un modo concreto di preparare la generazione successiva."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.589Z

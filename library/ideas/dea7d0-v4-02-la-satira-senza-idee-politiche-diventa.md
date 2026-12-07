@@ -34,6 +34,8 @@ image:
     x: 0.44
     y: 0.17
   subject: Giullare
+deep: Senza una visione politica alle spalle, la volgarità si esaurisce nel momento in cui fa ridere. La conseguenza è che la satira scivola verso un intrattenimento che non disturba nessuno, ed è proprio ciò che il potere desidera. Il giullare regge solo se sa di che cosa ride e perché. Altrimenti la critica più affilata diventa uno spettacolo innocuo, senza peso sulle decisioni.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

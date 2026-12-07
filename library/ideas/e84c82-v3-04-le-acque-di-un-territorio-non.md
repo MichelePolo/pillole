@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Mappa_siccit%C3%A0_gennaio_2024.jpg
   article: it:Siccità
   subject: Siccità
+deep: Le risorse idriche di un territorio hanno una capacità limitata, e il raffreddamento dei server ne assorbe una parte che può pesare sulle falde già sotto stress. Il caso cileno indica che la valutazione d'impatto ambientale dovrebbe contare anche gli effetti cumulativi della crisi climatica sulle risorse. Un progetto può quindi essere fermato per il contesto idrico, non per la sua taglia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

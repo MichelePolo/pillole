@@ -25,6 +25,8 @@ image_subjects:
   - en:Pin-up girl
   - en:Glamour photography
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "Quando il messaggio sta nella giustapposizione, leggere la sola parola stampata porta fuori strada: una pagina radicale poteva comparire accanto a un autore dall'aspetto dimesso, e il contrasto faceva da garanzia. La stessa logica tornava in copertina, con due figure diverse sul fronte e sul retro. Il significato nasce dal rapporto tra le immagini, non dal singolo elemento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.451Z

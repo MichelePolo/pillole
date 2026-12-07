@@ -35,6 +35,8 @@ image:
     x: 0.46
     y: 0.19
   subject: Colonialismo d'insediamento
+deep: "Dichiararsi discendenti di un popolo colonizzato può offrire un senso di radici in una storia nazionale che altrimenti sembra estranea. La stessa identità, però, funziona anche da scudo: chi si presenta come vittima appare privo di parte nelle colpe del passato. La rivendicazione diventa così un modo di prendere le distanze dal colonialismo invece di farci i conti, ed è un meccanismo che aiuta a capire perché le false identità attraggano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.141Z

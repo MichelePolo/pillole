@@ -24,6 +24,8 @@ image_subjects:
   - it:Ottimizzazione matematica
   - it:Intelligenza artificiale
 image_miss: "voce inesistente: it:Ottimizzazione matematica · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte"
+deep: Quando la configurazione dell'harness è scritta come codice eseguibile, può essere trattata come un terreno su cui cercare. Un agente di programmazione capace può provare varianti, osservarne gli esiti e scartare le peggiori, come farebbe un ingegnere. Secondo l'autore, sistemi come Meta-Harness, ADAS e AFlow considerano il codice che governa prompt, strumenti, sottoagenti e flusso come qualcosa da ottimizzare, e il codice diventa così il linguaggio con cui descrivere l'intero sistema.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.591Z

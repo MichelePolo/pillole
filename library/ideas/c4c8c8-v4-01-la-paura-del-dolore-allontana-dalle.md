@@ -32,6 +32,8 @@ image:
     x: 0.17
     y: 0.54
   subject: Test di Papanicolaou
+deep: Il timore di sentire dolore porta alcune persone a rinviare o saltare lo screening, con un costo per la salute che si misura nelle occasioni perse di prevenzione. Un sondaggio britannico su tremila persone rileva che il 28 per cento di chi aveva saltato lo screening cervicale, o non l'aveva mai fatto, ammette di averlo evitato per questa paura. Il fastidio dello strumento diventa così un problema di prevenzione collettiva, non una faccenda privata.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.326Z

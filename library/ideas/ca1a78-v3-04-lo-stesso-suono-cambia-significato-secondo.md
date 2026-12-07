@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg
   article: en:Noise pollution
   subject: Inquinamento acustico
+deep: "Un suono non porta con sé un significato fisso: dipende da chi lo riceve e da chi può stabilire come deve essere chiamato. Lo stesso canto che per chi vive lì è parte di un'identità, per un ospite può diventare un fastidio da cancellare. Quando la richiesta di silenzio arriva da chi viene da fuori, il rumore diventa anche una forma di controllo sul paesaggio, e la domanda utile è chi appartiene davvero a quel luogo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.639Z

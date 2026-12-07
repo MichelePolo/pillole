@@ -22,6 +22,8 @@ image_subjects:
   - it:Intelligenza artificiale generativa
   - it:Pubblica amministrazione
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un'applicazione isolata resta un oggetto accanto al lavoro, mentre una soluzione che entra nelle procedure cambia ciò che le persone fanno ogni giorno. Nella pratica l'efficacia dipende meno dal modello che dalla sua collocazione: se lo strumento obbliga a spostarsi in un altro ambiente, l'uso cala presto. La progettazione dovrebbe quindi partire dai flussi di lavoro esistenti, non dalla tecnologia disponibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.510Z

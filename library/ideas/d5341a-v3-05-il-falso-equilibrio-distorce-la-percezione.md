@@ -33,6 +33,8 @@ image:
   article: en:False balance
   bg: "#ffffff"
   subject: False balance
+deep: La conseguenza è che il pubblico può credere che la comunità scientifica sia divisa, quando il consenso sul riscaldamento globale è quasi unanime. Dare lo stesso spazio a posizioni diverse, senza tenere conto della solidità delle prove, produce una percezione falsata. Il problema sta nel modo in cui i media costruiscono il quadro complessivo, più che in una singola notizia sbagliata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

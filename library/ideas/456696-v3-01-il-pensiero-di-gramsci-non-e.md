@@ -22,6 +22,8 @@ image_subjects:
   - en:Stuart Hall
   - it:Antonio Gramsci
 image_miss: "pagina di disambiguazione: en:Stuart Hall · licenza non ammessa (Public domain): Gramsci_(9_×_11).png"
+deep: Usare Gramsci come un prontuario significa cercarvi risposte già confezionate per i problemi attuali, e Hall indica invece una strada diversa. Il suo metodo storico e politico può essere applicato a un terreno nuovo, diverso da quello in cui lavorava. Così si evita di ripetere le frasi come formule e si evita anche di abbandonare l'impianto analitico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.401Z

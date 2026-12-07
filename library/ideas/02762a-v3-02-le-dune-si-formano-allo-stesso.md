@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas.jpg
   article: en:Dune
   subject: Duna
+deep: "Se due ambienti molto diversi producono le stesse forme, la causa va cercata in ciò che hanno in comune più che nelle differenze. Qui il comune denominatore è semplice: sabbia non cementata in quantità e venti che diventano più rari man mano che si fanno forti. Ne segue che una duna antica sulla Terra non richiede un clima insolito per formarsi, basta che questi due ingredienti siano presenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.940Z

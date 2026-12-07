@@ -24,6 +24,8 @@ image_subjects:
   - en:XLNet
   - en:Transformer (deep learning architecture)
 image_miss: "voce senza immagine libera: en:XLNet · en:Transformer (deep learning architecture): immagine già usata da 3 idee"
+deep: Il limite dei modelli da sinistra a destra è che ogni parola vede solo ciò che la precede, mentre il contesto utile sta spesso su entrambi i lati. Cambiare l'ordine in cui la frase viene fattorizzata permette di mantenere la previsione sequenziale e, allo stesso tempo, far vedere a ogni parola un contesto completo. Così l'input resta intatto, senza token mascherati come nel caso di BERT.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.149Z

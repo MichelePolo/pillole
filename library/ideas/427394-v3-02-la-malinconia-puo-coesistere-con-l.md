@@ -35,6 +35,8 @@ image:
     x: 0.52
     y: 0.26
   subject: Malinconia
+deep: "Se la malinconia può accompagnare l'euforia come la noia, allora non ha un tono proprio e non si lascia descrivere come una singola emozione. La paura e la speranza, invece, hanno una direzione riconoscibile, e per questo si possono nominare con precisione. Da qui la tesi dell'autore: una disposizione più ampia di uno stato d'animo, che attraversa emozioni diverse senza appartenere a nessuna di esse in particolare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.989Z

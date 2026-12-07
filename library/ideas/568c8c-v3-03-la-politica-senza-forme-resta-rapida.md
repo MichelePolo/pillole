@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Social_media_platter.svg
   article: en:Social media
   subject: Social media
+deep: "Una partecipazione facile da avviare è anche facile da abbandonare: firmare, condividere e indignarsi richiedono pochissimo, e proprio per questo non hanno bisogno di un'organizzazione che li sostenga. La conseguenza è che la politica diventa frequente ma poco durevole, e il coinvolgimento nato online rischia di esaurirsi prima di produrre effetti concreti. Quante mobilitazioni digitali hanno avuto un seguito reale?"
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.904Z

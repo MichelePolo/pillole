@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beethoven_opus_101_manuscript.jpg
   article: en:Piano sonata
   subject: Sonata per pianoforte
+deep: Le opere giovanili contano perché mostrano una voce ancora in formazione, non una versione minore di ciò che verrà. Mitchell osserva questo in cinque autori molto diversi, alcuni morti giovani, altri con lunghe carriere. Nei primi lavori le differenze tra gli stili si vedono meglio che nella maturità. Il confronto tra inizi e maturità mostra come una personalità musicale si forma.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z
