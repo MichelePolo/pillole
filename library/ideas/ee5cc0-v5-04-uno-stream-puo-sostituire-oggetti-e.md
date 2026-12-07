@@ -1,0 +1,42 @@
+---
+id: ee5cc0-v5-04-uno-stream-puo-sostituire-oggetti-e
+lang: it
+kind: metodo
+context: Antirez, il modello di partite di tennis in Redis
+topics:
+  - tecnologia
+subtopics:
+  - architettura-software
+source:
+  id: ee5cc03e85b5
+  lang: en
+  title: Redis streams as a pure data structure
+  site: antirez.com
+  url: http://antirez.com/news/128
+anchor: Redis Streams are kinda of a Sorted Set in append only mode
+anchor_check: exact
+quiz:
+  q: Nel modello delle partite di tennis descritto da antirez, perché uno stream può sostituire un sorted set più hash separati?
+  a: Perché ogni voce dello stream funge già da identificatore univoco della partita e offre query per intervallo, senza bisogno di oggetti separati.
+warnings:
+  - occhiello di 9 parole (avviso oltre 8)
+image_subjects:
+  - en:Redis
+  - en:Radix tree
+image:
+  key: 2bdc443432e7a121c1660525.webp
+  w: 800
+  h: 640
+  credit: Cmglee
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Radix_tree.svg
+  article: en:Radix tree
+  bg: "#ffffff"
+prompt_version: v5
+model: claude-haiku-5-5
+created: 2026-12-07T11:41:55.059Z
+---
+
+# Uno stream può sostituire oggetti e indici
+
+Per tenere traccia delle partite si poteva usare un sorted set con il tempo come punteggio e un hash separato per ogni partita. Con uno stream basta una voce per partita, che fa da identificatore, e le query per intervallo sono già disponibili. Così si riducono il lavoro di modellazione e la memoria occupata, perché non serve un oggetto separato per identificare ogni evento.

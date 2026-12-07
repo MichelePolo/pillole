@@ -21,6 +21,21 @@ anchor_check: exact
 quiz:
   q: Perché Grigorij Perel´man rifiutò il milione di dollari del Clay Institute?
   a: Perché riteneva che il suo contributo non fosse superiore a quello di Richard Hamilton e che il merito andasse condiviso.
+image_subjects:
+  - en:Grigori Perelman
+  - it:Medaglia Fields
+  - en:Richard Hamilton (mathematician)
+image:
+  key: 6757e0f0fb2de8e57f3f3b63.webp
+  w: 800
+  h: 903
+  credit: George M. Bergman
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Grigori_Perelman,_1993_(re-scanned)_(cropped).jpg
+  article: en:Grigori Perelman
+  focus:
+    x: 0.48
+    y: 0.52
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.215Z
