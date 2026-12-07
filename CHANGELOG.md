@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.9](https://github.com/MichelePolo/pillole/compare/v0.2.8...v0.2.9) (2026-12-07)
+
+
+### Features
+
+* **immagini:** la didascalia di ogni immagine, scelta dal modello ([#115](https://github.com/MichelePolo/pillole/issues/115)) ([2b19f95](https://github.com/MichelePolo/pillole/commit/2b19f9511b029bc13823d70eb9eac5324ca88bf4))
+
 ## [0.2.8](https://github.com/MichelePolo/pillole/compare/v0.2.7...v0.2.8) (2026-12-07)
 
 
