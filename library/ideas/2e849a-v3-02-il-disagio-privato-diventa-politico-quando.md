@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Precarietà
   - it:Sindacato
+deep: "Un malessere vissuto in silenzio tende a sembrare colpa propria o sfortuna passeggera, e così la sua origine resta invisibile. Portarlo in un luogo comune mostra che altri lo condividono, e la causa smette di apparire individuale. Il primo passo dell'organizzazione è proprio questo: mettere in comune un'esperienza che sembrava solitaria."
+deep_from: idea
 image:
   key: ad0e3c1b44357925060809b0.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:PRECARI115062021.jpg
   article: it:Precariato
-  subject: Precariato
-deep: "Un malessere vissuto in silenzio tende a sembrare colpa propria o sfortuna passeggera, e così la sua origine resta invisibile. Portarlo in un luogo comune mostra che altri lo condividono, e la causa smette di apparire individuale. Il primo passo dell'organizzazione è proprio questo: mettere in comune un'esperienza che sembrava solitaria."
-deep_from: idea
+  subject: Manifestazione di precari della scuola
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.898Z

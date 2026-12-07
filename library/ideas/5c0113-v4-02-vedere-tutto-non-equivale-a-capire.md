@@ -22,6 +22,8 @@ image_subjects:
   - it:Cristian Mungiu
   - it:Paweł Pawlikowski
   - it:Fjord (film)
+deep: Un'immagine nitida può dare l'illusione di sapere tutto di una scena. Quando il montaggio elimina i passaggi o gli spazi sono costruiti per essere leggibili, lo spettatore si sente orientato e perde invece il filo. La conseguenza pratica è sospettare della facilità con cui si accetta ciò che è esposto davanti agli occhi, perché accesso e comprensione restano due cose diverse.
+deep_from: idea
 image:
   key: 033a2ddc10af13a9eb170ef2.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.54
     y: 0.33
   subject: Paweł Pawlikowski
-deep: Un'immagine nitida può dare l'illusione di sapere tutto di una scena. Quando il montaggio elimina i passaggi o gli spazi sono costruiti per essere leggibili, lo spettatore si sente orientato e perde invece il filo. La conseguenza pratica è sospettare della facilità con cui si accetta ciò che è esposto davanti agli occhi, perché accesso e comprensione restano due cose diverse.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.159Z

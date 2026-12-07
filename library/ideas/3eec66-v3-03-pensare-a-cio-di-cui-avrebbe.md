@@ -24,6 +24,8 @@ image_subjects:
   - en:Claude (language model)
   - en:Large language model
   - en:Z80
+deep: "Trattare l'agente come un collaboratore umano porta a fornirgli ciò che servirebbe a una persona: strumenti per verificare il lavoro passo dopo passo, come test di integrazione, stampe e dump. Il legame con il lavoro umano chiarisce anche il punto debole dei modelli, cioè la perdita del contesto nelle sessioni lunghe, che si compensa con controlli ripetuti invece che con fiducia nella memoria del modello."
+deep_from: idea
 image:
   key: 59c7a5a77fbdb30c6c08125e.webp
   w: 588
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Zilog_Z80.jpg
   article: en:Zilog Z80
   bg: "#ffffff"
-  subject: Zilog Z80
-deep: "Trattare l'agente come un collaboratore umano porta a fornirgli ciò che servirebbe a una persona: strumenti per verificare il lavoro passo dopo passo, come test di integrazione, stampe e dump. Il legame con il lavoro umano chiarisce anche il punto debole dei modelli, cioè la perdita del contesto nelle sessioni lunghe, che si compensa con controlli ripetuti invece che con fiducia nella memoria del modello."
-deep_from: idea
+  subject: Microprocessore Zilog Z80
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.947Z

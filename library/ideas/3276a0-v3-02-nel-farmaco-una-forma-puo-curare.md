@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Talidomide
   - it:Chiralità (chimica)
+deep: "Una stessa sostanza può essere utile in una delle sue due forme e inutile, o dannosa, nell'altra. Per questo la forma prodotta in fabbrica conta quanto la molecola stessa: un processo che non la controlla può consegnare una miscela con effetti non previsti. Il caso della talidomide, citato nel testo, mostra quanto questo controllo incida sulla sicurezza di un farmaco."
+deep_from: idea
 image:
   key: 9ab7b62f78107562c115298b.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thalidomide-2D-skeletal-wavy.svg
   article: it:Talidomide
-  subject: Talidomide
-deep: "Una stessa sostanza può essere utile in una delle sue due forme e inutile, o dannosa, nell'altra. Per questo la forma prodotta in fabbrica conta quanto la molecola stessa: un processo che non la controlla può consegnare una miscela con effetti non previsti. Il caso della talidomide, citato nel testo, mostra quanto questo controllo incida sulla sicurezza di un farmaco."
-deep_from: idea
+  subject: Formula di struttura della talidomide
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.957Z

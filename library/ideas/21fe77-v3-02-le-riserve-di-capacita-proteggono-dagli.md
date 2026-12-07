@@ -24,6 +24,8 @@ image_subjects:
   - en:Redundancy (engineering)
   - it:Resilienza
   - en:Resilience (organizational)
+deep: "Un sistema spinto fino al limite non ha margine: basta un urto imprevisto per farlo cedere. Come una rete elettrica dotata di margini di sicurezza, una persona o un'organizzazione regge meglio gli eventi eccezionali se conserva tempo libero, competenze varie e relazioni, invece di spingere al massimo in ogni momento. La conseguenza è che la resilienza dipende dalla riserva accumulata prima dell'urto, non dalla performance continua."
+deep_from: idea
 image:
   key: a344a90b2953273a204ba492.webp
   w: 757
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 2.0 de
   page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
   article: en:Redundancy (engineering)
-  subject: Ridondanza (ingegneria)
-deep: "Un sistema spinto fino al limite non ha margine: basta un urto imprevisto per farlo cedere. Come una rete elettrica dotata di margini di sicurezza, una persona o un'organizzazione regge meglio gli eventi eccezionali se conserva tempo libero, competenze varie e relazioni, invece di spingere al massimo in ogni momento. La conseguenza è che la resilienza dipende dalla riserva accumulata prima dell'urto, non dalla performance continua."
-deep_from: idea
+  subject: Alimentatore ridondante per PC
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

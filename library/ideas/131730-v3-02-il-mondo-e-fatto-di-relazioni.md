@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Relazione (filosofia)
   - en:Relational ontology
+deep: "Pensare le cose come nodi di rapporti cambia il punto di partenza: non si parte da un oggetto per poi metterlo in relazione, ma si osserva ciò che accade tra gli oggetti. Se il significato nasce dall'azione reciproca, anche un sasso che ne altera un altro entra nel gioco dei segni. Il soggetto che interpreta perde il ruolo di produttore di senso e diventa un caso tra gli altri."
+deep_from: idea
 image:
   key: 229976fbf7645603a36dc569.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Occultistic-derivative-of-shield-of-the-Trinity-diagram.svg
   article: it:Relazione (filosofia)
-  subject: Relazione (filosofia)
-deep: "Pensare le cose come nodi di rapporti cambia il punto di partenza: non si parte da un oggetto per poi metterlo in relazione, ma si osserva ciò che accade tra gli oggetti. Se il significato nasce dall'azione reciproca, anche un sasso che ne altera un altro entra nel gioco dei segni. Il soggetto che interpreta perde il ruolo di produttore di senso e diventa un caso tra gli altri."
-deep_from: idea
+  subject: Schema esoterico derivato dallo scudo della Trinità
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.459Z

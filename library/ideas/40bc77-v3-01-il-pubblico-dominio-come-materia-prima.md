@@ -23,6 +23,8 @@ image_subjects:
   - it:Pubblico dominio
   - en:Public domain
   - it:Musica
+deep: "Trattare le opere libere da diritti come materia prima cambia il modo di guardarle: non più un patrimonio da conservare intatto, ma un repertorio da cui ricavare linguaggi nuovi. Chi cerca in quel repertorio non parte da zero, perché la materia è già davanti a lui, spesso dentro ricordi di ascolto che nessuno ha mai classificato. Il lavoro consiste nel riconoscerla e darle una forma personale, e così l'appropriazione diventa un gesto creativo e non una semplice copia."
+deep_from: idea
 image:
   key: efb280f09aca09957402199d.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:PD-icon.svg
   article: it:Pubblico dominio
-  subject: Pubblico dominio
-deep: "Trattare le opere libere da diritti come materia prima cambia il modo di guardarle: non più un patrimonio da conservare intatto, ma un repertorio da cui ricavare linguaggi nuovi. Chi cerca in quel repertorio non parte da zero, perché la materia è già davanti a lui, spesso dentro ricordi di ascolto che nessuno ha mai classificato. Il lavoro consiste nel riconoscerla e darle una forma personale, e così l'appropriazione diventa un gesto creativo e non una semplice copia."
-deep_from: idea
+  subject: Icona del pubblico dominio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.511Z

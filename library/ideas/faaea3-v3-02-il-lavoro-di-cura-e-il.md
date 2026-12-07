@@ -24,6 +24,8 @@ image_subjects:
   - it:Lavoro di cura
   - it:Cooperativa
   - it:Economia femminista
+deep: Il lavoro di cura sostiene il resto perché è la base su cui poggia l'economia. Quando resta confinato in casa e non viene riconosciuto, chi lo svolge, soprattutto le donne, fatica a entrare nelle assemblee dove si decide. Socializzarlo attraverso le cooperative significa farlo diventare una capacità comune, che si può condividere e organizzare senza trasformarlo in una merce.
+deep_from: idea
 image:
   key: e83fd60dbe17ef562f503faa.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.37
-  subject: Lavoro di cura
-deep: Il lavoro di cura sostiene il resto perché è la base su cui poggia l'economia. Quando resta confinato in casa e non viene riconosciuto, chi lo svolge, soprattutto le donne, fatica a entrare nelle assemblee dove si decide. Socializzarlo attraverso le cooperative significa farlo diventare una capacità comune, che si può condividere e organizzare senza trasformarlo in una merce.
-deep_from: idea
+  subject: Domestica che tiene in braccio un bambino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Immigration to Spain
   - it:Spagna
+deep: "Una sanatoria chiude una finestra di tempo: chi arriva dopo resta fuori, e ogni nuova ondata di irregolarità richiede un nuovo provvedimento straordinario. Una regola stabile funziona invece come un percorso che chiunque può seguire quando ha i requisiti. Il criterio dei legami, cioè permanenza, famiglia, lavoro o formazione, sposta l'attenzione da chi entra a come una persona si radica nel territorio. Resta il nodo della percezione pubblica, che un meccanismo ordinato non cancella."
+deep_from: idea
 image:
   key: e963c53b94d3c1a0067a3e26.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Immigration_to_Spain_by_country_of_birth_at_1_January_2025.png
   article: en:Immigration to Spain
   bg: "#ffffff"
-  subject: Immigration to Spain
-deep: "Una sanatoria chiude una finestra di tempo: chi arriva dopo resta fuori, e ogni nuova ondata di irregolarità richiede un nuovo provvedimento straordinario. Una regola stabile funziona invece come un percorso che chiunque può seguire quando ha i requisiti. Il criterio dei legami, cioè permanenza, famiglia, lavoro o formazione, sposta l'attenzione da chi entra a come una persona si radica nel territorio. Resta il nodo della percezione pubblica, che un meccanismo ordinato non cancella."
-deep_from: idea
+  subject: Mappa dell'immigrazione in Spagna
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.152Z

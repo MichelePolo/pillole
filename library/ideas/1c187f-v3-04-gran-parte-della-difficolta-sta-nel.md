@@ -23,6 +23,8 @@ image_subjects:
   - en:Math anxiety
   - en:Chunking (psychology)
   - en:Mathematics education
+deep: Quando un bambino porta a casa un termine nuovo come chunking, il problema può sembrare più grande di quanto sia. Il metodo, secondo gli insegnanti, non era più difficile e forse era più semplice, ma era cambiato il nome. Spiegare il lessico prima dei concetti evita di confondere il vocabolario con la difficoltà reale.
+deep_from: idea
 image:
   key: f987334ce82d9863ec71805f.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.25
     y: 0.39
-  subject: Mathematics education
-deep: Quando un bambino porta a casa un termine nuovo come chunking, il problema può sembrare più grande di quanto sia. Il metodo, secondo gli insegnanti, non era più difficile e forse era più semplice, ma era cambiato il nome. Spiegare il lessico prima dei concetti evita di confondere il vocabolario con la difficoltà reale.
-deep_from: idea
+  subject: Un bambino che conta con le dita
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

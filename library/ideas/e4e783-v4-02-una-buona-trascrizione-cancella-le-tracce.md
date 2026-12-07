@@ -22,6 +22,8 @@ image_subjects:
   - en:Orchestration
   - en:Charles Villiers Stanford
   - en:Organ sonata
+deep: "Una trascrizione riuscita non lascia accorgersi del modello da cui nasce, e questo è un segno di qualità, non di perdita. Spostare le note da una tastiera a un'orchestra non basta: il materiale va ripensato in base alle possibilità del nuovo strumento. Il caso di Stanford, che ha riorchestrato le ultime due parti della sonata, mostra come l'adattamento possa sembrare scritto per l'orchestra fin dall'inizio."
+deep_from: idea
 image:
   key: 662f39165d1271d1435a3d36.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Autograph_score_of_part_of_Act2_(Wolf%27s_Glen)_of_%27Der_Freisch%C3%BCtz%27_-_NGO4p1116.jpg
   article: en:Orchestration
-  subject: Orchestrazione
-deep: "Una trascrizione riuscita non lascia accorgersi del modello da cui nasce, e questo è un segno di qualità, non di perdita. Spostare le note da una tastiera a un'orchestra non basta: il materiale va ripensato in base alle possibilità del nuovo strumento. Il caso di Stanford, che ha riorchestrato le ultime due parti della sonata, mostra come l'adattamento possa sembrare scritto per l'orchestra fin dall'inizio."
-deep_from: idea
+  subject: Partitura autografa del Franco cacciatore di Weber
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

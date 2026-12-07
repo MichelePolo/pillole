@@ -24,6 +24,8 @@ image_subjects:
   - it:Walter Crane
   - en:Walter Crane
   - it:Cerere
+deep: "Le immagini di primavera e raccolti dicono come il socialismo ottocentesco pensava il tempo a venire: non come conquista da strappare con la lotta, ma come stagione che arriva insieme alla natura. Hobsbawm collegava questa iconografia alla dea dei campi. Secondo l'autrice, la fiducia nel progresso che esprime sopravvive anche alla sconfitta della Comune nel 1871, e le illustrazioni di Crane ne mostrano la forma più chiara."
+deep_from: idea
 image:
   key: 38f79569996bbf730800bede.webp
   w: 389
@@ -36,8 +38,7 @@ image:
     x: 0.57
     y: 0.38
   subject: Walter Crane
-deep: "Le immagini di primavera e raccolti dicono come il socialismo ottocentesco pensava il tempo a venire: non come conquista da strappare con la lotta, ma come stagione che arriva insieme alla natura. Hobsbawm collegava questa iconografia alla dea dei campi. Secondo l'autrice, la fiducia nel progresso che esprime sopravvive anche alla sconfitta della Comune nel 1871, e le illustrazioni di Crane ne mostrano la forma più chiara."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.113Z

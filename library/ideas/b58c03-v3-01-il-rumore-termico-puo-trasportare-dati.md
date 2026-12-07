@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Rumore termico
   - en:Johnson–Nyquist noise
+deep: "Di solito per comunicare occorre generare un'onda apposita, con la sua energia. Qui il messaggio nasce modificando una sorgente di rumore già presente nell'ambiente: alternare circuito aperto e chiuso equivale a due valori, e il ricevitore riconosce questi cambi nel rumore riflesso. Il dato non richiede un'emissione separata, e questo sposta la comunicazione dal segnale al controllo di una fluttuazione naturale."
+deep_from: idea
 image:
   key: 862af37b706e8a4a4b6520c8.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:JohnsonNoiseEquivalentCircuits.svg
   article: it:Rumore termico
   bg: "#ffffff"
-  subject: Rumore termico
-deep: "Di solito per comunicare occorre generare un'onda apposita, con la sua energia. Qui il messaggio nasce modificando una sorgente di rumore già presente nell'ambiente: alternare circuito aperto e chiuso equivale a due valori, e il ricevitore riconosce questi cambi nel rumore riflesso. Il dato non richiede un'emissione separata, e questo sposta la comunicazione dal segnale al controllo di una fluttuazione naturale."
-deep_from: idea
+  subject: Circuiti equivalenti del rumore di Johnson
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.985Z

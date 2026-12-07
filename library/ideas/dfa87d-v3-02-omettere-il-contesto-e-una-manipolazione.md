@@ -24,6 +24,8 @@ image_subjects:
   - en:Elizabeth Holmes
   - en:Theranos
   - en:Nathan Fielder
+deep: Secondo l'autrice, un documentario che tace informazioni verificabili e pertinenti manipola lo spettatore proprio mentre denuncia la manipolazione. In questo film mancano il contesto familiare ed economico di Elizabeth Holmes e le condizioni in cui è stato realizzato. Secondo questa tesi il silenzio è una scelta deliberata, non un'ambiguità neutrale, e lascia più dubbi che strumenti per giudicare.
+deep_from: idea
 image:
   key: 83a268e409fce43ef2c30d11.webp
   w: 593
@@ -36,8 +38,7 @@ image:
     x: 0.52
     y: 0.45
   subject: Elizabeth Holmes
-deep: Secondo l'autrice, un documentario che tace informazioni verificabili e pertinenti manipola lo spettatore proprio mentre denuncia la manipolazione. In questo film mancano il contesto familiare ed economico di Elizabeth Holmes e le condizioni in cui è stato realizzato. Secondo questa tesi il silenzio è una scelta deliberata, non un'ambiguità neutrale, e lascia più dubbi che strumenti per giudicare.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.185Z

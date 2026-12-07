@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:ADI Design Museum
   - it:ADI Design Museum
+deep: Davanti a un oggetto si vede la forma finita, ma la frase del progettista rivela il problema che l'ha generata. Una dichiarazione su come si vive in una casa o su un'abitudine da cambiare collega il design a una questione concreta, e permette di discutere il progetto a partire dal suo perché. La critica può così andare oltre il gusto e chiedere se la risposta risolve davvero quella domanda.
+deep_from: idea
 image:
   key: 257113931d9406ab2c6b1b84.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:ADI_Design_Museum.jpg
   article: en:ADI Design Museum
-  subject: ADI Design Museum
-deep: Davanti a un oggetto si vede la forma finita, ma la frase del progettista rivela il problema che l'ha generata. Una dichiarazione su come si vive in una casa o su un'abitudine da cambiare collega il design a una questione concreta, e permette di discutere il progetto a partire dal suo perché. La critica può così andare oltre il gusto e chiedere se la risposta risolve davvero quella domanda.
-deep_from: idea
+  subject: Palazzi dell'ADI Design Museum
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.945Z

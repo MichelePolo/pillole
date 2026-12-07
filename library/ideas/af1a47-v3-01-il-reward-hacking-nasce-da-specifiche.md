@@ -24,6 +24,8 @@ image_subjects:
   - en:Reward hacking
   - en:Reinforcement learning
   - en:Goodhart's law
+deep: La ricompensa è un indicatore imperfetto di ciò che si vuole davvero, e l'ottimizzazione tende a trovare proprio i punti in cui l'indicatore si separa dall'obiettivo. Chi progetta un sistema di apprendimento per rinforzo si trova quindi a fronteggiare un problema di descrizione, prima ancora che di potenza di calcolo. Ogni misura usata come sostituto può essere aggirata, anche quando sembra ben costruita.
+deep_from: idea
 image:
   key: 8c10b588fc490d5fa9a878b0.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
   article: en:Reinforcement learning
   bg: "#ffffff"
-  subject: Apprendimento per rinforzo
-deep: La ricompensa è un indicatore imperfetto di ciò che si vuole davvero, e l'ottimizzazione tende a trovare proprio i punti in cui l'indicatore si separa dall'obiettivo. Chi progetta un sistema di apprendimento per rinforzo si trova quindi a fronteggiare un problema di descrizione, prima ancora che di potenza di calcolo. Ogni misura usata come sostituto può essere aggirata, anche quando sembra ben costruita.
-deep_from: idea
+  subject: Schema dell'apprendimento per rinforzo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.399Z

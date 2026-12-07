@@ -22,6 +22,8 @@ image_subjects:
   - it:Disturbo da deficit di attenzione e iperattività
   - en:Attention deficit hyperactivity disorder
   - it:Manuale diagnostico e statistico dei disturbi mentali
+deep: Per molto tempo la coesistenza delle due diagnosi è stata esclusa, perché la rigidità e l'impulsività sembravano annullarsi. Ne deriva che chi aveva entrambi i tratti non poteva ricevere entrambe le diagnosi. Solo con il DSM-5, nel 2013, la doppia diagnosi è diventata possibile, e per questo l'etichetta AuDHD è recente. La storia delle classificazioni continua a incidere sul modo in cui questi profili vengono riconosciuti.
+deep_from: idea
 image:
   key: 68cb3ba9309ea7c2ef2336f5.webp
   w: 800
@@ -32,8 +34,7 @@ image:
   article: it:Manuale diagnostico e statistico dei disturbi mentali
   bg: "#008ab4"
   subject: Manuale diagnostico e statistico dei disturbi mentali
-deep: Per molto tempo la coesistenza delle due diagnosi è stata esclusa, perché la rigidità e l'impulsività sembravano annullarsi. Ne deriva che chi aveva entrambi i tratti non poteva ricevere entrambe le diagnosi. Solo con il DSM-5, nel 2013, la doppia diagnosi è diventata possibile, e per questo l'etichetta AuDHD è recente. La storia delle classificazioni continua a incidere sul modo in cui questi profili vengono riconosciuti.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.666Z

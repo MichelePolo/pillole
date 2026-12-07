@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:United Nations Framework Convention on Climate Change
   - en:Conference of the Parties
+deep: "Il consenso unanime funziona come un veto: basta un solo Paese contrario per fermare la decisione, anche quando tutti gli altri sono d'accordo. Ne deriva che la forza numerica di una coalizione non si traduce automaticamente in risultati. Cambiare questa regola richiede a sua volta un accordo procedurale, e quindi rimette in gioco lo stesso problema. Il blocco è strutturale e non dipende solo dalle posizioni del momento."
+deep_from: idea
 image:
   key: 8c571b181d11b78578af619c.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.81
     y: 0.44
-  subject: Convenzione quadro delle Nazioni Unite sui cambiamenti climatici
-deep: "Il consenso unanime funziona come un veto: basta un solo Paese contrario per fermare la decisione, anche quando tutti gli altri sono d'accordo. Ne deriva che la forza numerica di una coalizione non si traduce automaticamente in risultati. Cambiare questa regola richiede a sua volta un accordo procedurale, e quindi rimette in gioco lo stesso problema. Il blocco è strutturale e non dipende solo dalle posizioni del momento."
-deep_from: idea
+  subject: Delegazione della Santa Sede alla COP27
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.616Z

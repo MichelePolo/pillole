@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Analisi degli algoritmi
   - en:Analysis of algorithms
+deep: Misurare un algoritmo con il cronometro lega il risultato alla macchina e ai dati del momento. Contare le operazioni elementari rispetto alla dimensione dell'input, di solito nel caso peggiore, produce invece un giudizio che vale su qualunque hardware. Ne segue che un algoritmo migliore in generale può perdere su input particolari, e che il confronto va fatto tra funzioni di crescita. Chi valuta solo i tempi misurati rischia di confondere la velocità di una certa esecuzione con la qualità del metodo.
+deep_from: idea
 image:
   key: 7a0398d6bfe39ed494186b06.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg
   article: en:Analysis of algorithms
   bg: "#ffffff"
-  subject: Analysis of algorithms
-deep: Misurare un algoritmo con il cronometro lega il risultato alla macchina e ai dati del momento. Contare le operazioni elementari rispetto alla dimensione dell'input, di solito nel caso peggiore, produce invece un giudizio che vale su qualunque hardware. Ne segue che un algoritmo migliore in generale può perdere su input particolari, e che il confronto va fatto tra funzioni di crescita. Chi valuta solo i tempi misurati rischia di confondere la velocità di una certa esecuzione con la qualità del metodo.
-deep_from: idea
+  subject: Confronto delle complessità computazionali
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.260Z

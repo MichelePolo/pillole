@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Prestito linguistico
   - it:Lingua latina
+deep: "Se la distinzione tra parole ereditarie e prestiti non regge del tutto, la storia lessicale non si divide in due compartimenti stagni. Il latino ha continuato a entrare nell'italiano per secoli, sicché un termine può arrivare per via popolare o per via dotta. Nitido e netto ne sono un esempio: origine latina comune, esiti diversi. Le categorie restano strumenti utili, ma la lingua reale è più mescolata."
+deep_from: idea
 image:
   key: 0115671e8823efced90e013c.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:20140909-0248_Costa_Mesa_Mitsuwa.JPG
   article: en:Loanword
-  subject: Prestito linguistico
-deep: "Se la distinzione tra parole ereditarie e prestiti non regge del tutto, la storia lessicale non si divide in due compartimenti stagni. Il latino ha continuato a entrare nell'italiano per secoli, sicché un termine può arrivare per via popolare o per via dotta. Nitido e netto ne sono un esempio: origine latina comune, esiti diversi. Le categorie restano strumenti utili, ma la lingua reale è più mescolata."
-deep_from: idea
+  subject: Tofu in un supermercato giapponese
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.237Z

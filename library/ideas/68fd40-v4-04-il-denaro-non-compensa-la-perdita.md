@@ -23,6 +23,8 @@ image_subjects:
   - en:Old age
   - en:Home care
   - en:Pension
+deep: Quando l'autonomia viene meno, si perde la possibilità di decidere su gesti quotidiani come alzarsi, vestirsi o farsi curare. Il denaro compra ore di assistenza, ma non restituisce quella scelta. Ne deriva che due persone con lo stesso reddito possono vivere la stessa malattia in modo diverso, perché conta soprattutto il margine di decisione che resta loro.
+deep_from: idea
 image:
   key: 376118e55f0f3bbb9a6f6569.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.49
     y: 0.47
-  subject: Senilità
-deep: Quando l'autonomia viene meno, si perde la possibilità di decidere su gesti quotidiani come alzarsi, vestirsi o farsi curare. Il denaro compra ore di assistenza, ma non restituisce quella scelta. Ne deriva che due persone con lo stesso reddito possono vivere la stessa malattia in modo diverso, perché conta soprattutto il margine di decisione che resta loro.
-deep_from: idea
+  subject: Mario Cañete Farías
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.344Z

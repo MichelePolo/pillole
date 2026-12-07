@@ -23,6 +23,8 @@ image_subjects:
   - it:Penny Post
   - it:Natale
   - en:Christmas
+deep: "Il rapporto tra costo e diffusione è più stretto di quanto si pensi: una tradizione diventa comune quando le sue forme sono alla portata di quasi tutti, e non solo quando gode di interesse pubblico. Quando spedire un biglietto costa poco, il gesto smette di essere un privilegio e si lega alla vita di famiglia. Il valore simbolico, da solo, non basta a spiegare la diffusione di un'usanza."
+deep_from: idea
 image:
   key: 26f15ed1b66ae7eb45528894.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.39
     y: 0.53
-  subject: Natale
-deep: "Il rapporto tra costo e diffusione è più stretto di quanto si pensi: una tradizione diventa comune quando le sue forme sono alla portata di quasi tutti, e non solo quando gode di interesse pubblico. Quando spedire un biglietto costa poco, il gesto smette di essere un privilegio e si lega alla vita di famiglia. Il valore simbolico, da solo, non basta a spiegare la diffusione di un'usanza."
-deep_from: idea
+  subject: L'Adorazione dei pastori di Bronzino
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

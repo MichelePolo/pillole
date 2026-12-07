@@ -25,6 +25,8 @@ image_subjects:
   - en:Head direction cell
   - en:Color wheel
   - en:Grid cell
+deep: Il dettaglio che pesa è che la forma del concetto si lascia leggere nell'attività stessa, senza bisogno di etichette. Un ciclo come quello dei giorni della settimana produce un cerchio, e lo stesso vale per la direzione della testa di un topo o per i colori della ruota cromatica. Scomporre quella geometria in frequenze significa trattare la rappresentazione come un suono, con componenti che si sommano. Così la struttura interna di un modello e quella di un cervello appaiono descrivibili con lo stesso linguaggio.
+deep_from: idea
 image:
   key: fa12383bee40746b75ba84b8.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Rat_pup_exploring_a_new_environment.jpg
   article: en:Head direction cell
-  subject: Head direction cell
-deep: Il dettaglio che pesa è che la forma del concetto si lascia leggere nell'attività stessa, senza bisogno di etichette. Un ciclo come quello dei giorni della settimana produce un cerchio, e lo stesso vale per la direzione della testa di un topo o per i colori della ruota cromatica. Scomporre quella geometria in frequenze significa trattare la rappresentazione come un suono, con componenti che si sommano. Così la struttura interna di un modello e quella di un cervello appaiono descrivibili con lo stesso linguaggio.
-deep_from: idea
+  subject: Cucciolo di ratto esplora un nuovo ambiente
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.323Z

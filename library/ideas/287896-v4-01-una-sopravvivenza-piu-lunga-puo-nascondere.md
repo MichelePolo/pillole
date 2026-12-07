@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Tumore del pancreas
   - it:Chemioterapia
+deep: Una sopravvivenza complessiva ben separata e una sopravvivenza libera da progressione che si annulla raccontano cose diverse sul tempo di vita e sul tempo di controllo della malattia. Se dopo la progressione i pazienti hanno ricevuto un'altra chemioterapia, l'effetto osservato potrebbe sommarsi a quello del farmaco senza essere distinguibile. Per separare i contributi servono dati più maturi, che indichino quali terapie sono arrivate dopo la progressione in ciascun gruppo.
+deep_from: idea
 image:
   key: 7ae6247a779d1271832a02dd.webp
   w: 325
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
   article: it:Tumore del pancreas
   bg: "#ffffff"
-  subject: Tumore del pancreas
-deep: Una sopravvivenza complessiva ben separata e una sopravvivenza libera da progressione che si annulla raccontano cose diverse sul tempo di vita e sul tempo di controllo della malattia. Se dopo la progressione i pazienti hanno ricevuto un'altra chemioterapia, l'effetto osservato potrebbe sommarsi a quello del farmaco senza essere distinguibile. Per separare i contributi servono dati più maturi, che indichino quali terapie sono arrivate dopo la progressione in ciascun gruppo.
-deep_from: idea
+  subject: Illustrazione del pancreas
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

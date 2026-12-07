@@ -24,6 +24,8 @@ image_subjects:
   - it:Tensione di Hubble
   - it:Fondo cosmico a microonde
   - it:Supernova
+deep: "Un conflitto che sopravvive a ogni tentativo di eliminare una fonte sospetta è più difficile da attribuire a un errore locale. Quando la tensione compare in mappe della materia, supernove, galassie e fondo a microonde, l'errore dovrebbe essere comune a metodi diversi, cosa meno probabile. Il criterio pesa la convergenza di prove indipendenti, senza chiudere la questione: ciò che è coerente non è ancora una scoperta."
+deep_from: idea
 image:
   key: 5f0b3f2b7ee240c362d62300.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Baby_Universe.jpg
   article: it:Radiazione cosmica di fondo
-  subject: Radiazione cosmica di fondo
-deep: "Un conflitto che sopravvive a ogni tentativo di eliminare una fonte sospetta è più difficile da attribuire a un errore locale. Quando la tensione compare in mappe della materia, supernove, galassie e fondo a microonde, l'errore dovrebbe essere comune a metodi diversi, cosa meno probabile. Il criterio pesa la convergenza di prove indipendenti, senza chiudere la questione: ciò che è coerente non è ancora una scoperta."
-deep_from: idea
+  subject: Mappa della radiazione cosmica di fondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.383Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Saul Kripke
   - en:Kripke's skeptical paradox
   - it:Saul Kripke
+deep: "L'aspetto più sottile di questo scetticismo è che non chiede di dubitare dei ricordi: basta che nessun fatto distingua due operazioni diverse. Ne discende che anche il significato di oggi perde il suo fondamento, perché ogni uso presente potrebbe essere letto in più modi. Il malinteso comune è credere che basti controllare la propria memoria per fissare ciò che si intendeva."
+deep_from: idea
 image:
   key: 3f278aeb5c4fae255fb62cb9.webp
   w: 366
@@ -37,8 +39,7 @@ image:
     x: 0.42
     y: 0.34
   subject: Saul Kripke
-deep: "L'aspetto più sottile di questo scetticismo è che non chiede di dubitare dei ricordi: basta che nessun fatto distingua due operazioni diverse. Ne discende che anche il significato di oggi perde il suo fondamento, perché ogni uso presente potrebbe essere letto in più modi. Il malinteso comune è credere che basti controllare la propria memoria per fissare ciò che si intendeva."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.023Z

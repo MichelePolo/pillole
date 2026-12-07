@@ -24,6 +24,8 @@ image_subjects:
   - en:Typesetting
   - en:Linotype machine
   - en:Monotype Corporation
+deep: Quando un risultato sembra un confine fisico, la sua rottura diventa una prova che il limite era in realtà un traguardo dell'abilità umana. Nel caso della composizione, il record delle gare mostrava la mano come strumento ancora insostituibile, proprio mentre l'industria si preparava a farne a meno. Il pubblico assisteva così a un mestiere che si celebrava nel momento in cui perdeva terreno.
+deep_from: idea
 image:
   key: 71f721335ac8f6f8c6d822aa.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
   article: en:Typesetting
-  subject: Composizione tipografica
-deep: Quando un risultato sembra un confine fisico, la sua rottura diventa una prova che il limite era in realtà un traguardo dell'abilità umana. Nel caso della composizione, il record delle gare mostrava la mano come strumento ancora insostituibile, proprio mentre l'industria si preparava a farne a meno. Il pubblico assisteva così a un mestiere che si celebrava nel momento in cui perdeva terreno.
-deep_from: idea
+  subject: Caratteri mobili in metallo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.833Z

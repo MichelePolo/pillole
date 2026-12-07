@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Energia cinetica
   - it:Urto
+deep: "Nell'urto l'energia non sparisce ma va assorbita, e nel caso dei treni la maggior parte si scarica sulle strutture deformabili delle carrozze. Anche i passeggeri ne dissipano una parte, e il loro corpo diventa così parte del sistema di assorbimento. Questo significa che il corpo non è un elemento neutro: ciò che succede dentro il mezzo fa parte della dinamica dell'incidente."
+deep_from: idea
 image:
   key: f4aff7f4c8fe1b58866f225f.webp
   w: 800
@@ -28,9 +30,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hawke_-_Olympic_collision.JPG
   article: it:Urto
-  subject: Urto
-deep: "Nell'urto l'energia non sparisce ma va assorbita, e nel caso dei treni la maggior parte si scarica sulle strutture deformabili delle carrozze. Anche i passeggeri ne dissipano una parte, e il loro corpo diventa così parte del sistema di assorbimento. Questo significa che il corpo non è un elemento neutro: ciò che succede dentro il mezzo fa parte della dinamica dell'incidente."
-deep_from: idea
+  subject: Hawke e Olympic dopo la collisione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.389Z

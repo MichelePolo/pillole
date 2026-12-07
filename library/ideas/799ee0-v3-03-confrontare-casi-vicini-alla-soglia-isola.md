@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Regression discontinuity design
   - it:Regressione
+deep: Quando un esito dipende da una soglia, chi sta appena sopra e chi sta appena sotto è spesso molto simile, e questa somiglianza permette di isolare l'effetto del trattamento. Un salto netto proprio alla soglia può essere attribuito all'evento con cautela. Il metodo, detto regressione sulla discontinuità, regge solo se i casi vicini sono davvero confrontabili, e con pochi comuni vicini alla soglia le stime restano incerte.
+deep_from: idea
 image:
   key: 9d9efb0c3c2bee9cd755219c.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:McCrary_(2008)_Density_Test_on_Data_from_Lee,_Moretti,_and_Butler_(2004).png
   article: it:Disegni con regressione discontinua
   bg: "#ffffff"
-  subject: Disegni con regressione discontinua
-deep: Quando un esito dipende da una soglia, chi sta appena sopra e chi sta appena sotto è spesso molto simile, e questa somiglianza permette di isolare l'effetto del trattamento. Un salto netto proprio alla soglia può essere attribuito all'evento con cautela. Il metodo, detto regressione sulla discontinuità, regge solo se i casi vicini sono davvero confrontabili, e con pochi comuni vicini alla soglia le stime restano incerte.
-deep_from: idea
+  subject: Grafico del test di densità di McCrary
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

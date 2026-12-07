@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Inquinamento atmosferico
   - it:Infarto del miocardio
+deep: Il confronto tra comuni con caratteristiche simili aiuta a separare l'effetto dell'aria dalla debolezza di partenza dei pazienti. Quando l'aria peggiora, aumentano i ricoveri d'urgenza per patologie cardiache e respiratorie, e questo collega un dato ambientale a un esito clinico. Il legame è più forte per gli anziani, per le persone con meno istruzione e nelle zone più fredde, cioè nei gruppi che già stanno peggio. Il danno pesa quindi di più proprio dove le condizioni di partenza sono più difficili.
+deep_from: idea
 image:
   key: 84eb2089f93261e86b022c02.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Alfred_Palmer_Smokestacks.jpg
   article: it:Inquinamento atmosferico
-  subject: Inquinamento atmosferico
-deep: Il confronto tra comuni con caratteristiche simili aiuta a separare l'effetto dell'aria dalla debolezza di partenza dei pazienti. Quando l'aria peggiora, aumentano i ricoveri d'urgenza per patologie cardiache e respiratorie, e questo collega un dato ambientale a un esito clinico. Il legame è più forte per gli anziani, per le persone con meno istruzione e nelle zone più fredde, cioè nei gruppi che già stanno peggio. Il danno pesa quindi di più proprio dove le condizioni di partenza sono più difficili.
-deep_from: idea
+  subject: Ciminiere di uno stabilimento bellico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.377Z

@@ -22,6 +22,8 @@ quiz:
   a: Perché è la conclusione che la mente trae, con scorciatoie interpretative intensificate, da esperienze confuse o intense, e appare logica a chi la vive.
 image_subjects:
   - it:Encefalo
+deep: Le scorciatoie con cui la mente interpreta in fretta il mondo, come saltare alle conclusioni o ragionare per estremi, sono utili nella vita comune e diventano rigide quando la pressione aumenta. Stress, sonno insufficiente o una psicosi in atto le rendono più forti, così una spiegazione che appare confusa a chi guarda diventa, per chi la vive, un modo di dare ordine a esperienze sconvolgenti. Visto così, il delirio è uno sforzo di comprensione piegato da queste scorciatoie.
+deep_from: idea
 image:
   key: 8a8a15a9044db2c1d7137ad4.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brainstem.png
   article: it:Encefalo
   bg: "#ffffff"
-  subject: Encefalo
-deep: Le scorciatoie con cui la mente interpreta in fretta il mondo, come saltare alle conclusioni o ragionare per estremi, sono utili nella vita comune e diventano rigide quando la pressione aumenta. Stress, sonno insufficiente o una psicosi in atto le rendono più forti, così una spiegazione che appare confusa a chi guarda diventa, per chi la vive, un modo di dare ordine a esperienze sconvolgenti. Visto così, il delirio è uno sforzo di comprensione piegato da queste scorciatoie.
-deep_from: idea
+  subject: Tronco encefalico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

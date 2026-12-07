@@ -24,6 +24,8 @@ image_subjects:
   - en:Toolformer
   - en:Large language model
   - it:Calcolatrice
+deep: Il vincolo non sta negli strumenti, che sono disponibili, ma nella lettura della richiesta. Quando un problema è formulato a parole, il modello deve tradurlo in valori precisi da passare a una calcolatrice o a un'API, e ogni valore sbagliato rende inutile la chiamata. Ne segue che un sistema può essere collegato a molti strumenti e funzionare male lo stesso, se non sa individuare cosa chiedere a ciascuno.
+deep_from: idea
 image:
   key: ba47b34506e17b54fc5e19fb.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Casio_fx-85WA_20050529.jpg
   article: it:Calcolatrice
   bg: "#ffffff"
-  subject: Calcolatrice
-deep: Il vincolo non sta negli strumenti, che sono disponibili, ma nella lettura della richiesta. Quando un problema è formulato a parole, il modello deve tradurlo in valori precisi da passare a una calcolatrice o a un'API, e ogni valore sbagliato rende inutile la chiamata. Ne segue che un sistema può essere collegato a molti strumenti e funzionare male lo stesso, se non sa individuare cosa chiedere a ciascuno.
-deep_from: idea
+  subject: Calcolatrice Casio fx-85WA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.719Z

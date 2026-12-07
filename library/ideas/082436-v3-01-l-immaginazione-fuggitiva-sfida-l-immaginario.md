@@ -24,6 +24,8 @@ image_subjects:
   - it:Stato-nazione
   - en:Nation state
   - it:Confine
+deep: "Se lo Stato si presenta come l'esito naturale di una storia lunga, ogni immaginazione che guarda avanti appare come una rottura da contenere. Da qui una conseguenza precisa: chi propone un altro ordine non passa per un semplice sognatore, ma per qualcuno che minaccia il racconto su cui poggiano i confini stessi. La differenza tra passato e futuro diventa così una questione di potere, più che di gusto narrativo."
+deep_from: idea
 image:
   key: 8c689ac64dbeb52942f8d21e.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Panmunjeom_DMZ.png
   article: it:Confine
-  subject: Confine
-deep: "Se lo Stato si presenta come l'esito naturale di una storia lunga, ogni immaginazione che guarda avanti appare come una rottura da contenere. Da qui una conseguenza precisa: chi propone un altro ordine non passa per un semplice sognatore, ma per qualcuno che minaccia il racconto su cui poggiano i confini stessi. La differenza tra passato e futuro diventa così una questione di potere, più che di gusto narrativo."
-deep_from: idea
+  subject: Soldati sudcoreani a Panmunjeom
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.347Z

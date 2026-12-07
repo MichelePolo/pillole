@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Owl
   - en:Binocular vision
+deep: "Non esiste una disposizione degli occhi migliore in assoluto: ogni animale paga qualcosa per il tipo di vista che privilegia. Chi ha gli occhi di fronte guadagna la profondità e perde panorama, chi li ha ai lati fa il contrario. Anche il collo entra nel calcolo, perché un gufo che ruota la testa fino a circa 270 gradi recupera parte del campo perso senza spostare gli occhi."
+deep_from: idea
 image:
   key: 740c586463c1618ad03245aa.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG
   article: en:Owl
-  subject: Strigiformes
-deep: "Non esiste una disposizione degli occhi migliore in assoluto: ogni animale paga qualcosa per il tipo di vista che privilegia. Chi ha gli occhi di fronte guadagna la profondità e perde panorama, chi li ha ai lati fa il contrario. Anche il collo entra nel calcolo, perché un gufo che ruota la testa fino a circa 270 gradi recupera parte del campo perso senza spostare gli occhi."
-deep_from: idea
+  subject: Gufo reale siberiano
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.331Z

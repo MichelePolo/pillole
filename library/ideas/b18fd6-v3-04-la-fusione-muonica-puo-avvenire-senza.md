@@ -22,6 +22,8 @@ image_subjects:
   - en:Muon-catalyzed fusion
   - it:Muone
   - it:Fusione nucleare
+deep: Chi valuta la fusione solo in base al bilancio energetico rischia di perdere un altro tipo di valore. Se il processo non chiude il conto dell'energia, i muoni e le particelle che ne escono restano comunque materiale utile. Sintetizzare isotopi per la medicina o trattare scorie nucleari sono usi che non richiedono di superare il pareggio energetico. Il vantaggio pratico, in questo caso, non dipenderebbe necessariamente dal risultato energetico.
+deep_from: idea
 image:
   key: 70a68dd3c50c43e21f5d9fa5.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Deuterium-tritium_fusion.svg
   article: it:Fusione nucleare
   bg: "#ffffff"
-  subject: Fusione nucleare
-deep: Chi valuta la fusione solo in base al bilancio energetico rischia di perdere un altro tipo di valore. Se il processo non chiude il conto dell'energia, i muoni e le particelle che ne escono restano comunque materiale utile. Sintetizzare isotopi per la medicina o trattare scorie nucleari sono usi che non richiedono di superare il pareggio energetico. Il vantaggio pratico, in questo caso, non dipenderebbe necessariamente dal risultato energetico.
-deep_from: idea
+  subject: Fusione deuterio-trizio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.480Z

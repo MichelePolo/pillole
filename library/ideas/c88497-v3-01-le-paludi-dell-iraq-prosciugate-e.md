@@ -22,6 +22,8 @@ image_subjects:
   - en:Mesopotamian Marshes
   - en:Ahwar of Southern Iraq
   - en:Saddam Hussein
+deep: "Prosciugare una zona umida non cancella soltanto un paesaggio: la sua perdita colpisce la biodiversità e le comunità che vi vivevano. Quando l'acqua diventa un mezzo di controllo, il ripristino successivo ha un significato che va oltre l'ambiente. Nella recensione, la gestione idrica appare quindi come una scelta politica, non solo come una trasformazione del territorio."
+deep_from: idea
 image:
   key: 23c050965af2d5a9f34cd229.webp
   w: 800
@@ -31,8 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Chibaish_Marches,_Iraq_-_An_Nasiriyah.jpg
   article: en:Mesopotamian Marshes
   subject: Palude salata alluvionale del Tigri e dell'Eufrate
-deep: "Prosciugare una zona umida non cancella soltanto un paesaggio: la sua perdita colpisce la biodiversità e le comunità che vi vivevano. Quando l'acqua diventa un mezzo di controllo, il ripristino successivo ha un significato che va oltre l'ambiente. Nella recensione, la gestione idrica appare quindi come una scelta politica, non solo come una trasformazione del territorio."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.952Z

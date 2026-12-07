@@ -22,6 +22,8 @@ quiz:
   a: Perché si disegna il perimetro attorno ai casi già osservati, aumentando la probabilità di trovare eccessi apparenti che non esistono.
 image_subjects:
   - en:Texas sharpshooter fallacy
+deep: Stabilire a posteriori i confini spaziali e temporali di un cluster, a partire dai casi già noti, rende più probabile trovare eccessi apparenti. L'autore chiama questo fenomeno iperconcentrazione della lente di osservazione e lo accosta alla fallacia del tiratore, che dipinge il bersaglio attorno ai colpi già sparati. La correzione consiste nel fissare ipotesi e criteri prima di esaminare i dati, così che il risultato non venga modellato sulla risposta attesa.
+deep_from: idea
 image:
   key: c25e36dc03b9f4e92230aac0.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:GlowShot_10%22_Heavy_Card_Reactive_Splatter_Paper_Target.jpg
   article: en:Texas sharpshooter fallacy
-  subject: Fallacia del cecchino texano
-deep: Stabilire a posteriori i confini spaziali e temporali di un cluster, a partire dai casi già noti, rende più probabile trovare eccessi apparenti. L'autore chiama questo fenomeno iperconcentrazione della lente di osservazione e lo accosta alla fallacia del tiratore, che dipinge il bersaglio attorno ai colpi già sparati. La correzione consiste nel fissare ipotesi e criteri prima di esaminare i dati, così che il risultato non venga modellato sulla risposta attesa.
-deep_from: idea
+  subject: Bersaglio di carta reattiva
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.155Z

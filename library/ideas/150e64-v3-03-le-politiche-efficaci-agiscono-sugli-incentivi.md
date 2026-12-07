@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Agricultural subsidy
   - en:Common Agricultural Policy
+deep: Riformare un sistema agricolo senza demolirlo significa lavorare sui prezzi che lo guidano. Se i costi sociali ricadono oggi sulla collettività, far pagare chi li produce cambia la convenienza di scelte come quelle sui biocarburanti o sulla carne. È una proposta che mantiene la produttività dell'agricoltura moderna e ne ridistribuisce i guadagni, senza affidarsi soltanto alla buona volontà dei produttori.
+deep_from: idea
 image:
   key: adede63cb766f8e255a1aad0.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Agricultural_machinery.jpg
   article: en:Agricultural subsidy
-  subject: Agricultural subsidy
-deep: Riformare un sistema agricolo senza demolirlo significa lavorare sui prezzi che lo guidano. Se i costi sociali ricadono oggi sulla collettività, far pagare chi li produce cambia la convenienza di scelte come quelle sui biocarburanti o sulla carne. È una proposta che mantiene la produttività dell'agricoltura moderna e ne ridistribuisce i guadagni, senza affidarsi soltanto alla buona volontà dei produttori.
-deep_from: idea
+  subject: Macchine agricole a biodiesel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.006Z

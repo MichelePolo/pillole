@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Teoria del complotto
   - en:Post-apocalyptic fiction
+deep: "Il vuoto di spiegazioni dopo una catastrofe non resta vuoto a lungo: qualcuno lo riempie, e le versioni più semplici sono spesso quelle che sembrano spiegare tutto. Reset globali, simulazioni di guerra o spopolamenti orchestrati offrono un colpevole e un senso a eventi altrimenti incomprensibili. Per questo chiarire rapidamente che cosa è successo serve anche a contenere le teorie che nascono attorno a un'emergenza."
+deep_from: idea
 image:
   key: 8a52a00f1144b278ddda37fa.webp
   w: 720
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
   article: it:Teoria del complotto
-  subject: Teoria del complotto
-deep: "Il vuoto di spiegazioni dopo una catastrofe non resta vuoto a lungo: qualcuno lo riempie, e le versioni più semplici sono spesso quelle che sembrano spiegare tutto. Reset globali, simulazioni di guerra o spopolamenti orchestrati offrono un colpevole e un senso a eventi altrimenti incomprensibili. Per questo chiarire rapidamente che cosa è successo serve anche a contenere le teorie che nascono attorno a un'emergenza."
-deep_from: idea
+  subject: Occhio della Provvidenza sul dollaro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

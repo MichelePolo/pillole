@@ -24,6 +24,8 @@ image_subjects:
   - en:Atomic force microscopy
   - en:Amyloid beta
   - en:Protein aggregation
+deep: Un modello matematico guadagna credito quando riproduce misure reali, e in questo caso i dati erano già pubblicati. Far comparire le forme più frequenti e le differenze legate al metallo richiede più di un accordo casuale, perché ogni dettaglio poteva smentire la previsione. Così lo strumento teorico acquista una base meno fragile e può essere usato per interpretare nuove osservazioni.
+deep_from: idea
 image:
   key: 7a15e317579ad9e860f365bd.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg
   article: en:Atomic force microscopy
-  subject: Microscopia a forza atomica
-deep: Un modello matematico guadagna credito quando riproduce misure reali, e in questo caso i dati erano già pubblicati. Far comparire le forme più frequenti e le differenze legate al metallo richiede più di un accordo casuale, perché ogni dettaglio poteva smentire la previsione. Così lo strumento teorico acquista una base meno fragile e può essere usato per interpretare nuove osservazioni.
-deep_from: idea
+  subject: Microscopio a forza atomica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.713Z

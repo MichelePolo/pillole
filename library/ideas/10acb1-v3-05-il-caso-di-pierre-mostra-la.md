@@ -24,6 +24,8 @@ image_subjects:
   - en:Pierre Pierre example
   - en:Frege's puzzle
   - it:Londra
+deep: "Pierre non compie un errore logico banale: il suo caso mostra che due credenze con lo stesso contenuto largo possono sembrare contraddittorie a chi le giudica senza distinguere i modi in cui la città è pensata. Per questo la razionalità richiede di guardare a ciò che separa i due pensieri, cioè il contenuto stretto. Stalnaker obietta che anche gli stati di credenza dipendono da fattori causali e sociali, e che quindi una distinzione interna non basta da sola."
+deep_from: idea
 image:
   key: 00b6d463997de6d5e1d71775.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:London_Montage_2016.png
   article: it:Londra
-  subject: Londra
-deep: "Pierre non compie un errore logico banale: il suo caso mostra che due credenze con lo stesso contenuto largo possono sembrare contraddittorie a chi le giudica senza distinguere i modi in cui la città è pensata. Per questo la razionalità richiede di guardare a ciò che separa i due pensieri, cioè il contenuto stretto. Stalnaker obietta che anche gli stati di credenza dipendono da fattori causali e sociali, e che quindi una distinzione interna non basta da sola."
-deep_from: idea
+  subject: Collage di Londra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.696Z

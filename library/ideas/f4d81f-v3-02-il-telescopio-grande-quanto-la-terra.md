@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Event Horizon Telescope
   - en:Very-long-baseline interferometry
+deep: Vedere dettagli così minuti richiede una risoluzione angolare che dipende dalla lunghezza d'onda e dalla dimensione dello strumento. Costruire un telescopio di quelle dimensioni non è praticabile, quindi i radiotelescopi sparsi sul pianeta vengono usati come un'unica apertura. Ogni stazione registra le onde con un orologio atomico, e i dati si combinano. La dimensione dello strumento diventa quella del pianeta, e la tecnica si chiama interferometria a lunga base.
+deep_from: idea
 image:
   key: 835e5b1d984c1d48a02bf6f1.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Event_Horizon_Telescope_Collaboration_(testing-general-relativity-with-the-event-horizon).jpg
   article: en:Event Horizon Telescope
-  subject: Event Horizon Telescope
-deep: Vedere dettagli così minuti richiede una risoluzione angolare che dipende dalla lunghezza d'onda e dalla dimensione dello strumento. Costruire un telescopio di quelle dimensioni non è praticabile, quindi i radiotelescopi sparsi sul pianeta vengono usati come un'unica apertura. Ogni stazione registra le onde con un orologio atomico, e i dati si combinano. La dimensione dello strumento diventa quella del pianeta, e la tecnica si chiama interferometria a lunga base.
-deep_from: idea
+  subject: Rete di telescopi dell'Event Horizon Telescope
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

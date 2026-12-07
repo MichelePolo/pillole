@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - en:Saliency map
   - en:Explainable artificial intelligence
+deep: "Un'accuratezza alta può nascondere una scorciatoia: la rete potrebbe riconoscere uno sfondo tipico invece dell'oggetto da individuare. Esaminare le zone che la rete considera rilevanti serve a vedere questo errore prima che produca decisioni sbagliate fuori dal campione di prova. È un controllo che può costare meno dell'addestramento avversariale, e che dice qualcosa sulla capacità del modello di reggere condizioni nuove."
+deep_from: idea
 image:
   key: 9447e3b9fdd44c80b62de177.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Saliencymap_example.jpg
   article: en:Saliency map
-  subject: Saliency map
-deep: "Un'accuratezza alta può nascondere una scorciatoia: la rete potrebbe riconoscere uno sfondo tipico invece dell'oggetto da individuare. Esaminare le zone che la rete considera rilevanti serve a vedere questo errore prima che produca decisioni sbagliate fuori dal campione di prova. È un controllo che può costare meno dell'addestramento avversariale, e che dice qualcosa sulla capacità del modello di reggere condizioni nuove."
-deep_from: idea
+  subject: Mappa di salienza di Marburg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.408Z

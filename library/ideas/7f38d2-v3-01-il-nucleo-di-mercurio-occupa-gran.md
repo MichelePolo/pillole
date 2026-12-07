@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Mercurio (pianeta)
   - en:Mercury (planet)
+deep: Un pianeta con un nucleo così grande in proporzione ha un mantello e una crosta molto sottili, e questo contrasta con la Terra, dove prevalgono i materiali rocciosi. La rarità della proporzione rende la domanda sulla sua origine più interessante di quanto sembri. Le due ipotesi citate, cioè un mantello eroso da collisioni o una formazione da materiali ricchi di metalli, non sono ancora verificate. Conviene quindi leggere il dato come un indizio sulla storia di Mercurio, non come una conclusione.
+deep_from: idea
 image:
   key: 46fa3950298ad23a08ec8315.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   focus:
     x: 0.52
     y: 0.55
-  subject: Mercurio (astronomia)
-deep: Un pianeta con un nucleo così grande in proporzione ha un mantello e una crosta molto sottili, e questo contrasta con la Terra, dove prevalgono i materiali rocciosi. La rarità della proporzione rende la domanda sulla sua origine più interessante di quanto sembri. Le due ipotesi citate, cioè un mantello eroso da collisioni o una formazione da materiali ricchi di metalli, non sono ancora verificate. Conviene quindi leggere il dato come un indizio sulla storia di Mercurio, non come una conclusione.
-deep_from: idea
+  subject: Mercurio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.996Z

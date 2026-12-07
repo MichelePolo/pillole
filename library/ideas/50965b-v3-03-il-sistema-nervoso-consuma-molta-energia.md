@@ -22,6 +22,8 @@ image_subjects:
   - it:Cervello
   - en:Human brain
   - it:Sinapsi
+deep: Il cervello pesa circa il 2 per cento del corpo di un adulto e consuma intorno al 20 per cento delle calorie. Lavora in media a una ventina di watt, meno di una lampadina a incandescenza. I segnali elettrici assorbono circa 3,5 watt, mentre costruire e rafforzare le sinapsi, dove si conservano le informazioni, ne richiede circa 1,3. Un organo così efficiente opera comunque sotto vincoli metabolici stretti.
+deep_from: idea
 image:
   key: c40f294f9d7b4fa3ddac1673.webp
   w: 402
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Human_brain.png
   article: it:Cervello
-  subject: Cervello
-deep: Il cervello pesa circa il 2 per cento del corpo di un adulto e consuma intorno al 20 per cento delle calorie. Lavora in media a una ventina di watt, meno di una lampadina a incandescenza. I segnali elettrici assorbono circa 3,5 watt, mentre costruire e rafforzare le sinapsi, dove si conservano le informazioni, ne richiede circa 1,3. Un organo così efficiente opera comunque sotto vincoli metabolici stretti.
-deep_from: idea
+  subject: Cervello umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.091Z

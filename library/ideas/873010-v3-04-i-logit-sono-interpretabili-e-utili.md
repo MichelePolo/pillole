@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Logit
   - en:Large language model
+deep: Le probabilità assegnate ai token successivi mostrano il grado di fiducia del modello a ogni passo. Quando un'informazione è nota, la massa si concentra su un solo candidato; quando il modello è incerto, si distribuisce su molte alternative. Guardare questa forma aiuta a sospettare le risposte inventate, e quindi a non prendere ogni frase come un dato verificato.
+deep_from: idea
 image:
   key: b021348f4765086b45ef0a11.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Logit.svg
   article: en:Logit
-  subject: Logit
-deep: Le probabilità assegnate ai token successivi mostrano il grado di fiducia del modello a ogni passo. Quando un'informazione è nota, la massa si concentra su un solo candidato; quando il modello è incerto, si distribuisce su molte alternative. Guardare questa forma aiuta a sospettare le risposte inventate, e quindi a non prendere ogni frase come un dato verificato.
-deep_from: idea
+  subject: Grafico della funzione logit
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.497Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Replika
   - en:Chatbot
   - it:Chatbot
+deep: Quando la solitudine pesa, una richiesta di aiuto può finire davanti a un assistente artificiale invece che davanti a una persona. Il fenomeno si lega a un senso di solitudine in crescita e alla sensazione di non essere ascoltati in famiglia, cioè proprio dove l'ascolto dovrebbe essere più naturale. Un algoritmo risponde, ma non può sostituire l'attenzione di chi ti conosce e ti guarda in faccia.
+deep_from: idea
 image:
   key: ad1f455c2b81670705861cbb.webp
   w: 751
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
   article: en:Chatbot
   bg: "#23272a"
-  subject: Chat bot
-deep: Quando la solitudine pesa, una richiesta di aiuto può finire davanti a un assistente artificiale invece che davanti a una persona. Il fenomeno si lega a un senso di solitudine in crescita e alla sensazione di non essere ascoltati in famiglia, cioè proprio dove l'ascolto dovrebbe essere più naturale. Un algoritmo risponde, ma non può sostituire l'attenzione di chi ti conosce e ti guarda in faccia.
-deep_from: idea
+  subject: Conversazione con il chatbot ELIZA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.383Z

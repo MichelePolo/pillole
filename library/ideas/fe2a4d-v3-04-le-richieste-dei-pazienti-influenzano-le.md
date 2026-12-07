@@ -20,6 +20,8 @@ quiz:
   a: Perché una terapia necessaria per una persona può non esserlo per un'altra con la stessa condizione, e alcune richieste non sono raccomandate.
 image_subjects:
   - it:Ricetta medica
+deep: Se la richiesta del paziente pesa sulla scelta del farmaco, la prescrizione finisce per dipendere anche da ciò che il paziente ha letto altrove, non solo dal quadro clinico. Ne deriva che due persone con la stessa diagnosi possono ricevere trattamenti diversi per ragioni che non riguardano la cura. Chi entra in ambulatorio con una soluzione già scelta rischia così di orientare la decisione più del medico, con effetti che possono essere inutili o dannosi.
+deep_from: idea
 image:
   key: 3f5d37398d21954c14917432.webp
   w: 800
@@ -28,9 +30,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg
   article: en:Medical prescription
-  subject: Ricetta (medicina)
-deep: Se la richiesta del paziente pesa sulla scelta del farmaco, la prescrizione finisce per dipendere anche da ciò che il paziente ha letto altrove, non solo dal quadro clinico. Ne deriva che due persone con la stessa diagnosi possono ricevere trattamenti diversi per ragioni che non riguardano la cura. Chi entra in ambulatorio con una soluzione già scelta rischia così di orientare la decisione più del medico, con effetti che possono essere inutili o dannosi.
-deep_from: idea
+  subject: Simbolo ℞ su un blister
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.956Z

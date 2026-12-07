@@ -23,6 +23,8 @@ image_subjects:
   - en:Saadia Gaon
   - en:Categories (Aristotle)
   - en:The Book of Beliefs and Opinions
+deep: Affermare che Dio è dimostrabile ma non descrivibile sposta la domanda dal chi è al come si può parlare di lui. Se Dio non è una sostanza né una qualità né nel tempo, le parole che la Bibbia usa per lui vanno trattate come approssimazioni. Il metodo per negazione lascia così intatta la possibilità di conoscere che Dio esiste, mentre sottrae a ogni linguaggio umano la pretesa di definirlo positivamente.
+deep_from: idea
 image:
   key: 2dac102482c1ac2e4b5d753d.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Aristotle_Categoriae_page_1.png
   article: it:Categorie (Aristotele)
   bg: "#ffffff"
-  subject: Categorie (Aristotele)
-deep: Affermare che Dio è dimostrabile ma non descrivibile sposta la domanda dal chi è al come si può parlare di lui. Se Dio non è una sostanza né una qualità né nel tempo, le parole che la Bibbia usa per lui vanno trattate come approssimazioni. Il metodo per negazione lascia così intatta la possibilità di conoscere che Dio esiste, mentre sottrae a ogni linguaggio umano la pretesa di definirlo positivamente.
-deep_from: idea
+  subject: Prima pagina delle Categorie di Aristotele
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

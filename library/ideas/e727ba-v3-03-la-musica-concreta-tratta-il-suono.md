@@ -22,6 +22,8 @@ image_subjects:
   - it:Musica concreta
   - it:Pierre Schaeffer
   - it:Musica elettroacustica
+deep: Trattare un suono come materia significa lavorarlo fisicamente, come si farebbe con la creta. Un rumore registrato può essere tagliato a metà, fatto scorrere al contrario o accelerato, e diventa una figura diversa da ciò che era. La conseguenza è che la composizione si sposta dalla scrittura alla manipolazione del timbro. Il campionamento e la musica elettroacustica, che ne hanno ripreso il gesto, discendono da questa svolta.
+deep_from: idea
 image:
   key: abbd49b9b508585dce0927a2.webp
   w: 394
@@ -31,8 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Psconcer.jpg
   article: it:Pierre Schaeffer
   subject: Pierre Schaeffer
-deep: Trattare un suono come materia significa lavorarlo fisicamente, come si farebbe con la creta. Un rumore registrato può essere tagliato a metà, fatto scorrere al contrario o accelerato, e diventa una figura diversa da ciò che era. La conseguenza è che la composizione si sposta dalla scrittura alla manipolazione del timbro. Il campionamento e la musica elettroacustica, che ne hanno ripreso il gesto, discendono da questa svolta.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.769Z

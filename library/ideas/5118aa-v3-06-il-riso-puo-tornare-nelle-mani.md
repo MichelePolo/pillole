@@ -24,6 +24,8 @@ image_subjects:
   - it:Tersite
   - it:Retorica
   - it:Populismo
+deep: "Lo stesso gesto può cambiare segno: ciò che era arma di chi stava in basso può diventare la maschera di chi governa. Quando la bruttezza eloquente serve a sembrare estranei alle élite, la rozzezza si trasforma in prova di autenticità, anche se l'immagine pubblica è stata curata nei minimi dettagli. Il linguaggio che sfidava l'autorità rischia così di diventare il suo strumento. La domanda aperta è quanto di quella forza sopravviva."
+deep_from: idea
 image:
   key: 9e79b77e283708593d3ea111.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.34
     y: 0.17
-  subject: Tersite
-deep: "Lo stesso gesto può cambiare segno: ciò che era arma di chi stava in basso può diventare la maschera di chi governa. Quando la bruttezza eloquente serve a sembrare estranei alle élite, la rozzezza si trasforma in prova di autenticità, anche se l'immagine pubblica è stata curata nei minimi dettagli. Il linguaggio che sfidava l'autorità rischia così di diventare il suo strumento. La domanda aperta è quanto di quella forza sopravviva."
-deep_from: idea
+  subject: Sarcofago con Achille e Tersite
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

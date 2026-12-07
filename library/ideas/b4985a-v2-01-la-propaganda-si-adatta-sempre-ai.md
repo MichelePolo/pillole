@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Propaganda
   - en:Propaganda
+deep: "Le piattaforme social accelerano un meccanismo che esisteva già: la correzione arriva dopo, quando la versione falsa ha già circolato. Chi vive in una camera dell'eco incontra la stessa storia, appena variata, da fonti diverse, e ogni smentita sembra soltanto un'opinione in più tra quelle che ha già. Il problema non è solo la quantità di menzogne, ma il modo in cui la struttura della rete le rende ripetute e familiari, quindi più facili da credere."
+deep_from: idea
 image:
   key: 7e5d624e53f2697570087334.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.5
     y: 0.44
-  subject: Propaganda
-deep: "Le piattaforme social accelerano un meccanismo che esisteva già: la correzione arriva dopo, quando la versione falsa ha già circolato. Chi vive in una camera dell'eco incontra la stessa storia, appena variata, da fonti diverse, e ogni smentita sembra soltanto un'opinione in più tra quelle che ha già. Il problema non è solo la quantità di menzogne, ma il modo in cui la struttura della rete le rende ripetute e familiari, quindi più facili da credere."
-deep_from: idea
+  subject: Il manifesto di Kitchener
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.944Z

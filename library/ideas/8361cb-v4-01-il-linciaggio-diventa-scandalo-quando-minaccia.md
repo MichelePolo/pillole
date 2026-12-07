@@ -22,6 +22,8 @@ image_subjects:
   - it:Linciaggio di New Orleans del 1891
   - it:Linciaggio
   - it:New Orleans
+deep: Il linciaggio perde il suo carattere di faccenda locale quando coinvolge uno Stato straniero. Con tre vittime ancora sudditi del re d'Italia, l'intervento dell'ambasciata trasforma la violenza in una crisi tra governi, e le élite americane si trovano costrette a rispondere. Secondo Seguin e Nardin, il rifiuto del linciaggio nasce così dai rapporti tra Stati più che dalla violenza in sé.
+deep_from: idea
 image:
   key: 990e830d2a47d65adf7ccc55.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_7_Oct_1906.jpg
   article: it:Linciaggio
   bg: "#e1c7a8"
-  subject: Linciaggio
-deep: Il linciaggio perde il suo carattere di faccenda locale quando coinvolge uno Stato straniero. Con tre vittime ancora sudditi del re d'Italia, l'intervento dell'ambasciata trasforma la violenza in una crisi tra governi, e le élite americane si trovano costrette a rispondere. Secondo Seguin e Nardin, il rifiuto del linciaggio nasce così dai rapporti tra Stati più che dalla violenza in sé.
-deep_from: idea
+  subject: Massacro di Atlanta nel Petit Journal
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.304Z

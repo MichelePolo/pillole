@@ -22,6 +22,8 @@ quiz:
   a: Perché il talento di Conte investe le parole sempre in relazione con la musica, e sulla pagina i testi perdono gran parte della loro forza.
 image_subjects:
   - it:Paolo Conte
+deep: Chiamarlo poeta vuol dire giudicarlo con il metro sbagliato, perché sulla pagina le sue parole perdono proprio ciò che le rende efficaci. Il canzonettista lavora dentro la musica, e la sua originalità emerge quando il testo viene cantato. Letto da solo, un suo verso mostra la struttura del suo modo di scrivere più che la sua forza.
+deep_from: idea
 image:
   key: c1d46e446de37b88a95c3379.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.44
     y: 0.23
   subject: Paolo Conte
-deep: Chiamarlo poeta vuol dire giudicarlo con il metro sbagliato, perché sulla pagina le sue parole perdono proprio ciò che le rende efficaci. Il canzonettista lavora dentro la musica, e la sua originalità emerge quando il testo viene cantato. Letto da solo, un suo verso mostra la struttura del suo modo di scrivere più che la sua forza.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.059Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Museo d'Orsay
   - en:The Magpie (Monet)
+deep: Un giudizio accademico può sembrare definitivo nel momento in cui viene pronunciato, eppure il tempo ha cambiato la posizione dell'opera. Il quadro fu respinto perché pareva troppo pallido e sfuggente, simile a uno schizzo. Dopo decenni di rifiuto, l'Impressionismo è stato accolto e ha conservato il suo pubblico, e oggi questo dipinto si trova in un museo. Ciò che un'epoca scartava diventa così un riferimento per quelle successive.
+deep_from: idea
 image:
   key: 318ab48535e10403cdc120a3.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Gare_d%27Orsay_(49570190081).jpg
   article: it:Museo d'Orsay
-  subject: Museo d'Orsay
-deep: Un giudizio accademico può sembrare definitivo nel momento in cui viene pronunciato, eppure il tempo ha cambiato la posizione dell'opera. Il quadro fu respinto perché pareva troppo pallido e sfuggente, simile a uno schizzo. Dopo decenni di rifiuto, l'Impressionismo è stato accolto e ha conservato il suo pubblico, e oggi questo dipinto si trova in un museo. Ciò che un'epoca scartava diventa così un riferimento per quelle successive.
-deep_from: idea
+  subject: Stazione d'Orsay a Parigi
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.271Z

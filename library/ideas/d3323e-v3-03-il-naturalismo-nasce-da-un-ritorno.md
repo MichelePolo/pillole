@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Naturalism (theatre)
   - en:Ancient Greek sculpture
+deep: "Il naturalismo come ritorno alla realtà significa osservare i gesti dove vengono usati davvero, non solo nelle forme consacrate dell'arte. La conseguenza è curiosa: un metodo nato per avvicinare il palco alla vita reale può irrigidirsi a sua volta in schema, e così essere percepito come artificiale proprio dai suoi sostenitori. Il malinteso da evitare è pensare che l'osservazione produca di per sé naturalezza, perché la trasforma in procedura."
+deep_from: idea
 image:
   key: f1f75599df14263e335ba369.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:MissJulie1906.jpg
   article: en:Naturalism (theatre)
-  subject: Naturalismo (teatro)
-deep: "Il naturalismo come ritorno alla realtà significa osservare i gesti dove vengono usati davvero, non solo nelle forme consacrate dell'arte. La conseguenza è curiosa: un metodo nato per avvicinare il palco alla vita reale può irrigidirsi a sua volta in schema, e così essere percepito come artificiale proprio dai suoi sostenitori. Il malinteso da evitare è pensare che l'osservazione produca di per sé naturalezza, perché la trasforma in procedura."
-deep_from: idea
+  subject: Signorina Julie
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.136Z

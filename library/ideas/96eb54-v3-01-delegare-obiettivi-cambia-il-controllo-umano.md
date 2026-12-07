@@ -24,6 +24,8 @@ image_subjects:
   - it:Agente intelligente
   - en:Intelligent agent
   - it:Intelligenza artificiale
+deep: Delegare un singolo compito lascia la decisione a chi lo affida a ogni passo. Quando invece si delega un obiettivo, il percorso per raggiungerlo passa al sistema, che sceglie strumenti e ordine delle azioni. Il controllo si sposta così dal risultato al tragitto, e cambia il modo in cui si supervisiona il lavoro e si risponde del suo esito. Per l'autore conta soprattutto quanta parte del percorso resta sotto il controllo della persona.
+deep_from: idea
 image:
   key: 4d16876903df5956de45b34d.webp
   w: 693
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Agente_intelligente.png
   article: it:Agente intelligente
-  subject: Agente intelligente
-deep: Delegare un singolo compito lascia la decisione a chi lo affida a ogni passo. Quando invece si delega un obiettivo, il percorso per raggiungerlo passa al sistema, che sceglie strumenti e ordine delle azioni. Il controllo si sposta così dal risultato al tragitto, e cambia il modo in cui si supervisiona il lavoro e si risponde del suo esito. Per l'autore conta soprattutto quanta parte del percorso resta sotto il controllo della persona.
-deep_from: idea
+  subject: Schema di un agente intelligente
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.779Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Dopamina
   - en:Nucleus accumbens
   - en:Ventral tegmental area
+deep: Se una sostanza come la dopamina viene letta come un unico segnale, si perde di vista da quale gruppo di neuroni arriva e dove va. Gruppi diversi che raggiungono regioni diverse possono avere compiti diversi, e lo striato o il nucleo accumbens non esauriscono il quadro. Per chi misura la dopamina, sapere quale circuito sta registrando cambia l'interpretazione del dato.
+deep_from: idea
 image:
   key: c1ffec9604bee8e3c847e1c3.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dopamine-based-on-xtal-3D-bs-17.png
   article: it:Dopamina
   bg: "#ffffff"
-  subject: Dopamina
-deep: Se una sostanza come la dopamina viene letta come un unico segnale, si perde di vista da quale gruppo di neuroni arriva e dove va. Gruppi diversi che raggiungono regioni diverse possono avere compiti diversi, e lo striato o il nucleo accumbens non esauriscono il quadro. Per chi misura la dopamina, sapere quale circuito sta registrando cambia l'interpretazione del dato.
-deep_from: idea
+  subject: Modello della molecola di dopamina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.336Z

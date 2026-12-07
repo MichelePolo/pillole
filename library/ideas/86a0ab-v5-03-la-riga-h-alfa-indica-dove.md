@@ -23,6 +23,8 @@ image_subjects:
   - en:Euclid (spacecraft)
   - en:H-alpha
   - en:Star formation
+deep: "La riga H-alfa è utile perché lega un'emissione fisica precisa a un processo osservabile: dove c'è idrogeno ionizzato in formazione stellare, la luce a quella lunghezza d'onda segnala il punto. Filtrare i dati su quella sola frequenza trasforma uno spettro complesso in una mappa, e la mappa diventa uno strumento per confrontare epoche diverse. Ne discende che la storia della formazione stellare si può seguire attraverso immagini."
+deep_from: idea
 image:
   key: ca63883aede672d52dcc6c30.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bohr_atom_model.svg
   article: en:Hydrogen-alpha
   bg: "#ffffff"
-  subject: H-alfa
-deep: "La riga H-alfa è utile perché lega un'emissione fisica precisa a un processo osservabile: dove c'è idrogeno ionizzato in formazione stellare, la luce a quella lunghezza d'onda segnala il punto. Filtrare i dati su quella sola frequenza trasforma uno spettro complesso in una mappa, e la mappa diventa uno strumento per confrontare epoche diverse. Ne discende che la storia della formazione stellare si può seguire attraverso immagini."
-deep_from: idea
+  subject: Modello atomico di Bohr
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.189Z

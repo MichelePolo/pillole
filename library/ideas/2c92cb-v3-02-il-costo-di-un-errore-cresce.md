@@ -24,6 +24,8 @@ image_subjects:
   - en:Customer service
   - it:Servizio clienti
   - en:Content moderation
+deep: Un errore automatico pesa di più quando non c'è nessuno a rimediare. Se il supporto peggiora con la dimensione, un ban sbagliato diventa più difficile da contestare, e le risposte standard chiudono il caso senza guardarlo davvero. Usare la scala per abbassare il costo del supporto è una scelta di priorità, e chi la compie ha poco interesse a cambiarla.
+deep_from: idea
 image:
   key: 6a2343f0b0c64dbf0c954b61.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.52
     y: 0.3
-  subject: Assistenza clienti
-deep: Un errore automatico pesa di più quando non c'è nessuno a rimediare. Se il supporto peggiora con la dimensione, un ban sbagliato diventa più difficile da contestare, e le risposte standard chiudono il caso senza guardarlo davvero. Usare la scala per abbassare il costo del supporto è una scelta di priorità, e chi la compie ha poco interesse a cambiarla.
-deep_from: idea
+  subject: Impiegato e cliente con un modulo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

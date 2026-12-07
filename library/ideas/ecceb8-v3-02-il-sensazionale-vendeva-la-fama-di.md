@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Chapbook
   - en:Broadside ballad
+deep: "La fama di una notizia non coincide con la sua affidabilità: il pubblico comprava prodigi proprio perché erano insoliti, e lo faceva anche sapendo che potevano essere falsi. Il bisogno di segni, in un'epoca segnata da forti tensioni religiose e politiche, pesava quanto la voglia di sapere se fosse vero. Per questo confrontare vendite e verifiche racconta due storie diverse della stessa stampa."
+deep_from: idea
 image:
   key: 49d0ec494a8acdeecc6bc793.webp
   w: 397
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Chapbook_Jack_the_Giant_Killer.jpg
   article: en:Chapbook
-  subject: Chapbook
-deep: "La fama di una notizia non coincide con la sua affidabilità: il pubblico comprava prodigi proprio perché erano insoliti, e lo faceva anche sapendo che potevano essere falsi. Il bisogno di segni, in un'epoca segnata da forti tensioni religiose e politiche, pesava quanto la voglia di sapere se fosse vero. Per questo confrontare vendite e verifiche racconta due storie diverse della stessa stampa."
-deep_from: idea
+  subject: Frontespizio di Jack the Giant Killer
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.528Z

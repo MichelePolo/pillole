@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Computer cluster
   - en:Data center
+deep: La media attenua i picchi di pochi nodi lenti, perché li diluisce nel valore degli altri. Un problema concentrato su una piccola parte del cluster può quindi sparire in una cifra che appare regolare. Il valore utile non si ottiene combinando percentili già calcolati per shard, ma misurando la coda sulle richieste dell'intero sistema.
+deep_from: idea
 image:
   key: 2beaa4f90b52cbe6f92e7150.webp
   w: 800
@@ -36,9 +38,8 @@ image:
   focus:
     x: 0.49
     y: 0.56
-  subject: Computer cluster
-deep: La media attenua i picchi di pochi nodi lenti, perché li diluisce nel valore degli altri. Un problema concentrato su una piccola parte del cluster può quindi sparire in una cifra che appare regolare. Il valore utile non si ottiene combinando percentili già calcolati per shard, ma misurando la coda sulle richieste dell'intero sistema.
-deep_from: idea
+  subject: Cluster CLIC di Chemnitz
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.261Z

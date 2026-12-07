@@ -24,6 +24,8 @@ image_subjects:
   - en:Quantum error correction
   - it:Computer quantistico
   - en:Qubit
+deep: Ridurre il cablaggio è solo una parte del problema, perché gli errori si accumulano durante il calcolo e, sui problemi complessi, vanno individuati e corretti. Nella proposta teorica discussa, tutti i qubit fisici servono al registro di calcolo e sono protetti dallo stesso schema di correzione, senza qubit ausiliari dedicati al controllo. Resta però da verificarla su chip più grandi, con errori reali, una resa di fabbricazione adeguata e un'integrazione con elettronica e criogenia.
+deep_from: idea
 image:
   key: 32c9a594180d464f45cc1b2b.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg
   article: it:Computer quantistico
-  subject: Computer quantistico
-deep: Ridurre il cablaggio è solo una parte del problema, perché gli errori si accumulano durante il calcolo e, sui problemi complessi, vanno individuati e corretti. Nella proposta teorica discussa, tutti i qubit fisici servono al registro di calcolo e sono protetti dallo stesso schema di correzione, senza qubit ausiliari dedicati al controllo. Resta però da verificarla su chip più grandi, con errori reali, una resa di fabbricazione adeguata e un'integrazione con elettronica e criogenia.
-deep_from: idea
+  subject: Computer quantistico IQM a Espoo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.576Z

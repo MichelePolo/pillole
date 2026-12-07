@@ -23,6 +23,8 @@ image_subjects:
   - en:Puma
   - it:Puma
   - en:Los Angeles
+deep: "Una strada non è solo un ostacolo al passaggio di un singolo animale: se il flusso tra due territori si riduce a pochi individui, il danno si accumula nel tempo nella popolazione. Le specie con territori molto estesi, come il puma, pagano il prezzo sia nella ricerca di cibo sia nelle occasioni di incontrare un partner. Il caso di Los Angeles rende visibile un legame spesso trascurato: la viabilità incide sulla sopravvivenza biologica."
+deep_from: idea
 image:
   key: d200799a1565c815a3576fe9.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg
   article: en:Los Angeles
-  subject: Los Angeles
-deep: "Una strada non è solo un ostacolo al passaggio di un singolo animale: se il flusso tra due territori si riduce a pochi individui, il danno si accumula nel tempo nella popolazione. Le specie con territori molto estesi, come il puma, pagano il prezzo sia nella ricerca di cibo sia nelle occasioni di incontrare un partner. Il caso di Los Angeles rende visibile un legame spesso trascurato: la viabilità incide sulla sopravvivenza biologica."
-deep_from: idea
+  subject: Insegna di Hollywood a Los Angeles
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.413Z

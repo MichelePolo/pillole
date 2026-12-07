@@ -22,6 +22,8 @@ image_subjects:
   - it:Kubi (film)
   - it:Takeshi Kitano
   - it:Oda Nobunaga
+deep: "Tre uomini affrontano lo stesso ostacolo con strumenti opposti: davanti all'uccellino che non canta, uno lo elimina, l'altro lo convince, il terzo aspetta. Nel film di Kitano, ambientato alla fine dell'epoca Sengoku, questi atteggiamenti diventano i tratti di tre personaggi: il sadico, il machiavellico e il paziente. Lo stesso potere può quindi essere esercitato con metodi diversi, cioè con violenza, persuasione o attesa."
+deep_from: idea
 image:
   key: 97432b76c5e5172e395e5d1e.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.44
     y: 0.3
   subject: Oda Nobunaga
-deep: "Tre uomini affrontano lo stesso ostacolo con strumenti opposti: davanti all'uccellino che non canta, uno lo elimina, l'altro lo convince, il terzo aspetta. Nel film di Kitano, ambientato alla fine dell'epoca Sengoku, questi atteggiamenti diventano i tratti di tre personaggi: il sadico, il machiavellico e il paziente. Lo stesso potere può quindi essere esercitato con metodi diversi, cioè con violenza, persuasione o attesa."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.407Z

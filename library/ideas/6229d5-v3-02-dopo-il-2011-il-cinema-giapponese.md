@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Noto Peninsula
   - en:Tōhoku earthquake and tsunami
+deep: Quando un documento reale entra nella finzione, lo spettatore non può trattare la scena come un'invenzione qualsiasi. Le macerie di Noto, filmate dal vero, portano nel racconto intimo dei due bambini una realtà che nessuna ricostruzione potrebbe fornire, perché il terremoto non è un ricordo lontano ma una presenza ricorrente. Dopo il 2011 questa pratica è diventata frequente nel cinema giapponese, e il film la segue, collegando la vita privata a una minaccia che il paese conosce da vicino.
+deep_from: idea
 image:
   key: 26ea948e30765ebfc3fe5db7.webp
   w: 614
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Noto_Peninsula_Ishikawa_Japan_SRTM.jpg
   article: en:Noto Peninsula
-  subject: Penisola di Noto
-deep: Quando un documento reale entra nella finzione, lo spettatore non può trattare la scena come un'invenzione qualsiasi. Le macerie di Noto, filmate dal vero, portano nel racconto intimo dei due bambini una realtà che nessuna ricostruzione potrebbe fornire, perché il terremoto non è un ricordo lontano ma una presenza ricorrente. Dopo il 2011 questa pratica è diventata frequente nel cinema giapponese, e il film la segue, collegando la vita privata a una minaccia che il paese conosce da vicino.
-deep_from: idea
+  subject: Penisola di Noto in Giappone
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.480Z

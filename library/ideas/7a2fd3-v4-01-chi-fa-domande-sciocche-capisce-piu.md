@@ -22,6 +22,8 @@ image_subjects:
   - en:Socratic method
   - en:Curiosity
   - en:Question
+deep: Fare una domanda che sembra stupida costa poco e rende un po' in ogni occasione, ma il guadagno si accumula nel tempo. Chi non teme di avere pensieri sciocchi finisce per capire le cose in profondità. Anche tra gli esperti con una comprensione solida di un tema, molti continuano a porre domande ingenue, perché è proprio quella tecnica che li ha portati dove sono.
+deep_from: idea
 image:
   key: d0edef1db5938c2dc7e78084.webp
   w: 720
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.28
-  subject: Metodo socratico
-deep: Fare una domanda che sembra stupida costa poco e rende un po' in ogni occasione, ma il guadagno si accumula nel tempo. Chi non teme di avere pensieri sciocchi finisce per capire le cose in profondità. Anche tra gli esperti con una comprensione solida di un tema, molti continuano a porre domande ingenue, perché è proprio quella tecnica che li ha portati dove sono.
-deep_from: idea
+  subject: Alcibiade istruito da Socrate di Bacciarelli
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.129Z

@@ -21,6 +21,8 @@ quiz:
   a: Nel contesto della scoperta si generano ipotesi; nel contesto della giustificazione si verificano, di solito con l'inferenza statistica.
 image_subjects:
   - en:Scientific method
+deep: Chi propone ipotesi e chi le controlla svolgono lavori diversi, e un sistema che fa solo il primo resta incompleto, anche quando le sue proposte sono brillanti. Senza un controllo esterno, le ipotesi restano candidati non saggiati, per quanto suonino bene. Nella ricerca umana questo controllo ricade di solito su chi ha proposto l'idea, il che richiede un'autocritica non sempre facile da esercitare.
+deep_from: idea
 image:
   key: 94cd4340d7e558ad04985fac.webp
   w: 711
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.65
     y: 0.25
-  subject: Metodo scientifico
-deep: Chi propone ipotesi e chi le controlla svolgono lavori diversi, e un sistema che fa solo il primo resta incompleto, anche quando le sue proposte sono brillanti. Senza un controllo esterno, le ipotesi restano candidati non saggiati, per quanto suonino bene. Nella ricerca umana questo controllo ricade di solito su chi ha proposto l'idea, il che richiede un'autocritica non sempre facile da esercitare.
-deep_from: idea
+  subject: Statua di Galileo Galilei di Costoli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.017Z

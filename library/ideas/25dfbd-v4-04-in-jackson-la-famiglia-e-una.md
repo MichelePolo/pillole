@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Shirley Jackson
   - en:We Have Always Lived in the Castle
+deep: "Se la famiglia è un copione, ogni deviazione dalla battuta diventa una crepa. Nel primo racconto di Per favore torna a casa il tentativo di ricongiungimento è preparato al dettaglio, eppure si sfilaccia in goffaggine. Altrove la dinamica è la stessa: le buone maniere reggono finché nessuno nomina ciò che tutti sanno, e la finzione diventa il vero terreno narrativo."
+deep_from: idea
 image:
   key: aa27408070d96305892c3dfa.webp
   w: 800
@@ -30,8 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:We_Have_Always_Lived_in_the_Castle_first_edition_cover.jpg
   article: en:We Have Always Lived in the Castle
   subject: Abbiamo sempre vissuto nel castello
-deep: "Se la famiglia è un copione, ogni deviazione dalla battuta diventa una crepa. Nel primo racconto di Per favore torna a casa il tentativo di ricongiungimento è preparato al dettaglio, eppure si sfilaccia in goffaggine. Altrove la dinamica è la stessa: le buone maniere reggono finché nessuno nomina ciò che tutti sanno, e la finzione diventa il vero terreno narrativo."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.313Z

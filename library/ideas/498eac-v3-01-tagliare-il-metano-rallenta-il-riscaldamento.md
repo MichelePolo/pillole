@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Methane
   - it:Anidride carbonica
+deep: A parità di massa il metano trattiene molto più calore della CO2, ma resta nell'atmosfera per molto meno tempo. Ridurlo produce quindi effetti rapidi sul riscaldamento, mentre i benefici della CO2 si accumulano nel tempo. Non sostituisce la riduzione della CO2, che resta necessaria per stabilizzare il clima. La differenza di orizzonte temporale spiega entrambe le conclusioni.
+deep_from: idea
 image:
   key: 7b0d1b64579016ae9af81fff.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Methane-2D-dimensions.svg
   article: en:Methane
   bg: "#ffffff"
-  subject: Metano
-deep: A parità di massa il metano trattiene molto più calore della CO2, ma resta nell'atmosfera per molto meno tempo. Ridurlo produce quindi effetti rapidi sul riscaldamento, mentre i benefici della CO2 si accumulano nel tempo. Non sostituisce la riduzione della CO2, che resta necessaria per stabilizzare il clima. La differenza di orizzonte temporale spiega entrambe le conclusioni.
-deep_from: idea
+  subject: Struttura del metano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.174Z

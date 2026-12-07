@@ -24,6 +24,8 @@ image_subjects:
   - en:Symphony No. 5 (Mahler)
   - en:Gustav Mahler
   - it:Danza
+deep: Qui il corpo e il suono diventano un modo di dire ciò che la parola degli adulti non permette di dire. Il principio è che, quando il linguaggio verbale chiude ogni spiegazione, altri linguaggi restano disponibili per ricostruire uno spazio proprio. Resta una tesi dell'autore sul film, non un dato indiscutibile.
+deep_from: idea
 image:
   key: 6e89e9476fb136c2ddf01c25.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.57
     y: 0.27
-  subject: Sinfonia n. 5 (Mahler)
-deep: Qui il corpo e il suono diventano un modo di dire ciò che la parola degli adulti non permette di dire. Il principio è che, quando il linguaggio verbale chiude ogni spiegazione, altri linguaggi restano disponibili per ricostruire uno spazio proprio. Resta una tesi dell'autore sul film, non un dato indiscutibile.
-deep_from: idea
+  subject: Gustav Mahler
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.659Z

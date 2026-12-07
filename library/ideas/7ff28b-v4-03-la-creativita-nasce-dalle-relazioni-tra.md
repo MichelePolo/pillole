@@ -24,6 +24,8 @@ image_subjects:
   - en:Live coding
   - en:Bruno Latour
   - it:Teoria dell'attore-rete
+deep: "Se la creatività nasce da una rete di relazioni, il merito di un risultato non può ricadere su una sola persona davanti alla tastiera. Il malinteso da correggere è l'idea del genio solitario: quando il software funziona, la rete sparisce dalla vista e sembra che il suono dipenda soltanto dal musicista. Il crash mostra invece quanto il lavoro dipenda anche dai linguaggi, dagli strumenti e dalla sala."
+deep_from: idea
 image:
   key: ac5744add92f6fff0b60590b.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.52
     y: 0.46
   subject: Bruno Latour
-deep: "Se la creatività nasce da una rete di relazioni, il merito di un risultato non può ricadere su una sola persona davanti alla tastiera. Il malinteso da correggere è l'idea del genio solitario: quando il software funziona, la rete sparisce dalla vista e sembra che il suono dipenda soltanto dal musicista. Il crash mostra invece quanto il lavoro dipenda anche dai linguaggi, dagli strumenti e dalla sala."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.177Z

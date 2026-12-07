@@ -32,7 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Example_of_a_hyperelliptic_curve.svg
   article: en:Arithmetic geometry
-  subject: Geometria aritmetica
+  subject: Esempio di curva iperellittica
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.226Z

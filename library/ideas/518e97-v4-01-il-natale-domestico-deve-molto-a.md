@@ -24,6 +24,8 @@ image_subjects:
   - it:Canto di Natale
   - it:Charles Dickens
   - it:Natale
+deep: "Il Natale domestico non è solo un'eredità religiosa: l'immagine di case raccolte e tavole imbandite ha preso forma anche sulla pagina. Dickens appare qui come uno dei canali che hanno fissato questo modello di festa. Per capire perché oggi pensiamo al Natale come a una questione di famiglia, bisogna guardare anche ai libri che lo hanno raccontato, oltre ai riti della chiesa."
+deep_from: idea
 image:
   key: b4797c46041f9cc0cee0637c.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg
   article: it:Canto di Natale
-  subject: Canto di Natale
-deep: "Il Natale domestico non è solo un'eredità religiosa: l'immagine di case raccolte e tavole imbandite ha preso forma anche sulla pagina. Dickens appare qui come uno dei canali che hanno fissato questo modello di festa. Per capire perché oggi pensiamo al Natale come a una questione di famiglia, bisogna guardare anche ai libri che lo hanno raccontato, oltre ai riti della chiesa."
-deep_from: idea
+  subject: Frontespizio del Canto di Natale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.190Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Homelessness
   - en:Personal hygiene
   - en:Dignity
+deep: "Pensare che basti volere un aspetto curato dimentica che servono docce, sapone, rasoi e vestiti puliti. Senza questi mezzi capelli, pelle e abiti non si possono governare, e il risultato è un'apparenza che sembra quella di chi vive in strada. Da qui la conseguenza che il testo trae: fornire tali risorse è una questione di giustizia, non un gesto di carità affidato alla buona volontà di qualcuno."
+deep_from: idea
 image:
   key: 88c6bd9eb2577d9cb8e6ce31.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg
   article: en:Hygiene
-  subject: Igiene
-deep: "Pensare che basti volere un aspetto curato dimentica che servono docce, sapone, rasoi e vestiti puliti. Senza questi mezzi capelli, pelle e abiti non si possono governare, e il risultato è un'apparenza che sembra quella di chi vive in strada. Da qui la conseguenza che il testo trae: fornire tali risorse è una questione di giustizia, non un gesto di carità affidato alla buona volontà di qualcuno."
-deep_from: idea
+  subject: Lavaggio delle mani
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

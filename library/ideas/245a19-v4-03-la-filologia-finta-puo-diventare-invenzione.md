@@ -22,6 +22,8 @@ image_subjects:
   - it:Manoscritto ritrovato
   - en:Found manuscript
   - it:Filologia
+deep: "Il curatore fittizio deve muoversi con le stesse regole di chi cura un testo vero, e proprio questo disciplina la finzione. La filologia smette di essere un fine e diventa un mezzo: il rigore che serviva a stabilire un testo serve ora a costruire una storia. Ne segue che l'invenzione può appoggiarsi a un metodo serio invece di opporglisi."
+deep_from: idea
 image:
   key: 78fd63bb3a5de5dfee35ceee.webp
   w: 532
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aveu_Ren%C3%A9_3.jpg
   article: it:Filologia
-  subject: Filologia
-deep: "Il curatore fittizio deve muoversi con le stesse regole di chi cura un testo vero, e proprio questo disciplina la finzione. La filologia smette di essere un fine e diventa un mezzo: il rigore che serviva a stabilire un testo serve ora a costruire una storia. Ne segue che l'invenzione può appoggiarsi a un metodo serio invece di opporglisi."
-deep_from: idea
+  subject: Prima pagina dell'aveu a re René
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Neil Gehrels Swift Observatory
   - en:X-ray astronomy
   - en:Gamma-ray burst
+deep: "Mettere insieme raggi gamma, raggi X, ultravioletto e luce visibile non equivale a sommare quattro osservazioni separate. Ogni banda registra aspetti diversi dello stesso evento, e confrontarle permette di collegare fenomeni che, letti con un solo strumento, sembrerebbero distinti. Il principio riguarda ogni campo: un fenomeno osservato con un solo tipo di misura può apparire più semplice di quanto sia davvero."
+deep_from: idea
 image:
   key: c56d9852dbc109878b316473.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Swift_Observatory_spacecraft_model.png
   article: en:Neil Gehrels Swift Observatory
   bg: "#ffffff"
-  subject: Swift Gamma Ray Burst Explorer
-deep: "Mettere insieme raggi gamma, raggi X, ultravioletto e luce visibile non equivale a sommare quattro osservazioni separate. Ogni banda registra aspetti diversi dello stesso evento, e confrontarle permette di collegare fenomeni che, letti con un solo strumento, sembrerebbero distinti. Il principio riguarda ogni campo: un fenomeno osservato con un solo tipo di misura può apparire più semplice di quanto sia davvero."
-deep_from: idea
+  subject: Modello del satellite Swift
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.605Z

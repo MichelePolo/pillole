@@ -23,6 +23,8 @@ image_subjects:
   - en:Voyager 1
   - en:Voyager program
   - en:Computer
+deep: "Un software riscrivibile a distanza cambia il senso di un guasto: ciò che in un satellite con circuiti fissi sarebbe irreparabile, qui può diventare una nuova sequenza di comandi. Chi lavora alla missione non deve soltanto prevedere gli imprevisti, ma può rispondere anche quando sono già accaduti, a miliardi di chilometri. È la differenza tra un oggetto che esegue un programma e un sistema che si può correggere nel tempo."
+deep_from: idea
 image:
   key: f1c40f88fdf984b2b5136075.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voyager_probes_with_the_outer_worlds.jpg
   article: en:Voyager program
   bg: "#010200"
-  subject: Programma Voyager
-deep: "Un software riscrivibile a distanza cambia il senso di un guasto: ciò che in un satellite con circuiti fissi sarebbe irreparabile, qui può diventare una nuova sequenza di comandi. Chi lavora alla missione non deve soltanto prevedere gli imprevisti, ma può rispondere anche quando sono già accaduti, a miliardi di chilometri. È la differenza tra un oggetto che esegue un programma e un sistema che si può correggere nel tempo."
-deep_from: idea
+  subject: Le sonde Voyager e i mondi esterni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

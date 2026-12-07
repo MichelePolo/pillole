@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Caroline Criado Perez
   - it:Congedo di paternità
+deep: Qui la tesi attribuita a Caroline Criado Perez è che l'effetto del congedo non si esaurisca nei primi mesi. Un padre che si occupa dei figli fin dall'inizio costruisce un'abitudine, e l'abitudine tende a durare. Lo stigma sociale del padre che bada ai bambini pesa meno quando la pratica è già familiare. Così la cura condivisa smette di essere un'eccezione e diventa una routine che regge oltre il congedo.
+deep_from: idea
 image:
   key: ae28659ea771893cd1cd14e6.webp
   w: 786
@@ -35,8 +37,7 @@ image:
     x: 0.41
     y: 0.29
   subject: Caroline Criado-Perez
-deep: Qui la tesi attribuita a Caroline Criado Perez è che l'effetto del congedo non si esaurisca nei primi mesi. Un padre che si occupa dei figli fin dall'inizio costruisce un'abitudine, e l'abitudine tende a durare. Lo stigma sociale del padre che bada ai bambini pesa meno quando la pratica è già familiare. Così la cura condivisa smette di essere un'eccezione e diventa una routine che regge oltre il congedo.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.183Z

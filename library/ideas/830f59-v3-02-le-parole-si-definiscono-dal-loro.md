@@ -23,6 +23,8 @@ image_subjects:
   - it:Semantica inferenziale
   - it:Significato (linguistica)
   - it:Scoiattolo
+deep: "Se il significato coincide con l'uso, e l'uso è l'insieme delle inferenze in cui una parola compare, i legami non restano locali. Scoiattolo rimanda ad animale, che rimanda ad Australia: attraverso catene così, ogni termine finisce per essere collegato a ogni altro. La conseguenza è che nessuna definizione isolata regge."
+deep_from: idea
 image:
   key: cf42a81289d90fc141eef792.webp
   w: 800
@@ -32,8 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%27Caroline%27_(44779589635).jpg
   article: it:Scoiattolo
   subject: Scoiattolo
-deep: "Se il significato coincide con l'uso, e l'uso è l'insieme delle inferenze in cui una parola compare, i legami non restano locali. Scoiattolo rimanda ad animale, che rimanda ad Australia: attraverso catene così, ogni termine finisce per essere collegato a ogni altro. La conseguenza è che nessuna definizione isolata regge."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

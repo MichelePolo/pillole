@@ -22,6 +22,8 @@ image_subjects:
   - en:Gospel music
   - it:Gospel
   - en:Southern gospel
+deep: La genealogia politica del gospel cambia il modo di ascoltarlo. Un brano può appartenere alla tradizione nera e insieme a un movimento conservatore bianco, e le due storie non si escludono. Chi cerca l'origine di un suono deve quindi chiedersi anche chi lo ha scelto, adattato e usato politicamente, oltre a chi lo ha creato. Il genere diventa così un terreno dove identità e uso pubblico si sovrappongono.
+deep_from: idea
 image:
   key: 7d311e89671699ab5c4ae5a2.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.34
-  subject: Gospel
-deep: La genealogia politica del gospel cambia il modo di ascoltarlo. Un brano può appartenere alla tradizione nera e insieme a un movimento conservatore bianco, e le due storie non si escludono. Chi cerca l'origine di un suono deve quindi chiedersi anche chi lo ha scelto, adattato e usato politicamente, oltre a chi lo ha creato. Il genere diventa così un terreno dove identità e uso pubblico si sovrappongono.
-deep_from: idea
+  subject: Dartmouth Gospel Choir
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

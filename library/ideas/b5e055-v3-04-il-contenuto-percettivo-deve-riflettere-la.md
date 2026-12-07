@@ -22,6 +22,8 @@ image_subjects:
   - en:Susanna Siegel
   - en:Phenomenology (philosophy)
   - en:Perception
+deep: "Il vincolo di adeguatezza fenomenica sposta la domanda da che cosa sia il contenuto a come appare a chi lo vive. Una teoria che non distingue due esperienze percepite come diverse finisce per descrivere una mente che nessuno riconoscerebbe come la propria. La fenomenologia funziona quindi come criterio di controllo: non indica da sola la teoria giusta, ma scarta quelle che non riescono a rendere conto di ciò che si prova."
+deep_from: idea
 image:
   key: 53447e3fcfa926b39fb5cc51.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.45
     y: 0.47
-  subject: Fenomenologia
-deep: "Il vincolo di adeguatezza fenomenica sposta la domanda da che cosa sia il contenuto a come appare a chi lo vive. Una teoria che non distingue due esperienze percepite come diverse finisce per descrivere una mente che nessuno riconoscerebbe come la propria. La fenomenologia funziona quindi come criterio di controllo: non indica da sola la teoria giusta, ma scarta quelle che non riescono a rendere conto di ciò che si prova."
-deep_from: idea
+  subject: Edmund Husserl
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.019Z

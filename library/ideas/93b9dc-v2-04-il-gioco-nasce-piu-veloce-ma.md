@@ -26,6 +26,8 @@ image_subjects:
   - en:Vibe coding
   - it:Videogioco
   - en:Generative artificial intelligence
+deep: "Un gioco fatto con arte, musica, testi e codice generati dall'IA mette in discussione l'idea stessa di appartenenza alla comunità videoludica, che molti sentono come un confine. La storia della programmazione suggerisce una divisione probabile: alcuni giocatori rifiuteranno questi titoli, altri li accoglieranno come un'apertura verso un pubblico più largo. La tensione è reale e non si risolve in fretta, perché riguarda ciò che si intende per fare un gioco."
+deep_from: idea
 image:
   key: 6b146bbe14613e6bae107ae7.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Space_opera_1_%E2%80%93_Midjourney_%E2%80%93_Jason_M._Allen_%E2%80%93_Colorado_State_Fair_Fine_Arts_Competition_entrant.jpg
   article: en:Generative AI
-  subject: Intelligenza artificiale generativa
-deep: "Un gioco fatto con arte, musica, testi e codice generati dall'IA mette in discussione l'idea stessa di appartenenza alla comunità videoludica, che molti sentono come un confine. La storia della programmazione suggerisce una divisione probabile: alcuni giocatori rifiuteranno questi titoli, altri li accoglieranno come un'apertura verso un pubblico più largo. La tensione è reale e non si risolve in fretta, perché riguarda ciò che si intende per fare un gioco."
-deep_from: idea
+  subject: Space opera, immagine generata con Midjourney
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.338Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:David H. Hubel
   - en:Torsten Wiesel
   - en:Klein bottle
+deep: La bottiglia di Klein è una superficie che non ha un interno né un esterno distinti, e il suo comparire in un insieme di rilevatori mostra che l'organizzazione della visione può avere una struttura matematica precisa. Il dato interessante è che cervello e rete artificiale arrivino alla stessa forma partendo da condizioni diverse. Se le risposte dei neuroni obbediscono a un'equazione, la visione non sarebbe un insieme di reazioni casuali, ma un sistema descrivibile in modo esatto.
+deep_from: idea
 image:
   key: 96969e83aaa628f444a0ac44.webp
   w: 440
@@ -37,8 +39,7 @@ image:
     x: 0.43
     y: 0.34
   subject: David Hubel
-deep: La bottiglia di Klein è una superficie che non ha un interno né un esterno distinti, e il suo comparire in un insieme di rilevatori mostra che l'organizzazione della visione può avere una struttura matematica precisa. Il dato interessante è che cervello e rete artificiale arrivino alla stessa forma partendo da condizioni diverse. Se le risposte dei neuroni obbediscono a un'equazione, la visione non sarebbe un insieme di reazioni casuali, ma un sistema descrivibile in modo esatto.
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.322Z

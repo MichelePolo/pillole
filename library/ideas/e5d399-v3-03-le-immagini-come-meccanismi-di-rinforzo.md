@@ -24,6 +24,8 @@ image_subjects:
   - en:Deepfake
   - en:Artificial intelligence
   - en:Misinformation
+deep: Quando un'immagine serve a confermare, il suo compito non è più dimostrare che qualcosa è accaduto, ma rendere più solida una convinzione che si ha già. Il criterio classico della prova visiva, cioè il chiedersi se l'immagine sia autentica, perde così parte della sua forza. Chi lavora sulla verifica delle notizie deve quindi chiedersi non solo se un'immagine sia vera, ma quale opinione stia rafforzando.
+deep_from: idea
 image:
   key: bd59c1e7def0d2e7a9f175fc.webp
   w: 640
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Vote_Leave_poster,_Omagh.jpg
   article: en:Misinformation
-  subject: Misinformazione
-deep: Quando un'immagine serve a confermare, il suo compito non è più dimostrare che qualcosa è accaduto, ma rendere più solida una convinzione che si ha già. Il criterio classico della prova visiva, cioè il chiedersi se l'immagine sia autentica, perde così parte della sua forza. Chi lavora sulla verifica delle notizie deve quindi chiedersi non solo se un'immagine sia vera, ma quale opinione stia rafforzando.
-deep_from: idea
+  subject: Manifesto Vote Leave a Omagh
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.976Z

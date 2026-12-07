@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Neutron star
   - en:Pulsar
+deep: "Una stella di neutroni concentra quasi una volta e mezza la massa del Sole in una sfera di circa 20 chilometri di diametro. Ne deriva una densità superiore a quella di qualunque oggetto conosciuto sulla Terra. La rotazione è altrettanto estrema: la stella al centro del resto G295.5+09.7 compie più di due giri al secondo. Il nucleo rimasto occupa così un volume sorprendentemente piccolo."
+deep_from: idea
 image:
   key: 53df84115af7f239fb7595f4.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Moving_heart_of_the_Crab_Nebula.jpg
   article: en:Neutron star
-  subject: Stella di neutroni
-deep: "Una stella di neutroni concentra quasi una volta e mezza la massa del Sole in una sfera di circa 20 chilometri di diametro. Ne deriva una densità superiore a quella di qualunque oggetto conosciuto sulla Terra. La rotazione è altrettanto estrema: la stella al centro del resto G295.5+09.7 compie più di due giri al secondo. Il nucleo rimasto occupa così un volume sorprendentemente piccolo."
-deep_from: idea
+  subject: Cuore della Nebulosa del Granchio
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.234Z

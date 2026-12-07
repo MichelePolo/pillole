@@ -24,6 +24,8 @@ image_subjects:
   - en:Platonism
   - en:Kurt Gödel
   - en:Bertrand Russell
+deep: "La sensazione di scoprire verità matematiche è forte e diffusa, e Gödel e Russell hanno difeso l'esistenza indipendente di numeri e forme. Walker propone una spiegazione diversa: le conseguenze di regole condivise risultano necessarie, e questo dà l'impressione di qualcosa già là fuori. Il nodo sta nel separare l'impressione di scoperta dalla prova che quegli oggetti esistano in un luogo indipendente."
+deep_from: idea
 image:
   key: bae1a1e65c8b3cd818f32a24.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.57
-  subject: Platonismo
-deep: "La sensazione di scoprire verità matematiche è forte e diffusa, e Gödel e Russell hanno difeso l'esistenza indipendente di numeri e forme. Walker propone una spiegazione diversa: le conseguenze di regole condivise risultano necessarie, e questo dà l'impressione di qualcosa già là fuori. Il nodo sta nel separare l'impressione di scoperta dalla prova che quegli oggetti esistano in un luogo indipendente."
-deep_from: idea
+  subject: Testa di Platone
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.396Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Susanna Siegel
   - it:Percezione
+deep: Secondo l'autrice, il contenuto di un'esperienza va pensato come un giornale, che trasmette informazioni su come stanno le cose, e non come un secchio, che si limita a contenere qualcosa. Così un'esperienza può risultare veridica o falsidica, come una credenza. Le esperienze si giudicano per accuratezza e rientrano nella famiglia delle credenze, non dei desideri, che non si valutano in questo modo.
+deep_from: idea
 image:
   key: 901571e0815f9bc57d2e3794.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.74
     y: 0.49
-  subject: Percezione
-deep: Secondo l'autrice, il contenuto di un'esperienza va pensato come un giornale, che trasmette informazioni su come stanno le cose, e non come un secchio, che si limita a contenere qualcosa. Così un'esperienza può risultare veridica o falsidica, come una credenza. Le esperienze si giudicano per accuratezza e rientrano nella famiglia delle credenze, non dei desideri, che non si valutano in questo modo.
-deep_from: idea
+  subject: Balestriglia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.018Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:The Wailing
   - en:Na Hong-jin
+deep: "Il ragionamento sposta la responsabilità del male dalla forza esterna ai limiti di chi agisce: non esiste un male assoluto fuori di noi, ma una distanza enorme tra ciò che sappiamo e ciò che l'universo contiene. Da questa ignoranza, che non è malvagità in sé, possono nascere distruzioni gravi, perché agire senza conoscere basta a produrle. È una tesi discutibile, ma chiara, e attribuisce il male più ai confini della conoscenza che a una natura cattiva."
+deep_from: idea
 image:
   key: 1d26978fd1f78264bfc23c26.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.54
     y: 0.35
   subject: Na Hong-jin
-deep: "Il ragionamento sposta la responsabilità del male dalla forza esterna ai limiti di chi agisce: non esiste un male assoluto fuori di noi, ma una distanza enorme tra ciò che sappiamo e ciò che l'universo contiene. Da questa ignoranza, che non è malvagità in sé, possono nascere distruzioni gravi, perché agire senza conoscere basta a produrle. È una tesi discutibile, ma chiara, e attribuisce il male più ai confini della conoscenza che a una natura cattiva."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.521Z

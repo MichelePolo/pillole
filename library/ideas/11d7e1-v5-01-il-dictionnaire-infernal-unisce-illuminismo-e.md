@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Dictionnaire Infernal
   - en:Jacques Collin de Plancy
+deep: "Un catalogo del diabolico scritto con lo spirito razionale del Settecento sembra una contraddizione in termini. Secondo Ed Simon, nel Dictionnaire infernal la contraddizione diventa un punto di forza: il rigore dei Lumi viene applicato alla materia occulta, e il risultato è un catalogo ordinato. Pensarlo come un'opera di riferimento richiede di accettare questa unione improbabile."
+deep_from: idea
 image:
   key: 6e3c85b0e63aa61f9f18b084.webp
   w: 347
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dictionnaireinfernal.jpg
   article: en:Dictionnaire Infernal
-  subject: Dizionario infernale
-deep: "Un catalogo del diabolico scritto con lo spirito razionale del Settecento sembra una contraddizione in termini. Secondo Ed Simon, nel Dictionnaire infernal la contraddizione diventa un punto di forza: il rigore dei Lumi viene applicato alla materia occulta, e il risultato è un catalogo ordinato. Pensarlo come un'opera di riferimento richiede di accettare questa unione improbabile."
-deep_from: idea
+  subject: Dizionario infernale di Collin de Plancy
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.260Z

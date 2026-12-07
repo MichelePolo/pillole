@@ -22,6 +22,8 @@ image_subjects:
   - en:Graham's conjecture
   - en:Modular arithmetic
   - en:Prime number
+deep: Con numeri positivi la questione si chiude da sola, perché ogni somma parziale è più grande della precedente. Nell'aritmetica modulo un primo questa crescita non c'è più, e le somme possono ricadere sugli stessi valori. Per questo la congettura, rimasta aperta per anni, mostra quanto possa cambiare una proprietà ovvia passando a un altro sistema. Il risultato copre insiemi molto piccoli, molto grandi e di taglia media.
+deep_from: idea
 image:
   key: 84f98c3c4da737c3fc43f732.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.6
-  subject: Aritmetica modulare
-deep: Con numeri positivi la questione si chiude da sola, perché ogni somma parziale è più grande della precedente. Nell'aritmetica modulo un primo questa crescita non c'è più, e le somme possono ricadere sugli stessi valori. Per questo la congettura, rimasta aperta per anni, mostra quanto possa cambiare una proprietà ovvia passando a un altro sistema. Il risultato copre insiemi molto piccoli, molto grandi e di taglia media.
-deep_from: idea
+  subject: Orologio come gruppo ciclico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.627Z

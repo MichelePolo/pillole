@@ -22,6 +22,8 @@ image_subjects:
   - en:Socratic method
   - en:Humanities
   - en:Critical thinking
+deep: "Il pensiero critico, nella descrizione di Franke, non consiste nel possedere molte nozioni ma nel saper formulare domande pertinenti. La differenza è concreta: chi ha imparato a chiedere prima di concludere cambia il modo in cui legge una notizia, un'istituzione o una decisione personale. Il richiamo a Socrate colloca questa abitudine in una tradizione molto antica, e la tesi che ne discende è che il metodo umanistico sia utile ben oltre l'università."
+deep_from: idea
 image:
   key: d0edef1db5938c2dc7e78084.webp
   w: 720
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.28
-  subject: Metodo socratico
-deep: "Il pensiero critico, nella descrizione di Franke, non consiste nel possedere molte nozioni ma nel saper formulare domande pertinenti. La differenza è concreta: chi ha imparato a chiedere prima di concludere cambia il modo in cui legge una notizia, un'istituzione o una decisione personale. Il richiamo a Socrate colloca questa abitudine in una tradizione molto antica, e la tesi che ne discende è che il metodo umanistico sia utile ben oltre l'università."
-deep_from: idea
+  subject: Alcibiade istruito da Socrate di Bacciarelli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.126Z

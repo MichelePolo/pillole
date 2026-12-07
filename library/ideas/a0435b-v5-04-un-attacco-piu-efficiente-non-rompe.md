@@ -25,6 +25,8 @@ image_subjects:
   - en:Post-quantum cryptography
   - en:Cryptanalysis
   - en:Cryptography
+deep: Distinguere il tipo di debolezza cambia il modo di valutare il rischio. Un attacco più rapido contro un algoritmo non lo rende inutilizzabile in blocco, e una falla in un'implementazione non prova che lo schema matematico sia fragile. Anche le soluzioni post-quantistiche non danno garanzie definitive, perché nuove scoperte matematiche restano possibili. Per questo conta che i sistemi siano progettati per poter cambiare algoritmo quando serve.
+deep_from: idea
 image:
   key: 778f59523acc8b6552206d4e.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyklometr.jpg
   article: en:Cryptanalysis
   bg: "#ffffff"
-  subject: Crittoanalisi
-deep: Distinguere il tipo di debolezza cambia il modo di valutare il rischio. Un attacco più rapido contro un algoritmo non lo rende inutilizzabile in blocco, e una falla in un'implementazione non prova che lo schema matematico sia fragile. Anche le soluzioni post-quantistiche non danno garanzie definitive, perché nuove scoperte matematiche restano possibili. Per questo conta che i sistemi siano progettati per poter cambiare algoritmo quando serve.
-deep_from: idea
+  subject: Ricostruzione del ciclometro
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.574Z

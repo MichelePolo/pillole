@@ -24,6 +24,8 @@ image_subjects:
   - it:Mito della caverna
   - en:Allegory of the cave
   - it:Realismo ingenuo
+deep: Se gli organi di senso servono alla sopravvivenza e non a restituire il mondo nella sua interezza, la percezione va trattata come un'interfaccia semplificata. Il problema nasce quando si scambia questa interfaccia per la cosa stessa, come accade nel realismo ingenuo. Platone aveva già descritto una situazione simile con i prigionieri della caverna, che prendono le ombre per la realtà. Il paragone mostra che l'errore riguarda il modo stesso in cui percepiamo.
+deep_from: idea
 image:
   key: 132d9a0f05cd91c1a25d8061.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:An_Illustration_of_The_Allegory_of_the_Cave,_from_Plato%E2%80%99s_Republic.jpg
   article: it:Mito della caverna
-  subject: Mito della caverna
-deep: Se gli organi di senso servono alla sopravvivenza e non a restituire il mondo nella sua interezza, la percezione va trattata come un'interfaccia semplificata. Il problema nasce quando si scambia questa interfaccia per la cosa stessa, come accade nel realismo ingenuo. Platone aveva già descritto una situazione simile con i prigionieri della caverna, che prendono le ombre per la realtà. Il paragone mostra che l'errore riguarda il modo stesso in cui percepiamo.
-deep_from: idea
+  subject: Illustrazione del mito della caverna
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

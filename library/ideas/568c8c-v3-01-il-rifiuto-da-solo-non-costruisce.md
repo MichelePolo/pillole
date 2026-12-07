@@ -22,6 +22,8 @@ image_subjects:
   - en:Protest
   - en:Anarchism
   - en:Occupy movement
+deep: "Un movimento nato dal no può avere una forza reale, ma non trova da solo un'identità. Nelle proteste non c'è un popolo, una classe o una nazione a tenere insieme le persone: il collante è soprattutto il rifiuto dell'organizzazione statale. Partire dalla negazione lascia però senza direzione. Per durare serve una base positiva, fatta di bisogni concreti e di legami costruiti nel tempo. Il rifiuto apre la strada, ma da solo non la riempie."
+deep_from: idea
 image:
   key: 454d3cf7b205e5cc44de4527.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.42
     y: 0.52
-  subject: Protesta
-deep: "Un movimento nato dal no può avere una forza reale, ma non trova da solo un'identità. Nelle proteste non c'è un popolo, una classe o una nazione a tenere insieme le persone: il collante è soprattutto il rifiuto dell'organizzazione statale. Partire dalla negazione lascia però senza direzione. Per durare serve una base positiva, fatta di bisogni concreti e di legami costruiti nel tempo. Il rifiuto apre la strada, ma da solo non la riempie."
-deep_from: idea
+  subject: Manifestazione contro Ahmadinejad a Rio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.902Z

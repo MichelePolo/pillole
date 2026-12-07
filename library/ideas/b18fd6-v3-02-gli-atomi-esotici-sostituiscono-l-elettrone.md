@@ -22,6 +22,8 @@ image_subjects:
   - en:Exotic atom
   - it:Muone
   - it:Atomo
+deep: In un atomo esotico l'elettrone è sostituito da una particella negativa più pesante, come un muone, un kaone o un antiprotone. Il muone ha una massa circa 207 volte quella dell'elettrone, quindi l'atomo si restringe molto rispetto a uno ordinario. Proprio questa compattezza rende l'atomo uno strumento per studiare la struttura interna del nucleo con grande precisione.
+deep_from: idea
 image:
   key: 76bc43bde6cbb21d0ce562e7.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:CMS_muon_chambers.jpg
   article: it:Muone
-  subject: Muone
-deep: In un atomo esotico l'elettrone è sostituito da una particella negativa più pesante, come un muone, un kaone o un antiprotone. Il muone ha una massa circa 207 volte quella dell'elettrone, quindi l'atomo si restringe molto rispetto a uno ordinario. Proprio questa compattezza rende l'atomo uno strumento per studiare la struttura interna del nucleo con grande precisione.
-deep_from: idea
+  subject: Camere per muoni del CMS
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

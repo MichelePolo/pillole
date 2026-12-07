@@ -22,6 +22,8 @@ image_subjects:
   - it:El Niño
   - it:Oscillazione meridionale
   - en:Southern Oscillation
+deep: "Dire che El Niño è un riscaldamento del Pacifico descrive solo la superficie di un fenomeno che coinvolge anche l'atmosfera. Quando la differenza di pressione tra est e ovest si attenua, gli alisei si indeboliscono e spingono l'acqua calda verso est: il mare si scalda come conseguenza. Per questo il legame con il clima di regioni lontane dal Pacifico tropicale si capisce soltanto guardando insieme oceano e atmosfera."
+deep_from: idea
 image:
   key: 2f6b1b9b7f19e032672b287a.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:1997_El_Nino_TOPEX.jpg
   article: it:El Niño
-  subject: El Niño
-deep: "Dire che El Niño è un riscaldamento del Pacifico descrive solo la superficie di un fenomeno che coinvolge anche l'atmosfera. Quando la differenza di pressione tra est e ovest si attenua, gli alisei si indeboliscono e spingono l'acqua calda verso est: il mare si scalda come conseguenza. Per questo il legame con il clima di regioni lontane dal Pacifico tropicale si capisce soltanto guardando insieme oceano e atmosfera."
-deep_from: idea
+  subject: El Niño nel 1997 visto dal satellite TOPEX
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.185Z

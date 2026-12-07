@@ -22,6 +22,8 @@ image_subjects:
   - it:Luciano Pavarotti
   - it:Una furtiva lagrima
   - it:Gaetano Donizetti
+deep: La voce di un cantante può cambiare molto nel tempo, senza che cambi ciò che intende dire. Nel caso di Pavarotti il timbro si fece più scuro e vellutato, eppure la tenerezza di «Una furtiva lagrima» restò riconoscibile per decenni. Il cantante la considerava un'occasione per raccontare un sentimento, e questo intento poteva sopravvivere al mutare della voce. Un'interpretazione, quindi, non si riduce allo strumento che la esegue.
+deep_from: idea
 image:
   key: da566cd8e715cb0c09dcb196.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.43
     y: 0.51
   subject: Luciano Pavarotti
-deep: La voce di un cantante può cambiare molto nel tempo, senza che cambi ciò che intende dire. Nel caso di Pavarotti il timbro si fece più scuro e vellutato, eppure la tenerezza di «Una furtiva lagrima» restò riconoscibile per decenni. Il cantante la considerava un'occasione per raccontare un sentimento, e questo intento poteva sopravvivere al mutare della voce. Un'interpretazione, quindi, non si riduce allo strumento che la esegue.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.202Z

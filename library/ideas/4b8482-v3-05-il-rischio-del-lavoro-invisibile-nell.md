@@ -26,6 +26,8 @@ image_subjects:
   - en:Automation
   - en:Unpaid labor
   - en:Labor economics
+deep: "Un compito automatizzato può nascondere il lavoro umano che lo rende possibile, e così i costi sembrano più bassi di quanto siano. La conseguenza emerge col tempo: quando il modello va fuori strada, non restano tecnici capaci di riportarlo in carreggiata. Perdere quelle persone significa perdere anche la competenza con cui si tutela l'ambiente che il lavoro sosteneva."
+deep_from: idea
 image:
   key: d9aff6eb40d64ddae9de4132.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
   article: en:Automation
-  subject: Automazione
-deep: "Un compito automatizzato può nascondere il lavoro umano che lo rende possibile, e così i costi sembrano più bassi di quanto siano. La conseguenza emerge col tempo: quando il modello va fuori strada, non restano tecnici capaci di riportarlo in carreggiata. Perdere quelle persone significa perdere anche la competenza con cui si tutela l'ambiente che il lavoro sosteneva."
-deep_from: idea
+  subject: Sala di controllo di una centrale elettrica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.306Z

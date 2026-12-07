@@ -24,6 +24,8 @@ image_subjects:
   - it:Toni Morrison
   - en:Toni Morrison
   - it:Scuola di Francoforte
+deep: Se la cultura viene difesa come patrimonio intoccabile, il critico si limita a custodirla. Leggere le contraddizioni di un'opera significa invece riconoscere che una cultura degna di questo nome vive della sua capacità di mettere in discussione se stessa. Davanti a un fatto di cronaca terribile, Morrison non si ferma alla condanna ma chiede come potesse essere pensato, e la critica passa dal giudizio alla comprensione.
+deep_from: idea
 image:
   key: 9b7e734583b25984f885ca02.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.49
     y: 0.45
   subject: Toni Morrison
-deep: Se la cultura viene difesa come patrimonio intoccabile, il critico si limita a custodirla. Leggere le contraddizioni di un'opera significa invece riconoscere che una cultura degna di questo nome vive della sua capacità di mettere in discussione se stessa. Davanti a un fatto di cronaca terribile, Morrison non si ferma alla condanna ma chiede come potesse essere pensato, e la critica passa dal giudizio alla comprensione.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.103Z

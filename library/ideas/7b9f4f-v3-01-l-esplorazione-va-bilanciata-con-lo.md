@@ -24,6 +24,8 @@ image_subjects:
   - en:Multi-armed bandit
   - en:Reinforcement learning
   - en:Exploration-exploitation dilemma
+deep: "Chi apprende per prove deve dosare il tempo tra usare ciò che sa e tentare strade nuove, perché fermarsi presto può intrappolarlo in una soluzione mediocre. Gli algoritmi attuali sfruttano già bene ciò che trovano, mentre la parte da migliorare resta l'esplorazione. La stessa dinamica si ritrova fuori dall'informatica: chi non prova alternative tende a restare con la prima soluzione decente trovata."
+deep_from: idea
 image:
   key: 9b682909740e73c8c657fafb.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg
   article: en:Multi-armed bandit
-  subject: Multi-armed bandit
-deep: "Chi apprende per prove deve dosare il tempo tra usare ciò che sa e tentare strade nuove, perché fermarsi presto può intrappolarlo in una soluzione mediocre. Gli algoritmi attuali sfruttano già bene ciò che trovano, mentre la parte da migliorare resta l'esplorazione. La stessa dinamica si ritrova fuori dall'informatica: chi non prova alternative tende a restare con la prima soluzione decente trovata."
-deep_from: idea
+  subject: Slot machine a Las Vegas
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.927Z

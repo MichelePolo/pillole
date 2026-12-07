@@ -22,6 +22,8 @@ image_subjects:
   - it:Aborto
   - it:Emozione
   - en:Sociology
+deep: Se ciò che si può dire con emozione dipende dal contesto, la vita affettiva di una comunità è anche una questione di regole condivise. Il termine di Vacarezza sposta l'attenzione dal sentimento privato a ciò che è riconosciuto come legittimo, e quindi modificabile. Nel caso dell'aborto, cambiare la posizione da cui si parla, dalla vittima alla fragilità, ha cambiato i confini di ciò che può essere detto in pubblico.
+deep_from: idea
 image:
   key: 10e55579f63b615a6f7d3f13.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.47
-  subject: Emozione
-deep: Se ciò che si può dire con emozione dipende dal contesto, la vita affettiva di una comunità è anche una questione di regole condivise. Il termine di Vacarezza sposta l'attenzione dal sentimento privato a ciò che è riconosciuto come legittimo, e quindi modificabile. Nel caso dell'aborto, cambiare la posizione da cui si parla, dalla vittima alla fragilità, ha cambiato i confini di ciò che può essere detto in pubblico.
-deep_from: idea
+  subject: Sedici volti che esprimono le passioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

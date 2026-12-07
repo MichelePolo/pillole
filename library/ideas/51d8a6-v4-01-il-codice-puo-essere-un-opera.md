@@ -22,6 +22,8 @@ image_subjects:
   - it:Redis
   - en:Salvatore Sanfilippo
   - it:Programmazione informatica
+deep: Se il codice è una forma espressiva, la cura della struttura e delle parole non è un lusso estetico ma parte del lavoro stesso. Chi lo considera solo uno strumento tende a valutarlo con il metro della funzione, e le scelte di forma finiscono rimandate o trascurate. Accettare di essere giudicati prima come artisti che come tecnici significa mettere la qualità del testo al centro.
+deep_from: idea
 image:
   key: b383689e589ed0f1b7497875.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
   article: it:Programmazione (informatica)
-  subject: Programmazione (informatica)
-deep: Se il codice è una forma espressiva, la cura della struttura e delle parole non è un lusso estetico ma parte del lavoro stesso. Chi lo considera solo uno strumento tende a valutarlo con il metro della funzione, e le scelte di forma finiscono rimandate o trascurate. Accettare di essere giudicati prima come artisti che come tecnici significa mettere la qualità del testo al centro.
-deep_from: idea
+  subject: Manuali di linguaggi di programmazione
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.419Z

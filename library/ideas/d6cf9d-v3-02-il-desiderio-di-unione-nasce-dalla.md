@@ -24,6 +24,8 @@ image_subjects:
   - it:Rādhā
   - it:Krishna
   - it:Roland Barthes
+deep: Nella letteratura indiana la distanza tra due corpi non è un vuoto da colmare una volta per tutte, ma il motore stesso del desiderio. Secondo l'autrice, come scrive Barthes, questa distanza può separare il devoto dal divino oppure ricordare che amante e amato restano due persone. Anche quando l'unione sembra vicina, lascia un residuo di tensione che non si scioglie del tutto.
+deep_from: idea
 image:
   key: 472292d6739ba1d5130efec5.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.4
     y: 0.37
-  subject: Rādhā
-deep: Nella letteratura indiana la distanza tra due corpi non è un vuoto da colmare una volta per tutte, ma il motore stesso del desiderio. Secondo l'autrice, come scrive Barthes, questa distanza può separare il devoto dal divino oppure ricordare che amante e amato restano due persone. Anche quando l'unione sembra vicina, lascia un residuo di tensione che non si scioglie del tutto.
-deep_from: idea
+  subject: Chhatri di Govardhan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.657Z

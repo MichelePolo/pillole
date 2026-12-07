@@ -24,6 +24,8 @@ image_subjects:
   - en:Neuroethics
   - en:Freedom of thought
   - it:Libertà di pensiero
+deep: "Un pensiero non espresso sembra al riparo da ogni controllo, eppure la privacy mentale sostiene che meriti protezione anche in assenza di una manifestazione. Ne discende che non essere costretti a rivelare ciò che si pensa, né essere puniti per questo, diventa una tutela autonoma. Le neurotecnologie rendono il rischio concreto: stati mentali potrebbero essere letti senza consapevolezza di chi li vive."
+deep_from: idea
 image:
   key: 1924e1e3bc979400543991b5.webp
   w: 350
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.43
     y: 0.36
-  subject: Neuroetica
-deep: "Un pensiero non espresso sembra al riparo da ogni controllo, eppure la privacy mentale sostiene che meriti protezione anche in assenza di una manifestazione. Ne discende che non essere costretti a rivelare ciò che si pensa, né essere puniti per questo, diventa una tutela autonoma. Le neurotecnologie rendono il rischio concreto: stati mentali potrebbero essere letti senza consapevolezza di chi li vive."
-deep_from: idea
+  subject: Stimolazione cerebrale profonda
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

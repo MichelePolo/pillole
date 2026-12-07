@@ -24,6 +24,8 @@ image_subjects:
   - it:Motore di ricerca
   - it:Google
   - it:Sergey Brin
+deep: Il problema non riguarda la malafede di qualche azienda, ma la struttura stessa del modello. Quando i ricavi vengono dagli annunci, chi paga ha un vantaggio sulla pertinenza, e il risultato più utile può finire più in basso. Il conflitto tra interessi è quindi incorporato nel sistema e si ripresenta anche con aziende ben intenzionate. Per capire un motore di ricerca conviene guardare ai suoi incentivi prima che alle intenzioni di chi lo gestisce.
+deep_from: idea
 image:
   key: 320ee707485c98247383c184.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Browser_e_motore_di_ricerca_Brave.png
   article: it:Motore di ricerca
-  subject: Motore di ricerca
-deep: Il problema non riguarda la malafede di qualche azienda, ma la struttura stessa del modello. Quando i ricavi vengono dagli annunci, chi paga ha un vantaggio sulla pertinenza, e il risultato più utile può finire più in basso. Il conflitto tra interessi è quindi incorporato nel sistema e si ripresenta anche con aziende ben intenzionate. Per capire un motore di ricerca conviene guardare ai suoi incentivi prima che alle intenzioni di chi lo gestisce.
-deep_from: idea
+  subject: Browser Brave e motore di ricerca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.436Z

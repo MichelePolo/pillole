@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Inflazione
   - it:Previdenza sociale
+deep: "Un anno di ritardo vuol dire che la rivalutazione arriva dopo il rincaro che dovrebbe compensare. Quando i prezzi salgono, il pensionato paga beni più cari con un adeguamento calcolato sui prezzi dell'anno prima. Lo scarto non segnala un errore del sistema: si accumula proprio nei periodi di inflazione crescente, quando la compensazione conta di più."
+deep_from: idea
 image:
   key: 36c64c33c70776c2de4ecec4.webp
   w: 700
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
-  subject: Inflazione
-deep: "Un anno di ritardo vuol dire che la rivalutazione arriva dopo il rincaro che dovrebbe compensare. Quando i prezzi salgono, il pensionato paga beni più cari con un adeguamento calcolato sui prezzi dell'anno prima. Lo scarto non segnala un errore del sistema: si accumula proprio nei periodi di inflazione crescente, quando la compensazione conta di più."
-deep_from: idea
+  subject: Tasso di crescita annuo dell'inflazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

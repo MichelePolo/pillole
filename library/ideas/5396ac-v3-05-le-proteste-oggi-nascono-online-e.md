@@ -22,6 +22,8 @@ quiz:
   a: Perché si basano su un'adesione etica e online, invece che sulla condivisione di luoghi di lavoro, di vita e di interessi concreti.
 image_subjects:
   - en:Slacktivism
+deep: Le mobilitazioni nascono spesso dallo shock di immagini viste online e solo in seguito si traducono in presenza fisica. Ne risultano movimenti più orizzontali e meno organizzati, forti per qualche mese e poi di nuovo sfumati. Fondati sull'adesione etica più che su interessi materiali condivisi, faticano a reggere un conflitto lungo e a produrre una leadership. La fragilità deriva dunque dalla base su cui poggiano.
+deep_from: idea
 image:
   key: e2ceb173a50b622a6028693b.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bot%C3%B3n_Me_gusta.svg
   article: en:Slacktivism
-  subject: Wikipedia:Proposte di trasferimento/Wikizionario/Slacktivism
-deep: Le mobilitazioni nascono spesso dallo shock di immagini viste online e solo in seguito si traducono in presenza fisica. Ne risultano movimenti più orizzontali e meno organizzati, forti per qualche mese e poi di nuovo sfumati. Fondati sull'adesione etica più che su interessi materiali condivisi, faticano a reggere un conflitto lungo e a produrre una leadership. La fragilità deriva dunque dalla base su cui poggiano.
-deep_from: idea
+  subject: Pulsante Mi piace di Facebook
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.010Z

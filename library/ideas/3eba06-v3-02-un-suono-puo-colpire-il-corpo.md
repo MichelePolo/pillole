@@ -24,6 +24,8 @@ image_subjects:
   - en:Smashing Pumpkins
   - en:Affect (psychology)
   - en:Affect theory
+deep: Alcune forze agiscono prima che la mente attribuisca loro un significato, come il sobbalzo involontario davanti a una porta che sbatte. Per descrivere questo livello precedente al pensiero, l'autore ricorre al concetto di affetto. Nelle canzoni malinconiche degli Smashing Pumpkins il desiderio struggente arriva all'ascoltatore prima di ogni notizia sulle opinioni del cantante. Per questo la musica può toccare persone diverse in modi che le dichiarazioni dell'artista non prevedono.
+deep_from: idea
 image:
   key: 387ab4ca8e8d612210ca0441.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.53
     y: 0.45
-  subject: The Smashing Pumpkins
-deep: Alcune forze agiscono prima che la mente attribuisca loro un significato, come il sobbalzo involontario davanti a una porta che sbatte. Per descrivere questo livello precedente al pensiero, l'autore ricorre al concetto di affetto. Nelle canzoni malinconiche degli Smashing Pumpkins il desiderio struggente arriva all'ascoltatore prima di ogni notizia sulle opinioni del cantante. Per questo la musica può toccare persone diverse in modi che le dichiarazioni dell'artista non prevedono.
-deep_from: idea
+  subject: The Smashing Pumpkins dal vivo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.041Z

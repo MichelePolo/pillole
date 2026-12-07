@@ -22,6 +22,8 @@ image_subjects:
   - it:Luminarie
   - it:Natale
   - it:Regno Unito
+deep: Le luci e gli addobbi, gesti minimi e familiari, possono trasformarsi in un giudizio sociale. Esporli in modo appariscente, in strada o davanti alla porta di casa, viene letto come un segnale della posizione di chi lo fa. Il disprezzo per la visibilità mostra quanto la distinzione di classe passi anche dai gusti più semplici, e quanto sia difficile sottrarsi a questo sguardo.
+deep_from: idea
 image:
   key: 6aa55e7b7a71964024315ebb.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Luminarias.jpg
   article: it:Luminaria
   bg: "#0b0402"
-  subject: Luminaria
-deep: Le luci e gli addobbi, gesti minimi e familiari, possono trasformarsi in un giudizio sociale. Esporli in modo appariscente, in strada o davanti alla porta di casa, viene letto come un segnale della posizione di chi lo fa. Il disprezzo per la visibilità mostra quanto la distinzione di classe passi anche dai gusti più semplici, e quanto sia difficile sottrarsi a questo sguardo.
-deep_from: idea
+  subject: Luminarie di Natale ad Albuquerque
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.191Z

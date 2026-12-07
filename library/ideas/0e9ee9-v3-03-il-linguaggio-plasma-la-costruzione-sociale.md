@@ -24,6 +24,8 @@ image_subjects:
   - it:Toni Morrison
   - en:Toni Morrison
   - it:Linguaggio
+deep: Se il linguaggio contribuisce continuamente a costruire la realtà sociale, allora decide che cosa appare normale, possibile o inconcepibile. Questo lo rende un terreno di contesa e non un mezzo neutro in cui far passare significati già pronti. L'intuizione, in Morrison, nasceva dall'esperienza vissuta prima che dalla teoria, e la letteratura che leggeva la confermava.
+deep_from: idea
 image:
   key: 4339e408da8089395b8ca556.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
   article: it:Linguaggio
-  subject: Linguaggio
-deep: Se il linguaggio contribuisce continuamente a costruire la realtà sociale, allora decide che cosa appare normale, possibile o inconcepibile. Questo lo rende un terreno di contesa e non un mezzo neutro in cui far passare significati già pronti. L'intuizione, in Morrison, nasceva dall'esperienza vissuta prima che dalla teoria, e la letteratura che leggeva la confermava.
-deep_from: idea
+  subject: Giocatore di pallone a Tepantitla
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

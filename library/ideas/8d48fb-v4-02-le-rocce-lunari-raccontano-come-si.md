@@ -21,6 +21,8 @@ image_subjects:
   - en:Martian Moons eXploration
   - it:Fobos (luna)
   - en:Phobos (moon)
+deep: "Una roccia porta con sé due storie: quella della sua formazione e quella delle trasformazioni successive. Distinguere un asteroide catturato da un materiale fuso da un impatto richiede di leggere insieme più indizi, come gli isotopi e la chimica, perché ciascun indizio preso da solo può trarre in inganno. Lo stesso dato può indicare origini diverse, e solo la combinazione restringe le possibilità."
+deep_from: idea
 image:
   key: 884a58fa686c124b67ba4e52.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:MMX-CG02.jpg
   article: en:Martian Moons eXploration
   bg: "#000000"
-  subject: Martian Moons Exploration
-deep: "Una roccia porta con sé due storie: quella della sua formazione e quella delle trasformazioni successive. Distinguere un asteroide catturato da un materiale fuso da un impatto richiede di leggere insieme più indizi, come gli isotopi e la chimica, perché ciascun indizio preso da solo può trarre in inganno. Lo stesso dato può indicare origini diverse, e solo la combinazione restringe le possibilità."
-deep_from: idea
+  subject: Rappresentazione della sonda MMX
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

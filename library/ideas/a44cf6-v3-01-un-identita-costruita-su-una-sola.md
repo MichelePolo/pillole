@@ -22,6 +22,8 @@ image_subjects:
   - en:Running
   - it:Corsa
   - en:Athlete
+deep: "Chi ha costruito tutta la propria identità intorno a un'attività vive una doppia perdita quando quell'attività finisce: cade il ruolo e con esso la rete di rapporti che lo sosteneva. La fragilità non deriva dalla passione, che può restare intensa, ma dalla mancanza di altri appoggi. Un infortunio diventa così una crisi personale oltre che fisica. Lo stesso vale per un atleta che non può più gareggiare, a qualunque livello, quando il sé e la competizione coincidono."
+deep_from: idea
 image:
   key: 19b0aca8126ebebc1c6edd41.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.45
     y: 0.16
-  subject: Corsa (sport)
-deep: "Chi ha costruito tutta la propria identità intorno a un'attività vive una doppia perdita quando quell'attività finisce: cade il ruolo e con esso la rete di rapporti che lo sosteneva. La fragilità non deriva dalla passione, che può restare intensa, ma dalla mancanza di altri appoggi. Un infortunio diventa così una crisi personale oltre che fisica. Lo stesso vale per un atleta che non può più gareggiare, a qualunque livello, quando il sé e la competizione coincidono."
-deep_from: idea
+  subject: Maratona di Londra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.920Z

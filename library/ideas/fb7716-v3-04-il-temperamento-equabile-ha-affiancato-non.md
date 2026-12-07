@@ -26,6 +26,8 @@ image_subjects:
   - it:Pianoforte
   - it:Clavicembalo
   - it:Organo (strumento musicale)
+deep: "Chi pensa che il temperamento equabile abbia reso superati gli altri sistemi dimentica che un organo o un clavicembalo suonano ancora in modo diverso da un pianoforte. Di conseguenza il carattere di una tonalità dipende anche dallo strumento su cui viene eseguita: in un brano per clavicembalo certi contrasti possono emergere con un colore che al pianoforte si appiattisce. Anche il violinista o il cantante, correggendo l'intonazione, tornano a un modo di sentire più antico."
+deep_from: idea
 image:
   key: 6463b0e07d3c5e088e4ba8e0.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Two_pianos_-_grand_piano_and_upright_piano.jpg
   article: it:Pianoforte
   bg: "#ffffff"
-  subject: Pianoforte
-deep: "Chi pensa che il temperamento equabile abbia reso superati gli altri sistemi dimentica che un organo o un clavicembalo suonano ancora in modo diverso da un pianoforte. Di conseguenza il carattere di una tonalità dipende anche dallo strumento su cui viene eseguita: in un brano per clavicembalo certi contrasti possono emergere con un colore che al pianoforte si appiattisce. Anche il violinista o il cantante, correggendo l'intonazione, tornano a un modo di sentire più antico."
-deep_from: idea
+  subject: Un pianoforte a coda e uno verticale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

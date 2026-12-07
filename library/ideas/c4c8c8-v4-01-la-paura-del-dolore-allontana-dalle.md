@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Pap test
   - en:Vaginal speculum
+deep: Il timore di sentire dolore porta alcune persone a rinviare o saltare lo screening, con un costo per la salute che si misura nelle occasioni perse di prevenzione. Un sondaggio britannico su tremila persone rileva che il 28 per cento di chi aveva saltato lo screening cervicale, o non l'aveva mai fatto, ammette di averlo evitato per questa paura. Il fastidio dello strumento diventa così un problema di prevenzione collettiva, non una faccenda privata.
+deep_from: idea
 image:
   key: 344032bb79a80780b3940aec.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   focus:
     x: 0.17
     y: 0.54
-  subject: Test di Papanicolaou
-deep: Il timore di sentire dolore porta alcune persone a rinviare o saltare lo screening, con un costo per la salute che si misura nelle occasioni perse di prevenzione. Un sondaggio britannico su tremila persone rileva che il 28 per cento di chi aveva saltato lo screening cervicale, o non l'aveva mai fatto, ammette di averlo evitato per questa paura. Il fastidio dello strumento diventa così un problema di prevenzione collettiva, non una faccenda privata.
-deep_from: idea
+  subject: Lesione intraepiteliale squamosa di alto grado
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.326Z

@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - it:Cristian Mungiu
   - en:Cristian Mungiu
+deep: Quando due verità si presentano come assolute, il conflitto non trova una sintesi che le contenga entrambe. La giustizia e il dovere religioso si scontrano e si annullano a vicenda, lasciando il problema aperto. La perdita colpisce soprattutto chi sta in mezzo, costretto a subire un assolutismo che si presenta come giusto da entrambe le parti.
+deep_from: idea
 image:
   key: 2d3d3f0cfbf40c3d9846ec63.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.49
     y: 0.38
   subject: Cristian Mungiu
-deep: Quando due verità si presentano come assolute, il conflitto non trova una sintesi che le contenga entrambe. La giustizia e il dovere religioso si scontrano e si annullano a vicenda, lasciando il problema aperto. La perdita colpisce soprattutto chi sta in mezzo, costretto a subire un assolutismo che si presenta come giusto da entrambe le parti.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.906Z

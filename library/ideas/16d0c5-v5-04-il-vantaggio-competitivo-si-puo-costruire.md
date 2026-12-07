@@ -26,6 +26,8 @@ image_subjects:
   - en:PA Semi
   - en:Apple Inc.
   - en:Chaebol
+deep: La tesi corregge l'idea che un'azienda possa soltanto sfruttare un vantaggio già esistente. Se un vantaggio si può costruire in un'area scelta, la domanda diventa dove investire e quanto. Apple, con l'acquisizione di PA Semi per 278 milioni di dollari, mostra una spesa modesta rispetto alle sue risorse. Anche i chaebol coreani, che producono in casa acciaio, componenti e navi, indicano che questa integrazione non appare come uno svantaggio.
+deep_from: idea
 image:
   key: 2e16e0d450733b9d7248c25d.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg
   article: en:Apple Inc.
-  subject: Apple
-deep: La tesi corregge l'idea che un'azienda possa soltanto sfruttare un vantaggio già esistente. Se un vantaggio si può costruire in un'area scelta, la domanda diventa dove investire e quanto. Apple, con l'acquisizione di PA Semi per 278 milioni di dollari, mostra una spesa modesta rispetto alle sue risorse. Anche i chaebol coreani, che producono in casa acciaio, componenti e navi, indicano che questa integrazione non appare come uno svantaggio.
-deep_from: idea
+  subject: Logo della Apple
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.202Z

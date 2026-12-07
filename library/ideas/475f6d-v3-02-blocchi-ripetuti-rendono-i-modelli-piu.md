@@ -22,6 +22,8 @@ image_subjects:
   - en:Residual neural network
   - en:Inception (deep learning architecture)
   - en:Neural architecture search
+deep: "Una cella ripetuta sposta la progettazione dal singolo livello alla regola che lo genera. Questo rende il modello più facile da adattare: cambiare la profondità significa cambiare un numero, non riscrivere l'architettura. Il vantaggio è pratico più che teorico, perché la stessa cella può accompagnare il modello quando cambiano i dati su cui lavorare, senza ridisegnare ogni livello da capo."
+deep_from: idea
 image:
   key: 65682375d898be3e0054ed38.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
   article: en:Residual neural network
   bg: "#ffffff"
-  subject: Rete neurale residuale
-deep: "Una cella ripetuta sposta la progettazione dal singolo livello alla regola che lo genera. Questo rende il modello più facile da adattare: cambiare la profondità significa cambiare un numero, non riscrivere l'architettura. Il vantaggio è pratico più che teorico, perché la stessa cella può accompagnare il modello quando cambiano i dati su cui lavorare, senza ridisegnare ogni livello da capo."
-deep_from: idea
+  subject: Schema di un blocco residuale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

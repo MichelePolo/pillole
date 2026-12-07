@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Quantum critical point
   - en:Quantum phase transition
+deep: "Nelle transizioni guidate dalla temperatura, come il congelamento dell'acqua, a fare la differenza è il calore. Al punto critico quantistico, invece, la soglia si raggiunge con campo magnetico, pressione o potenziale chimico, e le fluttuazioni si estendono a distanze sempre maggiori. Da qui la conseguenza: le descrizioni per quasiparticelle smettono spesso di funzionare, perché il sistema non si lascia più scomporre in componenti indipendenti."
+deep_from: idea
 image:
   key: 5d2b6b140c72034a3f344192.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:QuantumPhaseTransition.svg
   article: en:Quantum critical point
   bg: "#ffffff"
-  subject: Quantum critical point
-deep: "Nelle transizioni guidate dalla temperatura, come il congelamento dell'acqua, a fare la differenza è il calore. Al punto critico quantistico, invece, la soglia si raggiunge con campo magnetico, pressione o potenziale chimico, e le fluttuazioni si estendono a distanze sempre maggiori. Da qui la conseguenza: le descrizioni per quasiparticelle smettono spesso di funzionare, perché il sistema non si lascia più scomporre in componenti indipendenti."
-deep_from: idea
+  subject: Diagramma di una transizione di fase quantistica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.965Z

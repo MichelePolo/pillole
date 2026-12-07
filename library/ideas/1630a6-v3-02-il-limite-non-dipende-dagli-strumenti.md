@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Principio di indeterminazione di Heisenberg
   - en:Uncertainty principle
+deep: La conseguenza sta nel fatto che la dispersione dei valori appartiene al sistema e non alla procedura con cui lo si osserva. Un dato sparso non va quindi letto come rumore da eliminare con più cura, perché fa parte di ciò che il sistema è. Nella fisica precedente la stessa dispersione veniva attribuita a strumenti imperfetti e considerata risolvibile, e il cambio di prospettiva riguarda proprio questo passaggio.
+deep_from: idea
 image:
   key: 9d1e1fb4bd6de0c220bc2ba5.webp
   w: 497
@@ -36,9 +38,8 @@ image:
   focus:
     x: 0.54
     y: 0.31
-  subject: Principio di indeterminazione di Heisenberg
-deep: La conseguenza sta nel fatto che la dispersione dei valori appartiene al sistema e non alla procedura con cui lo si osserva. Un dato sparso non va quindi letto come rumore da eliminare con più cura, perché fa parte di ciò che il sistema è. Nella fisica precedente la stessa dispersione veniva attribuita a strumenti imperfetti e considerata risolvibile, e il cambio di prospettiva riguarda proprio questo passaggio.
-deep_from: idea
+  subject: Werner Karl Heisenberg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.125Z

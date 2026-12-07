@@ -22,6 +22,8 @@ image_subjects:
   - en:John Berger
   - it:John Berger
   - it:Medico
+deep: Ascoltare con attenzione, come si fa leggendo un buon romanzo, si trasferisce direttamente alla visita medica. Il romanzo tiene insieme il singolo e il generale, e il medico fa lo stesso quando passa dal racconto di un paziente alle generalizzazioni della biomedicina. Senza il primo passaggio, il secondo rischia di diventare un elenco di dati applicato a una persona che nessuno ha davvero ascoltato.
+deep_from: idea
 image:
   key: d408f055082c36e2c1dc0172.webp
   w: 544
@@ -34,8 +36,7 @@ image:
     x: 0.55
     y: 0.36
   subject: John Berger
-deep: Ascoltare con attenzione, come si fa leggendo un buon romanzo, si trasferisce direttamente alla visita medica. Il romanzo tiene insieme il singolo e il generale, e il medico fa lo stesso quando passa dal racconto di un paziente alle generalizzazioni della biomedicina. Senza il primo passaggio, il secondo rischia di diventare un elenco di dati applicato a una persona che nessuno ha davvero ascoltato.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.749Z

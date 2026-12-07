@@ -22,6 +22,8 @@ image_subjects:
   - it:Speranza
   - en:Hope
   - it:Mauro Sambi
+deep: "Se la speranza fosse garantita, non chiederebbe nulla a chi la pratica: sarebbe una previsione, non una scelta. È la sua fragilità a renderla un atto. Quando il buio si estende, nella vita di una persona malata come nella storia collettiva, è proprio l'assenza di fondamenti a renderla necessaria. Chi spera senza garanzie accetta il rischio di sbagliare, e in questo sta il suo peso."
+deep_from: idea
 image:
   key: bb47655b286a46f288c08bcf.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.29
-  subject: Speranza
-deep: "Se la speranza fosse garantita, non chiederebbe nulla a chi la pratica: sarebbe una previsione, non una scelta. È la sua fragilità a renderla un atto. Quando il buio si estende, nella vita di una persona malata come nella storia collettiva, è proprio l'assenza di fondamenti a renderla necessaria. Chi spera senza garanzie accetta il rischio di sbagliare, e in questo sta il suo peso."
-deep_from: idea
+  subject: Speranza di Ludwik Stasiak
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.079Z

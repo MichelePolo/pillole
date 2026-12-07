@@ -22,6 +22,8 @@ image_subjects:
   - en:Maya calendar
   - it:Calendario maya
   - en:Maya civilization
+deep: "Un ordine che appare naturale non richiede sorveglianza, perché nessuno pensa di doverlo discutere. Il calendario, costruito da persone, diventa per chi lo vive come l'aria che si respira, e proprio per questo resta stabile. Basta guardarlo dall'esterno per romperne l'effetto: riconoscere la mano umana nella sua costruzione è già l'inizio della sua crisi. Il testo applica la stessa logica alle tecnologie di oggi."
+deep_from: idea
 image:
   key: 119cc5a5b12ff7c5e2fcaf57.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Mayamap.png
   article: en:Maya civilization
-  subject: Maya
-deep: "Un ordine che appare naturale non richiede sorveglianza, perché nessuno pensa di doverlo discutere. Il calendario, costruito da persone, diventa per chi lo vive come l'aria che si respira, e proprio per questo resta stabile. Basta guardarlo dall'esterno per romperne l'effetto: riconoscere la mano umana nella sua costruzione è già l'inizio della sua crisi. Il testo applica la stessa logica alle tecnologie di oggi."
-deep_from: idea
+  subject: Mappa della civiltà maya
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.752Z

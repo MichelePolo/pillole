@@ -22,6 +22,8 @@ image_subjects:
   - it:Coriandolo
   - en:Coriander
   - it:Olfatto
+deep: "Persone diverse possono sentire lo stesso odore in modi diversi, e una parte della differenza è scritta nei geni. Il coriandolo è un esempio: per alcuni è un'erba fresca, per altri sa di sapone o di cimice. Anche il sentore animale della carne di maiale ha una componente genetica: chi ha versioni più sensibili del gene OR7D4 avverte l'androstenone come sgradevole anche a basse concentrazioni."
+deep_from: idea
 image:
   key: ad7a9b0a5d3d7fa9f2d46d10.webp
   w: 470
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg
   article: it:Coriandrum sativum
   bg: "#ffffff"
-  subject: Coriandrum sativum
-deep: "Persone diverse possono sentire lo stesso odore in modi diversi, e una parte della differenza è scritta nei geni. Il coriandolo è un esempio: per alcuni è un'erba fresca, per altri sa di sapone o di cimice. Anche il sentore animale della carne di maiale ha una componente genetica: chi ha versioni più sensibili del gene OR7D4 avverte l'androstenone come sgradevole anche a basse concentrazioni."
-deep_from: idea
+  subject: Coriandolo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.461Z

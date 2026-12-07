@@ -33,7 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
   article: en:Lean (proof assistant)
-  subject: Lean (assistente di prova)
+  subject: Logo di Lean
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.253Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Euler characteristic
   - en:Torus
   - en:Sphere
+deep: La caratteristica di Eulero si calcola contando vertici, spigoli e facce, e non cambia con la triangolazione scelta. Il taglia e incolla la lascia immutata, quindi può separare sfera e anello, che hanno valori 2 e 0. Una palla e un salvagente hanno forme che sembrano vicine, ma per questo invariante non sono trasformabili l'uno nell'altro. La caratteristica misura così qualcosa che l'aspetto non rivela.
+deep_from: idea
 image:
   key: 8ff303a2a5004522df80b7af.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tesseract_torus.png
   article: en:Torus
   bg: "#ffffff"
-  subject: Toro (geometria)
-deep: La caratteristica di Eulero si calcola contando vertici, spigoli e facce, e non cambia con la triangolazione scelta. Il taglia e incolla la lascia immutata, quindi può separare sfera e anello, che hanno valori 2 e 0. Una palla e un salvagente hanno forme che sembrano vicine, ma per questo invariante non sono trasformabili l'uno nell'altro. La caratteristica misura così qualcosa che l'aspetto non rivela.
-deep_from: idea
+  subject: Toro duale del tesseratto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

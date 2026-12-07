@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Lezioni americane
   - it:Italo Calvino
+deep: Le sei lezioni americane di Calvino, pubblicate postume, sono sei tentativi di definire che cosa la letteratura debba portare con sé nel nuovo secolo. Il loro ordine conta, perché ogni valore nasce da un tema concreto e da esempi molto diversi tra loro, dal Medioevo fino ai giorni nostri. La coerenza, rimasta senza il suo capitolo, mostra quanto il progetto fosse legato alla possibilità di tenere insieme pezzi lontani.
+deep_from: idea
 image:
   key: 412c9ee84853bf9589d29f71.webp
   w: 800
@@ -33,8 +35,7 @@ image:
     x: 0.52
     y: 0.52
   subject: Italo Calvino
-deep: Le sei lezioni americane di Calvino, pubblicate postume, sono sei tentativi di definire che cosa la letteratura debba portare con sé nel nuovo secolo. Il loro ordine conta, perché ogni valore nasce da un tema concreto e da esempi molto diversi tra loro, dal Medioevo fino ai giorni nostri. La coerenza, rimasta senza il suo capitolo, mostra quanto il progetto fosse legato alla possibilità di tenere insieme pezzi lontani.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:53.326Z

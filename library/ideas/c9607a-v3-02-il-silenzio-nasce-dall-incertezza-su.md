@@ -22,6 +22,8 @@ image_subjects:
   - it:Tasso (animale)
   - it:Riccio (animale)
   - it:Tè
+deep: Il silenzio diventa pesante quando lo si legge come un esito negativo. Nella scena del tè la visita sembra già un fallimento al tasso, prima ancora che la conversazione cominci. Se l'incontro non deve produrre nulla, il silenzio torna a essere una delle cose che possono accadere tra due persone, senza che qualcuno debba rimediare.
+deep_from: idea
 image:
   key: 8b2876c75595855df60ed13f.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Black_tea.jpg
   article: it:Tè
-  subject: Tè
-deep: Il silenzio diventa pesante quando lo si legge come un esito negativo. Nella scena del tè la visita sembra già un fallimento al tasso, prima ancora che la conversazione cominci. Se l'incontro non deve produrre nulla, il silenzio torna a essere una delle cose che possono accadere tra due persone, senza che qualcuno debba rimediare.
-deep_from: idea
+  subject: Tè nero
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.780Z

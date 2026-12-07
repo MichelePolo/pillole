@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Nemertea
   - en:Brain
+deep: Se il cervello si è formato come un centro unico prima di dividersi in parti, la specializzazione diventa un passaggio successivo e non il punto di partenza. Questo cambia il modo di leggere la storia dei sistemi nervosi, che di solito si immagina come un progresso verso regioni distinte. Il verme pantera a tre bande entra in questo quadro come forma intermedia, un'indicazione di come potrebbe essere andato il percorso.
+deep_from: idea
 image:
   key: 18a9bae4ea1038fb4fc5b988.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Nemertea_by_Joubin.jpg
   article: en:Nemertea
-  subject: Nemertea
-deep: Se il cervello si è formato come un centro unico prima di dividersi in parti, la specializzazione diventa un passaggio successivo e non il punto di partenza. Questo cambia il modo di leggere la storia dei sistemi nervosi, che di solito si immagina come un progresso verso regioni distinte. Il verme pantera a tre bande entra in questo quadro come forma intermedia, un'indicazione di come potrebbe essere andato il percorso.
-deep_from: idea
+  subject: Nemertini disegnati da Joubin
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.168Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Disturbo d'ansia
   - en:Anxiety disorder
   - en:Anxiety
+deep: "La distinzione non sta nei sintomi in sé, che tutti conosciamo, ma nella loro persistenza: nel disturbo clinico restano intensi anche quando la minaccia è cessata, come se il sistema nervoso restasse in allerta o si attivasse senza motivo chiaro. Secondo la psicologa Elena Touroni, se questo schema dura sei mesi o più, vale la pena valutare seriamente un disturbo d'ansia."
+deep_from: idea
 image:
   key: 010eb9e9f58ca68870ee4a25.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.67
     y: 0.74
-  subject: Disturbo d'ansia
-deep: "La distinzione non sta nei sintomi in sé, che tutti conosciamo, ma nella loro persistenza: nel disturbo clinico restano intensi anche quando la minaccia è cessata, come se il sistema nervoso restasse in allerta o si attivasse senza motivo chiaro. Secondo la psicologa Elena Touroni, se questo schema dura sei mesi o più, vale la pena valutare seriamente un disturbo d'ansia."
-deep_from: idea
+  subject: L'ansia di Edvard Munch
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

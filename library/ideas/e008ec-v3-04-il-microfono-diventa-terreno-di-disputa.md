@@ -22,6 +22,8 @@ image_subjects:
   - it:Fazzoletto verde
   - it:Aborto
   - it:Microfono
+deep: "Un oggetto apparentemente tecnico può diventare il punto in cui si scontrano posizioni diverse. In quei dibattiti il microfono non era neutro: chi ne aveva accesso poteva far arrivare la propria voce più lontano. Il fazzoletto verde annodato all'asta mostra come l'arte possa trasformare lo strumento in un simbolo condiviso. Il passaggio di un solo microfono tra artiste affermate e voci giovani, spesso estranee tra loro, indica dove nasce la solidarietà."
+deep_from: idea
 image:
   key: c40b2b1e5f7efcb1eb7b201b.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Various-microphones.JPG
   article: it:Microfono
   bg: "#ffffff"
-  subject: Microfono
-deep: "Un oggetto apparentemente tecnico può diventare il punto in cui si scontrano posizioni diverse. In quei dibattiti il microfono non era neutro: chi ne aveva accesso poteva far arrivare la propria voce più lontano. Il fazzoletto verde annodato all'asta mostra come l'arte possa trasformare lo strumento in un simbolo condiviso. Il passaggio di un solo microfono tra artiste affermate e voci giovani, spesso estranee tra loro, indica dove nasce la solidarietà."
-deep_from: idea
+  subject: Diversi tipi di microfono
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.109Z

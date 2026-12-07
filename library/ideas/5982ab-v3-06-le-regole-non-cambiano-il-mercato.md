@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Network effect
   - en:Antitrust law
+deep: "Una regola arriva utile solo finché il mercato è ancora in movimento. Quando gli effetti di rete hanno già consolidato una posizione, uno strumento come una schermata di scelta introdotta con anni di ritardo cambia poco, perché gli utenti hanno già abitudini e il vantaggio è già assorbito. Il tempo diventa quindi parte del rimedio: ogni anno di attesa riduce la capacità dell'intervento di incidere sull'equilibrio."
+deep_from: idea
 image:
   key: 039875ff5783f0198f167278.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg
   article: en:Network effect
   bg: "#ffffff"
-  subject: Economie di rete
-deep: "Una regola arriva utile solo finché il mercato è ancora in movimento. Quando gli effetti di rete hanno già consolidato una posizione, uno strumento come una schermata di scelta introdotta con anni di ritardo cambia poco, perché gli utenti hanno già abitudini e il vantaggio è già assorbito. Il tempo diventa quindi parte del rimedio: ogni anno di attesa riduce la capacità dell'intervento di incidere sull'equilibrio."
-deep_from: idea
+  subject: Schema dell'effetto di rete
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.554Z

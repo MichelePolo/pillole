@@ -26,6 +26,8 @@ image_subjects:
   - en:Benchmark (computing)
   - it:Benchmark
   - en:Central processing unit
+deep: Quando le letture non dipendono l'una dall'altra, la CPU le esegue in parallelo e il tempo misurato è una media di accessi sovrapposti, non il tempo di un singolo accesso. Per ottenere la latenza serve una catena di dipendenze che obblighi ogni lettura ad aspettare la precedente. Il codice va quindi letto riga per riga, perché un benchmark può avere un titolo impeccabile e misurare un'altra grandezza. Una tabella di risultati, da sola, non rivela questo scarto.
+deep_from: idea
 image:
   key: 00602703c8471284057dfedf.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg
   article: en:Central processing unit
   bg: "#e2e3e3"
-  subject: CPU
-deep: Quando le letture non dipendono l'una dall'altra, la CPU le esegue in parallelo e il tempo misurato è una media di accessi sovrapposti, non il tempo di un singolo accesso. Per ottenere la latenza serve una catena di dipendenze che obblighi ogni lettura ad aspettare la precedente. Il codice va quindi letto riga per riga, perché un benchmark può avere un titolo impeccabile e misurare un'altra grandezza. Una tabella di risultati, da sola, non rivela questo scarto.
-deep_from: idea
+  subject: Processore Intel Core i9
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.761Z

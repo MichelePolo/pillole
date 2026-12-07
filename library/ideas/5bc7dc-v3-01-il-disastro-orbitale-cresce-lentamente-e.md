@@ -22,6 +22,8 @@ image_subjects:
   - en:Kessler syndrome
   - it:Detriti spaziali
   - en:Low Earth orbit
+deep: Il rischio orbitale non appare come un crollo visibile, ma come un accumulo che può restare nascosto per decenni. Poiché a quelle quote l'aria è troppo rada per frenare un frammento, ogni detrito resta in orbita e si somma ai precedenti. Per questo, una volta innescata la reazione, fermarla diventa difficile, anche se i singoli eventi sembrano trascurabili presi uno per uno.
+deep_from: idea
 image:
   key: fdeb7cb2cf578980b4adadb0.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
   article: en:Kessler syndrome
   bg: "#000000"
-  subject: Sindrome di Kessler
-deep: Il rischio orbitale non appare come un crollo visibile, ma come un accumulo che può restare nascosto per decenni. Poiché a quelle quote l'aria è troppo rada per frenare un frammento, ogni detrito resta in orbita e si somma ai precedenti. Per questo, una volta innescata la reazione, fermarla diventa difficile, anche se i singoli eventi sembrano trascurabili presi uno per uno.
-deep_from: idea
+  subject: Detriti orbitali attorno alla Terra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.670Z

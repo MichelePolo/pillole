@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Ipertensione arteriosa
   - en:Hypertension
+deep: Se l'ipertensione essenziale differisce dalla normalità per quantità e non per natura, la malattia non è una soglia netta ma un punto su una scala continua. Il ragionamento medico, abituato a distinguere presente e assente, fatica ad accettarlo, eppure la stessa prospettiva si è rivelata utile per il cancro e per il rischio di ictus e infarto legato alla pressione. La classificazione, quindi, dovrebbe descrivere gradi oltre che categorie.
+deep_from: idea
 image:
   key: 685acec66a7019273a5c6cfb.webp
   w: 542
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CM-3410-3420.jpg
   article: it:Ipertensione arteriosa
   bg: "#ffffff"
-  subject: Ipertensione arteriosa
-deep: Se l'ipertensione essenziale differisce dalla normalità per quantità e non per natura, la malattia non è una soglia netta ma un punto su una scala continua. Il ragionamento medico, abituato a distinguere presente e assente, fatica ad accettarlo, eppure la stessa prospettiva si è rivelata utile per il cancro e per il rischio di ictus e infarto legato alla pressione. La classificazione, quindi, dovrebbe descrivere gradi oltre che categorie.
-deep_from: idea
+  subject: Sfigmomanometro palmare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.438Z

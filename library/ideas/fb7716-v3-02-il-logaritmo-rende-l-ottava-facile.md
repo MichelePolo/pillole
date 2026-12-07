@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Logaritmo
   - en:Equal temperament
+deep: Quando gli intervalli si sommano invece di moltiplicarsi, l'ottava diventa un numero da spartire con una semplice divisione. Chi ha imparato la suddivisione come estrazione di radici dodicesime si trova davanti un procedimento più elementare. Il cambio di misura non modifica la musica, ma rende evidente perché la scala equabile sia concettualmente più semplice da costruire.
+deep_from: idea
 image:
   key: b43fed5f771a430acb4c40ba.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Binary_logarithm_plot_with_ticks.svg
   article: it:Logaritmo
   bg: "#ffffff"
-  subject: Logaritmo
-deep: Quando gli intervalli si sommano invece di moltiplicarsi, l'ottava diventa un numero da spartire con una semplice divisione. Chi ha imparato la suddivisione come estrazione di radici dodicesime si trova davanti un procedimento più elementare. Il cambio di misura non modifica la musica, ma rende evidente perché la scala equabile sia concettualmente più semplice da costruire.
-deep_from: idea
+  subject: Grafico del logaritmo binario
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.961Z

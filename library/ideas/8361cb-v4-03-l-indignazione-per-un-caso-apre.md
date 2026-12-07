@@ -22,6 +22,8 @@ image_subjects:
   - it:Ida B. Wells
   - it:Linciaggio
   - it:Linciaggio di New Orleans del 1891
+deep: Un'indignazione già accesa, come quella seguita al caso di New Orleans, rende il pubblico più disposto ad ascoltare altri episodi. Ida B. Wells, durante i viaggi in Scozia e Inghilterra, usò quella sensibilità per includere le vittime afroamericane, che fino ad allora attiravano poca attenzione. Secondo Seguin e Nardin, un caso noto può diventare la leva per portare alla luce casi simili rimasti nell'ombra.
+deep_from: idea
 image:
   key: 81d84e0b780d1c915e8a9909.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.47
     y: 0.34
   subject: Ida B. Wells
-deep: Un'indignazione già accesa, come quella seguita al caso di New Orleans, rende il pubblico più disposto ad ascoltare altri episodi. Ida B. Wells, durante i viaggi in Scozia e Inghilterra, usò quella sensibilità per includere le vittime afroamericane, che fino ad allora attiravano poca attenzione. Secondo Seguin e Nardin, un caso noto può diventare la leva per portare alla luce casi simili rimasti nell'ombra.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.306Z

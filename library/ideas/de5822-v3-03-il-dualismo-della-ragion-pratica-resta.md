@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Henry Sidgwick
   - en:The Methods of Ethics
+deep: Quando la prudenza e la benevolenza tirano in direzioni opposte, la ragione pratica non trova un criterio che le metta d'accordo. Il risultato è che perde la sua forza di guida. Le due risposte consolatorie, la ricompensa oltre la vita e l'evoluzione, presuppongono che il conflitto non ci sia, quindi non lo risolvono davvero.
+deep_from: idea
 image:
   key: d18db13df99dcb80b24c0a4b.webp
   w: 800
@@ -33,8 +35,7 @@ image:
     x: 0.47
     y: 0.42
   subject: Henry Sidgwick
-deep: Quando la prudenza e la benevolenza tirano in direzioni opposte, la ragione pratica non trova un criterio che le metta d'accordo. Il risultato è che perde la sua forza di guida. Le due risposte consolatorie, la ricompensa oltre la vita e l'evoluzione, presuppongono che il conflitto non ci sia, quindi non lo risolvono davvero.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.165Z

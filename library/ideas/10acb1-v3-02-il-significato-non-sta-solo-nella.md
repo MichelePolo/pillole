@@ -23,6 +23,8 @@ image_subjects:
   - en:Twin Earth
   - en:Hilary Putnam
   - en:Semantic externalism
+deep: Nell'argomento di Putnam, due gemelli internamente identici possono riferirsi a sostanze diverse, come H2O e XYZ, perché il riferimento dei termini per specie naturali dipende da una struttura microscopica che il parlante può ignorare. Ne segue che le proprietà intrinseche non bastano a fissare ciò che un termine designa. La conseguenza riguarda anche i contenuti mentali, non soltanto le parole. Il significato, in questo quadro, non è interamente dentro la testa.
+deep_from: idea
 image:
   key: cf8ebdafc6cfbf8020ea80c5.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.48
     y: 0.35
   subject: Hilary Putnam
-deep: Nell'argomento di Putnam, due gemelli internamente identici possono riferirsi a sostanze diverse, come H2O e XYZ, perché il riferimento dei termini per specie naturali dipende da una struttura microscopica che il parlante può ignorare. Ne segue che le proprietà intrinseche non bastano a fissare ciò che un termine designa. La conseguenza riguarda anche i contenuti mentali, non soltanto le parole. Il significato, in questo quadro, non è interamente dentro la testa.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.695Z

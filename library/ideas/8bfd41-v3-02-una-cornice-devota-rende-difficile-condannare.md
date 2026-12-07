@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Ars notoria
   - en:Angel
+deep: "Una promessa di sapere sarebbe stata sospetta da sola, ma il testo si presentava come preghiera. Le parole incomprensibili erano spiegate come lingue antiche, e il fine dichiarato era il contatto con gli angeli. Questo lo collocava dalla parte della fede, lontano dalla magia dichiarata, e proprio per questo rendeva scomodo condannarlo: colpirlo voleva dire mettere in dubbio una pietà dichiarata."
+deep_from: idea
 image:
   key: a403c80d997e63a150ef5dea.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.48
     y: 0.15
-  subject: Angelo
-deep: "Una promessa di sapere sarebbe stata sospetta da sola, ma il testo si presentava come preghiera. Le parole incomprensibili erano spiegate come lingue antiche, e il fine dichiarato era il contatto con gli angeli. Questo lo collocava dalla parte della fede, lontano dalla magia dichiarata, e proprio per questo rendeva scomodo condannarlo: colpirlo voleva dire mettere in dubbio una pietà dichiarata."
-deep_from: idea
+  subject: Angelo dell'Annunciazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

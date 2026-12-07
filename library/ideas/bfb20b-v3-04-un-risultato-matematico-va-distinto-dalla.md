@@ -22,6 +22,8 @@ quiz:
   a: Perché serve la verifica indipendente, la peer review e il vaglio della comunità scientifica.
 image_subjects:
   - en:Peer review
+deep: Un risultato matematico diventa parte del sapere scientifico solo dopo un percorso di controllo che coinvolge più persone. Il giudizio di chi lo legge può individuare un errore, ma non esaurisce la verifica, perché bisogna accertare anche in quali condizioni il risultato vale. La formalizzazione al computer riduce il rischio di sviste nei passaggi, pur lasciando aperta la questione del significato e del contesto. Due controlli diversi, quindi, rispondono a domande diverse.
+deep_from: idea
 image:
   key: 670b333d2bd87cc0495237a8.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.36
     y: 0.14
-  subject: Revisione paritaria
-deep: Un risultato matematico diventa parte del sapere scientifico solo dopo un percorso di controllo che coinvolge più persone. Il giudizio di chi lo legge può individuare un errore, ma non esaurisce la verifica, perché bisogna accertare anche in quali condizioni il risultato vale. La formalizzazione al computer riduce il rischio di sviste nei passaggi, pur lasciando aperta la questione del significato e del contesto. Due controlli diversi, quindi, rispondono a domande diverse.
-deep_from: idea
+  subject: Revisore che valuta una domanda di finanziamento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.234Z

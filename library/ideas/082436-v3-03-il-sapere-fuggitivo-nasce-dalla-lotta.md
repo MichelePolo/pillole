@@ -24,6 +24,8 @@ image_subjects:
   - en:Frederick Douglass
   - it:Frederick Douglass
   - it:Alfabetizzazione
+deep: "Insegnare a leggere a chi è escluso dalla lettura mette in circolo una capacità che nessun divieto riesce poi a riprendersi. Il padrone di Douglass lo intuiva: chi legge può scrivere, e chi scrive può andarsene. Per questo la scuola nascosta non è un ripiego, ma una forma di resistenza che riappare in luoghi diversi."
+deep_from: idea
 image:
   key: 6a6f72c049bccd50baf4f663.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.46
     y: 0.33
   subject: Frederick Douglass
-deep: "Insegnare a leggere a chi è escluso dalla lettura mette in circolo una capacità che nessun divieto riesce poi a riprendersi. Il padrone di Douglass lo intuiva: chi legge può scrivere, e chi scrive può andarsene. Per questo la scuola nascosta non è un ripiego, ma una forma di resistenza che riappare in luoghi diversi."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.349Z

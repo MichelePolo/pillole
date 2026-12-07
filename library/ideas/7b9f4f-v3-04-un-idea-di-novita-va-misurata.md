@@ -24,6 +24,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:Hash function
   - en:Density estimation
+deep: Quando gli stati sono continui o ad alta dimensione, contare le visite smette di funzionare, perché quasi nessuno stato risulta mai visto prima. Il conteggio va allora sostituito con una stima, uno pseudo-conteggio ottenuto da un modello di densità o da funzioni hash che raggruppano stati simili. In questo modo anche uno stato mai incontrato riceve un valore di novità significativo, invece di essere trattato come del tutto sconosciuto.
+deep_from: idea
 image:
   key: 82dbcbbaf5058a120976e46a.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hash_table_4_1_1_0_0_1_0_LL.svg
   article: en:Hash function
   bg: "#ffffff"
-  subject: Funzione di hash
-deep: Quando gli stati sono continui o ad alta dimensione, contare le visite smette di funzionare, perché quasi nessuno stato risulta mai visto prima. Il conteggio va allora sostituito con una stima, uno pseudo-conteggio ottenuto da un modello di densità o da funzioni hash che raggruppano stati simili. In questo modo anche uno stato mai incontrato riceve un valore di novità significativo, invece di essere trattato come del tutto sconosciuto.
-deep_from: idea
+  subject: Schema di una funzione di hash
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.930Z

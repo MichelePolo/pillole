@@ -22,6 +22,8 @@ image_subjects:
   - it:Guerra dei contadini tedesca
   - it:Battaglia di Frankenhausen
   - it:Riforma protestante
+deep: Quando una rivolta mette in discussione l'ordine sociale, le differenze teologiche perdono peso davanti a un nemico comune. Cattolici e luterani, che fino a quel momento si erano contrapposti, si trovarono dalla stessa parte nella repressione dei contadini. Il risultato fu che i principi recuperarono il controllo, spesso imponendo condizioni più pesanti di prima. La vittoria militare fu quindi anche l'occasione per riorganizzare il potere.
+deep_from: idea
 image:
   key: a6655f381b4d714ef325e6d1.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bundschuhfahne_Holzschnitt_1539_Petrarcas_Trostspiegel.jpg
   article: it:Battaglia di Frankenhausen
-  subject: Battaglia di Frankenhausen
-deep: Quando una rivolta mette in discussione l'ordine sociale, le differenze teologiche perdono peso davanti a un nemico comune. Cattolici e luterani, che fino a quel momento si erano contrapposti, si trovarono dalla stessa parte nella repressione dei contadini. Il risultato fu che i principi recuperarono il controllo, spesso imponendo condizioni più pesanti di prima. La vittoria militare fu quindi anche l'occasione per riorganizzare il potere.
-deep_from: idea
+  subject: Contadini ribelli circondano un cavaliere
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.477Z

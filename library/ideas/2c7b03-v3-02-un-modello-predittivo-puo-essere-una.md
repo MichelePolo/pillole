@@ -24,6 +24,8 @@ image_subjects:
   - en:Brain-computer interface
   - it:Cervello umano
   - en:Human brain
+deep: "Il nodo sta nel significato di capire. Una simulazione che riproduce l'attività neurale potrebbe prevedere bene senza spiegare perché il sistema si comporta così, e a quel punto avremmo due oggetti opachi invece di uno. La riuscita tecnica del modello non chiude quindi la questione: sposta il problema dalla realtà alla copia, che può restare altrettanto difficile da leggere."
+deep_from: idea
 image:
   key: 3d38036ce4ee228cc10e18c8.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Photograph-by-mikeCaiChen.jpg
   article: en:Brain–computer interface
-  subject: Interfaccia neurale
-deep: "Il nodo sta nel significato di capire. Una simulazione che riproduce l'attività neurale potrebbe prevedere bene senza spiegare perché il sistema si comporta così, e a quel punto avremmo due oggetti opachi invece di uno. La riuscita tecnica del modello non chiude quindi la questione: sposta il problema dalla realtà alla copia, che può restare altrettanto difficile da leggere."
-deep_from: idea
+  subject: Eddie Chang prepara un impianto cerebrale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.353Z

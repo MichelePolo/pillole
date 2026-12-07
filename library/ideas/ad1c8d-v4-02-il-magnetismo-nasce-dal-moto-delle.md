@@ -22,6 +22,8 @@ image_subjects:
   - en:Electromagnet
   - en:Magnet
   - en:Plasma (physics)
+deep: Se il magnetismo fosse soltanto un effetto dell'ordine, il caos di un plasma dovrebbe restarne privo. Invece la corrente elettrica basta a generare un campo, qualunque sia lo stato delle particelle che la trasportano. Chi associa magnetismo e ordine pensa alle calamite e dimentica l'elettromagnete, dove una corrente crea il campo senza bisogno che le cariche siano allineate.
+deep_from: idea
 image:
   key: bb1b23b51b3e17d9a7fb3240.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Electromagnet-with-9V-battery.jpg
   article: en:Electromagnet
   bg: "#f5f4f2"
-  subject: Elettromagnete
-deep: Se il magnetismo fosse soltanto un effetto dell'ordine, il caos di un plasma dovrebbe restarne privo. Invece la corrente elettrica basta a generare un campo, qualunque sia lo stato delle particelle che la trasportano. Chi associa magnetismo e ordine pensa alle calamite e dimentica l'elettromagnete, dove una corrente crea il campo senza bisogno che le cariche siano allineate.
-deep_from: idea
+  subject: Elettromagnete artigianale con batteria da 9 V
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

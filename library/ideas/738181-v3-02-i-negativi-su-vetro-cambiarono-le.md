@@ -22,6 +22,8 @@ image_subjects:
   - en:Lantern slide
   - en:Magic lantern
   - en:Daguerreotype
+deep: "Il passaggio dalle immagini dipinte a quelle fotografate ha un peso preciso: il vetro negativo permetteva di riprodurre fotografie invece di affidarsi alla mano del pittore. Prima, le diapositive per lanterna magica si facevano soprattutto a mano o con stampe per trasferimento, con limiti evidenti. Il processo hyalotype, brevettato nel 1850, aprì la strada a immagini più fedeli e più ricche di possibilità."
+deep_from: idea
 image:
   key: 328056d18a6d5f376a9c7ddd.webp
   w: 800
@@ -31,8 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg
   article: en:Magic lantern
   subject: Lanterna magica
-deep: "Il passaggio dalle immagini dipinte a quelle fotografate ha un peso preciso: il vetro negativo permetteva di riprodurre fotografie invece di affidarsi alla mano del pittore. Prima, le diapositive per lanterna magica si facevano soprattutto a mano o con stampe per trasferimento, con limiti evidenti. Il processo hyalotype, brevettato nel 1850, aprì la strada a immagini più fedeli e più ricche di possibilità."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.192Z

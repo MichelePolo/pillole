@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Lingua zulu
   - it:Zulu
+deep: Usare parole zulu per le identità di genere diverse, comprese quelle nate come insulti, colloca queste identità dentro un quadro che non è coloniale. Riprendere un termine offensivo toglie a chi lo usava per umiliare la possibilità di farne un'arma. La tesi degli autori è che la lingua tradizionale contenga modi di pensare sesso e genere diversi da quelli arrivati con il colonialismo, e che quei modi possano essere recuperati.
+deep_from: idea
 image:
   key: 2e49f8ac2b333eb97659852c.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:South_Africa_2001_Zulu_speakers_proportion_map.svg
   article: it:Lingua zulu
-  subject: Lingua zulu
-deep: Usare parole zulu per le identità di genere diverse, comprese quelle nate come insulti, colloca queste identità dentro un quadro che non è coloniale. Riprendere un termine offensivo toglie a chi lo usava per umiliare la possibilità di farne un'arma. La tesi degli autori è che la lingua tradizionale contenga modi di pensare sesso e genere diversi da quelli arrivati con il colonialismo, e che quei modi possano essere recuperati.
-deep_from: idea
+  subject: Mappa dei parlanti zulu in Sudafrica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.913Z

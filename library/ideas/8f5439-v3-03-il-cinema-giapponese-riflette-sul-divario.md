@@ -22,6 +22,8 @@ image_subjects:
   - it:Viaggio a Tokyo
   - en:Tokyo Story
   - it:Yasujirō Ozu
+deep: "Il dopoguerra spinse molti verso Tokyo, mentre le campagne restavano quasi immutate: da qui una distanza che il cinema giapponese ha osservato più volte. Il tema, dunque, non è una moda ma una conseguenza di quella trasformazione. Il confronto tra centro e periferia diventa così un modo per leggere un paese che cambia a velocità diverse."
+deep_from: idea
 image:
   key: 9c29ede06496b1f1c4b74b7f.webp
   w: 551
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.45
     y: 0.42
-  subject: Viaggio a Tokyo
-deep: "Il dopoguerra spinse molti verso Tokyo, mentre le campagne restavano quasi immutate: da qui una distanza che il cinema giapponese ha osservato più volte. Il tema, dunque, non è una moda ma una conseguenza di quella trasformazione. Il confronto tra centro e periferia diventa così un modo per leggere un paese che cambia a velocità diverse."
-deep_from: idea
+  subject: Manifesto di Viaggio a Tokyo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.936Z

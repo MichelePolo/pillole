@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Product recall
   - en:Proportionality (law)
+deep: Quando una norma si applica anche ai prodotti già in commercio, ritirarli o distruggerli può creare nuovi rifiuti, lo stesso danno che la norma vuole evitare. Il principio di proporzionalità chiede di preferire la correzione alla sanzione, e di considerare irragionevole ogni intervento con costi eccessivi o danni ambientali inutili. Un obiettivo ambientale va perseguito senza generare effetti opposti, e ogni misura va giudicata per le sue conseguenze.
+deep_from: idea
 image:
   key: 60dea03e4571d7145dc7bc7d.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Auto_fire_Vallejo_1.jpg
   article: en:Product recall
-  subject: Product recall
-deep: Quando una norma si applica anche ai prodotti già in commercio, ritirarli o distruggerli può creare nuovi rifiuti, lo stesso danno che la norma vuole evitare. Il principio di proporzionalità chiede di preferire la correzione alla sanzione, e di considerare irragionevole ogni intervento con costi eccessivi o danni ambientali inutili. Un obiettivo ambientale va perseguito senza generare effetti opposti, e ogni misura va giudicata per le sue conseguenze.
-deep_from: idea
+  subject: Automobile in fiamme in un parcheggio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.483Z

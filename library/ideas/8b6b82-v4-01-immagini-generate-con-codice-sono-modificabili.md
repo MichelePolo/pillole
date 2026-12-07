@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Scalable Vector Graphics
   - it:Scalable Vector Graphics
+deep: "Quando un'immagine esiste come struttura di elementi, correggere un dettaglio significa toccare una riga o un singolo oggetto, mentre in una bitmap ogni pixel è mescolato con gli altri. Per chi progetta, questo cambia il ciclo di lavoro: la versione generata diventa un punto di partenza da rifinire, non un esito da accettare o rifare. La differenza tra rigenerare e ritoccare pesa quando il lavoro è già quasi giusto."
+deep_from: idea
 image:
   key: 36a7055934cc1adc021af16c.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_of_SVG_code_and_SVG_rendering.svg
   article: it:Scalable Vector Graphics
   bg: "#ffffff"
-  subject: Scalable Vector Graphics
-deep: "Quando un'immagine esiste come struttura di elementi, correggere un dettaglio significa toccare una riga o un singolo oggetto, mentre in una bitmap ogni pixel è mescolato con gli altri. Per chi progetta, questo cambia il ciclo di lavoro: la versione generata diventa un punto di partenza da rifinire, non un esito da accettare o rifare. La differenza tra rigenerare e ritoccare pesa quando il lavoro è già quasi giusto."
-deep_from: idea
+  subject: Codice SVG e relativa resa grafica
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.160Z

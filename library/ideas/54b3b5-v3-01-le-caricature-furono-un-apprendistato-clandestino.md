@@ -22,6 +22,8 @@ image_subjects:
   - it:Claude Monet
   - en:Claude Monet
   - it:Le Havre
+deep: Le caricature di Monet mostrano che la formazione di un artista può nascere dentro un'attività commerciale e non in un'accademia. Vendere disegni a ritmo serrato, fino a sette o otto al giorno, significava esercitarsi di continuo sotto la pressione del mercato. Quei guadagni gli permisero di andare a Parigi contro il volere del padre, quindi il mercato finanziò una scelta che la famiglia non approvava.
+deep_from: idea
 image:
   key: d33c22b8d60614e9a63c5a88.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.51
     y: 0.32
   subject: Claude Monet
-deep: Le caricature di Monet mostrano che la formazione di un artista può nascere dentro un'attività commerciale e non in un'accademia. Vendere disegni a ritmo serrato, fino a sette o otto al giorno, significava esercitarsi di continuo sotto la pressione del mercato. Quei guadagni gli permisero di andare a Parigi contro il volere del padre, quindi il mercato finanziò una scelta che la famiglia non approvava.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.485Z

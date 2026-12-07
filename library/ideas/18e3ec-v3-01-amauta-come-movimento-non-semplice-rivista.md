@@ -24,6 +24,8 @@ image_subjects:
   - it:Amauta (rivista)
   - it:José Carlos Mariátegui
   - it:Perù
+deep: "Presentare la rivista come movimento e non come portavoce di un gruppo cambia il ruolo di chi scrive: il progetto mira a un Perù nuovo dentro il nuovo mondo, e per questo analizza correnti politiche e culturali internazionali. Il legame con il socialismo in patria rende il progetto legato a una questione politica concreta, non soltanto letteraria. Proprio questa ampiezza di ambizione aiuta a capire perché la sua eredità nella cultura latinoamericana superi di molto la breve durata delle pubblicazioni."
+deep_from: idea
 image:
   key: ce5f2e63dfc5287215108815.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.65
     y: 0.4
   subject: José Carlos Mariátegui
-deep: "Presentare la rivista come movimento e non come portavoce di un gruppo cambia il ruolo di chi scrive: il progetto mira a un Perù nuovo dentro il nuovo mondo, e per questo analizza correnti politiche e culturali internazionali. Il legame con il socialismo in patria rende il progetto legato a una questione politica concreta, non soltanto letteraria. Proprio questa ampiezza di ambizione aiuta a capire perché la sua eredità nella cultura latinoamericana superi di molto la breve durata delle pubblicazioni."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.220Z

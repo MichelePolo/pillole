@@ -23,6 +23,8 @@ image_subjects:
   - en:Pedant
   - it:Commedia
   - en:Commedia dell'arte
+deep: Il riso nasce dall'urto tra la pretesa di un personaggio e la sua condotta. Nel caso di Prudenzio il pubblico conosce già la storia d'amore con una ragazza molto più giovane, e questo basta a renderlo un buffone. Il linguaggio pomposo e malriuscito fa il resto, mostrando la distanza tra il sapere che ostenta e ciò che sa fare davvero. La satira colpisce così il sapere proprio mentre viene esibito.
+deep_from: idea
 image:
   key: 6777e5c84bea6befcf56349e.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.62
     y: 0.42
-  subject: Commedia
-deep: Il riso nasce dall'urto tra la pretesa di un personaggio e la sua condotta. Nel caso di Prudenzio il pubblico conosce già la storia d'amore con una ragazza molto più giovane, e questo basta a renderlo un buffone. Il linguaggio pomposo e malriuscito fa il resto, mostrando la distanza tra il sapere che ostenta e ciò che sa fare davvero. La satira colpisce così il sapere proprio mentre viene esibito.
-deep_from: idea
+  subject: Allegoria della commedia di Van Loo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.589Z

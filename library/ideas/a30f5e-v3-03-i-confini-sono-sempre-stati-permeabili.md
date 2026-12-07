@@ -22,6 +22,8 @@ image_subjects:
   - en:Ladakh
   - en:Himalayas
   - en:Silk Road
+deep: Una catena montuosa separa e insieme mette in comunicazione. Il Ladakh mostra come un territorio alto possa essere incrocio di molte direzioni, e il DNA ne conserva entrambe le funzioni. Ne discende che le frontiere politiche sono linee che si spostano e che gli esseri umani hanno continuamente attraversato. La retorica della purezza appare quindi miope rispetto a un passato che il genoma mostra fatto di mescolanze, compresi gli incroci con neandertaliani e denisoviani.
+deep_from: idea
 image:
   key: cf846b13d24715c780e9e4a0.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders,_annotated_with_major_rivers.jpg
   article: en:Himalayas
-  subject: Himalaya
-deep: Una catena montuosa separa e insieme mette in comunicazione. Il Ladakh mostra come un territorio alto possa essere incrocio di molte direzioni, e il DNA ne conserva entrambe le funzioni. Ne discende che le frontiere politiche sono linee che si spostano e che gli esseri umani hanno continuamente attraversato. La retorica della purezza appare quindi miope rispetto a un passato che il genoma mostra fatto di mescolanze, compresi gli incroci con neandertaliani e denisoviani.
-deep_from: idea
+  subject: Himalaya visto dal satellite
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.532Z

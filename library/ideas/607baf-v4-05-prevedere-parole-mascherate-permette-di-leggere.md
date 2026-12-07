@@ -22,6 +22,8 @@ image_subjects:
   - en:BERT (language model)
   - en:Cloze test
   - en:Transformer (deep learning architecture)
+deep: Prevedere una parola nascosta costringe il modello a usare sia il contesto precedente sia quello successivo, come fa chi completa una frase con un buco. Il compito non richiede testi annotati, perché qualunque corpus fornisce esempi. Gli autori considerano questa la novità più importante, e l'analisi di ablazione è il metodo con cui hanno verificato il peso di quella scelta rispetto al resto.
+deep_from: idea
 image:
   key: 2cefb77c1862381b06bfcd88.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Student_matching_cloze_terms_on_smartboard.jpg
   article: en:Cloze test
-  subject: Cloze test
-deep: Prevedere una parola nascosta costringe il modello a usare sia il contesto precedente sia quello successivo, come fa chi completa una frase con un buco. Il compito non richiede testi annotati, perché qualunque corpus fornisce esempi. Gli autori considerano questa la novità più importante, e l'analisi di ablazione è il metodo con cui hanno verificato il peso di quella scelta rispetto al resto.
-deep_from: idea
+  subject: Studente alla lavagna interattiva
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.149Z

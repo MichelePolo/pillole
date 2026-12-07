@@ -24,6 +24,8 @@ image_subjects:
   - "en:Immortal Beloved: Krishna and Rādhā Exchanging Clothes"
   - it:Krishna
   - it:Radha
+deep: Scambiarsi gli abiti toglie al rapporto amoroso ogni ruolo fisso, e questo cambia il modo di leggere l'amore. Secondo l'autrice, il gesto esprime il desiderio di comprendere l'altro fino in fondo, rifiutando la differenza imposta dalle convenzioni. Rispetto all'ideale di Rāma e Sītā, legato a costanza e fedeltà, questa immagine presenta una passione che nessun limite sociale riesce a contenere.
+deep_from: idea
 image:
   key: 4defa35a15eb092d0d008474.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.53
     y: 0.42
-  subject: Kṛṣṇa
-deep: Scambiarsi gli abiti toglie al rapporto amoroso ogni ruolo fisso, e questo cambia il modo di leggere l'amore. Secondo l'autrice, il gesto esprime il desiderio di comprendere l'altro fino in fondo, rifiutando la differenza imposta dalle convenzioni. Rispetto all'ideale di Rāma e Sītā, legato a costanza e fedeltà, questa immagine presenta una passione che nessun limite sociale riesce a contenere.
-deep_from: idea
+  subject: Statua di Krishna
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.656Z

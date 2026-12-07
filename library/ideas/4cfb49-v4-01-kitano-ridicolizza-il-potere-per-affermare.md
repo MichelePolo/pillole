@@ -22,6 +22,8 @@ image_subjects:
   - it:Takeshi Kitano
   - it:Kubi (film)
   - it:Nichilismo
+deep: Il nichilismo di Kitano, secondo Dario Ricci, è una forma di difesa della vita e non una resa. Ridicolizzare la guerra, l'onore del sacrificio e i rituali del comando significa togliere valore a istituzioni che svalutano l'esistenza umana. In Kubi la morte viene portata fino al grottesco, e così la sua solennità si sgretola. Il bersaglio è il potere che pretende di stabilire cosa conti.
+deep_from: idea
 image:
   key: acd2d1636e7faf2d84d90812.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.47
     y: 0.3
   subject: Takeshi Kitano
-deep: Il nichilismo di Kitano, secondo Dario Ricci, è una forma di difesa della vita e non una resa. Ridicolizzare la guerra, l'onore del sacrificio e i rituali del comando significa togliere valore a istituzioni che svalutano l'esistenza umana. In Kubi la morte viene portata fino al grottesco, e così la sua solennità si sgretola. Il bersaglio è il potere che pretende di stabilire cosa conti.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.406Z

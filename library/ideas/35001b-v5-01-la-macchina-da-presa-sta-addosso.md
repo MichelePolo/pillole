@@ -23,6 +23,8 @@ image_subjects:
   - en:Angst (1983 film)
   - en:Steadicam
   - en:Zbigniew Rybczyński
+deep: "Togliere la Steadicam e fissare la macchina al corpo dell'attore cambia il rapporto con il personaggio: la ripresa non sorvola la scena, ma ne fa parte. Il risultato è una vicinanza continua, che incolla lo sguardo all'assassino invece di tenerlo a distanza. Secondo Vittorio Renzi, in questa scelta sta il cuore visivo del film."
+deep_from: idea
 image:
   key: 6ff202fc1f68b08f57d40bc6.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.36
     y: 0.12
-  subject: Steadicam
-deep: "Togliere la Steadicam e fissare la macchina al corpo dell'attore cambia il rapporto con il personaggio: la ripresa non sorvola la scena, ma ne fa parte. Il risultato è una vicinanza continua, che incolla lo sguardo all'assassino invece di tenerlo a distanza. Secondo Vittorio Renzi, in questa scelta sta il cuore visivo del film."
-deep_from: idea
+  subject: Operatore con Steadicam tra la folla
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.274Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Affero General Public License
   - en:Server Side Public License
   - en:Free and open-source software licenses
+deep: La fiducia in una licenza si costruisce con il tempo, attraverso il numero di persone che la usano e la discutono. Chi adotta un software deve poter prevedere che cosa potrà fare e che cosa gli sarà vietato, e una formulazione poco familiare rende questa previsione più difficile. Il valore pratico di una licenza dipende quindi anche dalla sua storia d'uso, oltre che dal testo.
+deep_from: idea
 image:
   key: 61d537f9df4f26c720468ff5.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:AGPLv3_Logo.svg
   article: en:GNU Affero General Public License
-  subject: GNU Affero General Public License
-deep: La fiducia in una licenza si costruisce con il tempo, attraverso il numero di persone che la usano e la discutono. Chi adotta un software deve poter prevedere che cosa potrà fare e che cosa gli sarà vietato, e una formulazione poco familiare rende questa previsione più difficile. Il valore pratico di una licenza dipende quindi anche dalla sua storia d'uso, oltre che dal testo.
-deep_from: idea
+  subject: Logo della GNU Affero General Public License
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.449Z

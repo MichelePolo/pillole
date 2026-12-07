@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Chilling effect
   - it:Wikipedia
+deep: Il timore che spinge a rinunciare a un comportamento lecito non richiede una condanna, basta la possibilità di essere registrati come sospetti. Questo spiega perché il concetto, nato per leggi vaghe, si estende alla sorveglianza digitale, dove nessuna norma è stata violata. Quando la gente si autocensura senza motivo formale, la perdita colpisce la curiosità e l'accesso all'informazione, non solo il comportamento sanzionato.
+deep_from: idea
 image:
   key: 018a22b1d6a6b7094eb7f1c6.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
   article: it:Wikipedia
-  subject: Wikipedia
-deep: Il timore che spinge a rinunciare a un comportamento lecito non richiede una condanna, basta la possibilità di essere registrati come sospetti. Questo spiega perché il concetto, nato per leggi vaghe, si estende alla sorveglianza digitale, dove nessuna norma è stata violata. Quando la gente si autocensura senza motivo formale, la perdita colpisce la curiosità e l'accesso all'informazione, non solo il comportamento sanzionato.
-deep_from: idea
+  subject: Logo di Wikipedia
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.428Z

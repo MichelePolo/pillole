@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Conferenza delle Parti sul clima 2015
   - en:2015 United Nations Climate Change Conference
+deep: "Il negoziato tecnico procede dentro limiti che qualcun altro ha già fissato. Se i capi di governo non indicano obiettivi e margini, i negoziatori trattano senza un mandato chiaro e ogni concessione rischia di restare provvisoria. Il termine political impetus descrive proprio questo: una spinta dall'alto che dà direzione al lavoro tecnico e stabilisce, in pratica, fino a dove può spingersi."
+deep_from: idea
 image:
   key: c51ed6f93235121c4e66037e.webp
   w: 320
@@ -29,9 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:2015_Climate_Conference,_Paris_(only_text).jpg
   article: it:XXI Conferenza delle Parti dell'UNFCCC
   bg: "#ffffff"
-  subject: XXI Conferenza delle Parti dell'UNFCCC
-deep: "Il negoziato tecnico procede dentro limiti che qualcun altro ha già fissato. Se i capi di governo non indicano obiettivi e margini, i negoziatori trattano senza un mandato chiaro e ogni concessione rischia di restare provvisoria. Il termine political impetus descrive proprio questo: una spinta dall'alto che dà direzione al lavoro tecnico e stabilisce, in pratica, fino a dove può spingersi."
-deep_from: idea
+  subject: Logo della XXI Conferenza delle Parti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.960Z

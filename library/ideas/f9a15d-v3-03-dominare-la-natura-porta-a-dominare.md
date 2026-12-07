@@ -22,6 +22,8 @@ image_subjects:
   - it:Dialettica dell'Illuminismo
   - it:Theodor W. Adorno
   - it:Max Horkheimer
+deep: "Il legame tra natura e uomo è qui il cuore dell'argomento: trattare il mondo esterno come materia da piegare abitua a trattare allo stesso modo anche i propri impulsi interiori. Da questo passaggio discende un'ironia precisa: la tecnica nasce per proteggere chi la usa, eppure la sua logica di controllo può finire per colpire proprio l'umanità che voleva difendere."
+deep_from: idea
 image:
   key: 317cfc4a0bdb2eb0ebe0f314.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Horkheimer_Theodor_W._Adorno_Dialektik_der_Aufkl%C3%A4rung_1947_Titel.jpg
   article: it:Dialettica dell'illuminismo
-  subject: Dialettica dell'illuminismo
-deep: "Il legame tra natura e uomo è qui il cuore dell'argomento: trattare il mondo esterno come materia da piegare abitua a trattare allo stesso modo anche i propri impulsi interiori. Da questo passaggio discende un'ironia precisa: la tecnica nasce per proteggere chi la usa, eppure la sua logica di controllo può finire per colpire proprio l'umanità che voleva difendere."
-deep_from: idea
+  subject: Frontespizio della Dialettica dell'illuminismo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.025Z

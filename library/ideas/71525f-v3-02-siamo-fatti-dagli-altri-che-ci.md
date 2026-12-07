@@ -24,6 +24,8 @@ image_subjects:
   - it:Sguardo
   - it:Dan Siegel
   - it:Identità personale
+deep: Il modo in cui gli altri ci guardano non è un dettaglio della nostra storia, ma una forza che la plasma fin dall'inizio. Secondo l'autrice, nei primi mesi lo scambio di sguardi costruisce il sé. Il neuropsichiatra Dan Siegel collega le prime relazioni alle strutture neurali con cui interpretiamo l'esperienza. Ne discende che anche da adulti lo sguardo che scegliamo continua a influire su ciò che diventiamo.
+deep_from: idea
 image:
   key: 1c2f3bfee80beeecba59fea0.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Eye_lines_of_sight.png
   article: it:Vista
-  subject: Vista
-deep: Il modo in cui gli altri ci guardano non è un dettaglio della nostra storia, ma una forza che la plasma fin dall'inizio. Secondo l'autrice, nei primi mesi lo scambio di sguardi costruisce il sé. Il neuropsichiatra Dan Siegel collega le prime relazioni alle strutture neurali con cui interpretiamo l'esperienza. Ne discende che anche da adulti lo sguardo che scegliamo continua a influire su ciò che diventiamo.
-deep_from: idea
+  subject: Schema della linea di vista nell'occhio umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.706Z

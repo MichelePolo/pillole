@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Charles Baudelaire
   - en:Charles Baudelaire
+deep: "Il tutore di Arkady descrive lo scrittore come qualcuno ossessionato da ciò che è attuale, pronto ad ammettere che indovinare vuol dire spesso sbagliare. Il disordine del romanzo deriva da questo scopo: afferrare l'essenza nascosta del presente prima di darle una forma. La forma arriva dopo, dalla materia grezza dell'esperienza. Il riferimento a Baudelaire, che voleva estrarre l'eterno dal transitorio, aiuta a capire una poetica che accetta il fallimento come prezzo per restare vicini alla realtà."
+deep_from: idea
 image:
   key: d407296b8827cf76ea14dc35.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.46
     y: 0.38
   subject: Charles Baudelaire
-deep: "Il tutore di Arkady descrive lo scrittore come qualcuno ossessionato da ciò che è attuale, pronto ad ammettere che indovinare vuol dire spesso sbagliare. Il disordine del romanzo deriva da questo scopo: afferrare l'essenza nascosta del presente prima di darle una forma. La forma arriva dopo, dalla materia grezza dell'esperienza. Il riferimento a Baudelaire, che voleva estrarre l'eterno dal transitorio, aiuta a capire una poetica che accetta il fallimento come prezzo per restare vicini alla realtà."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.980Z

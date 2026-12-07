@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Stufa
   - it:Caminetto
+deep: Un intervento mirato sul parco di apparecchi vecchi colpisce direttamente la fonte delle emissioni, senza finanziare ogni uso della legna in modo indistinto. Il rapporto tra benefici e costo pubblico rende la scelta più efficiente rispetto a incentivi generici. Va però ricordato che l'analisi non è completa e non considera tutte le voci di costo, quindi il vantaggio va letto come indicazione di direzione. Chi decide come impiegare denaro pubblico deve chiedersi se sostenere l'uso della biomassa o il rinnovo degli impianti.
+deep_from: idea
 image:
   key: d0dc840f26a6f7fd06d0ed9b.webp
   w: 800
@@ -30,8 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Stufa.jpg
   article: it:Stufa
   subject: Stufa
-deep: Un intervento mirato sul parco di apparecchi vecchi colpisce direttamente la fonte delle emissioni, senza finanziare ogni uso della legna in modo indistinto. Il rapporto tra benefici e costo pubblico rende la scelta più efficiente rispetto a incentivi generici. Va però ricordato che l'analisi non è completa e non considera tutte le voci di costo, quindi il vantaggio va letto come indicazione di direzione. Chi decide come impiegare denaro pubblico deve chiedersi se sostenere l'uso della biomassa o il rinnovo degli impianti.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.377Z

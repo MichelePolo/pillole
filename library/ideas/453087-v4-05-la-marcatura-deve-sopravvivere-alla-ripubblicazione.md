@@ -20,6 +20,8 @@ quiz:
   a: Perché il contenuto deve restare riconoscibile come generato anche dopo essere stato condiviso o rielaborato.
 image_subjects:
   - en:Digital watermarking
+deep: Un'etichetta sul margine dell'immagine sparisce al primo ritaglio, e il contenuto continua a girare senza il suo avviso. Per questo la marcatura tecnica deve reggere salvataggi, ritagli e ripubblicazioni, almeno entro i limiti che la tecnica consente. La tracciabilità vale solo se arriva intatta fino a chi legge, lontano dal luogo di creazione.
+deep_from: idea
 image:
   key: 4fa0ab729ec4e257a2756056.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   focus:
     x: 0.46
     y: 0.53
-  subject: Watermark (informatica)
-deep: Un'etichetta sul margine dell'immagine sparisce al primo ritaglio, e il contenuto continua a girare senza il suo avviso. Per questo la marcatura tecnica deve reggere salvataggi, ritagli e ripubblicazioni, almeno entro i limiti che la tecnica consente. La tracciabilità vale solo se arriva intatta fino a chi legge, lontano dal luogo di creazione.
-deep_from: idea
+  subject: Todd Graham nella copertina di Bustin' Loose
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.252Z

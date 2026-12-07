@@ -22,6 +22,8 @@ image_subjects:
   - it:Codice civile svizzero
   - it:Impero ottomano
   - it:Calendario islamico
+deep: "Importare un modello straniero non equivale a copiarne l'identità. Un codice può essere ripreso quasi alla lettera e continuare a parlare la lingua di chi lo riceve: lo mostrano i titoli in arabo, il calendario islamico mantenuto anche dopo il passaggio al gregoriano e i manoscritti ottomani che intrecciavano grafici e testo. Lo strumento europeo serve così a produrre qualcosa di locale."
+deep_from: idea
 image:
   key: f2a624b7bc566e339fb16b6d.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Religious_calendar,_Camp_5,_Guantanamo.jpg
   article: it:Calendario islamico
-  subject: Calendario islamico
-deep: "Importare un modello straniero non equivale a copiarne l'identità. Un codice può essere ripreso quasi alla lettera e continuare a parlare la lingua di chi lo riceve: lo mostrano i titoli in arabo, il calendario islamico mantenuto anche dopo il passaggio al gregoriano e i manoscritti ottomani che intrecciavano grafici e testo. Lo strumento europeo serve così a produrre qualcosa di locale."
-deep_from: idea
+  subject: Calendari in arabo a Guantanamo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.272Z

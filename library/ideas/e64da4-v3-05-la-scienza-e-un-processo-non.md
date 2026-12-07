@@ -23,6 +23,8 @@ image_subjects:
   - en:Philosophy of science
   - en:Scientific method
   - en:Peer review
+deep: Chi considera la scienza un elenco di verità rischia di fidarsi del titolo di chi parla invece di controllare il metodo. Se l'affidabilità dipende dalla possibilità di sottoporre un risultato a nuove prove e correzioni, allora un esperto che non accetta controlli non ha più credenziali di un appassionato. Il criterio si sposta dalla persona al percorso, e questo cambia che cosa significa dare ragione a qualcuno.
+deep_from: idea
 image:
   key: 2b1fec9962e16b783a9c578d.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Amp%C3%A8re_-_Essai_sur_la_philosophie_des_sciences,_1838_-_3912601_323893_1_00011.tif
   article: it:Filosofia della scienza
-  subject: Filosofia della scienza
-deep: Chi considera la scienza un elenco di verità rischia di fidarsi del titolo di chi parla invece di controllare il metodo. Se l'affidabilità dipende dalla possibilità di sottoporre un risultato a nuove prove e correzioni, allora un esperto che non accetta controlli non ha più credenziali di un appassionato. Il criterio si sposta dalla persona al percorso, e questo cambia che cosa significa dare ragione a qualcuno.
-deep_from: idea
+  subject: Saggio di Ampère sulla filosofia delle scienze
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.620Z

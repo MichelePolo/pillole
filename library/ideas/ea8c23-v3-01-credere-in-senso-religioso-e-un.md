@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Cognitive science of religion
   - en:Faith
+deep: "Un'idea può essere creduta come descrizione del mondo oppure come qualcosa di sacro, e il contenuto da solo non dice quale dei due modi sia in gioco. Chi cerca il carattere religioso di una credenza guardando soltanto l'argomento rischia di sbagliare bersaglio, perché la stessa affermazione può essere trattata in due maniere diverse. Su questo modo di relazionarsi gli autori fondano la loro tesi: la differenza sta nell'atteggiamento e non nel contenuto."
+deep_from: idea
 image:
   key: 747d0fe2151c6ad8dcc6e197.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.49
     y: 0.26
-  subject: Fede
-deep: "Un'idea può essere creduta come descrizione del mondo oppure come qualcosa di sacro, e il contenuto da solo non dice quale dei due modi sia in gioco. Chi cerca il carattere religioso di una credenza guardando soltanto l'argomento rischia di sbagliare bersaglio, perché la stessa affermazione può essere trattata in due maniere diverse. Su questo modo di relazionarsi gli autori fondano la loro tesi: la differenza sta nell'atteggiamento e non nel contenuto."
-deep_from: idea
+  subject: Fede nella Cappella degli Scrovegni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.600Z

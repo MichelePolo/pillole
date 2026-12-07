@@ -24,6 +24,8 @@ image_subjects:
   - it:Sahara occidentale
   - en:Western Sahara
   - en:MINURSO
+deep: Un censimento del 1974 sembrava una base sufficiente per identificare i votanti nel Sahara Occidentale. Il blocco, secondo la tesi riportata, non nasce dalla tecnica ma dalle revisioni e dai rinvii accumulati. Ne deriva che un procedimento risolvibile sul piano pratico può restare fermo se qualcuno ha interesse a non chiuderlo, e che chi è incaricato di garantirlo risponde anche di questo stallo.
+deep_from: idea
 image:
   key: 0c5f154ebf4e43b5d858ebee.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Sahrawi_Arab_Democratic_Republic_(orthographic_projection).svg
   article: it:Sahara Occidentale
-  subject: Sahara Occidentale
-deep: Un censimento del 1974 sembrava una base sufficiente per identificare i votanti nel Sahara Occidentale. Il blocco, secondo la tesi riportata, non nasce dalla tecnica ma dalle revisioni e dai rinvii accumulati. Ne deriva che un procedimento risolvibile sul piano pratico può restare fermo se qualcuno ha interesse a non chiuderlo, e che chi è incaricato di garantirlo risponde anche di questo stallo.
-deep_from: idea
+  subject: Mappa del Sahara Occidentale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.160Z

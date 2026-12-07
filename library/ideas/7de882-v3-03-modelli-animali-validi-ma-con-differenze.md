@@ -23,6 +23,8 @@ image_subjects:
   - it:Topo
   - it:Primate
   - en:Laboratory mouse
+deep: Se topi e primati condividono l'architettura molecolare di base, un risultato ottenuto sul topo ha un senso di partenza anche per noi. Ma la stessa popolazione neuronale può occupare una zona diversa del cervello, e i geni possono essere più o meno attivi da una specie all'altra. Il modello animale diventa così uno strumento da usare con una verifica specifica per ogni conclusione che si vuole portare all'uomo.
+deep_from: idea
 image:
   key: a56f316b5db753b92f1a921e.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
   article: it:Mus musculus
   bg: "#ffffff"
-  subject: Mus musculus
-deep: Se topi e primati condividono l'architettura molecolare di base, un risultato ottenuto sul topo ha un senso di partenza anche per noi. Ma la stessa popolazione neuronale può occupare una zona diversa del cervello, e i geni possono essere più o meno attivi da una specie all'altra. Il modello animale diventa così uno strumento da usare con una verifica specifica per ogni conclusione che si vuole portare all'uomo.
-deep_from: idea
+  subject: Topo domestico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Wave–particle duality
   - en:Quantum mechanics
+deep: "Il contenuto riguarda il linguaggio più che la natura dell'elettrone. Se un quantone si presenta come onda o come particella a seconda dell'apparato, le parole comuni diventano strumenti inadeguati e vanno usate con cautela. L'immagine del cilindro, che proiettato dà ora un cerchio ora un quadrato, rende visibile il problema: un solo oggetto, letto da angolazioni diverse, non coincide con nessuna delle due figure."
+deep_from: idea
 image:
   key: 741ea009ca0afa87ee7a34fb.webp
   w: 500
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lichtintensit%C3%A4t_hinter_Doppelspalt.png
   article: it:Dualismo onda-particella
-  subject: Dualismo onda-particella
-deep: "Il contenuto riguarda il linguaggio più che la natura dell'elettrone. Se un quantone si presenta come onda o come particella a seconda dell'apparato, le parole comuni diventano strumenti inadeguati e vanno usate con cautela. L'immagine del cilindro, che proiettato dà ora un cerchio ora un quadrato, rende visibile il problema: un solo oggetto, letto da angolazioni diverse, non coincide con nessuna delle due figure."
-deep_from: idea
+  subject: Intensità della luce dopo una doppia fenditura
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

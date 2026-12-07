@@ -23,6 +23,8 @@ warnings:
   - corpo di 57 parole (60-120)
 image_subjects:
   - en:Exoplanet
+deep: Sottrarre un'immagine da un'altra funziona solo se le due coincidono quasi perfettamente, e con segnali di un milionesimo o di un diecimilesimo anche uno scarto minimo lascia una traccia più intensa del pianeta. La differenza tra vedere e non vedere sta quindi in un margine di errore quasi impercettibile. Per questo ogni miglioramento del modello conta più di quanto suggerisca la sua apparente piccolezza.
+deep_from: idea
 image:
   key: ba372e1d5b275a36ae88a2b2.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hr8799_orbit_hd.gif
   article: en:Exoplanet
   bg: "#000050"
-  subject: Pianeta extrasolare
-deep: Sottrarre un'immagine da un'altra funziona solo se le due coincidono quasi perfettamente, e con segnali di un milionesimo o di un diecimilesimo anche uno scarto minimo lascia una traccia più intensa del pianeta. La differenza tra vedere e non vedere sta quindi in un margine di errore quasi impercettibile. Per questo ogni miglioramento del modello conta più di quanto suggerisca la sua apparente piccolezza.
-deep_from: idea
+  subject: Sistema planetario HR 8799
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.882Z

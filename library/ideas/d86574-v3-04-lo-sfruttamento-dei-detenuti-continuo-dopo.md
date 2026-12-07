@@ -22,6 +22,8 @@ image_subjects:
   - en:Varner–Hogg Plantation State Historic Site
   - it:Lavoro carcerario
   - it:Piantagione
+deep: "La fine formale della schiavitù non ha chiuso il lavoro forzato: la piantagione ha continuato a impiegare detenuti. Le indagini del 1875 descrivono una crudeltà particolare, ma l'accordo si interrompe solo per un periodo, segno che la pratica poteva tornare. Lo sfruttamento cambia forma senza scomparire, e questa continuità mostra che abolire una norma non basta a chiudere un'ingiustizia."
+deep_from: idea
 image:
   key: a0c41576f923cd26ba85aac3.webp
   w: 755
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wakefield_Training_Prison_and_Camp-_Everyday_Life_in_a_British_Prison,_Wakefield,_Yorkshire,_England,_1944_D19200.jpg
   article: it:Lavoro carcerario
-  subject: Lavoro carcerario
-deep: "La fine formale della schiavitù non ha chiuso il lavoro forzato: la piantagione ha continuato a impiegare detenuti. Le indagini del 1875 descrivono una crudeltà particolare, ma l'accordo si interrompe solo per un periodo, segno che la pratica poteva tornare. Lo sfruttamento cambia forma senza scomparire, e questa continuità mostra che abolire una norma non basta a chiudere un'ingiustizia."
-deep_from: idea
+  subject: Officina del carcere di Wakefield
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.072Z

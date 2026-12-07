@@ -21,6 +21,8 @@ image_subjects:
   - it:Raffreddore
   - en:Common cold
   - en:Rhinovirus
+deep: Chi aspetta di sviluppare un'immunità contro il raffreddore dopo un episodio si scontra con una categoria di malattie più che con un nemico unico. Con oltre duecento tipi di virus in gioco, ogni infezione lascia una protezione solo contro una parte di essi, e le varianti che cambiano nel tempo spostano il bersaglio. Ricapitare più volte in un anno dipende quindi dalla varietà dei responsabili, più che da una difesa debole.
+deep_from: idea
 image:
   key: 5f84a87dd0f3c68b2ad97834.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Rhinovirus.PNG
   article: it:Raffreddore comune
-  subject: Raffreddore comune
-deep: Chi aspetta di sviluppare un'immunità contro il raffreddore dopo un episodio si scontra con una categoria di malattie più che con un nemico unico. Con oltre duecento tipi di virus in gioco, ogni infezione lascia una protezione solo contro una parte di essi, e le varianti che cambiano nel tempo spostano il bersaglio. Ricapitare più volte in un anno dipende quindi dalla varietà dei responsabili, più che da una difesa debole.
-deep_from: idea
+  subject: Capside del rinovirus umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.593Z

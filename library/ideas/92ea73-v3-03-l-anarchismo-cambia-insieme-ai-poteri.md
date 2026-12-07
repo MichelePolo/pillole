@@ -22,6 +22,8 @@ image_subjects:
   - it:Anarchismo
   - it:Tomás Ibáñez
   - en:Anarchism
+deep: Se il bersaglio cambia, anche il modo di opporsi deve cambiare, perché una pratica nata contro un dominio precedente può diventare inefficace davanti a forme nuove. Questo rende l'anarchismo meno simile a un codice fisso e più simile a un lavoro continuo sulle situazioni concrete. Il rischio di una resistenza che non si aggiorna è di spendere energia su bersagli già scomparsi, mentre il potere reale si è spostato altrove e continua a funzionare.
+deep_from: idea
 image:
   key: 3349473377721d873ff620ba.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Anarchy-symbol.svg
   article: it:Anarchismo
-  subject: Anarchismo
-deep: Se il bersaglio cambia, anche il modo di opporsi deve cambiare, perché una pratica nata contro un dominio precedente può diventare inefficace davanti a forme nuove. Questo rende l'anarchismo meno simile a un codice fisso e più simile a un lavoro continuo sulle situazioni concrete. Il rischio di una resistenza che non si aggiorna è di spendere energia su bersagli già scomparsi, mentre il potere reale si è spostato altrove e continua a funzionare.
-deep_from: idea
+  subject: Simbolo dell'anarchia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

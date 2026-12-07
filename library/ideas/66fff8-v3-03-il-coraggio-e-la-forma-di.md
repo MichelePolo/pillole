@@ -22,6 +22,8 @@ image_subjects:
   - en:Hugh Thompson Jr.
   - en:My Lai Massacre
   - en:Courage
+deep: "Se il coraggio è la forma delle altre virtù, allora le virtù restano astratte finché non costano qualcosa. Il confronto tra My Lai e Cornell rende evidente il punto: fermare un crimine tra i propri compagni espone a un prezzo sociale molto più alto del semplice intervenire in un contesto protetto. La virtù morale si verifica quindi nella perdita possibile, non nell'intenzione dichiarata."
+deep_from: idea
 image:
   key: 147e1a591121b2cf1cfbb926.webp
   w: 546
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.32
-  subject: Hugh Thompson Jr.
-deep: "Se il coraggio è la forma delle altre virtù, allora le virtù restano astratte finché non costano qualcosa. Il confronto tra My Lai e Cornell rende evidente il punto: fermare un crimine tra i propri compagni espone a un prezzo sociale molto più alto del semplice intervenire in un contesto protetto. La virtù morale si verifica quindi nella perdita possibile, non nell'intenzione dichiarata."
-deep_from: idea
+  subject: Hugh Thompson Jr
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.638Z

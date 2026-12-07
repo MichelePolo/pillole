@@ -23,6 +23,8 @@ image_subjects:
   - en:David Lewis (philosopher)
   - it:David Lewis
   - en:New riddle of induction
+deep: "Lewis propone che un predicato significhi la proprietà più naturale compatibile con l'uso, così verde si riferisce al verde e non al grue. La naturalezza funziona quindi da criterio per scegliere tra interpretazioni possibili. Restano però due nodi: non è chiaro come estendere l'idea alle funzioni matematiche, e la proposta fatica a spiegare perché la conoscenza del proprio significato sia in genere non inferenziale e autorevole."
+deep_from: idea
 image:
   key: 845180533e64367e1189ecfa.webp
   w: 563
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.47
-  subject: David Lewis (filosofo)
-deep: "Lewis propone che un predicato significhi la proprietà più naturale compatibile con l'uso, così verde si riferisce al verde e non al grue. La naturalezza funziona quindi da criterio per scegliere tra interpretazioni possibili. Restano però due nodi: non è chiaro come estendere l'idea alle funzioni matematiche, e la proposta fatica a spiegare perché la conoscenza del proprio significato sia in genere non inferenziale e autorevole."
-deep_from: idea
+  subject: David Lewis
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.025Z

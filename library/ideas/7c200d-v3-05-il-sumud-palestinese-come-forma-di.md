@@ -24,6 +24,8 @@ image_subjects:
   - it:Resistenza palestinese
   - it:Territori palestinesi
   - it:Intifada
+deep: Mettere sullo stesso piano la restanza italiana e la resistenza palestinese richiederebbe di ignorare la violenza che la seconda subisce. Il paragone regge nel punto in cui restare diventa una scelta contro chi vuole sradicare una comunità. Fermarsi lì evita di trasformare un'affinità in un'equivalenza e lascia visibile la differenza.
+deep_from: idea
 image:
   key: 5b44ee3997944535eda038d3.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg
   article: it:Stato di Palestina
-  subject: Stato di Palestina
-deep: Mettere sullo stesso piano la restanza italiana e la resistenza palestinese richiederebbe di ignorare la violenza che la seconda subisce. Il paragone regge nel punto in cui restare diventa una scelta contro chi vuole sradicare una comunità. Fermarsi lì evita di trasformare un'affinità in un'equivalenza e lascia visibile la differenza.
-deep_from: idea
+  subject: Bandiera della Palestina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.397Z

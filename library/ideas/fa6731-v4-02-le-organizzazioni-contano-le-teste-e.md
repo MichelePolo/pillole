@@ -26,6 +26,8 @@ image_subjects:
   - it:Organizzazione aziendale
   - it:Budget
   - it:Talento
+deep: Contare le posizioni come unità di costo porta a valutare una persona per quanto costa, non per quanto produce. Quando una riduzione di stipendio dipende dalla sede, il criterio resta geografico e non tocca il contributo reale. Un sistema di conteggio registra bene ciò che costa e non vede ciò che vale.
+deep_from: idea
 image:
   key: 2fa0d3a81cb1b92c7f90c4f2.webp
   w: 619
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg
   article: it:Budget
   bg: "#b7b2aa"
-  subject: Budget
-deep: Contare le posizioni come unità di costo porta a valutare una persona per quanto costa, non per quanto produce. Quando una riduzione di stipendio dipende dalla sede, il criterio resta geografico e non tocca il contributo reale. Un sistema di conteggio registra bene ciò che costa e non vede ciò che vale.
-deep_from: idea
+  subject: Comme Sisyphe di Honoré Daumier
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.926Z

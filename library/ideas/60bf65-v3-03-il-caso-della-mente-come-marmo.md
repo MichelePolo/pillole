@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Gottfried Wilhelm von Leibniz
   - it:Razionalismo
+deep: "La metafora del marmo venato sposta la domanda dal contenuto alla forma: non conta quali idee sono scritte nella mente, ma quali direzioni la sua struttura rende più facili. Un empirista può accettare questa immagine senza concedere che i concetti siano innati, perché la struttura agisce come vincolo sull'apprendimento. Resta da capire se il vincolo basti a spiegare ciò che si impara o richieda contenuti già presenti."
+deep_from: idea
 image:
   key: f1972937579fdfbcdd2d83c2.webp
   w: 600
@@ -35,8 +37,7 @@ image:
     x: 0.54
     y: 0.34
   subject: Gottfried Wilhelm von Leibniz
-deep: "La metafora del marmo venato sposta la domanda dal contenuto alla forma: non conta quali idee sono scritte nella mente, ma quali direzioni la sua struttura rende più facili. Un empirista può accettare questa immagine senza concedere che i concetti siano innati, perché la struttura agisce come vincolo sull'apprendimento. Resta da capire se il vincolo basti a spiegare ciò che si impara o richieda contenuti già presenti."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.369Z

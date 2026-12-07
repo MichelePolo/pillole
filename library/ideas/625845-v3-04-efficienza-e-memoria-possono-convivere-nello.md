@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Stadio Giuseppe Meazza
   - en:San Siro
+deep: "Un impianto che produce ricavi nei giorni senza partita non diventa per forza un centro commerciale. Il problema emerge quando la logica commerciale cambia il senso stesso della partita, trasformando l'appartenenza in pacchetti e fasce di spesa. Servizi migliori e più sicurezza restano possibili senza rompere il legame con il quartiere: la distinzione decisiva è tra ciò che rende lo stadio funzionale e ciò che ne cambia il significato."
+deep_from: idea
 image:
   key: f61a5e908cddd4f0e4d3ad1c.webp
   w: 800
@@ -30,8 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg
   article: en:San Siro
   subject: Stadio Giuseppe Meazza
-deep: "Un impianto che produce ricavi nei giorni senza partita non diventa per forza un centro commerciale. Il problema emerge quando la logica commerciale cambia il senso stesso della partita, trasformando l'appartenenza in pacchetti e fasce di spesa. Servizi migliori e più sicurezza restano possibili senza rompere il legame con il quartiere: la distinzione decisiva è tra ciò che rende lo stadio funzionale e ciò che ne cambia il significato."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.492Z

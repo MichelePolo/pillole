@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Rigid designator
   - it:Saul Kripke
+deep: "Un designatore rigido indica lo stesso oggetto in ogni mondo possibile. Quando «Al Gore» descrive una situazione che non si è realizzata, il nome continua a riferirsi alla stessa persona, come accade per «acqua» e «oro». Le descrizioni, invece, cambiano bersaglio da mondo a mondo: «la persona più fastidiosa della storia» può indicare qualcun altro. Questa differenza spiega perché alcune verità possano valere necessariamente senza essere note in anticipo."
+deep_from: idea
 image:
   key: 3f278aeb5c4fae255fb62cb9.webp
   w: 366
@@ -35,8 +37,7 @@ image:
     x: 0.42
     y: 0.34
   subject: Saul Kripke
-deep: "Un designatore rigido indica lo stesso oggetto in ogni mondo possibile. Quando «Al Gore» descrive una situazione che non si è realizzata, il nome continua a riferirsi alla stessa persona, come accade per «acqua» e «oro». Le descrizioni, invece, cambiano bersaglio da mondo a mondo: «la persona più fastidiosa della storia» può indicare qualcun altro. Questa differenza spiega perché alcune verità possano valere necessariamente senza essere note in anticipo."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.997Z

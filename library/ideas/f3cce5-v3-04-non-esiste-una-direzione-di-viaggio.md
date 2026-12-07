@@ -21,6 +21,8 @@ image_subjects:
   - it:Carrozza ferroviaria
   - en:Passenger train
   - it:Treno
+deep: "Il senso di marcia più sicuro non è sempre lo stesso: la risposta dipende dal tipo di incidente. In una frenata brusca chi guarda in avanti viene sbalzato in avanti, ma se il convoglio fermo viene tamponato, a essere sbalzato è chi guarda all'indietro. Smontare la regola fissa aiuta a vedere quanto le intuizioni comuni sulla sicurezza cambino con le circostanze e con la direzione dell'urto."
+deep_from: idea
 image:
   key: 44fc83329a7d74102921087e.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Carrozzaz1.jpg
   article: it:Carrozza ferroviaria
-  subject: Carrozza ferroviaria
-deep: "Il senso di marcia più sicuro non è sempre lo stesso: la risposta dipende dal tipo di incidente. In una frenata brusca chi guarda in avanti viene sbalzato in avanti, ma se il convoglio fermo viene tamponato, a essere sbalzato è chi guarda all'indietro. Smontare la regola fissa aiuta a vedere quanto le intuizioni comuni sulla sicurezza cambino con le circostanze e con la direzione dell'urto."
-deep_from: idea
+  subject: Carrozza UIC-Z1
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.390Z

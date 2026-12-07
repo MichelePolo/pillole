@@ -23,6 +23,8 @@ image_subjects:
   - en:The Feast in the House of Levi
   - it:Paolo Veronese
   - en:Paolo Veronese
+deep: Il convento non tolse il dipinto ma cambiò il nome, e questo bastò a spostare il senso della scena da un banchetto sacro a un pranzo con pubblicani. Cani e buffoni, fuori posto in un'Ultima Cena, diventavano accettabili in una scena di vita quotidiana. Il titolo agisce come una lente che decide che cosa lo spettatore vede, e chi guarda un'immagine dovrebbe chiedersi con quale nome gli è presentata.
+deep_from: idea
 image:
   key: 9bc95cc68e9d70ec77f5f791.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg
   article: en:The Feast in the House of Levi
-  subject: Convito in casa di Levi
-deep: Il convento non tolse il dipinto ma cambiò il nome, e questo bastò a spostare il senso della scena da un banchetto sacro a un pranzo con pubblicani. Cani e buffoni, fuori posto in un'Ultima Cena, diventavano accettabili in una scena di vita quotidiana. Il titolo agisce come una lente che decide che cosa lo spettatore vede, e chi guarda un'immagine dovrebbe chiedersi con quale nome gli è presentata.
-deep_from: idea
+  subject: Il convito in casa Levi di Veronese
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.699Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Giuseppe Lupo
   - it:Mezzogiorno d'Italia
   - it:Civiltà contadina
+deep: La tesi di Lupo, che il testo attribuisce al libro di Abruzzese, sposta il giudizio dal ritardo alla perdita. L'idea comune è che un territorio arretrato debba solo recuperare terreno; qui il problema è che si è passati oltre una fase senza averne conservato i frutti e senza aver costruito basi proprie. Il postmoderno appare così sovrapposto a una realtà che non l'ha attraversato.
+deep_from: idea
 image:
   key: fd0c3e0692d60a610058df15.webp
   w: 644
@@ -36,8 +38,7 @@ image:
     x: 0.56
     y: 0.27
   subject: Giuseppe Lupo
-deep: La tesi di Lupo, che il testo attribuisce al libro di Abruzzese, sposta il giudizio dal ritardo alla perdita. L'idea comune è che un territorio arretrato debba solo recuperare terreno; qui il problema è che si è passati oltre una fase senza averne conservato i frutti e senza aver costruito basi proprie. Il postmoderno appare così sovrapposto a una realtà che non l'ha attraversato.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.328Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Pupillometry
   - it:Pupilla
   - en:Visual cortex
+deep: Un modello vale quanto le sue sorprese verificabili. Se prevede qualcosa che nessuno aveva osservato e l'esperimento la conferma, il modello smette di essere un semplice riassunto dei dati e diventa un modo per guardare il cervello. Il caso della dilatazione pupillare e dei neuroni visivi mostra come la previsione possa essere messa alla prova in vivo. Un'accuratezza elevata, da sola, non basta.
+deep_from: idea
 image:
   key: ef8cb15f34427ff6fd00cda7.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Green_iris.jpg
   article: it:Pupilla
   bg: "#000000"
-  subject: Pupilla
-deep: Un modello vale quanto le sue sorprese verificabili. Se prevede qualcosa che nessuno aveva osservato e l'esperimento la conferma, il modello smette di essere un semplice riassunto dei dati e diventa un modo per guardare il cervello. Il caso della dilatazione pupillare e dei neuroni visivi mostra come la previsione possa essere messa alla prova in vivo. Un'accuratezza elevata, da sola, non basta.
-deep_from: idea
+  subject: Iride verde
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.355Z

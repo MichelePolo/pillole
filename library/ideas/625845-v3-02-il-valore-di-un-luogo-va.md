@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Stadio Giuseppe Meazza
   - it:Milan
+deep: Il gol di Santagostino ricorda che un evento minore sul piano sportivo può fissarsi nella memoria di una città per generazioni. Una sconfitta del Milan non si ricorda per il punteggio, ma per il posto in cui è avvenuta e per ciò che le persone ci hanno costruito sopra nel tempo. Così il valore di uno stadio si misura dalle storie accumulate e dal ruolo che svolge nella vita collettiva, più che dall'esito di una singola giornata.
+deep_from: idea
 image:
   key: 3c851049e23eea42554c6b1a.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg
   article: it:Associazione Calcio Milan
-  subject: Associazione Calcio Milan
-deep: Il gol di Santagostino ricorda che un evento minore sul piano sportivo può fissarsi nella memoria di una città per generazioni. Una sconfitta del Milan non si ricorda per il punteggio, ma per il posto in cui è avvenuta e per ciò che le persone ci hanno costruito sopra nel tempo. Così il valore di uno stadio si misura dalle storie accumulate e dal ruolo che svolge nella vita collettiva, più che dall'esito di una singola giornata.
-deep_from: idea
+  subject: Logo dell'AC Milan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.491Z

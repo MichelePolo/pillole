@@ -24,6 +24,8 @@ image_subjects:
   - en:Frantz Fanon
   - it:Frantz Fanon
   - it:Schiavitù
+deep: "Se la prigionia nasce anche nella mente, liberare il corpo senza liberare la coscienza lascia il problema intatto. Chi fugge, in questa prospettiva, non sottrae niente a nessuno: riprende ciò che gli era stato tolto. Il legame con Fanon è netto: la resistenza comincia quando si riesce a immaginare un'uscita. Senza quella immagine, la porta resta invisibile anche se la cella è aperta."
+deep_from: idea
 image:
   key: 741c552fd4760ca9e27889db.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.52
     y: 0.45
   subject: Frantz Fanon
-deep: "Se la prigionia nasce anche nella mente, liberare il corpo senza liberare la coscienza lascia il problema intatto. Chi fugge, in questa prospettiva, non sottrae niente a nessuno: riprende ciò che gli era stato tolto. Il legame con Fanon è netto: la resistenza comincia quando si riesce a immaginare un'uscita. Senza quella immagine, la porta resta invisibile anche se la cella è aperta."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.349Z

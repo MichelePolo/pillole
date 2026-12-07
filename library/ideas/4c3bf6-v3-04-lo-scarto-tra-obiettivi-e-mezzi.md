@@ -22,6 +22,8 @@ image_subjects:
   - it:Robert K. Merton
   - it:Anomia
   - it:Émile Durkheim
+deep: "L'anomia, nel senso ripreso da Merton, nasce dalla distanza tra ciò che una società chiede di desiderare e le strade concesse per ottenerlo. Quando questa distanza pesa su una persona, la frustrazione si accumula senza parole, relazioni o prospettive che la sciolgano. Ciò che sposta la lettura è che il meccanismo non dipende dalla diagnosi: lo stesso accumulo può colpire chi una diagnosi non la ha."
+deep_from: idea
 image:
   key: f0fe22b1cb62f0befd17ebfe.webp
   w: 590
@@ -34,8 +36,7 @@ image:
     x: 0.5
     y: 0.37
   subject: Robert K. Merton
-deep: "L'anomia, nel senso ripreso da Merton, nasce dalla distanza tra ciò che una società chiede di desiderare e le strade concesse per ottenerlo. Quando questa distanza pesa su una persona, la frustrazione si accumula senza parole, relazioni o prospettive che la sciolgano. Ciò che sposta la lettura è che il meccanismo non dipende dalla diagnosi: lo stesso accumulo può colpire chi una diagnosi non la ha."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.705Z

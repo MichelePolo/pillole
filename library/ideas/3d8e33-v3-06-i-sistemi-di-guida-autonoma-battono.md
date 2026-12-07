@@ -26,6 +26,8 @@ image_subjects:
   - en:Self-driving car
   - en:Advanced driver-assistance system
   - en:Cruise (company)
+deep: Confrontare un'auto con un guidatore sul singolo momento migliore porta fuori strada, perché il valore sta nella media. Un sistema che non si stanca, non beve e non si distrae offre una costanza che la mente umana non mantiene a lungo. Chi giudica la guida assistita dalle sue punte rischia di non vedere il beneficio reale, che sta nell'affidabilità quotidiana più che nelle reazioni eccezionali.
+deep_from: idea
 image:
   key: b68b1ec3cec31d8c13a5c947.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg
   article: en:Advanced driver-assistance system
-  subject: Advanced driver-assistance system
-deep: Confrontare un'auto con un guidatore sul singolo momento migliore porta fuori strada, perché il valore sta nella media. Un sistema che non si stanca, non beve e non si distrae offre una costanza che la mente umana non mantiene a lungo. Chi giudica la guida assistita dalle sue punte rischia di non vedere il beneficio reale, che sta nell'affidabilità quotidiana più che nelle reazioni eccezionali.
-deep_from: idea
+  subject: Tesla Model X con Autopilot attivo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.432Z

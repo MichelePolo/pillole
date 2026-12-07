@@ -23,6 +23,8 @@ image_subjects:
   - en:Overfitting
   - it:Overfitting
   - en:Holdout data
+deep: Dichiarare un benchmark di controllo nascosto cambia il modo in cui il modello viene valutato, perché l'ottimizzazione non può puntare direttamente a quel test. Un miglioramento su un insieme non visto durante il lavoro è più difficile da spiegare con la memorizzazione dei casi noti. Resta però un indizio, non una dimostrazione, perché un solo confronto può nascondere altre spiegazioni.
+deep_from: idea
 image:
   key: aacc4ec89db228f5e59b59fe.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
   article: en:Overfitting
   bg: "#ffffff"
-  subject: Overfitting
-deep: Dichiarare un benchmark di controllo nascosto cambia il modo in cui il modello viene valutato, perché l'ottimizzazione non può puntare direttamente a quel test. Un miglioramento su un insieme non visto durante il lavoro è più difficile da spiegare con la memorizzazione dei casi noti. Resta però un indizio, non una dimostrazione, perché un solo confronto può nascondere altre spiegazioni.
-deep_from: idea
+  subject: Schema di overfitting
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.845Z

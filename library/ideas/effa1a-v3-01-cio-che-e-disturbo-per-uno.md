@@ -24,6 +24,8 @@ image_subjects:
   - en:Cosmic microwave background
   - en:Pulsar
   - en:Interstellar medium
+deep: "Un dato di fondo viene rovesciato: la polvere non è sporcizia da pulire, ma un mezzo che dice qualcosa del suo tragitto. Quando la cosmologia la considera un'interferenza, la stessa materia diventa per un'altra disciplina lo strumento con cui misurare il gas interstellare. Il confine tra rumore e informazione passa dalla domanda che si pone lo studioso, non dal fenomeno."
+deep_from: idea
 image:
   key: 3729a65c4dccd049c592292b.webp
   w: 800
@@ -33,8 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
   article: en:Cosmic microwave background
   subject: Radiazione cosmica di fondo
-deep: "Un dato di fondo viene rovesciato: la polvere non è sporcizia da pulire, ma un mezzo che dice qualcosa del suo tragitto. Quando la cosmologia la considera un'interferenza, la stessa materia diventa per un'altra disciplina lo strumento con cui misurare il gas interstellare. Il confine tra rumore e informazione passa dalla domanda che si pone lo studioso, non dal fenomeno."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.467Z

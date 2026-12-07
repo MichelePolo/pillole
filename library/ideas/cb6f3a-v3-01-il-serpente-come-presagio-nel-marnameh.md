@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Zoroastrismo
   - en:Zoroastrianism
+deep: Un presagio favorevole legato a un animale temuto mostra quanto la credenza popolare potesse restare distante dalla dottrina ufficiale. Nel Marnameh, testo breve del tardo Quattrocento, ciascuno dei trenta giorni del calendario ha un proprio significato per l'avvistamento di un serpente. Chi cercava conforto nella divinazione poteva quindi trovarlo anche dove la religione sembrava dire altro.
+deep_from: idea
 image:
   key: 8ecebfca6e387d6ffe109bbb.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg
   article: en:Zoroastrianism
-  subject: Zoroastrismo
-deep: Un presagio favorevole legato a un animale temuto mostra quanto la credenza popolare potesse restare distante dalla dottrina ufficiale. Nel Marnameh, testo breve del tardo Quattrocento, ciascuno dei trenta giorni del calendario ha un proprio significato per l'avvistamento di un serpente. Chi cercava conforto nella divinazione poteva quindi trovarlo anche dove la religione sembrava dire altro.
-deep_from: idea
+  subject: Faravahar sul Tempio del fuoco di Yazd
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.458Z

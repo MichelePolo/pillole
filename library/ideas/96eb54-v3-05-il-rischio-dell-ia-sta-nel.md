@@ -23,6 +23,8 @@ image_subjects:
   - it:Deskilling
   - en:Deskilling
   - it:Apprendistato
+deep: Una competenza si consolida con la pratica, e se la pratica si riduce perché la prima risposta arriva già pronta, l'abilità si indebolisce senza un momento preciso in cui qualcuno se ne accorga. Nei ruoli junior il danno pesa di più, perché le attività iniziali erano anche il percorso con cui si diventava esperti. Automatizzarle fa risparmiare oggi e toglie domani la formazione di chi dovrebbe giudicare il lavoro.
+deep_from: idea
 image:
   key: bd4a7dd3b505fe2e33e3f13b.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.58
     y: 0.38
-  subject: Apprendistato
-deep: Una competenza si consolida con la pratica, e se la pratica si riduce perché la prima risposta arriva già pronta, l'abilità si indebolisce senza un momento preciso in cui qualcuno se ne accorga. Nei ruoli junior il danno pesa di più, perché le attività iniziali erano anche il percorso con cui si diventava esperti. Automatizzarle fa risparmiare oggi e toglie domani la formazione di chi dovrebbe giudicare il lavoro.
-deep_from: idea
+  subject: Apprendista calzolaio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.782Z

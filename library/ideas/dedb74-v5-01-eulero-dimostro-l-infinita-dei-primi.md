@@ -23,6 +23,8 @@ image_subjects:
   - it:Leonhard Euler
   - it:Funzione zeta di Riemann
   - it:Numero primo
+deep: "Passando dalla somma dei reciproci delle potenze al prodotto sui primi, una somma infinita diventa un oggetto che contiene tutti i numeri primi insieme. Se quei numeri fossero finiti, il prodotto resterebbe limitato, mentre la serie armonica cresce senza limiti: la contraddizione nasce proprio da questo confronto. Il legame tra somme e primi è il germe di quella che oggi si chiama teoria analitica dei numeri."
+deep_from: idea
 image:
   key: 178fa13a381fc6bdc729d0ca.webp
   w: 614
@@ -35,8 +37,7 @@ image:
     x: 0.44
     y: 0.19
   subject: Eulero
-deep: "Passando dalla somma dei reciproci delle potenze al prodotto sui primi, una somma infinita diventa un oggetto che contiene tutti i numeri primi insieme. Se quei numeri fossero finiti, il prodotto resterebbe limitato, mentre la serie armonica cresce senza limiti: la contraddizione nasce proprio da questo confronto. Il legame tra somme e primi è il germe di quella che oggi si chiama teoria analitica dei numeri."
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.432Z

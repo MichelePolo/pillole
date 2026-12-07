@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Economic rent
   - it:Diga
+deep: Il valore di una diga già ammortizzata non dipende più da quanto è costata, ma da ciò che il mercato è disposto a pagare per l'energia. Il canone di concessione serve proprio a riportare alla collettività quella differenza, senza accusare nessuno. Trattare la rendita come una colpa porterebbe a sanzionare un'attività legittima e a usare rimedi sbagliati. Ogni questione va quindi affrontata con lo strumento che le corrisponde.
+deep_from: idea
 image:
   key: fc0d67959580f9577f7a54eb.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Gordon_Dam.jpg
   article: it:Diga
-  subject: Diga
-deep: Il valore di una diga già ammortizzata non dipende più da quanto è costata, ma da ciò che il mercato è disposto a pagare per l'energia. Il canone di concessione serve proprio a riportare alla collettività quella differenza, senza accusare nessuno. Trattare la rendita come una colpa porterebbe a sanzionare un'attività legittima e a usare rimedi sbagliati. Ogni questione va quindi affrontata con lo strumento che le corrisponde.
-deep_from: idea
+  subject: Diga di Gordon
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.276Z

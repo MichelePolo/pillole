@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Nanni Moretti
   - it:Succederà questa notte
+deep: Nel film, la frase "passerà" funziona come un rimedio che non richiede di guardare il problema. Il personaggio che la ripete non sta mentendo, sta evitando una conversazione. Moretti mette in scena la differenza tra attendere che un dolore si esaurisca e riconoscerlo, e la seconda strada è quella che Matteo indica come l'unica capace di chiudere davvero una questione.
+deep_from: idea
 image:
   key: 5ea7b1a67665479a82f5b476.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.53
     y: 0.33
   subject: Nanni Moretti
-deep: Nel film, la frase "passerà" funziona come un rimedio che non richiede di guardare il problema. Il personaggio che la ripete non sta mentendo, sta evitando una conversazione. Moretti mette in scena la differenza tra attendere che un dolore si esaurisca e riconoscerlo, e la seconda strada è quella che Matteo indica come l'unica capace di chiudere davvero una questione.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.265Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Latent diffusion model
   - en:Autoencoder
   - en:Stable Diffusion
+deep: Un'immagine contiene molti dettagli che l'occhio percepisce poco, e la diffusione sui pixel spende calcolo proprio su questi. Comprimere prima l'immagine in una rappresentazione più piccola porta il lavoro di generazione su ciò che conta per la composizione. La compressione percettiva e la generazione semantica diventano così due problemi separati, con costi di addestramento e di inferenza più bassi.
+deep_from: idea
 image:
   key: 978f58afb96a6763152c2482.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png
   article: en:Autoencoder
   bg: "#ffffff"
-  subject: Autocodificatore
-deep: Un'immagine contiene molti dettagli che l'occhio percepisce poco, e la diffusione sui pixel spende calcolo proprio su questi. Comprimere prima l'immagine in una rappresentazione più piccola porta il lavoro di generazione su ciò che conta per la composizione. La compressione percettiva e la generazione semantica diventano così due problemi separati, con costi di addestramento e di inferenza più bassi.
-deep_from: idea
+  subject: Schema di un autocodificatore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.331Z

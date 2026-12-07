@@ -24,6 +24,8 @@ image_subjects:
   - en:Harold J. Morowitz
   - en:Thermodynamics
   - en:Self-organization
+deep: Nel 1968 Morowitz collegava la struttura di un sistema al flusso di energia che lo attraversa, aprendo una strada diversa dall'ordine classico in cui la genetica viene prima. Applicata alle prime reti chimiche, l'energia solare o geologica potrebbe spingere le reazioni verso cicli autosostenuti, favoriti dalla termodinamica. Col tempo, queste reazioni sarebbero diventate biologiche. La teoria del metabolismo primario nasce da questa intuizione e si è sviluppata per decenni prima di avere prove sperimentali dirette.
+deep_from: idea
 image:
   key: b02d46096f8c9246c56c110d.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
   article: en:Thermodynamics
   bg: "#ffffff"
-  subject: Termodinamica
-deep: Nel 1968 Morowitz collegava la struttura di un sistema al flusso di energia che lo attraversa, aprendo una strada diversa dall'ordine classico in cui la genetica viene prima. Applicata alle prime reti chimiche, l'energia solare o geologica potrebbe spingere le reazioni verso cicli autosostenuti, favoriti dalla termodinamica. Col tempo, queste reazioni sarebbero diventate biologiche. La teoria del metabolismo primario nasce da questa intuizione e si è sviluppata per decenni prima di avere prove sperimentali dirette.
-deep_from: idea
+  subject: Motore termico di Carnot
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

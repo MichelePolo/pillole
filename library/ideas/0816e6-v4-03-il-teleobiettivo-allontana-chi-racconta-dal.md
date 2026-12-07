@@ -24,6 +24,8 @@ image_subjects:
   - it:Teleobiettivo
   - en:Telephoto lens
   - it:Letizia Battaglia
+deep: "Usare un obiettivo lungo cambia la distanza fisica, e con essa la relazione tra chi fotografa e chi viene ritratto. Per Letizia Battaglia lo strumento non è neutro: la vicinanza crea un contatto che il teleobiettivo impedisce, lasciando chi scatta fuori da ciò che racconta. Il tema tocca il metodo stesso, perché stare vicino alle persone diventa una condizione del racconto, non un dettaglio tecnico."
+deep_from: idea
 image:
   key: 97fbf86f31efa5c31d7b64bd.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Canon_EOS-1_with_Canon_EF_USM_Super_Telephoto_L_lens_as_observation_deck_-_Hong_Kong_-_12_April_2013-cut.jpg
   article: it:Teleobiettivo
-  subject: Teleobiettivo
-deep: "Usare un obiettivo lungo cambia la distanza fisica, e con essa la relazione tra chi fotografa e chi viene ritratto. Per Letizia Battaglia lo strumento non è neutro: la vicinanza crea un contatto che il teleobiettivo impedisce, lasciando chi scatta fuori da ciò che racconta. Il tema tocca il metodo stesso, perché stare vicino alle persone diventa una condizione del racconto, non un dettaglio tecnico."
-deep_from: idea
+  subject: Fotocamera Canon EOS-1 con teleobiettivo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.258Z

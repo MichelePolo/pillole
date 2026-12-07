@@ -24,6 +24,8 @@ image_subjects:
   - en:Bertrand Russell
   - it:Paradosso di Russell
   - en:Type theory
+deep: Nelle definizioni impredicative l'elemento viene descritto attraverso una totalità che lo comprende, come nel caso del tipico inglese di Russell, definito tramite le proprietà della maggioranza degli inglesi, di cui egli stesso fa parte. Il circolo appare evidente. Eppure i tipi semplici li accettano senza contraddizione, perché la regola colpisce solo l'autoapplicazione. La circolarità, dunque, non coincide automaticamente con l'incoerenza.
+deep_from: idea
 image:
   key: aaad792ed5a7631703a4dfd0.webp
   w: 640
@@ -36,8 +38,7 @@ image:
     x: 0.48
     y: 0.4
   subject: Bertrand Russell
-deep: Nelle definizioni impredicative l'elemento viene descritto attraverso una totalità che lo comprende, come nel caso del tipico inglese di Russell, definito tramite le proprietà della maggioranza degli inglesi, di cui egli stesso fa parte. Il circolo appare evidente. Eppure i tipi semplici li accettano senza contraddizione, perché la regola colpisce solo l'autoapplicazione. La circolarità, dunque, non coincide automaticamente con l'incoerenza.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.140Z

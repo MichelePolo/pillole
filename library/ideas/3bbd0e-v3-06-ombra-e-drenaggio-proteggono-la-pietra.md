@@ -24,6 +24,8 @@ image_subjects:
   - it:Efflorescenza
   - en:Efflorescence
   - en:Sodium sulfate
+deep: Il danno non dipende solo dalla quantità di sale, ma da quante volte l'umidità porta il sale oltre la soglia di trasformazione, facendolo cristallizzare nei pori con una forza che la pietra non regge. Ombra, drenaggio e ventilazione agiscono sull'ambiente, mentre secondo l'autore un trattamento idrorepellente steso in superficie può intrappolare il sale sotto lo strato protettivo e aggravare il problema.
+deep_from: idea
 image:
   key: e53d6cd568ecb007b1f9e062.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Robert_moses_secondary_efflorescence_2.jpg
   article: en:Efflorescence
-  subject: Efflorescenza
-deep: Il danno non dipende solo dalla quantità di sale, ma da quante volte l'umidità porta il sale oltre la soglia di trasformazione, facendolo cristallizzare nei pori con una forza che la pietra non regge. Ombra, drenaggio e ventilazione agiscono sull'ambiente, mentre secondo l'autore un trattamento idrorepellente steso in superficie può intrappolare il sale sotto lo strato protettivo e aggravare il problema.
-deep_from: idea
+  subject: Efflorescenza alla centrale Robert Moses
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

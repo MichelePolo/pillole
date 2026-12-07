@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Virgolette
   - en:Quotation mark
+deep: Le virgolette attorno a una parola possono avere più letture, e questa ambiguità le rende efficaci. Possono indicare una categoria commerciale, come il termine tecnico della fisica, oppure segnalare che l'etichetta è cambiata nel tempo. Quando richiamano il 'cosiddetto', prendono invece le distanze da un termine giudicato improprio, e il giudizio resta implicito. Così un segno tipografico comunica un giudizio senza dichiararlo.
+deep_from: idea
 image:
   key: 6c00c3ad0bb629ee3d53b3a5.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Tipi_di_virgolette.svg
   article: it:Virgolette
-  subject: Virgolette
-deep: Le virgolette attorno a una parola possono avere più letture, e questa ambiguità le rende efficaci. Possono indicare una categoria commerciale, come il termine tecnico della fisica, oppure segnalare che l'etichetta è cambiata nel tempo. Quando richiamano il 'cosiddetto', prendono invece le distanze da un termine giudicato improprio, e il giudizio resta implicito. Così un segno tipografico comunica un giudizio senza dichiararlo.
-deep_from: idea
+  subject: Virgolette caporali, doppie e semplici
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.602Z

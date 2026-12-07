@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Milano
   - en:Urban planning
+deep: Il nodo sta nel rapporto tra ciò che si costruisce e ciò che la collettività riceve in cambio. Se il prelievo è basso, il margine per investire in spazi pubblici si riduce, e il verde diventa un ritocco estetico invece di una dotazione utile. Confrontare Milano con città europee comparabili rende visibile questa differenza, perché mostra quanto valore immobiliare resti nelle mani di chi costruisce.
+deep_from: idea
 image:
   key: 158686c014c0e619eb14fe81.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Milan.Proper.Wikipedia.Image.png
   article: it:Milano
-  subject: Milano
-deep: Il nodo sta nel rapporto tra ciò che si costruisce e ciò che la collettività riceve in cambio. Se il prelievo è basso, il margine per investire in spazi pubblici si riduce, e il verde diventa un ritocco estetico invece di una dotazione utile. Confrontare Milano con città europee comparabili rende visibile questa differenza, perché mostra quanto valore immobiliare resti nelle mani di chi costruisce.
-deep_from: idea
+  subject: Luoghi famosi di Milano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.265Z

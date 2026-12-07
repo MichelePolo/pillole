@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Palazzo della Civiltà Italiana
   - it:Foro Italico
+deep: "La bellezza di un oggetto non ne cambia la natura: un monumento costruito per celebrare la violenza resta tale anche quando è ben fatto. Il problema nasce quando il reperto viene trattato come normale parte del passato oppure come semplice oggetto artistico, staccato dalla storia che lo ha prodotto. Togliere il contesto significa lasciare che la forma parli al posto della funzione, con un effetto di rimozione."
+deep_from: idea
 image:
   key: 5f4afa1d0b38d80b00f48b44.webp
   w: 800
@@ -34,8 +36,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PALACIVILTA888.jpg
   article: it:Palazzo della Civiltà Italiana
   subject: Palazzo della Civiltà Italiana
-deep: "La bellezza di un oggetto non ne cambia la natura: un monumento costruito per celebrare la violenza resta tale anche quando è ben fatto. Il problema nasce quando il reperto viene trattato come normale parte del passato oppure come semplice oggetto artistico, staccato dalla storia che lo ha prodotto. Togliere il contesto significa lasciare che la forma parli al posto della funzione, con un effetto di rimozione."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.579Z

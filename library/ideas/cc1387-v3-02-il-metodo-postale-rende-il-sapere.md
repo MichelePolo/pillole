@@ -24,6 +24,8 @@ image_subjects:
   - "en:Magic by Return of Post: How Mail Order Delivered the Occult"
   - it:Max Weber
   - it:Esoterismo
+deep: "La distribuzione per posta ha reso possibile offrire il sapere occulto a gruppi molto diversi, ciascuno con una proposta su misura. Il modello di vendita, con una lezione di prova gratuita seguita da corsi a pagamento di livello crescente, anticipa un meccanismo familiare: il primo contatto è economico e poi il cliente viene guidato verso offerte più costose. Riconoscerlo aiuta a vedere quanto le forme antiche di consumo culturale somiglino a quelle attuali."
+deep_from: idea
 image:
   key: b3172e8fb4003fdc2de0e751.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Cerchi_interno_esterno.png
   article: it:Esoterismo
-  subject: Esoterismo
-deep: "La distribuzione per posta ha reso possibile offrire il sapere occulto a gruppi molto diversi, ciascuno con una proposta su misura. Il modello di vendita, con una lezione di prova gratuita seguita da corsi a pagamento di livello crescente, anticipa un meccanismo familiare: il primo contatto è economico e poi il cliente viene guidato verso offerte più costose. Riconoscerlo aiuta a vedere quanto le forme antiche di consumo culturale somiglino a quelle attuali."
-deep_from: idea
+  subject: Schema del rapporto tra esoterismo ed essoterismo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.070Z

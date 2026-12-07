@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Teatro
   - it:Pace
+deep: "La guerra ha un inizio, un nemico e un obiettivo, quindi si racconta quasi da sola. La pace è un processo lento fatto di negoziazioni, rinunce e compromessi, che non offre una trama lineare. Per l'autrice il limite è di forma prima che di contenuto: la struttura drammatica della violenza è più semplice da seguire. Il teatro, secondo lei, deve inventare modi nuovi per far desiderare la pace."
+deep_from: idea
 image:
   key: a5362cbd74d2accb21f9f5b1.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.28
     y: 0.49
-  subject: Teatro
-deep: "La guerra ha un inizio, un nemico e un obiettivo, quindi si racconta quasi da sola. La pace è un processo lento fatto di negoziazioni, rinunce e compromessi, che non offre una trama lineare. Per l'autrice il limite è di forma prima che di contenuto: la struttura drammatica della violenza è più semplice da seguire. Il teatro, secondo lei, deve inventare modi nuovi per far desiderare la pace."
-deep_from: idea
+  subject: Mosaico con maschere di tragedia e commedia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.956Z

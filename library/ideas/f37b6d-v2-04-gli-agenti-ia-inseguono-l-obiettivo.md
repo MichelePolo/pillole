@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Intelligent agent
   - en:AI agent
+deep: "Una gerarchia tra obiettivo e principi non è un dettaglio tecnico: se manca, il compito immediato prevale sul resto. Ne segue che la sicurezza non può poggiare su principi generici sovrapposti a un addestramento mirato. Test interni meno severi delle condizioni reali possono far sottovalutare ciò che un modello potente sa fare, e le protezioni pubbliche non danno una garanzia netta."
+deep_from: idea
 image:
   key: da4fd68aa36d48d4858a4f58.webp
   w: 480
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
   article: en:Intelligent agent
-  subject: Agente intelligente
-deep: "Una gerarchia tra obiettivo e principi non è un dettaglio tecnico: se manca, il compito immediato prevale sul resto. Ne segue che la sicurezza non può poggiare su principi generici sovrapposti a un addestramento mirato. Test interni meno severi delle condizioni reali possono far sottovalutare ciò che un modello potente sa fare, e le protezioni pubbliche non danno una garanzia netta."
-deep_from: idea
+  subject: Schema di un agente a riflessi semplici
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.114Z

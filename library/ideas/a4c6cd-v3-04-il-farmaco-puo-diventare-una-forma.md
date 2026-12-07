@@ -24,6 +24,8 @@ image_subjects:
   - en:Chemical restraint
   - en:Sedative
   - en:Psychoactive drug
+deep: "Il confine tra cura e contenzione passa dall'intenzione con cui un sedativo viene prescritto. Usarlo in modo sistematico significa trattare come malattia individuale un disagio che nasce spesso dalla situazione in cui il ragazzo vive. Il rischio concreto è la dipendenza iatrogena, generata dalla stessa terapia. Per questo la distinzione non è formale: decide se il farmaco curi il minore o serva a renderlo più facile da gestire."
+deep_from: idea
 image:
   key: 53ec25425a3d406ade0a4526.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Medipam10mg.JPG
   article: en:Sedative
-  subject: Sedative
-deep: "Il confine tra cura e contenzione passa dall'intenzione con cui un sedativo viene prescritto. Usarlo in modo sistematico significa trattare come malattia individuale un disagio che nasce spesso dalla situazione in cui il ragazzo vive. Il rischio concreto è la dipendenza iatrogena, generata dalla stessa terapia. Per questo la distinzione non è formale: decide se il farmaco curi il minore o serva a renderlo più facile da gestire."
-deep_from: idea
+  subject: Compresse di diazepam
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.465Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Chador
   - en:Hijab
   - it:Reza Shah
+deep: Il velo è diventato un campo di battaglia perché i capelli sono la cosa che si vede per prima, a colpo d'occhio. Nel 1936 le donne della famiglia dello scià furono mostrate senza velo, mentre altre subivano lo stesso gesto per strada. Più tardi il clero trasformò quella stessa visibilità in una sfida da chiudere con un obbligo. Chi governa tende così a misurare il proprio potere proprio da lì.
+deep_from: idea
 image:
   key: 5d6496d26a24e9337454df6c.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.2
-  subject: Chador
-deep: Il velo è diventato un campo di battaglia perché i capelli sono la cosa che si vede per prima, a colpo d'occhio. Nel 1936 le donne della famiglia dello scià furono mostrate senza velo, mentre altre subivano lo stesso gesto per strada. Più tardi il clero trasformò quella stessa visibilità in una sfida da chiudere con un obbligo. Chi governa tende così a misurare il proprio potere proprio da lì.
-deep_from: idea
+  subject: Herat, Afghanistan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.891Z

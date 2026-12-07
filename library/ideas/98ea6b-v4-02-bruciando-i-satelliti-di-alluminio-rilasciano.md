@@ -24,6 +24,8 @@ image_subjects:
   - it:Satellite artificiale
   - it:Ossido di alluminio
   - it:Strato di ozono
+deep: Il problema di un satellite che rientra nasce a terra, nel momento in cui si sceglie il materiale, perché la sua composizione determina ciò che resta nell'aria dopo la combustione. Chi pensa ai detriti come oggetti che restano lassù trascura la parte della massa che ricade e si trasforma. Il tema diventa così la scelta dei materiali lungo tutta la vita del mezzo.
+deep_from: idea
 image:
   key: dda6a27cd1c128b3fbd50ab4.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Corundum-unit-cell-3D-balls.png
   article: it:Ossido di alluminio
   bg: "#ffffff"
-  subject: Ossido di alluminio
-deep: Il problema di un satellite che rientra nasce a terra, nel momento in cui si sceglie il materiale, perché la sua composizione determina ciò che resta nell'aria dopo la combustione. Chi pensa ai detriti come oggetti che restano lassù trascura la parte della massa che ricade e si trasforma. Il tema diventa così la scelta dei materiali lungo tutta la vita del mezzo.
-deep_from: idea
+  subject: Cella unitaria del corindone
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.141Z

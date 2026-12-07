@@ -24,6 +24,8 @@ image_subjects:
   - en:Niobium
   - en:Titanium
   - it:Lega metallica
+deep: Di solito i metalli diventano più resistenti al freddo, mentre le strutture cubiche a corpo centrato erano considerate l'eccezione, fragili quando la temperatura scende. Una lega di niobio e titanio che resta tenace e duttile fino a 20 kelvin contraddice questa eccezione. Ne segue che la fragilità a bassa temperatura non è un destino inevitabile per questa classe di materiali, e che la composizione della lega può cambiarne il comportamento.
+deep_from: idea
 image:
   key: d259fdb6f73be02edfb4319d.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG
   article: en:Titanium
-  subject: Titanio
-deep: Di solito i metalli diventano più resistenti al freddo, mentre le strutture cubiche a corpo centrato erano considerate l'eccezione, fragili quando la temperatura scende. Una lega di niobio e titanio che resta tenace e duttile fino a 20 kelvin contraddice questa eccezione. Ne segue che la fragilità a bassa temperatura non è un destino inevitabile per questa classe di materiali, e che la composizione della lega può cambiarne il comportamento.
-deep_from: idea
+  subject: Barra di titanio ultrapuro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.236Z

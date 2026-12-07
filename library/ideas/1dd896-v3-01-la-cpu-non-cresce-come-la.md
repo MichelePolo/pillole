@@ -25,6 +25,8 @@ image_subjects:
   - en:Central processing unit
   - en:Moore's law
   - en:Web page
+deep: Misurare solo il peso di una pagina nasconde la fatica del processore. Su una connessione veloce il sito sembra leggero, mentre su un dispositivo economico il calcolo diventa il vero limite. Una pagina può quindi essere sottile sulla rete e comunque inutilizzabile per chi ha un telefono modesto. Il criterio giusto diventa il carico della CPU, da controllare accanto alla dimensione del trasferimento.
+deep_from: idea
 image:
   key: 00602703c8471284057dfedf.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg
   article: en:Central processing unit
   bg: "#e2e3e3"
-  subject: CPU
-deep: Misurare solo il peso di una pagina nasconde la fatica del processore. Su una connessione veloce il sito sembra leggero, mentre su un dispositivo economico il calcolo diventa il vero limite. Una pagina può quindi essere sottile sulla rete e comunque inutilizzabile per chi ha un telefono modesto. Il criterio giusto diventa il carico della CPU, da controllare accanto alla dimensione del trasferimento.
-deep_from: idea
+  subject: Processore Intel Core i9
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.473Z

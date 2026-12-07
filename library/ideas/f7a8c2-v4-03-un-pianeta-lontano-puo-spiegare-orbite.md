@@ -23,6 +23,8 @@ image_subjects:
   - en:Planet Nine
   - en:Sedna (dwarf planet)
   - it:Nettuno (pianeta)
+deep: Secondo le simulazioni di Patryk Sofia Lykawka, la migrazione di Nettuno basta a spiegare gli oggetti più vicini, tra circa 50 e 100 unità astronomiche dal Sole. Per le popolazioni più lontane, come i Sednoidi, entra in gioco l'attrazione di un pianeta ipotetico su un'orbita molto distante. Lo scenario riproduce le orbite di Sedna e di altri oggetti noti di quella classe. Ne risulta che un solo meccanismo non basta.
+deep_from: idea
 image:
   key: 82d16481ddf2ffeb056bdbe9.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Planet_nine_artistic_plain.png
   article: en:Planet Nine
-  subject: Pianeta Nove
-deep: Secondo le simulazioni di Patryk Sofia Lykawka, la migrazione di Nettuno basta a spiegare gli oggetti più vicini, tra circa 50 e 100 unità astronomiche dal Sole. Per le popolazioni più lontane, come i Sednoidi, entra in gioco l'attrazione di un pianeta ipotetico su un'orbita molto distante. Lo scenario riproduce le orbite di Sedna e di altri oggetti noti di quella classe. Ne risulta che un solo meccanismo non basta.
-deep_from: idea
+  subject: Rappresentazione artistica del Pianeta Nove
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.241Z

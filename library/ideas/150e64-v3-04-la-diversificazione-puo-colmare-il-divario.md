@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Organic farming
   - en:Agroecology
+deep: "Quando si parla di resa, il metodo viene spesso considerato la variabile decisiva. Qui lo spostamento è sul modo di gestire le colture: con la diversificazione, la distanza tra biologico e agricoltura intensiva si restringe in modo sensibile. Questo suggerisce che il collo di bottiglia stia nell'applicazione concreta, non nella scelta di fondo, e rende più utile un confronto che guardi alle pratiche sul campo piuttosto che alle etichette."
+deep_from: idea
 image:
   key: 144a19224e21254602fa17a6.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg
   article: it:Agricoltura biologica
-  subject: Agricoltura biologica
-deep: "Quando si parla di resa, il metodo viene spesso considerato la variabile decisiva. Qui lo spostamento è sul modo di gestire le colture: con la diversificazione, la distanza tra biologico e agricoltura intensiva si restringe in modo sensibile. Questo suggerisce che il collo di bottiglia stia nell'applicazione concreta, non nella scelta di fondo, e rende più utile un confronto che guardi alle pratiche sul campo piuttosto che alle etichette."
-deep_from: idea
+  subject: Coltivazione biologica di ortaggi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.007Z

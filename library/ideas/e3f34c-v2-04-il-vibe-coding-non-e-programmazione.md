@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Vibe coding
   - en:Large language model
+deep: "Chiedere a un sistema di generare tutto con un prompt, senza guida né verifica delle scelte, produce codice fragile e difficile da mantenere. Il vibe coding ha però un merito: permette a chi non ha competenze tecniche di costruirsi strumenti propri. In questo senso amplia l'accesso alla creazione di software. Un esperto, tuttavia, non dovrebbe lavorare così, perché senza una progettazione solida il risultato resta instabile."
+deep_from: idea
 image:
   key: 342fd6b2e762dbe7aa0fbb0d.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Microphone_to_chat_with_the_chat_bot.jpg
   article: en:Vibe coding
-  subject: Vibe coding
-deep: "Chiedere a un sistema di generare tutto con un prompt, senza guida né verifica delle scelte, produce codice fragile e difficile da mantenere. Il vibe coding ha però un merito: permette a chi non ha competenze tecniche di costruirsi strumenti propri. In questo senso amplia l'accesso alla creazione di software. Un esperto, tuttavia, non dovrebbe lavorare così, perché senza una progettazione solida il risultato resta instabile."
-deep_from: idea
+  subject: Microfono per chattare con un chatbot
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.572Z

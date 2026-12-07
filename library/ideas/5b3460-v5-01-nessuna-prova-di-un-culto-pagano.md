@@ -23,6 +23,8 @@ image_subjects:
   - en:Ronald Hutton
   - en:Witchcraft
   - en:Italy
+deep: "Se un culto pagano avesse retto fino all'Ottocento, i governi cattolici dell'Italia centrale ne avrebbero lasciato traccia, e Hutton osserva che non ci sono tracce di villaggi che rifiutavano il cristianesimo. Anche le fonti medievali e rinascimentali sulle eresie non citano nulla di simile. Questo separa due cose: incantesimi e ricette possono avere radici reali, mentre l'organizzazione religiosa di origine antichissima resta senza documenti."
+deep_from: idea
 image:
   key: 40564f875252ca064de97d49.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.53
     y: 0.26
   subject: Ronald Hutton
-deep: "Se un culto pagano avesse retto fino all'Ottocento, i governi cattolici dell'Italia centrale ne avrebbero lasciato traccia, e Hutton osserva che non ci sono tracce di villaggi che rifiutavano il cristianesimo. Anche le fonti medievali e rinascimentali sulle eresie non citano nulla di simile. Questo separa due cose: incantesimi e ricette possono avere radici reali, mentre l'organizzazione religiosa di origine antichissima resta senza documenti."
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.584Z

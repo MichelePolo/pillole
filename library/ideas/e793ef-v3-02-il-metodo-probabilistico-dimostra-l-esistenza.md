@@ -22,6 +22,8 @@ image_subjects:
   - en:Probabilistic method
   - en:Latin square
   - en:Error correction code
+deep: "Il metodo mostra che un oggetto esiste senza indicare dove si trova: basta che la probabilità di non trovarlo sia inferiore a uno. Questo cambia il tipo di prova, che diventa un calcolo di probabilità. Nella congettura di Graham, la mescolanza casuale dei numeri, seguita dalla correzione degli errori, porta a un ordine buono con probabilità positiva. La stessa logica vale per quadrati latini e codici correttori d'errore."
+deep_from: idea
 image:
   key: 4b97902cb82c0ccc8f24737b.webp
   w: 404
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Fisher-stainedglass-gonville-caius.jpg
   article: en:Latin square
-  subject: Quadrato latino
-deep: "Il metodo mostra che un oggetto esiste senza indicare dove si trova: basta che la probabilità di non trovarlo sia inferiore a uno. Questo cambia il tipo di prova, che diventa un calcolo di probabilità. Nella congettura di Graham, la mescolanza casuale dei numeri, seguita dalla correzione degli errori, porta a un ordine buono con probabilità positiva. La stessa logica vale per quadrati latini e codici correttori d'errore."
-deep_from: idea
+  subject: Vetrata dedicata a Ronald Fisher
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.627Z

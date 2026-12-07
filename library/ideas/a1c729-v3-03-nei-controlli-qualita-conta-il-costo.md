@@ -24,6 +24,8 @@ image_subjects:
   - en:Confusion matrix
   - en:Quality control
   - en:Type I and type II errors
+deep: Un sistema che sbaglia raramente può comunque produrre danni gravi se gli errori cadono proprio sui difetti più pericolosi, e per questo la percentuale complessiva non dice nulla sul costo degli errori. Fissare la soglia di accettazione in base al rischio di ciascun tipo di anomalia porta a decisioni diverse da quelle che si otterrebbero guardando solo il dato medio di correttezza.
+deep_from: idea
 image:
   key: 7f47d46330318fa6d2f4b3e9.webp
   w: 798
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
   article: en:Quality control
-  subject: Controllo della qualità
-deep: Un sistema che sbaglia raramente può comunque produrre danni gravi se gli errori cadono proprio sui difetti più pericolosi, e per questo la percentuale complessiva non dice nulla sul costo degli errori. Fissare la soglia di accettazione in base al rischio di ciascun tipo di anomalia porta a decisioni diverse da quelle che si otterrebbero guardando solo il dato medio di correttezza.
-deep_from: idea
+  subject: Addetto al controllo qualità
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.405Z

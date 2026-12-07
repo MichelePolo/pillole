@@ -24,6 +24,8 @@ image_subjects:
   - it:Filippo Brunelleschi
   - it:De pictura
   - it:Leon Battista Alberti
+deep: "Il metodo per disegnare gli edifici in prospettiva nasce da esperimenti con strumenti ottici. La prima descrizione che ne conserva il contenuto è il De Pictura di Alberti, e la scienza della prospettiva si documenta da lì. Secondo il testo, però, i procedimenti corretti nascono dall'attività e dalla volontà dei pittori, non da una teoria già pronta. La sequenza conta: prima la pratica degli artisti, poi la trattazione che la fissa."
+deep_from: idea
 image:
   key: 502003f27878e614d9c05d33.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.34
     y: 0.39
   subject: Filippo Brunelleschi
-deep: "Il metodo per disegnare gli edifici in prospettiva nasce da esperimenti con strumenti ottici. La prima descrizione che ne conserva il contenuto è il De Pictura di Alberti, e la scienza della prospettiva si documenta da lì. Secondo il testo, però, i procedimenti corretti nascono dall'attività e dalla volontà dei pittori, non da una teoria già pronta. La sequenza conta: prima la pratica degli artisti, poi la trattazione che la fissa."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

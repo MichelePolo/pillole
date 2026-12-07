@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Lisa Feldman Barrett
   - it:Cervello
+deep: Se il cervello anticipa il futuro partendo da ciò che ha già vissuto, l'ambiente in cui si cresce non lascia solo ricordi, ma orienta le aspettative. Chi è cresciuto nel caos tende a prevedere disordine anche davanti a una situazione tranquilla. Il passato diventa così una lente attraverso cui si legge il presente, più che un archivio da consultare.
+deep_from: idea
 image:
   key: c40f294f9d7b4fa3ddac1673.webp
   w: 402
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Human_brain.png
   article: it:Cervello
-  subject: Cervello
-deep: Se il cervello anticipa il futuro partendo da ciò che ha già vissuto, l'ambiente in cui si cresce non lascia solo ricordi, ma orienta le aspettative. Chi è cresciuto nel caos tende a prevedere disordine anche davanti a una situazione tranquilla. Il passato diventa così una lente attraverso cui si legge il presente, più che un archivio da consultare.
-deep_from: idea
+  subject: Cervello umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.082Z

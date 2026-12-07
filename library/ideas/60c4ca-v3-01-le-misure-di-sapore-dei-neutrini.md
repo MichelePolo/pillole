@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Neutrino
   - en:CP violation
+deep: Il confronto tra neutrini e antineutrini lascia inutilizzata parte dell'informazione che i neutrini portano con sé. Calcolando con gli strumenti della teoria dell'informazione quantistica, si ottiene un limite di precisione per δ-CP molto più fine di quello che i rivelatori attuali riescono a raggiungere. La distanza tra ciò che la fisica consente e ciò che si misura oggi indica dove i prossimi esperimenti potrebbero guadagnare molto.
+deep_from: idea
 image:
   key: f20674687e2c16ebd58dadc1.webp
   w: 675
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FirstNeutrinoEventAnnotated.jpg
   article: en:Neutrino
-  subject: Neutrino
-deep: Il confronto tra neutrini e antineutrini lascia inutilizzata parte dell'informazione che i neutrini portano con sé. Calcolando con gli strumenti della teoria dell'informazione quantistica, si ottiene un limite di precisione per δ-CP molto più fine di quello che i rivelatori attuali riescono a raggiungere. La distanza tra ciò che la fisica consente e ciò che si misura oggi indica dove i prossimi esperimenti potrebbero guadagnare molto.
-deep_from: idea
+  subject: Primo evento di neutrino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.432Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Diffusion model
   - en:Markov chain
   - it:Catena di Markov
+deep: Senza una forma chiusa, ogni esempio di addestramento richiederebbe di attraversare la catena fino al passo scelto, con un costo che cresce con il numero dei passi. Poter saltare direttamente a un passo casuale fa sì che il costo per esempio resti costante, qualunque sia la lunghezza della catena. Il rumore da predire viene calcolato subito, e l'addestramento non dipende dal numero dei passi.
+deep_from: idea
 image:
   key: 30bc9114ed61113437a9db24.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Markovkate_01.svg
   article: en:Markov chain
   bg: "#ffffff"
-  subject: Processo markoviano
-deep: Senza una forma chiusa, ogni esempio di addestramento richiederebbe di attraversare la catena fino al passo scelto, con un costo che cresce con il numero dei passi. Poter saltare direttamente a un passo casuale fa sì che il costo per esempio resti costante, qualunque sia la lunghezza della catena. Il rumore da predire viene calcolato subito, e l'addestramento non dipende dal numero dei passi.
-deep_from: idea
+  subject: Grafo di un processo markoviano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.329Z

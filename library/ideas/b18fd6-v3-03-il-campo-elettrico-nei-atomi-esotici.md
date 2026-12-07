@@ -22,6 +22,8 @@ image_subjects:
   - en:Exotic atom
   - it:Elettrodinamica quantistica
   - en:Quantum electrodynamics
+deep: Quando un atomo si restringe, il campo elettrico al suo interno cresce, come prevede la legge di Coulomb. Negli atomi kaonici o antiprotonici il campo aumenta di circa un milione di volte. Questo consente di verificare l'elettrodinamica quantistica in condizioni che in laboratorio non si otterrebbero altrimenti. Secondo l'autore, si tratta di uno dei modi più efficaci per mettere alla prova i pilastri della fisica moderna.
+deep_from: idea
 image:
   key: afb36e1c5dfe1aaa765f7ebe.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Feynman_Diagram_Gluon_Radiation.svg
   article: en:Quantum electrodynamics
-  subject: Elettrodinamica quantistica
-deep: Quando un atomo si restringe, il campo elettrico al suo interno cresce, come prevede la legge di Coulomb. Negli atomi kaonici o antiprotonici il campo aumenta di circa un milione di volte. Questo consente di verificare l'elettrodinamica quantistica in condizioni che in laboratorio non si otterrebbero altrimenti. Secondo l'autore, si tratta di uno dei modi più efficaci per mettere alla prova i pilastri della fisica moderna.
-deep_from: idea
+  subject: Diagramma di Feynman di radiazione di un gluone
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

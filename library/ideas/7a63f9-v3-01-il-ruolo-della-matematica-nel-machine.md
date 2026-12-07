@@ -24,6 +24,8 @@ image_subjects:
   - en:Machine learning
   - en:Mathematics
   - en:Symmetry
+deep: "La matematica qui non viene archiviata come disciplina superata: cambia mestiere. Dal dare garanzie sulle prestazioni teoriche si passa a fornire, a posteriori, una spiegazione di ciò che i modelli già fanno, come succede in fisica con i risultati osservati. Si sposta anche verso decisioni di progetto della rete, come adattarla alle simmetrie del compito, dove la struttura matematica entra direttamente nel disegno del modello."
+deep_from: idea
 image:
   key: 70ea0fbf8afb4de31e94fc1f.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Feed-forward-perceptron.svg
   article: it:Apprendimento automatico
   bg: "#ffffff"
-  subject: Apprendimento automatico
-deep: "La matematica qui non viene archiviata come disciplina superata: cambia mestiere. Dal dare garanzie sulle prestazioni teoriche si passa a fornire, a posteriori, una spiegazione di ciò che i modelli già fanno, come succede in fisica con i risultati osservati. Si sposta anche verso decisioni di progetto della rete, come adattarla alle simmetrie del compito, dove la struttura matematica entra direttamente nel disegno del modello."
-deep_from: idea
+  subject: Schema di un perceptron feed-forward
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.385Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Cometa di Encke
   - en:2P/Encke
+deep: "Il limite osservativo è una questione di rapporto tra segnali. Vicino al Sole il gas e la polvere emessi dal ghiaccio si sommano intorno al nucleo, come una foschia che copre ciò che si vuole misurare. Per questo lo studio della superficie dipende spesso dal momento dell'orbita: quando l'attività si attenua, il calore del nucleo diventa un dato leggibile invece di restare sepolto nel rumore."
+deep_from: idea
 image:
   key: 02d4ef1f667445ef16097ade.webp
   w: 512
@@ -30,8 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comet_Encke.jpg
   article: it:Cometa Encke
   subject: Cometa Encke
-deep: "Il limite osservativo è una questione di rapporto tra segnali. Vicino al Sole il gas e la polvere emessi dal ghiaccio si sommano intorno al nucleo, come una foschia che copre ciò che si vuole misurare. Per questo lo studio della superficie dipende spesso dal momento dell'orbita: quando l'attività si attenua, il calore del nucleo diventa un dato leggibile invece di restare sepolto nel rumore."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

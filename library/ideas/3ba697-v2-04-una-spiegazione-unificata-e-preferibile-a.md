@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - en:Occam's razor
   - en:Infinite regress
+deep: Una regressione di dipendenze ontologiche può restare coerente e offrire una spiegazione per ogni anello, senza però una spiegazione complessiva che li tenga insieme. Un fondamento comune, invece, spiega in un solo passo l'esistenza di tutte le entità dipendenti. La parsimonia è una ragione per preferirlo, ma non dimostra che la regressione sia impossibile, e quindi resta un argomento parziale.
+deep_from: idea
 image:
   key: 29cf41ab779a6c03a90433ba.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Infinite_regress_of_homunculus.svg
   article: en:Infinite regress
-  subject: Regressus in infinitum
-deep: Una regressione di dipendenze ontologiche può restare coerente e offrire una spiegazione per ogni anello, senza però una spiegazione complessiva che li tenga insieme. Un fondamento comune, invece, spiega in un solo passo l'esistenza di tutte le entità dipendenti. La parsimonia è una ragione per preferirlo, ma non dimostra che la regressione sia impossibile, e quindi resta un argomento parziale.
-deep_from: idea
+  subject: Regresso all'infinito dell'omuncolo
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.256Z

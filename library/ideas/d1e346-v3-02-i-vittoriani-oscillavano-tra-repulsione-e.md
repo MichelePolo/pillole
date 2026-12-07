@@ -22,6 +22,8 @@ image_subjects:
   - en:Victorian mourning customs
   - en:Highgate Cemetery
   - en:Victorian era
+deep: La tensione che Cornelia Pearsall descrive non è una contraddizione da correggere, ma un tratto dell'epoca. Chi temeva i corpi in decomposizione poteva anche conservare una ciocca di capelli di un defunto e farne un gioiello. Lo stesso morto appariva come persona cara e come fonte di contagio, e le riforme igieniche convivevano con un'industria del lutto fiorente.
+deep_from: idea
 image:
   key: 16bf3cbfb836d762923edafd.webp
   w: 800
@@ -31,8 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_East.JPG
   article: en:Highgate Cemetery
   subject: Cimitero di Highgate
-deep: La tensione che Cornelia Pearsall descrive non è una contraddizione da correggere, ma un tratto dell'epoca. Chi temeva i corpi in decomposizione poteva anche conservare una ciocca di capelli di un defunto e farne un gioiello. Lo stesso morto appariva come persona cara e come fonte di contagio, e le riforme igieniche convivevano con un'industria del lutto fiorente.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.723Z

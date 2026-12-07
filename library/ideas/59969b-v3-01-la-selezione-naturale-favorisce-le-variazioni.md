@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Selezione naturale
   - en:Natural selection
+deep: "La selezione non sceglie le mutazioni in anticipo: queste compaiono in modo casuale, e poi l'ambiente decide quali restano. Il risultato conta soprattutto per la sopravvivenza e la riproduzione, perché sono queste a determinare quali varianti passano alle generazioni successive. L'effetto si accumula nel tempo, e il quadro può ribaltarsi quando l'ambiente cambia di nuovo."
+deep_from: idea
 image:
   key: 6f687e936a88c7a364d71c9f.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CollapsedtreeLabels-simplified.svg
   article: it:Selezione naturale
   bg: "#ffffff"
-  subject: Selezione naturale
-deep: "La selezione non sceglie le mutazioni in anticipo: queste compaiono in modo casuale, e poi l'ambiente decide quali restano. Il risultato conta soprattutto per la sopravvivenza e la riproduzione, perché sono queste a determinare quali varianti passano alle generazioni successive. L'effetto si accumula nel tempo, e il quadro può ribaltarsi quando l'ambiente cambia di nuovo."
-deep_from: idea
+  subject: Albero filogenetico della vita
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.194Z

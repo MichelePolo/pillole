@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Paul Durand-Ruel
   - it:Mary Cassatt
+deep: "Un quadro non si afferma da solo: serve qualcuno che lo sostenga quando il pubblico lo rifiuta. Durand-Ruel tenne in vita il gruppo nei momenti difficili, e alcuni collezionisti comprarono le tele che altri non volevano. Il successo internazionale arrivò più tardi, con il sostegno americano del 1886 favorito da Mary Cassatt. Ne deriva che la forza creativa va accompagnata da una rete economica e di relazioni."
+deep_from: idea
 image:
   key: 8af73e3451f59a5a7437e436.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.45
     y: 0.24
   subject: Paul Durand-Ruel
-deep: "Un quadro non si afferma da solo: serve qualcuno che lo sostenga quando il pubblico lo rifiuta. Durand-Ruel tenne in vita il gruppo nei momenti difficili, e alcuni collezionisti comprarono le tele che altri non volevano. Il successo internazionale arrivò più tardi, con il sostegno americano del 1886 favorito da Mary Cassatt. Ne deriva che la forza creativa va accompagnata da una rete economica e di relazioni."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

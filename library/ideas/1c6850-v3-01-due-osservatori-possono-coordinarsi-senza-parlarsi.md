@@ -22,6 +22,8 @@ image_subjects:
   - en:Focal point (game theory)
   - it:Piazza San Marco
   - en:Game theory
+deep: Il punto di Schelling funziona perché la scelta più evidente diventa quella che entrambi si aspettano dall'altro, e questa aspettativa reciproca basta a coordinarli. Il modello spiega come si possa agire insieme senza accordo preventivo, cosa utile nella teoria dei giochi e in ogni situazione in cui si deve indovinare la mossa altrui. Secondo gli autori, la stessa logica varrebbe anche tra civiltà senza contatto diretto, ma si tratta di un'ipotesi.
+deep_from: idea
 image:
   key: e7d41573cbf6d752783ffdfa.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg
   article: it:Piazza San Marco
-  subject: Piazza San Marco
-deep: Il punto di Schelling funziona perché la scelta più evidente diventa quella che entrambi si aspettano dall'altro, e questa aspettativa reciproca basta a coordinarli. Il modello spiega come si possa agire insieme senza accordo preventivo, cosa utile nella teoria dei giochi e in ogni situazione in cui si deve indovinare la mossa altrui. Secondo gli autori, la stessa logica varrebbe anche tra civiltà senza contatto diretto, ma si tratta di un'ipotesi.
-deep_from: idea
+  subject: Piazza San Marco di notte
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

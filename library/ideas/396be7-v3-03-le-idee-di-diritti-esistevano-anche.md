@@ -24,6 +24,8 @@ image_subjects:
   - it:Carta del Manden
   - en:Manden Charter
   - it:Zera Yacob
+deep: Ridimensionare l'idea che i diritti umani siano solo occidentali significa riconoscere che riflessioni sulla dignità e sull'uguaglianza circolavano anche in altri luoghi e tempi. Kamel cita la Carta di Manden nel Mali medievale e il pensiero di Zera Yacob, filosofo etiope, come esempi precedenti all'Illuminismo europeo. La storia dei diritti appare così come una rete di contributi, più che una linea partita da un unico continente.
+deep_from: idea
 image:
   key: 0aaf72aab17788971453de7f.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:%DF%9E%DF%99%DF%8E%DF%AC%DF%9E%DF%8A%DF%B2%DF%AC%DF%9D%DF%8E%DF%A5%DF%8A%DF%AB_%DF%98%DF%8F%DF%B2%DF%AC%DF%98%DF%8A.jpg
   article: en:Kouroukan Fouga
-  subject: Carta Manden
-deep: Ridimensionare l'idea che i diritti umani siano solo occidentali significa riconoscere che riflessioni sulla dignità e sull'uguaglianza circolavano anche in altri luoghi e tempi. Kamel cita la Carta di Manden nel Mali medievale e il pensiero di Zera Yacob, filosofo etiope, come esempi precedenti all'Illuminismo europeo. La storia dei diritti appare così come una rete di contributi, più che una linea partita da un unico continente.
-deep_from: idea
+  subject: Testo della Carta Manden
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.983Z

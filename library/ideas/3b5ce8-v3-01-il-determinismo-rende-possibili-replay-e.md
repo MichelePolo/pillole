@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Real-time strategy
   - en:Multiplayer video game
+deep: "Se una simulazione produce sempre lo stesso esito dagli stessi input, registrare le mosse basta a riprodurre una partita. Lo stesso principio regge il multiplayer: due dispositivi restano allineati solo se calcolano in modo identico. Una differenza minima nel calcolo, ripetuta a ogni passo, separa le copie e spezza la partita. Per questo la logica va progettata con cura fin dall'inizio, perché replay e multiplayer dipendono dalla stessa garanzia."
+deep_from: idea
 image:
   key: 25ee967bd9d7bce0384e2914.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.59
     y: 0.43
-  subject: Multigiocatore
-deep: "Se una simulazione produce sempre lo stesso esito dagli stessi input, registrare le mosse basta a riprodurre una partita. Lo stesso principio regge il multiplayer: due dispositivi restano allineati solo se calcolano in modo identico. Una differenza minima nel calcolo, ripetuta a ogni passo, separa le copie e spezza la partita. Per questo la logica va progettata con cura fin dall'inizio, perché replay e multiplayer dipendono dalla stessa garanzia."
-deep_from: idea
+  subject: Schermata del videogioco KBattleship
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

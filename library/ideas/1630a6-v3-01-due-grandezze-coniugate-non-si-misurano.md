@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Principio di indeterminazione di Heisenberg
   - en:Uncertainty principle
+deep: "Il vincolo non dipende dalla bravura sperimentale, quindi un apparecchio migliore non può stringere insieme entrambe le incertezze. Ne discende un compromesso preciso: guadagnare accuratezza su una grandezza significa accettare più dispersione sull'altra. Chi aspetta strumenti sempre più fini per superare la soglia cerca qualcosa che la struttura della teoria esclude fin dall'inizio."
+deep_from: idea
 image:
   key: e71509435e9441b1c4691984.webp
   w: 542
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.46
     y: 0.37
-  subject: Principio di indeterminazione di Heisenberg
-deep: "Il vincolo non dipende dalla bravura sperimentale, quindi un apparecchio migliore non può stringere insieme entrambe le incertezze. Ne discende un compromesso preciso: guadagnare accuratezza su una grandezza significa accettare più dispersione sull'altra. Chi aspetta strumenti sempre più fini per superare la soglia cerca qualcosa che la struttura della teoria esclude fin dall'inizio."
-deep_from: idea
+  subject: Werner Karl Heisenberg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.121Z

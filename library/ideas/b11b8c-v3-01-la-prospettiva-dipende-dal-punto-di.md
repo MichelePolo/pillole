@@ -24,6 +24,8 @@ image_subjects:
   - it:Prospettiva
   - en:Perspective (graphical)
   - it:Filippo Brunelleschi
+deep: Se il centro di proiezione è l'occhio, spostarsi cambia la figura sul piano anche quando l'oggetto resta fermo. Questo significa che una stessa scena non ha una sola prospettiva possibile, ma tante quante sono le posizioni da cui la si guarda. Chi disegna deve quindi fissare un punto di vista prima di costruire l'immagine, perché ogni scelta successiva dipende da quella.
+deep_from: idea
 image:
   key: 64e3cfa67ad414e2a7d01cee.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Graverat_titelblad_-_Skoklosters_slott_-_93500.tif
   article: it:Prospettiva
-  subject: Prospettiva
-deep: Se il centro di proiezione è l'occhio, spostarsi cambia la figura sul piano anche quando l'oggetto resta fermo. Questo significa che una stessa scena non ha una sola prospettiva possibile, ma tante quante sono le posizioni da cui la si guarda. Chi disegna deve quindi fissare un punto di vista prima di costruire l'immagine, perché ogni scelta successiva dipende da quella.
-deep_from: idea
+  subject: Frontespizio inciso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.373Z

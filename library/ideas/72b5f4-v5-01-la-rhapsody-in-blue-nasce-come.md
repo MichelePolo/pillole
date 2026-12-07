@@ -25,6 +25,8 @@ image_subjects:
   - en:Rhapsody in Blue
   - en:George Gershwin
   - en:Paul Whiteman
+deep: "Quel titolo di esperimento contava più di una formula pubblicitaria: indicava che il pubblico dell'Aeolian Hall era chiamato a giudicare un genere nuovo, né jazz né sala da concerto. La scelta della rapsodia, al posto del concerto jazz-classico che Gershwin aveva in mente, sposta il peso dalla forma alla libertà. Il brano diventa così un ponte costruito con materiali che prima non si frequentavano."
+deep_from: idea
 image:
   key: 3418ade8dbe6b4c64cab69c8.webp
   w: 583
@@ -33,9 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Rhapsody_in_Blue_cover.jpg
   article: en:Rhapsody in Blue
-  subject: Rapsodia in blu
-deep: "Quel titolo di esperimento contava più di una formula pubblicitaria: indicava che il pubblico dell'Aeolian Hall era chiamato a giudicare un genere nuovo, né jazz né sala da concerto. La scelta della rapsodia, al posto del concerto jazz-classico che Gershwin aveva in mente, sposta il peso dalla forma alla libertà. Il brano diventa così un ponte costruito con materiali che prima non si frequentavano."
-deep_from: idea
+  subject: Copertina dello spartito di Rapsodia in blu
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.596Z

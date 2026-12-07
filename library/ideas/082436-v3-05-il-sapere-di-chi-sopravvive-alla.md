@@ -24,6 +24,8 @@ image_subjects:
   - en:Gloria Anzaldúa
   - it:Gloria Anzaldúa
   - it:Mestizaje
+deep: "Chi vive sotto la violenza impara la sua grammatica: ripetizioni, meccanismi, strutture che si rivelano solo a chi non può permettersi di ignorarle. Anzaldúa la chiamava facultad, la capacità di vedere, sotto la superficie, un senso più profondo. La conseguenza è che la vulnerabilità non ostacola il sapere ma ne è la sorgente, e il sapere così nato resta legato a chi lo ha prodotto."
+deep_from: idea
 image:
   key: c91c7881e4c3609864e0a66f.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.47
     y: 0.44
   subject: Gloria Anzaldúa
-deep: "Chi vive sotto la violenza impara la sua grammatica: ripetizioni, meccanismi, strutture che si rivelano solo a chi non può permettersi di ignorarle. Anzaldúa la chiamava facultad, la capacità di vedere, sotto la superficie, un senso più profondo. La conseguenza è che la vulnerabilità non ostacola il sapere ma ne è la sorgente, e il sapere così nato resta legato a chi lo ha prodotto."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.350Z

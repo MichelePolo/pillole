@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Semantic externalism
   - en:Jerry Fodor
+deep: "Per Fodor, Dretske ed Evans, la parola gatto porta informazione sui gatti perché di solito è prodotta da gatti reali. Il problema della disgiunzione complica il quadro: anche piccoli cani possono provocare la stessa parola, quindi la semplice regolarità causale non basta e serve spiegare perché una dipendenza sia asimmetrica. Così il contenuto di un pensiero resta stabile anche quando cambiano i canali che lo trasmettono."
+deep_from: idea
 image:
   key: 08860284b3515d0f002ec1e7.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.51
     y: 0.35
   subject: Jerry Fodor
-deep: "Per Fodor, Dretske ed Evans, la parola gatto porta informazione sui gatti perché di solito è prodotta da gatti reali. Il problema della disgiunzione complica il quadro: anche piccoli cani possono provocare la stessa parola, quindi la semplice regolarità causale non basta e serve spiegare perché una dipendenza sia asimmetrica. Così il contenuto di un pensiero resta stabile anche quando cambiano i canali che lo trasmettono."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

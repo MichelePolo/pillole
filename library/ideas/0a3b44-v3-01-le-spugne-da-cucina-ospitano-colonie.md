@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Spugna (utensile)
   - en:Sponge (tool)
+deep: "Una spugna da cucina non appare sporca in modo visibile, ma la sua struttura porosa crea un ambiente che i batteri trovano favorevole. Le cavità trattengono umidità e residui di cibo, che alimentano le colonie. Il dato che conta è il tempo: secondo gli studi citati, la colonizzazione avviene già dopo poche settimane, quindi una spugna può essere molto contaminata anche quando sembra ancora pulita."
+deep_from: idea
 image:
   key: de2dc370effb130822e8f69d.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg
   article: en:Sponge (tool)
   bg: "#ffffff"
-  subject: Spugna (oggetto)
-deep: "Una spugna da cucina non appare sporca in modo visibile, ma la sua struttura porosa crea un ambiente che i batteri trovano favorevole. Le cavità trattengono umidità e residui di cibo, che alimentano le colonie. Il dato che conta è il tempo: secondo gli studi citati, la colonizzazione avviene già dopo poche settimane, quindi una spugna può essere molto contaminata anche quando sembra ancora pulita."
-deep_from: idea
+  subject: Spugna
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.080Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Ikat
   - en:Bukhara
+deep: Qui il tessuto è letto come una mappa dei mestieri e dei gruppi che li praticavano. Gli ebrei bukhariani si occupavano spesso dell'indaco, i tagiki della tintura rossa e gialla, gli uzbeki della tessitura. Un pezzo di stoffa porta quindi tracce di rapporti tra popoli, non solo di gusto. Leggerlo significa vedere in filigrana la storia di un'intera area.
+deep_from: idea
 image:
   key: 61043561f3ed206a04a9783b.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Kalon-Ensemble_Buchara.jpg
   article: en:Bukhara
-  subject: Bukhara
-deep: Qui il tessuto è letto come una mappa dei mestieri e dei gruppi che li praticavano. Gli ebrei bukhariani si occupavano spesso dell'indaco, i tagiki della tintura rossa e gialla, gli uzbeki della tessitura. Un pezzo di stoffa porta quindi tracce di rapporti tra popoli, non solo di gusto. Leggerlo significa vedere in filigrana la storia di un'intera area.
-deep_from: idea
+  subject: Complesso Kalon a Bukhara
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.628Z

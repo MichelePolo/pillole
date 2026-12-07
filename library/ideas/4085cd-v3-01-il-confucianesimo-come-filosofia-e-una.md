@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Confucius Sinarum Philosophus
   - it:Confucio
+deep: L'esclusione della filosofia confuciana dalla storia della filosofia non dipese solo dal valore dei testi. Quando Hegel e Kant la ridussero a dottrina morale, il giudizio si appoggiò anche su pregiudizi razziali, che l'autore riconosce in parte. Ne segue che il riconoscimento riguarda il criterio stesso con cui si decide cosa conta come filosofia, prima ancora dei singoli contenuti.
+deep_from: idea
 image:
   key: 51f2f4d1b97fa74e0026e799.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.56
     y: 0.53
   subject: Confucio
-deep: L'esclusione della filosofia confuciana dalla storia della filosofia non dipese solo dal valore dei testi. Quando Hegel e Kant la ridussero a dottrina morale, il giudizio si appoggiò anche su pregiudizi razziali, che l'autore riconosce in parte. Ne segue che il riconoscimento riguarda il criterio stesso con cui si decide cosa conta come filosofia, prima ancora dei singoli contenuti.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

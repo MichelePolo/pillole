@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Is–ought problem
   - en:David Hume
+deep: Se nessuna quantità di premesse descrittive basta a produrre una conclusione normativa, chi passa dal modo in cui le cose sono a come vanno fatte deve aggiungere qualcosa che non compare nella descrizione. Ciò rende visibile un salto che molti ragionamenti morali compiono senza dichiararlo. Resta aperta la questione di che cosa esattamente quel salto richieda, e fin dove la tesi valga davvero.
+deep_from: idea
 image:
   key: 58782bda11f0d0c2e47e0667.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.31
-  subject: Legge di Hume
-deep: Se nessuna quantità di premesse descrittive basta a produrre una conclusione normativa, chi passa dal modo in cui le cose sono a come vanno fatte deve aggiungere qualcosa che non compare nella descrizione. Ciò rende visibile un salto che molti ragionamenti morali compiono senza dichiararlo. Resta aperta la questione di che cosa esattamente quel salto richieda, e fin dove la tesi valga davvero.
-deep_from: idea
+  subject: David Hume
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.921Z

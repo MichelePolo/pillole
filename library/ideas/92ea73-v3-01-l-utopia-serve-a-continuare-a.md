@@ -22,6 +22,8 @@ image_subjects:
   - it:Eduardo Galeano
   - it:Utopia
   - it:Punk
+deep: Un orizzonte che arretra mentre si cammina somiglia a una mappa che indica la direzione senza promettere un arrivo. Chi si aspetta un traguardo finale tende a misurare ogni passo come un fallimento, mentre chi ha una direzione può valutare il percorso per quello che offre lungo la strada. Nelle pratiche punk di mutuo aiuto e occupazione di spazi, questo significa cercare modi di stare insieme già ora, senza attendere un mondo compiuto.
+deep_from: idea
 image:
   key: bb43404fe3db20f9ac229a72.webp
   w: 548
@@ -34,8 +36,7 @@ image:
     x: 0.49
     y: 0.28
   subject: Eduardo Galeano
-deep: Un orizzonte che arretra mentre si cammina somiglia a una mappa che indica la direzione senza promettere un arrivo. Chi si aspetta un traguardo finale tende a misurare ogni passo come un fallimento, mentre chi ha una direzione può valutare il percorso per quello che offre lungo la strada. Nelle pratiche punk di mutuo aiuto e occupazione di spazi, questo significa cercare modi di stare insieme già ora, senza attendere un mondo compiuto.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.483Z

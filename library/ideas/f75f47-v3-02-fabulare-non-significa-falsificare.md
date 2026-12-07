@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Dea Gjinovci
   - en:DokuFest
+deep: "L'autore sostiene che raccontarsi storie aiuta a reggere la storia dura: è la fabulazione, il modo in cui ciascuno dà forma ai ricordi. Questo non equivale a falsificare. Nel film La Beauté de l'âne Dea Gjinovci ricostruisce la casa del padre con attori non professionisti e non nasconde la costruzione, accettando i limiti di un'informazione incompleta. Il cinema ibrido diventa un modo di testimoniare senza pretendere una verità chiusa."
+deep_from: idea
 image:
   key: 9313d793fc9597acfc436c63.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:DokuFest_logo.svg
   article: en:Dokufest
-  subject: Dokufest
-deep: "L'autore sostiene che raccontarsi storie aiuta a reggere la storia dura: è la fabulazione, il modo in cui ciascuno dà forma ai ricordi. Questo non equivale a falsificare. Nel film La Beauté de l'âne Dea Gjinovci ricostruisce la casa del padre con attori non professionisti e non nasconde la costruzione, accettando i limiti di un'informazione incompleta. Il cinema ibrido diventa un modo di testimoniare senza pretendere una verità chiusa."
-deep_from: idea
+  subject: Logo del festival DokuFest
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.846Z

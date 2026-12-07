@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Vaccinazione
   - en:Herd immunity
+deep: "Il numero conta più della somma delle scelte individuali: la soglia del 95 per cento funziona come una barriera che protegge anche chi non può vaccinarsi. Quando la copertura scende sotto quel livello, la barriera si indebolisce e il virus trova spazi per tornare a circolare. Ne deriva che il rischio di una persona dipende anche da quante persone attorno a lei sono immunizzate, e per questo la protezione è una responsabilità condivisa."
+deep_from: idea
 image:
   key: 19fc7d04cb0525d1b699d5b4.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   focus:
     x: 0.56
     y: 0.19
-  subject: Vaccinazione
-deep: "Il numero conta più della somma delle scelte individuali: la soglia del 95 per cento funziona come una barriera che protegge anche chi non può vaccinarsi. Quando la copertura scende sotto quel livello, la barriera si indebolisce e il virus trova spazi per tornare a circolare. Ne deriva che il rischio di una persona dipende anche da quante persone attorno a lei sono immunizzate, e per questo la protezione è una responsabilità condivisa."
-deep_from: idea
+  subject: Vaccinazione antipolio in India
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.897Z

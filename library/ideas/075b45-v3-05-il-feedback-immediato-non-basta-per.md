@@ -22,6 +22,8 @@ quiz:
   a: Perché il feedback immediato riflette le preferenze del momento, mentre il benessere si misura su anni o decenni, quindi servono indicatori intermedi validati.
 image_subjects:
   - en:Reinforcement learning from human feedback
+deep: Un modello addestrato sulle preferenze di un istante tende a premiare ciò che piace adesso, non ciò che fa stare bene dopo anni. La differenza pesa perché il benessere si misura su tempi lunghi, e quindi servono indicatori intermedi e dati che seguano le persone nel tempo, come i diari. Il giudizio di chi lavora ogni giorno per aiutare le persone a stare meglio offre un riferimento più solido della semplice valutazione espressa nel momento.
+deep_from: idea
 image:
   key: 87a6c601fcba48b9c95a401b.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg
   article: en:Reinforcement learning from human feedback
   bg: "#ffffff"
-  subject: Reinforcement learning from human feedback
-deep: Un modello addestrato sulle preferenze di un istante tende a premiare ciò che piace adesso, non ciò che fa stare bene dopo anni. La differenza pesa perché il benessere si misura su tempi lunghi, e quindi servono indicatori intermedi e dati che seguano le persone nel tempo, come i diari. Il giudizio di chi lavora ogni giorno per aiutare le persone a stare meglio offre un riferimento più solido della semplice valutazione espressa nel momento.
-deep_from: idea
+  subject: Schema dell'apprendimento per rinforzo con feedback umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

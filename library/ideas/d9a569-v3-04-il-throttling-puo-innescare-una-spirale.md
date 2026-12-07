@@ -22,6 +22,8 @@ image_subjects:
   - en:Cgroups
   - en:Metastability
   - it:Container (informatica)
+deep: Quando il servizio riparte, il lavoro arretrato si somma a quello nuovo, e la CPU necessaria per smaltirlo può superare quella disponibile nel periodo successivo. Il ciclo si ripete e il sistema resta instabile anche con un carico appena superiore alla soglia normale. Un confronto utile è con la garbage collection, dove la memoria da liberare cresce proprio mentre il programma rallenta. Spostare il traffico su altri shard, in questo quadro, rischia di trasmettere lo stesso problema altrove.
+deep_from: idea
 image:
   key: 416a59b58f3b6bd7bd460673.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Meta-stability.svg
   article: en:Metastability
   bg: "#ffffff"
-  subject: Metastabilità
-deep: Quando il servizio riparte, il lavoro arretrato si somma a quello nuovo, e la CPU necessaria per smaltirlo può superare quella disponibile nel periodo successivo. Il ciclo si ripete e il sistema resta instabile anche con un carico appena superiore alla soglia normale. Un confronto utile è con la garbage collection, dove la memoria da liberare cresce proprio mentre il programma rallenta. Spostare il traffico su altri shard, in questo quadro, rischia di trasmettere lo stesso problema altrove.
-deep_from: idea
+  subject: Schema di un sistema metastabile
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.256Z

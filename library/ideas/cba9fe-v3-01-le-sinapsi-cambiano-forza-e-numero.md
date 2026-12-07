@@ -22,6 +22,8 @@ image_subjects:
   - it:Plasticità sinaptica
   - it:Sinapsi
   - it:Neurone
+deep: "Chi immagina il cervello come una struttura definitiva trova qui un'idea diversa. Le sinapsi possono rafforzarsi, indebolirsi, nascere o scomparire, e ciascun cambiamento modifica sia la forma sia il funzionamento del sistema nervoso. Il dettaglio che conta è la durata: alcune modifiche restano a lungo, altre no, a seconda di ciò che viviamo. La plasticità diventa così un tratto ordinario del sistema, non un'eccezione."
+deep_from: idea
 image:
   key: 6594d1dee29b11498be69b8c.webp
   w: 360
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Synaptic_Plasticity_Rule.png
   article: en:Synaptic plasticity
   bg: "#ffffff"
-  subject: Plasticità sinaptica
-deep: "Chi immagina il cervello come una struttura definitiva trova qui un'idea diversa. Le sinapsi possono rafforzarsi, indebolirsi, nascere o scomparire, e ciascun cambiamento modifica sia la forma sia il funzionamento del sistema nervoso. Il dettaglio che conta è la durata: alcune modifiche restano a lungo, altre no, a seconda di ciò che viviamo. La plasticità diventa così un tratto ordinario del sistema, non un'eccezione."
-deep_from: idea
+  subject: Schema della regola di plasticità sinaptica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.391Z

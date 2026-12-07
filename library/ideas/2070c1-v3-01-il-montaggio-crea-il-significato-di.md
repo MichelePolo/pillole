@@ -22,6 +22,8 @@ image_subjects:
   - it:Effetto Kulešov
   - en:Kuleshov effect
   - it:Montaggio cinematografico
+deep: "Lo stesso primo piano può apparire affamato, triste o felice a seconda delle inquadrature che lo precedono e lo seguono. Ne discende che il significato di un'immagine non sta nella singola immagine, ma nel rapporto che si crea tra le immagini. Per questo il montaggio non è solo un modo di unire pezzi di pellicola: è lo strumento che costruisce il senso della scena, e chi monta decide in buona parte cosa lo spettatore percepirà."
+deep_from: idea
 image:
   key: 6ed5b44defb36d494e5e931b.webp
   w: 526
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.41
     y: 0.31
-  subject: Montaggio
-deep: "Lo stesso primo piano può apparire affamato, triste o felice a seconda delle inquadrature che lo precedono e lo seguono. Ne discende che il significato di un'immagine non sta nella singola immagine, ma nel rapporto che si crea tra le immagini. Per questo il montaggio non è solo un modo di unire pezzi di pellicola: è lo strumento che costruisce il senso della scena, e chi monta decide in buona parte cosa lo spettatore percepirà."
-deep_from: idea
+  subject: Mano di donna
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.330Z

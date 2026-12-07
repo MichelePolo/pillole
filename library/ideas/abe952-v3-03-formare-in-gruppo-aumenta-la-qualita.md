@@ -22,6 +22,8 @@ image_subjects:
   - it:National Institutes of Health
   - it:Neuroscienze
   - it:Dottorato di ricerca
+deep: Le pratiche che rendono buoni questi programmi, come la rotazione tra laboratori, la commissione con più docenti e le presentazioni periodiche, non restano chiuse dentro il finanziamento. Un'istituzione che le adotta diventa più attraente per gli studenti, e le altre sono spinte a imitarle per restare competitive. Così l'effetto si estende a un numero di studenti molto maggiore di quelli che ricevono i fondi direttamente.
+deep_from: idea
 image:
   key: e6c2b84163b2d770b7bc6e9f.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NIH_logo.svg
   article: it:National Institutes of Health
-  subject: National Institutes of Health
-deep: Le pratiche che rendono buoni questi programmi, come la rotazione tra laboratori, la commissione con più docenti e le presentazioni periodiche, non restano chiuse dentro il finanziamento. Un'istituzione che le adotta diventa più attraente per gli studenti, e le altre sono spinte a imitarle per restare competitive. Così l'effetto si estende a un numero di studenti molto maggiore di quelli che ricevono i fondi direttamente.
-deep_from: idea
+  subject: Logo dei National Institutes of Health
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.568Z

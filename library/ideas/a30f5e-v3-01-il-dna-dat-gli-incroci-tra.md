@@ -22,6 +22,8 @@ image_subjects:
   - en:Genetic admixture
   - en:Ladakh
   - en:Linkage disequilibrium
+deep: Il genoma di una popolazione conserva una specie di memoria degli incroci. Quando due gruppi si mescolano, i discendenti portano lunghi tratti di DNA provenienti da entrambi, che con le generazioni si spezzano in pezzi sempre più corti. Misurando la lunghezza di questi frammenti si può ricostruire da quanto tempo è iniziato un incrocio, come con un orologio. Nel caso del Ladakh il risultato colloca l'unione tra le due componenti in un'epoca molto anteriore all'Impero tibetano.
+deep_from: idea
 image:
   key: 9b33fcb948613e3b38c0bec4.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg
   article: en:Ladakh
-  subject: Ladakh
-deep: Il genoma di una popolazione conserva una specie di memoria degli incroci. Quando due gruppi si mescolano, i discendenti portano lunghi tratti di DNA provenienti da entrambi, che con le generazioni si spezzano in pezzi sempre più corti. Misurando la lunghezza di questi frammenti si può ricostruire da quanto tempo è iniziato un incrocio, come con un orologio. Nel caso del Ladakh il risultato colloca l'unione tra le due componenti in un'epoca molto anteriore all'Impero tibetano.
-deep_from: idea
+  subject: Catena dello Zanskar
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.531Z

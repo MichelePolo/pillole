@@ -24,6 +24,8 @@ image_subjects:
   - en:Transgender
   - en:Mass psychogenic illness
   - en:Social contagion
+deep: Due spiegazioni possono descrivere lo stesso numero di persone che si dichiarano e portare a conclusioni opposte. Se il fenomeno è letto come contagio, il problema sta nella diffusione; se è letto come visibilità, il cambiamento sta nel fatto che chi prima taceva ora può parlare. Per decidere quale lettura regga, serve osservare le condizioni di vita e i margini di libertà in cui le persone si esprimono, prima ancora di contare.
+deep_from: idea
 image:
   key: 902067dfbb7ee35e4c12ae3e.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg
   article: en:Transgender
-  subject: Transgender
-deep: Due spiegazioni possono descrivere lo stesso numero di persone che si dichiarano e portare a conclusioni opposte. Se il fenomeno è letto come contagio, il problema sta nella diffusione; se è letto come visibilità, il cambiamento sta nel fatto che chi prima taceva ora può parlare. Per decidere quale lettura regga, serve osservare le condizioni di vita e i margini di libertà in cui le persone si esprimono, prima ancora di contare.
-deep_from: idea
+  subject: Bandiera dell'orgoglio transgender
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

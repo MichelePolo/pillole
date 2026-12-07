@@ -24,6 +24,8 @@ image_subjects:
   - it:Plasticità sinaptica
   - it:Memoria
   - it:Apprendimento
+deep: "Se la memoria dipende dal rafforzarsi delle connessioni, ogni ricordo ha una base fisica che cresce con la ripetizione. Ne deriva che rivedere più volte una cosa non è un'abitudine sterile: consolida il circuito che la sostiene. Una nozione appresa in un attimo lascia tracce fragili, mentre una ripetuta nel tempo si fissa in modo più stabile, come mostra la vita di tutti i giorni."
+deep_from: idea
 image:
   key: 59e2ff637883ff93f749acf0.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
   article: it:Memoria
-  subject: Memoria
-deep: "Se la memoria dipende dal rafforzarsi delle connessioni, ogni ricordo ha una base fisica che cresce con la ripetizione. Ne deriva che rivedere più volte una cosa non è un'abitudine sterile: consolida il circuito che la sostiene. Una nozione appresa in un attimo lascia tracce fragili, mentre una ripetuta nel tempo si fissa in modo più stabile, come mostra la vita di tutti i giorni."
-deep_from: idea
+  subject: Memoria nell'Iconologia di Ripa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.393Z

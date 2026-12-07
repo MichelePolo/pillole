@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Backpropagation
   - en:Deep learning
+deep: "Con reti molto profonde la memoria si esaurisce prima del calcolo, e questo sposta il collo di bottiglia. Ricalcolare una parte delle attivazioni significa accettare un passaggio in avanti in più, ma il fabbisogno di memoria passa da lineare a circa la radice del numero di strati. Non è uno scambio gratuito: ogni risparmio di spazio si paga con tempo."
+deep_from: idea
 image:
   key: 339d68629ae323793bc25c7a.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
   article: en:Deep learning
-  subject: Apprendimento profondo
-deep: "Con reti molto profonde la memoria si esaurisce prima del calcolo, e questo sposta il collo di bottiglia. Ricalcolare una parte delle attivazioni significa accettare un passaggio in avanti in più, ma il fabbisogno di memoria passa da lineare a circa la radice del numero di strati. Non è uno scambio gratuito: ogni risparmio di spazio si paga con tempo."
-deep_from: idea
+  subject: Schema dell'apprendimento profondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.097Z

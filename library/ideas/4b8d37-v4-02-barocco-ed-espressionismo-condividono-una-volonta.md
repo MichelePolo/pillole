@@ -24,6 +24,8 @@ image_subjects:
   - it:Il bue squartato
   - it:Walter Benjamin
   - it:Espressionismo
+deep: "Definire un'epoca per la sua ostinazione invece che per i suoi capolavori sposta il giudizio dal risultato allo slancio. Con questo criterio barocco ed espressionismo si somigliano, perché entrambi spingono oltre la forma anche quando non arrivano alla perfezione. L'omaggio di Soutine al Bue squartato di Rembrandt mostra la stessa tensione: un antico modello riportato dentro un impeto moderno."
+deep_from: idea
 image:
   key: 61a221b8c122df360733570a.webp
   w: 750
@@ -36,8 +38,7 @@ image:
     x: 0.49
     y: 0.41
   subject: Walter Benjamin
-deep: "Definire un'epoca per la sua ostinazione invece che per i suoi capolavori sposta il giudizio dal risultato allo slancio. Con questo criterio barocco ed espressionismo si somigliano, perché entrambi spingono oltre la forma anche quando non arrivano alla perfezione. L'omaggio di Soutine al Bue squartato di Rembrandt mostra la stessa tensione: un antico modello riportato dentro un impeto moderno."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.359Z

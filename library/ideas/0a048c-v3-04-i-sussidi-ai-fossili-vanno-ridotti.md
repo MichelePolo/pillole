@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - it:Sussidio
   - en:Fossil fuel subsidies
+deep: "Chi sostiene di tagliare i sussidi dal lato della produzione ragiona sull'ordine delle mosse: colpire il consumo significa far sentire subito il costo a famiglie e imprese, mentre intervenire alla fonte lascia le persone meno esposte. Il vantaggio pratico è che le risorse liberate restano nelle casse pubbliche e possono sostenere le rinnovabili, invece di perdersi lungo la catena fino al prezzo finale."
+deep_from: idea
 image:
   key: 46b0fb6815b95f6d9fb366fa.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
   article: en:Fossil fuel subsidies
-  subject: Fossil fuel subsidies
-deep: "Chi sostiene di tagliare i sussidi dal lato della produzione ragiona sull'ordine delle mosse: colpire il consumo significa far sentire subito il costo a famiglie e imprese, mentre intervenire alla fonte lascia le persone meno esposte. Il vantaggio pratico è che le risorse liberate restano nelle casse pubbliche e possono sostenere le rinnovabili, invece di perdersi lungo la catena fino al prezzo finale."
-deep_from: idea
+  subject: Sussidi ai combustibili fossili pro capite nel mondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.228Z

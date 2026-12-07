@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Word embedding
   - en:ELMo
+deep: Se una parola ha un solo vettore in ogni contesto, il modello deve usare un significato medio che non corrisponde a nessun uso reale. Con «apple» il frutto e il marchio finiscono nella stessa posizione. Calcolare la rappresentazione dalla frase permette invece di distinguere i due usi, e questo cambia ciò che il modello può fare dopo nei compiti che richiedono di capire il testo.
+deep_from: idea
 image:
   key: 93923eae6389d88b294d4c4d.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg
   article: en:Word embedding
   bg: "#ffffff"
-  subject: Word embedding
-deep: Se una parola ha un solo vettore in ogni contesto, il modello deve usare un significato medio che non corrisponde a nessun uso reale. Con «apple» il frutto e il marchio finiscono nella stessa posizione. Calcolare la rappresentazione dalla frase permette invece di distinguere i due usi, e questo cambia ciò che il modello può fare dopo nei compiti che richiedono di capire il testo.
-deep_from: idea
+  subject: Schema di word embedding
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.146Z

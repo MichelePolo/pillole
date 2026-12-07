@@ -22,6 +22,8 @@ image_subjects:
   - it:Esempio
   - en:Example
   - it:Scacchi
+deep: Un'affermazione generica resta facile da fraintendere perché ognuno può riempirla con il proprio significato. Un caso concreto, invece, ha contorni precisi e quindi si può controllare, discutere e confutare. Il post sul 95° percentile di prestazioni, per esempio, è stato letto da molti come se includesse le prestazioni eccellenti, fino a immaginare un gran maestro di scacchi. Un esempio avrebbe mostrato subito quale gruppo era descritto.
+deep_from: idea
 image:
   key: 7d7992789fbf72b38ff26319.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
   article: it:Scacchi
-  subject: Scacchi
-deep: Un'affermazione generica resta facile da fraintendere perché ognuno può riempirla con il proprio significato. Un caso concreto, invece, ha contorni precisi e quindi si può controllare, discutere e confutare. Il post sul 95° percentile di prestazioni, per esempio, è stato letto da molti come se includesse le prestazioni eccellenti, fino a immaginare un gran maestro di scacchi. Un esempio avrebbe mostrato subito quale gruppo era descritto.
-deep_from: idea
+  subject: Pezzi degli scacchi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.092Z

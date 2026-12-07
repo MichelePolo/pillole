@@ -22,6 +22,8 @@ image_subjects:
   - it:Il giardino delle delizie terrestri
   - it:Hieronymus Bosch
   - it:Trittico
+deep: "Negli altri trittici di Bosch la composizione segue una lettura morale, con il bene a sinistra, la condanna a destra e una storia che scorre da sinistra a destra. Il Giardino ha la stessa struttura a tre pannelli, ma non la stessa logica. Il centro luminoso e festoso contrasta con la punizione dei peccatori a destra, figure che non compaiono altrove. La forma tradizionale resta, mentre il senso sembra cambiare: il dipinto appare meno un monito che l'espressione di un'altra spiritualità."
+deep_from: idea
 image:
   key: 8186a4b82b00137821dee6dc.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.53
     y: 0.26
   subject: Hieronymus Bosch
-deep: "Negli altri trittici di Bosch la composizione segue una lettura morale, con il bene a sinistra, la condanna a destra e una storia che scorre da sinistra a destra. Il Giardino ha la stessa struttura a tre pannelli, ma non la stessa logica. Il centro luminoso e festoso contrasta con la punizione dei peccatori a destra, figure che non compaiono altrove. La forma tradizionale resta, mentre il senso sembra cambiare: il dipinto appare meno un monito che l'espressione di un'altra spiritualità."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.168Z

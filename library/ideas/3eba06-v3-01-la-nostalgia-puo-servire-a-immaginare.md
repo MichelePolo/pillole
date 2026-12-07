@@ -22,6 +22,8 @@ image_subjects:
   - en:I Saw the TV Glow
   - en:Indie rock
   - en:Nostalgia
+deep: "Il revival dell'indie rock che l'autore chiama Big Feelings non rimpiange gli anni Novanta come un'età dell'oro. Quel richiamo al passato esprime piuttosto la distanza da un presente che appare estraneo, segnato da crisi climatica, attacchi ai diritti delle persone trans e limiti all'aborto. Tornare indietro serve così a immaginare un futuro, non a restarci: il passato diventa uno spazio dove tornano possibilità che oggi sembrano chiuse."
+deep_from: idea
 image:
   key: f451971a2053ac21caa3281e.webp
   w: 604
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.33
     y: 0.26
-  subject: Nostalgia
-deep: "Il revival dell'indie rock che l'autore chiama Big Feelings non rimpiange gli anni Novanta come un'età dell'oro. Quel richiamo al passato esprime piuttosto la distanza da un presente che appare estraneo, segnato da crisi climatica, attacchi ai diritti delle persone trans e limiti all'aborto. Tornare indietro serve così a immaginare un futuro, non a restarci: il passato diventa uno spazio dove tornano possibilità che oggi sembrano chiuse."
-deep_from: idea
+  subject: Copertina del Saturday Evening Post
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.040Z

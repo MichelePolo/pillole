@@ -24,6 +24,8 @@ image_subjects:
   - it:Lino
   - it:Ruota di filatura
   - it:Rivoluzione americana
+deep: "Nel contesto descritto, filare bene era una prova di carattere, e la modestia del lavoro domestico faceva da scudo contro l'accusa di vanità. Mathilde Lind sostiene che chi indossava stoffe filate in casa fosse, in un certo senso, avvolto nella rivoluzione: il vestito diventava il luogo dove la scelta politica si rendeva visibile. Così il lavoro femminile offriva un modo rispettabile di esporsi."
+deep_from: idea
 image:
   key: c7f9117abe6ce4912fe27b43.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.31
     y: 0.5
-  subject: Rivoluzione americana
-deep: "Nel contesto descritto, filare bene era una prova di carattere, e la modestia del lavoro domestico faceva da scudo contro l'accusa di vanità. Mathilde Lind sostiene che chi indossava stoffe filate in casa fosse, in un certo senso, avvolto nella rivoluzione: il vestito diventava il luogo dove la scelta politica si rendeva visibile. Così il lavoro femminile offriva un modo rispettabile di esporsi."
-deep_from: idea
+  subject: La Dichiarazione d'indipendenza di John Trumbull
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

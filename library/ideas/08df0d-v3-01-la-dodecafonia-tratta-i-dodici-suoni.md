@@ -22,6 +22,8 @@ image_subjects:
   - it:Dodecafonia
   - en:Twelve-tone technique
   - it:Arnold Schönberg
+deep: "Rinunciare alla gerarchia tra i suoni non significa rinunciare all'ordine. La dodecafonia sostituisce la tonica con un insieme in cui tutti i dodici semitoni sono pari, e questo cambia il modo in cui si ascolta un brano: nessuna nota attira le altre verso di sé. Il metodo è quindi una scelta costruttiva precisa, diversa dalla semplice assenza di un centro."
+deep_from: idea
 image:
   key: 8c2c14ed1db252625007ac65.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.52
-  subject: Dodecafonia
-deep: "Rinunciare alla gerarchia tra i suoni non significa rinunciare all'ordine. La dodecafonia sostituisce la tonica con un insieme in cui tutti i dodici semitoni sono pari, e questo cambia il modo in cui si ascolta un brano: nessuna nota attira le altre verso di sé. Il metodo è quindi una scelta costruttiva precisa, diversa dalla semplice assenza di un centro."
-deep_from: idea
+  subject: Arnold Schönberg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.927Z

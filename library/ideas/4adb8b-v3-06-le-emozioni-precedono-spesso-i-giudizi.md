@@ -24,6 +24,8 @@ image_subjects:
   - en:Moral sentimentalism
   - en:Embodied cognition
   - en:Ventromedial prefrontal cortex
+deep: "Se il giudizio morale nasce da reazioni viscerali, la ragione interviene spesso dopo, come spiegazione di una decisione già presa. Il disgusto verso azioni innocue mostra questo scarto: la condanna arriva prima dell'argomento. Il caso della corteccia prefrontale ventromediale aggiunge un dettaglio decisivo, perché il danno altera le scelte quotidiane senza cancellare la conoscenza astratta della morale. Separare sapere e sentire diventa così più difficile."
+deep_from: idea
 image:
   key: da8eeb676259d580182364d9.webp
   w: 400
@@ -33,8 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ventromedial_prefrontal_cortex.png
   article: en:Ventromedial prefrontal cortex
   subject: Corteccia prefrontale ventromediale
-deep: "Se il giudizio morale nasce da reazioni viscerali, la ragione interviene spesso dopo, come spiegazione di una decisione già presa. Il disgusto verso azioni innocue mostra questo scarto: la condanna arriva prima dell'argomento. Il caso della corteccia prefrontale ventromediale aggiunge un dettaglio decisivo, perché il danno altera le scelte quotidiane senza cancellare la conoscenza astratta della morale. Separare sapere e sentire diventa così più difficile."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.382Z

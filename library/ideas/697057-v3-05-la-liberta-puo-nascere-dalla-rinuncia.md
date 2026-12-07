@@ -22,6 +22,8 @@ image_subjects:
   - it:Francesco d'Assisi
   - it:Ordine dei frati minori
   - en:Franciscans
+deep: Rinunciare alle proprietà non significava restare senza mezzi, perché i francescani usavano beni altrui e doni ricevuti. Questo modo di vivere dava grande libertà e pochi vincoli, come oggi accade a chi sceglie di non avere legami stabili. Il rifiuto della ricchezza era quindi una scelta radicale in un'epoca di forti disuguaglianze, contesto che suona familiare anche oggi.
+deep_from: idea
 image:
   key: 510b1cce55466ee0d21abd13.webp
   w: 735
@@ -34,8 +36,7 @@ image:
     x: 0.53
     y: 0.26
   subject: Francesco d'Assisi
-deep: Rinunciare alle proprietà non significava restare senza mezzi, perché i francescani usavano beni altrui e doni ricevuti. Questo modo di vivere dava grande libertà e pochi vincoli, come oggi accade a chi sceglie di non avere legami stabili. Il rifiuto della ricchezza era quindi una scelta radicale in un'epoca di forti disuguaglianze, contesto che suona familiare anche oggi.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.978Z

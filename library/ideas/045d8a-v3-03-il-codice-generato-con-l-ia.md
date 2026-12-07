@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Automatic programming
   - en:Salvatore Sanfilippo
+deep: "La tesi dell'autore poggia su una distinzione precisa: chi sa che cosa fa il sistema è anche chi ne risponde, e quindi chi ne può rivendicare il risultato. Sul versante opposto resta la questione dei dati di addestramento, che l'autore considera un patrimonio comune e non una cosa sottratta a qualcuno. Il dibattito si gioca sul significato di sapere e di possedere, più che sul codice in sé."
+deep_from: idea
 image:
   key: ac27161d7f45812347d2992c.webp
   w: 544
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.47
     y: 0.27
-  subject: Salvatore Sanfilippo (programmatore)
-deep: "La tesi dell'autore poggia su una distinzione precisa: chi sa che cosa fa il sistema è anche chi ne risponde, e quindi chi ne può rivendicare il risultato. Sul versante opposto resta la questione dei dati di addestramento, che l'autore considera un patrimonio comune e non una cosa sottratta a qualcuno. Il dibattito si gioca sul significato di sapere e di possedere, più che sul codice in sé."
-deep_from: idea
+  subject: Salvatore Sanfilippo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.889Z

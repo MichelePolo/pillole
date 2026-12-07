@@ -24,6 +24,8 @@ image_subjects:
   - en:Early warning system
   - en:Signal (information theory)
   - en:Trend line (technical analysis)
+deep: Un dato che segna un aumento degli errori o un ricambio anomalo del personale non annuncia quale guasto arriverà. Dice però che il funzionamento abituale si sta spostando. Di conseguenza, chi guarda la traiettoria deve mettere a confronto l'oggi con il periodo precedente, invece di cercare nel passato i segni di una fine già scritta. La domanda utile diventa cosa è cambiato, non cosa succederà.
+deep_from: idea
 image:
   key: 3e3e8c17e2be7acc7119b5e8.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg
   article: en:Early warning system
-  subject: Sistema preventivo di allerta
-deep: Un dato che segna un aumento degli errori o un ricambio anomalo del personale non annuncia quale guasto arriverà. Dice però che il funzionamento abituale si sta spostando. Di conseguenza, chi guarda la traiettoria deve mettere a confronto l'oggi con il periodo precedente, invece di cercare nel passato i segni di una fine già scritta. La domanda utile diventa cosa è cambiato, non cosa succederà.
-deep_from: idea
+  subject: Sirene di allerta in Arabia Saudita
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.886Z

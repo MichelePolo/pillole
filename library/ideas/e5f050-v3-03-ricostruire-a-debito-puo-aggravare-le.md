@@ -22,6 +22,8 @@ image_subjects:
   - en:Climate change adaptation
   - en:Sovereign debt
   - en:Disaster risk reduction
+deep: "Dopo una catastrofe la ricostruzione richiede molte risorse, e un prestito può sembrare la via più rapida. Secondo l'autrice, però, un debito rischia di aggravare la situazione di un paese già colpito. Per questo conta non solo l'importo, ma anche la forma: un prestito da restituire pesa diversamente da un contributo a fondo perduto. Accanto ai finanziamenti servono investimenti nell'adattamento, come sistemi di allerta."
+deep_from: idea
 image:
   key: 83c5057cacded533b2256ee1.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FrontLines-EGAT_2011_Environment_Photo_Contest_Top_Entry_(5842818280).jpg
   article: en:Climate change adaptation
-  subject: Climate change adaptation
-deep: "Dopo una catastrofe la ricostruzione richiede molte risorse, e un prestito può sembrare la via più rapida. Secondo l'autrice, però, un debito rischia di aggravare la situazione di un paese già colpito. Per questo conta non solo l'importo, ma anche la forma: un prestito da restituire pesa diversamente da un contributo a fondo perduto. Accanto ai finanziamenti servono investimenti nell'adattamento, come sistemi di allerta."
-deep_from: idea
+  subject: Piantagione di mangrovie nelle Filippine
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.427Z

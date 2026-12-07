@@ -23,6 +23,8 @@ image_subjects:
   - en:Neuron
   - en:Transcription factor
   - en:Cellular differentiation
+deep: "Se i fattori che definiscono il tipo di neurone devono restare attivi per tutta la vita, spegnerli in età adulta potrebbe far perdere alla cellula il proprio ruolo. Questo cambia il modo di pensare allo sviluppo: la fine della crescita non chiude la questione, perché la specializzazione richiede un sostegno continuo. Una cellula adulta non è quindi un prodotto finito che rimane com'è, ma qualcosa che resta ciò che è grazie a un'attività che prosegue nel tempo."
+deep_from: idea
 image:
   key: f59b273558dbfecf1fb873ff.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Final_stem_cell_differentiation_(1).svg
   article: en:Cellular differentiation
   bg: "#ffffff"
-  subject: Differenziazione cellulare
-deep: "Se i fattori che definiscono il tipo di neurone devono restare attivi per tutta la vita, spegnerli in età adulta potrebbe far perdere alla cellula il proprio ruolo. Questo cambia il modo di pensare allo sviluppo: la fine della crescita non chiude la questione, perché la specializzazione richiede un sostegno continuo. Una cellula adulta non è quindi un prodotto finito che rimane com'è, ma qualcosa che resta ciò che è grazie a un'attività che prosegue nel tempo."
-deep_from: idea
+  subject: Differenziazione delle cellule staminali
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.106Z

@@ -20,6 +20,8 @@ quiz:
   a: Un indicatore di intensità, come la velocità della corrente, con la probabilità che si verifichi un danno.
 image_subjects:
   - it:Ponte
+deep: "Un campione così ampio permette di legare l'intensità dell'evento al danno osservato su strutture reali, senza affidarsi solo a modelli. Le curve di fragilità diventano allora una graduatoria concreta: ogni ponte riceve una probabilità di danno legata alla velocità della corrente. Il beneficio pratico è ordinare gli interventi prima che arrivi un nuovo evento, cominciando dalle strutture più esposte."
+deep_from: idea
 image:
   key: 8adf7219be68ee90d433e3b1.webp
   w: 800
@@ -28,9 +30,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_Bridge_03.JPG
   article: it:Ponte
-  subject: Ponte
-deep: "Un campione così ampio permette di legare l'intensità dell'evento al danno osservato su strutture reali, senza affidarsi solo a modelli. Le curve di fragilità diventano allora una graduatoria concreta: ogni ponte riceve una probabilità di danno legata alla velocità della corrente. Il beneficio pratico è ordinare gli interventi prima che arrivi un nuovo evento, cominciando dalle strutture più esposte."
-deep_from: idea
+  subject: Ponte Vasco da Gama
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.667Z

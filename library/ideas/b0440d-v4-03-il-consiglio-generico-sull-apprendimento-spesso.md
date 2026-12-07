@@ -24,6 +24,8 @@ image_subjects:
   - en:Forth (programming language)
   - en:Haskell (programming language)
   - en:Lisp (programming language)
+deep: "Un consiglio sull'apprendimento porta con sé le condizioni di chi lo ha dato: attitudini, tempo, contesto di lavoro. Quando qualcuno dice che uno strumento è il più produttivo, descrive soprattutto la propria esperienza, non una proprietà dello strumento. Il caso di Forth, studiato da vicino, mostra quanto la fama online possa differire da ciò che l'uso concreto rivela. Chi cerca cosa imparare dovrebbe trattare i consigli come ipotesi da verificare, più che come indicazioni."
+deep_from: idea
 image:
   key: f37d8c543046c7deced4abbb.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Haskell-Logo.svg
   article: it:Haskell (linguaggio di programmazione)
-  subject: Haskell (linguaggio di programmazione)
-deep: "Un consiglio sull'apprendimento porta con sé le condizioni di chi lo ha dato: attitudini, tempo, contesto di lavoro. Quando qualcuno dice che uno strumento è il più produttivo, descrive soprattutto la propria esperienza, non una proprietà dello strumento. Il caso di Forth, studiato da vicino, mostra quanto la fama online possa differire da ciò che l'uso concreto rivela. Chi cerca cosa imparare dovrebbe trattare i consigli come ipotesi da verificare, più che come indicazioni."
-deep_from: idea
+  subject: Logo del linguaggio Haskell
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

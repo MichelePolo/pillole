@@ -21,6 +21,8 @@ image_subjects:
   - it:Direttiva sul diritto d'autore nel mercato unico digitale
   - it:Data mining
   - it:Unione europea
+deep: "Una regola predefinita decide chi deve muoversi per primo: qui il gestore del sito deve opporsi, altrimenti il contenuto resta disponibile. Il rovescio sarebbe un consenso richiesto in anticipo, con costi molto diversi per chi pubblica. Per questo il punto giuridico di partenza incide sul rapporto fra chi produce contenuti e chi sviluppa agenti più di quanto appaia a prima vista."
+deep_from: idea
 image:
   key: b31b81d6ca7bd3effbd512b3.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
   article: en:Directive on Copyright in the Digital Single Market
   bg: "#00339b"
-  subject: Direttiva sul diritto d'autore nel mercato unico digitale
-deep: "Una regola predefinita decide chi deve muoversi per primo: qui il gestore del sito deve opporsi, altrimenti il contenuto resta disponibile. Il rovescio sarebbe un consenso richiesto in anticipo, con costi molto diversi per chi pubblica. Per questo il punto giuridico di partenza incide sul rapporto fra chi produce contenuti e chi sviluppa agenti più di quanto appaia a prima vista."
-deep_from: idea
+  subject: Bandiera dell'Europa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.931Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:IT-Wallet
   - it:Carta d'identità elettronica
+deep: "Il dato di residenza non si limita a essere copiato sul telefono: il comune, che lo detiene ufficialmente, ne attesta la validità. Attraverso l'anagrafe nazionale ANPR il dato viene reso disponibile in forma strutturata e verificabile, e la fiducia nasce dalla provenienza e dalla firma digitale. Si passa dal verificare il foglio all'accertare l'origine del dato, e cambia il modo stesso di fidarsi."
+deep_from: idea
 image:
   key: a32a39b9bf6fdb0d2ee601f7.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Io-it-logo-blue.svg
   article: it:IO (software)
-  subject: IO (software)
-deep: "Il dato di residenza non si limita a essere copiato sul telefono: il comune, che lo detiene ufficialmente, ne attesta la validità. Attraverso l'anagrafe nazionale ANPR il dato viene reso disponibile in forma strutturata e verificabile, e la fiducia nasce dalla provenienza e dalla firma digitale. Si passa dal verificare il foglio all'accertare l'origine del dato, e cambia il modo stesso di fidarsi."
-deep_from: idea
+  subject: Logo dell'app IO
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.222Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Francis Bacon
   - it:Francis Bacon
   - en:Millenarianism
+deep: Nel Seicento lo studio dei fenomeni straordinari aveva due radici. Da una parte, con Francis Bacon, le anomalie della natura sembravano offrire un accesso al funzionamento del mondo più ricco dello studio dei processi regolari. Dall'altra una cultura millenarista di crisi morale spingeva a cercarvi presagi. I due interessi si sovrapponevano spesso, e il prodigio poteva essere insieme oggetto di indagine e segno religioso.
+deep_from: idea
 image:
   key: 5f39f4e4fedaea6c7b928452.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.54
     y: 0.27
   subject: Francesco Bacone
-deep: Nel Seicento lo studio dei fenomeni straordinari aveva due radici. Da una parte, con Francis Bacon, le anomalie della natura sembravano offrire un accesso al funzionamento del mondo più ricco dello studio dei processi regolari. Dall'altra una cultura millenarista di crisi morale spingeva a cercarvi presagi. I due interessi si sovrapponevano spesso, e il prodigio poteva essere insieme oggetto di indagine e segno religioso.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.529Z

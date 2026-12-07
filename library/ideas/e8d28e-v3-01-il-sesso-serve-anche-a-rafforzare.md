@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Domestic donkey
   - en:Domestic cattle
+deep: "Se il sesso fosse un modo di tenere insieme un legame, il suo ruolo cambierebbe: non solo passare geni, ma consolidare rapporti. La direzione del rapporto però resta aperta, perché un legame già saldo potrebbe favorire il contatto sessuale, non il contrario. Serve osservare più coppie e più a lungo prima di concludere."
+deep_from: idea
 image:
   key: 77589c0d85b05f2c742fd501.webp
   w: 750
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg
   article: en:Donkey
-  subject: Equus africanus asinus
-deep: "Se il sesso fosse un modo di tenere insieme un legame, il suo ruolo cambierebbe: non solo passare geni, ma consolidare rapporti. La direzione del rapporto però resta aperta, perché un legame già saldo potrebbe favorire il contatto sessuale, non il contrario. Serve osservare più coppie e più a lungo prima di concludere."
-deep_from: idea
+  subject: Asino a Clovelly
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.708Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Erdős–Rényi model
   - en:Paul Erdős
   - en:Steven Strogatz
+deep: "Il grafo casuale è utile soprattutto come oggetto di studio: la sua eleganza matematica non coincide con la capacità di descrivere reti concrete. Nel modello i collegamenti per nodo si concentrano attorno a una media, mentre nelle reti reali la distribuzione è sbilanciata e poche unità concentrano molto. Riconoscere questo scarto significa separare il valore teorico del modello dalla sua pretesa di rappresentare il mondo."
+deep_from: idea
 image:
   key: ac708733370a71ad9e386af8.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Critical_1000-vertex_Erd%C5%91s%E2%80%93R%C3%A9nyi%E2%80%93Gilbert_graph.svg
   article: en:Erdős–Rényi model
-  subject: Erdős–Rényi model
-deep: "Il grafo casuale è utile soprattutto come oggetto di studio: la sua eleganza matematica non coincide con la capacità di descrivere reti concrete. Nel modello i collegamenti per nodo si concentrano attorno a una media, mentre nelle reti reali la distribuzione è sbilanciata e poche unità concentrano molto. Riconoscere questo scarto significa separare il valore teorico del modello dalla sua pretesa di rappresentare il mondo."
-deep_from: idea
+  subject: Grafo di Erdős–Rényi alla soglia critica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

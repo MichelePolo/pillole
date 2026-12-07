@@ -22,6 +22,8 @@ image_subjects:
   - it:Bitcoin
   - en:Virtual currency
   - en:Court of Justice of the European Union
+deep: "Il criterio della giurisprudenza europea richiede due condizioni insieme, quindi la mancanza di una sola basta a escludere la qualifica di mezzo di pagamento. Questo rende il test più netto di quanto appaia: non serve dimostrare che una valuta sia inutile, basta che abbia uno scopo interno al proprio ambiente. Nel caso dei giochi, la valuta esiste solo nel gioco, e questo è sufficiente a farla uscire dalla categoria."
+deep_from: idea
 image:
   key: 3240c81b1c7c12cd1bf2ceb2.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bitcoin.svg
   article: it:Bitcoin
-  subject: Bitcoin
-deep: "Il criterio della giurisprudenza europea richiede due condizioni insieme, quindi la mancanza di una sola basta a escludere la qualifica di mezzo di pagamento. Questo rende il test più netto di quanto appaia: non serve dimostrare che una valuta sia inutile, basta che abbia uno scopo interno al proprio ambiente. Nel caso dei giochi, la valuta esiste solo nel gioco, e questo è sufficiente a farla uscire dalla categoria."
-deep_from: idea
+  subject: Logo di Bitcoin
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.110Z

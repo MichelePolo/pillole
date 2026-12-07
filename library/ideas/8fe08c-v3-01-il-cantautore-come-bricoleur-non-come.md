@@ -24,6 +24,8 @@ image_subjects:
   - it:Francesco Guccini
   - it:Claude Lévi-Strauss
   - en:Bricolage
+deep: "La differenza tra ingegnere e bricoleur riguarda il rapporto con i materiali: il primo progetta da zero, il secondo lavora con ciò che ha già. Il cantautore, in questa lettura, non costruisce edifici linguistici nuovi ma recupera parole già usate, anche scartate, e le rimette in opera con accordi e voce. Così la canzone può essere poesia senza rincorrere la novità a ogni costo."
+deep_from: idea
 image:
   key: 17574ad9213cd8fdd69e0aad.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.39
     y: 0.34
   subject: Francesco Guccini
-deep: "La differenza tra ingegnere e bricoleur riguarda il rapporto con i materiali: il primo progetta da zero, il secondo lavora con ciò che ha già. Il cantautore, in questa lettura, non costruisce edifici linguistici nuovi ma recupera parole già usate, anche scartate, e le rimette in opera con accordi e voce. Così la canzone può essere poesia senza rincorrere la novità a ogni costo."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.269Z

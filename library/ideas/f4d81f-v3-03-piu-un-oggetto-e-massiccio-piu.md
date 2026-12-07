@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Sagittarius A*
   - en:Messier 87
+deep: Il tempo in cui la materia gira intorno a un buco nero cresce con la massa. Sagittarius A, al centro della Via Lattea, è circa un milione di volte più leggero di M87 e cambia aspetto in pochi minuti, quindi raccogliere i dati di una notte è difficile. M87, con massa miliardi di volte quella del Sole, sembra quasi immobile e per questo è stato fotografato per primo.
+deep_from: idea
 image:
   key: c1b35d05f35f247a4fe02a33.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
   article: en:Sagittarius A*
-  subject: Sagittarius A*
-deep: Il tempo in cui la materia gira intorno a un buco nero cresce con la massa. Sagittarius A, al centro della Via Lattea, è circa un milione di volte più leggero di M87 e cambia aspetto in pochi minuti, quindi raccogliere i dati di una notte è difficile. M87, con massa miliardi di volte quella del Sole, sembra quasi immobile e per questo è stato fotografato per primo.
-deep_from: idea
+  subject: Primo ritratto di Sagittarius A
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

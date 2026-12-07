@@ -22,6 +22,8 @@ image_subjects:
   - en:Autism spectrum disorder
   - it:Disturbo da deficit di attenzione e iperattività
   - en:Attention deficit hyperactivity disorder
+deep: Se due condizioni si trasmettono dentro le stesse famiglie, la coesistenza smette di sembrare casuale. Le madri con ADHD hanno probabilità più alte di avere figli sia con ADHD sia con autismo, un dato che orienta l'attenzione verso una radice comune. Gli studi sui gemelli rafforzano questa lettura, perché mostrano quanto la genetica condivisa pesi sulla sovrapposizione tra le due condizioni.
+deep_from: idea
 image:
   key: 046447dcff9482e49eb5adda.webp
   w: 409
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
   article: en:Autism
-  subject: Autismo
-deep: Se due condizioni si trasmettono dentro le stesse famiglie, la coesistenza smette di sembrare casuale. Le madri con ADHD hanno probabilità più alte di avere figli sia con ADHD sia con autismo, un dato che orienta l'attenzione verso una radice comune. Gli studi sui gemelli rafforzano questa lettura, perché mostrano quanto la genetica condivisa pesi sulla sovrapposizione tra le due condizioni.
-deep_from: idea
+  subject: Bambino autistico impila scatolette
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.667Z

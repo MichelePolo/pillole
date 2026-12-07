@@ -23,6 +23,8 @@ image_subjects:
   - it:Oxygène (album)
   - en:Oxygène (album)
   - it:Jean-Michel Jarre
+deep: Nella musica pop e rock il ritmo della batteria e il giro di basso fissano un'epoca precisa, perché sono legati a mode e strumenti riconoscibili. Quando un brano toglie questi riferimenti e lascia che il suono si muova in modo continuo, l'ascoltatore perde i punti per datarlo. Questo spiega perché alcuni dischi di sintetizzatori suonino ancora contemporanei a distanza di decenni.
+deep_from: idea
 image:
   key: 32fba56d3a81875a06cc5275.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.5
     y: 0.43
   subject: Jean-Michel Jarre
-deep: Nella musica pop e rock il ritmo della batteria e il giro di basso fissano un'epoca precisa, perché sono legati a mode e strumenti riconoscibili. Quando un brano toglie questi riferimenti e lascia che il suono si muova in modo continuo, l'ascoltatore perde i punti per datarlo. Questo spiega perché alcuni dischi di sintetizzatori suonino ancora contemporanei a distanza di decenni.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.033Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Parenthesis
   - it:Parentesi
   - en:Philip Sidney
+deep: "Secondo Hoskins, nei casi estremi una parentesi è grazia o disgrazia per il discorso. Non conta se interrompa la frase, perché lo fa sempre, ma come: una digressione con una ragione arricchisce il testo, mentre una inserita per mancanza di idee lo appesantisce. Lo stile si misura dal modo in cui il lettore torna al filo principale."
+deep_from: idea
 image:
   key: 6b9b3585021dcff4f1f72c9e.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Parentesi.svg
   article: it:Parentesi
   bg: "#ffffff"
-  subject: Parentesi
-deep: "Secondo Hoskins, nei casi estremi una parentesi è grazia o disgrazia per il discorso. Non conta se interrompa la frase, perché lo fa sempre, ma come: una digressione con una ragione arricchisce il testo, mentre una inserita per mancanza di idee lo appesantisce. Lo stile si misura dal modo in cui il lettore torna al filo principale."
-deep_from: idea
+  subject: Diversi tipi di parentesi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.824Z

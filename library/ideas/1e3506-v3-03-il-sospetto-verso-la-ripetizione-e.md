@@ -23,6 +23,8 @@ image_subjects:
   - en:Phonograph
   - en:Repetition (music)
   - en:Music history
+deep: "La diffidenza verso la ripetizione musicale non è una reazione eterna: è cambiata con gli strumenti che permettevano di ripetere un brano. Quando riascoltare richiedeva fatica, il gesto restava raro e poco osservato. Oggi che è quasi immediato, il vecchio sospetto si sposta sulla persona, che viene giudicata per quante volte fa ripartire un brano."
+deep_from: idea
 image:
   key: d8884a56c3863373fdb4bfaa.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.72
     y: 0.27
-  subject: Fonografo
-deep: "La diffidenza verso la ripetizione musicale non è una reazione eterna: è cambiata con gli strumenti che permettevano di ripetere un brano. Quando riascoltare richiedeva fatica, il gesto restava raro e poco osservato. Oggi che è quasi immediato, il vecchio sospetto si sposta sulla persona, che viene giudicata per quante volte fa ripartire un brano."
-deep_from: idea
+  subject: Thomas Edison con il fonografo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

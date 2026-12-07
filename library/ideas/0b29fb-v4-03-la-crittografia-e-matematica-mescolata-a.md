@@ -22,6 +22,8 @@ image_subjects:
   - en:Cryptography
   - en:Public-key cryptography
   - en:Symmetric-key algorithm
+deep: La metafora di Cassels separa due ingredienti che nella cifratura si mescolano in proporzioni diverse. Dove domina la matematica, ogni scoperta teorica può aprire un varco; dove prevale la confusione, cioè la mescolanza opaca dei dati, gli attacchi trovano meno punti d'appoggio. Per questo la cifratura a chiave pubblica preoccupa più di quella simmetrica. Sapere dove sta la matematica indica dove conviene aspettarsi sorprese.
+deep_from: idea
 image:
   key: d113b72949b6281a934748fa.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.49
     y: 0.41
-  subject: Crittografia
-deep: La metafora di Cassels separa due ingredienti che nella cifratura si mescolano in proporzioni diverse. Dove domina la matematica, ogni scoperta teorica può aprire un varco; dove prevale la confusione, cioè la mescolanza opaca dei dati, gli attacchi trovano meno punti d'appoggio. Per questo la cifratura a chiave pubblica preoccupa più di quella simmetrica. Sapere dove sta la matematica indica dove conviene aspettarsi sorprese.
-deep_from: idea
+  subject: Macchina Lorenz SZ42
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.225Z

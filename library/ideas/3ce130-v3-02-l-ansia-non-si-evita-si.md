@@ -22,6 +22,8 @@ image_subjects:
   - en:Rollo May
   - en:The Meaning of Anxiety
   - en:Anxiety
+deep: "Quando si parla di ansia, l'obiettivo implicito è spesso l'assenza totale di tensione, e questo porta a combattere ogni segnale come se fosse un guasto. Se il traguardo è riportarla a un livello normale, il segnale torna a fare il suo lavoro: avvisa, tiene desti e spinge ad agire."
+deep_from: idea
 image:
   key: f70836fe13d79c4928171bbf.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
   article: en:Anxiety
-  subject: Ansia
-deep: "Quando si parla di ansia, l'obiettivo implicito è spesso l'assenza totale di tensione, e questo porta a combattere ogni segnale come se fosse un guasto. Se il traguardo è riportarla a un livello normale, il segnale torna a fare il suo lavoro: avvisa, tiene desti e spinge ad agire."
-deep_from: idea
+  subject: L'urlo di Edvard Munch
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Equazione
   - en:Division by zero
+deep: Un'equazione come 0x = 3 mostra che la matematica può concludere con un'impossibilità, senza che questo sia un fallimento del calcolo. Nessun numero moltiplicato per zero dà 3, quindi la domanda non ha risposta. Chi cerca di aggirare il problema con 3/0 finisce in un vicolo cieco, perché la divisione per zero non è consentita. Riconoscere l'impossibilità è una parte corretta del lavoro algebrico.
+deep_from: idea
 image:
   key: 9570b7b485e067da52c679d0.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:First_Equation_Ever_(without_modulus).svg
   article: it:Equazione
   bg: "#ffffff"
-  subject: Equazione
-deep: Un'equazione come 0x = 3 mostra che la matematica può concludere con un'impossibilità, senza che questo sia un fallimento del calcolo. Nessun numero moltiplicato per zero dà 3, quindi la domanda non ha risposta. Chi cerca di aggirare il problema con 3/0 finisce in un vicolo cieco, perché la divisione per zero non è consentita. Riconoscere l'impossibilità è una parte corretta del lavoro algebrico.
-deep_from: idea
+  subject: Equazione 14√x + 15 = 71
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.226Z

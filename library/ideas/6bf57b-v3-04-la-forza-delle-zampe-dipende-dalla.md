@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - it:Uccello
   - en:Bird anatomy
+deep: "Il peso delle zampe non si decide in astratto: dipende dalla velocità che l'uccello ha al contatto, perché da essa discende la forza minima necessaria. Zampe più robuste costano però massa, e la massa penalizza il volo. Atterrare più dolcemente allenta questo legame, e in questo scambio tra leggerezza e robustezza i ricercatori vedono un possibile filo dell'evoluzione degli uccelli."
+deep_from: idea
 image:
   key: 2b0516ae75b450d7f4651334.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bird_Diversity_2013.png
   article: it:Aves
-  subject: Aves
-deep: "Il peso delle zampe non si decide in astratto: dipende dalla velocità che l'uccello ha al contatto, perché da essa discende la forza minima necessaria. Zampe più robuste costano però massa, e la massa penalizza il volo. Atterrare più dolcemente allenta questo legame, e in questo scambio tra leggerezza e robustezza i ricercatori vedono un possibile filo dell'evoluzione degli uccelli."
-deep_from: idea
+  subject: Diversità degli uccelli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.123Z

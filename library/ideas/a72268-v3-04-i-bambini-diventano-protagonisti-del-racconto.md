@@ -24,6 +24,8 @@ image_subjects:
   - it:Sciuscià
   - it:Germania, anno zero
   - it:Infanzia
+deep: Quando il bambino è al centro della scena, la guerra non appare più come sfondo lontano ma come esperienza quotidiana di chi non ha scelto nulla. Vedere il mondo con gli occhi di chi dovrebbe ancora giocare cambia il peso di ogni scena di miseria. Il racconto costringe a riconoscere una perdita, quella dell'infanzia, che il cinema precedente aveva lasciato fuori campo.
+deep_from: idea
 image:
   key: f9cad6b74712ccd540c90155.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.74
     y: 0.36
-  subject: Infanzia
-deep: Quando il bambino è al centro della scena, la guerra non appare più come sfondo lontano ma come esperienza quotidiana di chi non ha scelto nulla. Vedere il mondo con gli occhi di chi dovrebbe ancora giocare cambia il peso di ogni scena di miseria. Il racconto costringe a riconoscere una perdita, quella dell'infanzia, che il cinema precedente aveva lasciato fuori campo.
-deep_from: idea
+  subject: Il torneo di Ralph Hedley
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.245Z

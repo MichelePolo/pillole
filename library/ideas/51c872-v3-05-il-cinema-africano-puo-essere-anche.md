@@ -22,6 +22,8 @@ image_subjects:
   - it:Rafiki (film)
   - it:Wanuri Kahiu
   - it:Cinema africano
+deep: "Afrobubblegum rifiuta l'idea che il cinema africano debba parlare solo di oppressione e lotta. Il diritto alla leggerezza viene rivendicato come parte della piena dignità delle storie. In Rafiki, le immagini morbide e i toni rosa e lavanda accompagnano le protagoniste nel loro percorso di autodefinizione, costruito attraverso l'amore reciproco. Essere lievi non toglie peso politico: significa raccontare le persone nella loro interezza, anche quando lo sguardo arriva da fuori."
+deep_from: idea
 image:
   key: ba9fe04a9699b31e8c73fe8d.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.54
     y: 0.28
   subject: Wanuri Kahiu
-deep: "Afrobubblegum rifiuta l'idea che il cinema africano debba parlare solo di oppressione e lotta. Il diritto alla leggerezza viene rivendicato come parte della piena dignità delle storie. In Rafiki, le immagini morbide e i toni rosa e lavanda accompagnano le protagoniste nel loro percorso di autodefinizione, costruito attraverso l'amore reciproco. Essere lievi non toglie peso politico: significa raccontare le persone nella loro interezza, anche quando lo sguardo arriva da fuori."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.894Z

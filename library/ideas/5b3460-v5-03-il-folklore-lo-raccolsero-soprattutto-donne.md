@@ -23,6 +23,8 @@ image_subjects:
   - en:Charles Godfrey Leland
   - en:Folklore
   - en:Witchcraft
+deep: Leland, anziano e spesso a letto, non poteva andare sul posto, e il dettaglio locale gli arrivava da altri. Maddalena e Roma Lister, con i loro informatori nelle campagne, gli fornivano il materiale su cui lavorava. L'immagine che Leland si fece della stregoneria italiana contemporanea dipendeva quindi da chi raccoglieva, non solo da chi scriveva. Il contributo di queste donne è rimasto a lungo in ombra, nonostante fosse alla base del libro.
+deep_from: idea
 image:
   key: 01b3f4653d96694e028623b0.webp
   w: 768
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg
   article: en:Folklore
-  subject: Folclore
-deep: Leland, anziano e spesso a letto, non poteva andare sul posto, e il dettaglio locale gli arrivava da altri. Maddalena e Roma Lister, con i loro informatori nelle campagne, gli fornivano il materiale su cui lavorava. L'immagine che Leland si fece della stregoneria italiana contemporanea dipendeva quindi da chi raccoglieva, non solo da chi scriveva. Il contributo di queste donne è rimasto a lungo in ombra, nonostante fosse alla base del libro.
-deep_from: idea
+  subject: Hansel e Gretel di Arthur Rackham
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.585Z
