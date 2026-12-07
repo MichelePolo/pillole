@@ -1,0 +1,41 @@
+---
+id: 1b314e-v5-03-una-buona-prestazione-iniziale-non-basta
+lang: it
+kind: concetto
+context: Vargas-Mena, stabilità degli elettrodi
+topics:
+  - tecnologia
+subtopics:
+  - altro
+source:
+  id: 1b314e5ece85
+  lang: en
+  title: A Review on cobalt-free positrodes for protonic ceramic cells
+  author: Lorna Brigham
+  site: Physics World
+  url: https://physicsworld.com/a/a-review-on-cobalt-free-positrodes-for-protonic-ceramic-cells/
+anchor: Excellent initial performance is insufficient if an electrode progressively degrades
+anchor_check: exact
+quiz:
+  q: Nei positrodi senza cobalto, perché una prestazione iniziale eccellente può non bastare?
+  a: Perché l'elettrodo può degradarsi nel tempo per segregazione superficiale, reazioni chimiche, instabilità delle interfacce o danni meccanici.
+image_subjects:
+  - en:Solid oxide fuel cell
+  - en:Fuel cell
+image:
+  key: 496d2b0bbbbfa7ef77a476fb.webp
+  w: 800
+  h: 898
+  credit: Sakurambo
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell.svg
+  article: en:Solid oxide fuel cell
+  bg: "#ffffff"
+prompt_version: v5
+model: claude-haiku-5-5
+created: 2026-12-07T11:10:12.318Z
+---
+
+# Una buona prestazione iniziale non basta
+
+Secondo Freddy A. Vargas-Mena, un elettrodo va giudicato soprattutto sulla stabilità nel tempo. ==Una prestazione iniziale eccellente è insufficiente se il materiale si degrada progressivamente==, per segregazione superficiale, reazioni chimiche, instabilità delle interfacce o danni meccanici. Vargas-Mena auspica prove di migliaia di ore in condizioni realistiche, con esposizione al vapore e cicli elettrochimici. Un materiale che sembra promettente in una misura breve può rivelarsi inadatto a un uso reale. Per questo la durata deve diventare un criterio centrale fin dalla progettazione dei materiali, non un controllo finale.

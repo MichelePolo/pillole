@@ -1,0 +1,43 @@
+---
+id: ac24ab-v5-03-la-filosofia-non-insegna-competenze-e
+lang: it
+kind: concetto
+context: Mariano Croce, sulla inutilità della filosofia
+topics:
+  - filosofia
+subtopics:
+  - altro
+source:
+  id: ac24ab8a8346
+  lang: it
+  title: Benvenuto, Deleuze! Sul perché, oggi più di ieri, sia consigliabile farsi rizoma
+  author: Mariano Croce
+  site: Le parole e le cose²
+  url: https://www.leparoleelecose.it/benvenuto-deleuze/
+anchor: A differenza dell’ingegneria, dell’architettura o della medicina, la filosofia non trasmette alcuna competenza
+anchor_check: exact
+quiz:
+  q: Nella difesa di Mariano Croce, perché la filosofia rinuncia a trasmettere competenze come l'ingegneria?
+  a: Perché la sua inutilità programmatica la tiene lontana dai beni materiali e le permette di pensare senza doversi giustificare.
+image_subjects:
+  - en:Plato
+  - it:Immanuel Kant
+image:
+  key: d65960bceb48ee35d0a9cfe2.webp
+  w: 800
+  h: 1200
+  credit: © Marie-Lan Nguyen / Wikimedia Commons
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png
+  article: en:Plato
+  focus:
+    x: 0.48
+    y: 0.46
+prompt_version: v5
+model: claude-haiku-5-5
+created: 2026-12-07T11:10:12.210Z
+---
+
+# La filosofia non insegna competenze: è un pregio
+
+Secondo Mariano Croce, la filosofia non trasmette competenze come l'ingegneria, l'architettura o la medicina, e in questo sta il suo valore. Le università sono spinte a dimostrare un'utilità verso il pubblico e verso il Ministero; la filosofia, invece, resta fedele alla sua inutilità dichiarata, che la tiene lontana dai beni materiali. ==Proprio questa distanza le permette di pensare senza doversi giustificare==, come mostrano Platone, Kant e Arendt. Pretendere che una filosofia dimostri la propria utilità pratica, osserva Croce, è una richiesta che non si rivolge a nessuna filosofia.
