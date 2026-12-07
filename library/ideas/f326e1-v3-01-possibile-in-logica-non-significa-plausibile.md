@@ -35,6 +35,8 @@ image:
     x: 0.41
     y: 0.42
   subject: Luciano Floridi
+deep: Una possibilità logica non basta a rendere credibile un evento, perché non c'è contraddizione anche in ipotesi molto improbabili. Il caso del parente che lascia una fortuna mostra che l'immaginabile non diventa plausibile da solo. Il problema pratico, secondo l'autore, è prima di tutto la nostra ignoranza su come costruire una mente artificiale, visto quanto poco sappiamo del cervello umano. Per parlare di rischi serve quindi una plausibilità dimostrata, non soltanto pensabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.966Z

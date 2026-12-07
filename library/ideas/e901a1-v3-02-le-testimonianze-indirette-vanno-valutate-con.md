@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg
   article: en:Encyclopédie
   subject: Encyclopédie
+deep: "Un racconto diventa affidabile quando chi lo riferisce era presente e aveva qualcosa da perdere nel dirlo. Il metodo dell'Enciclopedia chiede proprio questo: quali rischi ha corso chi parla, quante persone hanno visto. Le descrizioni basate su sentito dire o su testi antichi restano invece deboli, anche quando sembrano autorevoli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.284Z

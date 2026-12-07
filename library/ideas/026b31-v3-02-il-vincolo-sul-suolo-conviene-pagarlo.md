@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Oil_palm_forest_fragment_Costa_Rica.JPG
   article: en:Land consumption
   subject: Consumo di suolo
+deep: Una penalità del 200% sugli oneri di urbanizzazione sembra scoraggiare il consumo di suolo agricolo, ma per le grandi aziende pesa poco rispetto ai costi di bonifica delle aree dismesse. Il prelievo può quindi riempire le casse comunali senza cambiare le scelte di chi investe. Una misura di questo tipo rischia di essere un incentivo mancato, più che una vera tutela del territorio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.573Z

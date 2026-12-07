@@ -34,6 +34,8 @@ image:
   article: en:Computer program
   bg: "#222222"
   subject: Programma (informatica)
+deep: Se i programmi possono leggere il codice altrui prima di decidere, la cooperazione cambia. Ciascuno può tentare di dimostrare come si comporterà l'altro. Nel caso descritto, due copie del programma che sembra più benevolo finiscono per tradire, mentre due copie dell'altro cooperano. Ne deriva che l'intuizione su quale strategia favorisca la collaborazione si rovescia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.723Z

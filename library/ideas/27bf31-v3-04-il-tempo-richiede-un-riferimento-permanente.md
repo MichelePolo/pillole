@@ -22,6 +22,8 @@ image_subjects:
   - it:Immanuel Kant
   - en:Refutation of idealism
 image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Refutation of idealism"
+deep: Senza un punto stabile fuori di sé, la mente non saprebbe collocare le proprie esperienze una prima dell'altra. Gli stati interiori scorrono, e il tempo in sé non si percepisce. Ciò che resta come riferimento è un oggetto nello spazio che persiste. L'argomento non stabilisce però che quell'oggetto sia reale in senso pieno, come Kant voleva, ma mostra che la percezione di cose durature è una condizione dell'ordine temporale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dictionnaireinfernal.jpg
   article: en:Dictionnaire Infernal
   subject: Dizionario infernale
+deep: "Un catalogo del diabolico scritto con lo spirito razionale del Settecento sembra una contraddizione in termini. Secondo Ed Simon, nel Dictionnaire infernal la contraddizione diventa un punto di forza: il rigore dei Lumi viene applicato alla materia occulta, e il risultato è un catalogo ordinato. Pensarlo come un'opera di riferimento richiede di accettare questa unione improbabile."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.260Z

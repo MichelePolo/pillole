@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_logo.svg
   article: it:Bundestag
   subject: Bundestag
+deep: "Il caso mostra che la scelta tra le garanzie ha un costo visibile: il numero di seggi è stato bloccato a 630, e il prezzo è stato pagato dal legame diretto tra collegio e seggio. Per chi vive il voto in un collegio la differenza è netta, perché il candidato che vince sul territorio non è più sicuro di sedere in aula. Il vantaggio della stabilità si misura quindi in una perdita precisa per i singoli eletti."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.244Z

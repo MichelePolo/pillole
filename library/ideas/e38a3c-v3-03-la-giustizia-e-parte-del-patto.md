@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Contratto sociale
 image_miss: "voce senza immagine libera: it:Contratto sociale, e immagine troppo pesante anche in WebP (446328 byte): https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/960px-Leviathan_frontispiece_cropped_British_Library.jpg"
+deep: Se lo Stato esiste per proteggere i cittadini, l'omicidio di uno di loro diventa una questione che la giustizia deve affrontare con decisione. Le tasse e l'autorità pubblica trovano la loro ragione proprio in questo scambio. Secondo gli autori, una politica estera che privilegia un alleato incrina il patto, così come l'impunità, che mette in dubbio l'uguale protezione di tutti. Le indagini diventano quindi la prova concreta che lo Stato rispetta il proprio impegno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.742Z

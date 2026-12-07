@@ -32,6 +32,8 @@ image:
   article: en:Abiogenesis
   bg: "#ffffff"
   subject: Abiogenesis
+deep: "Mettere la copia dell'informazione prima del metabolismo cambia il criterio con cui cercare la prima vita: non serve un sistema che si mantenga in piedi, basta un sistema che si ricopi con una certa affidabilità. Questo restringe il campo di chimica da esaminare e fa pensare che le molecole più antiche fossero soprattutto portatrici di istruzioni, come il DNA oggi. Il problema diventa così quello di spiegare come una molecola abbia potuto perpetuarsi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.582Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Lateral reading
   - en:Sam Wineburg
 image_miss: "voce inesistente: en:Lateral reading · voce senza immagine libera: en:Sam Wineburg"
+deep: "Per dubitare di una fonte, spesso basta aprire un'altra scheda e cercare cosa dicono altri del suo autore. Il gesto si ispira alla verifica dei fatti: invece di credere a ciò che la fonte dice di sé, si valuta la sua reputazione presso fonti indipendenti. Sam Wineburg e Sarah McGrew hanno introdotto questo metodo, chiamato lettura laterale, nel 2017."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.285Z

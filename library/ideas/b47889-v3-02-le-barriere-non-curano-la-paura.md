@@ -20,6 +20,8 @@ quiz:
   a: "Perché lascia intatte le ragioni della paura: senza interrogarsi sulle sue cause, la barriera resta fragile."
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il film prende sul serio un'idea semplice: chi costruisce recinti spera di spegnere la paura, ma la paura resta dove era. Il panno che svolazza nel finale ricorda che nessuna barriera è davvero al sicuro, e così l'illusione di una protezione assoluta si incrina. La segregazione agisce sui sintomi, mentre la radice collettiva della paura resta intatta. Una società che costruisce muri invece di parlarsi non elimina il pericolo percepito, lo rende solo più difficile da affrontare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.954Z

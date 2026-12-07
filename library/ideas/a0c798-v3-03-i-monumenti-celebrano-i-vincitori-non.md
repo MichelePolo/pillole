@@ -34,6 +34,8 @@ image:
     x: 0.47
     y: 0.28
   subject: Albrecht Dürer
+deep: Un monumento che celebra i vincitori è leggibile perché dichiara il proprio oggetto. Qui invece l'opera raffigura una sconfitta e lascia aperto il significato, come sostiene l'autore, costringendo chi guarda a costruire da sé il senso della scena. La figura accasciata con la spada nella schiena e la base fatta di oggetti quotidiani rendono difficile una lettura unica. L'ambiguità diventa così parte della funzione del monumento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.477Z

@@ -33,6 +33,8 @@ image:
   article: it:Dopamina
   bg: "#ffffff"
   subject: Dopamina
+deep: Se una sostanza come la dopamina viene letta come un unico segnale, si perde di vista da quale gruppo di neuroni arriva e dove va. Gruppi diversi che raggiungono regioni diverse possono avere compiti diversi, e lo striato o il nucleo accumbens non esauriscono il quadro. Per chi misura la dopamina, sapere quale circuito sta registrando cambia l'interpretazione del dato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.336Z

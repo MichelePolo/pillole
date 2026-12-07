@@ -24,6 +24,8 @@ image_subjects:
   - en:Paris Agreement
   - en:Carbon intensity
 image_miss: "en:Paris Agreement: immagine già usata da 4 idee · en:Carbon intensity: immagine già usata da un'idea della stessa fonte"
+deep: "Una promessa vaga non si può verificare, e proprio per questo non può risultare mancata: un obiettivo senza data resta sempre compatibile con i fatti. Il rapporto tra impegni dichiarati e risultati cambia così il modo in cui gli altri paesi possono trattare con Pechino. Chi chiede di alzare l'asticella si trova davanti a un interlocutore che ha già mostrato di superare i propri numeri."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.797Z

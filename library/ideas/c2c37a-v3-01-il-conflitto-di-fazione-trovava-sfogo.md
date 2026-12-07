@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rialto_Bridge_at_night2.jpg
   article: it:Ponte di Rialto
   subject: Ponte di Rialto
+deep: Nelle calli strette di Venezia il confine fisico tra due quartieri coincideva spesso con un ponte, che obbligava gli avversari a incontrarsi nello stesso punto. Il conflitto non nasceva dal ponte, ma la sua forma trasformava una rivalità diffusa in uno scontro localizzato e prevedibile. Chi voleva capire dove le fazioni si sarebbero affrontate doveva guardare la mappa dei passaggi più che quella dei mestieri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.985Z

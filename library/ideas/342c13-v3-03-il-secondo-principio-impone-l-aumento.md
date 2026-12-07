@@ -23,6 +23,8 @@ image_subjects:
   - it:Entropia
   - en:Entropy
 image_miss: "en:Second law of thermodynamics: immagine già usata da un'idea della stessa fonte · it:Entropia: immagine già usata da un'idea della stessa fonte · en:Entropy: immagine già usata da un'idea della stessa fonte"
+deep: L'entropia di un sistema isolato non diminuisce spontaneamente, e questo vale anche quando l'energia totale resta la stessa. Perciò un motore reale non può trasformare tutto il calore in lavoro, perché una parte si disperde in forme che non si possono più sfruttare. La conservazione dell'energia dice quanta ne resta, il secondo principio dice in quale forma e con quale utilità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.134Z

@@ -36,6 +36,8 @@ image:
     x: 0.43
     y: 0.36
   subject: Neuroetica
+deep: "Un pensiero non espresso sembra al riparo da ogni controllo, eppure la privacy mentale sostiene che meriti protezione anche in assenza di una manifestazione. Ne discende che non essere costretti a rivelare ciò che si pensa, né essere puniti per questo, diventa una tutela autonoma. Le neurotecnologie rendono il rischio concreto: stati mentali potrebbero essere letti senza consapevolezza di chi li vive."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

@@ -33,6 +33,8 @@ image:
     x: 0.42
     y: 0.46
   subject: Emil Cioran
+deep: Secondo Cioran, un'influenza subita per troppo tempo diventa inaridente e nociva. Il segno di salute è il rifiuto del discepolo verso il maestro, purché nasca da un'esigenza interiore profonda e non da stanchezza o insolenza. Non si diventa se stessi senza respingere le influenze. Per lo scrittore il rapporto con la tradizione è insieme necessario e pericoloso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.885Z

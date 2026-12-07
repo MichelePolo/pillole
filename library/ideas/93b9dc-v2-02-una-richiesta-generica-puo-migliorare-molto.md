@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Colecovision_(2788990269)_(2).jpg
   article: it:Videogioco
   subject: Videogioco
+deep: "Un modello che riceve la richiesta di rendere un gioco più divertente, senza specifiche, può migliorarlo in modo visibile: questo indica che possiede una nozione implicita di cosa rende un gioco piacevole. Ne deriva un modo di lavorare diverso, in cui il riscontro breve e ripetuto guida la costruzione passo dopo passo, al posto di un elenco preciso di parametri da rispettare."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da 54 idee"
+deep: "Nelle conversazioni lunghe le istruzioni iniziali perdono peso man mano che si accumulano i turni. Un modello che dovrebbe restare nel suo ruolo può quindi scivolare fuori, con conseguenze che vanno dalla maggiore esposizione agli attacchi alle risposte inventate. Il dato rilevante è che aggiungere contesto non risolve il problema: la fedeltà al compito va sostenuta in modo diverso, non affidata alla sola quantità di testo disponibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.576Z

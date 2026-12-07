@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.31
   subject: Cristian Mungiu
+deep: Se la convivenza chiede di cedere qualcosa di sé, il conflitto non si risolve dichiarando ragione all'una o all'altra parte. Il film mostra che la famiglia porta con sé significati diversi per educazione e libertà, e che questo vale anche per chi guarda. Chi pretende comprensione dagli altri deve prima fare i conti con le proprie certezze, perché la richiesta di adattamento è reciproca.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.158Z

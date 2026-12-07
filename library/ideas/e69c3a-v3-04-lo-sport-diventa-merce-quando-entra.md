@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Centre_Court.jpg
   article: it:Tennis
   subject: Tennis
+deep: "Quando la partecipazione a un torneo si misura in compensi, la scelta di un atleta può dipendere dal ritorno economico più che dal prestigio sportivo. Il circuito cambia forma: i tornei storici perdono attrattiva rispetto alle esibizioni pagate, e il calendario diventa uno spazio di contrattazione. Il corpo di un campione finisce per valere anche come immagine da vendere, oltre che come abilità da misurare in campo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

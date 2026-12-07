@@ -23,6 +23,8 @@ image_subjects:
   - en:Web performance
   - en:Largest Contentful Paint
 image_miss: "en:Central processing unit: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Web performance · voce senza immagine libera: en:Web performance"
+deep: "Il tempo di CPU sul thread principale misura direttamente il lavoro che blocca il dispositivo, mentre le metriche di caricamento possono essere ritoccate senza cambiare nulla di sostanziale. Chi ha provato a usare un telefono modesto conosce la sensazione di una pagina che non risponde per secondi interi: è esattamente ciò che questa misura registra. Ottimizzare la velocità apparente può lasciare intatto il problema, mentre ridurre il lavoro del processore cambia davvero ciò che l'utente sperimenta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.475Z

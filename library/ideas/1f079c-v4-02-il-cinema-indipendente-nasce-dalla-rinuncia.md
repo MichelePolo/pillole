@@ -35,6 +35,8 @@ image:
     x: 0.52
     y: 0.65
   subject: Ombre (film 1959)
+deep: "La struttura classica distribuisce la tensione in punti alti e bassi, e il cinema indipendente spesso ne toglie i vertici. Ne deriva un racconto più piano, dove la crisi non trova sempre sfogo né una risoluzione netta. Un film come Ombre mostra questo passaggio: l'esplosione resta senza riconciliazione, e lega il cinema alternativo degli anni Cinquanta e Sessanta alla stagione indipendente successiva."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.154Z

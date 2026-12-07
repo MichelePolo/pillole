@@ -33,6 +33,8 @@ image:
   article: it:Il mondo come volontà e rappresentazione
   bg: "#ffffff"
   subject: Il mondo come volontà e rappresentazione
+deep: Schopenhauer rimprovera ai filosofi di girare intorno alle rappresentazioni senza entrare, come chi cerca l'ingresso di un castello dall'esterno. La sua proposta è partire dall'autocoscienza, dove il soggetto si percepisce insieme come rappresentazione e come altro. Da questo punto di partenza egli sviluppa la volontà come essenza di ciò che esiste.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.862Z

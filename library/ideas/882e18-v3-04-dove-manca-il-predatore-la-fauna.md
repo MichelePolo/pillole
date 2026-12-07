@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dehesa_cabaneros.jpg
   article: en:Cabañeros National Park
   subject: Parco nazionale di Cabañeros
+deep: "Quando a un ecosistema manca il predatore, nessun altro meccanismo tiene a freno una specie, e la crescita può superare ciò che il territorio sostiene. Ciò che pesa davvero è che il danno ricade sulla vegetazione e sul suolo, cioè sulle basi stesse dell'ambiente. La tesi che la mancanza di lupi sia la causa principale resta dell'autore, che però riconosce anche le esplosioni dovute alla caccia: una questione di equilibrio, non di una sola variabile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.430Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Crying
   - it:Umore (psicologia)
 image_miss: "it:Pianto: immagine già usata da un'idea della stessa fonte · en:Crying: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Umore (psicologia)"
+deep: "Chi piange davanti a un film e poi si sente peggio mostra che le lacrime, da sole, non bastano a migliorare l'umore. Conta ciò che succede dopo: il problema che ha causato il pianto si risolve, oppure qualcuno ci consola. Il sollievo appare quindi legato alla situazione e alla compagnia, più che a un effetto diretto del piangere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.910Z

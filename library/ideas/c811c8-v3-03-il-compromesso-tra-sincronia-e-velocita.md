@@ -23,6 +23,8 @@ image_subjects:
   - en:Stochastic gradient descent
   - en:Gradient descent
 image_miss: "voce senza immagine libera: en:Stochastic gradient descent, e voce senza immagine libera: it:Discesa stocastica del gradiente · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
+deep: La scelta tra aspettare e non aspettare si ripresenta in ogni addestramento distribuito. Chi attende resta al ritmo della macchina più lenta; chi non attende lavora con pesi che nel frattempo sono cambiati. Accumulare gradienti per più iterazioni non elimina il dilemma, ma offre un modo intermedio per ridurre la frequenza delle sincronizzazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.096Z

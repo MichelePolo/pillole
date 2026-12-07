@@ -24,6 +24,8 @@ image_subjects:
   - it:Moratoria sull'intelligenza artificiale
   - "en:Pause Giant AI Experiments: An Open Letter"
 image_miss: "voce inesistente: it:Moratoria sull'intelligenza artificiale · voce senza immagine libera: en:Pause Giant AI Experiments: An Open Letter"
+deep: Il ragionamento sposta l'attenzione dal rischio che si vede a quello che non si vede. Se si considera solo il pericolo di accelerare, la pausa sembra non avere effetti; includendo il ritardo, anche la moratoria diventa una scelta con conseguenze, misurabili in vite che la ricerca avrebbe potuto salvare. Chi discute di moratorie dovrebbe quindi chiedersi quali danni restano fuori dal conto.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.238Z

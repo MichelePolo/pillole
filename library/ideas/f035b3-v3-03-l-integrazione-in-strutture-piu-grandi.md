@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Mergers and acquisitions
 image_miss: "licenza con attribuzione ma senza autore: Photos_NewYork1_032.jpg"
+deep: Tra le imprese passate a nuovi proprietari esterni, gli aumenti di occupazione più netti si registrano quando l'acquirente è un'altra società non finanziaria. La ragione proposta dagli autori è che l'integrazione in una struttura più grande consente di riorganizzare la produzione e condividere costi e attività. Le acquisizioni da parte di finanziarie sembrano invece scegliere aziende già in crescita, più che cambiarne la traiettoria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.940Z

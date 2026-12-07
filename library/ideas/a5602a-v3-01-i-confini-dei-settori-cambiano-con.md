@@ -22,6 +22,8 @@ image_subjects:
   - it:Contrattazione collettiva
   - it:Sindacato
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il nodo sta nel fatto che la misura della rappresentatività si fa dentro il settore, quindi ridisegnare il perimetro equivale a cambiare chi conta al tavolo. Una verifica limitata all'area contesa, come proposto dall'autore, eviterebbe di toccare settori che non sono in discussione. Un accordo che tace su questo lascia la questione aperta per le prossime innovazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.186Z

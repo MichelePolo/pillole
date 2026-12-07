@@ -19,6 +19,8 @@ quiz:
   a: Perché richiede di accettare un possibile aumento di peso e un cambiamento della forma fisica, che molte atlete vivono come inaccettabili.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il recupero richiede due scelte, mangiare di più o allenarsi meno, e entrambe cambiano il corpo in modo visibile. Per un'atleta questo significa mettere in conto un aumento di peso e una forma diversa da quella costruita con fatica. Ne deriva che la ripresa non è solo un percorso fisico: la difficoltà maggiore può essere accettare un'immagine di sé che non corrisponde alla prestazione di prima."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.385Z

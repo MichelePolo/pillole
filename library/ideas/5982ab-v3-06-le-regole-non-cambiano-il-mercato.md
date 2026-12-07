@@ -33,6 +33,8 @@ image:
   article: en:Network effect
   bg: "#ffffff"
   subject: Economie di rete
+deep: "Una regola arriva utile solo finché il mercato è ancora in movimento. Quando gli effetti di rete hanno già consolidato una posizione, uno strumento come una schermata di scelta introdotta con anni di ritardo cambia poco, perché gli utenti hanno già abitudini e il vantaggio è già assorbito. Il tempo diventa quindi parte del rimedio: ogni anno di attesa riduce la capacità dell'intervento di incidere sull'equilibrio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.554Z

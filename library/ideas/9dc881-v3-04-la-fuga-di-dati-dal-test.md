@@ -26,6 +26,8 @@ image_subjects:
   - en:Leakage (machine learning)
   - en:Overfitting
 image_miss: "voce senza immagine libera: en:Leakage (machine learning) · en:Overfitting: immagine già usata da un'idea della stessa fonte"
+deep: La stima di prestazione che ne esce non descrive il comportamento reale del modello. Se la normalizzazione usa media e deviazione standard calcolate sull'intero insieme, il test set ha già contribuito a preparare i dati di addestramento, anche se nessuno lo ha guardato direttamente. Il numero sembra buono in laboratorio e poi cala appena il modello riceve dati mai visti, cioè quando il risultato conta davvero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.408Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Open-source software
 image_miss: "licenza non ammessa (GPL): Debian_13_with_FOSS_software_open.png"
+deep: Se una reimplementazione automatica non aggiunge nulla, il suo valore tende a ridursi col tempo. Quando il codice diventa abbondante e poco costoso, a fare la differenza sono le scelte di progetto, la documentazione, la velocità e la originalità del risultato. Da qui la tesi che anche un gruppo piccolo possa competere con aziende molto più grandi, perché il vantaggio sta nelle idee.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.702Z

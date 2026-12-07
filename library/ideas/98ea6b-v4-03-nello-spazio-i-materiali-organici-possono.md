@@ -24,6 +24,8 @@ image_subjects:
   - it:Satellite artificiale
   - it:Vuoto spaziale
 image_miss: "it:Satellite artificiale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Vuoto spaziale"
+deep: Un componente che sulla Terra sembra inerte può alterare uno strumento una volta nel vuoto, perché ciò che tratteneva al proprio interno esce gradualmente. La contaminazione di una lente non si vede subito, quindi una prova superficiale non basta. Trattare il materiale prima del lancio e controllarlo a terra significa anticipare un guasto che in orbita sarebbe difficile da correggere.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.142Z

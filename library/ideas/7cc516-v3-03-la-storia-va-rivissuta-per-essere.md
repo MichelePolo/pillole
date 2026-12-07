@@ -25,6 +25,8 @@ image_subjects:
   - it:Storicismo
   - it:Storiografia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Ripensare il passato a partire dai propri problemi cambia il modo in cui si giudica un fatto: un teschio o un utensile diventano fonti solo quando si chiede loro una risposta. Senza questo sforzo di rivivere, resta una cronaca ordinata. Il nodo che resta aperto riguarda i confini del metodo: fino a che punto una mente può entrare in categorie di pensiero diverse dalle proprie?"
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.254Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
   article: en:Redundancy (engineering)
   subject: Ridondanza (ingegneria)
+deep: Avere sedi lontane tra loro somiglia a una protezione solo finché le sedi non condividono un punto debole. Se tutte passano dalla stessa chiave d'accesso o dalla stessa libreria software, un errore in quell'elemento colpisce tutto insieme, qualunque sia la distanza fisica. La domanda utile diventa quindi quali elementi siano comuni, più che quanti siti esistano. Un secondo fornitore con gli stessi componenti critici offre una ridondanza soltanto sulla carta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.446Z

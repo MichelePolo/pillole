@@ -22,6 +22,8 @@ image_subjects:
   - it:Epidemiologia
   - en:Epidemiology
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un modello costruito su dati fermi al 2019 porta con sé la popolazione di allora, con la sua età media, le sue cure e le sue abitudini. Se questi fattori cambiano, la curva che lega caldo e mortalità descrive un quadro superato, e la precisione apparente dei suoi numeri può nascondere lo scarto. Anche per le zone senza serie lunghe la stima viene ricostruita per analogia con altre, e questo aggiunge incertezza difficile da quantificare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.653Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Willard Van Orman Quine
   - it:Epistemologia naturalizzata
 image_miss: "it:Willard Van Orman Quine: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Epistemologia naturalizzata"
+deep: "Dire che una norma è efficace per un fine non equivale a dire che sia giusta sul piano morale: la regola resta vincolante finché il fine è fissato. In questa prospettiva il principio empirista non è un dogma, ma un criterio pratico contro chi afferma di sapere senza prove. La parte più interessante è che, una volta scelto il fine, la norma diventa verificabile."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

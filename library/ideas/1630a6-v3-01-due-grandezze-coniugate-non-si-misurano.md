@@ -33,6 +33,8 @@ image:
     x: 0.46
     y: 0.37
   subject: Principio di indeterminazione di Heisenberg
+deep: "Il vincolo non dipende dalla bravura sperimentale, quindi un apparecchio migliore non può stringere insieme entrambe le incertezze. Ne discende un compromesso preciso: guadagnare accuratezza su una grandezza significa accettare più dispersione sull'altra. Chi aspetta strumenti sempre più fini per superare la soglia cerca qualcosa che la struttura della teoria esclude fin dall'inizio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.121Z

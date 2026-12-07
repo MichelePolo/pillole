@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.5
   subject: Joan Halifax
+deep: "Quando una qualità buona non ha misura, smette di essere utile: l'empatia che sostiene chi aiuta può consumarlo fino a fargli provare lo stesso dolore di chi soffre. Lo stesso gesto può anche togliere all'altro la capacità di agire per sé. Halifax chiama stati di confine queste qualità, perché stanno al limite tra il bene e il danno. Chi aiuta dovrebbe perciò tenere insieme attenzione a sé e attenzione all'altro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.212Z

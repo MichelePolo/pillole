@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Lorenzo Calogero
 image_miss: "it:Lorenzo Calogero: immagine già usata da un'idea della stessa fonte"
+deep: "Dal 1936 al 1955 non uscirono libri, ma la scrittura non si fermò: tra quaderni, lettere e appunti il lavoro proseguì senza interruzioni. Il silenzio riguardava la stampa, non la composizione. Tenere distinti i due piani permette di misurare il periodo in modo diverso: se si conta la pubblicazione il vuoto è lungo, se si conta la stesura è quasi inesistente."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.461Z

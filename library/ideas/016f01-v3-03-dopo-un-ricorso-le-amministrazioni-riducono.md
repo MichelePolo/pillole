@@ -22,6 +22,8 @@ image_subjects:
   - it:Pubblica amministrazione
   - it:Appalto
 image_miss: "it:Pubblica amministrazione: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Appalto"
+deep: "Dopo il primo ricorso, le stazioni appaltanti pubblicano circa un terzo di gare in meno, e il valore bandito cala del 60 per cento. Cambia anche la forma delle procedure: si riducono quelle aperte e crescono gli affidamenti diretti. Le ragioni possibili sono due: una reazione difensiva, oppure la scarsità di personale, già assorbito dal ricorso e meno disponibile a preparare nuovi bandi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

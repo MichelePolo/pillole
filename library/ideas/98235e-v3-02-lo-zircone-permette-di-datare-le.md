@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Zircon-dtn1a.jpg
   article: it:Zircone
   subject: Zircone
+deep: "Il metodo confronta uranio e piombo, che è il prodotto del decadimento: più piombo c'è rispetto all'uranio, più tempo è passato. Usare cristalli minuscoli significa che bastano frammenti piccoli per ottenere un'età, anche quando si lavora su materiale proveniente da un altro pianeta. L'età di un'intera roccia dipende quindi da una misura fatta su una parte piccolissima di essa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.812Z

@@ -34,6 +34,8 @@ image:
   article: it:Ossido di alluminio
   bg: "#ffffff"
   subject: Ossido di alluminio
+deep: Il problema di un satellite che rientra nasce a terra, nel momento in cui si sceglie il materiale, perché la sua composizione determina ciò che resta nell'aria dopo la combustione. Chi pensa ai detriti come oggetti che restano lassù trascura la parte della massa che ricade e si trasforma. Il tema diventa così la scelta dei materiali lungo tutta la vita del mezzo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.141Z

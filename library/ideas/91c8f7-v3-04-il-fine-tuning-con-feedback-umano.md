@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
   article: en:ChatGPT
   subject: ChatGPT
+deep: Metriche come BLEU e ROUGE contano le parole in comune con un testo di riferimento, e quindi misurano poco ciò che piace a chi legge. Addestrare un modello di ricompensa sui giudizi umani sposta il criterio verso le preferenze delle persone. La penalità che trattiene il modello dal discostarsi troppo dal comportamento iniziale serve a impedirgli di allontanarsi dal punto di partenza mentre inseguie la ricompensa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

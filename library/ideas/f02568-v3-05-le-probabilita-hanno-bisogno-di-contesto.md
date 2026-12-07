@@ -21,6 +21,8 @@ quiz:
   a: Per tenere conto di fattori come età, sesso e stile di vita, così da rendere equo il confronto tra gruppi.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un allarme ha senso solo se si conosce quanto spesso sbaglia, perché un avviso preciso e uno impreciso richiedono reazioni diverse. Nelle ricerche sanitarie i dati grezzi vengono aggiustati per età, sesso, abitudini e inquinamento, altrimenti il confronto tra gruppi confonderebbe le cause. Presentare solo i numeri corretti, senza spiegare la correzione, può far sembrare incoerenti studi che in realtà dicono cose compatibili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.686Z

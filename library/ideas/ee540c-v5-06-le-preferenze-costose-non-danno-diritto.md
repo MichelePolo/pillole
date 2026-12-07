@@ -39,6 +39,8 @@ image:
     x: 0.51
     y: 0.33
   subject: Ronald Dworkin
+deep: La distinzione tra talento e preferenza serve a separare ciò che capita da ciò che si sceglie. Chi lavora di più per sostenere gusti costosi non si trova nella stessa condizione di chi ha ricevuto meno talento, e la compensazione non dovrebbe coprire le scelte. Ne consegue che due persone con lo stesso reddito possono avere pretese molto diverse. Il criterio resta controverso, perché stabilire che cosa sia una scelta non è sempre semplice.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.541Z

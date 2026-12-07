@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Mastermind.jpg
   article: en:Abductive reasoning
   subject: Abduzione
+deep: Una conclusione abduttiva sta in piedi finché non arriva un dato che la contraddice, e questo la rende diversa da un teorema, che regge per costruzione. Chi la tratta come certezza confonde la forza di una spiegazione con la sua verità. Il suo valore sta nel suggerire dove guardare, cioè nel generare la domanda da verificare dopo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.017Z

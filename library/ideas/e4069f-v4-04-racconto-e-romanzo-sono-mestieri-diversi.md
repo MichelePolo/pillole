@@ -34,6 +34,8 @@ image:
     x: 0.69
     y: 0.32
   subject: Romanzo
+deep: Scrivere racconti e scrivere romanzi richiede due competenze diverse, anche se le due forme finiscono spesso sotto la stessa etichetta. Cambiano la costruzione e il respiro. Chi scrive bene racconti non passa per questo al romanzo in modo automatico. Ogni forma va imparata per conto suo, perché le regole di una non coincidono con quelle dell'altra.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

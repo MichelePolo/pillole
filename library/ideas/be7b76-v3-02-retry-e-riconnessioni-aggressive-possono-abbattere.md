@@ -21,6 +21,8 @@ quiz:
   a: Perché ogni tentativo aggiunge carico su un server già in difficoltà, moltiplicando il traffico fino a farlo collassare.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Ogni client, preso da solo, sembra ragionevole nel ritentare una richiesta che non ha avuto risposta. Sommati, però, quei tentativi arrivano tutti insieme proprio mentre il server è più debole, e il carico aumenta nel momento peggiore. La politica di riprova va quindi pensata per il sistema intero, contando quanti client e quante connessioni esistono, prima che un guasto la metta alla prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.282Z

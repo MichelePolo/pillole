@@ -33,6 +33,8 @@ image:
     x: 0.5
     y: 0.36
   subject: Lucio Anneo Seneca
+deep: "Il punto più netto è che l'età avanzata non esclude l'apprendimento: la vecchiaia porta con sé un'esperienza che la giovinezza non possiede. Chi ha già affrontato i propri vizi conosce il costo delle scelte e distingue meglio ciò che giova. La conseguenza è che il tempo residuo non va trattato come scarto, ma impiegato per migliorare. Anche una vita breve può quindi lasciare qualcosa di migliore di come è stata trovata."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.810Z

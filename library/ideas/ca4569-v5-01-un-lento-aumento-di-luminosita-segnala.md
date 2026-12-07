@@ -33,6 +33,8 @@ image:
   article: en:Luminous red nova
   bg: "#121113"
   subject: Nova rossa luminosa
+deep: "Prima che due stelle si scontrino, il segnale più facile da trascurare è un aumento lento della luminosità, che può passare inosservato a lungo. Nel caso di Bao, quella crescita è stata letta come l'avvisaglia di ciò che stava accadendo: la compagna sottrae gli strati esterni dell'altra e disperde il gas nello spazio. Il processo ha un nome tecnico, evoluzione a inviluppo comune, e descrive una fase che precede la fusione vera e propria."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.588Z

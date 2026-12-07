@@ -34,6 +34,8 @@ image:
     x: 0.6
     y: 0.24
   subject: Gaetano Donizetti
+deep: Crescere a Bergamo in una povertà estrema non impedì a Donizetti di diventare, nel secondo quarto dell'Ottocento, uno dei compositori più prolifici del suo tempo. Le circa settanta opere hanno inciso sul futuro dell'opera italiana, compreso il lavoro di Verdi. Tra queste spicca L'elisir d'amore, andato in scena a Milano nel 1832.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.201Z

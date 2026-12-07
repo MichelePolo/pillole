@@ -23,6 +23,8 @@ image_subjects:
   - en:Artificial neural network
   - it:Rete neurale artificiale
 image_miss: "voce senza immagine libera: en:Neural architecture search · en:Artificial neural network: immagine già usata da 5 idee · it:Rete neurale artificiale: immagine già usata da 3 idee"
+deep: "Il vantaggio concreto sta nel numero di valutazioni che si possono fare con lo stesso budget di calcolo. Se un candidato eredita pesi già addestrati nel supergrafo, il ciclo di feedback per il controllore si accorcia e il costo per ogni dato utile scende. La qualità del risultato dipende però da quanto il supergrafo sia buono: pesi condivisi male finiscono per trasmettere difetti a tutti i sottomodelli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.095Z

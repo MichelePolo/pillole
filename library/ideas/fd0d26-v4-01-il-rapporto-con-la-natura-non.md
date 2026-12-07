@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg
   article: it:Finlandia
   subject: Finlandia
+deep: "Un paese ricco può avere un rapporto con la natura debole, e un paese modesto può proteggerla molto. Il caso di Finlandia e Benin lo mostra bene: due situazioni diverse portano a punteggi alti per vie opposte, una con ambienti ben conservati, l'altra con un territorio largamente tutelato. La crescita economica non basta quindi a prevedere la qualità del rapporto con l'ambiente, e chi confronta paesi deve guardare a condizioni specifiche."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.188Z

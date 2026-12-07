@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:P._Oxy._I_29.jpg
   article: en:Mathematical proof
   subject: Dimostrazione matematica
+deep: "Hardy separa due compiti che di solito si confondono: convincere e collocare. Una dimostrazione che convince lo fa perché la verità è stata provata; una dimostrazione che colloca mostra il percorso ordinato da proposizioni già accettate fino alla conclusione. Chi legge una prova come semplice verifica perde la seconda funzione, che è quella che insegna il rapporto tra un'idea e le altre."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.436Z

@@ -31,6 +31,8 @@ image:
   article: en:Galois theory
   bg: "#ffffff"
   subject: Teoria di Galois
+deep: Una teoria può restare inutilizzata per decenni, finché qualcuno non trova per lei un uso in un campo che il suo autore non immaginava. Ne deriva che giudicare un risultato dalla sua utilità immediata rischia di scartare proprio ciò che servirà più tardi. Secondo l'autore, gli sviluppi di un teorema possono durare due o tre secoli, come accade per Fourier, ripreso dalla musica digitale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

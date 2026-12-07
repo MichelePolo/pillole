@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.54
   subject: Mimica facciale
+deep: "Il volto di un attore non comunica un'emozione da solo: chi guarda la completa con convenzioni apprese nel riconoscere le espressioni. Una zuppa davanti a un volto suggerisce appetito, una bara suggerisce tristezza, e l'attribuzione avviene in modo rapido e quasi automatico. Ne segue che l'interpretazione di un'espressione dipende tanto dal contesto quanto dal viso, e che gran parte del sentimento percepito nasce dallo spettatore stesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.331Z

@@ -30,6 +30,8 @@ image:
   article: it:Voto alternativo
   bg: "#ffffff"
   subject: Voto alternativo
+deep: "Il ballottaggio istantaneo è più complicato da spiegare della maggioranza semplice, e proprio per questo tende a essere scartato in partenza. La complessità, però, non misura l'equità: un meccanismo più intricato può produrre risultati meno distorti. Il criterio giusto è confrontare i difetti dei diversi metodi, perché nessuno è privo di problemi, e preferire quello con le criticità più rare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.943Z

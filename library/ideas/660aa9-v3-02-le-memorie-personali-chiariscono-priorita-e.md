@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg
   article: en:Neuroscience
   subject: Neuroscienze
+deep: Un racconto diretto di chi ha vissuto i fatti può chiarire chi arrivò per primo e come andarono davvero le cose. Il limite è che la memoria individuale può essere imprecisa, e chi scrive può riportare male gli avvenimenti. La testimonianza resta quindi una fonte preziosa per chi studierà il campo in futuro, soprattutto quando sono in discussione le priorità di una scoperta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.096Z

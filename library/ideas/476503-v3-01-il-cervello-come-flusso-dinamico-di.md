@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
   article: it:Cervello (anatomia umana)
   subject: Cervello (anatomia umana)
+deep: "Una tesi di questo tipo cambia la domanda da porre: non basta chiedere che cosa calcola una regione, bisogna chiedere quali segnali le arrivano e da dove ripartono. Il confronto più vicino è con una rete stradale, dove conta il traffico che attraversa un nodo più del contenuto del nodo stesso. Resta però una posizione dell'autore, che andrebbe messa alla prova con misure dei flussi nel tempo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.489Z

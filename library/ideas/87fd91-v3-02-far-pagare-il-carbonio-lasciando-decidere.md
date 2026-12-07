@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
   article: en:Carbon tax
   subject: Carbon tax
+deep: "Far pagare a chi inquina il costo che scarica sugli altri riporta l'impatto dentro le decisioni di chi produce. Fissato il prezzo, non serve che lo Stato indichi quali tecnologie usare: ogni impresa decide da sola dove e come ridurre le emissioni. Nella tesi presentata, il pregio sta nel combinare un prezzo corretto con la libertà dei mercati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.883Z

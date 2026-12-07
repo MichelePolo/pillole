@@ -33,6 +33,8 @@ image:
   article: en:Abiogenesis
   bg: "#ffffff"
   subject: Abiogenesis
+deep: Per molto tempo la domanda è stata come produrre i mattoni della vita. Oggi conta di più come selezionare, tra molte molecole possibili, quelle che sopravvivono. Non si tratta di creare tutto, ma di restringere un ampio bacino molecolare fino a ciò che resta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

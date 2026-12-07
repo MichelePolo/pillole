@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CTA_Telescopes_in_Southern_Hemisphere.jpg
   article: it:Cherenkov Telescope Array
   subject: Cherenkov Telescope Array
+deep: "Un osservatorio costruito a moduli cambia il rapporto tra costruzione e tempo: ciò che è stato installato non va considerato definitivo. Sostituire o aggiungere telescopi significa che la tecnologia può essere rinnovata senza ricominciare da capo. Quando la struttura è pensata per crescere, la domanda sul futuro dello strumento si sposta dal giorno del collaudo a ciò che potrà essere aggiunto in seguito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.067Z

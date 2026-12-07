@@ -35,6 +35,8 @@ image:
     x: 0.45
     y: 0.47
   subject: Lebenswelt
+deep: Questa tesi chiarisce perché il lavoro di ogni giorno sia il punto di partenza per capire le altre esperienze. Sogni, teatro o teoria scientifica hanno un senso proprio, ma si entra in loro sospendendo l'atteggiamento abituale, e si torna poi alla vita pratica. Il sé si frammenta quando riflette o cambia ambito, mentre nel lavoro ordinario resta unificato e il corpo agisce sul mondo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.143Z

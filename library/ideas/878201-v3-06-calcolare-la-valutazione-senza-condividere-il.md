@@ -24,6 +24,8 @@ image_subjects:
   - en:Evolution strategy
   - en:OpenAI
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il dettaglio che conta è dove passa l'informazione. Se ogni nodo riceve soltanto un seme del generatore casuale, può ricostruire il rumore in locale e restituire un numero, cioè la prestazione ottenuta. Il nodo centrale riceve così poche informazioni e non devono circolare modelli interi, eppure può aggiornare i parametri. Secondo l'autrice, questa architettura è elegante e scalabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.910Z

@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_Bridge_03.JPG
   article: it:Ponte
   subject: Ponte
+deep: "Un campione così ampio permette di legare l'intensità dell'evento al danno osservato su strutture reali, senza affidarsi solo a modelli. Le curve di fragilità diventano allora una graduatoria concreta: ogni ponte riceve una probabilità di danno legata alla velocità della corrente. Il beneficio pratico è ordinare gli interventi prima che arrivi un nuovo evento, cominciando dalle strutture più esposte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.667Z

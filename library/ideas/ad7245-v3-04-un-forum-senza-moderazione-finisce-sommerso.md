@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:4chan_logo.svg
   article: en:4chan
   subject: 4chan
+deep: Eliminare la moderazione su una piattaforma grande porterebbe presto a un accumulo di spam, truffe e testi copiati o generati da programmi. I bot finirebbero per agire anche sui voti e sulle interazioni, falsando ciò che appare popolare. Una piccola comunità simile può reggere senza filtri, mentre alla scala di un sito enorme la stessa assenza di regole lascia spazio al rumore automatico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.946Z

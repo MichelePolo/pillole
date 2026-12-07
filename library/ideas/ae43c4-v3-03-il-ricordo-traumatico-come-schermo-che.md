@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.23
   subject: Sigmund Freud
+deep: Una memoria di copertura è un ricordo che prende il posto di un evento troppo doloroso da affrontare direttamente, rielaborandolo in forma più sopportabile. Nel film, secondo l'autore, l'apertura potrebbe essere una ricostruzione immaginata del divorzio vista dalla protagonista. Questo spiegherebbe perché il punto di vista non è stabile e perché le voci faticano ad associarsi ai corpi. Come chiave generale, vale che ciò che non si riesce a guardare in faccia torni deformato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.658Z

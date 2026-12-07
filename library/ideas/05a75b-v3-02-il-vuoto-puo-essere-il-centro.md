@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Alessandro_Allori,_santissima_trinit%C3%A0,_1567-1571_circa,_ritratto_dei_maestri,_pontormo.jpg
   article: it:Pontormo
   subject: Pontormo
+deep: Nella Pala Capponi il vuoto nel grembo di Maria occupa il posto che di solito spetta a una figura, e così l'attenzione si sposta su ciò che manca. Secondo il saggio quel vuoto segna la separazione definitiva tra Madre e Figlio, quindi il senso dell'immagine nasce dall'assenza più che dalla presenza. Un caso per capire come la disposizione dello spazio possa dire qualcosa di emotivo senza ricorrere al racconto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.243Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Democrazia
   - en:Democracy
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Nei momenti eccezionali, come una pandemia o una guerra, il tempo ordinario si sospende e lo spazio del potere tende ad allargarsi. Il conflitto sociale, che nelle democrazie moderne è una parte costitutiva, si restringe insieme. Da qui la tesi che la guerra sia l'opposto del conflitto, perché ne chiude gli spazi di espressione. Su questa base si legge anche la stagione dei decreti sicurezza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.007Z

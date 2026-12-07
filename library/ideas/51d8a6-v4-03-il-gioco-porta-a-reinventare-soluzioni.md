@@ -23,6 +23,8 @@ image_subjects:
   - en:Salvatore Sanfilippo
   - it:Software libero
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Chi risolve problemi per divertimento può arrivare a soluzioni che altri hanno già trovato, senza accorgersene. Non conoscere la letteratura del settore non impedisce di produrre qualcosa di originale. La conseguenza è duplice: si spende tempo su questioni già chiuse, ma si affronta il problema senza le strade obbligate che la tradizione impone. Il gioco funziona da motore, anche quando la mancanza di studio rallenta."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.422Z

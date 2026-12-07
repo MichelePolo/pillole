@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fermilab.jpg
   article: en:Particle accelerator
   subject: Acceleratore di particelle
+deep: "Quando i fondi per gli acceleratori terrestri calano, le energie che nessuna macchina raggiunge restano disponibili soltanto nello spazio, e l'astronomia diventa il luogo dove quelle domande possono ancora essere poste. Il vantaggio è stato anche un limite: chi vedeva il cielo come ripiego lo considerava un surrogato dei laboratori, e non un campo con problemi propri. Il rapporto di dipendenza è dunque nato da scelte di finanziamento più che da differenze di metodo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

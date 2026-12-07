@@ -26,6 +26,8 @@ image_subjects:
   - it:Libro animato
   - en:Movable book
 image_miss: "it:Libro animato: immagine già usata da un'idea della stessa fonte · en:Movable book: immagine già usata da un'idea della stessa fonte"
+deep: Secondo l'autrice, Reid-Walsh attribuisce il fascino di questi libri alla capacità di sovvertire il messaggio. Un bambino poteva trasformare Adamo in una creatura di favola, contraddicendo la lezione morale del testo. Il libro voleva insegnare la morte e la sottomissione, ma il formato lasciava al lettore la libertà di riscrivere il senso. Questo margine, che l'autore non controlla, vale per ogni testo e non solo per i libri per l'infanzia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.808Z

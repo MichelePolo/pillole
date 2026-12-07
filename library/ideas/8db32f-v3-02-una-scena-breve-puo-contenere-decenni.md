@@ -23,6 +23,8 @@ image_subjects:
   - en:Grace Paley
   - it:Grace Paley
 image_miss: "voce senza immagine libera: en:Grace Paley, e voce senza immagine libera: it:Grace Paley · voce senza immagine libera: it:Grace Paley, e voce senza immagine libera: en:Grace Paley"
+deep: "Il tempo lungo di una vita può stare dentro un presente molto stretto. Frase dopo frase, l'elenco di eventi in successione fa scorrere gli anni mentre la scena resta ferma, come accade sui gradini della biblioteca. Questa compressione produce l'effetto emotivo più forte: il passato entra nel momento dell'incontro senza interrompere il racconto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.073Z

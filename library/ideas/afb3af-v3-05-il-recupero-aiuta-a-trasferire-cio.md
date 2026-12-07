@@ -25,6 +25,8 @@ image_subjects:
   - en:Transfer of learning
   - en:Learning
 image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Transfer of learning · en:Learning: immagine già usata da un'idea della stessa fonte"
+deep: Ricordare un contenuto nello stesso modo in cui è stato studiato non garantisce di saperlo usare altrove. Secondo la fonte, per favorire il trasferimento servono esercizi di recupero ampi, non legati a una sola formulazione, spiegazioni che colleghino i concetti e domande che richiedano di dedurre. Il sapere diventa utilizzabile quando viene richiamato in situazioni diverse da quelle in cui è nato, non soltanto quando viene ripetuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.066Z

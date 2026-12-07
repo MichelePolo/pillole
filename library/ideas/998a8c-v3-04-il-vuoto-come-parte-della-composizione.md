@@ -25,6 +25,8 @@ image_subjects:
   - it:Kamisaka Sekka
   - it:Ukiyo-e
 image_miss: "voce inesistente: it:Kamisaka Sekka · it:Ukiyo-e: immagine già usata da un'idea della stessa fonte"
+deep: Quando la scena si riduce a pochi elementi, ogni elemento deve reggere da solo il peso della composizione. Lo spazio non dipinto diventa così uno strumento e non un'assenza, perché orienta lo sguardo verso ciò che resta. Collegare questa sensibilità allo zen e al modernismo significa leggere un modo di sottrarre dentro un clima culturale preciso, senza ridurla a una semplice scelta di stile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.178Z

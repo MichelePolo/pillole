@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.27
   subject: Johann Wolfgang von Goethe
+deep: Howard, pur producendo incisioni e acquerelli, metteva in guardia dal fidarsi troppo delle immagini. Per lui la comprensione nasce dall'osservazione abituale del cielo, non dalla copia di qualcun altro. È vicina al Romanticismo e al rispetto per l'esperienza diretta, condiviso da Goethe, che parlava di empirismo delicato. Le rappresentazioni aiutano, ma restano un supporto al cielo guardato di persona.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.182Z

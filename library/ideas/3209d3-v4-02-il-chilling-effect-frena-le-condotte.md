@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
   article: it:Wikipedia
   subject: Wikipedia
+deep: Il timore che spinge a rinunciare a un comportamento lecito non richiede una condanna, basta la possibilità di essere registrati come sospetti. Questo spiega perché il concetto, nato per leggi vaghe, si estende alla sorveglianza digitale, dove nessuna norma è stata violata. Quando la gente si autocensura senza motivo formale, la perdita colpisce la curiosità e l'accesso all'informazione, non solo il comportamento sanzionato.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.428Z

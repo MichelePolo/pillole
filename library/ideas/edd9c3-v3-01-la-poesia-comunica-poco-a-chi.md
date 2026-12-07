@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.27
   subject: Poesia
+deep: "Chi cerca in una poesia un messaggio da estrarre tratta i versi come un involucro, da gettare appena letto. Ma l'opacità di una poesia, che resiste alla parafrasi, è ciò che la tiene viva. Per questo suono e ritmo non sono ornamenti del senso: leggere con l'attenzione che si riserva a un avviso significa perdere proprio la parte che conta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.067Z

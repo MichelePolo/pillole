@@ -23,6 +23,8 @@ image_subjects:
   - it:Rete neurale artificiale
   - en:Gradient descent
 image_miss: "voce senza immagine libera: en:Neural tangent kernel · it:Rete neurale artificiale: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Gradient_Descent_in_2D.webm"
+deep: "Se il kernel è alto tra due esempi, aggiornare la previsione su uno sposta anche quella dell'altro, pur senza che il secondo entri direttamente nell'aggiornamento. Così l'addestramento si può leggere come una rete di influenze reciproche tra campioni: ogni esempio tira le previsioni degli altri secondo quanto i loro gradienti si assomigliano, e questo dà un modo concreto di chiedersi perché due input si comportano allo stesso modo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.363Z

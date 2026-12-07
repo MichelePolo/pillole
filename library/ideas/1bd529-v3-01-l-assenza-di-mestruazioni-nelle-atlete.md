@@ -31,6 +31,8 @@ image:
   article: en:Relative energy deficiency in sport
   bg: "#ffffff"
   subject: Triade dell'atleta femmina
+deep: Il ciclo che scompare viene spesso letto come prova di disciplina, ma nel corpo funziona come un indicatore. Se la mancanza di energia è sufficiente a fermare le mestruazioni, allora un'atleta che le perde sta già segnalando un bilancio alimentare insufficiente rispetto all'allenamento. Trattare questo segnale come un traguardo significa ignorarne la funzione, che è avvisare prima che il danno si aggravi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.382Z

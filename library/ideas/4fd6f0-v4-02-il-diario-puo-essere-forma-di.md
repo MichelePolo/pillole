@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.43
   subject: Sofia Coppola
+deep: "Il documentario affianca al set appunti intimi e riflessioni, come fa uno Zibaldone fatto di osservazioni sparse. Il materiale avanza insieme al film in lavorazione, senza una cronologia che ordini i fatti in fila. La frammentarietà del diario diventa qui il modo stesso di raccontare la creazione: la realizzazione di un film appare come un processo fatto di scarti, dubbi e ritorni, non come una successione di tappe."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.299Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Goffredo Parise
   - it:Il gatto selvatico
 image_miss: "it:Goffredo Parise: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Il gatto selvatico"
+deep: Il fascino può venire dal modo in cui una persona è presente agli altri. Un ragazzo che appare aggressivo e strafottente può essere sostenuto da una sicurezza interiore che non ha bisogno di apparire. Anche i più timidi tra gli avventori sentivano il bisogno di parlargli di cose straordinarie. L'attrazione dipende più dalla fiducia con cui ci si muove nel mondo che dai tratti esteriori.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.422Z

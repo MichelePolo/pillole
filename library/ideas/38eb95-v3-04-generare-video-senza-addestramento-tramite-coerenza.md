@@ -23,6 +23,8 @@ image_subjects:
   - en:Diffusion model
   - en:Stable Video Diffusion
 image_miss: "formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · voce inesistente: en:Stable Video Diffusion"
+deep: "Senza addestramento, la coerenza tra fotogrammi diventa un problema di campionamento: se i latenti sono estratti in modo indipendente, l'oggetto cambia da un fotogramma all'altro. Legare ogni fotogramma al primo cambia il modo in cui il modello considera il tempo, creando un riferimento fisso. Il risultato è un'identità stabile, ottenuta modificando l'attenzione e non con nuovi pesi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.475Z

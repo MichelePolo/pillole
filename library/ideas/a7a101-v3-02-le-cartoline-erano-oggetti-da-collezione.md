@@ -36,6 +36,8 @@ image:
     x: 0.41
     y: 0.33
   subject: Cartolina postale
+deep: "Se la maggior parte degli esemplari non fu mai spedita, il supporto cambia funzione: da strumento di comunicazione diventa oggetto da conservare. Il paradosso non sta nel dato, ma nel fatto che un prodotto nato per circolare finisce conservato. Ne deriva che il successo commerciale di un'idea estetica non coincide con il suo uso previsto, e un progetto può fallire mentre il suo oggetto viene apprezzato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.622Z

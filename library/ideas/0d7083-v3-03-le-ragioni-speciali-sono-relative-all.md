@@ -33,6 +33,8 @@ image:
     x: 0.46
     y: 0.35
   subject: Derek Parfit
+deep: "Se la ragione di aiutare un amico dipende da chi la possiede, non può essere ripetuta come regola valida per ogni persona. Ne segue che il dovere verso un amico non si lascia riformulare senza perdere qualcosa: il riferimento a chi agisce è parte della ragione stessa. Questo permette di distinguere gli obblighi speciali dalle ragioni che valgono indistintamente per tutti, anche quando nella pratica coincidono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.824Z

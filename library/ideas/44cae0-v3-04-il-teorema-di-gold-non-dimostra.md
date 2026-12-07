@@ -25,6 +25,8 @@ image_subjects:
   - it:Noam Chomsky
   - it:Acquisizione del linguaggio
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il risultato dice qualcosa di preciso sull'identificazione di un linguaggio infinito a partire da un insieme finito di esempi, e non autorizza conclusioni sull'apprendimento reale. Chi lo legge come prova della povertà dello stimolo passa da un limite formale a una tesi empirica. Le classi infinite apprendibili mostrano che il limite riguarda condizioni specifiche, non ogni forma di apprendimento linguistico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.570Z

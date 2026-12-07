@@ -24,6 +24,8 @@ image_subjects:
   - it:Origine della vita
   - en:Abiogenesis
 image_miss: "it:Origine della vita: immagine già usata da 3 idee · en:Abiogenesis: immagine già usata da un'idea della stessa fonte"
+deep: "La ricerca sull'origine della vita ha a lungo cercato un colpevole unico: RNA, lipidi o proteine. Oggi molti studiosi rinunciano a questa caccia. Secondo la fonte il problema non è soltanto chimico: la vita non obbedisce a regole semplici e uniche, quindi nessuna teoria singola basta a spiegarla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.089Z

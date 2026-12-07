@@ -22,6 +22,8 @@ quiz:
   a: Perché una volta pubblicato un romanzo quasi non viene più modificato, mentre il software cambia continuamente.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un libro uscito in stampa è di fatto fissato, e questo spiega perché lo scrittore lavora a lungo prima di pubblicare. Il codice invece si modifica di continuo, spesso da molte persone diverse. Qualche autore è tornato sulle proprie opere a distanza di anni, ma si tratta di casi isolati, che non cambiano la regola.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.174Z

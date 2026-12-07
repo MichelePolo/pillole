@@ -34,6 +34,8 @@ image:
   article: en:Ribozyme
   bg: "#ffffff"
   subject: Ribozima
+deep: Per un catalizzatore a RNA la forma conta quanto la composizione chimica, perché i movimenti della molecola determinano quanto la reazione avviene bene. Ne deriva che elencare i componenti coinvolti non basta a spiegare l'attività. Chi progetta molecole di questo tipo deve studiare la dinamica strutturale, cioè il modo in cui la molecola cambia forma, e non solo la sua composizione statica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.642Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Salience network
   - it:Insula
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se la stessa rete compare nell'autismo come nella schizofrenia, nell'ansia come nel dolore, un segnale che sembra specifico di una malattia rischia di essere soltanto un segno generale di disfunzione. La cautela nasce da qui: un marcatore che si ripete in quadri così diversi non può essere attribuito con sicurezza a una sola condizione. Chi lo usa per una diagnosi dovrebbe confrontarlo con gli altri disturbi prima di concludere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.350Z

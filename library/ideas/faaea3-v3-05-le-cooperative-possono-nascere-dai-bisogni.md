@@ -24,6 +24,8 @@ image_subjects:
   - it:Cooperativa
   - en:Cooperative
 image_miss: "voce senza immagine libera: it:Società cooperativa, e licenza con attribuzione ma senza autore: OSG_Co-op_AGM_20050423.jpg · licenza con attribuzione ma senza autore: OSG_Co-op_AGM_20050423.jpg"
+deep: "Una cooperativa nasce quando persone diverse si uniscono per rispondere a bisogni economici e sociali comuni, con democrazia, autonomia, partecipazione volontaria e solidarietà. La forma da sola non garantisce nulla: alcune cooperative funzionano come imprese di mercato con un altro nome. Quelle che cambiano davvero le cose sono legate a movimenti sociali, mettono i bisogni collettivi prima dell'accumulo di capitale e si oppongono anche a patriarcato, razzismo e colonialismo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.794Z

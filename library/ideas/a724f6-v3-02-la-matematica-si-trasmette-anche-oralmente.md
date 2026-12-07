@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.13
   subject: Matematica
+deep: Una parte del sapere matematico non passa dai testi pubblicati, ma dalle conversazioni tra colleghi, dai passaggi alla lavagna e dal rapporto quotidiano tra dottorando e relatore. Togliere questo contesto significa formare persone che sanno produrre risultati senza saperli valutare. Secondo l'autrice, è proprio il contesto a permettere di giudicare un risultato, e un output isolato non lo porta con sé.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.530Z

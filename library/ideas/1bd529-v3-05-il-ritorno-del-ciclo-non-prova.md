@@ -22,6 +22,8 @@ image_subjects:
   - en:Ovulation
   - it:Mestruazione
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "Il ritorno del sanguinamento può far pensare che il sistema riproduttivo si sia rimesso in moto, ma le due cose non coincidono. Le ovaie possono tornare a produrre estrogeni, che fanno ispessire il rivestimento dell'utero, e il suo sfaldamento provoca il flusso anche senza ovulazione. Il segno è quindi ambiguo: è un segnale di ripresa, non una prova che il concepimento naturale sia di nuovo possibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.385Z

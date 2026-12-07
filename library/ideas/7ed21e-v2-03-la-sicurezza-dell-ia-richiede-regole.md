@@ -23,6 +23,8 @@ image_subjects:
   - it:Organizzazione internazionale
   - it:Governo mondiale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Affidare la verifica di un modello a chi lo produce significa chiedere fiducia nel controllore più che nel controllo. La differenza pesa perché, nei campi in cui l'IA potrebbe diventare pericolosa, come la biologia, il controllo deve reggere anche senza la buona volontà di un singolo laboratorio. Per questo la sicurezza va costruita come istituzione condivisa, al di sopra delle aziende, e non come somma di giudizi interni.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

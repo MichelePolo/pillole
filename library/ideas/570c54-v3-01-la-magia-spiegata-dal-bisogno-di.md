@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Deccan,_India.png
   article: en:Deccan Plateau
   subject: Altopiano del Deccan
+deep: Un gesto che rende il viaggio più prudente può essere giudicato per il suo risultato pratico, senza verificarne le basi teoriche. In questa prospettiva la questione decisiva non è se gli astri abbiano davvero un effetto, ma quanto la regola riduca l'ansia di chi parte. Attribuire efficacia a un rito significa riconoscere il bisogno che soddisfa, cioè il desiderio di affrontare l'incertezza con qualche appiglio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

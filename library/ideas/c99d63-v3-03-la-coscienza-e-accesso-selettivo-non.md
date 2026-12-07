@@ -36,6 +36,8 @@ image:
     x: 0.43
     y: 0.51
   subject: Coscienza
+deep: Separare accesso e coscienza fenomenica cambia il modo di cercare la coscienza nel cervello. Se a decidere quale rappresentazione diventa leggibile e utilizzabile è un sistema a valle che presta attenzione, allora riferire o agire su un contenuto dipende da questa selezione, non dal solo contenuto della corteccia visiva. Chi cerca la coscienza solo nei neuroni sensoriali rischia così di misurare la rappresentazione sbagliata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.030Z

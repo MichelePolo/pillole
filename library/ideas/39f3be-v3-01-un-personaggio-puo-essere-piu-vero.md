@@ -33,6 +33,8 @@ image:
     x: 0.51
     y: 0.44
   subject: Kazuo Ishiguro
+deep: Un personaggio che riflette troppo la personalità dello scrittore rischia di essere solo una copia sbiadita, mentre una voce estranea può reggere meglio la pagina. Secondo la recensione, Ishiguro abita i suoi personaggi come se non esistesse un vero Ishiguro da conoscere. Questo distacco dall'io dell'autore è ciò che rende la sua scrittura potente, perché la credibilità nasce dalla distanza più che dalla somiglianza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.442Z

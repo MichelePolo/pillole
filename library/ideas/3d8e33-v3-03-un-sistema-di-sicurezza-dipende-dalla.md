@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:C-141C_Glass_Cockpit_Upgrade.JPEG
   article: en:Safety-critical system
   subject: Sistema critico
+deep: Gestire bene le crisi richiede esercizio, e l'esercizio si fa sugli episodi piccoli. Chi li tiene nascosti non sviluppa l'abitudine a riconoscerli e a rispondere, quindi arriva impreparato quando il problema è grave. La sicurezza diventa così una questione di routine quotidiana e di trasparenza su ogni evento, più che di procedure pensate per le emergenze eccezionali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.425Z

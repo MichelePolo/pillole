@@ -22,6 +22,8 @@ image_subjects:
   - en:Scalability
   - en:Software architecture
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il criterio che conta è la distanza tra il compito più semplice e il modo in cui il sistema lo affronta. Se un'architettura complessa costringe a passare da molti livelli per un'operazione elementare, la potenza aggiunta si paga in attrito quotidiano. Scalare verso l'alto e restare utilizzabili in piccolo sono due capacità distinte, e la seconda si perde senza che nessuno se ne accorga.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.956Z

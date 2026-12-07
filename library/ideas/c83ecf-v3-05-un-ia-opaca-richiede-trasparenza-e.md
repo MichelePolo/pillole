@@ -24,6 +24,8 @@ image_subjects:
   - en:Explainable artificial intelligence
   - en:Anthropomorphism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Secondo la tesi riportata, un sistema di cui non si vede il funzionamento interno appare neutrale, e questo favorisce l'idea che abbia una volontà propria. Insegnare a usarlo non basta: la scuola dovrebbe rendere riconoscibili il modo in cui opera e la forma dei testi che produce. Senza questa trasparenza, la competenza tecnica rischia di ridursi ad adattarsi ai sistemi esistenti, e ha quindi un risvolto politico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.937Z

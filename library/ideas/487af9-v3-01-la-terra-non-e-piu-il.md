@@ -36,6 +36,8 @@ image:
     x: 0.48
     y: 0.43
   subject: Niccolò Copernico
+deep: Spostare la Terra dal centro significa togliere all'uomo una posizione fissa nel cosmo, e non soltanto nella scienza. Se la Terra è un corpo come gli altri, il sistema non ha più un punto privilegiato da cui guardare il resto. Il modello eliocentrico si affermò lentamente, con Keplero e Galileo, e fu accettato dagli astronomi solo alla fine del Seicento, quando il cambiamento era ormai entrato nel modo di pensare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.898Z

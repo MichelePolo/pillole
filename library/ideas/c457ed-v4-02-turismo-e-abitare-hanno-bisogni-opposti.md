@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Overtourism
 image_miss: "en:Overtourism: immagine già usata da un'idea della stessa fonte"
+deep: Il turismo si regge su spostamento, rapidità e rotazione dei visitatori, mentre abitare richiede tempo lungo, ricordi condivisi e abitudini. Un luogo diventa casa quando il tempo vi accumula consuetudini e un riconoscersi reciproco. Se la città si organizza soprattutto attorno a chi resta pochi giorni, sottrae a chi vi vive ciò che gli serve, e il malessere dei residenti ne segue come effetto naturale.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.171Z

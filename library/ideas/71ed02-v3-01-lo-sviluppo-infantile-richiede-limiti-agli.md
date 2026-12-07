@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
   article: en:Smartphone
   subject: Smartphone
+deep: "Un bambino piccolo che passa molto tempo davanti agli schermi rischia di non sviluppare bene la capacità di gestire le emozioni. Il problema tocca la crescita stessa: pensiero, memoria e linguaggio sono aree che possono rallentare, e la sedentarietà può portare all'obesità. Fissare confini chiari fin dai primi anni significa proteggere lo sviluppo, non soltanto regolare il tempo libero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.382Z

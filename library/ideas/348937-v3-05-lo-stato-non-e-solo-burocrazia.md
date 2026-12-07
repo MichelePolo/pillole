@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:IRS,_Phila,_Pa.jpg
   article: en:Bureaucracy
   subject: Burocrazia
+deep: "La burocrazia è l'apparato amministrativo, e presuppone un potere che lo abbia già costituito. Il sovrano comanda per dominio, il funzionario esegue perché è stato scelto da qualcuno: due rapporti diversi, che non si possono confondere. Lo Stato nasce dunque come relazione di sovranità, e l'amministrazione viene dopo. Per questo cercare le origini dello Stato solo nei segni di amministrazione porta fuori strada."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.402Z

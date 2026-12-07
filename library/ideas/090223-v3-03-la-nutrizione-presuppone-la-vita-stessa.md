@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.41
   subject: Aristotele
+deep: Se il cibo si definisce solo in rapporto a un essere vivo, la nutrizione non può servire da punto di partenza per definire la vita. Chi dicesse che vivere significa nutrirsi girerebbe in tondo, perché il nutrimento è ciò che serve al vivente e il vivente è ciò che si nutre. Anche la crescita ha una direzione che si arresta alla forma della specie, a differenza del fuoco.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.537Z

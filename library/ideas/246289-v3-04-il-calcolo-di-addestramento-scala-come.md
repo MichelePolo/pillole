@@ -34,6 +34,8 @@ image:
   article: en:Transformer (deep learning)
   bg: "#ffffff"
   subject: Trasformatore (informatica)
+deep: "La formula collega tre grandezze che di solito si conoscono prima di iniziare: parametri, token e calcolo. Il fattore sei nasce dalla somma di due passaggi: quello in avanti costa circa due operazioni per parametro, quello all'indietro circa il doppio. Il calcolo complessivo cresce quindi in proporzione diretta al prodotto tra modello e quantità di dati. Chi pianifica un addestramento può stimarne il costo in anticipo, con un conto semplice e prima di lanciare il run."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

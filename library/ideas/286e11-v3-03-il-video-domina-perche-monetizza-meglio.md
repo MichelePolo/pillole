@@ -24,6 +24,8 @@ image_subjects:
   - it:YouTube
   - it:Automobilismo
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il guadagno di un video arriva anche senza barriere, mentre il testo gratuito fatica a sostenere chi ci lavora. Così un approfondimento può diventare una professione, e non solo un'attività accanto ad altro. La conseguenza è visibile nel settore automobilistico, dove le recensioni video sono diventate più dettagliate di quelle delle riviste di un tempo. Il testo può guadagnare, ma di solito solo dietro un abbonamento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.100Z

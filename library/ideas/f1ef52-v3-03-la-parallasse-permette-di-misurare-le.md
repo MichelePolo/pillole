@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Parallax_Example.svg
   article: it:Parallasse
   subject: Parallasse
+deep: "Il pollice che si sposta quando si chiude un occhio contiene già il metodo con cui si misurano le stelle: basta una base abbastanza ampia per notare lo spostamento. Per le stelle la base è l'orbita terrestre, quindi il movimento apparente è minuscolo e va misurato con grande precisione. Il principio è così semplice che la stessa logica del gesto quotidiano regge la misura di distanze lontanissime."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.454Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Flow-based generative model
 image_miss: "voce senza immagine libera: en:Flow-based generative model"
+deep: "Il vantaggio di velocità non è gratuito: scegliere dove collocare la lentezza significa decidere quale operazione usare più spesso. Chi genera campioni in gran numero guadagna dal passaggio unico, mentre chi deve confrontare la probabilità di dati già esistenti paga il prezzo della sequenza. Il modello sceglie quindi quale delle due direzioni privilegiare."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.157Z

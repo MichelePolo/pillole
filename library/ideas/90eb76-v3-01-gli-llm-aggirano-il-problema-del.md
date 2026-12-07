@@ -32,6 +32,8 @@ image_subjects:
   - en:Large language model
   - it:Luciano Floridi
 image_miss: "voce senza immagine libera: en:Symbol grounding problem · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Luciano Floridi: immagine già usata da 3 idee"
+deep: Un modello linguistico lavora su testi scritti da persone che hanno già vissuto il mondo, e di questo eredita la forma. La coerenza delle sue frasi non prova che i simboli siano collegati alle cose a cui si riferiscono. La questione dell'ancoraggio resta quindi aperta, come il problema classico di come un segno acquisti significato, e non viene chiusa dal fatto che i risultati sembrino sensati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.003Z

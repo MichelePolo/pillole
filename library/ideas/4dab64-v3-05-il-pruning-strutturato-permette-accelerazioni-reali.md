@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
   article: en:Neural network (machine learning)
   subject: Rete neurale artificiale
+deep: Eliminare pesi poco importanti riduce il modello sulla carta, ma la velocità dipende dalla forma in cui restano le matrici. Quando i pesi rimossi sono sparsi, il calcolo resta irregolare e l'acceleratore non ne trae vantaggio. Il pruning strutturato rimuove invece blocchi che lasciano matrici compatibili con le moltiplicazioni dense, e la riduzione di lavoro si traduce in tempi di risposta più brevi. Secondo l'autrice, è questa la strada su cui puntare per l'inferenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.322Z

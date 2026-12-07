@@ -32,6 +32,8 @@ image:
   article: en:European Union Emissions Trading System
   bg: "#ffffff"
   subject: Quota emissioni gas serra
+deep: Il rincaro del gas segnala scarsità e può far tornare conveniente il carbone, mentre il prezzo della CO₂ pesa su ogni emissione, qualunque sia il combustibile. Confondere i due segnali porta a leggere una salita dei fossili come un argomento contro il prezzo della CO₂. Sospendere e riattivare il prezzo della CO₂ secondo l'andamento dei fossili, per l'autore, crea incertezza per chi investe in impianti destinati a durare decenni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.647Z

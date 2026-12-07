@@ -25,6 +25,8 @@ image_subjects:
   - it:Origine della vita
   - it:Replicazione
 image_miss: "it:Selezione naturale: immagine già usata da 3 idee · it:Origine della vita: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Replicazione"
+deep: Quando una goccia cresce più in fretta delle altre, la sua composizione tende a passare alle discendenti, e la selezione agisce su di esse come su organismi. La copia imperfetta non rende il processo casuale, perché una differenza ereditata può essere favorita. Il modello al computer di Lancet e Segrè indica che questo basta a soddisfare i requisiti della selezione naturale, senza una copia precisa come quella del DNA.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.300Z

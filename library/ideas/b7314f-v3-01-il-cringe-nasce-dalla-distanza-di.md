@@ -24,6 +24,8 @@ image_subjects:
   - en:Cringe
   - en:Second-hand embarrassment
 image_miss: "pagina di disambiguazione: en:Cringe · voce senza immagine libera: en:Vicarious embarrassment"
+deep: "Spostare l'attenzione dal gesto goffo alla mancata reazione cambia il tipo di imbarazzo: non si giudica ciò che l'altro ha fatto, ma la distanza tra due aspettative. Il disagio cresce quando chi ci sta accanto sembra ignaro, come se la scena non avesse un senso condiviso. Da qui la tesi che il cringe sia prima di tutto un segnale sul rapporto tra le persone."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.521Z

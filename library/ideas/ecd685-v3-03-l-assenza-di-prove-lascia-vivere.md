@@ -25,6 +25,8 @@ image_subjects:
   - it:Medicina basata sulle prove
   - it:Medicina
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Nel Seicento nessuno poteva dimostrare che quei medicinali fossero inutili. Senza un metodo per verificarne l'efficacia, anche i rimedi più repellenti conservavano la fama di guarire. Il problema non stava solo nella diffusione di pratiche sbagliate, ma nella mancanza di strumenti per smentirle. Una credenza resta in piedi finché manca un test capace di metterla alla prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.418Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Roland_RE-101_Space_Echo_-_looped_tape.jpg
   article: it:Tape loop
   subject: Tape loop
+deep: "Il tape loop obbliga a pensare la lunghezza come una questione di spazio fisico: più nastro serve, più il frammento si estende. Ogni taglio e ogni giunta diventano scelte che si sentono subito nel ritmo. Il digitale ha tolto la fatica, ma ha lasciato intatta la logica del ripetere un frammento per costruire tensione. Chi usa un campionatore oggi eredita quindi un gesto nato con il nastro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.770Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Chain-of-thought prompting
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: "Far scrivere al modello i passaggi intermedi cambia il rapporto tra calcolo e risposta: ogni token può beneficiare di più elaborazione, e il costo cresce con la difficoltà del quesito. Il testo prodotto, però, non è una registrazione fedele del processo interno. Va letto come una ricostruzione, che può differire da ciò che il modello ha effettivamente fatto, quindi non garantisce da sola la trasparenza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

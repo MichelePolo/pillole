@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
   article: en:Gravity assist
   subject: Fionda gravitazionale
+deep: "Senza un terzo corpo il buco nero scivola via, perché un passaggio ravvicinato non sottrae abbastanza energia. Il pianeta gigante agisce come una fionda: scambia energia con il buco nero e rende il legame possibile. Il tempo richiesto cresce con il quadrato del rapporto tra le masse, e per il sistema Giove-Sole la cattura richiederebbe circa dieci milioni di anni, un'attesa che rende l'evento raro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.247Z

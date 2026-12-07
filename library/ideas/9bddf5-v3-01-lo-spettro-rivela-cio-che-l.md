@@ -22,6 +22,8 @@ image_subjects:
   - it:Spettroscopia
   - en:Spectroscopy
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Lo spettro dice di cosa è fatta una sorgente, cosa che la sola immagine non rivela. Dalle righe si leggono gli elementi chimici e lo spostamento verso il rosso prodotto dall'espansione. In cambio di questa conoscenza si accettano tempi di osservazione più lunghi e un'analisi dei dati più pesante. Senza lo spettro, una parte decisiva dell'informazione sul cielo resta semplicemente non misurata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

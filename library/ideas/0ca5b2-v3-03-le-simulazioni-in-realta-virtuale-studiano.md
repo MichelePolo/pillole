@@ -24,6 +24,8 @@ image_subjects:
   - en:Virtual reality
   - en:Shoaling and schooling
 image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): Reality_check_ESA384313.jpg · en:Shoaling and schooling: immagine già usata da un'idea della stessa fonte"
+deep: Una simulazione che nuota a scatti e planate invece che a velocità costante ottiene una risposta più forte dai pesci reali. Il dettaglio mostra che il movimento credibile conta quanto il segnale stesso. Chi progetta esperimenti sul comportamento sociale deve quindi trattare la naturalezza dello stimolo come una variabile da controllare, non come un dettaglio estetico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.896Z

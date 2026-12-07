@@ -23,6 +23,8 @@ image_subjects:
   - en:Contrastive learning
   - it:Apprendimento automatico
 image_miss: "voce inesistente: en:SimCLR · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte"
+deep: "Se i negativi vengono presi dallo stesso batch, la quantità di esempi a disposizione cresce con la dimensione del batch. Ne deriva che la qualità del confronto dipende dalla memoria disponibile durante l'addestramento: senza un batch abbastanza ampio, la perdita non incontra esempi sufficientemente varie e difficili. MoCo risponde a questo vincolo separando il numero di negativi dalla dimensione del batch, così da non legare l'apprendimento a risorse molto grandi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.148Z

@@ -32,6 +32,8 @@ image:
     x: 0.41
     y: 0.31
   subject: Montaggio
+deep: "Una scelta di montaggio può sembrare riuscita e rivelarsi sbagliata il giorno seguente, perché il senso del materiale emerge solo lentamente. Ne segue che il regista non ha pieno controllo del risultato: il film prende forma tra tentativi e ripensamenti. La decisione definitiva arriva spesso più tardi del previsto, e chi monta deve accettare questo ritardo come parte del mestiere, non come un fallimento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

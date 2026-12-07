@@ -24,6 +24,8 @@ warnings:
   - titolo di 13 parole (avviso oltre 10)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il nome di una tecnica non contiene il metodo che la rende utile, e un agente che la riceve come etichetta può limitarsi a scrivere i test consueti con un'altra libreria. Il problema non è la mancanza di istruzioni ma la loro forma: il modello tende a ricadere sul comportamento predefinito finché la pratica non viene descritta nei passaggi concreti che la producono."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.347Z

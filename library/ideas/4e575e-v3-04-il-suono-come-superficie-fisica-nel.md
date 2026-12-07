@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:USN16mmSoundtrack.jpg
   article: it:Colonna sonora
   subject: Colonna sonora
+deep: "Quando il suono attraversa pareti e corpi, lo spettatore non lo riceve soltanto con l'orecchio: lo subisce come una pressione. Una canzone che filtra da un muro o un pianoforte fuori tono cambiano la distanza tra chi guarda e ciò che accade sullo schermo. Così la colonna sonora smette di fare da sfondo e diventa il luogo dove le gerarchie tra personaggi si mostrano e insieme si incrinano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.581Z

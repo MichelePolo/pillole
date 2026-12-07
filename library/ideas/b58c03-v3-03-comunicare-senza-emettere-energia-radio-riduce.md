@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif
   article: it:Camera anecoica
   subject: Camera anecoica
+deep: "Le interferenze radio nascono quando un apparecchio emette onde che si sovrappongono a quelle di altri. Un sistema che non genera un'onda dedicata evita questo conflitto, e questo conta anche in ambienti come gli osservatori radioastronomici, dove un segnale debole può alterare le misure. Il limite resta concreto: la prova è avvenuta in condizioni controllate, in una camera anecoica, non in uno spazio reale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.986Z

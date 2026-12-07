@@ -33,6 +33,8 @@ image:
     x: 0.5
     y: 0.44
   subject: Vincenzo Latronico
+deep: "Il limite di un libro può essere il suo pregio: scrivere di una generazione senza prendere le distanze dalla propria ricerca. Ne nasce una mimesi, imitazione dell'esperienza vissuta, che mostra una generazione dall'interno invece di spiegarla da fuori. Il prezzo è che l'analisi rischia di farsi confessione. Ma è proprio questa vicinanza a rendere il racconto credibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.066Z

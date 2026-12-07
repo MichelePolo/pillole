@@ -32,6 +32,8 @@ image:
   article: en:Astronomical survey
   bg: "#070909"
   subject: Astronomical survey
+deep: "Un'osservazione fatta senza un obiettivo preciso può diventare utile dopo, quando un evento richiede di escludere ipotesi. Qui l'assenza di una stella in un'immagine precedente pone un tetto alla luminosità del progenitore: non dice cosa ci fosse, ma cosa non poteva esserci. Il valore del dato dipende quindi dalla sua negatività, cioè dal fatto che un vuoto registrato in tempo utile vincola quanto una rilevazione positiva, una volta nota la distanza della galassia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.236Z

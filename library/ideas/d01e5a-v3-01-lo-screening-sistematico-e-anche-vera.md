@@ -32,6 +32,8 @@ image:
   article: it:Artemisinina
   bg: "#ffffff"
   subject: Artemisinina
+deep: "La scoperta viene spesso raccontata come un'intuizione improvvisa, ma molte scoperte nascono dal controllo paziente di una lunga serie di possibilità. L'artemisinina contro la malaria e il prontosil, un antibiotico, mostrano come questo lavoro abbia portato a premi Nobel. Se lo screening fa parte della ricerca, affidarlo a un'AI non sottrae la scienza ai suoi autori: sposta su uno strumento una fase che era già scientifica, e il contributo di quello strumento va valutato come tale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.642Z

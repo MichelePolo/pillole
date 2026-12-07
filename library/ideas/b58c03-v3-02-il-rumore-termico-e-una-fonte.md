@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Oscilloscope-setup-johnson-noise.svg
   article: en:Johnson–Nyquist noise
   subject: Rumore termico
+deep: "Chi progetta circuiti considera il rumore un limite, perché abbassa la qualità di un segnale. Il rumore di Johnson, però, è proprio ciò che permette di misurare la temperatura di un conduttore, e chi studia il cielo lavora su un fondo di rumore cosmico. Il cambio di prospettiva non modifica il fenomeno, ma il ruolo che gli si attribuisce: da ostacolo diventa una fonte da leggere, a patto di sapere come interpretarla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.985Z

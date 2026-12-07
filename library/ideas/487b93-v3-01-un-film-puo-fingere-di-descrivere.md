@@ -34,6 +34,8 @@ image:
     x: 0.49
     y: 0.43
   subject: Marcel Carné
+deep: Un film che si presenta come ritratto di una generazione porta con sé il punto di vista di chi lo fa, e chi quella generazione l'ha vissuta può riconoscere la distanza. Il racconto dall'esterno rischia di costruire una figura comoda, più adatta alle attese di chi guarda che all'esperienza concreta. Il successo commerciale non risolve la domanda sulla legittimità di quello sguardo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.433Z

@@ -30,6 +30,8 @@ image:
   article: en:Homology (biology)
   bg: "#ffffff"
   subject: Omologia (biologia)
+deep: Il risultato sul topo vale per l'uomo perché le soluzioni sono state ereditate da un antenato comune, non perché l'evoluzione ripeta le stesse soluzioni. Due linee lontane che trovano soluzioni simili, come l'occhio del polpo e quello dei vertebrati, non offrono la stessa garanzia predittiva, perché quella somiglianza non ha una storia condivisa con noi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

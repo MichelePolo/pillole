@@ -25,6 +25,8 @@ image_subjects:
   - it:Intelligenza artificiale generativa
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · it:Intelligenza artificiale generativa: immagine già usata da 4 idee · en:Large language model: immagine già usata da 10 idee"
+deep: Il termine rimanda a qualcosa che viene messo in vista prima di essere usato, e la differenza con il comando è concreta. Un comando si esegue, mentre una disponibilità si accoglie e si sviluppa. Chi scrive un prompt non stabilisce il risultato, ma crea le condizioni perché una risposta possa emergere. Vedere questa sfumatura cambia il modo di formulare le richieste, che diventano aperture più che ordini dettagliati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.175Z

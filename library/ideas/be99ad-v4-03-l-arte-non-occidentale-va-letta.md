@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:African_culture.jpg
   article: it:Arte africana
   subject: Arte africana
+deep: Una lettura che si ferma alla contaminazione lascia fuori chi ha prodotto le forme e il rapporto di forza in cui sono arrivate in Europa. Se la selezione e la trasformazione restano l'unico tema, il prestito appare come un gesto neutro, mentre va letto alla luce delle gerarchie coloniali. Tenere insieme artista e contesto di potere evita di ridurre le altre tradizioni a materia per l'Occidente.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

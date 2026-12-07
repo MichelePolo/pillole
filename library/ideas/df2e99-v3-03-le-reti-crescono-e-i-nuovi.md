@@ -35,6 +35,8 @@ image:
   article: en:Preferential attachment
   bg: "#ffffff"
   subject: Preferential attachment
+deep: "La crescita per aggiunta di nodi spiega perché alcuni nodi accumulano più collegamenti di altri: ogni nuovo arrivo che preferisce i più connessi rafforza chi già sta in vetta. Così una regola locale produce una disuguaglianza globale, con pochi hub e moltissimi nodi poco collegati. Non serve che ogni nodo sia speciale per ottenere questa distribuzione; basta il ripetersi della stessa scelta a ogni passo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

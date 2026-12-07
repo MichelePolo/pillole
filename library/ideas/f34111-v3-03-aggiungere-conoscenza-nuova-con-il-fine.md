@@ -22,6 +22,8 @@ image_subjects:
   - en:Fine-tuning (deep learning)
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Fine-tuning (deep learning), e voce senza immagine libera: it:Fine-tuning (deep learning) · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Il dato sorprende perché l'aggiornamento supervisionato viene spesso presentato come il modo naturale di insegnare cose nuove a un modello. Se il modello impara quasi tutto, la nuova conoscenza finisce per spingerlo a riempire i vuoti con invenzioni plausibili. Il punto non è rinunciare ad aggiornarlo, ma calibrare quanti esempi sconosciuti includere rispetto a quelli già familiari.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.636Z

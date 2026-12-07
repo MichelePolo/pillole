@@ -24,6 +24,8 @@ image_subjects:
   - it:Ippocampo
   - en:Hippocampus
 image_miss: "pagina di disambiguazione: it:Ippocampo · en:Hippocampus: immagine già usata da un'idea della stessa fonte"
+deep: Leggere la posizione di un animale nell'attività di una regione è un dato di osservazione, non la prova che quella regione serva a orientarsi. Un'area conta come rappresentazione dello spazio solo se altre parti del cervello la leggono in quel senso. Per interpretare un segnale bisogna quindi chiedersi chi lo usa, e non soltanto se è presente, perché una struttura può limitarsi a trasmettere un'informazione che altrove diventa decisiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.794Z

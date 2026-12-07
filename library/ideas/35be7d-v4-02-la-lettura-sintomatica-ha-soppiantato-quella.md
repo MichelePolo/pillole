@@ -23,6 +23,8 @@ image_subjects:
   - it:Critica letteraria
   - en:Literary criticism
 image_miss: "voce senza immagine libera: en:Jonathan Culler, e voce senza immagine libera: it:Jonathan Culler · voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce senza immagine libera: en:Literary criticism, e voce senza immagine libera: it:Critica letteraria"
+deep: "Quando la lettura cerca solo ciò che il testo rivela di una società o di un inconscio, la forma perde peso: metafore, ritmo e costruzione diventano dettagli da scartare. Un romanzo finisce così come documento, senza che nessuno si chieda perché le sue pagine funzionino. Chiedere a un'opera che cosa vale non equivale a chiederle che cosa dimostra."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.869Z

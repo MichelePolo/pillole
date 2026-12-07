@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877.jpg
   article: en:Lunar regolith
   subject: Superficie della Luna
+deep: "La regolite non è solo povera: è un suolo che non può sostenere le piante perché manca della materia che nel terreno le fa vivere. Di conseguenza, la presenza di acqua e luce, condizioni che si danno per scontate, non basta. Chi progetta colture sulla Luna dovrebbe partire dalla fertilità del suolo, perché un ambiente pieno di luce e acqua può restare ostile alle radici se manca la sostanza organica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.114Z

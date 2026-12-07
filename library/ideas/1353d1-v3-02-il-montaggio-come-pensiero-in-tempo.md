@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.55
   subject: Jean-Luc Godard
+deep: "Mescolare video e pellicola, inquadrature lunghe e montaggi serrati, voci fuori campo oblique che non spiegano: questo insieme produce un effetto di pensiero in atto. Lo spettatore non riceve una tesi già confezionata, ma assiste a un ragionamento che si forma davanti alla macchina da presa. Il rapporto con la narrazione tradizionale e con l'industria resta sullo sfondo come ragione della scelta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

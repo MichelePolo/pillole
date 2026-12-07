@@ -24,6 +24,8 @@ image_subjects:
   - it:Regolamento sull'intelligenza artificiale
   - it:Unione europea
 image_miss: "voce inesistente: it:Regolamento sull'intelligenza artificiale · it:Unione europea: immagine già usata da un'idea della stessa fonte"
+deep: "Una norma diventa utile quando si può verificare il suo rispetto: quali rischi guardare, con quali strumenti e come ridurli. Un allarme sull'estinzione, per quanto grave, non indica a nessuno che cosa fare domani mattina. Il testo accetta che una legge con obblighi concreti possa essere imperfetta, ma sostiene che questo conti più di un allarme spettacolare. Il principio vale per qualsiasi politica pubblica che voglia produrre effetti reali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.504Z

@@ -27,6 +27,8 @@ image_subjects:
   - en:Vector space model
   - en:Information retrieval
 image_miss: "voce inesistente: en:Dense retrieval · voce senza immagine libera: en:Vector space model, e voce senza immagine libera: it:Modello linguistico basato su spazi vettoriali · voce senza immagine libera: en:Information retrieval, e voce senza immagine libera: it:Information retrieval"
+deep: Rappresentare domande e documenti come vettori fa dipendere la ricerca dalla vicinanza di significato, non dalla presenza delle stesse parole. Una domanda può trovare un passaggio che usa termini diversi. Restano però i costi di calcolo della ricerca tra milioni di vettori, e il metodo basato sulle parole esatte può ancora essere sufficiente, soprattutto quando la domanda contiene termini precisi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.904Z

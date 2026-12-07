@@ -21,6 +21,8 @@ quiz:
   a: Produttività, occupazione di massa e salari dignitosi, che nella vecchia industria andavano insieme e oggi si sono separati.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un posto di lavoro esiste, ma questo non dice nulla sulla sua qualità. Nei settori che assorbono più lavoratori non laureati, come commercio, turismo, ristorazione e cura, produttività e salari restano bassi e le prospettive di crescita sono limitate. Nella vecchia industrializzazione questi tre aspetti andavano insieme; oggi si sono separati, e il numero di occupati da solo non misura più il benessere di chi lavora.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.116Z

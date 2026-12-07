@@ -24,6 +24,8 @@ image_subjects:
   - it:Materia
   - it:Plotino
 image_miss: "licenza non ammessa (FAL): Hydrogen_discharge_tube.jpg · pagina di disambiguazione: it:Materia · it:Plotino: immagine già usata da un'idea della stessa fonte"
+deep: "La differenza con Plotino ha una conseguenza precisa: se la materia è un substrato reale e non un puro non-essere, il corpo diventa un composto stabile, in cui la forma si unisce a qualcosa che la sostiene. La materia resta privazione di forma, ma non si riduce al nulla. È un passo che sposta l'attenzione dal vuoto al sostegno, e che prepara l'idea dei corpi come sostanze fatte di forma e materia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.570Z

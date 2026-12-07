@@ -22,6 +22,8 @@ image_subjects:
   - it:Lutto
   - it:Democrazia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Descrivere il disagio civico come un percorso in fasi serve a riconoscere le trappole di ciascuna. La negazione tranquillizza ricordando le crisi già superate, la contrattazione promette un ritorno alla normalità, e la depressione fa sembrare permanente ciò che è cambiato. Riconoscere la fase in cui ci si trova aiuta a non restarvi bloccati. Accettare, in questo schema, significa prendere atto di quanto è mutato e da lì muoversi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.327Z

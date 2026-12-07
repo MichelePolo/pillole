@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.49
   subject: Ali Ammar
+deep: Un film che sposta il centro della storia dall'eroe alla folla cambia anche il modo di raccontare la vittoria. Per Massimiliano Schiavoni, Pontecorvo affida alle masse popolari il ruolo decisivo, e Ali La Pointe, uomo venuto dal basso, lo conferma. Se la libertà arriva solo con l'azione collettiva, allora nessun singolo protagonista basta a riscattare un popolo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.193Z

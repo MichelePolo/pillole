@@ -23,6 +23,8 @@ image_subjects:
   - it:BepiColombo
   - en:BepiColombo
 image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_Insignia.png · licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_stack_cropped.jpg"
+deep: Chi pensa che per fermarsi in un'orbita basti spegnere la spinta dimentica che, vicino al Sole, la gravità trascina la sonda a velocità crescente. Ogni sorvolo di un pianeta cambia direzione e velocità della sonda, e così la frenata avviene per tappe, non in un colpo solo. I nove sorvoli di BepiColombo sono quindi parte della manovra di cattura, non deviazioni dalla rotta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.998Z

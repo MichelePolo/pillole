@@ -23,6 +23,8 @@ image_subjects:
   - it:Venture capital
   - en:Growth equity
 image_miss: "voce senza immagine libera: en:Venture capital, e voce senza immagine libera: it:Venture capital · voce senza immagine libera: it:Venture capital, e voce senza immagine libera: en:Venture capital · voce senza immagine libera: en:Growth capital"
+deep: Autofinanziamento e prestiti bancari reggono attività consolidate, ma faticano con progetti rischiosi e lontani nel tempo. Il capitale di rischio, al contrario, entra nel patrimonio e ne condivide i risultati senza scadenze di rimborso. L'Italia ha molto risparmio privato ma lo trasforma poco in questo capitale, per il timore di diluire la quota. Per le imprese avviate serve soprattutto il growth equity, cioè fondi che investono in aziende consolidate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.335Z

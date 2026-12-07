@@ -22,6 +22,8 @@ image_subjects:
   - it:Poesia italiana
   - en:Italian poetry
 image_miss: "voce inesistente: it:Poesia italiana · voce senza immagine libera: en:Italian poetry"
+deep: Un lettore che non conosce le correnti del secondo Novecento può comunque entrare in un testo e trovarvi qualcosa di proprio. La storia letteraria funziona come una mappa che aiuta a capire il peso di certi autori, ma non sostituisce l'incontro diretto con le pagine. Senza quella mappa l'ingresso resta aperto, e il contesto può arrivare in un secondo momento, quando serve a leggere meglio ciò che si è già trovato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.447Z

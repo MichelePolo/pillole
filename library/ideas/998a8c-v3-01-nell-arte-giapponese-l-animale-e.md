@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
   article: it:Ukiyo-e
   subject: Ukiyo-e
+deep: Un animale dipinto può rimandare a una storia, a una protezione o a un augurio, e il suo significato non è sempre visibile a chi guarda senza conoscerlo. Vederne solo la forma significa perdere una parte del messaggio. Per leggere correttamente questi soggetti serve una competenza culturale che l'occhio da solo non fornisce.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.176Z

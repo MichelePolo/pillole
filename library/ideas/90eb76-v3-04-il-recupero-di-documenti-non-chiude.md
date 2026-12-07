@@ -33,6 +33,8 @@ image_subjects:
   - en:Retrieval-augmented generation
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Retrieval-augmented generation, e voce senza immagine libera: it:Retrieval augmented generation · en:Large language model: immagine già usata da 73 idee"
+deep: "Collegare un modello a una base documentale rende le sue risposte più vincolate, perché possono appoggiarsi a fonti verificate. Il recupero però avviene ancora tra contenuti scritti da persone: non crea un contatto diretto con la realtà. Il beneficio è concreto, cioè meno affermazioni inventate, ma il divario tra simboli e mondo rimane com'era, e chi legge deve tenerlo presente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.006Z

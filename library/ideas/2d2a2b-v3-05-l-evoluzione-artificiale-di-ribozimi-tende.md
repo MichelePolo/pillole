@@ -36,6 +36,8 @@ image:
   article: en:Ribozyme
   bg: "#ffffff"
   subject: Ribozima
+deep: Il risultato dei ribozimi sintetici indica che le mutazioni casuali tendono a rompere più funzioni di quante ne creino, almeno in quegli esperimenti. Questo rende improbabile che un sistema di RNA si migliori da solo per molte generazioni di seguito. Per chi studia l'origine della vita, il dato suggerisce che serve un punto di partenza già abbastanza stabile, non un miscuglio di molecole che si correggono da sole.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

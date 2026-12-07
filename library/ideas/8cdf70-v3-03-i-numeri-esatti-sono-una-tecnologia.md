@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Aqui_Mora_o_Povo_Ind%C3%ADgena_Pirah%C3%A3.jpg
   article: en:Pirahã people
   subject: Pirahã
+deep: Separare il senso approssimativo della quantità dai numeri esatti cambia il modo di leggere la matematica. Se i numeri precisi sono strumenti nati in certe condizioni, la matematica formale non si trasmette con la stessa naturalezza a ogni cultura. Con questa premessa, anche la geometria torna a essere un'invenzione, in disaccordo con la tesi di Dehaene.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

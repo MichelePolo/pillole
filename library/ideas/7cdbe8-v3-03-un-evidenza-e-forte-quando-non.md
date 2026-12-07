@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Baby_Universe.jpg
   article: it:Radiazione cosmica di fondo
   subject: Radiazione cosmica di fondo
+deep: "Un conflitto che sopravvive a ogni tentativo di eliminare una fonte sospetta è più difficile da attribuire a un errore locale. Quando la tensione compare in mappe della materia, supernove, galassie e fondo a microonde, l'errore dovrebbe essere comune a metodi diversi, cosa meno probabile. Il criterio pesa la convergenza di prove indipendenti, senza chiudere la questione: ciò che è coerente non è ancora una scoperta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.383Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Family business
 image_miss: "voce senza immagine libera: en:Family business, e voce senza immagine libera: it:Impresa familiare"
+deep: Il passaggio generazionale di un'impresa viene spesso visto soltanto come un pericolo per la continuità. Quando però entrano competenze e risorse nuove, anche da fuori della famiglia, l'occupazione tende a crescere e cambia la direzione dello sviluppo. Se il controllo resta nella famiglia, invece, il numero di addetti rimane sostanzialmente stabile. Conta quindi come si combinano il sapere accumulato in famiglia e l'apporto di chi arriva da fuori.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.939Z

@@ -33,6 +33,8 @@ image:
     x: 0.47
     y: 0.37
   subject: Konrad Adenauer
+deep: Leggere un rapporto internazionale come scambio significa togliere al gesto la sua aura morale e metterlo accanto a interessi concreti, come aiuti economici e sostegno militare. Di conseguenza la riabilitazione diplomatica appare come una merce di negoziazione, non come un debito da onorare. È una tesi sostenuta dall'autore e non un dato acquisito, ma mostra perché la ragione di Stato occupi un posto centrale nel dibattito tedesco attuale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.362Z

@@ -36,6 +36,8 @@ image:
     x: 0.53
     y: 0.23
   subject: Rapping
+deep: "Il racconto della bocciatura viene rovesciato in una prova di riscatto, e il denaro diventa il criterio che assegna ragione. Il ragionamento è più fragile di quanto sembri: se il successo dimostra che la scuola non serve, il percorso scolastico viene giudicato con un metro che non è il suo. Un caso individuale non può smentire un'istituzione intera, e per questo il sillogismo tiene poco sul piano logico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.176Z

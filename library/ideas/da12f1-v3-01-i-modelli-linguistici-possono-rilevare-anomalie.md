@@ -22,6 +22,8 @@ image_subjects:
   - en:Large language model
   - en:Neural network (machine learning)
 image_miss: "en:Large language model: immagine già usata da 68 idee · en:Neural network (machine learning): immagine già usata da 8 idee"
+deep: Accorgersi che qualcosa è cambiato dentro di sé è diverso dal sapere che cosa sia cambiato. Il modello segnala un'alterazione interna senza identificarne il contenuto, e questo lo distingue da una descrizione precisa del concetto iniettato. Nell'addestramento nessuno introduce questo tipo di perturbazione, quindi la capacità di notarla non è un effetto previsto dalla procedura, ma un comportamento emerso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.662Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg
   article: it:Privacy
   subject: Privacy
+deep: "Nella pratica, la possibilità di accedere ai microdati dipende dalla volontà dell'ente che li custodisce, perché la norma non impone nulla. Protezione dei dati e apertura alla ricerca possono quindi coesistere solo se l'istituzione sceglie di concedere l'accesso. La compatibilità tra riservatezza e studio scientifico è reale ma non garantita: dipende da chi gestisce i dati e da come decide di usare lo strumento disponibile."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

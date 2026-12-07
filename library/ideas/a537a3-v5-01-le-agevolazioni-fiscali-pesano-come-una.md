@@ -23,6 +23,8 @@ warnings:
   - corpo di 57 parole (60-120)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Quando lo stato rinuncia a un incasso, il bilancio registra un costo analogo a quello di un trasferimento diretto. Chi discute la spesa pubblica dovrebbe quindi includere anche detrazioni ed esenzioni nello stesso esame, perché anche una spesa fiscale può essere valutata, ridotta o riordinata come le altre.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.522Z

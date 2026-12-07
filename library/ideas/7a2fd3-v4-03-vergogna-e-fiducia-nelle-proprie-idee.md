@@ -33,6 +33,8 @@ image:
   article: en:Shame
   bg: "#ffffff"
   subject: Vergogna
+deep: Molte persone preferiscono sbagliare piuttosto che sembrare sciocche davanti a chi non capisce. Un responsabile, raccontato da Dan Luu, rifiutò i test più utili per paura di passare per incompetente se un bug fosse sfuggito. Il rischio di qualche figuraccia occasionale pesa molto meno di ciò che si guadagna difendendo ciò che si ritiene giusto. Chi evita di sembrare stupido, così, spesso danneggia sé stesso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

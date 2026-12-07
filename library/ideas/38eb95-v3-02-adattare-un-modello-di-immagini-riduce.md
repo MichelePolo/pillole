@@ -25,6 +25,8 @@ image_subjects:
   - en:Stable Video Diffusion
   - en:Diffusion model
 image_miss: "formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce inesistente: en:Stable Video Diffusion · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione"
+deep: Le coppie testo-immagine, molto più numerose di quelle testo-video, diventano così la risorsa principale anche per la generazione di filmati. Lasciare congelato il modello di immagini e addestrare solo i livelli temporali significa che il video eredita una comprensione visiva già appresa. L'alternativa è costruire il modello da zero, con un fabbisogno di dati video molto più alto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.472Z

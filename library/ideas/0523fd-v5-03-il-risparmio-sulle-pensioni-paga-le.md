@@ -23,6 +23,8 @@ image_subjects:
   - it:Pensione
   - it:Inflazione
 image_miss: "pagina di disambiguazione: it:Pensione · it:Inflazione: immagine già usata da 3 idee"
+deep: Il costo dei pensionamenti anticipati è coperto dai risparmi sulla rivalutazione, quindi l'assegno più lungo non è gratuito per il sistema. Chi esce prima riceve la pensione per più anni, e per più anni subisce l'erosione dell'inflazione. Il vantaggio di uscire presto e quello di conservare il potere d'acquisto tirano in direzioni opposte.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.404Z

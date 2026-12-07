@@ -25,6 +25,8 @@ image_subjects:
   - it:Velocità
   - en:Computer data storage
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Ricostruire un numero dai parametri di base, come si fa con una latenza o una velocità, permette di vedere da cosa dipende. Una tabella memorizzata risponde bene a una domanda rapida, ma non dice cosa succede se uno dei fattori cambia. Secondo l'autore, l'uso ripetuto fissa certi valori in memoria quasi senza sforzo, e questo rende più facile dare per buona una cifra sbagliata. Conoscere la derivazione offre anche un controllo: se il risultato non torna con i parametri, qualcosa non va."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.764Z

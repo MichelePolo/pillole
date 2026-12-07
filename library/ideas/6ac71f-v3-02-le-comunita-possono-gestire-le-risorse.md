@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.39
   subject: Elinor Ostrom
+deep: Elinor Ostrom ha contestato l'idea che una risorsa condivisa finisca sempre sovrasfruttata, studiando i casi di pescatori e contadini. Questi gruppi si davano regole e sanzioni credibili per limitare il prelievo. Il successo dipende da condizioni come interessi omogenei, costi di comunicazione bassi e la possibilità di controllare il rispetto degli accordi. La gestione collettiva funziona quando le regole nascono dal basso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.698Z

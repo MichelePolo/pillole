@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.55
   subject: Jean-Luc Godard
+deep: Il problema non è solo ciò che l'inquadratura mostra, ma la distanza da cui chi filma guarda una lotta che non vive. Un'immagine può apparire vera e intensa proprio perché è costruita per un pubblico lontano, che la riceve come testimonianza. Il film di Godard e Miéville torna sul materiale girato in Palestina per nominare questa posizione, invece di nasconderla dietro la forza dell'immagine. Chi fa cinema politico deve quindi mettere in conto il proprio punto di vista come parte dell'opera.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.573Z

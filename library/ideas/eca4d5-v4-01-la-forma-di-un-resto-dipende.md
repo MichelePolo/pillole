@@ -31,6 +31,8 @@ image:
   article: en:Supernova remnant
   bg: "#060101"
   subject: Resto di supernova
+deep: "Un'esplosione stellare non lascia una forma indipendente dal luogo: l'onda d'urto attraversa il gas e la polvere della galassia, comprimendoli e scaldandoli fino a farli brillare. Per leggere una nebulosa non basta quindi conoscere la stella esplosa, perché la sua struttura dipende anche da ciò che la circondava prima dello scoppio. La Betta Fish Nebula, con i suoi due archi quasi simmetrici, mostra questo legame in modo evidente."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.232Z

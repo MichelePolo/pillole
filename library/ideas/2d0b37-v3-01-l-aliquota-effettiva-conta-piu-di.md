@@ -23,6 +23,8 @@ image_subjects:
   - en:Marginal effective tax rate
   - it:Imposta sul reddito delle persone fisiche
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Chi guadagna un euro in più può pagare sul margine una quota molto diversa dall'aliquota scritta nella legge, perché detrazioni e agevolazioni si riducono o scompaiono al crescere del reddito. Questo rende il costo di lavorare di più meno prevedibile di quanto sembri. Con regimi sostitutivi e trattamenti differenziati, persone con lo stesso reddito pagano somme diverse, e il fisco perde trasparenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.396Z

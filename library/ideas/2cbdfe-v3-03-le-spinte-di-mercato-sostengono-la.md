@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Turbine_aalborg.jpg
   article: en:Socially responsible investing
   subject: Finanza sostenibile
+deep: Se la pressione di banche e grandi committenti regge l'adozione di pratiche sostenibili, il fondo pubblico serve soprattutto ad avviare il processo. Una volta che il fornitore deve rendicontare per ottenere credito o commesse, abbandonare le pratiche diventa costoso. Da qui la distinzione tra chi sostiene un'impresa all'inizio e chi la mantiene dentro la filiera nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.411Z

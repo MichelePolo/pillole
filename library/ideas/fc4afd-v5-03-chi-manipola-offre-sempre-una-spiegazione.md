@@ -27,6 +27,8 @@ image_subjects:
   - en:Gaslighting
   - en:Epistemic injustice
 image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
+deep: L'elemento decisivo è che la spiegazione non riguarda un fatto isolato ma la capacità di chi la riceve di capire il mondo. Accusare qualcuno di avere memoria difettosa o di essere instabile trasforma un disaccordo in un giudizio sulla sua competenza. Così la vittima non deve difendere una tesi contro un'altra, ma difendere se stessa, e in quella posizione la risposta più facile è dubitare della propria mente.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.195Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Coral_Reef_in_the_Red_Sea.JPG
   article: it:Barriera corallina
   subject: Barriera corallina
+deep: "Se il turismo si misura solo dalle presenze, un luogo può sembrare in salute anche mentre si consuma. L'approccio rigenerativo ribalta il criterio: conta il miglioramento lasciato al territorio, come le barriere coralline ripristinate dai subacquei o la segnaletica della via Francigena riparata da volontari. Dalla parte della gestione, la figura della stewardship ascolta i soggetti coinvolti e prevede i problemi prima che arrivino."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.576Z

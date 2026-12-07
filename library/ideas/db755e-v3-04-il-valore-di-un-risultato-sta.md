@@ -32,6 +32,8 @@ image:
     x: 0.4
     y: 0.35
   subject: Doping
+deep: Un risultato raggiunto con un aiuto biomedico non è per questo falso, ma i critici dei potenziamenti sostengono che il valore di un'impresa dipenda anche dal percorso. Un maratoneta che accelera la propria resistenza con un farmaco ottiene un traguardo diverso, non semplicemente più rapido. La tesi non stabilisce che la via senza aiuti sia superiore, ma che i due risultati hanno valori distinti, e che anche un'impresa potenziata può averne uno proprio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.299Z

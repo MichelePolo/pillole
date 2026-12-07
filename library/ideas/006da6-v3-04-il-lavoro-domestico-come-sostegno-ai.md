@@ -36,6 +36,8 @@ image:
     x: 0.31
     y: 0.5
   subject: Rivoluzione americana
+deep: "Nel contesto descritto, filare bene era una prova di carattere, e la modestia del lavoro domestico faceva da scudo contro l'accusa di vanità. Mathilde Lind sostiene che chi indossava stoffe filate in casa fosse, in un certo senso, avvolto nella rivoluzione: il vestito diventava il luogo dove la scelta politica si rendeva visibile. Così il lavoro femminile offriva un modo rispettabile di esporsi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

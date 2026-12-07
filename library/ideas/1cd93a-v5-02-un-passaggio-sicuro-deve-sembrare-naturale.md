@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:WildlifeCrossingA1IsraelSept202022_01.jpg
   article: en:Wildlife crossing
   subject: Passaggio faunistico
+deep: La struttura del passaggio conta quanto il collegamento stesso. Un ponte visibilmente artificiale può restare inutilizzato, perché l'animale decide di attraversare in base a ciò che percepisce come sicuro. Rumori e luci delle auto schermati da muri e terrapieni, e una copertura vegetale coerente con il paesaggio, fanno sembrare il passaggio parte del terreno. Anche la varietà di spazi aperti e riparati serve, perché specie diverse cercano ambienti diversi.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.414Z

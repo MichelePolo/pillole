@@ -25,6 +25,8 @@ image_subjects:
   - en:Collapse (civilization)
   - it:Sicurezza sul lavoro
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Confondere l'esito con la sua genesi porta a costruire spiegazioni a ritroso, che tendono a cancellare le strade alternative. Due percorsi diversi possono approdare allo stesso punto, e chi osserva solo la fine non ha modo di distinguerli. Lo stesso problema si presenta quando si studiano i collassi storici attraverso il DNA antico, o quando si analizza un incidente in azienda: senza la sequenza, la causa resta un'ipotesi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.885Z

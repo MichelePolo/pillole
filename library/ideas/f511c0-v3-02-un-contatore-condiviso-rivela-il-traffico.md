@@ -23,6 +23,8 @@ image_subjects:
   - it:Transmission Control Protocol
   - it:Nmap
 image_miss: "en:Idle scan: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Transmission Control Protocol, e voce senza immagine libera: en:Transmission Control Protocol · licenza non ammessa (GPL): Nmap-4.53.png"
+deep: Il numero di identificazione dei pacchetti, se generato da un unico contatore per tutto il computer, funziona come un orologio del traffico. Chi lo osserva nel tempo può capire quanto la macchina stia lavorando, senza leggere alcun contenuto. La perdita è modesta sul piano pratico, ma rivela attività che il sistema non intendeva esporre. Un dato apparentemente neutro può dire più di quanto ci si aspetti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.963Z

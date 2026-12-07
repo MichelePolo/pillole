@@ -23,6 +23,8 @@ image_subjects:
   - en:Desert
   - en:Adaptation
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando un contesto non dipende da noi, cambiare il mondo non è necessariamente la mossa giusta. Mezzi economici scarsi o un dipartimento chiuso restano tali anche con la migliore volontà, quindi può convenire rivedere ciò che si desidera e il modo di agire. Un insuccesso indica spesso che quelle condizioni non reggono un certo obiettivo, e questo apre la strada a una direzione diversa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.856Z

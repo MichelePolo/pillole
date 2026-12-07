@@ -34,6 +34,8 @@ image:
     x: 0.39
     y: 0.57
   subject: SETI
+deep: Un segnale che arriva solo in certi momenti sfugge a chi ascolta sempre nella stessa direzione e allo stesso orario. Gli autori sostengono che una civiltà interessata a farsi notare potrebbe scegliere tempi e luoghi prevedibili, risparmiando energia rispetto a una trasmissione diffusa in ogni direzione. Per questo la ricerca segue un punto del cielo che cambia con il moto della Terra, invece di fissarsi su stelle immobili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

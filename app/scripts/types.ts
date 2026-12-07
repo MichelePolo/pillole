@@ -3,6 +3,7 @@
 export interface StoredIdea {
   id: string;
   context?: string; // occhiello, solo per le idee dal prompt v5
+  deep?: string; // «In profondità»: dalla fonte (prompt v6) o dalla sola idea (npm run deep)
   title: string;
   body: string;
   kind: string;

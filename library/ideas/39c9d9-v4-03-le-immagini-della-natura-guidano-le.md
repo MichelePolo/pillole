@@ -23,6 +23,8 @@ image_subjects:
   - en:The Death of Nature
   - it:Carolyn Merchant
 image_miss: "voce inesistente: it:La morte della natura · voce senza immagine libera: en:The Death of Nature · voce inesistente: it:Carolyn Merchant"
+deep: Se la natura viene immaginata come materia da scomporre e sfruttare, il modo di trattarla ne segue la logica. Carolyn Merchant, nel suo libro La morte della natura del 1980, ricostruisce come durante la rivoluzione scientifica questa immagine si sia affermata, fino a far apparire la terra come vergine e passiva, in attesa di chi la valorizzi. Secondo Laura Guidi, in Curare il pianeta, cambiare quell'immagine significa cambiare anche il modo di usarla.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.219Z

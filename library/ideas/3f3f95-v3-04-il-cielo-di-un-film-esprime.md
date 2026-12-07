@@ -20,6 +20,8 @@ quiz:
   a: "Due sentimenti opposti: una rassegnazione cinica nel primo, un pathos carico di tensione e speranza nel secondo."
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Nel cinema la luce non è neutra: un cielo limpido accompagna una scena con un distacco freddo, mentre la pioggia chiama in causa la tensione e l'attesa. Lo spettatore legge il tempo meteorologico come un indizio sul modo in cui deve guardare i personaggi, quindi un fotogramma piovoso non descrive soltanto una città ma suggerisce già un atteggiamento verso ciò che accade."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.889Z

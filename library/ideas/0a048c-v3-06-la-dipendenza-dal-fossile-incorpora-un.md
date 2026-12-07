@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Iron_hydroxide_precipitate_in_stream.jpg
   article: it:Zona di sacrificio
   subject: Zona di sacrificio
+deep: "La tesi che le fonti fossili siano state vendute come liberazione dalla schiavitù e dall'apartheid collega due storie di solito separate: quella dell'energia e quella delle disuguaglianze. Se le raffinerie si concentrano nelle aree delle vecchie piantagioni, la questione non è solo quanta energia si produce, ma dove si scaricano i rischi. Il timore che l'estrazione necessaria alle rinnovabili segua lo stesso percorso sposta il problema sul futuro della transizione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.229Z

@@ -32,6 +32,8 @@ image:
   article: en:Infinite scrolling
   bg: "#000000"
   subject: Infinite scrolling
+deep: Quando il contenuto arriva durante lo scorrimento, il browser cerca in una pagina che non è ancora completa, e la ricerca con Ctrl+F restituisce risultati parziali. Un lettore di schermo che legge una struttura in movimento incontra difficoltà simili. La complessità dinamica sembra una modernizzazione, ma comporta la perdita di funzioni che il browser offriva già. Una pagina statica, più semplice da costruire, conserva queste funzioni senza sforzo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.476Z

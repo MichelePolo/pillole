@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ariosto_-_Orlando_Furioso,_1551_-_5918999_FERE001606_00005.tif
   article: it:Orlando furioso
   subject: Orlando furioso
+deep: Secondo questa lettura, l'Orlando furioso chiede al lettore di attendere, perché rinvia continuamente i propri eventi, e le critiche che gli arrivano restano un passo indietro rispetto a ciò che può dare. Il differimento, con avvenimenti annunciati e poi rimandati, è il meccanismo che tiene il testo in tensione verso il futuro. Un'opera può così restare avanti al proprio pubblico per secoli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.506Z

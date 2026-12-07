@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Superior_colliculus_of_the_human_midbrain.svg
   article: en:Superior colliculus
   subject: Superior colliculus
+deep: Un cervello che registra le azioni altrui, e non soltanto gli stimoli fisici, cambia il modo in cui si legge un gruppo. Nuotare insieme e fuggire diventano segnali da interpretare, come lo sarebbero per un osservatore umano che legge il gesto di un compagno. La stessa funzione compare in specie diverse, e questo rende più plausibile che sia un meccanismo antico e condiviso, non una particolarità di un solo gruppo di animali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.895Z

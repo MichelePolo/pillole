@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Dilettante
 image_miss: "pagina di disambiguazione: en:Dilettante"
+deep: Il significato spregiativo di dilettante è dunque una stratificazione tarda, non l'eredità della parola. Quando il termine indicava nel Barocco chi praticava un'arte per diletto, la distinzione con il professionista era di funzione, non di valore. Capire questa storia impedisce di leggere il giudizio moderno come se fosse nel vocabolario fin dall'inizio, e mostra che la svalutazione dipende da un modello che considera l'amatore una mancanza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

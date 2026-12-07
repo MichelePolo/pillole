@@ -24,6 +24,8 @@ image_subjects:
   - en:Energy harvesting
   - en:Implantable medical device
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se ogni cellula producesse la propria energia, un dispositivo impiantabile non dipenderebbe più da un unico punto che si esaurisce. La differenza è di struttura: una batteria concentra la carica in un solo luogo, mentre una rete distribuita spalma la produzione lungo i tessuti, come accade nel corpo stesso. Un impianto così potrebbe evitare interventi chirurgici ripetuti per la sostituzione, con una conseguenza diretta per il paziente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.238Z

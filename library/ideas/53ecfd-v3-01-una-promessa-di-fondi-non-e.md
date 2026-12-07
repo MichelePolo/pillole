@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
   article: en:Paris Agreement
   subject: Accordo di Parigi (2015)
+deep: Un annuncio di donazione misura un impegno, non la liquidità di chi lo riceve. Se la somma arriva a rate per anni, un'istituzione che conta su quei fondi deve programmare con quanto ha in cassa oggi, e il resto resta una previsione. Leggere la cifra annunciata come denaro disponibile porta quindi a sopravvalutare la capacità di spesa presente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.449Z

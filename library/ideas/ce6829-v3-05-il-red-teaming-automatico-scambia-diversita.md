@@ -22,6 +22,8 @@ image_subjects:
   - en:Red team
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Red team, e voce senza immagine libera: it:Red team · en:Large language model: immagine già usata da 27 idee"
+deep: Chi valuta un sistema con il red-teaming automatico rischia di leggere un numero alto come una copertura ampia, quando può indicare solo un unico schema di attacco ripetuto. Un metodo che massimizza i successi restituisce un catalogo povero, mentre un metodo più vario ne trova meno. Misurare soltanto il tasso di successo nasconde quale delle due strade è stata presa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.879Z

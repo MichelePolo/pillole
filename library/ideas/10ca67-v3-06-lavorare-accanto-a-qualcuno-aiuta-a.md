@@ -34,6 +34,8 @@ image:
     x: 0.28
     y: 0.46
   subject: Coworking
+deep: Il body doubling suggerisce che, per chi fatica a partire, l'avvio può dipendere dal contesto più che dalla sola volontà. Lo sforzo richiesto è minimo, perché non c'è supervisione né conversazione, solo una compagnia silenziosa. Può avvenire di persona, in biblioteca, oppure in videochiamata con qualcuno che lavora alla propria scrivania. Il sollievo dipende dal fatto che l'altro non deve fare nulla di speciale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.847Z

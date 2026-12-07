@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lorenz_attractor_yb.svg
   article: en:Chaos theory
   subject: Teoria del caos
+deep: Il fatto che un sistema obbedisca a leggi precise non garantisce di poterne prevedere l'esito, perché differenze minime di partenza crescono fino a cambiare tutto. Ne segue che la previsione perfetta resta fuori portata anche quando le regole sono note, come nelle simulazioni meteorologiche di Lorenz. L'autore estende lo stesso schema all'economia e alla vita personale, dove il controllo totale appare dunque un'illusione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

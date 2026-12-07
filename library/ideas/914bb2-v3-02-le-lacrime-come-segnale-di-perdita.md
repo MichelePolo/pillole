@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dolorosa,_de_Pedro_de_Mena_-_Real_Monasterio_de_San_Joaqu%C3%ADn_y_Santa_Ana_-_Valladolid_(10).jpg
   article: it:Pianto
   subject: Pianto
+deep: "Il modello del segnale di controllo e attivazione collega il pianto al momento in cui l'emozione è più intensa e le risorse personali sembrano non bastare. Da qui la funzione principale sarebbe sociale: le lacrime rendono visibile agli altri uno stato che resterebbe interno. Il pianto diventa così un messaggio rivolto a chi ci sta intorno, più che un fatto privato. Anche questa resta una proposta teorica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

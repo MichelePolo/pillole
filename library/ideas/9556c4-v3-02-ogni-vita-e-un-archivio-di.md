@@ -22,6 +22,8 @@ image_subjects:
   - it:Lezioni americane
   - it:Italo Calvino
 image_miss: "voce senza immagine libera: it:Lezioni americane, e voce senza immagine libera: en:Six Memos for the Next Millennium · it:Italo Calvino: immagine già usata da un'idea della stessa fonte"
+deep: Se la vita è un inventario di letture, ricordi e immaginazioni, l'identità personale smette di essere un nucleo stabile e diventa una composizione che si può riordinare. Questo spiega perché la scrittura, per Calvino, sia un modo di lavorare su materiali già esistenti più che di esprimere un io definito. La tesi resta una sua lettura del mondo, non un dato sull'esperienza di tutti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:53.327Z

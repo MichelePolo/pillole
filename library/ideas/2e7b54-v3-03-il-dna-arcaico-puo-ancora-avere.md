@@ -31,6 +31,8 @@ image:
   article: en:Growth hormone receptor
   bg: "#ffffff"
   subject: Growth hormone receptor
+deep: Un solo gene arcaico può incidere sul corpo di oggi senza diventare un tratto riconoscibile 'da Neanderthal'. La variante del recettore dell'ormone della crescita mostra che il DNA ereditato può modificare la proliferazione cellulare, anche quando l'ormone si lega in modo simile. Il peso medio più alto che le è associato non va letto come un gene dei muscoli neandertaliani, ma come l'effetto di molte influenze che lavorano insieme.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

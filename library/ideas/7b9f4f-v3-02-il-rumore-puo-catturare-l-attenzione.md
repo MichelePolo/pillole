@@ -23,6 +23,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:Curiosity (disambiguation)
 image_miss: "voce inesistente: en:Noisy TV problem · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Curiosity (disambiguation)"
+deep: "Un agente premiato per la novità può fissarsi su una sorgente di rumore che produce sempre output inattesi, come un televisore che trasmette solo interferenze. Ogni schermata nuova gli frutta una ricompensa, quindi resta lì senza imparare nulla di utile. Il problema mostra che la sorpresa, da sola, non misura bene la curiosità: occorre distinguere ciò che è davvero apprendibile da ciò che è soltanto imprevedibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.928Z

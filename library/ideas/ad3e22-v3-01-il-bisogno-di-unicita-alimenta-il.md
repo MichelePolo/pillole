@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
   article: it:Teoria del complotto
   subject: Teoria del complotto
+deep: Chi si sente diverso dalla massa tende a difendere una credenza come parte della propria identità, quindi una smentita pesa più di un semplice errore. L'esperimento mostra che una teoria appare più convincente quando sembra custodita da pochi. Il legame è modesto, ma aiuta a capire perché correggere queste convinzioni richieda più dei soli fatti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.098Z

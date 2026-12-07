@@ -34,6 +34,8 @@ image:
   article: en:Cell culture
   bg: "#ffffff"
   subject: Coltura cellulare
+deep: "Il numero di combinazioni possibili tra i componenti di un terreno di coltura è troppo alto per esplorarlo a caso, e la conoscenza biologica da sola non prevede come quei componenti interagiscono. Il metodo procede per cicli: si provano alcune miscele, un modello suggerisce dove cercare dopo, e il giro ricomincia con dati nuovi. Unendo questa ottimizzazione bayesiana al giudizio dei biologi, la ricerca restringe il campo più in fretta di quanto farebbe una prova dopo l'altra."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.928Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Laura Conti
   - en:Laura Conti
 image_miss: "immagine troppo piccola (202 px): Laura_Conti_daticamera.jpg · immagine troppo piccola (202 px): Laura_Conti_daticamera.jpg"
+deep: "Presentare la cura come un istinto naturale delle donne sposta la questione dal piano delle scelte a quello della biologia. Così una responsabilità condivisa si trasforma in un carico che ricade soprattutto sulle donne. Responsabilità verso gli altri e libertà di scelta devono stare insieme: senza la seconda, la prima diventa un obbligo imposto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.219Z

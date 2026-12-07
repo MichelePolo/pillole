@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Artificial intelligence in healthcare
 image_miss: "en:Artificial intelligence in healthcare: immagine già usata da un'idea della stessa fonte"
+deep: Un compito con confini netti, esiti chiari e una valutazione prospettica, cioè condotta in avanti nel tempo, è più facile da misurare e quindi da fidarsi. Restringere l'ambito di un sistema clinico permette di capire quale effetto abbia davvero, invece di attribuirgli capacità generali che non sono state provate. L'autonomia ampia, che sostituisce il medico in ogni passaggio, resta una meta lontana rispetto a questo lavoro di misura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

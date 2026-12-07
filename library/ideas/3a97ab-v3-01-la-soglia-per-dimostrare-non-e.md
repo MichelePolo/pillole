@@ -33,6 +33,8 @@ image:
   article: en:Epidemiology
   bg: "#ffffff"
   subject: Epidemiologia
+deep: Pretendere la prova definitiva di un nesso tra esposizione e malattia può significare lasciare il rischio in piedi mentre si aspetta. Secondo Fabrizio Bianchi, la causalità in epidemiologia ambientale si costruisce accumulando evidenze diverse, come una manopola che sale per gradi e non un interruttore che scatta. Di conseguenza, non agire è già una scelta, con costi per chi subisce l'esposizione. Il silenzio prudente non è neutrale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.896Z

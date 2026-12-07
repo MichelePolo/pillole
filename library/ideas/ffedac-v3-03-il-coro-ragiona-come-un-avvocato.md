@@ -24,6 +24,8 @@ image_subjects:
   - it:Antigone (Sofocle)
   - it:Coro (teatro)
 image_miss: "it:Antigone (Sofocle): immagine già usata da un'idea della stessa fonte · voce inesistente: it:Coro (teatro)"
+deep: "Trovare un precedente è un sollievo che la mente cerca subito: se un fatto ne richiama un altro, sembra già dentro un ordine conosciuto. Ma l'analogia offre una collocazione, non un perdono. Dire che un evento rientra in uno schema non lo rende accettabile, e il singolo caso resta quello che era, senza essere assorbito dalla classificazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.358Z

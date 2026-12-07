@@ -36,6 +36,8 @@ image:
     x: 0.67
     y: 0.84
   subject: Guerra fredda
+deep: "La minaccia di El Niño come evento globale prevedibile non è solo un dato del clima: si è formata nel secondo Novecento, tra ricerca oceanografica finanziata dai militari, la Guerra Fredda e l'attenzione dei media americani del 1997. Ne discende che il fenomeno va tenuto separato dal modo in cui viene raccontato, perché l'immagine di un disastro annunciato è in parte una creazione moderna."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.189Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Super Mario Bros.
   - en:Computational complexity theory
 image_miss: "licenza non ammessa (Copyrighted): Super_Mario_Bros_cover.jpg · voce senza immagine libera: en:Super Mario Bros., e licenza non ammessa (Copyrighted): Super_Mario_Bros_cover.jpg · voce senza immagine libera: en:Computational complexity theory, e voce senza immagine libera: it:Teoria della complessità computazionale"
+deep: "Il risultato dipende meno dal gioco in sé che dalle regole di memoria con cui viene eseguito. Con spazio ampio e ogni scelta ancora disponibile, il livello può incorporare problemi difficili. Limitare ciò che il sistema ricorda cambia il quadro: le configurazioni possibili restano poche e la stessa struttura scende in una classe più semplice. Un vincolo tecnico modifica quindi la natura computazionale di ciò che si gioca."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.645Z

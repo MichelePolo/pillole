@@ -25,6 +25,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - en:Attention (machine learning)
 image_miss: "voce inesistente: en:Transformer-XL · en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · en:Attention (machine learning): immagine già usata da un'idea della stessa fonte"
+deep: "Se gli stati dei segmenti precedenti restano disponibili, il modello non riparte da una finestra vuota a ogni blocco di testo. Il problema che nasce a questo punto è la posizione: un elemento del passato e uno del presente potrebbero avere lo stesso indice assoluto. Usare distanze relative elimina la confusione, perché conta quanto due elementi sono lontani tra loro e non in quale segmento si trovano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.451Z

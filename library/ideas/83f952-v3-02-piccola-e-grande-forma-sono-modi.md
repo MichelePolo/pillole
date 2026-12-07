@@ -23,6 +23,8 @@ image_subjects:
   - en:Into the Forest (film)
   - en:Post-apocalyptic fiction
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Dire che un film è apocalittico non basta a classificarlo, perché la stessa catastrofe può essere raccontata in modi opposti. Quando la storia si concentra sul fare, su un'azione che cambia le cose, il racconto prende la forma grande. Quando guarda alla vita di ogni giorno e alle relazioni, prende la forma piccola, e la differenza riguarda soprattutto che cosa il film considera importante.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.662Z

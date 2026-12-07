@@ -33,6 +33,8 @@ image:
   article: it:Narcisismo
   bg: "#141514"
   subject: Narcisismo
+deep: La convivenza quotidiana toglie il margine necessario a mantenere un'immagine idealizzata di sé. Chi vive a stretto contatto con altri vede presto i propri limiti, e questo rende difficile conservare le illusioni. Secondo l'autrice, il cambiamento personale passa proprio da questa onestà su chi si è ora. Ma poiché la prossimità è scomoda, molti la evitano, e per questo il confronto reale con gli altri resta raro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.705Z

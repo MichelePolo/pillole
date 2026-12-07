@@ -22,6 +22,8 @@ image_subjects:
   - en:Fantasia (1940 film)
   - en:Walt Disney
 image_miss: "voce senza immagine libera: en:Fantasia (1940 film), e licenza non ammessa (Copyrighted): Fantasia_1940_bluray.png · en:Walt Disney: immagine già usata da un'idea della stessa fonte"
+deep: Un cartone animato può trasmettere una visione sociale senza che lo spettatore se ne accorga, proprio perché sembra solo intrattenimento. Fantasia riprende figure teatrali già consolidate, comprese caricature razziste, e alcune sono state tolte nella riedizione del 1969. Anche la scelta dei centauri in base al colore riflette le convinzioni dell'epoca. Secondo Clague, l'intento non è condannare un'opera, ma ricordare che ciò che appare naturale spesso deriva da rapporti sociali precisi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.787Z

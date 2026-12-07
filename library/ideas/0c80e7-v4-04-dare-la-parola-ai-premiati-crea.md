@@ -23,6 +23,8 @@ image_subjects:
   - en:Ursula Martin
   - it:Medaglia Fields
 image_miss: "voce senza immagine libera: en:Ursula Martin · it:Medaglia Fields: immagine già usata da un'idea della stessa fonte"
+deep: Quando un vincitore viene interpellato su temi che vanno oltre la sua specialità, il suo parere rischia di passare per la posizione dell'intera disciplina. La conseguenza è una voce pubblica che sembra collettiva senza esserlo. Barany, citando Ursula Martin, ricorda che qualche citazione di un vincitore in un comunicato non equivale a una vera governance della professione, cioè a un modo condiviso di decidere.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.898Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Mecelle
   - it:Tribunale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando la legge non era ancora un codice scritto, il giudice rispondeva alla propria scuola giuridica, non a un'autorità centrale. Un cittadino poteva perciò scegliere il magistrato più favorevole, perché la giustizia somigliava più a un servizio che a un'istituzione uniforme. Con il Mecelle e i tribunali Nizamiye lo Stato entra in questo spazio e sposta la fedeltà dei giudici dalla tradizione alla legge statale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.271Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Path_of_least_resistance.jpg
   article: en:Principle of least effort
   subject: Principle of least effort
+deep: Se il pensiero costa fatica e la fatica è sgradita, ogni strumento che la riduce trova terreno facile, e l'IA non fa eccezione. Il punto non è la tecnologia in sé ma la capacità di fermarsi prima di accettare la risposta più comoda. Rendere attraente la complessità significa lavorare sul desiderio di capire, che i contenuti brevi tendono a soddisfare con poco. Il problema è più antico dell'IA, ma oggi trova scorciatoie più rapide.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.113Z

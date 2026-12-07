@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.09
   subject: Estetica
+deep: "Il decoro esteriore sembra una questione di gusto personale, ma per Sangiovanni tocca il rispetto di sé. Poter scegliere cosa mostrare e cosa nascondere, a seconda del contesto, fa parte di un'identità integra. Quando questa scelta viene tolta, la persona non viene solo giudicata male: la sua autopresentazione passa in mano agli altri, come se non avesse voce sul modo in cui appare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.950Z

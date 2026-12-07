@@ -34,6 +34,8 @@ image:
     x: 0.38
     y: 0.55
   subject: Mentoring
+deep: Le conoscenze difficili da mettere per iscritto si trasmettono soprattutto a voce e sul lavoro, quindi la compagnia di chi le possiede conta più del materiale studiato. Luu collega la capacità di un manager di attrarre e trattenere persone molto brave alla ricchezza di esperti del gruppo. Un progetto molto stimolante in un ambiente instabile, dove le persone cambiano spesso, può insegnare meno di un team meno affascinante ma pieno di persone da cui imparare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

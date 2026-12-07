@@ -32,6 +32,8 @@ image:
   article: en:Accretion disk
   bg: "#000000"
   subject: Disco di accrescimento
+deep: "Se i venti sono una componente stabile del sistema, la loro presenza dice qualcosa sulla materia accresciuta. Una correlazione tra velocità del vento e luminosità suggerisce questo legame, e permette di indagare una regione vicina al buco nero che è difficile osservare direttamente. Secondo Luminari, il vento potrebbe favorire l'accrescimento disperdendo l'energia in eccesso: un'ipotesi che incide sulla storia di questi oggetti dal Big Bang a oggi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.803Z

@@ -33,6 +33,8 @@ image:
     x: 0.39
     y: 0.35
   subject: Edward Hopper
+deep: "La frase di Hopper indica il punto in cui il linguaggio smette di bastare. Una descrizione può nominare un oggetto o una luce, ma non esaurisce il modo in cui colore e materia si offrono allo sguardo. Dipingere allora non è un ripiego rispetto alle parole: è un modo di conoscere che lavora su ciò che la lingua lascia fuori, e per questo ogni quadro dice qualcosa che nessun testo potrebbe sostituire."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.944Z

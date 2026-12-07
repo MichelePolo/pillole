@@ -24,6 +24,8 @@ image_subjects:
   - en:Las Vegas algorithm
   - en:Monte Carlo algorithm
 image_miss: "voce senza immagine libera: en:Las Vegas algorithm · voce senza immagine libera: en:Monte Carlo algorithm, e voce senza immagine libera: it:Algoritmo Monte Carlo"
+deep: "Un algoritmo a tempo fisso accetta di sbagliare con una certa probabilità; uno a tempo variabile ha tasso d'errore nullo, ma non sa in anticipo quanto impiegherà. La differenza dice cosa si paga per avere una risposta: precisione nel primo caso, durata nel secondo. Quando termina, il Las Vegas dà la risposta esatta. Il nome, coniato da László Babai nel 1979, gioca sul metodo Monte Carlo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.068Z

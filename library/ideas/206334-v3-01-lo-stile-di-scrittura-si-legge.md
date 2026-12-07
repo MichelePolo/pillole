@@ -27,6 +27,8 @@ image_subjects:
   - en:Stylometry
   - en:Burrows's Delta
 image_miss: "voce senza immagine libera: it:Stilometria, e voce senza immagine libera: en:Stylometry · voce senza immagine libera: en:Stylometry, e voce senza immagine libera: it:Stilometria · voce inesistente: en:Burrows's Delta"
+deep: "Il metodo cambia oggetto di osservazione: invece del contenuto, misura quanto un autore usa le parole sopra o sotto la media della lingua. Ogni scarto viene riportato alla variabilità di quella parola, così che termini rari e frequenti pesino in modo comparabile. Ne segue che due testi su argomenti diversi possono risultare affini se le loro preferenze lessicali coincidono, mentre due testi sullo stesso tema possono differire. Lo stile si legge quindi nelle parole che non seguono il tema."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.051Z

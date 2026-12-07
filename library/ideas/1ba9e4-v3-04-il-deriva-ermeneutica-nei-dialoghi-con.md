@@ -22,6 +22,8 @@ quiz:
   a: Nella deriva il lettore ottiene solo il resoconto del modello e non ricostruisce mai un'interpretazione propria che saprebbe difendere.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Lo spostamento di significato non avviene in una sola risposta, ma lungo una serie di domande, ciascuna con una cornice implicita. Il modello, incline a dare ragione all'interlocutore, restituisce quella cornice come se fosse il testo. Il rischio è che chi interroga finisca per leggere la propria interpretazione riflessa. Secondo gli autori si tratta però di un'ipotesi concettuale, non ancora verificata con misure.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.984Z

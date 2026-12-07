@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
   article: it:Linguaggio
   subject: Linguaggio
+deep: Se il linguaggio contribuisce continuamente a costruire la realtà sociale, allora decide che cosa appare normale, possibile o inconcepibile. Questo lo rende un terreno di contesa e non un mezzo neutro in cui far passare significati già pronti. L'intuizione, in Morrison, nasceva dall'esperienza vissuta prima che dalla teoria, e la letteratura che leggeva la confermava.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

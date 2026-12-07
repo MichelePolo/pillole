@@ -24,6 +24,8 @@ image_subjects:
   - en:Cloud computing
   - en:Circuit breaker design pattern
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un avviso arriva quando la spesa è già avvenuta, mentre il servizio continua a girare durante la notte. Un limite che blocca le richieste e restituisce errori, invece, ferma il danno nel momento in cui nasce. La differenza è di responsabilità: il controllo smette di dipendere dall'attenzione di una persona e diventa una proprietà del sistema stesso."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:17.516Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Supernova remnant
   - en:Neutron star
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: "Il fatto che la stella di neutroni sia nata nell'esplosione stessa spiega perché il sistema resti attivo: il motore dei getti non è un residuo passivo ma una sorgente ancora in funzione. I getti, quasi alla velocità della luce, attraversano i detriti dell'esplosione che li ha generati, e così il resto appare come un sistema in attività e non come un guscio che si espande."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.544Z

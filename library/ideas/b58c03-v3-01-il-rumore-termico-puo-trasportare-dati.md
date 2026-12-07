@@ -33,6 +33,8 @@ image:
   article: it:Rumore termico
   bg: "#ffffff"
   subject: Rumore termico
+deep: "Di solito per comunicare occorre generare un'onda apposita, con la sua energia. Qui il messaggio nasce modificando una sorgente di rumore già presente nell'ambiente: alternare circuito aperto e chiuso equivale a due valori, e il ricevitore riconosce questi cambi nel rumore riflesso. Il dato non richiede un'emissione separata, e questo sposta la comunicazione dal segnale al controllo di una fluttuazione naturale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.985Z

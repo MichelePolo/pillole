@@ -25,6 +25,8 @@ image_subjects:
   - it:Modernità
   - en:Obsolescence
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il calcolo, sostiene Mangrum, ha prodotto un'obsolescenza che riguarda il modo stesso in cui diamo senso al quotidiano: le categorie con cui leggiamo l'esperienza invecchiano più in fretta. Il lessico quotidiano, di conseguenza, si logora prima. Tuttavia la rottura non è netta, perché la modernità crea nuove comunità insieme a nuove forme di estraneità, e la novità porta con sé qualcosa del passato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.456Z

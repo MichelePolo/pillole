@@ -22,6 +22,8 @@ warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "I comuni più capaci ricevono meno ricorsi in partenza. Quando però ne ricevono uno, la differenza si vede nella reazione: i comuni con minore capacità tagliano molto i bandi e rallentano le gare aperte di quasi due mesi, mentre quelli con qualità medio-alta contengono la riduzione senza ritardi. La capacità amministrativa agisce dunque in due momenti, prevenendo le contestazioni e rendendole gestibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.100Z

@@ -22,6 +22,8 @@ quiz:
   a: Perché il rumore tra le esecuzioni è così alto che poche prove possono dare conclusioni false.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Una differenza che compare in due esecuzioni può essere pura casualità, e il rumore basta a far sembrare significativo quasi ogni esito. La domanda utile non è se il numero è cambiato, ma se la variazione supera ciò che si otterrebbe ripetendo la stessa prova senza modifiche. Quando la differenza media è piccola, ripetere il test più volte serve soprattutto a non confondere un'oscillazione con un effetto reale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.807Z

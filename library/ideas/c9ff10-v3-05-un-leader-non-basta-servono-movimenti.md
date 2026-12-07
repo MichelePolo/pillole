@@ -34,6 +34,8 @@ image:
     x: 0.57
     y: 0.44
   subject: Angela Davis
+deep: Il riferimento a Obama mostra che la rappresentanza di una persona non coincide con il progresso di una causa. Se la giustizia avanza grazie a movimenti organizzati, allora il peso politico si misura dalla capacità collettiva di esercitare pressione, non dal profilo di chi siede al vertice. Anche la fine della segregazione, ricorda Davis, dipese dalla presa di coscienza di persone comuni, e non solo da capi e legislatori.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.296Z

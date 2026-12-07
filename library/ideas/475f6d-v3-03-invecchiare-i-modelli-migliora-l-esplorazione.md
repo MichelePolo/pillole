@@ -34,6 +34,8 @@ image:
   article: en:Evolutionary algorithm
   bg: "#fdfdfd"
   subject: Algoritmo evolutivo
+deep: "Eliminare il candidato più vecchio sembra uno spreco, perché potrebbe essere ancora buono. Ma la regola impedisce che una soluzione dominante occupi la popolazione a lungo, e lascia spazio a candidati che non sono ancora i migliori. Il beneficio riguarda quindi il percorso di ricerca: la diversità mantenuta nel tempo permette di esplorare zone dello spazio che un criterio puramente selettivo avrebbe abbandonato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

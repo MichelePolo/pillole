@@ -25,6 +25,8 @@ image_subjects:
   - it:Apprendimento automatico
   - en:Self-supervised learning
 image_miss: "voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato"
+deep: "Il cambiamento sta nel compito assegnato alla rete: invece di indovinare un'etichetta, il modello impara a disporre gli esempi in uno spazio dove i simili stanno vicini e i diversi lontani. Il confronto tra coppie diventa così il segnale da cui nasce la rappresentazione. Poiché il principio regge anche senza etichette, il criterio non dipende dall'avere dati annotati, ma dalla possibilità di definire quali coppie siano simili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.147Z

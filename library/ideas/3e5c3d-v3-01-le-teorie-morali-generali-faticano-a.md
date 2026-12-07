@@ -23,6 +23,8 @@ image_subjects:
   - en:Bioethics
   - en:Principlism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Le teorie generali sembrano offrire una guida chiara, ma nella bioetica si scontrano con un problema pratico: non esiste un accordo su quale scegliere. Anche quando una teoria è credibile, resta spesso troppo astratta per decidere un caso concreto, e le sue varianti interne, come l'utilitarismo della regola e quello dell'atto, complicano ulteriormente la scelta. Per questo la disciplina guarda verso approcci intermedi, più vicini alle situazioni reali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.932Z

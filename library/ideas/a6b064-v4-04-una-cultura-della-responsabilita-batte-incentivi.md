@@ -23,6 +23,8 @@ image_subjects:
   - en:Accountability
   - it:Organizzazione aziendale
 image_miss: "voce senza immagine libera: it:Responsabilità, e pagina di disambiguazione: en:Responsibility · voce senza immagine libera: en:Accountability, e voce senza immagine libera: it:Accountability · voce inesistente: it:Organizzazione aziendale"
+deep: Quando nessuno si sente responsabile dei problemi che esulano dal proprio compito, i guasti costosi restano lì finché non esplodono. Ne consegue che premi e liste di progetti gestite dall'alto non risolvono il problema alla radice, perché cambiano ciò che si misura, non chi si prende carico. Una cultura diffusa della responsabilità fa invece emergere i problemi presto, quando sono ancora piccoli e poco costosi da sistemare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.393Z

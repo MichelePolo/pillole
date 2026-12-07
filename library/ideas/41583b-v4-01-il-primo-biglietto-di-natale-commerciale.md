@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gl%C3%A6delig_Jul,_ca_1906.jpg
   article: en:Christmas card
   subject: Cartolina natalizia
+deep: Un oggetto nato per ridurre la fatica della corrispondenza è diventato un rito di massa, e la sua storia mostra che la funzione iniziale non decide il successo futuro. Il primo esemplare non vendette bene, eppure il gesto di mandare auguri su carta si è radicato lo stesso. Il biglietto indica quindi come un'abitudine possa sopravvivere al fallimento commerciale della sua prima versione, quando risponde a un bisogno sociale preciso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

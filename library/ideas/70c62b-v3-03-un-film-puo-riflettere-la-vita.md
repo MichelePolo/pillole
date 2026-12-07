@@ -23,6 +23,8 @@ image_subjects:
   - it:Sylvester Stallone
   - it:Rocky (film)
 image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · it:Sylvester Stallone: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Rocky (film)"
+deep: Quando un attore interpreta un personaggio che somiglia alla sua situazione, la finzione diventa anche testimonianza. Secondo la recensione, la malinconia del protagonista richiama la fase difficile vissuta dall'interprete, con meno proposte di lavoro, e questa tristezza si legge nel volto. Il film parla così più di una biografia individuale che del clima collettivo. Per il recensore è proprio questa identificazione tra attore e personaggio a dare intensità emotiva all'opera.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.183Z

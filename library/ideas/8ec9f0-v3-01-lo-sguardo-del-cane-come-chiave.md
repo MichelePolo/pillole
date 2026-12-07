@@ -33,6 +33,8 @@ image:
     x: 0.44
     y: 0.27
   subject: Paolo Veronese
+deep: Il cane, nei quadri di Veronese, non è un dettaglio ornamentale ma un elemento che orienta lo sguardo verso ciò che conta nella scena. Il suo punto di vista animale mette in relazione il mondo umano con un altro, e la scena si legge attraverso occhi diversi dai nostri. Ripetere questa presenza significa dare alla bestia un ruolo attivo nella composizione, con effetti che vanno oltre la semplice decorazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.697Z

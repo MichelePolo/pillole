@@ -24,6 +24,8 @@ image_subjects:
   - it:Matematica
   - it:Insegnamento della matematica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se il pensiero algebrico si costruisce dall'infanzia, l'algebra smette di essere un capitolo che si apre alle superiori e diventa un modo di ragionare già familiare. Il cambiamento riguarda anche gli insegnanti, che passano dal vedere la matematica come elenco di procedure al vederla come rete di relazioni. Un percorso lungo trent'anni mostra che questo sguardo si costruisce nel tempo, con la formazione condivisa.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.263Z

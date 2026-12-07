@@ -22,6 +22,8 @@ image_subjects:
   - it:Esternalità
   - en:Overtourism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando un'attività rende qualcuno più ricco, il conto spesso finisce su persone che non ne traggono nulla. Il dato che conta è proprio questo spostamento: un'esternalità negativa non compare nei bilanci di chi guadagna, quindi serve un'altra contabilità per vederla. Numeri chiusi e tasse più alte cercano di riportare nel prezzo il costo sostenuto da chi vive il luogo, anche se restano strumenti parziali e discussi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.575Z

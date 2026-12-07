@@ -25,6 +25,8 @@ image_subjects:
   - en:Episodic memory
   - en:Reinforcement learning
 image_miss: "voce senza immagine libera: en:Catastrophic interference · voce senza immagine libera: en:Episodic memory, e voce senza immagine libera: it:Memoria episodica · en:Reinforcement learning: immagine già usata da 3 idee"
+deep: "Quando il sistema aggiorna con piccoli passi, le nuove esperienze tendono a cancellare quelle vecchie, mentre una memoria che conserva gli episodi li lascia disponibili come riferimento. La conseguenza pratica è che il limite non sta solo nella quantità di memoria, ma nel modo in cui gli stati vengono descritti: se la codifica è povera, il confronto con il passato non serve a molto. La scelta di come rappresentare una situazione pesa quanto la scelta di cosa ricordare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.227Z

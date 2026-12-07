@@ -23,6 +23,8 @@ image_subjects:
   - it:Politica
   - it:Consulenza scientifica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Scienza e politica si distinguono per oggetto e per responsabilità. Gli esperti forniscono le migliori evidenze del momento, dichiarandone la solidità e i rischi delle diverse opzioni. Chi decide ne porta la responsabilità e deve pesare anche implicazioni sociali, economiche, educative e istituzionali che la ricerca non copre. Un parere scientifico chiaro sull'incertezza aiuta il decisore, senza sostituirlo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.162Z

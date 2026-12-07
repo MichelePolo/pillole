@@ -22,6 +22,8 @@ image_subjects:
   - it:Lavoro domestico
   - en:American Homes and Gardens
 image_miss: "licenza non ammessa (Public domain): Amesservants.jpg · voce inesistente: en:American Homes and Gardens"
+deep: Il lavoro domestico viene spesso proiettato all'indietro come territorio esclusivamente femminile, ma la storia dei sobborghi americani del primo Novecento mostra una realtà più mossa. Quando una rivista scritta in gran parte da uomini attribuiva la responsabilità della casa anche al marito, la divisione dei compiti appariva come una scelta da discutere, non come un dato naturale. Ciò rende visibile quanto le abitudini di oggi siano il risultato di un assetto storico, e dunque modificabile.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.195Z

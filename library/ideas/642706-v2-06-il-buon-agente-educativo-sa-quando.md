@@ -24,6 +24,8 @@ image_subjects:
   - it:Agente intelligente
   - en:Intelligent agent
 image_miss: "it:Agente intelligente: immagine già usata da un'idea della stessa fonte · en:Intelligent agent: immagine già usata da 3 idee"
+deep: "Un agente educativo si misura da quanto si ritira. Se il compito è restituire responsabilità, la sua riuscita si vede nei momenti in cui tace: quando pone una domanda invece di dare la soluzione, o lascia aperta un'incertezza che lo studente deve attraversare. Un sistema ottimizzato per la rapidità tende a chiudere ogni vuoto, e così toglie la fatica da cui nasce la competenza."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.337Z

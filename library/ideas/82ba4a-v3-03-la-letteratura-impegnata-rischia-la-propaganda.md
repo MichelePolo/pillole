@@ -23,6 +23,8 @@ image_subjects:
   - it:Silvia Dai Pra'
   - it:Romanzo a tesi
 image_miss: "voce inesistente: it:Letteratura impegnata · voce inesistente: it:Silvia Dai Pra' · voce inesistente: it:Romanzo a tesi"
+deep: Per Dai Pra', quando uno scrittore si propone di fare politica, il rischio è scivolare nel romanzo a tesi o nel populismo. Semplificare il reale, dividerlo in buoni e cattivi e piegarlo alle proprie intenzioni tradisce ciò che la letteratura sa fare. La responsabilità dello scrittore resta, ma passa dalla fedeltà alla complessità delle cose più che dalla tesi da dimostrare, e l'arte può anche non dare soluzioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

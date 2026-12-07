@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
   article: en:ChatGPT
   subject: ChatGPT
+deep: Quando un indice di esposizione e le statistiche sui salari danno risultati diversi, la divergenza non è necessariamente un errore, perché misurano piani differenti. Un elenco di attività che i modelli potrebbero svolgere dice altro rispetto a ciò che accade ai contratti o a quanto i chatbot vengono davvero usati. Chi legge un titolo farebbe bene a chiedersi quale grandezza sia stata misurata, perché la stessa parola AI nasconde domande molto diverse.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.924Z

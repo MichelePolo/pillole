@@ -24,6 +24,8 @@ image_subjects:
   - it:Nouvelle Vague
   - it:Cahiers du cinéma
 image_miss: "voce senza immagine libera: it:Nouvelle Vague, e licenza non ammessa (Public domain): Three_by_Truffaut_poster.jpg · it:Cahiers du cinéma: immagine già usata da un'idea della stessa fonte"
+deep: Un termine nato per la cronaca può tornare alla storia con un significato nuovo. Quando i critici dei Cahiers lo ripresero, la parola portava già con sé l'idea di una generazione giovane e in movimento. Il passaggio dal reportage al cinema non cancellò l'origine sociale dell'espressione. Ne rese più difficile separare il gruppo dal modo in cui la stampa lo aveva descritto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.435Z

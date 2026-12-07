@@ -33,6 +33,8 @@ image:
   article: it:Enantiomero
   bg: "#ffffff"
   subject: Enantiomero
+deep: "Due oggetti che si specchiano senza coincidere, come le mani destra e sinistra, mostrano una differenza che non si elimina ruotandoli. Nelle molecole questa asimmetria non è un'apparenza: cambia il modo in cui la sostanza si comporta con le altre molecole. Chi legge la formula chimica come una descrizione completa, senza considerare la disposizione degli atomi nello spazio, perde proprio la parte che determina il comportamento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.956Z

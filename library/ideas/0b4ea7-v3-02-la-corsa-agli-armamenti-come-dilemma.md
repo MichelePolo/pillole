@@ -24,6 +24,8 @@ image_subjects:
   - en:Arms race
   - en:Cold War
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Applicare il dilemma alla guerra fredda sposta la domanda dalle intenzioni alla struttura: ogni potenza si arma non perché voglia la guerra, ma perché lo fa l'altra. Così la scelta di armarsi diventa quasi obbligata anche per chi preferirebbe il contrario. Ne deriva una spiegazione della fragilità del disarmo: un accordo fatica a reggere quando manca la fiducia reciproca, e il modello rende comprensibile perché la sfiducia si autoalimenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.087Z

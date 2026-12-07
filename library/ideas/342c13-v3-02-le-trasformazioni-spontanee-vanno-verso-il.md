@@ -27,6 +27,8 @@ image_subjects:
   - en:Arrow of time
   - en:Second law of thermodynamics
 image_miss: "it:Entropia: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): Arthur_Stanley_Eddington.jpg · en:Second law of thermodynamics: immagine già usata da un'idea della stessa fonte"
+deep: "L'inchiostro che si diffonde nell'acqua è l'esempio più semplice di un processo che non torna indietro da solo: nessuno vede le molecole ricomporsi in una goccia. Da qui la freccia del tempo appare come una conseguenza della direzione in cui i sistemi evolvono. Il punto che conta è che la direzione non dipende da una legge che vieti il ritorno, ma dal fatto che lo stato uniforme è quello in cui il sistema si trova più spesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.134Z

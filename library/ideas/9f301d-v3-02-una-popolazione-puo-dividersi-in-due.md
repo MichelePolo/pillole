@@ -31,6 +31,8 @@ image:
   article: en:Sympatric speciation
   bg: "#ffffff"
   subject: Sympatric speciation
+deep: "Quando i vicini competono più dei lontani, la popolazione tende a separarsi al suo interno, come se i tratti estremi trovassero spazi diversi. La competizione stretta fa da motore: gli individui simili si ostacolano a vicenda, e questo spinge verso i due poli. Il fatto che la divisione avvenga senza barriere geografiche significa che l'isolamento non è l'unica strada possibile verso la differenziazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.274Z

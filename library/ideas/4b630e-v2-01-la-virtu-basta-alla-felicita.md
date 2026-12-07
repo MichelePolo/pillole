@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.45
   subject: Stoicismo
+deep: Il paradosso stoico colpisce perché separa la felicità dalle condizioni materiali in modo netto. Se il bene è solo la virtù, la tortura non può sottrarre nulla di essenziale a chi la possiede. La felicità dipende così da ciò che è in potere di chi agisce, non dalla sorte. La fonte ricorda che questa conclusione è tra le più criticate della scuola, pur restando il nucleo della sua etica.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.723Z

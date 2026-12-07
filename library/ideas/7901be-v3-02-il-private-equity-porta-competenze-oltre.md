@@ -22,6 +22,8 @@ image_subjects:
   - it:Private equity
   - en:Private equity
 image_miss: "voce senza immagine libera: it:Private equity, e voce senza immagine libera: en:Private equity · voce senza immagine libera: en:Private equity, e voce senza immagine libera: it:Private equity"
+deep: Il private equity viene spesso letto come semplice finanza, ma qui l'intervento dei fondi entra nella gestione quotidiana. Se un investitore porta competenze di governance, tecniche e di mercato, cambia il modo in cui un'impresa decide e innova, non soltanto quanto capitale riceve. Il bilancio è solo una parte del risultato. Chi guarda al fondo come fonte di denaro perde il modo in cui agisce davvero sull'organizzazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.967Z

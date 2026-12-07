@@ -35,6 +35,8 @@ image:
     x: 0.52
     y: 0.48
   subject: Charles Darwin
+deep: "Una selezione che agisce sulle differenze tra individui ha bisogno che quelle differenze si trasmettano, altrimenti ogni generazione ripartirebbe da zero. Collegare Darwin alla genetica mendeliana significa proprio rispondere a questa domanda: i caratteri si ereditano attraverso i geni, ed è su questa base che la selezione lavora. Da qui nasce la sintesi moderna, che tiene insieme le due spiegazioni in un unico quadro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

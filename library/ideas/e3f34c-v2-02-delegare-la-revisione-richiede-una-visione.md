@@ -24,6 +24,8 @@ image_subjects:
   - it:Linus Torvalds
   - it:Linux
 image_miss: "it:Linus Torvalds: immagine già usata da un'idea della stessa fonte · licenza non ammessa (FAL): GNU_and_Tux.svg"
+deep: Un progetto molto grande non si può seguire riga per riga da una sola persona, e chi lo guida deve tenere ferme le scelte di design e gli obiettivi. Il lavoro dettagliato passa ai responsabili dei sottosistemi. Linus, secondo il testo, interveniva a fondo solo in casi specifici, per capire un problema o riscrivere una parte. Il criterio che regge questa delega è sapere quali direzioni seguire e quali evitare, più che controllare ogni modifica.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.571Z

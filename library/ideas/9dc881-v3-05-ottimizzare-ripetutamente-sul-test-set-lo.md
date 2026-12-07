@@ -24,6 +24,8 @@ image_subjects:
   - en:Overfitting
   - en:Test set
 image_miss: "en:Overfitting: immagine già usata da 6 idee · voce senza immagine libera: en:Training, validation, and test data sets, e voce senza immagine libera: it:Training e test set"
+deep: "Quando si modifica il modello, lo si valuta sullo stesso insieme di prova e si ripete finché il numero convince, quell'insieme diventa un criterio di selezione. Il risultato dice allora quanto il sistema si adatti a quei casi, non quanto generalizzi. Lo stesso vale per i benchmark pubblici, usati da molti gruppi per decidere: più li si sfrutta, meno restano una verifica indipendente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.409Z

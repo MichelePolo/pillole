@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.33
   subject: Stefano Mancuso
+deep: Attribuire alle piante percezione e comunicazione non obbliga a immaginarne una vita interiore. Una pianta che risponde a uno stimolo e si adatta all'ambiente compie operazioni che si possono descrivere con termini suoi. Quando la nostra esperienza viene proiettata su di loro, il racconto si allontana da quello che si osserva. Mantenere la distanza dal modo umano di sentire permette di studiare la vita vegetale per quello che è.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.306Z

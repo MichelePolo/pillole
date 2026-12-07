@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NFDI4BIOIMAGE_Calendar_Cover_2025.png
   article: en:Spatial transcriptomics
   subject: Trascrittomica spaziale
+deep: Due cellule possono sembrare molto simili nei geni e diverse per la posizione che occupano nel tessuto, e allora la loro identità non è la stessa. Collocare i tipi cellulari nello spazio mostra un ordine che cambia nel corso dell'evoluzione e può far vacillare la netta separazione tra categorie considerate distinte. Il profilo molecolare da solo rischia di nascondere parte di ciò che una cellula è.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.049Z

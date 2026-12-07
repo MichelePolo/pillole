@@ -23,6 +23,8 @@ image_subjects:
   - en:Cluster (spacecraft)
   - en:Magnetosphere
 image_miss: "voce senza immagine libera: en:Plasma Observatory, e voce senza immagine libera: it:Plasma Observatory · licenza con attribuzione ma senza autore: Cluster-FM2.jpg · en:Magnetosphere: immagine già usata da un'idea della stessa fonte"
+deep: "Una misura fatta in un solo punto somiglia alla fotografia di un dettaglio: non dice come quel dettaglio si inserisce nel quadro più ampio. Misurare contemporaneamente in sette posizioni permette invece di seguire il passaggio da fenomeni rapidi e locali a trasformazioni più estese, e di capire come queste scale si collegano. È un principio che vale anche oltre la fisica: comprendere un processo richiede di osservarlo da più angolazioni insieme."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.079Z

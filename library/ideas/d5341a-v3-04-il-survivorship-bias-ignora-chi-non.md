@@ -33,6 +33,8 @@ image:
   article: en:Survivorship bias
   bg: "#ffffff"
   subject: Survivorship bias
+deep: "Un caso concreto è quello degli edifici antichi: appaiono solidissimi perché restano in piedi soltanto quelli migliori, mentre i crolli scompaiono dalla vista. Lo stesso errore riguarda finanza, economia e ingegneria, dove decisioni prese osservando solo chi ce l'ha fatta possono sottovalutare il rischio reale. Guardare soltanto i vincitori produce un quadro più ottimista di quello che i dati completi mostrerebbero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.667Z

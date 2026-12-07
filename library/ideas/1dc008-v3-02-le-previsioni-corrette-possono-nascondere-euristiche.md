@@ -24,6 +24,8 @@ image_subjects:
   - en:Next-token prediction
   - en:Large language model
 image_miss: "voce inesistente: en:Next-token prediction · en:Large language model: immagine già usata da 64 idee"
+deep: Una previsione accurata non dice nulla su come è stata ottenuta. Un modello che impara scorciatoie locali può andar bene sui dati di addestramento senza avere afferrato le regole che li generano. Il dettaglio importante è che l'obiettivo del token successivo premia solo ciò che serve a indovinare il passo seguente, mentre il resto scivola via. Se la previsione sembra più sapiente dei dati reali, conviene controllare la scorciatoia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.321Z

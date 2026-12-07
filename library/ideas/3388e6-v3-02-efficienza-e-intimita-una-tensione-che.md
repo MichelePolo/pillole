@@ -34,6 +34,8 @@ image:
   article: it:Telefono
   bg: "#fdfdfd"
   subject: Telefono
+deep: Le aziende telefoniche non hanno ostacolato le chiacchiere per cattiveria, ma perché ogni conversazione lunga occupava una linea che poteva servire a un'altra chiamata. Da quella logica discende che la socialità fosse vista come un costo da contenere. Lo stesso criterio, applicato più tardi all'operatore umano, ha portato a sostituirlo con procedure automatiche, e il risparmio ha avuto un prezzo che nei bilanci non compariva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.667Z

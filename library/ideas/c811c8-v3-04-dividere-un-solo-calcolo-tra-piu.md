@@ -24,6 +24,8 @@ image_subjects:
   - en:Parallel computing
   - en:Transformer (deep learning architecture)
 image_miss: "en:Parallel computing: immagine già usata da un'idea della stessa fonte · en:Transformer (deep learning architecture): immagine già usata da 5 idee"
+deep: Qui la divisione avviene dentro un singolo strato, non tra strati diversi. Spezzare le matrici per colonne significa che ogni dispositivo produce solo una porzione del risultato, e le porzioni vanno poi ricombinate. Il guadagno riguarda quindi la memoria e il calcolo di un solo strato, che nessun dispositivo deve più contenere per intero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.096Z

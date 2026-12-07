@@ -20,6 +20,8 @@ quiz:
   a: Perché la persona percepisce la credenza come reale, quindi la sfida provoca difesa, allontanamento o maggiore angoscia.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Discutere punto per punto una convinzione delirante lavora contro chi la sostiene, perché per lui quella spiegazione è l'unica che tiene insieme ciò che vive. L'interlocutore rischia di essere percepito come un ostacolo, e la difesa della credenza si irrigidisce. Partire da ciò che la persona prova, come paura o confusione, offre invece un terreno comune su cui il dialogo può reggere, e lascia spazio a domande successive.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.143Z

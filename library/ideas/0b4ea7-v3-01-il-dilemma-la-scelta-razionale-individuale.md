@@ -22,6 +22,8 @@ image_subjects:
   - en:Prisoner's dilemma
   - en:Game theory
 image_miss: "voce senza immagine libera: en:Prisoner's dilemma, e voce senza immagine libera: it:Dilemma del prigioniero · voce senza immagine libera: en:Game theory, e voce senza immagine libera: it:Teoria dei giochi"
+deep: "Il punto interessante è che la mossa più ragionevole per ciascun prigioniero, presa da sola, produce un esito che nessuno dei due sceglierebbe davvero. Ne segue che non basta essere razionali individualmente per stare bene insieme: serve qualcosa che cambi la struttura della scelta. Il gioco rende visibile lo scarto tra logica del singolo e interesse comune, e mostra perché, senza accordi vincolanti, uscire dalla trappola resti difficile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.086Z

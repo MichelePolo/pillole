@@ -34,6 +34,8 @@ image:
     x: 0.25
     y: 0.39
   subject: Mathematics education
+deep: "Il lavoro dei matematici, nella storia descritta, nasce più dal dialogo che dal silenzio di una scrivania. Riconoscerlo cambia il modo di insegnare: in classe lavorare insieme può far emergere punti di vista diversi e favorire la comprensione. Un errore detto ad alta voce diventa un punto su cui ragionare tutti, non una colpa individuale. Il compito dell'insegnante è creare un contesto in cui la conoscenza passa attraverso il confronto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.545Z

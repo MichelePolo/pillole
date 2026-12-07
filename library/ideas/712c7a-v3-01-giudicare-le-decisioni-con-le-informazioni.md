@@ -23,6 +23,8 @@ image_subjects:
   - it:Processo decisionale
   - it:Gestione delle emergenze
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Giudicare una scelta presa in emergenza richiede di separare il momento in cui fu presa da quello in cui la si giudica. Secondo il Patto Trasversale per la Scienza, usare l'esito noto per condannare la decisione iniziale confonde due piani. Con evidenze incomplete e soggette a revisione, una scelta poi rivelatasi inefficace poteva essere ragionevole. Resta possibile controllare se le prove siano state considerate, se i pareri tecnici siano stati ascoltati e se le alternative siano state esaminate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.161Z

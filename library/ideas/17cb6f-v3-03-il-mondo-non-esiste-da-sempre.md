@@ -26,6 +26,8 @@ image_subjects:
   - en:Saadia Gaon
   - en:The Book of Beliefs and Opinions
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Dire che il mondo ha avuto un inizio cambia il modo di pensare il tempo: se l'universo ha un principio, il tempo non è una durata senza origine in cui tutto è già accaduto. L'argomento sul presente che non potrebbe mai arrivare, se il passato fosse infinito, mostra che la tesi non dipende dalla fede. Il fatto che Saadya abbia ripreso questi argomenti da un pensatore cristiano precedente indica quanto la discussione sull'eternità del mondo fosse condivisa tra religioni diverse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

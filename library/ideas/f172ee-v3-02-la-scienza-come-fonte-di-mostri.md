@@ -35,6 +35,8 @@ image:
     x: 0.32
     y: 0.26
   subject: Tyrannosaurus
+deep: Quando una creatura inventata si appoggia a una scoperta del momento, la scienza diventa un prestito che rende credibile l'impossibile. Il romanzo non deve dimostrare nulla, basta che il lettore riconosca un'eco di ciò che si discute al momento. Per questo la corsa tra autori a superarsi con animali più sorprendenti passava anche per la capacità di sembrare aggiornati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.388Z

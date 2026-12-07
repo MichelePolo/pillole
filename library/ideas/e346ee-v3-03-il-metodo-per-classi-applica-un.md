@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - it:Previdenza sociale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La differenza tra i due metodi riguarda il punto in cui la perdita comincia. Con gli scaglioni, superare una soglia incide solo sulla parte di importo che la eccede. Con le classi, invece, basta un piccolo scarto di reddito per far ricadere tutta la somma sotto una percentuale più bassa, e il sacrificio riguarda l'intero assegno anche quando il superamento è minimo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.596Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Database transaction
 image_miss: "voce senza immagine libera: en:Database transaction, e voce senza immagine libera: it:Transazione (basi di dati)"
+deep: Una sessione di database condivisa in modo globale rende impossibile sapere quale parte del codice abbia aperto o confermato una transazione. Ne derivano bug di integrità che emergono tardi, sono difficili da riprodurre e da collegare alla causa. Chi decide i confini delle transazioni all'inizio evita anche di accumulare transazioni lunghe, che rendono dolorose le migrazioni dello schema e complicano l'uso di chiavi di idempotenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.906Z

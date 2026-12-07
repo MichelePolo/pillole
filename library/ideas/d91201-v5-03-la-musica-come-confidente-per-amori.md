@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.17
   subject: Reynaldo Hahn
+deep: "Per chi non può dichiarare un affetto, la musica offre un modo di dirlo senza nominarlo. Hahn parla della raccolta come di un tentativo di nascondere emozioni dentro i suoni e di fissare momenti decisivi della propria vita: la forma diventa una sorta di diario cifrato. Il legame con Proust, che non era un segreto, non rende meno significativa questa scelta: la malinconia di quelle pagine, notata da Predota, suggerisce che il pudore abbia lasciato tracce nella scrittura."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.158Z

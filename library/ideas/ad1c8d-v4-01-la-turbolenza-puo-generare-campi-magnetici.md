@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lightning3.jpg
   article: en:Plasma (physics)
   subject: Plasma (fisica)
+deep: "Il risultato contraddice l'idea comune che un campo magnetico nasca solo da un altro campo. Se il disordine del moto fornisce l'energia, il caos non è un ostacolo all'ordine ma la sua condizione di partenza. La conseguenza è concreta: un plasma inizialmente privo di campo può sviluppare strutture magnetiche per effetto del solo rimescolamento, senza bisogno di un innesco esterno."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

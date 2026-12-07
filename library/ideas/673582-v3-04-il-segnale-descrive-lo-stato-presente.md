@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg
   article: en:Early warning system
   subject: Sistema preventivo di allerta
+deep: Un dato che segna un aumento degli errori o un ricambio anomalo del personale non annuncia quale guasto arriverà. Dice però che il funzionamento abituale si sta spostando. Di conseguenza, chi guarda la traiettoria deve mettere a confronto l'oggi con il periodo precedente, invece di cercare nel passato i segni di una fine già scritta. La domanda utile diventa cosa è cambiato, non cosa succederà.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.886Z

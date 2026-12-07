@@ -33,6 +33,8 @@ image:
   article: it:Retinale
   bg: "#ffffff"
   subject: Retinale
+deep: "Le sequenze genetiche indicano la struttura di una proteina, ma non dicono come si comporti dentro una cellula. Per saperlo bisogna introdurla in un sistema vivente e osservarne la risposta: aggiungendo il retinale, una molecola derivata dalla vitamina A che permette di assorbire fotoni, e illuminando, si misura la corrente che attraversa la membrana. Solo così l'apertura del canale può essere attribuita alla proteina stessa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.373Z

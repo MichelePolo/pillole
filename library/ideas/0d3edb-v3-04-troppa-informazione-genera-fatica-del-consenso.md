@@ -24,6 +24,8 @@ image_subjects:
   - en:Informed consent
   - en:Consumer protection
 image_miss: "formato non gestito (image/vnd.djvu): PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu · voce senza immagine libera: en:Consumer protection, e voce senza immagine libera: it:Tutela del consumatore"
+deep: "Trattare ogni singolo uso della valuta come un nuovo contratto significherebbe sommergere il giocatore di avvisi e conferme. Con troppi messaggi, l'attenzione si esaurisce e il clic di consenso diventa un gesto automatico. Il numero di informazioni, quindi, non misura il grado di protezione: oltre una certa soglia può ridurre la consapevolezza che si voleva garantire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.111Z

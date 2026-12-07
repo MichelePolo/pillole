@@ -22,6 +22,8 @@ quiz:
   a: Perché sono il risultato di contingenze storiche e forze umane, e si rafforzano attraverso finanziamenti, progetti e copertura mediatica.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: I finanziamenti e i titoli dei giornali funzionano come un circuito che rende familiari certe domande e lascia nell'ombra le altre. Chi entra nella disciplina trova un campo già delimitato, e le sue scelte confermano il quadro di partenza. La questione non riguarda la validità delle domande, ma il modo in cui il sistema della ricerca le rende inevitabili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.467Z

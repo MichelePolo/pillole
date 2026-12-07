@@ -20,6 +20,8 @@ quiz:
   a: Perché il proprietario non è obbligato a trasferire il risparmio d'imposta sul canone, e in un mercato con molta domanda può scegliere di non farlo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Quando molti cercano casa e pochi appartamenti sono liberi, il proprietario non ha bisogno di cedere parte del vantaggio per trovare un inquilino. Può tenere il canone invariato e scegliere tra i candidati quello che gli sembra più affidabile nel pagare. Il risparmio d'imposta, in quel caso, resta nelle sue mani e non raggiunge chi ha meno soldi.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

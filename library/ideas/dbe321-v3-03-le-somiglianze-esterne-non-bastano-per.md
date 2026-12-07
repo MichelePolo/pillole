@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Convolutional neural network
 image_miss: "voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale"
+deep: Due sistemi possono dare la stessa risposta per vie causali diverse, e la risposta uguale nasconde il divario. Una rete che riconosce le immagini guardando la trama invece della forma arriva al risultato umano con un meccanismo estraneo al nostro. Se si applica un modello così a un ambito poco compreso, l'errore resta invisibile finché non emerge. Nel caso biologico, invece, conta soprattutto la continuità meccanicistica tra le specie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

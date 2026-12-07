@@ -20,6 +20,8 @@ quiz:
   a: Il rischio di sentirsi costantemente obbligati a dimostrare di appartenere al gruppo, con un costo psicologico che si accumula nel tempo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Ogni premio, ogni riunione in cui si è l'unico della propria origine richiede una prova silenziosa di appartenenza, che si accumula invece di esaurirsi. Il conto si paga anche quando va bene. Il prestigio personale può offrire un senso di eccezione, ma non toglie la fatica di esserci da soli. Restare a un tavolo che non ti riconosce consuma più di quanto sembri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.679Z

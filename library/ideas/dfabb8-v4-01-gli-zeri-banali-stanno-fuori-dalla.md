@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis
   subject: Ipotesi di Riemann
+deep: Non tutti gli zeri della funzione zeta hanno parte reale uguale a ½, quindi l'ipotesi di Riemann va enunciata con precisione. La congettura riguarda solo gli zeri nella striscia critica, con parte reale tra 0 e 1, e lì li colloca sulla retta ½. Gli zeri banali, presenti in ogni intero pari negativo, stanno fuori da quella striscia e non la contraddicono.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.873Z

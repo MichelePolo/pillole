@@ -33,6 +33,8 @@ image:
   article: en:Word embedding
   bg: "#ffffff"
   subject: Word embedding
+deep: "Per chi conserva vettori, la conseguenza è pratica: l'archivio di embedding va protetto come l'archivio dei testi, perché la trasformazione numerica non separa il contenuto dalla sua forma. Pensare di aver anonimizzato i dati solo perché sono numeri è l'errore che questa ricostruzione smonta. Il vettore, che sembrava una riduzione innocua, custodisce il testo quasi intero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.812Z

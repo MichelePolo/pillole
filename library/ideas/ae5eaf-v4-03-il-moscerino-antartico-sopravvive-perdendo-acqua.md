@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Belgica_antarctica_mating.jpg
   article: en:Belgica antarctica
   subject: Belgica antarctica
+deep: "Molti insetti delle zone temperate affidano la difesa dal gelo al glicerolo, un'altra strada. Qui la protezione è opposta: perdere acqua toglie materiale da trasformare in cristalli. Il metabolismo rallentato completa il quadro, perché un animale che consuma poco può restare fermo per mesi senza esaurire le sue risorse."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.341Z

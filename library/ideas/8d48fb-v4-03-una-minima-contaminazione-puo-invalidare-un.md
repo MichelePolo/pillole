@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Apollo_15_Genesis_Rock.jpg
   article: en:Sample-return mission
   subject: Missione di ritorno del campione
+deep: "Quando si lavora su materiale proveniente dallo spazio, una quantità minuscola di sostanza estranea può bastare a far sembrare vera una conclusione sbagliata. Per questo ogni materiale impiegato nella missione viene registrato e conservato: se compare un segnale inatteso, si può risalire alla sua origine prima di attribuirlo a un fenomeno extraterrestre. Il controllo comincia ben prima dell'apertura della capsula, e fa parte della verifica scientifica."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Herbert Spencer
   - en:Herbert Spencer
 image_miss: "licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551).jpg · licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551)_(cropped).jpg"
+deep: "Se le intuizioni morali sono sedimenti di piacere e approvazione ripetuti nel tempo, la loro forza psicologica non dice nulla sulla loro correttezza. Un sentimento può sembrare inevitabile perché è stato trasmesso a lungo, non perché sia vero. Il collegamento con il senso comune è immediato: quando diciamo che una cosa «si sente» giusta, stiamo spesso ascoltando un'abitudine antica che ha preso la forma di un istinto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.684Z

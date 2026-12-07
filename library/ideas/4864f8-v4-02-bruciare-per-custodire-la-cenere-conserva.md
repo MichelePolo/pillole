@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Campfire_scar_08319.JPG
   article: it:Cenere
   subject: Cenere
+deep: "Bruciare un catalogo lascia intatto ciò che la carta trasmetteva: la figura resta leggibile anche quando il supporto cambia. Questo rovescia l'idea che distruggere un'immagine significhi cancellarla. Se l'immagine oppone resistenza, la memoria non dipende dall'integrità del supporto, ma dalla capacità della figura di restare riconoscibile, anche in un residuo grigio e fragile."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.938Z

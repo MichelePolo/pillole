@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.51
   subject: Apprendimento
+deep: Non ogni ostacolo va rimosso. Alcune difficoltà non insegnano nulla, come ritrovare un file in un archivio disordinato o sistemare la formattazione di una bibliografia. Altre, come confrontare fonti in contrasto o valutare l'affidabilità di una ricerca, sono proprio ciò che forma il giudizio. Distinguere le due specie richiede un criterio pedagogico, che un processo guidato solo dall'ottimizzazione non possiede. Eliminare ogni fatica, quindi, non coincide con insegnare.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.335Z

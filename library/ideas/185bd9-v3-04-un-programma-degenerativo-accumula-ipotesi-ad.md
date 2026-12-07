@@ -23,6 +23,8 @@ image_subjects:
   - en:Imre Lakatos
   - it:Sigmund Freud
 image_miss: "voce senza immagine libera: en:Research program · licenza non ammessa (No restrictions): Professor_Imre_Lakatos,_c1960s.jpg · it:Sigmund Freud: immagine già usata da un'idea della stessa fonte"
+deep: Un programma che, davanti a ogni anomalia, aggiunge una nuova ipotesi ausiliaria si salva dai fatti senza guadagnare contenuto. Così la teoria diventa più difficile da falsificare, proprio perché non dice nulla di nuovo. Un insieme di difese reciprocamente incompatibili, senza un criterio comune per sceglierne una, mostra questo stato di cose. La domanda è se le revisioni portino predizioni nuove e controllabili, non quanto bene assorbano le critiche.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.154Z

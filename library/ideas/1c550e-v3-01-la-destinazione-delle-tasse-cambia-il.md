@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Paiement_euros.jpg
   article: it:Evasione fiscale
   subject: Evasione fiscale
+deep: Se la stessa somma risparmiata viene destinata a persone povere, la decisione di eludere cambia significato per chi la prende, anche senza variare il guadagno personale. Il dato suggerisce che il costo morale dell'elusione dipenda da chi ne paga le conseguenze. Per questo la questione non si esaurisce nelle aliquote o nel calcolo della convenienza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.810Z

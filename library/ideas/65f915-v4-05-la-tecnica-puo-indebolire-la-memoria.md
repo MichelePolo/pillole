@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Phaedrus_Fabulist_1745_engraving.jpg
   article: it:Fedro
   subject: Fedro
+deep: "Thamus obiettava a Theuth che la scrittura avrebbe prodotto oblio, perché le persone avrebbero smesso di esercitare la memoria. Il timore si ripresenta ogni volta che una tecnica toglie fatica al pensiero. La questione quindi non è nuova: resta da capire se lo strumento liberi tempo per riflettere o consumi la capacità stessa di farlo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z

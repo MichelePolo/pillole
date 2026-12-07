@@ -23,6 +23,8 @@ image_subjects:
   - en:Completely Fair Scheduler
   - it:Container (informatica)
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il dato sulla media può ingannare: un servizio può sembrare poco carico guardando la CPU mediata nel tempo e intanto soffrire di latenze alte. Le richieste bloccate durante la pausa si accumulano in coda, e il ritardo colpisce soprattutto i percentili alti. Ottimizzare il consumo medio non risolve dunque il problema, se i picchi di parallelismo esauriscono la quota prima della fine del periodo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.254Z

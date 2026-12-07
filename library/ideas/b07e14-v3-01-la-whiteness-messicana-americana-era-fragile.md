@@ -25,6 +25,8 @@ image_subjects:
   - en:Mexican Americans
   - en:Monica Varsanyi
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Dal punto di vista della legge federale, la cittadinanza rendeva i messicani-americani bianchi, ma nella vita quotidiana il diritto non bastava. Segregazione in casa, a scuola e nel lavoro mostrava che l'appartenenza si decideva nei rapporti sociali, non negli atti ufficiali. Ne deriva che uno status formale può esistere senza essere riconosciuto, e che l'identità razziale dipende anche da come gli altri trattano una persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.354Z

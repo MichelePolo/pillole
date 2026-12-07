@@ -24,6 +24,8 @@ image_subjects:
   - en:Linked list
   - en:Redis
 image_miss: "voce senza immagine libera: en:Linked list, e voce senza immagine libera: it:Lista concatenata · voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
+deep: La composizione di una struttura dati conta quanto il suo contenuto, perché decide quali operazioni si possono fare senza blocchi. Unire o dividere una lista in tempo costante permette di preparare il lavoro a parte e poi agganciarlo al risultato finale in un solo passo. Nel caso descritto, il buffer di output di Redis viene costruito separatamente e collegato al client reale senza blocchi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.276Z

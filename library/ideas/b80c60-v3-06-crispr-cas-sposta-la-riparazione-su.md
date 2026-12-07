@@ -33,6 +33,8 @@ image:
   article: en:CRISPR
   bg: "#ffffff"
   subject: CRISPR
+deep: "Il taglio è affidato a un frammento di RNA che funziona da indirizzo, e questo spiega perché sia facile cambiare bersaglio: basta sintetizzare una guida diversa invece di costruire un enzima nuovo. Il passaggio decisivo, però, resta nelle mani della cellula, che deve ricucire il DNA. Secondo l'autrice l'intervento è più fondamentale di qualunque chirurgia, perché si svolge a livello molecolare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.238Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gentryfikacja_ulica_Okrzei_r%C3%B3g_Wrzesi%C5%84skiej_w_Warszawie.jpg
   article: it:Gentrificazione
   subject: Gentrificazione
+deep: "Quando i nuovi arrivati prendono il posto dei residenti, il quartiere cambia nei suoi abitanti prima ancora che nelle case. La questione decisiva diventa chi può permettersi di restare, e questo spiega perché i prezzi salgano insieme al cambio di carattere. Il fenomeno non è legato a un solo luogo: città europee diverse mostrano la stessa dinamica, e la sua osservazione a Milano aiuta a riconoscerla anche altrove."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.265Z

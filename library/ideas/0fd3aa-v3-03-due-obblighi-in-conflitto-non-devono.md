@@ -23,6 +23,8 @@ image_subjects:
   - en:Deontic logic
   - en:Dialetheism
 image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: en:Dialetheism"
+deep: "Nella logica classica, da due obblighi incompatibili segue qualunque cosa, e una teoria che esplode proprio nei casi di conflitto non serve a molto. Per questo si studiano logiche tolleranti al conflitto, che rinunciano ad alcuni principi, come la coerenza degli obblighi o la loro aggregazione. Il motivo è concreto: le promesse contraddittorie accadono davvero e generano doveri reali, che una buona logica normativa deve poter descrivere senza trivializzarli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.218Z

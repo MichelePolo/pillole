@@ -22,6 +22,8 @@ image_subjects:
   - it:Pittura fiamminga
   - en:Art gallery
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando un pittore riunisce sulla tela opere vere e immaginarie, sceglie che cosa far vedere insieme. Questo gesto somiglia al lavoro di un curatore, e spesso serve a sostenere un'allegoria. Il dipinto non è una semplice copia di ciò che ritrae, ma una composizione con una propria logica. Scegliere e disporre significa giudicare, e il giudizio diventa visibile nell'immagine stessa.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.251Z

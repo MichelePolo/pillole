@@ -22,6 +22,8 @@ image_subjects:
   - en:Promise
   - en:Social contract
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se gli obblighi nascono solo da scelte, il legame con la famiglia o con i concittadini resta senza fondamento, perché nessuno li ha scelti. La difficoltà si sposta allora sull'appartenenza: un gruppo in cui si nasce basta davvero a generare doveri? Chi cerca una risposta deve scegliere tra spiegazioni che reggono per alcuni casi e cadono per altri, e questo costringe a riconsiderare quanto la volontà conti nella morale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.825Z

@@ -31,6 +31,8 @@ image:
   article: it:Tumore del pancreas
   bg: "#ffffff"
   subject: Tumore del pancreas
+deep: "Un bersaglio giudicato inaccessibile cambia status quando una molecola riesce a bloccarne l'attività: la ricerca non deve più aggirarlo ma può colpirlo direttamente. Il pancreas è qui il caso concreto, perché molti tumori di quell'organo dipendono da queste proteine per moltiplicare le cellule. Il rallentamento della crescita non equivale a una cura, ma indica una direzione per altri farmaci che mirano allo stesso punto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.320Z

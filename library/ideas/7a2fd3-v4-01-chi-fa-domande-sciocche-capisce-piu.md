@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.28
   subject: Metodo socratico
+deep: Fare una domanda che sembra stupida costa poco e rende un po' in ogni occasione, ma il guadagno si accumula nel tempo. Chi non teme di avere pensieri sciocchi finisce per capire le cose in profondità. Anche tra gli esperti con una comprensione solida di un tema, molti continuano a porre domande ingenue, perché è proprio quella tecnica che li ha portati dove sono.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.129Z

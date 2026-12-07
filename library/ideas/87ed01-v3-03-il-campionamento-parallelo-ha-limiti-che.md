@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: "Generare più risposte e sceglierne una aggira il problema solo se tra quelle risposte ce n'è una giusta: se il modello non sa trovarla in un tentativo, ogni errore resta. La revisione prova a usare gli errori come punto di partenza, ma ogni correzione può toccare anche una risposta già buona. Le due strade falliscono in punti diversi, quindi la scelta dipende da quale rischio si accetta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

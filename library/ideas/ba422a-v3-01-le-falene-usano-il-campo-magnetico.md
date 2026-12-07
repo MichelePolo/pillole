@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Agrotis_infusa.jpg
   article: en:Bogong moth
   subject: Bogong moth
+deep: Le falene Bogong ogni estate compiono di notte un viaggio di oltre mille chilometri verso le montagne australiane, orientandosi con il campo magnetico terrestre. Negli esperimenti, invertendo il campo, gli insetti cambiano direzione di volo in modo corrispondente, come davanti a una bussola. Per animali che non hanno mai visto la meta, il campo è quindi un vero strumento di orientamento, che si aggiunge a quello delle stelle.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.462Z

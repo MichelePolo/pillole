@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Initiative_flyer,_1971_(48880312513).jpg
   article: en:Referendum
   subject: Referendum
+deep: Scelte coerenti nel momento in cui vengono prese possono sommarsi in un quadro incoerente nel tempo. Votare una prestazione più generosa e poi respingere la misura che ne garantisce la tenuta sembra contraddittorio, ma ogni voto isolato può essere sensato. Così diventa difficile far combaciare ciò che si approva oggi con ciò che si dovrà finanziare domani.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.508Z

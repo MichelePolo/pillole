@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Agente_intelligente.png
   article: it:Agente intelligente
   subject: Agente intelligente
+deep: "La distinzione tra assistente e agente non riguarda una maggiore intelligenza, ma la struttura del lavoro: l'agente riceve un obiettivo, lo divide in attività, sceglie gli strumenti e corregge il proprio comportamento in base ai risultati. Questo sposta la domanda su chi stabilisce il percorso. In un contesto come la scuola non basta valutare che cosa la macchina sa fare, perché diventa decisivo capire chi decide quali passaggi compiere e quando fermarsi."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.332Z

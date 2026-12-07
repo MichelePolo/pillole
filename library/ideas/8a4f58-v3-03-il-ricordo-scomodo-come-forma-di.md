@@ -23,6 +23,8 @@ image_subjects:
   - en:Civil War reenactment
   - it:Guerra di secessione americana
 image_miss: "pagina di disambiguazione: en:Civil War reenactment · it:Guerra di secessione americana: immagine già usata da un'idea della stessa fonte"
+deep: Ricordare una guerra può essere una mossa politica, perché decidere cosa resta nella memoria pubblica significa influire su chi ne esce vincitore. Chi temeva una rimozione troppo rapida, specie quando avrebbe favorito i sostenitori della secessione, usava il racconto come contrappeso. Mettere in scena battaglie nelle piazze dei paesi serviva a far vedere ai civili rimasti a casa la realtà del conflitto. Lo storico Brian Matthew Jordan descrive così un ricordo che è anche resistenza, non soltanto un bisogno personale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.002Z

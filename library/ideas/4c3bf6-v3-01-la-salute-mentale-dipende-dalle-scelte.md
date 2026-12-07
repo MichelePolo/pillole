@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.32
   subject: Modello Beveridge
+deep: Se la sofferenza psichica dipende da casa, lavoro e relazioni, le scelte di bilancio diventano parte della cura. Un servizio che non finanzia assistenza domiciliare, inserimento lavorativo e abitare supportato decide indirettamente se una persona migliora o si cronicizza. Parlare di politica in questo campo significa quindi riconoscere che l'organizzazione dei servizi incide sugli esiti tanto quanto il trattamento clinico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.703Z

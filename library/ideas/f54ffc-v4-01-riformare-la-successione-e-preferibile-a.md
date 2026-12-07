@@ -22,6 +22,8 @@ image_subjects:
   - it:Imposta di successione
   - it:Patrimoniale
 image_miss: "voce senza immagine libera: it:Imposta di successione, e voce senza immagine libera: en:Inheritance tax · voce inesistente: it:Patrimoniale"
+deep: Tassare la ricchezza al passaggio tra generazioni significa colpire un patrimonio già ricevuto, non il reddito di chi l'ha costruito con il lavoro e il risparmio. Una patrimoniale annuale, invece, peserebbe ogni anno su un paese già molto tassato. Riformare l'imposta di successione raggiunge lo stesso obiettivo con un solo prelievo per generazione, e un'imposta di questo tipo esiste già nella grande maggioranza dei paesi avanzati.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.848Z

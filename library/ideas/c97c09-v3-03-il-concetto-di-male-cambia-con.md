@@ -34,6 +34,8 @@ image:
     x: 0.65
     y: 0.3
   subject: Riforma protestante
+deep: "Se il Diavolo cambia con la cultura, cambia anche il modo in cui una società colloca il male: come forza reale, come principio astratto o come figura comica. La differenza non riguarda solo l'immaginario, perché il mutamento del Diavolo accompagna quello di Dio, visto come ordine armonioso. Il male, in questa prospettiva, dipende da come un'epoca lo interpreta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.768Z

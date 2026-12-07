@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Amazing_stories_192809.jpg
   article: it:Fantascienza
   subject: Fantascienza
+deep: Un genere che non trova spazio nelle abitudini produttive resta legato a poche opere isolate, difficili da collegare tra loro. Quando il mercato premia altri filoni, chi cerca storie di astronavi trova pochi precedenti da seguire e poche occasioni per ripetere il modello. Per questo un film come 2+5 missione Hydra appare oggi come un'eccezione da recuperare, più che come l'anello di una catena.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.717Z

@@ -20,6 +20,8 @@ quiz:
   a: Perché offre un campo espressivo illimitato, ma spesso ricade in modo sproporzionato sulle donne come lavoro relazionale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Secondo l'autore la parola offre un campo quasi inesauribile per esprimere sé stessi, ma ricade in modo sproporzionato sulle donne come lavoro relazionale. Il personaggio interpretato da Clément parla con intensità e insieme sente il peso di tenere unita la relazione. L'idea vale anche fuori dal cinema: chiedersi chi, in una relazione, si fa carico di spiegare, mediare e ricucire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.696Z

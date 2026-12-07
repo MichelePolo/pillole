@@ -25,6 +25,8 @@ image_subjects:
   - en:Emo
   - en:Suburb
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un noi che non nomina nessuno può accogliere chi ascolta, proprio perché il testo non dà volti né legami precisi. Il canto in gruppo fa sentire chi partecipa parte di persone ugualmente deluse, e il vuoto del contenuto lirico lascia spazio a questa identificazione. Ciò che sembra isolamento diventa così una fatica riconosciuta come comune e non come colpa individuale: il sentirsi traditi dal progresso si condivide cantando."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.159Z

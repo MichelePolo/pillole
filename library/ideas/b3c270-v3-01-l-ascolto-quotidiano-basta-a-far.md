@@ -24,6 +24,8 @@ image_subjects:
   - it:Acquisizione del linguaggio
   - en:Language acquisition
 image_miss: "voce senza immagine libera: it:Acquisizione del linguaggio, e voce senza immagine libera: en:Language acquisition · voce senza immagine libera: en:Language acquisition, e voce senza immagine libera: it:Acquisizione del linguaggio"
+deep: "Il dato che pesa è la quantità di esposizione: nei primi mille giorni il parlato quotidiano di una casa basta a far emergere suoni e vocabolario, senza bisogno di un insegnamento esplicito. Se un modello addestrato su registrazioni domestiche segue le stesse tappe dei bambini, la teoria dell'apprendimento smette di essere solo una descrizione e diventa qualcosa che si può far funzionare e confrontare con lo sviluppo osservato. Una questione discussa da tempo passa così dal dibattito alla verifica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.555Z

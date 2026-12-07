@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Marrakech,_Morocco_(5421595453)_(5).jpg
   article: en:Marrakesh
   subject: Marrakech
+deep: "Le credenze religiose, secondo questa lettura, restano per lo più chiuse nei luoghi sacri, mentre le azioni di ogni giorno seguono un'altra mappa. Una credenza fattuale funziona come mappa predefinita, quella che usiamo senza pensarci, come quando si cammina su una superficie dura senza dubitarne. Gli autori citano studi sui mercati di Marrakech: i commercianti sceglievano l'opzione più generosa durante il richiamo alla preghiera e molto meno nei minuti successivi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.602Z

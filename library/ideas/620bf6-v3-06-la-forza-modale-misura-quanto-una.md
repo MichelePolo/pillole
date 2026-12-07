@@ -23,6 +23,8 @@ image_subjects:
   - en:Possible world
   - en:Modal logic
 image_miss: "voce senza immagine libera: en:Possible world, e voce senza immagine libera: it:Mondo possibile · voce senza immagine libera: en:Modal logic, e voce senza immagine libera: it:Logica modale"
+deep: "La necessità può avere gradi: una verità è tanto più necessaria quanto più serve uno scarto grande dalla realtà per renderla falsa. Un evento che sarebbe potuto accadere «facilmente» è quello per cui bastava uno spostamento minimo delle circostanze. Così la necessità metafisica e quella nomica differiscono soltanto per la soglia del grado oltre cui una proposizione conta come necessaria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.999Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Margaret Atwood
   - en:Lady Oracle
 image_miss: "it:Margaret Atwood: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Lady Oracle"
+deep: "Romanzi rosa e gotici, letti con distacco, mostrano i copioni che ciascuno ha imparato a recitare. La parodia funziona perché esagera quei copioni fino a renderli visibili: l'ironia non distrugge il genere, lo costringe a rivelare le proprie regole. Un prodotto pensato per il consumo diventa così un modo per osservare quanto le storie facili modellino le aspettative con cui si guarda la vita di tutti i giorni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

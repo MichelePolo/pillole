@@ -36,6 +36,8 @@ image:
     x: 0.48
     y: 0.34
   subject: Hilma af Klint
+deep: Il primato assegnato a Kandinsky per decenni dipendeva da chi entrava nei racconti della storia dell'arte e da chi ne restava fuori. Il fatto che af Klint dipingesse astrazioni mentre credeva di ricevere messaggi da una coscienza superiore complica l'idea di un'arte nata solo dalla ricerca formale. Quando il suo lavoro tornò visibile, i canoni dovettero cambiare, perché la cronologia del moderno era stata scritta senza di lei.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

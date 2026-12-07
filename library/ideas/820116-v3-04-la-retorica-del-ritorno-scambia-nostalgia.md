@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ariano_Irpino_-_Rione_Sambuco.jpg
   article: it:Borgo
   subject: Borgo
+deep: Se la nostalgia basta a far sembrare un luogo una comunità, il ritorno diventa un gesto estetico. La conseguenza pratica è che chi torna incontra prima le assenze del posto, e solo dopo forse le relazioni. Il malinteso consiste nel prendere il desiderio di legame per il legame stesso. Una poesia che non separa questi piani perde la distanza necessaria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.682Z

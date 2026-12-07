@@ -32,6 +32,8 @@ image:
     x: 0.43
     y: 0.3
   subject: Sergej Sergeevič Prokof'ev
+deep: Antonina Suhanova ricorda che Prokofiev scrisse poco su come eseguire le sue sonate, ma la notazione è molto precisa. Per lei chi suona deve partire da ciò che il compositore ha scritto, perché le indicazioni bastano a capire cosa volesse. Il rigore della partitura non chiude l'interpretazione, ma offre una base su cui costruire una lettura personale.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.831Z

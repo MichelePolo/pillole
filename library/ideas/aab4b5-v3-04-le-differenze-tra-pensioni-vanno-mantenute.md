@@ -24,6 +24,8 @@ image_subjects:
   - it:Pensione
   - it:Inflazione
 image_miss: "pagina di disambiguazione: it:Pensione · it:Inflazione: immagine già usata da 4 idee"
+deep: Un sistema contributivo collega la pensione a quanto si è versato, quindi due carriere diverse dovrebbero dare due assegni diversi. Un'indicizzazione uguale per tutti, decisa ogni anno con un atto politico, rischia di appiattire queste differenze dopo il pensionamento. Una regola stabile e per legge ordinaria rende coerente ciò che il sistema promette al momento in cui si entra in pensione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.113Z

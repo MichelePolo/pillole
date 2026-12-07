@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Asilo_Fontevivo_(5)_sez_blu_interno.jpg
   article: it:Asilo nido
   subject: Asilo nido
+deep: Un edificio nuovo produce servizi solo se qualcuno paga il personale, la gestione e la manutenzione ogni anno. Il costo di funzionamento è quindi una voce permanente del bilancio, non un dettaglio da sistemare dopo l'inaugurazione. Il rischio di strutture chiuse o poco usate riguarda molti interventi del Piano nazionale di ripresa e resilienza, dalla sanità territoriale ai trasporti fino all'edilizia scolastica, e segnala che la pianificazione va costruita sul lungo periodo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.982Z

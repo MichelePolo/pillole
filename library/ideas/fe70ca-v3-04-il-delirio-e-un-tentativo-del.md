@@ -32,6 +32,8 @@ image:
   article: it:Encefalo
   bg: "#ffffff"
   subject: Encefalo
+deep: Le scorciatoie con cui la mente interpreta in fretta il mondo, come saltare alle conclusioni o ragionare per estremi, sono utili nella vita comune e diventano rigide quando la pressione aumenta. Stress, sonno insufficiente o una psicosi in atto le rendono più forti, così una spiegazione che appare confusa a chi guarda diventa, per chi la vive, un modo di dare ordine a esperienze sconvolgenti. Visto così, il delirio è uno sforzo di comprensione piegato da queste scorciatoie.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

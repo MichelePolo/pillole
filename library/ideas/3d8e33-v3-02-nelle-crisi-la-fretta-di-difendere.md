@@ -24,6 +24,8 @@ image_subjects:
   - en:Cruise (company)
   - en:Public relations
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando la priorità diventa correggere la narrazione pubblica, le informazioni vengono date a pezzi e alcuni dettagli spariscono dalle comunicazioni. Il danno non nasce solo dall'incidente, ma dalla distanza che si crea tra ciò che si dice e ciò che emerge dopo. Anche un dettaglio apparentemente secondario, come lo spostamento del veicolo, può pesare più dell'evento stesso quando viene scoperto in ritardo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.423Z

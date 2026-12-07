@@ -23,6 +23,8 @@ image_subjects:
   - it:Nube
   - it:Cirro (nube)
 image_miss: "immagine troppo piccola (170 px): Luke_Howard.jpg · it:Nube: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Cirro (nube)"
+deep: "Un nome condiviso serve a chi osserva il cielo più di quanto sembri: senza un vocabolario comune, ogni osservatore descriverebbe le stesse nubi a modo suo e i confronti diventerebbero difficili. Con una classificazione stabile, un risultato ottenuto in un secolo resta leggibile in un altro. È un caso in cui il linguaggio tiene insieme il sapere scientifico nel tempo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.182Z

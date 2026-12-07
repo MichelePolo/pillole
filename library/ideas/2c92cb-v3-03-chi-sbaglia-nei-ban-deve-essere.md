@@ -25,6 +25,8 @@ image_subjects:
   - en:False positives and false negatives
   - it:Antispam
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Misurare solo le truffe non prese lascia fuori un lato del problema. Se i falsi positivi, cioè i ban sbagliati su persone legittime, non vengono registrati, nessuno vede il costo dell'errore e il sistema tende a espandersi senza freno. Il ragionamento che quasi tutti i ban sono giusti è un'ipotesi da verificare, perché quasi non equivale a tutti. Un tasso di errore accettabile va scelto in modo esplicito e poi tenuto sotto controllo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

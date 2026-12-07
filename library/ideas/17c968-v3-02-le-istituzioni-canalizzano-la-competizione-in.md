@@ -36,6 +36,8 @@ image:
     x: 0.86
     y: 0.36
   subject: Rubabandiera
+deep: Quando una rivalità violenta viene proibita, il bisogno che la alimentava non sparisce. La conseguenza è che l'istituzione deve offrire un canale alternativo, altrimenti il conflitto si sposta altrove. Un rito condiviso permette di misurarsi e di appartenere a un gruppo con meno violenza. Il caso della Miami University mostra come una forma regolata possa prendere il posto di quella vietata, mantenendo la coesione tra gli studenti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.877Z

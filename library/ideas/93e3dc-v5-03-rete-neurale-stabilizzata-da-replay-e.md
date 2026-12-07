@@ -24,6 +24,8 @@ image_subjects:
   - en:Volodymyr Mnih
   - en:Reinforcement learning
 image_miss: "voce inesistente: en:Deep Q-network · voce inesistente: en:Volodymyr Mnih · en:Reinforcement learning: immagine già usata da 3 idee"
+deep: "Se la rete che produce il valore obiettivo cambiasse a ogni aggiornamento, ogni correzione della rete principale sposterebbe anche il bersaglio, e l'errore si propagherebbe ai passi successivi. Tenere fissa la rete target per un certo numero di passi rende ogni fase vicina a una regressione ordinaria. Il replay agisce su un'altra fonte di instabilità: transizioni consecutive sono correlate, e mescolarle attenua questa dipendenza."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.167Z

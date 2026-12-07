@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Untitled_(point_de_vue),_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_(cropped).jpg
   article: en:View from the Window at Le Gras
   subject: Vista dalla finestra a Le Gras
+deep: "Non serve uno studio né un soggetto preparato per ottenere la prima immagine fissata dalla luce: basta una finestra puntata su un cortile e una camera oscura. La vista sfocata di tetti e cortile mostra che il medium nacque da un gesto quotidiano, non da una messa in scena. Il peltro ricoperto di bitume registrò la luce dopo ore di esposizione, e da quel risultato modesto conviene partire per capire come funziona la fotografia."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.238Z

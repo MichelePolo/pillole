@@ -25,6 +25,8 @@ image_subjects:
   - it:Evoluzione culturale
   - en:Cultural evolution
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se la copia fosse perfetta, ogni innovazione resterebbe intatta; la realtà però introduce errori a ogni passaggio. Un'ipotesi alternativa suggerisce che molti modelli diversi possano correggere a vicenda questi errori, così che l'accumulo non richieda una trasmissione impeccabile. Resta da capire quanto questo compenso sia sufficiente, e il dibattito su quanta precisione serva è ancora in corso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.112Z

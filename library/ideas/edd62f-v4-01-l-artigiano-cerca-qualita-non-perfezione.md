@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Iranian_handicraft.jpg
   article: it:Artigianato
   subject: Artigianato
+deep: "L'artigiano, secondo Perullo, non è né un creatore naturale né un produttore industriale: lavora senza un progetto fissato in anticipo, si adatta alle circostanze e ha in mente chi lo riceverà. Il suo sapere è analogico e imperfetto, mentre l'industria insegue una perfezione misurabile. La qualità si riconosce solo nel contesto in cui è in gioco, e non si misura oggettivamente."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.133Z

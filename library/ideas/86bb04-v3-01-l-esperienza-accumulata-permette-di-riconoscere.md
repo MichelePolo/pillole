@@ -22,6 +22,8 @@ image_subjects:
   - it:GeoGuessr
   - en:GeoGuessr
 image_miss: "voce senza immagine libera: it:GeoGuessr, e voce senza immagine libera: en:GeoGuessr · voce senza immagine libera: en:GeoGuessr, e voce senza immagine libera: it:GeoGuessr"
+deep: "Il riconoscimento immediato che nasce dall'esperienza somiglia a un'intuizione, ma è accumulo: dopo lunghe ore di esposizione, gli schemi si fissano e il cervello li applica prima di poterli nominare. Nella comunità dei giocatori questa capacità ha un nome, vibe guessing, e riguarda l'accordo tra asfalto, cielo e vegetazione. Chi la possiede spesso non sa spiegare perché, e la regola esplicita arriva solo dopo, se arriva."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.127Z

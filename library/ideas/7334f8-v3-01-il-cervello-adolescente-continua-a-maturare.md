@@ -34,6 +34,8 @@ image:
   article: en:Prefrontal cortex
   bg: "#ffffff"
   subject: Corteccia prefrontale
+deep: "Se la maturazione del cervello prosegue ben oltre la pubertà, la distanza tra sviluppo fisico e maturità neurologica diventa un dato rilevante per decidere della responsabilità dei minori. Secondo l'autore, questo scarto va pesato nelle valutazioni sull'imputabilità: il cervello di un ragazzo non è ancora quello di un adulto, anche quando il corpo lo sembra."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.704Z

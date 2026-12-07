@@ -22,6 +22,8 @@ image_subjects:
   - en:Few-shot learning
   - en:Prompt engineering
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un esempio fornito nel prompt agisce come una specifica implicita: mostra al modello il formato e il criterio della risposta senza doverli descrivere. Il vantaggio ha però un prezzo, perché ogni esempio occupa spazio nel contesto e può spingere il testo oltre il limite con documenti lunghi. Anche l'ordine e il formato degli esempi cambiano il risultato in modo netto, fino a far passare la stessa richiesta da prestazioni quasi casuali a prestazioni vicine allo stato dell'arte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.820Z

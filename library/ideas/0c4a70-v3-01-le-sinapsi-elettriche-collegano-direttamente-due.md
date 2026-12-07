@@ -31,6 +31,8 @@ image:
   article: en:Electrical synapse
   bg: "#ffffff"
   subject: Sinapsi elettrica
+deep: Una sinapsi elettrica funziona come un ponte diretto tra due cellule, costituito da canali gap junction, senza passaggi intermedi. Ne segue che il segnale viaggia in entrambe le direzioni e che conta soprattutto la differenza di tensione tra i due neuroni. Che nei mammiferi colleghino soprattutto neuroni inibitori distingue questa connessione dalla sinapsi chimica anche per il tipo di cellule coinvolte. Sono rimaste in ombra perché individuarle richiede di registrare contemporaneamente da entrambe le cellule.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.480Z

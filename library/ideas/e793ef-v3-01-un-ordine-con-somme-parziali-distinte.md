@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.6
   subject: Aritmetica modulare
+deep: Con numeri positivi la questione si chiude da sola, perché ogni somma parziale è più grande della precedente. Nell'aritmetica modulo un primo questa crescita non c'è più, e le somme possono ricadere sugli stessi valori. Per questo la congettura, rimasta aperta per anni, mostra quanto possa cambiare una proprietà ovvia passando a un altro sistema. Il risultato copre insiemi molto piccoli, molto grandi e di taglia media.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.627Z

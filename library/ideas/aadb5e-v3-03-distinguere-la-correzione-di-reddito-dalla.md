@@ -24,6 +24,8 @@ image_subjects:
   - it:Benessere sociale
   - it:Reddito
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se si attribuisce un peso uguale a tutti, la correzione resta una questione di misura: cambia lo strumento con cui si leggono i dati, non il giudizio su chi debba ricevere di più. Il prioritarismo, invece, decide che una persona svantaggiata conta di più, e questa scelta non si risolve con un calcolo. Separare i due piani evita di trasformare una correzione tecnica in una disputa politica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.446Z

@@ -20,6 +20,8 @@ quiz:
   a: Significa che la persona si preoccupa meno della convinzione, soffre meno e funziona meglio, anche se il pensiero può ripresentarsi.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Guarire da un delirio raramente significa che la convinzione sparisce del tutto. Più spesso cambia il rapporto con essa: la persona se ne preoccupa meno, sente meno angoscia e riesce a vivere la propria vita anche quando il pensiero ritorna. Questo sposta l'obiettivo dalla cancellazione alla riduzione del peso che la credenza ha sul comportamento. Il percorso combina terapia e, spesso, farmaci, e nel tempo molte persone migliorano in modo sensibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

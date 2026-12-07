@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.5
   subject: Conservazione dei beni culturali
+deep: Quando il degrado si può calcolare, proteggere ogni cosa allo stesso modo diventa impossibile, e la selezione avviene in ogni caso. Se non è dichiarata a scegliere è il caso, senza che nessuno ne risponda. Ammettere che non ogni cosa è salvabile, come propone l'ICOMOS, trasferisce la questione dalla tecnica alla responsabilità politica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.629Z

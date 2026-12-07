@@ -32,6 +32,8 @@ image:
   article: en:Reinforcement learning
   bg: "#ffffff"
   subject: Apprendimento per rinforzo
+deep: Quando il risultato si può misurare senza ambiguità, come il tempo di esecuzione di un programma, il segnale di ricompensa è preciso e il miglioramento può proseguire per un tempo lungo. Il limite dei token pesa meno proprio dove il giudizio è automatico. La forza del metodo dipende dunque dalla chiarezza del criterio di successo più che dalla quantità di testo disponibile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

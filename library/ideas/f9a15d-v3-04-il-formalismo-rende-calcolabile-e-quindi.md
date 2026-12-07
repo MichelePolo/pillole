@@ -23,6 +23,8 @@ image_subjects:
   - it:Max Horkheimer
   - it:Razionalità strumentale
 image_miss: "voce inesistente: it:Eclissi della ragione · it:Max Horkheimer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Razionalità strumentale"
+deep: Quando ciò che si può calcolare diventa l'unico criterio di realtà, tutto il resto esce dal quadro scientifico senza che nessuno lo decida esplicitamente. La conseguenza è che la descrizione scientifica finisce per plasmare il mondo che dice di descrivere, fino a presentarsi come l'unica immagine vera. Così la nozione stessa di sapere si restringe a ciò che è misurabile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.026Z

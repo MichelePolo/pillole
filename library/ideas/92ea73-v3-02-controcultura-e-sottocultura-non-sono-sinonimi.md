@@ -34,6 +34,8 @@ image:
     x: 0.42
     y: 0.24
   subject: Controcultura
+deep: "La differenza tra i due prefissi cambia la domanda da porsi davanti a un gruppo. Non basta osservare uno stile, un abbigliamento o una musica: bisogna capire se quello stile nasce per contestare un ordine o per occupare una nicchia già ordinata. Una comunità può essere riconoscibile e compatta senza essere ostile al potere, e il lessico aiuta a separare queste due situazioni, spesso confuse nel parlare comune."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Roman_SPQR_banner.svg
   article: en:Plebeians
   subject: Plebei
+deep: "Se gli archivi contengono quasi solo le parole di chi comandava, il silenzio dei subordinati non dice nulla sulla loro capacità di parlare. Significa soltanto che nessuno aveva interesse a conservarli. Leggere le fonti a contrappelo diventa allora un lavoro di scavo: si cercano le crepe in un testo scritto per altri scopi, dove una voce estranea può ancora affiorare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.346Z

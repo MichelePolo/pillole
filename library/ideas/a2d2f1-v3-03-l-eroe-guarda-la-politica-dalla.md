@@ -23,6 +23,8 @@ image_subjects:
   - it:Rocky IV
   - en:Rocky Balboa
 image_miss: "voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Public domain): Rocky_vs._Thunderlips_(cropped_to_Rocky).jpg"
+deep: "Un personaggio che non si occupa di politica può ritrovarsi dentro la storia grande, perché sono i conflitti tra potenze a raggiungere la sua vita privata e non il contrario. Il suo sistema di valori resta quello delle persone vicine: amici, lealtà, famiglia. Questo rovescia l'idea dell'eroe che sceglie il campo di battaglia: qui è il campo di battaglia a bussare alla porta di casa, e la reazione resta fedele ai legami di sempre."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.960Z

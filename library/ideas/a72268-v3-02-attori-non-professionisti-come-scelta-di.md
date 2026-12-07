@@ -34,6 +34,8 @@ image:
     x: 0.82
     y: 0.18
   subject: La terra trema
+deep: Affidare i ruoli principali a non professionisti cambia il rapporto tra film e realtà. Chi recita la propria vita, parlando la propria lingua, porta nella scena fatiche e speranze che un attore di mestiere dovrebbe imparare a costruire. Nel caso di Aci Trezza, il siciliano dei protagonisti non era un dettaglio di colore ma parte della credibilità del racconto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.239Z

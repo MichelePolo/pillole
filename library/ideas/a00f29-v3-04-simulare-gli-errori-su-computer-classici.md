@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Quantum_Simulator_Crystal.jpg
   article: en:Quantum simulator
   subject: Quantum simulator
+deep: Un processore quantistico costa molto da costruire e da provare, quindi ricostruirne il comportamento su computer classici permette di lavorare prima sul modello. Modelli di rumore cuciti sull'architettura riproducono le fonti di errore tipiche del dispositivo, così che gli schemi di correzione si possano valutare in anticipo. Le strategie che non reggono al rumore simulato si scartano prima di arrivare all'hardware, senza sostituire la verifica sperimentale ma riducendo i tentativi costosi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.577Z

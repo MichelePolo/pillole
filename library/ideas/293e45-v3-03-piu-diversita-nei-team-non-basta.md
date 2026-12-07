@@ -33,6 +33,8 @@ image:
   article: en:Software bug
   bg: "#000000"
   subject: Bug
+deep: Chi pensa che la diversità dei team corregga da sola i difetti confonde la composizione di un gruppo con il suo funzionamento. Le segnalazioni diventano correzioni solo se qualcuno ha l'autorità di stabilire le priorità e i processi per sistemarle. Senza questo, un team variegato può accumulare le stesse anomalie di uno omogeneo, perché la responsabilità sulla qualità non è stata assegnata. La differenza sta nella struttura decisionale più che nella somma dei profili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.661Z

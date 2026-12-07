@@ -25,6 +25,8 @@ image_subjects:
   - it:Moderazione dei contenuti
   - en:Dan Luu
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Una regola scritta in modo chiaro, come vietare i veicoli in un parco, smette di sembrare chiara appena compare un caso ai margini. Ciascuno la applica in base a come la intende, e nessuna formulazione più dettagliata chiude davvero la questione, perché ogni precisazione apre nuovi confini. Per questo il disaccordo non nasce da cattiva fede: lo stesso testo, letto con onestà, produce interpretazioni diverse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.944Z

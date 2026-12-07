@@ -23,6 +23,8 @@ image_subjects:
   - it:Centro di salute mentale
   - it:Servizio sanitario nazionale
 image_miss: "licenza non ammessa (Attribution): The_prevalence_of_mental_illness_is_higher_in_more_unequal_rich_countries.jpg · voce senza immagine libera: it:Dipartimento di salute mentale · it:Servizio sanitario nazionale: immagine già usata da un'idea della stessa fonte"
+deep: Quando un centro è vicino e facile da raggiungere, può far emergere un bisogno che altrove resta nascosto o arriva tardi. Le differenze tra regioni, lette così, non indicano una popolazione più malata ma un'organizzazione che cambia il quadro. Chi non ha servizi a portata di mano tende a rivolgersi solo quando la situazione è grave, e i dati senza questo contesto rischiano di confondere effetto e causa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.704Z

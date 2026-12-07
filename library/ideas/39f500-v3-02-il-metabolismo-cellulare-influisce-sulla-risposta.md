@@ -31,6 +31,8 @@ image:
   article: it:Metabolismo
   bg: "#ffffff"
   subject: Metabolismo
+deep: "Il metabolismo entra in gioco prima ancora del farmaco: se una cellula cambia il modo in cui produce energia, cambia anche ciò che il trattamento trova davanti a sé. Consumare meno ossigeno e produrre più lattato sono segnali di un assetto diverso, non dettagli di contorno. Questo sposta la domanda: non basta chiedersi perché un farmaco fallisce, bisogna guardare anche da dove la cellula prende energia e come la usa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.107Z

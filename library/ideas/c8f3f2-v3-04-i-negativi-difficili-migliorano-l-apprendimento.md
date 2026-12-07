@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hard_negative_selection_schema.png
   article: en:Hard negative mining
   subject: Hard negative mining
+deep: Un negativo difficile è vicino all'ancora, quindi insegna molto, ma proprio questa vicinanza lo rende ambiguo. Senza etichette non si sa se due esempi appartengano davvero a classi diverse, e un falso negativo spinge il modello a separare ciò che dovrebbe restare unito. Secondo l'autrice, Chuang e colleghi mostrano che questo errore può far crollare le prestazioni. Da qui nasce la ricerca di metodi che correggano il bias del campionamento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.148Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:M. C. Escher
   - en:Caroline MacGillavry
 image_miss: "immagine troppo piccola (219 px): H.S.M._Coxeter.jpeg · it:M. C. Escher: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Caroline MacGillavry"
+deep: "Le opere più complesse dal punto di vista matematico nacquero anche da uno scambio continuo, non solo da un talento individuale. Con Coxeter la corrispondenza durò fino alla morte, e con la cristallografa MacGillavry l'analisi della simmetria dei colori mostrò aspetti che nessuna delle due avrebbe visto da sola. Lo scambio andava in entrambe le direzioni: l'arte stimolava a sua volta domande di ricerca."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.869Z

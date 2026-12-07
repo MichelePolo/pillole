@@ -33,6 +33,8 @@ image:
     x: 0.5
     y: 0.19
   subject: Dario Bellezza
+deep: Un'implicazione concreta riguarda la nozione di originalità. Se ogni autore è costruito da letture precedenti, la domanda utile non è da quali fonti si sia liberato, ma come le abbia assorbite e riorganizzate. Anche la polemica contro un maestro presuppone una familiarità precisa con la sua opera, e questo rende difficile immaginare una scrittura nata da zero.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.886Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ReLU_and_GELU.svg
   article: en:Rectified linear unit
   subject: Rettificatore (reti neurali)
+deep: "Il principio ha una conseguenza precisa: ogni strato di una rete può riorganizzare l'informazione, ma non creare nuovi fatti sul mondo. Chi attribuisce alla profondità del modello una comprensione nuova sottovaluta quanto già c'era nell'input. Anche le non linearità vanno lette così: la ReLU, azzerando i valori negativi, cancella dettagli in modo irreversibile, e nessuno strato successivo può recuperarli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.812Z

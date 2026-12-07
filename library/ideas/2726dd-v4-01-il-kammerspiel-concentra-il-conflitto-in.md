@@ -22,6 +22,8 @@ image_subjects:
   - it:Kammerspiel
   - en:Kammerspiel
 image_miss: "voce senza immagine libera: it:Kammerspiel, e voce senza immagine libera: en:Chamber play · voce senza immagine libera: en:Chamber play"
+deep: "Il kammerspiel porta il dramma in una stanza, senza spazi aperti che attenuino la tensione. Al cinema questa scelta si traduce in inquadrature ravvicinate: la macchina resta sui volti e sui loro sobbalzi emotivi. Lo spettatore non può allontanarsi dalla scena insieme ai personaggi, e il conflitto non ha via di fuga."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.170Z

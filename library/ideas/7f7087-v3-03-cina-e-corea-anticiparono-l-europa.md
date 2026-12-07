@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beijing.Musee_imprimerie.caracteres_mobiles.Bisheng.jpg
   article: en:Bi Sheng
   subject: Bi Sheng
+deep: La stampa a caratteri mobili non fu un'invenzione soltanto europea. In Cina comparve in modo indipendente intorno al 1041, con caratteri in terracotta, e in Corea furono stampati libri in metallo già nel 1377. Questo colloca Gutenberg dentro una storia con radici multiple. Il contributo europeo fu soprattutto una tecnica capace di diffondersi su larga scala.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

@@ -26,6 +26,8 @@ image_subjects:
   - en:Artificial intelligence
   - it:Salvatore Sanfilippo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un agente che ha davanti due implementazioni solide di una funzione ne ricava il modo di scrivere la terza, senza che nessuno glielo spieghi. Ne segue che la qualità del codice esistente incide direttamente su quanto il sistema si estende bene, perché gli esempi fanno da vincolo. Anche la documentazione cambia destinatario: deve essere leggibile da chi dovrà poi modificare il progetto, persona o macchina che sia."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

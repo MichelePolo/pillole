@@ -23,6 +23,8 @@ image_subjects:
   - en:Free will
   - en:The Book of Beliefs and Opinions
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se l'atto è attribuibile a chi lo compie solo quando la scelta è libera, la responsabilità dipende dalla possibilità di fare diversamente. Il richiamo ai sensi serve a rendere la libertà un dato di esperienza, non una premessa teorica. Da qui si capisce perché le leggi umane e il premio o la punizione dell'aldilà presuppongano lo stesso fondamento. La compatibilità con la prescienza divina è la tesi che Saadya sostiene, e il testo la presenta come sua.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.992Z

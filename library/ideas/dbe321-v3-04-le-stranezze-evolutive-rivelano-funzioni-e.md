@@ -33,6 +33,8 @@ image:
   article: en:Retina
   bg: "#ffffff"
   subject: Retina
+deep: La retina dei vertebrati è disposta al contrario, e questo dettaglio della storia evolutiva spiega perché esistano il punto cieco e alcuni distacchi di retina. Un tratto conservato per accidente diventa così una chiave per capire la funzione e i guasti del sistema. Le reti neurali, ottimizzate in modo diverso, hanno invece vulnerabilità proprie, come la sensibilità a piccole modifiche dei pixel, che non raccontano nulla della visione biologica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.940Z

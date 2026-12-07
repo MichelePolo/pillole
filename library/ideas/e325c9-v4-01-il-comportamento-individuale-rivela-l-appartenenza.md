@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg
   article: en:Naked mole-rat
   subject: Heterocephalus glaber
+deep: Se il modo di muoversi di un animale isolato conserva tracce della colonia e del rango, il comportamento individuale non è neutro rispetto al gruppo. Un modello addestrato sui movimenti riesce a riconoscere la colonia di provenienza e la posizione gerarchica anche senza compagni intorno. Secondo i ricercatori, la vita sociale lascia un'impronta nei gesti abituali, e la separazione fisica dal gruppo non la cancella.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.166Z

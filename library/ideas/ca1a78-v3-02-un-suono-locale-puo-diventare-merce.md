@@ -24,6 +24,8 @@ image_subjects:
   - en:Emory Cook
   - en:Puerto Rico
 image_miss: "voce inesistente: en:Emory Cook · en:Puerto Rico: immagine già usata da un'idea della stessa fonte"
+deep: Quando un suono legato a un luogo viene staccato dal suo contesto, il valore non sta più nel posto ma nel prodotto che se ne ricava. Il disco del 1959 mostra come il canto raccolto sul posto possa diventare la cornice di una canzone pensata per vendere un albergo. Il suono resta autentico, ma a decidere come usarlo è chi lo commercializza, non chi lo vive.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.638Z

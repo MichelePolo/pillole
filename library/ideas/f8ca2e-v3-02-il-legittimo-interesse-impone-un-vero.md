@@ -32,6 +32,8 @@ image:
   article: en:General Data Protection Regulation
   bg: "#00339b"
   subject: Regolamento generale sulla protezione dei dati
+deep: Quando il creditore invoca il legittimo interesse, la tutela della persona non si esaurisce nel renderla informata. Serve un'opposizione effettiva, e il titolare deve valutare, prima di trattare i dati, se il proprio interesse prevalga su quello del singolo. Se il debitore si oppone per una ragione legata alla sua situazione particolare, spetta al titolare decidere quale interesse debba prevalere. Il bilanciamento diventa così un passaggio concreto e non una formula.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.334Z

@@ -36,6 +36,8 @@ image:
     x: 0.47
     y: 0.2
   subject: Pubertà
+deep: "La pubertà che arriva prima non porta con sé un'anticipazione della vita adulta: il corpo accelera, ma i passaggi sociali restano alle loro scadenze o si spostano più avanti. Secondo l'autore, il disallineamento tra maturità fisica e comportamento rallenta l'accesso all'autonomia, invece di favorirla. Per questo l'adolescenza può iniziare prima e concludersi più tardi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

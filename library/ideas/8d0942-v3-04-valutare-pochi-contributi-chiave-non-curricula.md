@@ -35,6 +35,8 @@ image:
     x: 0.36
     y: 0.14
   subject: Revisione paritaria
+deep: Chiedere di indicare pochi lavori e di raccontarne il contesto costringe a distinguere ciò che una persona ha fatto da ciò che compare nel suo elenco. Un candidato deve dire quale problema affrontava e che cosa ha aggiunto. Gli indicatori restano utili come punto di partenza, ma non decidono da soli, e la decisione finale spetta a esperti indipendenti che rendano pubbliche le ragioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

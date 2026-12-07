@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
   article: en:Smartphone
   subject: Smartphone
+deep: Un bambino che non sperimenta da solo rischia di imparare a dipendere dagli adulti o dallo schermo, non a scegliere. Ogni errore affrontato senza mediazione insegna qualcosa che nessuna spiegazione può trasmettere, perché la fiducia in sé nasce dal fare. Trattare l'esperienza diretta come requisito dello sviluppo cambia il modo in cui si valutano i tempi liberi, le uscite senza genitori e le attività non guidate, che diventano parte del percorso di crescita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.942Z

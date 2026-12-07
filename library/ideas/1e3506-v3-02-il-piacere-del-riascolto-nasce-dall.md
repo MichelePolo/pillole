@@ -35,6 +35,8 @@ image:
     x: 0.56
     y: 0.29
   subject: David Huron
+deep: Il piacere di riascoltare, secondo questa tesi, non dipende dalla novità ma dal fatto che il cervello indovina ciò che arriverà e ne ottiene una soddisfazione. Ne deriva che chi ascolta una seconda volta ha più spazio per notare dettagli rimasti in ombra alla prima. Il riascolto diventa quindi una forma di attenzione, più che una ripetizione passiva di qualcosa già conosciuto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.178Z

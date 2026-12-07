@@ -23,6 +23,8 @@ image_subjects:
   - en:Ladybird (web browser)
   - en:Web browser
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Pensare alla sicurezza come a un muro unico non regge: con un processo per ogni scheda, il muro si trasforma in una serie di stanze chiuse, e una pagina ostile non può passare alla successiva. Lo stesso principio spiega perché molte schede aperte occupino più memoria: ogni stanza porta con sé il proprio arredo, cioè il proprio carico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.346Z

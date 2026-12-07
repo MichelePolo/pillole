@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Uffizi_Gallery,_Florence.jpg
   article: it:Museo
   subject: Museo
+deep: Definire il museo moderno per approccio evita l'equivoco di misurarlo sull'età delle collezioni. Secondo Isabella Pezzini i tratti distintivi sono un'architettura che compete con le opere, una programmazione fatta di eventi, allestimenti flessibili e un rapporto aperto con lo spazio urbano. Il museo cambia quindi forma senza perdere il peso simbolico, politico e identitario che lo rende un'istituzione. È un passaggio che riguarda il modo di funzionare, non la data di acquisizione delle opere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.434Z

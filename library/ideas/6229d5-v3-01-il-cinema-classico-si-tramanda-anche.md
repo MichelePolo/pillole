@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Enk%C5%8D-ji,_Kyoto_Inside.jpg
   article: en:Tatami
   subject: Tatami
+deep: "Un'inquadratura bassa, all'altezza del tatami, dice di più di un tema dichiarato: la scelta di dove mettere la macchina da presa porta con sé una storia di sguardi. Chi conosce il cinema di Ozu riconosce subito quella postura della camera, e capisce che l'infanzia, in quella tradizione, si guarda dal punto di vista dei bambini. Così una continuità di stile sopravvive anche quando cambiano i soggetti e le epoche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.480Z

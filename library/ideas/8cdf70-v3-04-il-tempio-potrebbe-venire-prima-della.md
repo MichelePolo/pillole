@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg
   article: it:Göbekli Tepe
   subject: Göbekli Tepe
+deep: Se il rituale precede l'agricoltura, la città non nasce soltanto da campi e magazzini. Il bisogno simbolico, allora, non sarebbe un lusso di società già ricche, ma una forza capace di riunire gruppi di cacciatori. Il rovesciamento proposto da Schmidt riguarda quindi l'origine, non solo la cronologia dei ritrovamenti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.654Z

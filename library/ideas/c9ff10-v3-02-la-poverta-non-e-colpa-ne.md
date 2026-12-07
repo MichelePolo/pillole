@@ -20,6 +20,8 @@ quiz:
   a: Perché è il prodotto di un'organizzazione sociale e di rapporti di forza, non di sfortuna o di colpe personali.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se la subordinazione economica non nasce dal caso né dalle colpe dei singoli, ogni discorso che la attribuisce alla persona perde la sua base. La conseguenza è spostare lo sguardo dai comportamenti individuali ai rapporti di forza e alla storia che li ha prodotti. Anche la marginalità delle minoranze di genere e sessuali, in questa lettura, smette di apparire naturale e diventa un assetto da modificare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

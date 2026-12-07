@@ -35,6 +35,8 @@ image:
     x: 0.38
     y: 0.57
   subject: Willard Van Orman Quine
+deep: "L'olismo semantico cambia il modo di pensare la singola parola: non ha un significato da sola, ma dentro la rete di tutte le altre. La conseguenza è che ritoccare il senso di un termine tocca anche gli altri. Si distingue dall'atomismo, che attribuisce a ogni parola un significato indipendente, e dal molecolarismo, che la lega solo a un piccolo gruppo di termini."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

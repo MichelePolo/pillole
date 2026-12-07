@@ -23,6 +23,8 @@ image_subjects:
   - en:Question answering
   - it:Elaborazione del linguaggio naturale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un dataset costruito a partire da pochi documenti produce domande molto simili tra loro, quindi un sistema può imparare a ricordare le risposte invece di cercare davvero. Il recupero appreso, addestrato su questi esempi, troverebbe le stesse porzioni di testo più volte. Valutare un sistema su un benchmark del genere può dare un risultato gonfiato rispetto alla sua capacità reale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.903Z

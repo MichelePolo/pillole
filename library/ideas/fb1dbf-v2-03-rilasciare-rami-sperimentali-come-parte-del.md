@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Git-logo.svg
   article: en:Git
   subject: Git (software)
+deep: "Pubblicare un ramo sperimentale non come anticamera ma come parte del progetto sposta il momento della decisione. La comunità può provarlo, affinarlo con i propri agenti e farsi un giudizio concreto prima di integrarlo. Così il ramo instabile non resta fuori dalla storia ufficiale: diventa il luogo in cui si decide collettivamente che cosa entra nel progetto e che cosa no."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

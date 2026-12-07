@@ -23,6 +23,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - it:Rete neurale artificiale
 image_miss: "it:Intelligenza artificiale generativa: immagine già usata da 3 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 3 idee · it:Rete neurale artificiale: immagine già usata da 3 idee"
+deep: "La conseguenza è che la parola algoritmo copre due oggetti diversi: il programma di addestramento e i parametri che ne escono. Chi pensa che un calcolo lungo sia già incomprensibile confonde la quantità con l'opacità. Una somma di frazioni con numeri enormi resta comprensibile a chiunque conosca le regole, mentre un singolo parametro no."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.262Z

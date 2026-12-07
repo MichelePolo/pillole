@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Job_Advertisement_Board_in_Shenzhen_-01.jpg
   article: it:Mercato del lavoro
   subject: Mercato del lavoro
+deep: "Incrociare impatto potenziale sulle mansioni, competenze richieste e andamento reale di assunzioni permette di collegare ciò che un'analisi isolata lascerebbe separato. Una formazione uguale per tutti non distingue tra mestieri che cambiano e mestieri stabili, e perciò serve poco. La misurazione diventa quindi una condizione preliminare: senza sapere dove cambia il lavoro, ogni scelta resta una congettura sul territorio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.924Z

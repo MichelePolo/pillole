@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg
   article: it:Chiesa di San Carlo alle Quattro Fontane
   subject: Chiesa di San Carlo alle Quattro Fontane
+deep: Le pareti concave e le cupole a cassettoni fanno salire lo sguardo al cielo più che all'altare. Per Borromini la perfezione non sta nel rispetto della regola classica, ma nella somiglianza con la natura, dove la semplicità si intreccia alla complessità. Così la luce rivela ciò che la vista da sola non coglie, e lo spazio diventa un modo di avvicinarsi all'infinito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.033Z

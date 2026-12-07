@@ -32,6 +32,8 @@ image:
   article: en:Dirichlet character
   bg: "#ffffff"
   subject: Carattere di Dirichlet
+deep: "Le congetture sulla funzione zeta formano una gerarchia di affermazioni via via più ampie. L'ipotesi generalizzata (GRH) introduce al posto dei numeratori i caratteri di Dirichlet, ma la conclusione resta la stessa: gli zeri nella striscia critica stanno sulla retta ½. L'ipotesi estesa (ERH) riguarda invece i campi di numeri e implica la GRH, quindi dimostrarla porterebbe con sé anche la generalizzata."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.875Z

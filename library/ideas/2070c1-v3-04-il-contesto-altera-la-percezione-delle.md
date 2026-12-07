@@ -25,6 +25,8 @@ image_subjects:
   - en:Kuleshov effect
   - it:Montaggio cinematografico
 image_miss: "formato non gestito (application/ogg): KuleshovEffectExample.ogv · formato non gestito (application/ogg): KuleshovEffectExample.ogv · it:Montaggio cinematografico: immagine già usata da un'idea della stessa fonte"
+deep: "Se cambia il contesto, cambia anche la lettura dell'espressione di un attore, e quindi l'idea di quali pensieri e sentimenti abbia. Il meccanismo indicato è che il contesto crea aspettative, che guidano l'interpretazione del volto. La prova diretta del fenomeno, però, è fragile: il materiale originale andò distrutto e le testimonianze non coincidono. Conviene quindi trattare l'esperimento con cautela, tenendo ferma l'intuizione che le aspettative orientano lo sguardo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.333Z

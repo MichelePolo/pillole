@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.49
   subject: Famiglia
+deep: Il passato familiare non resta sullo sfondo, ma entra nel corpo e nel modo di reagire di chi viene dopo. Ferite e abitudini arrivano senza scelta, eppure ciascuno può trasformarle. La conseguenza è che l'influenza va riconosciuta prima di poter essere affrontata, perché non si cancella semplicemente decidendo di dimenticarla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.198Z

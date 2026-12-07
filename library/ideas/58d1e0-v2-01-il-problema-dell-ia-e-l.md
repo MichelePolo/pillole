@@ -25,6 +25,8 @@ image_subjects:
   - en:Black box
   - en:Epistemology
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Prima di chiedersi se un sistema sia affidabile, bisogna sapere che cosa renda inaccessibile il suo funzionamento. Un errore si può contare e correggere, mentre un'opacità può restare nascosta anche quando i risultati sono giusti. Per questo la domanda sull'accesso epistemico viene prima del giudizio sull'affidabilità: se non si capisce da dove viene un output, non si sa nemmeno che cosa significhi averlo verificato."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.773Z

@@ -34,6 +34,8 @@ image:
   article: it:Selezione naturale
   bg: "#ffffff"
   subject: Selezione naturale
+deep: Applicare la selezione naturale a molecole che si copiano è un'ipotesi che sposta l'evoluzione in chimica prima ancora che in biologia. Se una variante si replica più in fretta, si diffonde senza bisogno di una cellula che la contenga. La catena di passaggi proposta, da molecole che si copiano a molecole che catalizzano il metabolismo fino alle protocellule, descrive un percorso graduale, e ogni tappa va verificata in laboratorio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.584Z

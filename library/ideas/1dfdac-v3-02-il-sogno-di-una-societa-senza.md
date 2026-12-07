@@ -25,6 +25,8 @@ image_subjects:
   - it:Meritocrazia
   - it:Qualunquismo
 image_miss: "voce senza immagine libera: it:Tecnocrazia, e voce senza immagine libera: en:Technocracy · voce senza immagine libera: it:Meritocrazia, e voce senza immagine libera: en:Meritocracy · voce senza immagine libera: it:Qualunquismo"
+deep: Un potere neutro e tecnico, che non crea attrito, appare una soluzione ragionevole finché si accetta che l'efficienza prenda il posto della trattativa. Quando la negoziazione scompare, a restare forti sono i pochi che già controllano le risorse. Il testo collega così il ruolo dei competenti al rischio di una democrazia svuotata, dove le decisioni si concentrano senza più essere contestate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.718Z

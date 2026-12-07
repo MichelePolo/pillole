@@ -36,6 +36,8 @@ image:
     x: 0.55
     y: 0.18
   subject: Mahatma Gandhi
+deep: "La nonviolenza indiana non va letta soltanto come principio morale del Mahatma. Lo studioso Dalip Singh ne sottolinea anche il valore pratico: per molti seguaci era una strategia che funzionava sul piano politico. Questo aiuta a capire perché le campagne dal Non-Cooperation Movement al Quit India Movement abbiano mantenuto una coerenza di metodo. Chi osserva le proteste odierne dall'esterno rischia di vederne solo la forma, mentre la radice sta in una scelta politica ormai sedimentata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.124Z

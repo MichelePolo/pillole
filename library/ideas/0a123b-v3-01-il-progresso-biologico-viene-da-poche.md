@@ -33,6 +33,8 @@ image:
   article: en:CRISPR gene editing
   bg: "#ffffff"
   subject: Tecnica CRISPR
+deep: Il tempo che passa tra una scoperta resa possibile e il suo uso pratico conta quanto la scoperta stessa. Le ripetizioni alla base di CRISPR erano note nei batteri fin dagli anni Ottanta, eppure ci sono voluti venticinque anni per farne uno strumento di editing. Chi valuta quando un'innovazione arriverà a dare frutti deve mettere in conto questa distanza, che è la regola più che l'eccezione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.169Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg
   article: en:Microsoft
   subject: Microsoft
+deep: "Il criterio della venture capital sposta l'attenzione dalla singola iniziativa al rendimento dell'intero insieme. Un progetto che rende molto può coprire molte perdite, quindi l'elenco dei fallimenti non dice da solo quanto il portafoglio valga. Lo stesso vale per giudicare una leadership: contano i risultati complessivi e la gestione delle scommesse, non il fatto che prodotti come Bing, Zune o HoloLens non abbiano funzionato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.372Z

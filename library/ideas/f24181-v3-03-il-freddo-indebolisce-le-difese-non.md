@@ -21,6 +21,8 @@ image_subjects:
   - it:Raffreddore
   - en:Common cold
 image_miss: "it:Raffreddore: immagine già usata da un'idea della stessa fonte · en:Common cold: immagine già usata da un'idea della stessa fonte"
+deep: "Togliere la causa diretta sposta la domanda su un altro punto: quando un virus è già presente, il freddo potrebbe rendere la mucosa nasale meno capace di bloccarne l'ingresso nelle cellule. Ne segue che l'esposizione all'aria fredda conta soprattutto in presenza di un'infezione. La fonte resta prudente e non collega questo meccanismo a un comportamento preciso, come uscire senza cappello, che quindi non risulta dimostrato come causa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.594Z

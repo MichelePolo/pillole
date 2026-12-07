@@ -23,6 +23,8 @@ image_subjects:
   - it:Tellegen
   - it:Riccio
 image_miss: "voce inesistente: it:Riccio (animale) · pagina di disambiguazione: it:Tellegen · pagina di disambiguazione: it:Riccio"
+deep: Quando immaginiamo un incontro, la fantasia può pesare più della persona reale. Chi si prepara a una visita con un copione già scritto arriva con aspettative che l'altro non può soddisfare né smentire. In questo modo la relazione si gioca in gran parte prima di cominciare, dentro la testa di chi attende. Accorgersi di questo slittamento è il primo passo per distinguere l'altro dalla sua immagine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.779Z

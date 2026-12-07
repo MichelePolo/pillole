@@ -22,6 +22,8 @@ image_subjects:
   - it:Autismo
   - en:Autism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Due alterazioni genetiche diverse possono arrivare allo stesso punto, come strade che confluiscono in una stessa piazza. Il vantaggio concettuale è notevole: se molte cause colpiscono gli stessi circuiti, studiare un nucleo di regolatori può avere più senso che inseguire ogni gene separatamente. Lo sviluppo neurale diventa così il luogo dove si incontrano effetti di origine diversa, e la stessa rete offre un punto di osservazione comune."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.380Z

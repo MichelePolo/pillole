@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Museum_Wormiani_Historia_1655_Wellcome_L0000128.jpg
   article: en:Cabinet of curiosities
   subject: Wunderkammer
+deep: Il possesso di un oggetto, in quel secolo, diceva qualcosa di chi lo teneva. Un collezionista che esponeva strumenti, oggetti naturali e dipinti mostrava di saper riconoscere ciò che quegli oggetti rappresentavano. Il valore della raccolta stava quindi in ciò che rimandava, più che nei singoli pezzi. Questo fa della stanza una dichiarazione sul proprietario, un modo di presentarsi, prima ancora che un luogo di studio.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.251Z

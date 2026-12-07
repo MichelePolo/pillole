@@ -24,6 +24,8 @@ image_subjects:
   - en:Interstellar medium
   - en:Milky Way
 image_miss: "licenza non ammessa (Attribution): WHAM_survey.png · en:Milky Way: immagine già usata da un'idea della stessa fonte"
+deep: "Se il gas tra le stelle non si divide soltanto in freddo e caldo, il modello a due stati va ripensato nei punti in cui sembrava completo. La parte intermedia e instabile non è un dettaglio marginale: se fosse davvero molto grande, cambierebbe il bilancio di tutto il gas. Resta però una cautela necessaria, perché i metodi statistici possono produrre errori, e una tesi così forte richiede altri dati prima di essere accettata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.453Z

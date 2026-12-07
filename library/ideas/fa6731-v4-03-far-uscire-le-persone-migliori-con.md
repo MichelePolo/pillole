@@ -34,6 +34,8 @@ image:
     x: 0.7
     y: 0.42
   subject: Ingegnere
+deep: Il ricambio non è neutro rispetto a chi se ne va. Quando le uscite aumentano, chi ha più alternative trova un'altra strada per primo, e spesso sono le persone più capaci. Una leva generica, applicata a tutti, non distingue tra chi si vuole trattenere e chi no, e così colpisce proprio il personale che l'azienda avrebbe voluto conservare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.926Z

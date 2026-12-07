@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - it:Modello linguistico di grandi dimensioni
 image_miss: "en:Large language model: immagine già usata da 69 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 69 idee"
+deep: "La posizione di Kreinin non nega i benefici dell'IA: sostiene che la prudenza dipenda dal tipo di problema, e che molti problemi reali non offrono un criterio di successo abbastanza chiaro da guidare un ciclo automatico. Il punto pratico è il codice che nessuno sa leggere, generato e poi lasciato in produzione. Scegliere quanta ambizione avere diventa una decisione da prendere caso per caso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.617Z

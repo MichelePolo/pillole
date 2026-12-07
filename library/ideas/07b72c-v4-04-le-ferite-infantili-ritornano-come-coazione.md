@@ -24,6 +24,8 @@ image_subjects:
   - en:Galit Atlas
   - it:Psicoanalisi
 image_miss: "voce inesistente: it:Galit Atlas · en:Galit Atlas: immagine già usata da un'idea della stessa fonte · it:Psicoanalisi: immagine già usata da 3 idee"
+deep: "Quando uno stesso schema relazionale si ripresenta, può sembrare un destino, ma ha radici precise nelle ferite vissute da bambini. Il passaggio che conta è dal ripetere al comprendere: riconoscere il ritorno dello schema e ricostruirne l'origine. Non basta capire in astratto, perché serve il tempo di fermarsi e dare significato alle proprie esperienze, in modo che questa consapevolezza guidi davvero il cambiamento."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.413Z

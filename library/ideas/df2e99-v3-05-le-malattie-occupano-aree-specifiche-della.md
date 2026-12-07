@@ -33,6 +33,8 @@ image:
     x: 0.47
     y: 0.26
   subject: Albert-László Barabási
+deep: "Se i geni di una malattia formano un'area riconoscibile della rete, la mappa indica dove cercare invece di allargare l'analisi alla cieca. La metafora della città rende l'idea: ogni gruppo di malattie ha un quartiere proprio, e quel quartiere può essere individuato. La forza della tesi sta nel trattare la posizione nella rete come un dato da misurare, non come un'impressione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

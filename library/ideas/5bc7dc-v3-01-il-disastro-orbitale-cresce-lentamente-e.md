@@ -32,6 +32,8 @@ image:
   article: en:Kessler syndrome
   bg: "#000000"
   subject: Sindrome di Kessler
+deep: Il rischio orbitale non appare come un crollo visibile, ma come un accumulo che può restare nascosto per decenni. Poiché a quelle quote l'aria è troppo rada per frenare un frammento, ogni detrito resta in orbita e si somma ai precedenti. Per questo, una volta innescata la reazione, fermarla diventa difficile, anche se i singoli eventi sembrano trascurabili presi uno per uno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.670Z

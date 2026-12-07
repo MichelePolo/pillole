@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
   article: en:Cache (computing)
   subject: Cache
+deep: "Con la modalità a diffusione il server rinuncia a sapere quale client conserva quale chiave, e lo sostituisce con l'iscrizione a un prefisso. Il costo si sposta dalla memoria alla rete: arrivano più messaggi, ma solo per le chiavi che rientrano nei prefissi scelti. È un compromesso tra precisione e memoria, sensato quando la memoria è il vincolo principale."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.210Z

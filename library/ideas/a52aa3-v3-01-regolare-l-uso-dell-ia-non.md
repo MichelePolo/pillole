@@ -32,6 +32,8 @@ image:
   article: it:Unione europea
   bg: "#00339b"
   subject: Unione europea
+deep: Chi immagina una legge contro la tecnologia in sé si aspetta divieti generali, che qui non ci sono. Il bersaglio è l'uso, e questo sposta la domanda da che cosa sia l'IA a dove e come venga impiegata. Ne deriva che la stessa tecnica può essere soggetta a regole stringenti in un ambito e lasciata libera in un altro. È un modo di legiferare che tiene insieme protezione e innovazione, senza bloccare lo sviluppo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.503Z

@@ -34,6 +34,8 @@ image:
     x: 0.51
     y: 0.36
   subject: Melanie Klein
+deep: Dividere le figure familiari in buone e cattive è un meccanismo che il bambino usa per orientarsi, ma non si spegne con l'età. Nell'adulto torna in forme riconoscibili, e spesso si comprende solo dopo, quando si possiede un lessico più ricco per leggere ciò che è accaduto. La conseguenza è che l'obiettivo non è smettere di idealizzare, bensì tenere insieme lo sguardo del bambino e quello dell'adulto. La teoria di Melanie Klein dà un nome a questo processo, che secondo Hochberg si estende anche ad altre cose.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.208Z

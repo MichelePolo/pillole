@@ -25,6 +25,8 @@ image_subjects:
   - en:Eyal Weizman
   - it:Architettura
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Distruggere una scuola o un sito archeologico produce un effetto che va oltre il danno materiale: se mancano i luoghi, manca anche un appoggio per ricordare. La tabula rasa indica proprio la cancellazione dell'evidenza come strada verso la dimenticanza. Accostare la rimozione collettiva mostra come una società possa tacere su ciò che sa, lasciando che le pietre spariscano senza bisogno di discuterne."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.674Z

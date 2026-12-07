@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bituminous_Coal.JPG
   article: en:Coal
   subject: Carbone
+deep: "Per quarant'anni le emissioni da combustibili fossili sono calate soprattutto durante grandi crisi economiche. Oggi il legame tra crescita e inquinamento sembra allentarsi: alla fine del 2025, 59 paesi avevano fatto crescere l'economia e ridotto le emissioni nei sei anni precedenti, contro 20 nel 1996. Secondo gli autori del rapporto, questo è un segnale dell'impatto delle rinnovabili. Il disaccoppiamento appare quindi come una tendenza in consolidamento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.083Z

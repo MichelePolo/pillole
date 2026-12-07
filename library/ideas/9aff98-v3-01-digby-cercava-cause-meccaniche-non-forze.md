@@ -33,6 +33,8 @@ image:
     x: 0.48
     y: 0.24
   subject: Kenelm Digby
+deep: Nel Seicento era normale spiegare un effetto con una forza nascosta, e la differenza che Digby introduce riguarda il tipo di risposta che si accetta come valida. Pensare che una particella emessa da un corpo possa essere toccata e modificata significa chiedere una causa che si possa indicare e misurare, anche se le particelle immaginate erano ben lontane dagli atomi della fisica successiva. È un passaggio dal chiedere chi agisce al chiedere come agisce.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.872Z

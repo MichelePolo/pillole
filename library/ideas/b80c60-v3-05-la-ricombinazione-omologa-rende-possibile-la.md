@@ -34,6 +34,8 @@ image:
   article: en:Homologous recombination
   bg: "#ffffff"
   subject: Ricombinazione omologa
+deep: "Il dato rilevante è che la riparazione, normalmente un processo di difesa, può essere guidata dall'esterno: lo sperimentatore rompe il filamento nel punto scelto e fornisce la sequenza da inserire. La cellula, però, usa lo stesso macchinario di sempre. Per questo l'editing genetico non introduce un meccanismo nuovo, ma indirizza uno già presente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.238Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Erwin Schrödinger
   - en:Thermodynamic equilibrium
 image_miss: "voce inesistente: en:Schrödinger's What Is Life? · immagine troppo piccola (280 px): Erwin_Schrödinger_(1933).jpg · voce senza immagine libera: en:Thermodynamic equilibrium, e voce senza immagine libera: it:Equilibrio termodinamico"
+deep: Nei modelli lineari a serbatoi la sinapsi raggiunge un equilibrio, e in biologia questo coincide con la morte. Un neurone in equilibrio perde la sua organizzazione e con essa la capacità di immagazzinare ricordi. Il richiamo a Schrödinger ricorda che la materia vivente resiste al decadimento verso l'equilibrio. Un modello della memoria deve quindi descrivere un non equilibrio in cui i ricordi si conservano senza esaurire il sistema.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.093Z

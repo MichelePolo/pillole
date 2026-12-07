@@ -36,6 +36,8 @@ image:
     x: 0.17
     y: 0.55
   subject: Patente di guida
+deep: "Il ritardo italiano pesa più di quanto sembri, perché le tappe dell'autonomia si legano tra loro: senza patente, lavoro e una relazione stabile, anche le scelte successive si rimandano. Il confronto con l'Europa rende visibile la distanza. L'autore collega il fenomeno alle stimolazioni del mondo virtuale non accompagnate da esperienze reali, che secondo lui rallentano l'autoregolazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.705Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Cesarean section
   - it:Ostetricia
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "La rarità di un caso rende il medico meno esperto, e la minore esperienza lo spinge a proporlo ancora meno. Secondo l'autore il meccanismo si autoalimenta: pratica scarsa produce competenza scarsa, che a sua volta produce altre proposte scarse. A questo si aggiunge il timore di cause legali, che però colpiscono più spesso chi non ha fatto il cesareo o lo ha fatto tardi. La paura spinge quindi a evitare una scelta che il contenzioso non punisce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.853Z

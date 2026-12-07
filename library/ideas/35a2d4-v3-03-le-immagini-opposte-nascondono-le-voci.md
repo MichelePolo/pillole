@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg
   article: en:Shanghai
   subject: Shanghai
+deep: Quando le fonti oscillano tra due ritratti estremi, si rischia di scegliere quello più comodo invece di chiedersi chi parla. La cortigiana elegante e la vittima sfruttata sono entrambe costruzioni di chi osservava da fuori. Per capire chi lavorava davvero bisogna domandarsi chi ha scritto le storie e quali voci mancano. Lo stesso problema si presenta in altre società, dove il racconto pubblico tende a semplificare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.440Z

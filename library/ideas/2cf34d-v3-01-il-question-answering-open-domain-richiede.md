@@ -25,6 +25,8 @@ image_subjects:
   - it:Question answering
   - en:Open-domain question answering
 image_miss: "voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering · voce senza immagine libera: it:Question answering, e voce senza immagine libera: en:Question answering · voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering"
+deep: In un sistema di domande e risposte senza testo di riferimento, il modello deve recuperare la risposta dalla propria conoscenza o da un archivio, senza un passaggio che la contenga. Questo sposta il problema dalla lettura alla memoria. La risposta, essendo un fatto preciso, rende anche il confronto tra sistemi più semplice da misurare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.901Z

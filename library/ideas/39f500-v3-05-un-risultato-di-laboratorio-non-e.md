@@ -31,6 +31,8 @@ image:
   article: it:Fluorouracile
   bg: "#ffffff"
   subject: Fluorouracile
+deep: Quando un effetto coinvolge più processi insieme, diventa difficile dire quale di essi produca il risultato osservato. È il caso del butirrato, che agisce su diversi fronti e non può essere ricondotto con sicurezza al solo percorso del D-lattato. Per separare i contributi servono esperimenti pensati apposta, e poi modelli preclinici più vicini alla complessità di un organismo. Da una coltura cellulare non discende anche un consiglio sull'alimentazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Poesia tecnologica
   - en:Concrete poetry
 image_miss: "voce senza immagine libera: it:Lamberto Pignotti, e voce senza immagine libera: en:Lamberto Pignotti · voce inesistente: it:Poesia tecnologica · licenza non ammessa (PD-US): Constantinople-kamensky.jpg"
+deep: "Il linguaggio che usiamo ogni giorno, dalla pubblicità alla burocrazia, diventa materiale poetico. Secondo Pignotti, questo rende la poesia tecnologica accessibile a tutti, perché è scritta nella lingua di oggi, il neo-volgare. La differenza sta nel prelievo dichiarato: il poeta non nasconde da dove vengono le parole, ma ne contesta l'origine e ne devia il messaggio, così chi legge non subisce semplicemente ciò che riceve."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.937Z

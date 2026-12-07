@@ -21,6 +21,8 @@ quiz:
   a: Perché lo spettatore resta con domande aperte e il desiderio di saperne di più.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Escludere la vita privata di un personaggio non toglie informazione allo spettatore, la sposta: ciò che resta fuori diventa la domanda che lo accompagna dopo la visione. Un ritratto che mostra solo un contesto preciso lascia quindi aperto il resto della persona. Lo stesso vale per le storie interrotte, che continuano a muoversi nella mente di chi guarda: l'assenza di un finale obbliga a immaginare ciò che non si vede."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.713Z

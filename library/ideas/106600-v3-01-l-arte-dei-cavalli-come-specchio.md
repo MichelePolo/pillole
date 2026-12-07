@@ -25,6 +25,8 @@ image_subjects:
   - it:Pittura cinese
   - en:Chinese painting
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Nella pittura cinese il cavallo curato e vigoroso portava un messaggio politico: evocava un governo buono e uno Stato in armonia. Il cavallo smunto, invece, richiamava il declino dell'impero. Dipingere cavalli significava così commentare la situazione del potere senza dichiararlo. L'immagine diventava un modo obliquo di parlare di governo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.230Z

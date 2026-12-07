@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_004.jpg
   article: en:OECD
   subject: Organizzazione per la cooperazione e lo sviluppo economico
+deep: "Il dato rilevante riguarda il rapporto tra età e tipo di esposizione: i giovani rischiano di veder sostituiti i compiti automatizzabili, mentre gli esperti possono vedere ampliate le proprie capacità. Il collegamento con la formazione è decisivo, perché un vantaggio potenziale che non viene alimentato con l'aggiornamento resta solo una possibilità. Chi lavora da molto tempo ha bisogno di strumenti per restare dentro il cambiamento."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.327Z

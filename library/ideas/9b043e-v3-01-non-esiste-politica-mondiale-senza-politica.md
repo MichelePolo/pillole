@@ -23,6 +23,8 @@ image_subjects:
   - it:Diplomazia
   - en:Earth
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se la politica internazionale si occupa solo di Stati, di trattati e di equilibri di potere, resta fuori la realtà fisica su cui quegli equilibri poggiano: acqua, suolo, clima, cicli biologici. Ne deriva che una decisione presa senza tenere conto di questi vincoli può essere formalmente corretta e tuttavia destinata a fallire, perché le leggi della Terra non seguono gli accordi. Il ragionamento porta a considerare la sostenibilità non come un tema accanto alla politica, ma come la sua condizione materiale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.371Z

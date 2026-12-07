@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lago_di_Campotosto_2015_by-RaBoe_002.jpg
   article: it:Centrale idroelettrica
   subject: Centrale idroelettrica
+deep: Vendere oggi l'acqua trattenuta nel bacino significa rinunciare a venderla in un momento successivo, e quella rinuncia ha un prezzo reale anche se il costo di produzione è nullo. Chi confronta l'offerta con il solo costo di produzione vede un margine che non esiste. Il controllo sulle centrali a bacino resta necessario, ma deve partire dalla valutazione di questo valore e non dal solo prezzo alto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.276Z

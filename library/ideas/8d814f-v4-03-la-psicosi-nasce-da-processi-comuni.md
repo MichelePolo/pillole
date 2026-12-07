@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.42
   subject: Melanie Klein
+deep: Per Melanie Klein la psicosi non è un mondo separato dalla vita ordinaria. I processi psicologici che la caratterizzano sono, secondo lei, aspetti dello sviluppo di ogni essere umano. Ne deriva che, avendo radici comuni con l'esperienza quotidiana, gli stati psicotici possono essere compresi e, in condizioni adatte, curati. Lei lavorava soprattutto con i bambini a partire dagli anni Venti.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

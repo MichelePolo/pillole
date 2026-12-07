@@ -31,6 +31,8 @@ image:
   article: en:Reinforcement learning
   bg: "#ffffff"
   subject: Apprendimento per rinforzo
+deep: Se il ragionamento emerge da un segnale di ricompensa, allora non va insegnato passo per passo con esempi annotati. Il modello genera le proprie catene di pensiero e viene migliorato dal risultato, con un apprendimento per rinforzo che parte da un modello già addestrato. La conseguenza è che la capacità può comparire senza una fase di messa a punto supervisionata, cioè senza mostrare al sistema come ragionare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.910Z

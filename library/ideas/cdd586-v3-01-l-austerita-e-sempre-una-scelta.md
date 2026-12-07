@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.44
   subject: Abraham Beame
+deep: Secondo la ricerca citata, il modo in cui un bambino viene al mondo non predice il suo benessere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.623Z

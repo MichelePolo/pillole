@@ -22,6 +22,8 @@ image_subjects:
   - en:Willem ten Rhijne
   - it:Qi
 image_miss: "en:Willem ten Rhijne: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: it:Qi"
+deep: La traduzione più pericolosa è quella che suona bene nella propria lingua. Quando il vocabolario del lettore viene prestato a un concetto straniero, la spiegazione risulta coerente con la medicina di casa e nessuno sospetta che il significato sia slittato. Il lavoro di confronto richiede quindi di rileggere le proprie categorie prima di quelle altrui, perché l'errore non nasce dalla cattiva volontà ma dall'abitudine a pensare con strumenti familiari.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

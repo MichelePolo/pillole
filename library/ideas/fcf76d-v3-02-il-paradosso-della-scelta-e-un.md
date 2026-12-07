@@ -25,6 +25,8 @@ image_subjects:
   - en:The Paradox of Choice
   - en:Barry Schwartz
 image_miss: "voce inesistente: it:Paradosso della scelta · voce senza immagine libera: en:The Paradox of Choice · pagina di disambiguazione: en:Barry Schwartz"
+deep: "Un esperimento piccolo e ristretto, una volta ripetuto nei racconti divulgativi, può diventare una legge generale della vita quotidiana. La critica di Manzi ricorda quanto fosse fragile la base: pochi acquisti, un solo negozio, due sabati. Il passaggio dalla singola prova alla società intera è un salto che i dati non giustificano. Anche i ricercatori originali lo sapevano, e le repliche in contesti diversi non hanno sempre confermato l'effetto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.873Z

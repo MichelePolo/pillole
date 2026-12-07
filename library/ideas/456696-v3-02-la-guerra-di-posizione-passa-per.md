@@ -24,6 +24,8 @@ image_subjects:
   - it:Guerra di posizione
   - it:Antonio Gramsci
 image_miss: "voce senza immagine libera: it:Guerra di posizione, e voce inesistente: en:Static battle · licenza non ammessa (Public domain): Gramsci_(9_×_11).png"
+deep: "Per Gramsci la politica si combatte su due fronti: la conquista diretta dello Stato, cioè la guerra di manovra, e la lunga disputa sull'egemonia culturale e sul senso comune. La guerra di posizione si svolge nelle istituzioni, nei media e nella quotidianità, e richiede pazienza. Marasco sostiene che ogni lotta organizzata ha bisogno di entrambe, perché la cultura non è un ambito a parte rispetto alla politica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.401Z

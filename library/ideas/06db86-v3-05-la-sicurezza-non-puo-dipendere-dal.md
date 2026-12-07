@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:X-ray_of_hand,_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg
   article: en:Artificial intelligence in healthcare
   subject: Intelligenza artificiale nel settore sanitario
+deep: Se i pazienti non distinguono il consiglio del medico da quello di una macchina e accettano anche indicazioni sbagliate, la responsabilità non può ricadere su di loro. Il giudizio di chi riceve il consiglio è una risorsa fragile, non una barriera di sicurezza. Ne discende che controlli, trasparenza su chi risponde e valutazione preventiva del sistema devono stare a monte, prima che il consiglio raggiunga la persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

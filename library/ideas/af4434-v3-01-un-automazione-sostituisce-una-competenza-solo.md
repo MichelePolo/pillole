@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Compiler-it.svg
   article: it:Compilatore
   subject: Compilatore
+deep: La competenza che conta non è scrivere a mano, ma poter giudicare il risultato. Finché un errore si vede, ci si può fidare dello strumento senza ricostruirne il funzionamento. Con i sistemi di IA un risultato sbagliato può arrivare con la stessa sicurezza di uno giusto. Per accorgersene bisogna capire il metodo di analisi, quindi chi lo abbandona perde proprio ciò che serve a controllare la macchina.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.217Z

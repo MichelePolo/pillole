@@ -25,6 +25,8 @@ image_subjects:
   - it:JavaScript
   - en:Memory management
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "La gestione manuale della memoria è stata per decenni considerata parte essenziale del mestiere. Quando linguaggi come JavaScript l'hanno resa non necessaria per la maggior parte dei programmi, una parte dei programmatori più esperti ha negato che fosse vero codice. Oggi resta centrale solo in contesti come i dispositivi con poca potenza. Lo stesso schema potrebbe valere per la scrittura di software con l'IA: un'astrazione in più, poi normalità."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.341Z

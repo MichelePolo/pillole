@@ -35,6 +35,8 @@ image:
     x: 0.42
     y: 0.32
   subject: Hans Jonas
+deep: Hans Jonas, citato nel testo, collega la potenza tecnica alla responsabilità per gli effetti, anche su chi verrà dopo. Da questa premessa segue che la responsabilità non comincia quando un impianto è già in funzione, ma nella fase in cui si decide lo scopo di un progetto. Chi sceglie quali bisogni soddisfare porta già una parte del peso delle conseguenze, prima ancora di discutere come costruire.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.449Z

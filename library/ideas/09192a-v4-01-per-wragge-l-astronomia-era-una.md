@@ -35,6 +35,8 @@ image:
     x: 0.55
     y: 0.3
   subject: Clement Lindley Wragge
+deep: "Per Wragge guardare il cielo non era soltanto un'attività scientifica: lo studio degli astri poteva portare la mente oltre ciò che è finito. Scienza e spiritualità non erano due campi separati, e osservare le stelle equivaleva ad avvicinarsi al divino. Lo mostrano anche le sue conferenze, dove immagini e meditazioni convivevano."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.229Z

@@ -33,6 +33,8 @@ image:
     x: 0.47
     y: 0.35
   subject: Raffaello Sanzio
+deep: "Il rovesciamento sta nell'ordine di marcia: l'infanzia non è dove si parte, ma dove si arriva dopo aver imparato tutto il resto. Ne segue che il tratto ingenuo di un disegno infantile e quello di un artista maturo possono sembrare simili, ma hanno alle spalle storie opposte. Il paragone con la vita quotidiana è immediato: una gestualità che appare spontanea di solito custodisce anni di esercizio nascosti sotto la superficie."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.180Z

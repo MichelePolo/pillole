@@ -34,6 +34,8 @@ image:
   article: en:Taylor series
   bg: "#ffffff"
   subject: Serie di Taylor
+deep: "Linearizzare la rete al primo ordine attorno ai pesi iniziali vuol dire trattarla come una funzione lineare dei parametri, e questo cambia il modo in cui si legge l'errore: con perdita quadratica la distanza dalle previsioni agli obiettivi si riduce a ritmo esponenziale, quindi la velocità di convergenza si può calcolare in anticipo. La tesi dell'autore è che, per reti molto larghe, questa lettura lineare descriva l'intero addestramento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.364Z

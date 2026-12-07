@@ -32,6 +32,8 @@ image:
   article: en:Epidemiology
   bg: "#ffffff"
   subject: Epidemiologia
+deep: "Il modello SIR divide una popolazione in gruppi e descrive il passaggio delle persone da uno all'altro: un'idea semplice che regge molte analisi più complesse. Capirlo offre una mappa per leggere le estensioni successive, perché molti modelli riprendono la stessa struttura di base e aggiungono dettagli. È il linguaggio comune con cui si ragiona sulle malattie infettive."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.298Z

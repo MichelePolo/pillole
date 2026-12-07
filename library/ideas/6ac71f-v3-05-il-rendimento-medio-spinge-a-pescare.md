@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Average_and_marginal_product_curves_small.png
   article: en:Marginal product
   subject: Produttività marginale
+deep: Nel modello di Gordon, il proprietario di una risorsa privata guarda al rendimento marginale, cioè al guadagno dell'ultimo battello. Con una risorsa comune, invece, ogni nuovo pescatore guarda al rendimento medio, più alto, e quindi entra in acqua di più. Il prelievo risulta così superiore. Il calo di produttività dell'ultimo arrivato ricade però su tutti, non solo su di lui.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.700Z

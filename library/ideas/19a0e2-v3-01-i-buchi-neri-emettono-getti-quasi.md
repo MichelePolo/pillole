@@ -33,6 +33,8 @@ image:
   article: it:Getto relativistico
   bg: "#080809"
   subject: Getto relativistico
+deep: "L'immagine comune di un buco nero come pura trappola per la luce lascia fuori questo aspetto. Il getto dipende da ciò che sta per cadere dentro: il gas che spiraleggia nel disco si riscalda ed emette raggi X, e la materia che non ha ancora attraversato l'orizzonte alimenta l'espulsione. Ne deriva che la parte più energetica del sistema non coincide con il buco stesso, ma con la zona appena fuori di esso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.647Z

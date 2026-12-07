@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg
   article: en:Hygiene
   subject: Igiene
+deep: "Pensare che basti volere un aspetto curato dimentica che servono docce, sapone, rasoi e vestiti puliti. Senza questi mezzi capelli, pelle e abiti non si possono governare, e il risultato è un'apparenza che sembra quella di chi vive in strada. Da qui la conseguenza che il testo trae: fornire tali risorse è una questione di giustizia, non un gesto di carità affidato alla buona volontà di qualcuno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

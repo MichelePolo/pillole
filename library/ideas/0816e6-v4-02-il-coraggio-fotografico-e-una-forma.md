@@ -36,6 +36,8 @@ image:
     x: 0.47
     y: 0.3
   subject: Fotogiornalismo
+deep: "In questo lavoro il coraggio non consiste soltanto nell'andare vicino al pericolo, ma nel mettere in gioco il proprio corpo dentro una realtà violenta. La conseguenza è che la macchina fotografica non funziona come uno schermo tra chi guarda e ciò che accade: diventa un modo di esporsi. Il confronto con il reportage sociale di Eugene Smith aiuta a collocare questa scelta in una tradizione precisa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

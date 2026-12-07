@@ -36,6 +36,8 @@ image:
     x: 0.42
     y: 0.49
   subject: Sperimentazione animale
+deep: "Il vantaggio della trasparenza non si esaurisce nella reputazione: il confronto con chi vive la malattia mostra quali sintomi e bisogni pesano davvero nella quotidianità. Questo orienta le domande che un gruppo di ricerca si pone e anche ciò che decide di misurare nei modelli animali. Il rapporto con il pubblico diventa così un criterio per valutare la qualità del lavoro scientifico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.692Z

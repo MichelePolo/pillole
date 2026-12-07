@@ -24,6 +24,8 @@ image_subjects:
   - en:Objectivism (Ayn Rand)
   - it:Etica
 image_miss: "it:Ayn Rand: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Objectivism, e voce senza immagine libera: it:Oggettivismo (Ayn Rand) · licenza non ammessa (No restrictions): Della_nouissima_Iconologia_di_Cesare_Ripa_Perugino_Caualier_de_SS._Mauritio_and_Lazzaro_-_parte_prima_(-terza)_-_nella_quale_si_descriuono_diuerse_imagini_di_virtu,_vitij,_affetti,_passioni_humane,_(14744928014).jpg"
+deep: "Distinguere il bene dal gusto personale cambia il modo in cui si giudica un'azione: se il valore dipende dalla natura di chi valuta e di ciò che è valutato, si può sbagliare, e l'errore ha conseguenze reali. Una scelta sbagliata non diventa giusta per il fatto di piacere a chi la compie. Collegare il valore alla realtà significa che la ragione può correggere una preferenza, e che il desiderio da solo non basta a definire ciò che fa bene."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.495Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Moral epistemology
   - en:Understanding
 image_miss: "voce senza immagine libera: en:Metaethics, e voce senza immagine libera: it:Metaetica · voce senza immagine libera: en:Understanding, e voce senza immagine libera: it:Comprensione"
+deep: "Se capire il significato di una frase morale bastasse a giustificarla, chi conosce bene i concetti dovrebbe trovarsi d'accordo sulle questioni morali. Il disaccordo persistente tra persone competenti mostra che la comprensione non chiude il discorso. Resta poi il nodo del legame: una credenza deve fondarsi sulla comprensione in un senso preciso, e occorre spiegare perché quel fondamento dia davvero una giustificazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.923Z

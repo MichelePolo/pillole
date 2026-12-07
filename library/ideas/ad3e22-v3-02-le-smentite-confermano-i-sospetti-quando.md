@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg
   article: en:Roswell incident
   subject: Caso Roswell
+deep: "Un racconto che cambia versione porta con sé il sospetto che la prima sia stata nascosta. Quando la fiducia nelle istituzioni è già incrinata, anche la correzione diventa una prova a favore della tesi del complotto: più si smentisce, più chi dubita trova conferma. Così una spiegazione semplice e documentata perde forza, mentre quelle alternative guadagnano terreno perché offrono un senso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.098Z

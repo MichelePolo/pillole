@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg
   article: en:Snowflake
   subject: Fiocco di neve
+deep: Il passaggio da scienza ad arte mostra che una forma nata per descrivere la natura può essere separata dal metodo che l'ha prodotta. Una volta visibile, il disegno è circolato come motivo, e la sua diffusione ha seguito logiche di gusto e di oggetto più che di osservazione. Trasformare un'immagine scientifica in ornamento ne cambia il valore, senza necessariamente cancellarne l'origine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.027Z

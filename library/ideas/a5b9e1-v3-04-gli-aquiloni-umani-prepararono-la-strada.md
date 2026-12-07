@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.31
   subject: Fratelli Wright
+deep: "Il caso degli aquiloni mostra che una tecnologia superata può lasciare in eredità conoscenze utili. Hargrave si era già sollevato da terra con quattro aquiloni, e i fratelli Wright ne studiarono il lavoro prima del loro volo a motore. Il volo degli aeroplani non nasce dal nulla: si appoggia su tentativi precedenti, anche quelli che sembravano vicoli ciechi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.337Z

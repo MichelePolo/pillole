@@ -23,6 +23,8 @@ image_subjects:
   - it:Bioetica
   - en:Bioethics
 image_miss: "voce senza immagine libera: en:Principlism · it:Bioetica: immagine già usata da un'idea della stessa fonte · en:Bioethics: immagine già usata da un'idea della stessa fonte"
+deep: "Un principio lasciato astratto non dice quasi nulla su come agire, e la specificazione serve proprio a colmare questo vuoto. Aggiungendo dettagli su luogo, tempo, modalità e soggetti, la norma si restringe e diventa applicabile a un caso concreto. Resta però agganciata al principio di partenza, che ne garantisce l'autorità morale. Quando due principi si scontrano non basta più specificare: serve un bilanciamento che richiede giudizio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.934Z

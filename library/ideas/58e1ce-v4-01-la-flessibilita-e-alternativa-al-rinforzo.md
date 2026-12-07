@@ -22,6 +22,8 @@ image_subjects:
   - en:Smart grid
   - en:Electricity distribution
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Quando una zona della rete è congestionata, il gestore non deve per forza costruire subito nuove linee o cabine. Può acquistare una variazione temporanea di immissione o prelievo da produttori e consumatori distribuiti, cioè flessibilità, che si affianca ad altre soluzioni a basso investimento iniziale. Così si aggiunge un'opzione in più, senza che il potenziamento della rete diventi superfluo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.931Z

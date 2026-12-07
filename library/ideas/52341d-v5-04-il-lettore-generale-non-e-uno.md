@@ -21,6 +21,8 @@ quiz:
   a: Perché presuppone che il pubblico non specialista sia incapace di apprezzare la storia nella sua complessità, mentre la domanda di storia è ampia e spontanea.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Chi legge storia per scelta, con libri lunghi, documentari e musei, dimostra un interesse che non va scambiato per ingenuità. Non conoscere un argomento è la condizione di partenza di qualsiasi lettore, e il desiderio di colmare quella lacuna è ciò che rende utile la divulgazione. Chi scrive per un pubblico più ampio non abbassa la ricerca, e chi la disprezza rischia di allontanare gli studiosi dal farlo.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.519Z

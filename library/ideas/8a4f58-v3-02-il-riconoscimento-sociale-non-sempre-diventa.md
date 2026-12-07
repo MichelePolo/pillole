@@ -24,6 +24,8 @@ image_subjects:
   - it:The New York Times
   - it:Guerra di secessione americana
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Onore pubblico e aiuto concreto possono separarsi del tutto: si può lodare un soldato e rifiutargli un lavoro. Il rifiuto dei datori di lavoro dipendeva dall'idea che un corpo o una mente segnati fossero improduttivi, e le richieste di tutela venivano spesso liquidate. L'accusa del New York Times ai militari, di preferire l'elemosina, mostra come la gratitudine simbolica potesse convivere con un disinteresse pratico verso chi chiedeva un sostegno reale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.001Z

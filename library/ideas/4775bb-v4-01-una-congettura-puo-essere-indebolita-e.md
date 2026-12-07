@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis
   subject: Ipotesi di Riemann
+deep: Indebolire un'ipotesi non significa rinunciare a dimostrarla, perché ogni versione parziale può diventare un risultato a sé. Nel caso della funzione zeta, la versione quasi-RH è arrivata prima della RH, e la sua forma più forte coincide proprio con l'ipotesi completa. La strada graduale appare così come la stessa congettura osservata da vicino, con un passo alla volta.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

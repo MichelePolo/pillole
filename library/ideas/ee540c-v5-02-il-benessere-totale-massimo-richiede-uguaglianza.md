@@ -26,6 +26,8 @@ image_subjects:
   - it:Francis Ysidro Edgeworth
   - en:Utilitarianism
 image_miss: "licenza non ammessa (Public domain): Edgeworth.jpeg · licenza non ammessa (Public domain): Edgeworth.jpeg · voce senza immagine libera: en:Utilitarianism, e voce senza immagine libera: it:Utilitarismo"
+deep: "Il risultato sorprende perché l'utilitarismo non viene di solito associato a una redistribuzione così estrema: basta ignorare i comportamenti e il calcolo porta all'uguaglianza piena. La conseguenza mostra che l'obiettivo della massima somma di benessere, da solo, non tiene conto di ciò che la redistribuzione costa in termini di incentivi. Lo stesso autore ne era consapevole, e per questo il modello vale soprattutto come avvertimento sui limiti di una premessa."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.537Z

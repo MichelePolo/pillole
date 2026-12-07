@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.47
   subject: Arte degenerata
+deep: "Il caso mostra come un giudizio morale possa diventare uno strumento di governo. Dichiarare un'opera degenerata non serve solo a bocciarla sul piano estetico: sposta sotto il controllo dello Stato le idee che l'arte esprime. Quando l'unico modello ammesso è quello di famiglia, casa e chiesa, chi lavora fuori da quel perimetro perde la carriera."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

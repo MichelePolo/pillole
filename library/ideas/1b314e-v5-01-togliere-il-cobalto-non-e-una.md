@@ -32,6 +32,8 @@ image:
   article: en:Protonic ceramic fuel cell
   bg: "#ffffff"
   subject: Pila a combustibile a ceramica protonica
+deep: Chi pensa che basti togliere il cobalto e mettere un altro elemento al suo posto trascura come ogni scelta si ripercuote sulle altre. Composizione, microstruttura e interfacce si influenzano a vicenda, quindi un materiale va valutato come insieme. Anche la fabbricazione incide sulle prestazioni reali, e le condizioni di esercizio finiscono per chiudere il quadro.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.317Z

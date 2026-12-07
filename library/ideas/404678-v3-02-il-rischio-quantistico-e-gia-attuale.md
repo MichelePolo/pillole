@@ -33,6 +33,8 @@ image:
     x: 0.49
     y: 0.41
   subject: Crittografia
+deep: La minaccia non dipende dal momento in cui un computer quantistico funzionerà, ma dal fatto che i dati cifrati possono essere copiati già oggi. Un archivio sanitario o un progetto industriale che deve restare segreto per decenni è esposto adesso, perché la sua protezione si indebolirà nel tempo senza che nessuno se ne accorga. Il rischio è quindi un problema di pianificazione presente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.698Z

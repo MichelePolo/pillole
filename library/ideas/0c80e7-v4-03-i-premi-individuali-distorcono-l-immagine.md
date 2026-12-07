@@ -35,6 +35,8 @@ image:
     x: 0.38
     y: 0.39
   subject: Premio Nobel
+deep: Se la ricerca si fa insieme, un premio che isola pochi nomi cambia il modo in cui il lavoro viene raccontato a chi sta fuori. Ne deriva l'immagine di studiosi in gara l'uno contro l'altro, mentre il contributo di chi collabora resta invisibile. Una percezione del genere può influire sul riconoscimento che i matematici ricevono e sul clima in cui lavorano.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.897Z

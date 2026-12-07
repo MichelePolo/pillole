@@ -37,6 +37,8 @@ image:
     x: 0.38
     y: 0.43
   subject: Amleto
+deep: "Il test costringe a immaginare il mondo senza una persona e a verificare se qualcun altro avrebbe prodotto lo stesso risultato. La domanda sposta l'onere della prova: chi attribuisce un'unicità deve mostrare che nessun altro, nelle stesse condizioni, avrebbe potuto arrivarci. Applicato alle biografie, il criterio separa l'eccezionalità documentata dal prestigio retrospettivo, che tende a far sembrare inevitabile ciò che è avvenuto."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.248Z

@@ -33,6 +33,8 @@ image:
     x: 0.48
     y: 0.41
   subject: Claude Shannon
+deep: "Una comunicazione già attesa trasmette quasi nulla, mentre un evento improbabile porta con sé molta informazione. Per questo la sorpresa non è soltanto un'emozione ma una grandezza misurabile: il logaritmo in base due della probabilità, preso con segno negativo, ne dà la misura. Stupirsi diventa così un modo preciso di ricevere dati."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.164Z

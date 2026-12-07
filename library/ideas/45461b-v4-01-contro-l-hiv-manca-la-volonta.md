@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:HIV-SIV-phylogenetic-tree_straight.svg
   article: en:Subtypes of HIV
   subject: Sottotipi dell'HIV
+deep: Se il problema non è tecnico, il ritardo nella lotta all'HIV si misura nelle scelte dei governi e nelle priorità sociali. Secondo Montesarchio, limitarsi a contenere la malattia equivale a rinunciare a sconfiggerla, anche quando la ricerca ha superato le attese. Il tema sposta la responsabilità dai laboratori alle decisioni collettive, e separa ciò che la scienza può fare da ciò che si decide di fare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.385Z

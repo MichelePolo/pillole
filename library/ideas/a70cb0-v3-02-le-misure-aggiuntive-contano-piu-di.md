@@ -23,6 +23,8 @@ image_subjects:
   - it:Politica agricola comune
   - en:Common Agricultural Policy
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un intervento di ripristino conta davvero solo se produce qualcosa che altrimenti non ci sarebbe stato. Usare fondi già esistenti è legittimo, ma serve distinguere ciò che è già in corso da ciò che il piano aggiunge. Senza questa distinzione, un censimento amministrativo può apparire come un risultato concreto, quando resta un passo preparatorio che non ripristina nulla sul terreno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

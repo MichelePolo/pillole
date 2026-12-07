@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Introspezione
 image_miss: "voce senza immagine libera: it:Introspezione, e voce senza immagine libera: en:Introspection"
+deep: Distinguere un pensiero su una cosa da un pensiero su quel pensiero è più difficile di quanto sembri, e l'analisi dei modelli lo rende visibile. Fleming sostiene che le scienze cognitive si erano abituate a una sicurezza non giustificata su questa linea. Se la distinzione è davvero sfumata, anche la spiegazione umana dell'introspezione va rivista, e i modelli possono offrire un modo per osservare come quella capacità si sia formata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.663Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Preventive healthcare
   - it:Diabete mellito
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se il sistema interviene solo quando la malattia si manifesta, ogni complicanza evitata passa inosservata e il costo della cura resta alto. Spostare l'attenzione sui fattori di rischio cambia il modo di organizzare il lavoro: chi ha un diabete viene richiamato a scadenze fisse, e il medico segue la persona per anni invece di incontrarla solo in emergenza. È un passaggio di mentalità più che di strumenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.149Z

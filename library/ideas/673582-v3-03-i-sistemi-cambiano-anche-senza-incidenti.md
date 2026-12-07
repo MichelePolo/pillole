@@ -25,6 +25,8 @@ image_subjects:
   - en:Systems theory
   - en:Complex system
 image_miss: "pagina di disambiguazione: en:Jens Rasmussen · voce senza immagine libera: en:Systems theory, e voce senza immagine libera: it:Teoria dei sistemi · voce senza immagine libera: en:Complex system, e voce senza immagine libera: it:Sistema complesso"
+deep: Un sistema che si adatta continuamente non ha un punto fermo a cui tornare, e la sua sicurezza può degradare senza un evento visibile. Ogni scostamento, preso da solo, sembra una soluzione sensata, mentre la somma di tanti piccoli aggiustamenti sposta il sistema verso il margine di ciò che è accettabile. Il rischio va quindi osservato come traiettoria nel tempo, perché una fotografia istantanea di procedure e prestazioni può risultare rassicurante.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.886Z

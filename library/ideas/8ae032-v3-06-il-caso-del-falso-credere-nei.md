@@ -23,6 +23,8 @@ image_subjects:
   - en:Theory of mind
   - it:Psicologia dello sviluppo
 image_miss: "voce senza immagine libera: en:Theory of mind, e voce senza immagine libera: it:Teoria della mente · immagine troppo piccola (193 px): Jean_Piaget_in_Ann_Arbor_(cropped).png"
+deep: "Il risultato di bambini di quindici mesi, riportato nel 2005, riapre la domanda su quando nasca la capacità di attribuire credenze. Resta incerto se il test misuri davvero credenze false o qualcosa di più semplice, come la registrazione di un fatto. Per la teoria della simulazione la sfida è duplice: spiegare quale simulazione sostenga la cognizione infantile e come essa diventi attribuzione esplicita negli adulti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.238Z

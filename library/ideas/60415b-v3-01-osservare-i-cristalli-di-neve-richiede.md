@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sekka_zusetsu.jpg
   article: en:Sekka Zusetsu
   subject: Sekka Zusetsu
+deep: Il lavoro di Doi Toshitsura sui fiocchi di neve, portato avanti per circa vent'anni, mostra come l'osservazione scientifica dipenda da una procedura ripetuta con cura. Raccogliere la neve appena caduta e trasferirla con una pinzetta su un vassoio di lacca richiede gesti minimi ma controllati. Anche evitare di espirare verso i campioni indica quanto il risultato dipendesse da piccoli dettagli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Social discount rate
   - en:Stern Review
 image_miss: "voce senza immagine libera: en:Social discount rate · voce senza immagine libera: en:Stern Review"
+deep: "Un tasso di sconto alto riduce il peso dei danni che arriveranno tra decenni, mentre i costi per ridurre le emissioni si pagano subito. La scelta di questo tasso cambia molto il risultato: Nordhaus, con un tasso in linea con i rendimenti di mercato, arrivava a un percorso di riduzione graduale; Stern, con un tasso molto basso, chiedeva tagli rapidi. La divergenza nasce qui, più che dai dati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.883Z

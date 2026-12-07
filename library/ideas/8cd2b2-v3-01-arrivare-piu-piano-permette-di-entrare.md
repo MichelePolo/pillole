@@ -22,6 +22,8 @@ image_subjects:
   - en:BepiColombo
   - it:BepiColombo
 image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_stack_cropped.jpg · licenza non ammessa (CC BY-SA 3.0 igo): BepiColombo_Insignia.png"
+deep: "Arrivare più piano non è un dettaglio tecnico: la velocità d'ingresso decide quali orbite una sonda può raggiungere. Una tecnica già sperimentata sulla Luna, se applicata a un altro pianeta, cambia il perimetro di ciò che si considera fattibile. Il primato rivendicato dall'ESA resta una sua affermazione, da verificare con i dati della missione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.325Z

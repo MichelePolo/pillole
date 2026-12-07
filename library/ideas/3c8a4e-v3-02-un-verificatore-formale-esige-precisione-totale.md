@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
   article: en:Lean (proof assistant)
   subject: Lean (assistente di prova)
+deep: "In un linguaggio come Lean ogni definizione, enunciato e deduzione va scritta per esteso, e una frase come «si verifica facilmente» non passa. Il matematico umano sorvola sui passaggi ovvi, il verificatore no, e questo rende visibile ciò che il lettore esperto ricostruisce in silenzio. Resta però un limite: una verifica meccanica non garantisce che gli enunciati formalizzati dicano davvero ciò che si voleva dimostrare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.728Z

@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.49
   subject: Giuseppe Verdi
+deep: Cesare Galla sostiene che la cautela della critica nascesse meno dalla qualità che dalla novità. Chi cercava la continuità con le opere precedenti trovava invece una forma che lo stesso Verdi aveva creato e che ora evolveva, e giudicarla con i criteri di prima significava misurare un'altra cosa. La distanza sta nella scrittura, non nel nome del compositore.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

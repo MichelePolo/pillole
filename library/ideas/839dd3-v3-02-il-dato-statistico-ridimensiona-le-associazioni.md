@@ -34,6 +34,8 @@ image:
     x: 0.57
     y: 0.42
   subject: Dolore cronico
+deep: Quando si confrontano frequenze così diverse, una sindrome rara finisce per sembrare una spiegazione plausibile per chiunque abbia articolazioni elastiche. Con percentuali di ipermobilità molto più alte dello 0,1-1 per cento della POTS, il collegamento automatico perde forza. Anche la differenza nel dolore cronico, meno di tre punti, indica che l'ipermobilità pesa poco su quel sintomo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.039Z

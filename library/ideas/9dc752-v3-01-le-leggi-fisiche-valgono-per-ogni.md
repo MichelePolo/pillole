@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.44
   subject: Relatività ristretta
+deep: Il principio sembra ovvio, eppure la sua forza sta proprio nel fatto che vale senza eccezioni note. Se un esperimento trovasse una differenza tra due osservatori in moto uniforme, la fisica dovrebbe rivedere il proprio impianto di base, non solo un dettaglio. Per questo ogni test di questa simmetria è anche un test delle teorie che la danno per scontata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.098Z

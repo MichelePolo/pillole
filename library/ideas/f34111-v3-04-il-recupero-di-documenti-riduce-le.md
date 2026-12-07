@@ -24,6 +24,8 @@ image_subjects:
   - en:Retrieval-augmented generation
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Retrieval-augmented generation, e voce senza immagine libera: it:Retrieval augmented generation · en:Large language model: immagine già usata da 49 idee"
+deep: "Ancorare la risposta a un testo verificabile trasforma il compito: il modello non deve più ricordare un fatto, ma leggerlo e riportarlo. Il vantaggio dipende dalla qualità del documento recuperato e dal fatto che la risposta resti aderente ad esso. Un controllo come quello di SAFE, che cerca conferme per ogni fatto, serve proprio a verificare che la fonte sia stata usata davvero e non soltanto citata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.638Z

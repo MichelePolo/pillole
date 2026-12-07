@@ -32,6 +32,8 @@ image:
   article: en:Hash function
   bg: "#ffffff"
   subject: Funzione di hash
+deep: Distribuire i vettori con una funzione di hash fa sì che ogni chiave veda solo il proprio sottoinsieme, e le scritture non si accumulano più su un unico punto. La conseguenza pratica è che aggiungere chiavi aumenta la capacità di inserimento, purché le interrogazioni vengano ricomposte correttamente. Unire risultati provenienti da fonti diverse richiede che il punteggio, da 1 per vettori identici a 0 per vettori opposti, sia confrontabile tra le fonti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.318Z

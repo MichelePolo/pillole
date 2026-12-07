@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.35
   subject: Cinema
+deep: "Se le immagini di un luogo si ripetono sullo schermo, finiscono per sostituire la conoscenza diretta. Così un tropo cinematografico può orientare il giudizio di un'intera società sul problema che rappresenta. Chi guarda non verifica se l'ospedale mostrato esista davvero: ne accetta la forma, e quella forma diventa la misura con cui valuta le istituzioni. Il cinema è dunque anche uno strumento di opinione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

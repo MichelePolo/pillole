@@ -23,6 +23,8 @@ image_subjects:
   - it:Centre Pompidou
   - it:Museo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se il percorso non è lineare, un allestimento deve reggere più ritmi di visita insieme, non uno solo. Lo studio di Verón e Levasseur sul Centre Pompidou, che descrive i visitatori come formiche, cavallette, pesci e farfalle, suggerisce che uno stesso museo ospita modi di muoversi molto diversi. Pensare la visita come una sequenza unica significa progettare per un visitatore medio che non esiste.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.436Z

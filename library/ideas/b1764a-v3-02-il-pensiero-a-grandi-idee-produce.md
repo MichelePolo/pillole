@@ -25,6 +25,8 @@ image_subjects:
   - en:Moore's law
   - it:Gordon Moore
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Applicare una o due grandi idee a ogni tema, come la crescita esponenziale o la legge di Moore, fa sbagliare anche quando l'idea di fondo è giusta, perché non tiene conto del settore specifico. Chi prevede bene, secondo l'autore, conosce la materia nel dettaglio e lavora sui dati e sui loro limiti. Il criterio sta nella familiarità concreta con la materia, non nella teoria generale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.051Z

@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.09
   subject: Estetica
+deep: "Carroll sostiene che un'opera nasce per provocare una risposta: la tragedia per commuovere, la commedia per far ridere. Se il pubblico non si lascia coinvolgere, l'opera fallisce nel suo stesso terreno. Quando la causa del fallimento è morale, perché l'opera chiede di condividere una prospettiva sbagliata, il difetto etico diventa un difetto artistico, senza bisogno di predicare."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.310Z

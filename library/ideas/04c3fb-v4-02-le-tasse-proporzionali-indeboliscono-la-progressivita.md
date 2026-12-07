@@ -22,6 +22,8 @@ image_subjects:
   - it:Imposta progressiva
   - it:Irpef
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "La progressività regge sull'idea che un reddito più alto assorba un'aliquota più alta. Quando ogni fonte ha una sua aliquota, questo rapporto si spezza: due persone con lo stesso guadagno complessivo possono pagare cifre molto diverse, a seconda di come percepiscono il reddito. Un canone tassato con un'aliquota bassa può quindi pesare meno di uno stipendio, anche quando chi lo incassa è benestante."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.206Z

@@ -34,6 +34,8 @@ image:
     x: 0.62
     y: 0.51
   subject: Philipp Holliger
+deep: "Se una molecola di 45 nucleotidi basta a copiare un'altra catena, la soglia per l'autoreplicazione si abbassa di molto rispetto alle molecole grandi studiate in precedenza. Questo cambia il quadro: la capacità di copiare potrebbe non essere rara in una miscela chimica casuale, e il problema non sarebbe più trovare una molecola eccezionale. Resta però aperta la questione se un risultato ottenuto in laboratorio descriva davvero ciò che accadeva nella zuppa primordiale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

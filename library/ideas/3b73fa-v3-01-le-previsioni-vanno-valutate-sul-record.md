@@ -24,6 +24,8 @@ image_subjects:
   - en:Ed Zitron
   - en:Forecasting
 image_miss: "licenza con attribuzione ma senza autore: Ed_Zitron_speaking_at_the_Web_Summit_(cropped).jpg · voce senza immagine libera: en:Forecasting"
+deep: "Confidenza e accuratezza sono due cose distinte, e confonderle porta a giudicare le persone dal tono. Una previsione espressa con sicurezza, se fatta da chi è ben calibrato, dovrebbe fallire di rado: la sicurezza è quindi una promessa che i risultati devono verificare. Se invece le certezze si susseguono e falliscono, il problema è di calibrazione. L'unico modo per misurarlo è confrontare le previsioni con ciò che accade davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.518Z

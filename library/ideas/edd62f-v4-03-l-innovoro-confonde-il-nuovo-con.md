@@ -35,6 +35,8 @@ image:
     x: 0.72
     y: 0.27
   subject: Innovazione
+deep: Chi confonde il nuovo con il migliore finisce per buttare via competenze che funzionavano. Il marketing, che vive di attenzione, rende questa confusione quasi naturale, perché ogni prodotto appena uscito sembra già superato da quello successivo. Una scelta sensata richiede di chiedersi che cosa si perde nel cambiamento, non soltanto che cosa si guadagna. Adottare in fretta non dimostra alcun discernimento.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.135Z

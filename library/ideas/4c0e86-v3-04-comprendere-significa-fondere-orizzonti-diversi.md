@@ -23,6 +23,8 @@ image_subjects:
   - it:Hans-Georg Gadamer
   - it:Orizzonte (filosofia)
 image_miss: "voce senza immagine libera: it:Verità e metodo, e voce senza immagine libera: en:Truth and Method · it:Hans-Georg Gadamer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Orizzonte (filosofia)"
+deep: "Fondere orizzonti vuol dire che chi legge un testo non resta fuori, ma neppure annulla se stesso. Ciò che sembrava estraneo entra in un senso più ampio, e anche il punto di partenza cambia. Questo spiega perché la comprensione non arrivi a una trasparenza completa: la storia da cui parte chi interpreta non si lascia vedere per intero, nemmeno a chi la porta con sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.926Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Edwin Hutchins
   - en:Cognitive load
 image_miss: "voce senza immagine libera: en:Distributed cognition · immagine troppo piccola (110 px): HutchinsFlightDeck.jpg · voce senza immagine libera: en:Cognitive load, e voce senza immagine libera: it:Carico di lavoro mentale"
+deep: Il dato interessante è che l'aiuto non sta nelle capacità del singolo, ma nella disposizione delle cose attorno a lui. Manipolare spicchi di torta trasforma un calcolo astratto in un'operazione con oggetti visibili. Lo stesso accade su una nave, dove il compito di navigazione si divide tra più specialisti e ciascuno tiene una parte del problema. Progettare bene un ambiente può quindi incidere quanto allenare la mente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.380Z

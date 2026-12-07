@@ -22,6 +22,8 @@ image_subjects:
   - en:Artificial Intelligence Act
   - en:Algorithmic transparency
 image_miss: "en:Artificial Intelligence Act: immagine già usata da 5 idee · voce senza immagine libera: en:Algorithmic transparency"
+deep: "Quando una valutazione dei rischi finisce in una banca dati aperta, cambia il suo destinatario: non parla solo all'autorità, ma anche a chi è coinvolto dal sistema. Un rischio dichiarato come residuo diventa un impegno pubblico che altri possono confrontare con la realtà. Per questo la pubblicazione non è un dettaglio: spinge a scrivere la valutazione come un testo da verificare, non come un modulo da archiviare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.333Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Noam Chomsky
   - en:Universal grammar
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi sostiene che i bambini nascano con qualcosa che rende possibile imparare il linguaggio non deve per forza credere che nascano con frasi già pronte. La distinzione tra capacità e conoscenza chiarisce che la grammatica universale descrive vincoli su come si apprende, non verità che il bambino possiede come tali. Su questo punto la posizione resta distante dall'innatismo di conoscenza dei razionalisti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.370Z

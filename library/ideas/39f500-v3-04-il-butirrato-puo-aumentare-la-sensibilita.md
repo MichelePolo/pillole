@@ -32,6 +32,8 @@ image:
   article: it:Acido butirrico
   bg: "#ffffff"
   subject: Acido butirrico
+deep: "Un composto prodotto dai batteri intestinali quando digeriscono le fibre entra qui nel laboratorio oncologico. Il dato che colpisce è che, in alcune colture, la stessa sostanza rende le cellule più sensibili a farmaci diversi, come il 5-fluorouracile nel colon. La forza del risultato sta nella sua specificità: vale per certi modelli cellulari, e va tenuto separato ciò che si osserva in provetta da ciò che accadrebbe in un corpo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

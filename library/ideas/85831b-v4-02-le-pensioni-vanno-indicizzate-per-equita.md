@@ -35,6 +35,8 @@ image:
     x: 0.58
     y: 0.54
   subject: Tito Boeri
+deep: Chi riceve una pensione non può chiedere aumenti, cambiare lavoro o fare straordinari per recuperare il potere d'acquisto perso. Secondo la tesi degli autori, questa impossibilità di reagire rende la protezione giusta sul piano etico e dell'uguaglianza di trattamento. Nei paesi che indicizzano pienamente le pensioni, come Regno Unito, Stati Uniti, Germania e Spagna, la protezione è piena.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

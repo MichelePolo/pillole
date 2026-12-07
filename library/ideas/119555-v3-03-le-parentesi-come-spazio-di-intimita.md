@@ -22,6 +22,8 @@ image_subjects:
   - en:Parenthesis
   - en:Typography
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Le parentesi isolano ciò che racchiudono e lo rendono quasi privato. Secondo l'autore, il lettore che salta avanti e indietro per seguirle entra nel ritmo del pensiero, e il rapporto con chi scrive diventa più diretto. Anche la lettura cambia: le parole tra parentesi scorrono più in fretta e a voce più bassa, come un sussurro. Il segno diventa così anche un modo di esprimere vulnerabilità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.825Z

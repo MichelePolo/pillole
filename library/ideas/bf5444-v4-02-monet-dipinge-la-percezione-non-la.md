@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg
   article: en:The Magpie (Monet)
   subject: La gazza
+deep: "Una fotografia registra ciò che è davanti all'obiettivo, mentre La gazza esplora il modo in cui un artista percepisce quel momento. La differenza tocca il senso stesso del dipinto: non un inventario oggettivo e condiviso, ma un punto di vista. Lo stesso principio regge anche l'Impressionismo francese, dove pennellate rapide cercano la luce nel suo mutare."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.270Z

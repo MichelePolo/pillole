@@ -23,6 +23,8 @@ image_subjects:
   - en:How to Hide an Empire
   - en:Daniel Immerwahr
 image_miss: "voce inesistente: en:How to Hide an Empire · voce senza immagine libera: en:Daniel Immerwahr"
+deep: Una mappa che mostra solo il territorio continentale fa sembrare l'impero un paese compatto. Quando si disegnano gli avamposti e le isole, la proporzione cambia e la presenza oltremare diventa visibile. La stessa nazione appare diversa a seconda di come viene rappresentata. Ciò che il disegno omette finisce per non far parte della storia che si racconta, e per questo la scelta della cartografia è una scelta storiografica.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.517Z

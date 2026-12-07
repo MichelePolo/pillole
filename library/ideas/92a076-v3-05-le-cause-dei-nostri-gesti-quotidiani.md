@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Birthday_cake.jpg
   article: it:Torta
   subject: Torta
+deep: "Prendere un gesto banale, come comprare una torta su richiesta, aiuta a vedere che la causa spesso c'è. L'azione cambia se cambia la richiesta, e la richiesta ne aumenta la probabilità. Da qui una conseguenza netta: se un'azione libera dovesse essere non causata, la libertà quotidiana risulterebbe quasi assente. Il test riguarda quindi la definizione di libertà, più che i nostri gesti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

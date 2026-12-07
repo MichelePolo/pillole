@@ -20,6 +20,8 @@ quiz:
   a: Perché la domanda in parole rende evidente la risposta, come per il caso di ax = 0.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Trasformare un simbolo in una domanda concreta rende visibile la logica che sta sotto la regola. Chiedere quale numero, moltiplicato per un valore diverso da zero, dia zero porta subito alla risposta, senza bisogno di ricordare una formula. Il linguaggio comune diventa così un controllo: se la frase non regge nella vita quotidiana, conviene rileggere il simbolo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.227Z

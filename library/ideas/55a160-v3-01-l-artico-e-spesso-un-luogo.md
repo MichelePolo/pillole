@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Arctic_(orthographic_projection_with_highlights).svg
   article: en:Arctic
   subject: Artide
+deep: "Il Nord come fondale dei sogni occidentali produce una conseguenza precisa: chi lo descrive finisce per parlare più di sé che del luogo. Il confronto con Said rende chiaro il meccanismo, perché anche l'Altrove costruito dall'Occidente dice molto di chi lo guarda. Da qui il rischio concreto di scambiare il paesaggio reale per uno schermo su cui proiettare desideri di fuga e di conquista."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.463Z

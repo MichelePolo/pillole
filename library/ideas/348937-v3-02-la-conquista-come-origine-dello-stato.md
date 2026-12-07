@@ -36,6 +36,8 @@ image:
     x: 0.52
     y: 0.33
   subject: Max Weber
+deep: Per la teoria della conquista, una banda armata che controlla un territorio fonda il potere prima di qualsiasi economia. Dalla guerra e dal bisogno di sicurezza nasce la legittimità della violenza, e con essa un ordine politico stabile. Proprietà e classi arrivano dopo, come effetti di quell'ordine. Il controllo diretto della popolazione viene prima dello sfruttamento delle risorse, e questo cambia l'ordine delle cause.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.400Z

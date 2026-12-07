@@ -33,6 +33,8 @@ image:
   article: en:Symmetry (physics)
   bg: "#ffffff"
   subject: Simmetria (fisica)
+deep: "Se la tesi è vera, il confine tra architetture su misura e semplice quantità di dati si gioca su una soglia, e i dataset grandi la spostano. Per chi progetta modelli, ne deriva che costruire le simmetrie nell'architettura conviene soprattutto con pochi dati. Il dettaglio decisivo è l'esperienza passata: la scala ha già sorpreso più volte gli esperti, e questo rende prudente attendersi che le soluzioni su misura perdano terreno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.386Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Releases_%27Red,_White,_and_Blue%27_Universe_for_US_250th_(Cassiopeia_A_composite).jpg
   article: en:Cassiopeia A
   subject: Cassiopeia A
+deep: "Il gas che circonda un resto di supernova si mescola e si disperde, mentre i granelli solidi trattengono le proporzioni chimiche di partenza. Per questo una stella può essere studiata a posteriori, osservando il materiale solido che resta di lei e non soltanto la luce del gas. Il dato decisivo è la durata: la polvere custodisce informazioni che il gas ha già perso, quindi l'analisi può procedere anche a distanza di secoli dall'esplosione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.916Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tommaso_-_Summa_theologica,_1596_-_4593718.tif
   article: it:Summa Theologiae
   subject: Summa Theologiae
+deep: Per Tommaso d'Aquino il problema non era l'inefficacia, ma la natura dei segni. Le parole dell'Ars non sono intelligibili come quelle ordinarie né inviate da Dio come i sacramenti, quindi non hanno un canale riconosciuto. Ciò che non si può verificare, secondo questo ragionamento, può aprire la porta a contatti con i demoni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.700Z

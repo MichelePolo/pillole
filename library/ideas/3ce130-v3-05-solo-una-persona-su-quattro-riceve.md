@@ -22,6 +22,8 @@ image_subjects:
   - en:Anxiety disorder
   - en:Mental health
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se la maggioranza delle persone con un disturbo d'ansia resta senza trattamento, il problema non sta nell'assenza di strumenti efficaci. Molti vivono con il peso fisico ed emotivo della condizione per anni, senza collegare quei sintomi a un'ansia riconoscibile. Per questo il primo ostacolo sta nel dare un nome a ciò che si prova, prima ancora di cercare una cura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.741Z

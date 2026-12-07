@@ -36,6 +36,8 @@ image:
     x: 0.46
     y: 0.37
   subject: William Byrd
+deep: "La doppia condizione cambia il modo di leggere ogni brano: la musica ufficiale e la pratica segreta non vanno separate come se fossero due vite. Un compositore che serve lo Stato e professa in privato una fede proibita porta nelle note una tensione che il ruolo ufficiale non dichiara. Il rischio di multe e carcere rende concreto il conflitto tra religione e potere, che nella quotidianità non era un tema astratto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.215Z

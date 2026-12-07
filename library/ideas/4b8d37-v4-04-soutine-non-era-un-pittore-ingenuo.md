@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg
   article: it:Espressionismo
   subject: Espressionismo
+deep: Attribuire a Soutine un'espressività cieca significa ridurre un pittore che studiava i maestri a un caso di cronaca emotiva. La sua risposta a George indica una distanza precisa tra come il lavoro veniva letto e come l'autore lo concepiva. Chi descrive l'istinto come origine dell'opera finisce per non vedere il metodo con cui quei quadri furono costruiti, e per attribuire al pittore una spontaneità che non esercitava.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.363Z

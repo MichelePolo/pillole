@@ -36,6 +36,8 @@ image:
     x: 0.35
     y: 0.19
   subject: Scuola di Francoforte
+deep: "Se il linguaggio può escludere, dequalificare o giustificare l'ingiustizia, non basta usarlo per essere liberi. La liberazione dipende da come un testo viene letto, perché solo una lettura critica rivela che cosa sta facendo. Il fatto che il linguaggio non abbia forza fisica non lo rende innocuo: può spingere le persone ad agire, e così la liberazione, nata nella mente, può farsi concreta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

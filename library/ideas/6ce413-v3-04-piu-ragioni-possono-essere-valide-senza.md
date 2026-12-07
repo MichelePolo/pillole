@@ -22,6 +22,8 @@ image_subjects:
   - en:Impartiality
   - it:Consequenzialismo
 image_miss: "voce senza immagine libera: en:Impartiality, e voce senza immagine libera: it:Principio di imparzialità · voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism"
+deep: "Preferire la sicurezza dei propri figli a quella dei figli altrui non è incoerenza, anche se da un punto di vista impersonale lo stato di cose in cui si salva il figlio meno dotato può restare peggiore. La differenza sta nel punto di vista da cui si valuta: ciascuno ha ragioni reali che partono dalla propria posizione, non da un punto di vista neutrale e immaginario."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

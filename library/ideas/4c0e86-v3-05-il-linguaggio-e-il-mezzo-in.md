@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
   article: it:Linguaggio
   subject: Linguaggio
+deep: Se il linguaggio è il luogo in cui il mondo diventa comprensibile, non si può trattarlo come una vernice applicata dopo a fatti chiari. Le cose si danno a noi dentro una lingua, e per questo capire non significa tradurre un'esperienza muta in parole. La formula di Gadamer sull'essere che si può comprendere come linguaggio indica che ciò che entra nelle parole non è esaurito da esse.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.926Z

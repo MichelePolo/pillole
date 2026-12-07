@@ -25,6 +25,8 @@ image_subjects:
   - it:Università Cornell
   - en:Fraternity
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Distinguere tra obbligo legale e colpa morale sposta la domanda: non basta chiedersi se si era tenuti ad agire, ma anche perché si è rimasti fermi. L'appartenenza a un gruppo può diluire la responsabilità personale fino a farla sparire. Il caso della confraternita mostra che l'assenza di un gesto può pesare quanto un atto, anche quando nessun tribunale ne chiederà conto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.637Z

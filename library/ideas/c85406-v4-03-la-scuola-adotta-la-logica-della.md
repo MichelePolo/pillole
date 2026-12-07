@@ -22,6 +22,8 @@ image_subjects:
   - en:Boston
   - en:Division of labour
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Dividere gli alunni per età e assegnare a ciascun gruppo un solo insegnante cambiava il modo in cui il sapere veniva distribuito: non più un ambiente comune con più maestri, ma una catena di aule separate. Harris, che in seguito sarebbe stato commissario federale all'istruzione, attribuiva all'architettura il ruolo più importante del piano. Da lì il modello si estese rapidamente, Cincinnati compresa."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.270Z

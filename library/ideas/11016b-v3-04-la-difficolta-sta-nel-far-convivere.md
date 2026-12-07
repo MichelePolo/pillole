@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world
   subject: Ipotesi del mondo a RNA
+deep: "Un materiale capace di conservare e copiare informazione potrebbe spiegare come i miglioramenti passassero di generazione in generazione, ma il collegamento con le reazioni metaboliche resta da chiarire. Il nodo pratico è la convivenza: una volta chiuse in una membrana, le due serie di processi devono funzionare insieme senza disturbarsi. Finché i due sistemi non si incastrano, il passaggio alla complessità resta incompleto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.361Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Software quality
 image_miss: "voce senza immagine libera: en:Software quality, e voce senza immagine libera: it:Qualità del software"
+deep: Un prodotto che incontra il mercato e beneficia degli effetti di rete può crescere anche con codice fragile, quindi il successo commerciale non dice nulla sulla solidità tecnica. Chi giudica una realtà giovane dai risultati rischia di attribuire alla cultura ingegneristica meriti che derivano da altro. Il giudizio sulla qualità va cercato nel software stesso, non nei bilanci o nella crescita degli utenti.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.193Z

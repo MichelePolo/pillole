@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:1401_Flower_Street.jpg
   article: en:Walt Disney Imagineering
   subject: Walt Disney Imagineering
+deep: Imagineering nasce come slogan industriale e diventa poi un modo di organizzare il lavoro. Legato a Disney, indica progettare spazi che coinvolgano il visitatore a fondo, cioè trattare l'emozione come un obiettivo di progetto. Fantasia, secondo Mark Clague, è un primo esempio di questo approccio perché tiene insieme scienza e immaginazione. Il concetto descrive quindi una mentalità più che un luogo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

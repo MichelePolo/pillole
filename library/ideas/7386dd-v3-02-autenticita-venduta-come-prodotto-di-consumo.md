@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Matcha_tea.jpg
   article: it:Matcha
   subject: Matcha
+deep: Quando l'autenticità si vende, il bisogno di genuinità diventa un prodotto come gli altri. Juta, matcha e parrucchieri vegani portano nella provincia la stessa logica di consumo della città, con un modello di naturalità già confezionato. Più che una scelta di vita, il risultato è un'utopia privata che parla soprattutto dell'immagine di chi la vive.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.607Z

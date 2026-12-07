@@ -22,6 +22,8 @@ image_subjects:
   - it:Flusso di coscienza
   - en:Stream of consciousness
 image_miss: "voce senza immagine libera: it:Flusso di coscienza, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: en:Stream of consciousness, e voce senza immagine libera: it:Flusso di coscienza"
+deep: Il flusso di coscienza costringe il lettore a ricostruire il senso da solo, perché le frasi non sono ancora state ordinate. Un salto da un ricordo a una sensazione mostra un conflitto che una descrizione ordinata nasconderebbe. Il disordine diventa così un'informazione sul personaggio, e la sua forma conta quanto ciò che dice.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.955Z

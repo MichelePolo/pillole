@@ -34,6 +34,8 @@ image:
     x: 0.52
     y: 0.33
   subject: Aleksandr Ivanovič Gercen
+deep: "Se la felicità di chi vive oggi pesa meno di un sogno lontano, il sacrificio diventa lecito in partenza e le persone reali scompaiono dietro il progetto. Da qui la distinzione tra fine e mezzo: una vita non può essere sacrificata come un costo in vista di un risultato futuro. Nella politica che ne deriva, il criterio non è il traguardo promesso ma il prezzo che qualcuno paga adesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.721Z

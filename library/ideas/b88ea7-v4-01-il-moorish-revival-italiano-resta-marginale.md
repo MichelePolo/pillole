@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Castello_di_Sammezzano01_(bearb_Sp_2).jpg
   article: it:Castello di Sammezzano
   subject: Castello di Sammezzano
+deep: "Un linguaggio architettonico non è neutro: prende forza solo se una comunità lo riconosce come parte del proprio passato. Dove la Spagna fece del mudéjar un segno del patrimonio multiculturale, l'Italia risorgimentale cercò radici nella Grecia e a Roma, lasciando agli stili arabeggianti lo spazio delle residenze di pochi aristocratici. Le stesse forme possono così diventare identità nazionale oppure restare un capriccio privato."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.950Z

@@ -36,6 +36,8 @@ image:
     x: 0.56
     y: 0.29
   subject: Empatia
+deep: "Una mente usata come modello dice più di quanto sembri: invece di ricavare regole sul comportamento altrui, si ricrea dentro di sé ciò che l'altro prova. Descrivere un dolore e rifarlo in parte sono operazioni diverse, e la comprensione di tutti i giorni sembra appoggiarsi alla seconda."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.235Z

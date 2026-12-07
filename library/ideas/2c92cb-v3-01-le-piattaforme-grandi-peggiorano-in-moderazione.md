@@ -25,6 +25,8 @@ image_subjects:
   - it:Spam
   - en:Internet forum
 image_miss: "licenza non ammessa (GPL): Spammed-mail-folder.png · licenza non ammessa (GPL): Spammed-mail-folder.png · licenza non ammessa (GPL): Phpbb_3.0_prosilver.png"
+deep: "Più una piattaforma cresce, più spam e truffe aumentano insieme a lei, e non per mancanza di mezzi. Essere un bersaglio più ricco attira più attacchi, e la complessità interna pesa più dei vantaggi della scala. Un confronto semplice aiuta: Signal e i forum piccoli ricevono meno spam di WhatsApp, Facebook o YouTube. Va però verificato caso per caso, senza trarne una legge valida ovunque."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.284Z

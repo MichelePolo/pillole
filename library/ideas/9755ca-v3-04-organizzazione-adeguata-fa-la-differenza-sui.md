@@ -22,6 +22,8 @@ image_subjects:
   - en:Childbirth
   - it:Taglio cesareo
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Un finanziamento regionale per formare un ginecologo di riferimento in ogni punto nascita pubblico, tra il 2015 e il 2016, coincide con una crescita della quota di parti vaginali dopo cesareo, dal 18 al 23 per cento in pochi anni. Secondo la ricercatrice, la crescita è avvenuta senza aumento delle complicanze per madri e neonati. Il caso mostra che la pratica dipende dal modo in cui il sistema è organizzato, con professionisti abituati a gestire queste situazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.854Z

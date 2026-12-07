@@ -35,6 +35,8 @@ image:
     x: 0.46
     y: 0.31
   subject: Salvador Allende
+deep: Mostrare un volto significa fissarlo in una somiglianza, e il pubblico finisce per confrontarlo con quella. Nascondendo Allende e affidando la memoria a un paio di occhiali, il film sposta il peso dalla fedeltà fisica alla forza di un oggetto minimo. Chi conosce la biografia di un leader sa quanto spesso la leggenda nasca da dettagli marginali più che dai ritratti ufficiali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.888Z

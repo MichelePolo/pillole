@@ -23,6 +23,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - en:Software documentation
 image_miss: "en:Large language model: immagine già usata da 22 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 22 idee · voce senza immagine libera: en:Software documentation, e voce senza immagine libera: it:Documentazione del software"
+deep: "La tesi è che un modello linguistico rende di più quando riceve tutto ciò che serve a capire il problema, e non solo la domanda. Il limite pratico non è quindi la lunghezza della richiesta ma la finestra di contesto: oltre una certa soglia le prestazioni peggiorano, quindi conviene scegliere con cura cosa includere. Per una tecnologia poco diffusa, la documentazione colma la lacuna di addestramento, permettendo al modello di lavorarci come farebbe un esperto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.789Z

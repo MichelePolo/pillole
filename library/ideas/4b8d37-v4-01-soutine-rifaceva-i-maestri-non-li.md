@@ -34,6 +34,8 @@ image:
     x: 0.47
     y: 0.19
   subject: Chaïm Soutine
+deep: "Rifare un maestro significa ripartire dalla stessa materia che lui aveva davanti, non dal suo quadro. Dipingere carcasse dal vero mette il pittore in una situazione vicina a quella di Chardin, anche se il risultato è diverso. Così la tradizione diventa un punto di verifica: ogni riferimento viene riletto alla luce di un'esperienza diretta della materia viva, e non ripetuto come formula."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.357Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Danionella_cerebrum.jpg
   article: en:Danionella cerebrum
   subject: Danionella cerebrum
+deep: "Quando lo zebrafish sviluppa pigmenti, squame e struttura scheletrica perde la trasparenza, quindi la finestra sul cervello si chiude con la crescita. Nel caso di Danionella la finestra resta aperta: gli stessi individui possono essere seguiti nel tempo, e ogni cambiamento del cervello può essere confrontato con ciò che è avvenuto prima, usando strumenti di microscopia comuni."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.431Z

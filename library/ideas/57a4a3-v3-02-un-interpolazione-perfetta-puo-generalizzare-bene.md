@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png
   article: en:Double descent
   subject: Double descent
+deep: La seconda discesa contraddice l'intuizione che più complessità significhi più errore sui dati nuovi. Un modello con errore zero sull'addestramento può quindi generalizzare, e la questione diventa quale funzione la rete sceglie tra quelle che passano per i dati. Guardare la norma invece del numero di parametri sposta l'attenzione dalla dimensione alla struttura della soluzione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.257Z

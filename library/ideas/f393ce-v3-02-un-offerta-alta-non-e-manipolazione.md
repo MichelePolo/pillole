@@ -22,6 +22,8 @@ image_subjects:
   - en:Market manipulation
   - it:Mercato elettrico
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il prezzo alto è un dato, mentre la manipolazione è un comportamento, e il secondo si giudica solo cercando la ragione economica che manca. Chi legge un picco di prezzo come prova di abuso sbaglia bersaglio: l'attenzione va spostata sulla motivazione dell'offerta, non sulla sua cifra. Così la regola colpisce chi approfitta del mercato senza giustificazione e lascia in pace chi produce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.275Z

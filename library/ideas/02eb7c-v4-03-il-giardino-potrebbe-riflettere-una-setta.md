@@ -25,6 +25,8 @@ image_subjects:
   - it:Fratelli del Libero Spirito
   - it:Hieronymus Bosch
 image_miss: "voce inesistente: it:Il giardino delle delizie terrestri · voce senza immagine libera: it:Libero Spirito, e voce senza immagine libera: en:Brethren of the Free Spirit · it:Hieronymus Bosch: immagine già usata da un'idea della stessa fonte"
+deep: "Se il quadro riflettesse davvero quella dottrina, il corpo non sarebbe soltanto un soggetto da dipingere ma il luogo in cui si decide la salvezza. Il legame con una setta eretica cambierebbe il modo di leggere la scena: il paradiso e l'inferno non sarebbero più un racconto morale generico, ma prenderebbero il senso di una scelta di fede considerata eretica. Resta però una lettura possibile, non dimostrata."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.169Z

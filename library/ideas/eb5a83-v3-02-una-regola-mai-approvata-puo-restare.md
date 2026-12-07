@@ -21,6 +21,8 @@ image_subjects:
   - en:Conference of the Parties to the United Nations Framework Convention on Climate Change
   - en:United Nations Climate Change Conference
 image_miss: "voce inesistente: en:Conference of the Parties to the United Nations Framework Convention on Climate Change · en:United Nations Climate Change Conference: immagine già usata da un'idea della stessa fonte"
+deep: "La regola 42 non è mai stata approvata, eppure il resto del regolamento viene applicato in via provvisoria. Il rinvio nasce da una scelta pratica: i lavori non si fermano, e la questione resta aperta. Col tempo la sospensione ha smesso di essere un'eccezione e si è trasformata in una prassi che nessuno ha interesse a cambiare. Una soluzione provvisoria, se nessuno la contesta, tende a durare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.476Z

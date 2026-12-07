@@ -33,6 +33,8 @@ image:
     x: 0.52
     y: 0.21
   subject: Constance Jones
+deep: "Dire che Socrate è mortale non ripete un'identità vuota: collega due termini che indicano lo stesso oggetto ma con significati diversi. Così la predicazione diventa informazione, e il paradosso di Lotze perde forza. La conseguenza è che ogni affermazione positiva porta un contenuto nuovo senza uscire dalla logica dell'identità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.162Z

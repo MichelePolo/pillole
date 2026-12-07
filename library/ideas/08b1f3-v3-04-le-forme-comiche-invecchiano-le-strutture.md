@@ -38,6 +38,8 @@ image:
     x: 0.53
     y: 0.26
   subject: Raymond Williams
+deep: "Le battute legate a una tecnologia del momento si consumano in fretta, perché i riferimenti che le reggevano scompaiono. Sotto questo strato restano sentimenti che attraversano decenni, come l'idea di autenticità con cui giudichiamo un computer. Il giudizio, quindi, ha due livelli: la forma invecchia, mentre ciò che ci muove resta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

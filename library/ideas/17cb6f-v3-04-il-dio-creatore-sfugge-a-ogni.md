@@ -33,6 +33,8 @@ image:
   article: it:Categorie (Aristotele)
   bg: "#ffffff"
   subject: Categorie (Aristotele)
+deep: Affermare che Dio è dimostrabile ma non descrivibile sposta la domanda dal chi è al come si può parlare di lui. Se Dio non è una sostanza né una qualità né nel tempo, le parole che la Bibbia usa per lui vanno trattate come approssimazioni. Il metodo per negazione lascia così intatta la possibilità di conoscere che Dio esiste, mentre sottrae a ogni linguaggio umano la pretesa di definirlo positivamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

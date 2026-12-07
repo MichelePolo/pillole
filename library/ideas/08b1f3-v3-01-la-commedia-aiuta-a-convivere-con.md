@@ -36,6 +36,8 @@ image:
     x: 0.47
     y: 0.39
   subject: Charlie Chaplin
+deep: "La commedia sulle macchine non deve per forza consolare: una satira amara e un lieto fine possono avere lo stesso effetto, cioè rendere pensabile un'ansia che altrimenti resterebbe muta. Ridere di un timore tecnologico significa dargli una forma condivisa. Così il riso diventa un modo di abitare un mondo automatizzato senza fingere che le sue tensioni non ci siano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

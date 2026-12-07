@@ -23,6 +23,8 @@ image_subjects:
   - it:Cimitero di Kensal Green
   - en:Cholera
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il degrado dei sepolcreti smise di essere un fatto estetico quando il colera rese concreto il rischio sanitario. Le voci sulle morti attribuite ai vapori delle fosse aperte bastavano a rendere urgente la questione. Ne seguirono la legge sulle sepolture del 1850 e la ricerca di spazi fuori città. La cura dei morti entrò così nelle politiche di igiene pubblica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.722Z

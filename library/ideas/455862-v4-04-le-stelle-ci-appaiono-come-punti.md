@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Atmospheric_refraction_-_sunset_and_sunrise.png
   article: en:Atmospheric refraction
   subject: Rifrazione atmosferica
+deep: "Le stelle sono così lontane che appaiono come punti senza dimensione. Lo scintillio nasce dall'atmosfera, che devia la luce e fa variare la luminosità percepita. I pianeti, più vicini, si presentano come piccoli dischi e per questo non scintillano. Il dettaglio offre un criterio semplice: osservando il cielo a occhio nudo, si può distinguere un pianeta da una stella guardando se la luce tremola."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.400Z

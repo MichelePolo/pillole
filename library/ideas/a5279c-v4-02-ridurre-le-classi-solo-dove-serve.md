@@ -23,6 +23,8 @@ image_subjects:
   - it:Scuola primaria
   - it:Classe (scuola)
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una media nazionale può tranquillizzare e insieme nascondere le classi più affollate, che restano dove la media non arriva. Concentrare la spesa dove serve significa evitare di pagare ovunque per un problema che non è ovunque. Il testo richiama stime francesi sulla primaria: se le competenze migliorano, i redditi futuri più alti restituiscono entrate fiscali sufficienti a coprire il costo. Il beneficio dipende dal legame tra istruzione e guadagni."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.996Z

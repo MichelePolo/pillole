@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: en:Neutrino oscillation
   subject: Oscillazione del neutrino
+deep: "Nel primo picco la probabilità di cambiare sapore è massima, ma piccole differenze in δ-CP vi incidono poco. Nel secondo, lo stesso scarto produce variazioni molto più marcate, quindi ogni misura porta più informazione. Il costo è concreto: a quella distanza il flusso di neutrini arriva molto più debole, e raccogliere dati sufficienti richiede tempi più lunghi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.433Z

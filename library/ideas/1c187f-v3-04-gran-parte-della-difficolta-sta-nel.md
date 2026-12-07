@@ -35,6 +35,8 @@ image:
     x: 0.25
     y: 0.39
   subject: Mathematics education
+deep: Quando un bambino porta a casa un termine nuovo come chunking, il problema può sembrare più grande di quanto sia. Il metodo, secondo gli insegnanti, non era più difficile e forse era più semplice, ma era cambiato il nome. Spiegare il lessico prima dei concetti evita di confondere il vocabolario con la difficoltà reale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

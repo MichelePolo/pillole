@@ -32,6 +32,8 @@ image:
   article: en:Residual neural network
   bg: "#ffffff"
   subject: Rete neurale residuale
+deep: "Una cella ripetuta sposta la progettazione dal singolo livello alla regola che lo genera. Questo rende il modello più facile da adattare: cambiare la profondità significa cambiare un numero, non riscrivere l'architettura. Il vantaggio è pratico più che teorico, perché la stessa cella può accompagnare il modello quando cambiano i dati su cui lavorare, senza ridisegnare ogni livello da capo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.094Z

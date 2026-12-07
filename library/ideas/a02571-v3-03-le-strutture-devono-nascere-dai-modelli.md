@@ -24,6 +24,8 @@ image_subjects:
   - it:Medicina generale
   - it:Sistema sanitario nazionale
 image_miss: "voce inesistente: it:Casa della comunità · it:Medicina generale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Sistema sanitario, e voce senza immagine libera: en:Health system"
+deep: "Partire dagli edifici significa decidere la forma prima della funzione, e le grandi strutture pensate come poliambulatori hanno finito per penalizzare le realtà piccole, più adatte alle aree interne e non urbane. Un edificio da solo non fornisce assistenza: la fa una rete di professionisti che collabora, con supporto, sistemi informatici interoperabili e percorsi condivisi. Ne deriva un ordine preciso: prima le pratiche di cura, poi gli spazi che le ospitano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.149Z

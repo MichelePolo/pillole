@@ -24,6 +24,8 @@ image_subjects:
   - it:Indeterminismo
   - it:Determinismo
 image_miss: "it:Libero arbitrio: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Indeterminismo, e voce senza immagine libera: en:Indeterminism · it:Determinismo: immagine già usata da un'idea della stessa fonte"
+deep: La questione si sposta da ciò che l'indeterminismo rende possibile a ciò che davvero aggiunge al controllo. Se il solo ampliamento delle alternative non basta, chi difende la tesi dovrebbe mostrare un vantaggio ulteriore, altrimenti la differenza tra un quadro deterministico e uno indeterminista resterebbe formale. Il controllo a due vie, dunque, deve superare la prova del valore prima di quella della semplice possibilità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.976Z

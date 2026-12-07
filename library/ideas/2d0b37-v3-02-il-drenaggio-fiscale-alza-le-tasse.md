@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
   subject: Inflazione
+deep: Con scaglioni fissi in euro, l'inflazione alza il reddito nominale senza aumentare il potere d'acquisto, e il contribuente finisce in una fascia più alta. Lo sgravio approvato per un anno può così essere assorbito dai prezzi, soprattutto se questi crescono più del previsto. I pensionati, con redditi fissi o rivalutati solo in parte, sono tra quelli più esposti a questo effetto automatico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.398Z

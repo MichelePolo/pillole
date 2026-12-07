@@ -25,6 +25,8 @@ image_subjects:
   - it:Fisica
   - en:Scientific method
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando la fisica viene usata da figure potenti come arma retorica, rischia di semplificare con forza problemi complessi, più che di offrire un metodo. Il suo lascito più solido è insegnare a formulare domande migliori, a riconoscere i propri punti ciechi e ad ammettere ciò che non si sa. Questa postura, unita alla sicurezza, serve a convivere con l'incertezza senza fingere di averla risolta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.501Z

@@ -33,6 +33,8 @@ image:
   article: it:Processo decisionale di Markov
   bg: "#ffffff"
   subject: Processo decisionale di Markov
+deep: "Nel Q-learning il valore di un'azione si aggiorna guardando al miglior risultato possibile nello stato successivo, non all'azione che l'agente compirà davvero. Questo spiega perché l'algoritmo converge alla politica ottimale anche quando esplora a caso. La versione tabellare tiene i valori in un semplice dizionario, senza modelli di apprendimento automatico, e regge solo finché gli stati restano pochi o discretizzati: oltre, la tabella cresce fuori controllo."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.165Z

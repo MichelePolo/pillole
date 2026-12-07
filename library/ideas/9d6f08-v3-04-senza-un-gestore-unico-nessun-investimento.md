@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comparing_the_natural_and_urban_water_cycle_and_streetscapes_in_conventional_and_Blue-Green_Cities.png
   article: en:Integrated urban water management
   subject: Servizio idrico integrato
+deep: "Un gestore che opera con confini troppo piccoli fatica a pianificare, perché ogni investimento richiede competenze e risorse che un comune isolato non possiede. Il fatto che i finanziamenti pubblici passino da un affidatario in regola crea una soglia d'accesso: chi è indietro non riceve i fondi che potrebbero recuperare il ritardo. Così la mancanza di un soggetto d'ambito produce un circolo in cui il divario cresce anziché ridursi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.359Z

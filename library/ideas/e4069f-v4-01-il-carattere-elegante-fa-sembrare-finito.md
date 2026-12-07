@@ -31,6 +31,8 @@ image:
   article: it:Macchina per scrivere
   bg: "#eae7e6"
   subject: Macchina per scrivere
+deep: Una pagina impaginata con cura, appena uscita dal computer, può far credere allo scrittore di essere già arrivato alla fine. Kathy Pories osserva che ne risultano spesso testi belli nelle singole parti ma privi di un disegno d'insieme. Per questo alcuni romanzieri tornano alla scrittura a mano, perché riscrivere le pagine grezze obbliga a riesaminare ogni passaggio. Pories precisa però che molti autori affermati lavorano al computer con successo, quindi non si tratta di una regola.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.437Z

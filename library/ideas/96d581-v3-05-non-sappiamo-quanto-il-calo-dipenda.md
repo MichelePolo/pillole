@@ -31,6 +31,8 @@ image:
   article: en:Epidemiology
   bg: "#ffffff"
   subject: Epidemiologia
+deep: Una riduzione delle morti legate al caldo, osservata sia al Nord sia al Centro-Sud, può avere più spiegazioni concorrenti. Secondo Barone-Adesi, però, una discesa così rapida difficilmente si spiega solo con misure introdotte a poco a poco. Attribuire il merito a un intervento richiede confronti tra territori e periodi comparabili, perché osservare il calo da solo non indica quale causa lo abbia prodotto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.654Z

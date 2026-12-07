@@ -34,6 +34,8 @@ image:
     x: 0.55
     y: 0.52
   subject: Sindrome di Angelman
+deep: "Se un enzima che marca le proteine per la distruzione non funziona, il danno non si limita al gene perduto: il suo bersaglio resta in cellula. L'assenza di UBE3A produce quindi un eccesso di sostanze da smaltire, e seguire i substrati permette di ricostruire, passo dopo passo, quali funzioni cambiano. Un gene spento diventa così una lista di scarti non eliminati, da analizzare uno per uno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.972Z

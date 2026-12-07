@@ -35,6 +35,8 @@ image:
     x: 0.54
     y: 0.45
   subject: Interpretazione di Copenaghen
+deep: La differenza con la meccanica statistica sta nell'origine della probabilità. Nella meccanica statistica classica il caso riflette la nostra ignoranza di molte molecole, e con dati più completi potrebbe sparire. Nella teoria quantistica, invece, la funzione d'onda letta da Born come densità di probabilità produce previsioni che non si riducono a un'ignoranza dei dettagli. Il significato di questa distinzione resta discusso, anche perché l'interpretazione di Copenaghen non è accettata da tutti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

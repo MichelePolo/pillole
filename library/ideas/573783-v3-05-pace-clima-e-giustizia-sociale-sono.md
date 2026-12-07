@@ -34,6 +34,8 @@ image:
   article: en:Ecological economics
   bg: "#ffffff"
   subject: Economia ecologica
+deep: Trattare pace e clima come problemi separati significa curare i sintomi di una radice comune. Se sicurezza armata e sviluppo fossile poggiano su dominio, estrazione e competizione, un progetto di disarmo che ignora l'economia continuerà a riprodurre le condizioni del conflitto, mentre una transizione ecologica che lascia intatti i rapporti di potere scarica i costi sui più deboli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.261Z

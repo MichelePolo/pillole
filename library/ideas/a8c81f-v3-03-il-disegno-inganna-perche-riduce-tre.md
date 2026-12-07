@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:WaterScrewPerpetualMotion.png
   article: en:Perpetual motion
   subject: Moto perpetuo
+deep: "Il disegno non è una finestra neutra sullo spazio: ogni proiezione di tre dimensioni su un foglio comporta scelte che possono contraddire la struttura reale. Quando l'artista gioca con queste scelte, la contraddizione diventa visibile, come nel caso di una macchina a moto perpetuo che sembra funzionare. L'ambiguità della superficie diventa così un modo di ragionare sullo spazio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.868Z

@@ -26,6 +26,8 @@ image_subjects:
   - it:Salvatore Sanfilippo
   - en:Open-source software
 image_miss: "pagina di disambiguazione: it:Salvatore Sanfilippo · licenza non ammessa (GPL): Debian_13_with_FOSS_software_open.png"
+deep: "Se chi usa il software può adattarlo con un agente, il valore di un repository non sta solo nella versione finita. Un codice non rifinito, pensato per un gruppo ristretto, diventa utile proprio perché altri possono partire da lì, testarlo e piegarlo alle proprie esigenze. Il rilascio cambia scopo: non offre un prodotto pronto, ma una base da cui derivare soluzioni diverse, anche molto specifiche."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.811Z

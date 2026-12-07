@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Camera_Lucida_in_use_drawing_small_figurine.jpg
   article: en:Camera lucida
   subject: Camera lucida
+deep: "La posa è ciò che separa uno scatto da una sequenza: nel cinema un'azione continua scorre senza soste, mentre la fotografia isola un istante che non ha un prima e un dopo visibili. Per questo un fermo immagine non è una natura morta, perché ciò che si ferma non è il soggetto ma il tempo che lo attraversa. Lo sguardo di chi scatta decide quale istante fissare, e questa scelta prende il posto del flusso del film."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.133Z

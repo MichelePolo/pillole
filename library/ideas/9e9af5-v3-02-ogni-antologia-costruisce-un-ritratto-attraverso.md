@@ -32,6 +32,8 @@ image:
     x: 0.52
     y: 0.47
   subject: Walt Whitman
+deep: "Ogni raccolta decide cosa mostrare, e le scelte di esclusione definiscono l'immagine dell'autore quanto i testi inclusi. Tagliare ciò che lega la morte a violenza e paura produce un poeta più pacificato di quanto fosse. Chi legge un'antologia di citazioni ha quindi un'altra domanda da fare: che cosa manca, e per quale motivo?"
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

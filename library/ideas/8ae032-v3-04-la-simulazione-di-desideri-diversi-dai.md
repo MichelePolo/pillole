@@ -35,6 +35,8 @@ image:
     x: 0.44
     y: 0.24
   subject: Desire
+deep: Simulare una credenza o un'emozione simile alla nostra richiede poco, perché la propria mente fornisce il modello già pronto. Con desideri irrazionali, immorali o incoerenti con le nostre convinzioni il modello non basta. Servono allora conoscenze generali su persone, culture e psicopatologie, che non passano dalla simulazione. Alcune previsioni sui desideri altrui dipendono quindi da altro che da noi stessi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

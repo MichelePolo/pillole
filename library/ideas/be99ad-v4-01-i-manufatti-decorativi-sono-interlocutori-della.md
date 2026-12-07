@@ -33,6 +33,8 @@ image:
     x: 0.53
     y: 0.29
   subject: Henri Matisse
+deep: "Se il dettaglio decorativo partecipa alla struttura della composizione, cade la gerarchia che relega l'ornamento ai margini della figura. Un tappeto dietro una figura non è più un fondale da ignorare: le sue linee e i suoi colori entrano nel rapporto con il resto del quadro e cambiano la lettura dell'insieme. Guardare un quadro di Matisse diventa così anche seguire questi oggetti minori."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.258Z

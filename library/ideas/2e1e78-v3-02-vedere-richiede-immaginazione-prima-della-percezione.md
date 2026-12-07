@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.37
   subject: Gaston Bachelard
+deep: "Se l'immaginazione viene prima della percezione, guardare un paziente o un quadro non è una registrazione neutra. Chi guarda senza domande vede soltanto la superficie, mentre chi cerca la storia dietro un volto o una tela parte già con uno sguardo più preciso. Questo vale in clinica come nella pittura: ciò che si vede dipende dal tipo di domanda che si porta con sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.750Z

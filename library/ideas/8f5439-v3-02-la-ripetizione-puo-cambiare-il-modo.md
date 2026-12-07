@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Repeatsign.svg
   article: en:Repetition (music)
   subject: Repetition (music)
+deep: "Nel film la ripetizione non è solo una trappola: è anche il punto in cui cambia lo sguardo. Ogni giro riporta la protagonista davanti alle stesse cose, ma le permette di accorgersi di ciò che prima sfuggiva, come la vita di vicinato. Il cambiamento, quindi, dipende più dal modo di riguardare che dalla possibilità di scappare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.935Z

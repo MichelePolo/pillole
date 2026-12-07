@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Parkes_Radio_Telescope_09.jpg
   article: en:Parkes Observatory
   subject: Osservatorio di Parkes
+deep: "Nel cielo i segnali di origine umana, come satelliti e apparati di comunicazione, sono numerosi e possono imitare quelli cercati. Il metodo usa due criteri: la banda stretta, tipica delle tecnologie artificiali, e il confronto tra due direzioni vicine, che lascia fermo un segnale lontano e fa spostare uno vicino. Così il numero dei candidati da esaminare si riduce e le verifiche si concentrano sui più promettenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.526Z

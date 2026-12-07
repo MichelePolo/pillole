@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
   article: it:Cervello (anatomia umana)
   subject: Cervello (anatomia umana)
+deep: Un frammento di DNA di poche basi può essere incluso o escluso dal messaggio finale di un gene, e cambiare così la proteina prodotta. Il dettaglio conta perché la differenza sta in una porzione minuscola del processo, non in un gene intero. Nel cervello questo meccanismo sembra pesare più che altrove, e alterazioni già osservate in alcune persone autistiche suggeriscono che abbia conseguenze reali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.307Z

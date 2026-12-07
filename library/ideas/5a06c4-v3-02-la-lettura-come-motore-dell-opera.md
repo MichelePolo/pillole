@@ -24,6 +24,8 @@ image_subjects:
   - it:La storia (romanzo)
   - it:Aracoeli
 image_miss: "licenza non ammessa (Public domain): Elsa_morante_gatti.jpg · voce senza immagine libera: it:La Storia (romanzo), e voce senza immagine libera: en:History (novel) · pagina di disambiguazione: it:Aracoeli"
+deep: Se le note a margine dei libri letti fanno parte del modo in cui un romanzo è costruito, lo studio dell'opera deve includere anche i testi che l'autrice aveva davanti mentre scriveva. La narrativa e la filosofia non si distinguono più come due territori separati, perché i materiali di lettura entrano nella trama stessa. Capire il libro significa quindi seguire il percorso di queste fonti dentro la pagina.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.441Z

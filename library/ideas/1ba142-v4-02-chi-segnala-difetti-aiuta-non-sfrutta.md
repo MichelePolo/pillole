@@ -20,6 +20,8 @@ quiz:
   a: Perché chi le fa condivide l'obiettivo di migliorare il software e aiuta lo sviluppatore, anche se non paga.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Chi chiede una correzione con insistenza di solito vuole che il progetto funzioni, come chi ci lavora. Il fatto che nessuno paghi non cambia questo obiettivo comune, e trattare la richiesta come una pretesa sposta il discorso dal software al denaro. Lo sviluppatore resta libero di non rispondere, perché nessun contratto lo vincola, ma perde così la parte utile della segnalazione: la cura che c'è dietro."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.992Z

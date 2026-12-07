@@ -23,6 +23,8 @@ image_subjects:
   - en:Map
   - en:Eyal Weizman
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una carta non è mai un semplice specchio del territorio: ogni scelta su cosa includere, omettere o evidenziare produce un'immagine precisa. Se la storia agricola e archeologica di un luogo sparisce dal disegno, il luogo può apparire vuoto e quindi disponibile. La conseguenza è concreta: la rappresentazione diventa uno strumento che orienta decisioni, non soltanto un modo di descrivere lo spazio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.674Z

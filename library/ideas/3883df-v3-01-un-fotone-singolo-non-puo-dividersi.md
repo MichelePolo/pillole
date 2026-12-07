@@ -32,6 +32,8 @@ image:
   article: en:Beam splitter
   bg: "#ffffff"
   subject: Beam splitter
+deep: "Un fotone singolo non può separarsi in due parti a un divisore 50:50, prende una strada o l'altra. Ne segue una conseguenza precisa: se la sorgente emette davvero un fotone alla volta, due rivelatori collegati alle uscite non dovrebbero scattare insieme. Quando invece lo fanno, la luce contiene più fotoni nello stesso istante, e il conteggio delle coincidenze diventa il metro della natura quantistica della sorgente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.961Z

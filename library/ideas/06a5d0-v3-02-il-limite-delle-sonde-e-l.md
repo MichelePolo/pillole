@@ -32,6 +32,8 @@ image:
   article: en:Radioisotope thermoelectric generator
   bg: "#ffffff"
   subject: Generatore termoelettrico a radioisotopi
+deep: "Un generatore a radioisotopi non smette di colpo: perde potenza a poco a poco, perché il plutonio-238 decade anno dopo anno. Quattro watt in meno all'anno sembrano poca cosa, ma sommati nel tempo tolgono ciò che serve a far funzionare gli strumenti. Per questo, in una sonda lontanissima, un watt risparmiato si traduce in anni di attività in più. Il conto si fa su decenni, non su mesi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.390Z

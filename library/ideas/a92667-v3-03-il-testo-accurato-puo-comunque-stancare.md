@@ -32,6 +32,8 @@ image:
     x: 0.55
     y: 0.25
   subject: Lettura
+deep: "La lunghezza di un testo pesa sul lettore prima ancora del suo contenuto: se sembra richiedere più tempo di quanto è costato scriverlo, scatta il rifiuto. Un testo accurato può così perdere chi legge per il costo di attenzione che impone. Lo stesso vale per i testi generati dall'IA e, secondo l'autore, per quelli scritti a mano. Chi usa un generatore dovrebbe decidere la lunghezza, non lasciarla al programma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.425Z

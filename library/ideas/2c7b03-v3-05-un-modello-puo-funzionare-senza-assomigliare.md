@@ -25,6 +25,8 @@ image_subjects:
   - it:Rete neurale artificiale
   - en:Deep learning
 image_miss: "en:Artificial neural network: immagine già usata da un'idea della stessa fonte · it:Rete neurale artificiale: immagine già usata da 3 idee · en:Deep learning: immagine già usata da 4 idee"
+deep: Predire bene i dati neurali e rassomigliare al cervello non sono la stessa cosa. Un modello costruito per prevedere potrebbe funzionare benissimo con strati interni che non ricalcano nulla di biologico. Al contrario, uno addestrato su un compito ha qualche possibilità in più di ritrovare, per conto suo, una struttura simile. Unire le due strade appare promettente, ma resta da capire come si fa davvero, e questa differenza pesa nel dibattito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.354Z

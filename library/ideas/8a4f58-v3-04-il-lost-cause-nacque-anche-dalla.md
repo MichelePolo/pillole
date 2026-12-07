@@ -32,6 +32,8 @@ image:
     x: 0.47
     y: 0.17
   subject: Jefferson Davis
+deep: La memoria di un conflitto si costruisce anche attraverso ciò che si sceglie di perdonare. Jefferson Davis, accusato di tradimento e rilasciato due anni dopo la fine della guerra, divenne un simbolo della Causa Perduta, e per i reduci dell'Unione questo era un'ingiustizia concreta. Il veterano del Massachusetts che lamentava un braccio perso invano esprimeva il sentimento di chi vedeva i soldati trattati peggio del leader ribelle. Il caso mostra che il racconto pubblico dipende da chi decide cosa lasciar cadere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.002Z

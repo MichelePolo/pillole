@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Totem_Africa.JPG
   article: it:Animismo
   subject: Animismo
+deep: Dell'animismo si parla spesso come di una visione armoniosa del mondo, ma nella pratica comporta rapporti tesi. Tra i Rmeet del Laos, gli spiriti sono pericolosi e vanno trattati con cautela per evitare guai, più che amati. Anche la domanda su cosa mangiare, quando ogni animale è un parente, apre dilemmi morali veri. Ridurre questa visione a un ideale ecologico generico, sostiene l'autore, ne svuota il senso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.967Z

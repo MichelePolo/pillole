@@ -31,6 +31,8 @@ image:
   article: en:Robots.txt
   bg: "#ffffff"
   subject: Protocollo di esclusione robot
+deep: Un divieto che non obbliga nessuno funziona solo finché chi lo legge decide di rispettarlo. Il file indica le parti da non consultare, ma non ha forza vincolante, e questo lo rende una richiesta più che una barriera. Ripensarlo in termini più fini significherebbe dare al gestore un controllo preciso, mentre oggi la protezione reale dipende da regole esterne al file stesso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

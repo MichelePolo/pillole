@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg
   article: en:Museum
   subject: Museo
+deep: Affidare al museo il ruolo di seme significa accettare che ciò che cresce intorno a lui faccia parte della sua stessa forma. Una libreria o una caffetteria non sono accessori esterni, ma rami di una stessa pianta. Così il confine tra istituzione e vita urbana diventa una questione di grado, non una linea netta da difendere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Pre-Noachiano
   - en:Noachian
 image_miss: "licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg · voce senza immagine libera: it:Pre-Noachiano · licenza non ammessa (GFDL): Noachian_Terrain.jpg"
+deep: "Il Marte che vediamo oggi, arido e gelido, non va preso come il suo stato originario. Le tracce lasciate da fluidi e minerali alterati suggeriscono che la sua storia iniziale sia stata molto diversa, con un ambiente più caldo e umido. Questo cambia il modo di cercare la vita: l'epoca più promettente non è quella attuale, ma una finestra antica, collocata molto prima. Chi immagina il pianeta sempre desolato dovrebbe rivedere quell'immagine, perché la superficie di allora era più simile alla Terra."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.812Z

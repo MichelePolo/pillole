@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_4_novembre_2001_(Venice).JPG
   article: it:Turismo
   subject: Turismo
+deep: Un intervento piccolo, come un bed and breakfast in un borgo di poche centinaia di abitanti, sembra innocuo, ma modifica equilibri sociali ed economici che in seguito non tornano come prima. La curva di Butler, secondo l'autore, descrive questa traiettoria come un andamento ricorrente. Il tema non è impedire il cambiamento, che è inevitabile, ma decidere come distribuirlo nel tempo, perché la velocità del declino dipende dalle scelte locali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.569Z

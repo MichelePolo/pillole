@@ -25,6 +25,8 @@ image_subjects:
   - en:Gunther Schuller
   - en:Jazz
 image_miss: "voce senza immagine libera: en:Third stream, e voce senza immagine libera: it:Third stream · immagine troppo piccola (108 px): Gunther_Schuller_(2008).jpg · voce senza immagine libera: en:Jazz, e voce senza immagine libera: it:Jazz"
+deep: "La condizione posta da Schuller cambia il modo di misurare il successo del movimento: non basta portare il jazz in sala, bisogna che la musica classica accetti di cedere spazio all'improvvisazione. Il Third Stream diventa così un progetto a doppio senso, in cui ciascuna tradizione deve imparare dall'altra. Gershwin ne anticipa l'intuizione, ma la visione di Schuller chiede di più."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.596Z

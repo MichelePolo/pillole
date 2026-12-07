@@ -25,6 +25,8 @@ image_subjects:
   - it:Abbandono dei borghi
   - it:Neoliberismo
 image_miss: "voce inesistente: it:Spopolamento · voce inesistente: it:Abbandono dei borghi · voce senza immagine libera: it:Neoliberismo"
+deep: Attribuire l'abbandono dei paesi a un processo naturale nasconde le decisioni che lo hanno reso possibile. Se lo svuotamento nasce da scelte neoliberiste, anche la sua correzione passa dalla politica. Un festival può accendere l'attenzione per una stagione, ma non cambia le condizioni che hanno spinto via gli abitanti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.396Z

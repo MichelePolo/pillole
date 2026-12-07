@@ -22,6 +22,8 @@ image_subjects:
   - it:Franco Buffoni
   - it:Casa
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Letti, tavoli e cucine arrivano già carichi di usi precedenti, quindi chi si trasferisce non parte da una superficie vuota. Da questo deriva una conseguenza pratica: ogni cambiamento di arredo o di destinazione tocca una memoria che non è nostra. Il pensiero collega la casa alla genealogia degli oggetti, dove il passaggio di mano in mano conta quanto l'uso presente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.095Z

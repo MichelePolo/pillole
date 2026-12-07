@@ -24,6 +24,8 @@ image_subjects:
   - en:Abiogenesis
   - it:Origine della vita
 image_miss: "en:Abiogenesis: immagine già usata da un'idea della stessa fonte · it:Origine della vita: immagine già usata da 3 idee"
+deep: Chi cerca la data esatta in cui la chimica è diventata vita trova una domanda senza risposta netta. Se la somiglianza alla vita cresce per gradi, anche la sua comparsa va pensata come una transizione lunga. Il confine tra vivente e non vivente diventa quindi questione di grado, e ogni punto scelto per tracciarlo resta in parte convenzionale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

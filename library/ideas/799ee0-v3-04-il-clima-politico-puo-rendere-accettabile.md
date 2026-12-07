@@ -33,6 +33,8 @@ image:
     x: 0.54
     y: 0.37
   subject: Pregiudizio
+deep: Un clima politico può spostare il confine di ciò che si considera accettabile in un ufficio, anche quando i regolamenti non cambiano. Se una vittoria elettorale legittima posizioni ostili agli stranieri, pregiudizi già presenti possono emergere più facilmente. Lo studio registra una disparità in aumento dopo una vittoria di misura, ma non vede le intenzioni dei singoli funzionari, quindi il meccanismo resta un'ipotesi plausibile e non una prova diretta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.902Z

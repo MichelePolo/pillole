@@ -36,6 +36,8 @@ image:
     x: 0.54
     y: 0.24
   subject: Epitteto
+deep: "Trattare il dolore come un giudizio cambia il modo di affrontare una malattia: non si cerca di spegnere il sentimento, ma di riesaminare la premessa che lo sostiene. Se la perdita di salute non è un male, il dolore che ne deriva poggia su un errore di valutazione, e l'errore può essere corretto. Il lavoro si sposta così dalle emozioni alle opinioni che le producono."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.730Z

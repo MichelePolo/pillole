@@ -34,6 +34,8 @@ image:
   article: it:Apprendimento da pochi esempi
   bg: "#ffffff"
   subject: Apprendimento da pochi esempi
+deep: Un modello che deve generalizzare da pochi esempi impara a farlo se durante l'addestramento vive la stessa situazione del momento in cui verrà usato. Gli insiemi artificiali, con un sottoinsieme di etichette e un piccolo supporto separato dalle previsioni, riproducono questo compito. La conseguenza è che l'allenamento diventa un esercizio della capacità che servirà davvero, non una preparazione generica.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.332Z

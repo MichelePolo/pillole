@@ -20,6 +20,8 @@ quiz:
   a: Che un ticket chiuso come risolto non elimina il rischio se la correzione non viene applicata a tutti i sistemi interessati.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Un ticket chiuso come risolto dice che qualcuno ha lavorato sul problema, non che il problema sia sparito dai sistemi reali. Nel caso della cache, la correzione del kernel per i pacchetti persi non arrivò a tutti i cluster e il guasto tornò mesi dopo. Lo stesso accade con un aggiornamento installato su metà delle macchine: il rischio resta intatto nell'altra metà. Va verificato dove la soluzione è davvero arrivata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.284Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Redis
   - en:Salvatore Sanfilippo
 image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · en:Salvatore Sanfilippo: immagine già usata da un'idea della stessa fonte"
+deep: Un criterio basato sulla popolarità porterebbe a inserire funzioni di moda, mentre qui conta se servono casi d'uso reali e se si incastrano con l'architettura già esistente. Da questo deriva un sistema fatto di pezzi componibili, che i programmatori possono combinare, più che un prodotto chiuso. Anche strumenti apparentemente lontani, come gli script Lua, trovano posto quando rispondono a queste due domande.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.146Z

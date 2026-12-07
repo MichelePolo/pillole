@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Moral enhancement
 image_miss: "voce senza immagine libera: en:Moral enhancement"
+deep: "Rendere qualcuno più incline a dire la verità può, in certi contesti, togliere spazio ad altre qualità, e questo rende difficile parlare di miglioramento morale come di un guadagno netto. Lo stesso effetto cambia valore a seconda del compito: una sostanza che accelera i riflessi può giovare a un pilota militare e mettere in pericolo un pilota di linea. Ogni potenziamento va valutato anche per ciò che rischia di indebolire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.298Z

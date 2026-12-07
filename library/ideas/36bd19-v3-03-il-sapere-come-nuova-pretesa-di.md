@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg
   article: en:Renaissance humanism
   subject: Umanesimo
+deep: "Affermare che lo studio valga più della nascita significava rivendicare un posto nella gerarchia, non soltanto un gusto per i libri. Per questo la derisione del pedante colpiva qualcosa di concreto: una pretesa di dignità che sfidava l'ordine tradizionale. Sotto la battuta contro il pedante c'era una disputa su chi dovesse contare nella società. Il sapere diventava così un criterio di prestigio alternativo alla famiglia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.590Z

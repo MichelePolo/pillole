@@ -23,6 +23,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - en:Reinforcement learning
 image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · it:Modello linguistico di grandi dimensioni: immagine già usata da 25 idee · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
+deep: Se il ragionamento scritto funziona come ricerca, allora il testo prodotto non è solo una spiegazione data dopo la risposta, ma parte del processo che la costruisce. Ogni parola aggiunta modifica il contesto e quindi ciò che il modello può richiamare dopo. Il legame con l'apprendimento per rinforzo suggerisce che questa ricerca può essere addestrata, non soltanto sfruttata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

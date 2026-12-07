@@ -24,6 +24,8 @@ image_subjects:
   - it:Isaac Newton
   - en:Isaac Newton
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La stessa legge che fa cadere una mela spiega l'orbita dei pianeti, e questo rende inutile tenere separati due insiemi di regole. La forza dipende dalle masse e dalla distanza con una proporzione precisa: conoscendo questi due fattori si può calcolare l'attrazione tra due corpi qualsiasi. Il cielo smette così di essere un ambito a parte, governato da principi propri, e diventa oggetto della stessa fisica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.901Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
   article: en:Neural network (machine learning)
   subject: Rete neurale artificiale
+deep: "Con una simulazione tradizionale si verifica il risultato confrontandolo con dati e controllando gli errori, cioè si ricostruisce il percorso che lo ha prodotto. Con una rete addestrata su esempi supervisionati questo percorso manca, e resta solo la storia dello strumento: quante volte ha dato risposte giuste su dati di prova. È una garanzia di tipo induttivo, che regge finché i dati nuovi somigliano a quelli già visti, anche quando nessuno sa spiegare il risultato."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.774Z

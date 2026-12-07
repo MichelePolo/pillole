@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vision_Transformer.png
   article: en:Vision transformer
   subject: Vision transformer
+deep: Spezzare l'immagine in patch e trattare ciascuna come un token fa entrare la visione nello stesso flusso in cui il modello legge le parole. Così i legami tra ciò che si vede e le parole non passano da un rilevatore di oggetti separato, ma vengono appresi durante l'addestramento su testo e immagini insieme. Il modello costruisce da sé questa corrispondenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.724Z

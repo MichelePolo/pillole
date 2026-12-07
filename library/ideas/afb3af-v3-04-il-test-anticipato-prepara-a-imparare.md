@@ -25,6 +25,8 @@ image_subjects:
   - en:Pretesting
   - en:Learning
 image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Copy testing · en:Learning: immagine già usata da un'idea della stessa fonte"
+deep: "Mettersi alla prova prima di aver studiato sembra controproducente, ma il tentativo a vuoto prepara la mente a ricevere la spiegazione successiva. Il vantaggio dipende però dall'arrivo delle risposte corrette: senza di esse l'errore resta. Secondo la fonte l'effetto è più marcato per fatti e concetti concreti, e può contenere il vagare dell'attenzione durante la lezione, perché chi ha già provato sa a quali domande la spiegazione deve rispondere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.066Z

@@ -33,6 +33,8 @@ image:
     x: 0.56
     y: 0.29
   subject: Empatia
+deep: "Il parallelo tra apprendimento del gaslighting e suo contrasto ha una conseguenza pratica: la fiducia che rende possibile la manipolazione può anche ricostruire la sicurezza in sé. Chi convalida le emozioni di una persona e non mette in dubbio le sue convinzioni senza ragione le offre un riscontro esterno, che può contrastare l'erosione. Si tratta di un'ipotesi di Klein, e la stessa dinamica che porta al dubbio viene qui usata in senso opposto."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.196Z

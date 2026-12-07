@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.34
   subject: Gospel
+deep: La genealogia politica del gospel cambia il modo di ascoltarlo. Un brano può appartenere alla tradizione nera e insieme a un movimento conservatore bianco, e le due storie non si escludono. Chi cerca l'origine di un suono deve quindi chiedersi anche chi lo ha scelto, adattato e usato politicamente, oltre a chi lo ha creato. Il genere diventa così un terreno dove identità e uso pubblico si sovrappongono.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.659Z

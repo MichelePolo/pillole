@@ -34,6 +34,8 @@ image:
   article: en:Cold fusion
   bg: "#ffffff"
   subject: Fusione nucleare fredda
+deep: Un programma di ricerca va giudicato dalla domanda se resti utile quando la sua tesi principale fallisce, non dalla promessa iniziale. Una ricerca che apre un'area più ampia genera conoscenza anche se l'errore c'è, a differenza di un risultato da tutto o niente. Il confronto tra la fusione fredda del 1989, che non supera questo test, e la fusione muonica, che lo supera, rende concreta la distinzione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

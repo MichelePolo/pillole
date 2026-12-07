@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Communist-manifesto.png
   article: it:Manifesto del Partito Comunista
   subject: Manifesto del Partito Comunista
+deep: Riconoscere che la borghesia ha prodotto opere superiori alle piramidi, agli acquedotti e alle cattedrali significa ammettere che la capacità tecnica non è legata per natura all'ordine che l'ha generata. Da questa premessa Marx ed Engels si chiedevano se le stesse tecnologie potessero servire una società diversa. La stessa potenza produttiva, guidata da altri fini, diventa quindi una questione sociale e non tecnica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.080Z

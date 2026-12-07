@@ -35,6 +35,8 @@ image:
     x: 0.51
     y: 0.42
   subject: William Nordhaus
+deep: "Mettere a disposizione codice e documentazione permette ad altri di modificare un'ipotesi alla volta e vedere che cosa cambia. In questo modo il modello diventa un terreno comune: molte delle critiche più rilevanti sono nate proprio all'interno di quello schema condiviso. Il dibattito serve così a correggere le stime, invece di restare il giudizio di un solo autore."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.886Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Deep Q-network
   - en:Reinforcement learning
 image_miss: "voce inesistente: en:Deep Q-network · en:Reinforcement learning: immagine già usata da 3 idee"
+deep: "Molti stati sono buoni o cattivi quasi indipendentemente dall'azione scelta, e una rete che deve imparare ogni Q separatamente spreca dati per ripetere la stessa informazione. Separando il valore dello stato dal vantaggio delle azioni, l'apprendimento del primo si basa su tutte le esperienze disponibili. Sottrarre la media dei vantaggi rende unica la scomposizione: altrimenti V e A potrebbero spostarsi insieme senza che Q cambi."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.168Z

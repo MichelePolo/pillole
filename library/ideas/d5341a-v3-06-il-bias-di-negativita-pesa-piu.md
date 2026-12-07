@@ -32,6 +32,8 @@ image:
   article: en:Mean world syndrome
   bg: "#ffffff"
   subject: Mean world syndrome
+deep: "Il negativo pesa di più, e la conseguenza quotidiana è una distorsione della percezione: un flusso costante di notizie violente può far sembrare il mondo più pericoloso di quanto sia. Ciò che viene chiamato sindrome del mondo cattivo nasce da questo squilibrio di attenzione. Capire che un fatto brutto lascia più traccia di uno neutro aiuta a dosare ciò che si assorbe ogni giorno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

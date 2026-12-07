@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ergosphere_and_event_horizon_of_a_rotating_black_hole_(no_animation).gif
   article: en:Kerr metric
   subject: Metrica di Kerr
+deep: Il limite di Thorne mostra che la rotazione di un buco nero è frenata dalla radiazione del gas che cade, e quindi non può salire oltre una certa soglia nella pratica. Per questo la frammentazione richiede condizioni particolari, come una fusione, e non avviene da sola. La scissione va pensata come un evento eccezionale, legato a circostanze precise, e non come una tendenza naturale della rotazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.460Z

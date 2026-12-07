@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world
   subject: Ipotesi del mondo a RNA
+deep: Se l'RNA poteva accelerare reazioni chimiche prima che esistessero le proteine, la sua chimica diventa un elemento centrale del modello sull'origine della vita. Una modifica semplice può cambiare ciò che una molecola di RNA riesce a fare, quindi piccole variazioni chimiche bastano a spostare le sue capacità catalitiche. Il lavoro su MTR1 suggerisce questo meccanismo, ma non dice ancora quanto fosse diffuso nei primi sistemi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.644Z

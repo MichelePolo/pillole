@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lombri-compostage.JPG
   article: en:Vermicompost
   subject: Vermicompost
+deep: "La quantità conta più di quanto si immagini: con poco compost le piante restano stentate, mentre dosi intermedie producono solo un recupero parziale. La resa migliore arriva con il 30 per cento di vermicompost, e solo a quel livello le patate si avvicinano ai campi terrestri. Ne deriva che un suolo lunare non si rende coltivabile con una correzione generica, perché la materia organica va calibrata con precisione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.116Z

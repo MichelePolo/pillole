@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg
   article: en:Sunlight
   subject: Sunlight
+deep: Il confronto con il fumo colpisce perché sposta l'attenzione da un rischio noto a un comportamento che molti considerano prudente. Se evitare la luce solare pesasse sulla mortalità in modo simile, la regola di stare all'ombra a ogni costo andrebbe riesaminata. Il dato resta un'affermazione riferita a un gruppo specifico di persone, quindi non autorizza conclusioni generali, e non implica che il sole vada cercato senza limiti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.894Z

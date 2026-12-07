@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg
   article: en:Spotify
   subject: Spotify
+deep: Un sistema pensato per fermare gli ascolti falsi può finire per trattare come sospetto un gesto umano, come ascoltare un brano in loop. Il rischio concreto è che gli ascoltatori cambino abitudini per evitare la segnalazione, adattando il proprio modo di ascoltare alle regole. Le conseguenze pesano soprattutto su artisti emergenti e gruppi meno noti, perché una segnalazione sbagliata incide di più su chi ha meno ascolti. La questione è quindi chi stabilisce che cosa valga come ascolto reale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

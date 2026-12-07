@@ -23,6 +23,8 @@ image_subjects:
   - it:Assione
   - en:Strong CP problem
 image_miss: "voce senza immagine libera: en:Axion, e voce senza immagine libera: it:Assione · voce senza immagine libera: it:Assione, e voce senza immagine libera: en:Axion · voce senza immagine libera: en:Strong CP problem, e voce senza immagine libera: it:Problema della CP forte"
+deep: "Il problema CP forte riguarda un dettaglio che sembra secondario: il neutrone dovrebbe avere cariche interne leggermente sfasate, ma le misure le trovano quasi perfettamente allineate. Un campo di assioni, se esistesse, spingerebbe quelle cariche verso l'allineamento osservato, e questo lo rende un candidato per la materia oscura ultraleggera. Resta però da sapere se possa spiegare tutta la materia oscura."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.315Z

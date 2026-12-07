@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
   article: en:Autism
   subject: Autismo
+deep: Se due condizioni si trasmettono dentro le stesse famiglie, la coesistenza smette di sembrare casuale. Le madri con ADHD hanno probabilità più alte di avere figli sia con ADHD sia con autismo, un dato che orienta l'attenzione verso una radice comune. Gli studi sui gemelli rafforzano questa lettura, perché mostrano quanto la genetica condivisa pesi sulla sovrapposizione tra le due condizioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.667Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Braininvat.svg
   article: en:Brain in a vat
   subject: Cervello in una vasca
+deep: Lo scettico usa una premessa semplice, avere le mani, per arrivare a una conclusione sulla conoscenza del mondo. Accettare la chiusura significa accettare che non si sappia di non essere un cervello in una vasca, quindi anche di avere le mani. Il rifiuto della chiusura è una via per evitare questo esito, mentre altri preferiscono accettarne il peso. L'argomento serve a rendere visibile il prezzo di ciascuna posizione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.740Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Drug target
   - en:Albert-László Barabási
 image_miss: "voce senza immagine libera: en:Network medicine · voce senza immagine libera: en:Biological target · en:Albert-László Barabási: immagine già usata da un'idea della stessa fonte"
+deep: "Colpire direttamente una proteina malata può avere effetti estesi, perché la stessa proteina partecipa a molti processi. Agire più a valle, lungo i percorsi della rete, significa intervenire su un punto meno esposto a questa rete di conseguenze. Per la ricerca di farmaci il criterio cambia: il bersaglio non si sceglie solo tra i geni coinvolti nella malattia, ma tra le connessioni che ne propagano gli effetti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.065Z

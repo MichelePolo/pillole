@@ -24,6 +24,8 @@ image_subjects:
   - en:Binary star
   - en:Supergiant star
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: "Il dato che colpisce è la differenza di scala: le fusioni già note tra stelle binarie più piccole erano avvenute dopo migliaia di orbite, mentre qui ne sono bastate circa sette. Un risultato osservato in un sistema può quindi ingannare chi lo estende ad altri. Gli astronomi si aspettavano anni per l'eruzione di una stella così estesa, mentre il picco è arrivato in una settimana. Il margine di errore, in casi come questo, misura quanto il contesto conti."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.589Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vetro_di_murano,_vaso_biansato,_vetro_trasparente_blu,_fine_xvi-inizio_xvii_sec.jpg
   article: it:Vetro di Murano
   subject: Vetro di Murano
+deep: Mettere in competizione una spiegazione materiale e una sociale nasconde il fatto che rispondono a domande diverse. La prima chiede perché il fenomeno sia stato possibile, la seconda perché si sia diffuso proprio in quel gruppo e in quel momento. Un fenomeno richiede sia le condizioni che lo rendono pensabile sia i canali attraverso cui si trasmette, e senza entrambe il quadro resta incompleto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.574Z

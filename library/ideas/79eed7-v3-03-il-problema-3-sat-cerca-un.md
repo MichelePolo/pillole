@@ -24,6 +24,8 @@ image_subjects:
   - en:Boolean satisfiability problem
   - it:Problema di soddisfacibilità booleana
 image_miss: "voce senza immagine libera: en:Boolean satisfiability problem, e voce senza immagine libera: it:Soddisfacibilità booleana · voce senza immagine libera: it:Soddisfacibilità booleana, e voce senza immagine libera: en:Boolean satisfiability problem"
+deep: In 3-SAT trovare un assegnamento di vero e falso che soddisfi tutte le clausole può richiedere di esplorare un numero enorme di combinazioni, mentre controllare una proposta è immediato. Questa asimmetria è ciò che caratterizza la classe NP e spiega perché il problema è tanto studiato. Un risultato su di esso non resta isolato, perché molti altri problemi si lasciano ricondurre a lui. Per chi si occupa di algoritmi, è un banco di prova dove la difficoltà di cercare e la facilità di verificare si incontrano.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.262Z

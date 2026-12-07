@@ -23,6 +23,8 @@ image_subjects:
   - en:Misleading graph
   - en:Cherry picking
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: La data di partenza di una serie può cambiare il significato di un confronto senza che nessun dato venga alterato. Nel caso delle pensioni, scegliere un anno di inizio diverso rende l'effetto più netto o più sfumato. Una percentuale va letta insieme alla finestra temporale che l'ha prodotta, perché la stessa variazione può sembrare un crollo o un fatto ordinario.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.304Z

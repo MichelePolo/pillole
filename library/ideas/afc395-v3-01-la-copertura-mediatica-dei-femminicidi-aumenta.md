@@ -24,6 +24,8 @@ image_subjects:
   - it:Violenza contro le donne
   - it:Giulia Cecchettin
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Secondo lo studio, dopo un femminicidio molto seguito dai media le chiamate al numero antiviolenza 1522 salgono anche lontano dal luogo del delitto, in tutto il territorio nazionale. Questo suggerisce che l'attenzione pubblica possa spingere più persone a cercare aiuto, non solo chi è vicino ai fatti. Il caso di Giulia Cecchettin è associato all'aumento più forte, stimato intorno al 47,5 per cento nei sei mesi successivi. Si tratta di stime prodotte da un modello di previsione, dunque di una misura indiretta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.055Z

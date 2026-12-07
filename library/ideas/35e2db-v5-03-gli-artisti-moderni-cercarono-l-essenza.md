@@ -25,6 +25,8 @@ image_subjects:
   - en:Pablo Picasso
   - en:Cycladic art
 image_miss: "licenza non ammessa (PD-US): Les_Demoiselles_d'Avignon.jpg · immagine troppo piccola (199 px): Pablo_picasso_1.jpg · en:Cycladic art: immagine già usata da un'idea della stessa fonte"
+deep: Chi cercava l'origine dell'arte nei reperti lontani finiva per proiettare su di essi le proprie categorie. Le forme astratte delle figurine diventarono un linguaggio universale perché sembravano parlare a tutta l'umanità, non a una cultura precisa. Il giudizio di bruttezza si rovesciò in ammirazione senza che cambiasse la conoscenza degli oggetti. Il passato entrò nel Novecento come materiale da usare, più che come storia da capire.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.180Z

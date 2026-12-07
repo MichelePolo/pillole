@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anne-Louis_Girodet-Trioson_001.jpg
   article: it:Allegoria
   subject: Allegoria
+deep: "Chi teme ritorsioni su carriera e finanziamenti pubblici può ancora fare politica spostando il dissenso dal testo alla struttura dell'opera. Metafora e allegoria funzionano da codice: il messaggio non è scritto in una frase esplicita, ma si riconosce nel modo in cui l'immagine è montata e costruita. Chi conosce quel linguaggio lo legge, mentre chi cerca solo la denuncia diretta potrebbe non vederlo affatto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

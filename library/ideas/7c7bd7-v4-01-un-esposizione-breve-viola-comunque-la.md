@@ -23,6 +23,8 @@ image_subjects:
   - it:Privacy
   - it:Garante per la protezione dei dati personali
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il danno alla privacy non dipende dall'uso che qualcuno fa del dato: basta che l'informazione sia accessibile a chi non dovrebbe averla. Nel caso del registro elettronico, il piano educativo di uno studente con disabilità è stato visibile a un'intera classe, sia pure per poco tempo. Un intervento rapido limita le conseguenze, ma non riporta indietro ciò che è già stato visto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.197Z

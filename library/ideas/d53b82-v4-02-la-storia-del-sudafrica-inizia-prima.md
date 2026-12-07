@@ -22,6 +22,8 @@ image_subjects:
   - it:Storia del Sudafrica
   - en:Iziko Slave Lodge
 image_miss: "voce senza immagine libera: it:Storia del Sudafrica, e voce senza immagine libera: en:History of South Africa · voce inesistente: en:Iziko Slave Lodge"
+deep: La conseguenza è che la storia del paese non si legge bene partendo solo dall'apartheid, perché così resta fuori la schiavitù al Capo, che è parte delle radici di come il Sudafrica si è formato. Il museo di Città del Capo, citato da Janette Yarwood, allarga la prospettiva a una continuità più lunga. In questo quadro schiavitù e colonialismo hanno pesato in modo decisivo sul presente.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.337Z

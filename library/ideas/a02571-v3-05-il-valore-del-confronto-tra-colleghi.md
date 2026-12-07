@@ -23,6 +23,8 @@ image_subjects:
   - en:Clinical audit
   - it:Medico di famiglia
 image_miss: "it:Medicina generale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Clinical audit · it:Medico di famiglia: immagine già usata da un'idea della stessa fonte"
+deep: Quando i medici confrontano i propri risultati, il dato smette di essere un'impressione personale e diventa un punto di partenza condiviso. La correzione nasce da colleghi che conoscono lo stesso lavoro, e per questo pesa più di una norma scritta altrove. Una procedura imposta dall'alto può essere rispettata senza essere capita; una revisione tra pari tende a cambiare le decisioni perché chi la fa ne riconosce la ragione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.150Z

@@ -33,6 +33,8 @@ image:
     x: 0.46
     y: 0.27
   subject: Thomas Hill Green
+deep: "Chi pensa che il benessere coincida con la soddisfazione dei desideri trova in Green un'alternativa precisa: il bene coincide con lo sviluppo della capacità di agire moralmente. Ne discende che la ricerca della propria felicità non può andare contro gli altri, perché la realizzazione personale passa dalla vita in comune. Il contributo più originale sta nel tenere insieme due eredità distanti, la felicità come compimento dei greci e il dovere fondato sulla ragione di Kant."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.827Z

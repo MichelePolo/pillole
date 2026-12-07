@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:G%C3%B6tz_von_Berlichingen.jpeg
   article: it:Xilografia
   subject: Xilografia
+deep: Nella Francia dell'Ottocento il disegno e l'incisione erano affidati a persone diverse, e la stampa seguiva una divisione del lavoro precisa. Henri Rivière rifiutò questa separazione nel suo lavoro sulla stampa a colori alla maniera giapponese. Non disponendo di manuali, dovette inventare da solo pigmenti, strumenti e passaggi, seguendo il processo dal disegno fino alla stampa. Chi crea un'immagine diventa così responsabile anche della sua riproduzione, e la tecnica entra nel lavoro artistico.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.352Z

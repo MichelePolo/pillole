@@ -31,6 +31,8 @@ image:
   article: en:Drug resistance
   bg: "#ffffff"
   subject: Farmacoresistenza
+deep: Una cellula tumorale può essere già resistente a un farmaco, oppure diventarlo durante la cura, per esempio dopo un'esposizione prolungata. Nel secondo caso i ricercatori possono costruire modelli di laboratorio resistenti, esponendo le cellule al farmaco per lungo tempo. La resistenza è uno dei principali ostacoli alle terapie oncologiche, e il fatto che le terapie mirate non ne siano immuni mostra che la precisione del bersaglio non basta a evitarla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.107Z

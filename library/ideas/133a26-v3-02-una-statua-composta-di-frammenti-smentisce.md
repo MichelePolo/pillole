@@ -22,6 +22,8 @@ image_subjects:
   - it:Lou n'a pas dit non
   - en:Lou n'a pas dit non
 image_miss: "voce inesistente: it:Lou n'a pas dit non · voce inesistente: en:Lou n'a pas dit non"
+deep: Una statua fatta di pezzi di altre statue porta con sé le proprie fratture, e questo cambia il modo di leggerla. Se il simbolo dell'unione eterna è costruito con frammenti, la sua compattezza appare come una ricomposizione. Il montaggio che tiene insieme parti separate diventa allora un gesto critico, perché mostra la costruzione dietro il mito dell'amore come unità senza tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.676Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - it:Modello linguistico di grandi dimensioni
 image_miss: "en:Large language model: immagine già usata da 19 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 19 idee"
+deep: La prudenza nel consegnare dati di ricerca a un'IA ha una base concreta. Un dato di laboratorio è prezioso proprio perché il modello non lo conosce, e può quindi servire a misurare quanto bene il sistema generalizza. Per questo la trasparenza su prompt e registri di lavoro degli agenti appare il modo più diretto per chiarire che cosa accade ai dati caricati, più di qualunque rassicurazione generica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.173Z

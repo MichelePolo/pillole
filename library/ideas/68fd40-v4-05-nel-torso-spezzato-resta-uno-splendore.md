@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Torso_Miletus_Louvre_Ma2792.jpg
   article: en:Archaic Torso of Apollo
   subject: Archaic Torso of Apollo
+deep: Nel poema di Rilke il torso antico conserva una luce anche senza testa e senza arti, e la figlia lo accosta al corpo del padre, piegato dalla malattia. Il valore dell'immagine non sta nella perfezione perduta ma nella presenza che sopravvive alla rovina. La consolazione non chiede di tornare intatti, ma di riconoscere ciò che resta. Il padre sembra trovarvi conforto, pur rifiutando l'invito finale a cambiare vita.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.345Z

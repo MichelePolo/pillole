@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Human–computer interaction
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il confine non sta nello strumento ma nel posto che gli si lascia nel processo mentale. Delegare la fatica significa anche rinunciare all'esercizio che la fatica produce, e questo vale per chi studia come per chi lavora. Quando l'IA affianca un ragionamento già in corso, invece, può spingerlo oltre i propri limiti. La questione delle disuguaglianze resta aperta, ma non è decisa in partenza.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.108Z

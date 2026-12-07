@@ -25,6 +25,8 @@ image_subjects:
   - en:Overfitting
   - en:Confirmation bias
 image_miss: "voce senza immagine libera: en:Weak supervision, e voce senza immagine libera: it:Apprendimento debolmente supervisionato · en:Overfitting: immagine già usata da 4 idee · voce senza immagine libera: en:Confirmation bias, e voce senza immagine libera: it:Bias di conferma"
+deep: "Quando le etichette provvisorie sono sbagliate, il problema non si ferma al primo ciclo: ogni nuovo addestramento usa le stesse previsioni errate come verità, e l'errore si consolida. Per questo le soglie di confidenza e le altre tecniche servono a filtrare il rumore prima che diventi apprendimento. Un modello che si adatta perfettamente a etichette sbagliate non è migliore, è solo più coerente con i suoi errori."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.186Z

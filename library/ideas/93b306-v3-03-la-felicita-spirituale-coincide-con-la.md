@@ -23,6 +23,8 @@ image_subjects:
   - en:Ibn Bajjah
   - en:Happiness
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il piacere che accompagna il sapere non è una ricompensa aggiunta dall'esterno: nasce dalla verità stessa, come l'ombra dal corpo che la proietta. Ne segue che chi cerca la conoscenza per il piacere cerca il segno invece della cosa. Il dolore dell'ignoranza scompare quando la verità viene raggiunta, e in quel momento la salute dell'anima coincide con la felicità. Un regime per lo spirito, dunque, si misura dalla qualità del conoscere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.616Z

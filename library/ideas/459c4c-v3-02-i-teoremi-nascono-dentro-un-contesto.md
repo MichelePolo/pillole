@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.46
   subject: Évariste Galois
+deep: Ricostruire il contesto di un teorema mostra che cosa si poteva pensare in quel momento, e quindi perché una strada ha prevalso su un'altra. Alcuni risultati nascono quasi dal nulla, altri da lavori precedenti, e a volte vengono dimostrati secoli dopo o migliorati. Così il teorema appare come il punto di arrivo di un intreccio di persone e problemi, e non come una verità caduta dal cielo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

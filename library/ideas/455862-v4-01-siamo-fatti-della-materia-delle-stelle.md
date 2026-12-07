@@ -34,6 +34,8 @@ image:
   article: en:Stellar nucleosynthesis
   bg: "#ffffff"
   subject: Nucleosintesi stellare
+deep: Quasi tutti gli elementi del corpo, tranne l'idrogeno, come il calcio delle ossa e il ferro del sangue, si sono formati dentro una stella. Quando quella stella è morta, ha disperso questi elementi nello spazio, che si sono riaggregati in nuove stelle e pianeti, compreso il nostro. Guardare il cielo notturno significa quindi vedere parenti lontani. Non siamo ospiti dell'universo, ne siamo fatti.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.399Z

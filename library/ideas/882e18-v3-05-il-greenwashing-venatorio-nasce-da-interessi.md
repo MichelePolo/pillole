@@ -24,6 +24,8 @@ image_subjects:
   - it:Greenwashing
   - it:Caccia
 image_miss: "it:Greenwashing: immagine già usata da un'idea della stessa fonte · it:Caccia: immagine già usata da un'idea della stessa fonte"
+deep: Quando il linguaggio della tutela ambientale convive con un mercato di armi, munizioni e cani, il lessico della sostenibilità assume una funzione diversa da quella dichiarata. Le parole diventano strumenti per conquistare consenso presso chi non ha interessi diretti nella caccia. Un gruppo che difende i propri affari sotto il nome di gestione naturale si muove come una lobby, e la sua presunta neutralità va verificata confrontandola con chi ne trae profitto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.430Z

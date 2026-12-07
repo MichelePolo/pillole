@@ -27,6 +27,8 @@ image_subjects:
   - it:Hayao Miyazaki
   - it:Studio Ghibli
 image_miss: "licenza non ammessa (Copyrighted): Kiki_-_Consegne_a_domicilio.png · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
+deep: Una storia per bambini può sembrare semplice proprio perché il lavoro che la sostiene resta invisibile. Quando la semplicità convince, di solito c'è una costruzione attenta che non si vede. Liquidare queste opere come cartoni animati significa confondere la facilità apparente con l'assenza di cura, e perdere la complessità che sostiene il racconto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.151Z

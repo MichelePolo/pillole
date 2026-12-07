@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - en:Artificial intelligence in healthcare
 image_miss: "en:Large language model: immagine già usata da 20 idee · en:Artificial intelligence in healthcare: immagine già usata da un'idea della stessa fonte"
+deep: "Quando un test cambia forma, il punteggio può crollare senza che la competenza sia cambiata: sostituire la risposta giusta con «nessuna delle precedenti» o trasformare una vignetta in dialogo basta a far scendere le prestazioni. Il dato suggerisce che il sistema riconosca la struttura dell'esame più che il ragionamento clinico che il test dovrebbe misurare. Per questo un punteggio alto non dice molto su ciò che il modello sa fare nel mondo reale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.015Z

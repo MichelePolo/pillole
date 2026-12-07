@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: "Chiedere a un modello di ricontrollarsi da solo non basta: senza un riscontro esterno tende a ritoccare risposte già giuste, o a fare correzioni così piccole da non servire. Per questo la correzione funziona quando arriva da qualcosa fuori dal modello, come la verità di riferimento, un unit test o un sistema più forte. Dove manca quel segnale, il modello giudica da solo la propria risposta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.417Z

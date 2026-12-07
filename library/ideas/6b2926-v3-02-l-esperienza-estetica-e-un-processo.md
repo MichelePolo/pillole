@@ -33,6 +33,8 @@ image:
     x: 0.45
     y: 0.09
   subject: Estetica
+deep: "Il punto di partenza è una distinzione che cambia il modo di leggere: se l'esperienza estetica fosse uno stato, basterebbe trovarsi davanti a un'opera per averla. Trattandola come processo, la biblioteca di uno scrittore diventa un insieme di rapporti che si ridisegnano a ogni nuova lettura, e anche un libro già noto può cambiare posizione nel quadro man mano che cambia chi lo rilegge."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.885Z

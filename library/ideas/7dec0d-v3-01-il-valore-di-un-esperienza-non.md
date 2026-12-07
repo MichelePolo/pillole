@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Walt_Disney_World_Epcot_Spaceship_Earth_(50099802977).jpg
   article: it:Walt Disney World Resort
   subject: Walt Disney World Resort
+deep: "Un'esperienza può far sentire qualcuno parte di qualcosa di più grande anche quando chi la offre guarda soprattutto al profitto. Questo separa due domande che spesso si mescolano: quanto vale ciò che si vive, e come si comporta chi lo offre. Le colpe di un'azienda, dalle pratiche di lavoro agli stereotipi diffusi, restano da giudicare per conto loro, senza annullare il valore dell'esperienza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.318Z

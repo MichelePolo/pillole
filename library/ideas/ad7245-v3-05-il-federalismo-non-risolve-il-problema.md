@@ -33,6 +33,8 @@ image:
   article: en:Fediverse
   bg: "#ffffff"
   subject: Fediverso
+deep: "La federazione sposta il problema delle regole comuni invece di eliminarlo. Chi cambia server per seguire un profilo può trovarsi davanti a un altro profilo bloccato, perché ogni server decide cosa ammettere. Più server significano più politiche diverse, quindi seguire tutto ciò che interessa diventa più complicato. La decentralizzazione non produce automaticamente un terreno condiviso: ridistribuisce i conflitti tra comunità che restano distinte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.947Z

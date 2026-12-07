@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
   article: en:Multi-agent system
   subject: Sistema multiagente
+deep: Mettere insieme agenti ciascuno eccellente non produce necessariamente un insieme eccellente, perché le prestazioni dei singoli pezzi non si sommano nel risultato complessivo. In uno studio su sistemi multi-agente la diagnosi finale è peggiorata proprio dopo aver ottimizzato ogni componente. Chi progetta reti di strumenti o di modelli deve quindi valutare i collegamenti tra le parti, non soltanto la bravura di ciascuna presa da sola.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.026Z

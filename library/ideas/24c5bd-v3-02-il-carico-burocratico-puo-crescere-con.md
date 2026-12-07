@@ -24,6 +24,8 @@ image_subjects:
   - en:Electronic health record
   - en:Health informatics
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Lo strumento pensato per semplificare può aggiungere compiti. Gli inserimenti ripetuti su sistemi non coordinati si accumulano, e il tempo sottratto alla cura pesa di più dove il personale è già scarso. La questione quindi non è se digitalizzare, ma come. Secondo gli autori, progettazione e inserimento nei reparti decidono se la cartella clinica elettronica alleggerisce o sovraccarica chi lavora in corsia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.464Z

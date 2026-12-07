@@ -35,6 +35,8 @@ image:
     x: 0.54
     y: 0.36
   subject: Eugen Bleuler
+deep: Se il decorso non è uguale per tutti, anche la malattia potrebbe non essere una sola. Bleuler, lavorando a contatto con i pazienti del Burghölzli, vide molte persone con questa diagnosi migliorare e alcune guarire, invece di seguire un declino previsto. Da qui sostenne l'esistenza di più schizofrenie con esiti diversi, respingendo l'idea che la psicosi portasse per forza alla decadenza. Già nei primi anni d'uso della diagnosi, la sua natura appariva dunque incerta.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.986Z

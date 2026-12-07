@@ -34,6 +34,8 @@ image:
     x: 0.47
     y: 0.21
   subject: Psicoanalisi
+deep: Se la sofferenza fa parte dell'esistenza, il problema non è evitarla ma stabilire come la si abita. Questo spostamento tocca in particolare chi è queer, che incontra più violenze e quindi più traumi, perché la cura non può limitarsi a cancellare il danno. Il termine traumatofilia, usato dalla psicoanalista Avgi Saketopoulou, indica un rapporto con il trauma che include l'attraversamento e l'accoglienza. Una cicatrice non si ripara con un intervento successivo, ma può diventare parte di una storia che non è fatta solo di paura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.209Z

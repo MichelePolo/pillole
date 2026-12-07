@@ -24,6 +24,8 @@ image_subjects:
   - it:Bibliometria
   - en:Bibliometrics
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Contare articoli e citazioni misura l'attività, non l'effetto di un lavoro sulla disciplina. Un contributo decisivo può valere più di molte pubblicazioni minori, e un lavoro collettivo rende difficile attribuire a ciascuno la sua parte. Per questo gli indicatori bibliometrici restano parziali: utili come descrizione, insufficienti come giudizio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.621Z

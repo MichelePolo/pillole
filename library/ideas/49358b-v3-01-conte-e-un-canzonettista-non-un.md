@@ -34,6 +34,8 @@ image:
     x: 0.44
     y: 0.23
   subject: Paolo Conte
+deep: Chiamarlo poeta vuol dire giudicarlo con il metro sbagliato, perché sulla pagina le sue parole perdono proprio ciò che le rende efficaci. Il canzonettista lavora dentro la musica, e la sua originalità emerge quando il testo viene cantato. Letto da solo, un suo verso mostra la struttura del suo modo di scrivere più che la sua forza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.059Z

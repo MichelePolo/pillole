@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Codenames_board_game.jpg
   article: en:Codenames (board game)
   subject: Nome in codice (gioco)
+deep: Se la forma del tavolo può tradire la soluzione, il vincolo non riguarda solo le parole. Chi conosce le configurazioni più frequenti ricava un'informazione senza leggere alcun termine. Una disposizione insolita basta a indirizzare l'attenzione verso un gruppo preciso, prima ancora di interpretarlo. Il canale è spaziale, quindi indipendente dal lessico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.401Z

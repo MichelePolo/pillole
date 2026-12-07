@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:2022_Russian_invasion_of_Ukraine.svg
   article: it:Invasione russa dell'Ucraina del 2022
   subject: Invasione russa dell'Ucraina del 2022
+deep: Il modello gravitazionale applicato alla guerra cambia il modo di misurarne i costi. Se l'effetto cala con la distanza come la gravità, la vulnerabilità economica dipende in gran parte da quanto un paese si trova vicino al conflitto. Il contagio passa attraverso prezzi dell'energia e fiducia degli investitori, che si propagano soprattutto verso i vicini. Dove si trova un paese diventa quindi una parte del rischio stesso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.978Z

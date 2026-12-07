@@ -31,6 +31,8 @@ image:
   article: en:Turing test
   bg: "#ffffff"
   subject: Test di Turing
+deep: "Il test ha una struttura precisa: una scoperta deve essere generata interamente dall'IA, poter essere interpretata tramite un enunciato su cui lavorare e produrre un'intuizione che apre nuova ricerca. Il criterio più esigente è l'ultimo: un risultato corretto può restare chiuso su se stesso senza stimolare altro lavoro. Secondo l'autore nessun risultato dell'IA li soddisfa tutti e tre, e questo conferma che l'asticella è stata fissata in alto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.112Z

@@ -34,6 +34,8 @@ image:
   article: it:Modello matematico
   bg: "#ffffff"
   subject: Modello matematico
+deep: Dire che la matematica integra la ricerca sposta il valore del lavoro dal risultato finale alla fase di selezione. Una simulazione non chiude la questione, ma restringe il campo, e questo può far risparmiare tempo e materiali in laboratorio. Il rischio sarebbe attribuire alla matematica un'autorità che non ha, perché le sue indicazioni restano ipotesi da mettere alla prova sperimentalmente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.714Z

@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.31
   subject: Lewis Franklin Powell, Jr.
+deep: "Trattare una crisi di bilancio solo come problema di conti nasconde una scelta politica: decidere quali spese tagliare. Se la crisi diventa occasione, il dibattito si sposta dalla gestione del debito alla questione di quanto Stato sociale debba restare. Chi ha interesse a ridimensionarlo trova in un momento di emergenza un argomento difficile da contestare, perché sembra tecnico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

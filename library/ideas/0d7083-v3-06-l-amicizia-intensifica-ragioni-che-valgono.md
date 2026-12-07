@@ -22,6 +22,8 @@ image_subjects:
   - en:Friendship
   - en:Egalitarianism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Secondo questa strategia, la ragione di aiutare chi è in difficoltà vale per chiunque, e l'amicizia la porta a un livello tale da diventare un obbligo verso quella persona. La conseguenza è che la relazione non introduce nulla di nuovo sul piano morale: amplifica qualcosa che era già presente. Così si conserva l'idea che tutti siano moralmente uguali, pur ammettendo doveri che non valgono per tutti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.826Z

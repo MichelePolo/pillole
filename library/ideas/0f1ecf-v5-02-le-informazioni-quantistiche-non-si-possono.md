@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:No-cloning theorem
 image_miss: "voce senza immagine libera: en:No-cloning theorem, e voce senza immagine libera: it:Teorema di no-cloning quantistico"
+deep: "Un'informazione quantistica non si può copiare con perfezione, e questo impedisce a chi si finge nel luogo dichiarato di conservare una copia dello stato ricevuto e distribuirla ai complici. Il vincolo da solo non basta, perché va abbinato ai tempi di risposta: così le correlazioni quantistiche diventano una prova che la misura è avvenuta nel luogo dichiarato."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.501Z

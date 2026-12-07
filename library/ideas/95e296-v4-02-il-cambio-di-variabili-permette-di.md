@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Jacobian matrix and determinant
 image_miss: "voce senza immagine libera: en:Jacobian matrix and determinant, e voce senza immagine libera: it:Matrice jacobiana"
+deep: "La conseguenza pratica è che la probabilità non si perde nella trasformazione: cambia solo la scala con cui è distribuita. Dove lo spazio si dilata, la densità diminuisce; dove si contrae, aumenta. Chi conosce la formula del cambio di variabile dell'integrale ritrova qui la stessa logica, applicata però a una distribuzione intera."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.156Z

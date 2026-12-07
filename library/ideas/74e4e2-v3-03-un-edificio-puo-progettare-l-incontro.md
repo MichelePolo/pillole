@@ -23,6 +23,8 @@ image_subjects:
   - it:Karlovy Vary
   - en:Karlovy Vary International Film Festival
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Uno spazio costruito può orientare il modo in cui le persone si incontrano, e non è soltanto un contenitore neutro. Nel caso dell'Hotel Thermal, il collegamento diretto tra sala principale e piscina allunga il tempo in cui gli spettatori restano insieme dopo il film. Il progetto risale agli anni Settanta, quando il festival era più piccolo, e il fatto che oggi richieda manutenzione ricorda che un edificio pensato per una funzione invecchia insieme a quella funzione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.478Z

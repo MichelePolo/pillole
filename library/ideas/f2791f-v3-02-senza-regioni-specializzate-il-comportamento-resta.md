@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Platyhelminthes_diversity.jpg
   article: en:Flatworm
   subject: Platyhelminthes
+deep: Il comportamento complesso non richiede necessariamente una mappa interna di zone funzionali, almeno in questo animale. Se un cervello denso e indifferenziato riesce a cacciare anche con metà testa tolta, la regionalizzazione perde il ruolo di requisito e diventa una soluzione possibile tra altre. Per chi pensa che ogni capacità abbia una sede precisa, questo caso obbliga a distinguere tra complessità del comportamento e divisione anatomica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.169Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Deepfake
   - en:Violence in mass media
 image_miss: "en:Artificial intelligence: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Dictators_-_Kim_Jong-Un_by_RepresentUs.webm · voce senza immagine libera: en:Effects of violence in mass media"
+deep: Della Ratta usa la speculazione finanziaria come metafora. Come in borsa, queste immagini puntano a fissare in anticipo l'esito del dibattito. Un contenuto speculativo non documenta un fatto, ma occupa lo spazio pubblico con uno scenario costruito. Chi lo guarda discute così ciò che la scena suggerisce, prima ancora di chiedersi se sia reale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.975Z

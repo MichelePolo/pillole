@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Global_Population-Pyramid-1950-to-2100.jpg
   article: en:Population ageing
   subject: Invecchiamento della popolazione
+deep: "Quando gli elettori anziani pesano di più, le misure con ritorni immediati per i pensionati diventano più convenienti per chi governa. Scuola e infrastrutture danno frutti lontani nel tempo e perdono terreno. Gli anziani non sono necessariamente contrari a investire: cambia l'ordine delle priorità. Il costo di questi benefici ricade però su chi non vota ancora, e si vede solo più tardi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.507Z

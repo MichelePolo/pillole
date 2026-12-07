@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.32
   subject: Modello Beveridge
+deep: Se il sistema pubblico filtra l'accesso alle prestazioni, la domanda si regola e le cure non necessarie diminuiscono. Con risorse limitate, questa mediazione serve anche a stabilire chi ha più urgenza. Più che far salire i volumi erogati, conta governare insieme chi produce e chi paga. Un sistema che si limita a rimborsare ogni prestazione non esercita questa regia.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.321Z

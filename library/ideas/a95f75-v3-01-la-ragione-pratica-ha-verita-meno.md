@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Practical reason
 image_miss: "voce senza immagine libera: en:Practical reason"
+deep: "Nella ragione pratica il rapporto tra principi e conclusioni cambia: i principi generali restano validi, ma scendendo verso i casi particolari la verità si fa meno solida. Il motivo è che le conclusioni riguardano atti contingenti, cioè cose che potrebbero andare diversamente. Ne segue che una scienza pratica non può avere la certezza di quella teorica. Chi cerca regole per l'agire deve aspettarsi margini di incertezza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.585Z

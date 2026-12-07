@@ -23,6 +23,8 @@ image_subjects:
   - en:Fitness (biology)
   - it:Selezione naturale
 image_miss: "en:Fitness (biology): immagine già usata da un'idea della stessa fonte · it:Selezione naturale: immagine già usata da un'idea della stessa fonte"
+deep: Definire la fitness come sopravvivenza sarebbe un errore, perché un tratto che fa vivere a lungo un individuo sterile non lascia discendenti. Il criterio è quindi la quantità di geni che arriva davvero alla generazione seguente. Lo stesso genotipo può avere fitness alta in un ambiente e bassa in un altro, quindi la misura non appartiene al genotipo da solo, ma al rapporto tra genotipo e contesto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.196Z

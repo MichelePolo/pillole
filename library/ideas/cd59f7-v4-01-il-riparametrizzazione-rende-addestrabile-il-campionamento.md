@@ -33,6 +33,8 @@ image:
   article: en:Variational autoencoder
   bg: "#ffffff"
   subject: Variational autoencoder
+deep: "Senza questo spostamento, il gradiente si fermerebbe davanti al campionamento e la rete non saprebbe in quale direzione correggere media e varianza. Isolare il rumore fuori dal percorso di calcolo lascia la parte deterministica derivabile, quindi ottimizzabile. Il metodo, come si nota, non è legato alla sola gaussiana: cambia la distribuzione, non la logica del trucco."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.276Z

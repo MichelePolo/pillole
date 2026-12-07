@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Job_Advertisement_Board_in_Shenzhen_-01.jpg
   article: it:Mercato del lavoro
   subject: Mercato del lavoro
+deep: Il rapporto tra quanto si insegna e il lavoro che ne segue sposta la valutazione dal costo all'esito, cosa che cambia il criterio con cui si giudica un corso. Per misurarlo servono dati sistematici sui percorsi dei partecipanti, e la normativa del 2015 sull'anagrafe della formazione andava già in quella direzione. Senza registrazioni di questo tipo, il diritto alla formazione non si può controllare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.192Z

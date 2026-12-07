@@ -33,6 +33,8 @@ image:
   article: en:Overfitting
   bg: "#ffffff"
   subject: Overfitting
+deep: Dichiarare un benchmark di controllo nascosto cambia il modo in cui il modello viene valutato, perché l'ottimizzazione non può puntare direttamente a quel test. Un miglioramento su un insieme non visto durante il lavoro è più difficile da spiegare con la memorizzazione dei casi noti. Resta però un indizio, non una dimostrazione, perché un solo confronto può nascondere altre spiegazioni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.845Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg
   article: en:Multi-armed bandit
   subject: Multi-armed bandit
+deep: "Chi apprende per prove deve dosare il tempo tra usare ciò che sa e tentare strade nuove, perché fermarsi presto può intrappolarlo in una soluzione mediocre. Gli algoritmi attuali sfruttano già bene ciò che trovano, mentre la parte da migliorare resta l'esplorazione. La stessa dinamica si ritrova fuori dall'informatica: chi non prova alternative tende a restare con la prima soluzione decente trovata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.927Z

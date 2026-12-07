@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
   article: it:Memoria
   subject: Memoria
+deep: "Se la memoria dipende dal rafforzarsi delle connessioni, ogni ricordo ha una base fisica che cresce con la ripetizione. Ne deriva che rivedere più volte una cosa non è un'abitudine sterile: consolida il circuito che la sostiene. Una nozione appresa in un attimo lascia tracce fragili, mentre una ripetuta nel tempo si fissa in modo più stabile, come mostra la vita di tutti i giorni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.393Z

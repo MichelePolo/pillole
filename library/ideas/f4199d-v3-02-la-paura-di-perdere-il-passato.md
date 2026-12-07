@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Soc_Antiq_2010.JPG
   article: en:Society of Antiquaries of London
   subject: Society of Antiquaries of London
+deep: Il timore che le campagne spopolate recidessero un legame con il passato diede alla ricerca antiquaria un'urgenza concreta. Le società locali e nazionali nacquero per raccogliere prove materiali, tra manoscritti e reperti archeologici, prima che andassero perdute. Il lavoro di conservazione prese così forma come risposta a un cambiamento già in corso, più che come curiosità astratta verso ciò che era stato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Zelda_2017.svg
   article: en:The Legend of Zelda
   subject: The Legend of Zelda (serie)
+deep: "Se il fantasy giapponese dovesse la sua nascita solo ai romanzi tradotti, il legame con i videogiochi resterebbe invisibile. Qui la tesi è che il genere sia nato anche da un'altra porta, quella interattiva, dove un mondo fantastico si esplora invece di essere letto. Ne deriva un'origine con più media dentro fin dall'inizio: letteratura, giochi e storie locali di spiriti e prodigi."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.186Z

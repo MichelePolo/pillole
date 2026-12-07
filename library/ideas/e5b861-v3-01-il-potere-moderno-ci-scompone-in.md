@@ -23,6 +23,8 @@ image_subjects:
   - en:Post-scriptum sulle società di controllo
   - en:William S. Burroughs
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il passaggio dai luoghi chiusi a un controllo continuo cambia il modo in cui una persona appare al potere: non più rinchiusa, ma tracciabile in ogni momento. Il termine dividuale suggerisce che ciò che una persona è non coincide più con un'unità, ma con l'insieme dei dati che la descrivono. Il concetto diventa così uno strumento per guardare abitudini quotidiane come acquisti, spostamenti e ricerche, trasformate in materiale di analisi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.752Z

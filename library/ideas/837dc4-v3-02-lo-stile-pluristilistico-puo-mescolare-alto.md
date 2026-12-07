@@ -24,6 +24,8 @@ image_subjects:
   - it:Il pasticciaccio brutto de via Merulana
   - it:Walter Siti
 image_miss: "immagine troppo piccola (288 px): Gadda_1921.jpg · voce inesistente: it:Il pasticciaccio brutto de via Merulana · it:Walter Siti: immagine già usata da un'idea della stessa fonte"
+deep: "La scrittura di Siti, con Gadda come modello, mescola registri alti e bassi, dialetto e linguaggio specialistico, fino a produrre una lingua impura e corporale. Il risultato è insieme moderno e barocco, e serve a raccontare un mondo deformato sul piano morale e biologico. Per questo la mescolanza non è un ornamento: è il modo più adatto a una realtà in disfacimento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.340Z

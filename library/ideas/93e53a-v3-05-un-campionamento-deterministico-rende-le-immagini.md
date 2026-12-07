@@ -25,6 +25,8 @@ image_subjects:
   - en:Diffusion model
   - en:Latent space
 image_miss: "voce inesistente: en:Denoising diffusion implicit models · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · voce senza immagine libera: en:Latent space, e voce senza immagine libera: it:Spazio latente"
+deep: "Quando il parametro vale zero, la generazione diventa una funzione deterministica: il rumore iniziale diventa quindi una rappresentazione latente dell'immagine, e percorrere lo spazio tra due rumori produce passaggi intermedi coerenti. Il modello non ha bisogno di campionare ogni passo per arrivare a un risultato di buona qualità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.330Z

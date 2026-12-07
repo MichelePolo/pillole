@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2)_(cropped).jpg
   article: en:Colonialism
   subject: Colonialismo
+deep: Mettere in sequenza le culture lungo una scala di progresso trasforma la semplice differenza in ritardo, e la camera diventa lo strumento che registra questo ritardo come dato oggettivo. Anche la motivazione di salvataggio, cioè documentare prima che tutto sparisca, presuppone che le pratiche osservate siano destinate a estinguersi e che chi filma stia fuori da quella traiettoria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.300Z

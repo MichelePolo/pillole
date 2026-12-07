@@ -22,6 +22,8 @@ image_subjects:
   - it:Formazione professionale
   - en:Micro-credential
 image_miss: "voce senza immagine libera: it:Formazione professionale, e voce senza immagine libera: en:Professional development · voce inesistente: en:Micro-credential"
+deep: "Un percorso diviso in moduli autonomi cambia il rischio di chi lo inizia: abbandonarlo a metà non azzera ciò che è già stato acquisito. Ogni modulo produce una competenza che si può presentare subito a un datore di lavoro, senza aspettare la fine di un ciclo lungo. Così la formazione si avvicina ai tempi di chi lavora o cerca lavoro, e può accumularsi nel tempo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.192Z

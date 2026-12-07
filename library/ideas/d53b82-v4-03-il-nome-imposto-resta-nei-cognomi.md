@@ -22,6 +22,8 @@ image_subjects:
   - en:Cape Town
   - en:Iziko Slave Lodge
 image_miss: "en:Cape Town: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Iziko Slave Lodge"
+deep: "Un nome imposto da un sistema di potere non scompare con chi lo ha subito: passa alle generazioni successive come cognome, e chi lo porta oggi eredita insieme la perdita e la continuità. Un cognome derivato da un mese dell'anno sembra un dato neutro, ma nasconde un atto di nominazione forzata. Per questo la storia della schiavitù sta anche nei documenti che usiamo ogni giorno."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.338Z

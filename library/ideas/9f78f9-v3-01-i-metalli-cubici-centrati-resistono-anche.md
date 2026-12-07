@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG
   article: en:Titanium
   subject: Titanio
+deep: Di solito i metalli diventano più resistenti al freddo, mentre le strutture cubiche a corpo centrato erano considerate l'eccezione, fragili quando la temperatura scende. Una lega di niobio e titanio che resta tenace e duttile fino a 20 kelvin contraddice questa eccezione. Ne segue che la fragilità a bassa temperatura non è un destino inevitabile per questa classe di materiali, e che la composizione della lega può cambiarne il comportamento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.236Z

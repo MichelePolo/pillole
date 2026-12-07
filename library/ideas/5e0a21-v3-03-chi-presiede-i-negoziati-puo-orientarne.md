@@ -34,6 +34,8 @@ image:
     x: 0.81
     y: 0.38
   subject: United Nations Climate Change Conference
+deep: "La presidenza di una conferenza sul clima non è un incarico di rappresentanza: chi la ricopre può plasmare il modo in cui si svolgono i negoziati e la stesura dei testi finali. Le cariche ruotano tra i gruppi regionali dell'ONU, e per questo sono contese. Il caso della COP31, con compiti divisi tra Turchia e Australia, rende visibile questa leva, cioè il potere di guidare le bozze."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.462Z

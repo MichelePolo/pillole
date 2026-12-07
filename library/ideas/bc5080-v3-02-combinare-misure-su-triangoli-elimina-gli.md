@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:The_Southern_Milky_Way_Above_ALMA.jpg
   article: en:Very-long-baseline interferometry
   subject: Interferometria a lunghissima base
+deep: "Gli errori di una singola antenna restano nel risultato quando si confrontano le misure di due stazioni alla volta. Combinando le misure su triangoli, questi errori si compensano a vicenda, e ciò che sopravvive è la struttura della sorgente. La contropartita è non ottenere più la posizione assoluta né il flusso complessivo: si guadagna nitidezza sulla forma, a costo di rinunciare a informazioni che non si potevano separare dal rumore."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

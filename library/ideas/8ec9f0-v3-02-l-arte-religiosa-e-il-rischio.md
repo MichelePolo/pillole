@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg
   article: en:Council of Trent
   subject: Concilio di Trento
+deep: Il processo del 1573 mostra che la pittura religiosa era giudicata secondo quanto aderisse al testo sacro, e non per la sua invenzione. Dopo Trento i vescovi dovevano vigilare sulla decenza e sulla fedeltà delle immagini, quindi un pittore che si concedeva licenze poteva finire davanti a un tribunale. La difesa di Veronese, che paragonava i pittori ai poeti, metteva in discussione proprio questo criterio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.698Z

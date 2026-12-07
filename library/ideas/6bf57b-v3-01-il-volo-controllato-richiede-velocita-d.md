@@ -31,6 +31,8 @@ image:
   article: en:Bird flight
   bg: "#4e6c9b"
   subject: Bird flight
+deep: "Chi pensa alla velocità solo come a ciò che tiene su un corpo in aria trascura che la stessa condizione regola la traiettoria. Il vincolo vale per gli uccelli come per gli aerei: senza flusso sulle ali non c'è sostegno né direzione, e rallentare significa perdere sterzata insieme alla portanza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.121Z

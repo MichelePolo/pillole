@@ -23,6 +23,8 @@ image_subjects:
   - en:Reinforcement learning
   - it:Apprendimento per rinforzo
 image_miss: "voce senza immagine libera: en:Curriculum learning · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte · it:Apprendimento per rinforzo: immagine già usata da un'idea della stessa fonte"
+deep: "La differenza tra performance e progresso non è un dettaglio tecnico: un compito già dominato o troppo difficile può dare un punteggio alto o basso senza insegnare nulla. Misurare il progresso come scarto rispetto al compito più vicino già provato indica dove il modello sta cambiando di più. Di conseguenza il sistema torna su regioni dello spazio dei compiti che stanno migliorando, invece di restare ferme su ciò che il modello già sa fare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.471Z

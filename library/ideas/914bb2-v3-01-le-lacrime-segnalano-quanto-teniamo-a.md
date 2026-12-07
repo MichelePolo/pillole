@@ -33,6 +33,8 @@ image:
     x: 0.57
     y: 0.31
   subject: Lacrima
+deep: "Se il pianto segnala quanto qualcosa ci importa, spiega perché compare sia nella perdita sia nel ritrovamento di una persona: in entrambi i casi il legame è al centro. Così le lacrime smettono di essere solo un sintomo di dolore e diventano un'indicazione di valore. È una lettura plausibile di studi recenti, ma resta una tesi da confrontare con altre spiegazioni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.907Z

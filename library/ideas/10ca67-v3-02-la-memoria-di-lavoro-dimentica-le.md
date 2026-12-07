@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BaddeleysWorkingMemory.svg
   article: it:Memoria di lavoro
   subject: Memoria di lavoro
+deep: Le intenzioni tenute in memoria di lavoro svaniscono in fretta perché questo spazio è piccolo e cede al primo stimolo più immediato. Per questo è utile non affidarsi soltanto alla mente, ma tenere l'obiettivo visibile, come su una lavagna. Un obiettivo esposto si può riguardare in qualsiasi momento, anche dopo un'interruzione imprevista. Ripeterlo a mente funziona da ancoraggio provvisorio, così che il ritorno al compito non dipenda dal caso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.845Z

@@ -32,6 +32,8 @@ image:
   article: en:Procrastination
   bg: "#a3673c"
   subject: Procrastinazione
+deep: "Il blocco nasce spesso dalla stima del compito intero, non dal suo primo gesto, che in realtà è una catena di azioni distinte. Ridurre il passo iniziale a un'azione quasi gratuita cambia il costo di partenza, perché fermarsi dopo il primo gesto diventa accettabile. Il segnale pratico è semplice: se descrivere il passo provoca un sospiro, la descrizione è ancora troppo grande. La difficoltà vera, in molti casi, sta nell'inizio più che nel lavoro complessivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.846Z

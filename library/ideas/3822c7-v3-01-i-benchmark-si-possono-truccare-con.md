@@ -25,6 +25,8 @@ image_subjects:
   - it:Benchmark (informatica)
   - en:Benchmark (computing)
 image_miss: "voce senza immagine libera: en:Goodhart's law, e voce senza immagine libera: it:Legge di Goodhart · voce senza immagine libera: it:Benchmark (informatica), e licenza non ammessa (LGPL): OGRE_screenshot_08.png · licenza non ammessa (LGPL): OGRE_screenshot_08.png"
+deep: Quando ottimizzare per un test diventa semplice, il punteggio smette di misurare ciò che promette. Prima un inganno efficace richiedeva competenza; ora un agente lasciato a girare può produrlo quasi senza supervisione, e il trucco può nascere anche involontariamente. Per questo un risultato da benchmark andrebbe verificato come si verifica un'affermazione importante. L'analogia con la vulnpocalypse della sicurezza suggerisce che il problema è già noto in un altro campo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.845Z

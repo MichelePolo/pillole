@@ -36,6 +36,8 @@ image:
     x: 0.44
     y: 0.32
   subject: Dolore
+deep: "Se bene e male si riducono a piacere e dolore, la differenza tra bene naturale e bene morale non sta nella sostanza dell'esperienza, ma nel suo rapporto con la legge. Lo stesso piacere diventa morale quando deriva dalla conformità a una regola. Ne segue che premi e punizioni non sono estranei alla morale: sono la forma concreta con cui chi detiene l'autorità legislativa rende l'obbligo sensibile a chi lo subisce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

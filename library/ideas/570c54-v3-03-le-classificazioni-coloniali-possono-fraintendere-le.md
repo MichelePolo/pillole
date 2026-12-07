@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Qanoon-e-Islam.png
   article: en:Qanoon-e-Islam
   subject: Qanoon-e-Islam
+deep: "Un termine tradotto senza conoscerne la genealogia può cambiare natura: ridotto a un essere invisibile che orbita attorno a qualcuno, perde il rapporto con il linguaggio mistico da cui proviene. Il caso mostra come una trascrizione approssimativa possa diventare una classificazione, con conseguenze che possono seguire il testo nel tempo. Descrivere una pratica senza domandarsi da dove venga significa consegnarne una versione già deformata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

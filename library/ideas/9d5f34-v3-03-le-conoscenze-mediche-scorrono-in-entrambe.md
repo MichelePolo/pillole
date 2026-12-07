@@ -33,6 +33,8 @@ image:
     x: 0.49
     y: 0.31
   subject: Caspar Schamberger
+deep: "Lo scambio tra Giappone e Olanda ha un riscontro concreto nelle ferite da arma da fuoco. Quando le armi a miccia comparvero, i medici giapponesi si trovarono davanti un tipo di lesione che non conoscevano e cercarono chi sapesse curarla. Il caso di Schamberger mostra che l'interesse era reciproco: un chirurgo straniero entrò nella medicina della capitale e vi lasciò una scuola che porta ancora il suo nome, segno che il sapere passava dove c'era un bisogno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

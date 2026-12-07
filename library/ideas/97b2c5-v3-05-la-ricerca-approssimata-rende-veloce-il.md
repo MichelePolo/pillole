@@ -25,6 +25,8 @@ image_subjects:
   - en:Nearest neighbor search
   - en:Vector database
 image_miss: "voce inesistente: it:Ricerca di vicini prossimi · voce senza immagine libera: en:Nearest neighbor search · voce senza immagine libera: en:Vector database"
+deep: Confrontare un vettore di richiesta con tutte le rappresentazioni archiviate, una per una, sarebbe troppo lento per un uso reale. Gli algoritmi di vicini approssimati accettano di perdere un po' di precisione per guadagnare molta velocità, ed è questo scambio a governare la scelta. Le strategie citate sono l'hashing sensibile alla località, gli alberi a proiezioni casuali, i grafi a mondo piccolo gerarchici e la quantizzazione vettoriale, ciascuna con un proprio equilibrio. Conta quindi capire quanta precisione si è disposti a cedere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.719Z

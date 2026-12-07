@@ -25,6 +25,8 @@ image_subjects:
   - it:Jeep
   - en:Assembly line
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il dato sulla Jeep va letto come prova che la quantità dipende dalla forma del progetto più che dalla sola quantità di lavoro. Un mezzo complesso diventa producibile in grandi numeri quando può essere ridotto a parti standard che molti stabilimenti sanno replicare. Chi immagina la produzione di massa come semplice moltiplicazione di operai perde così il passaggio decisivo, cioè la standardizzazione che rende possibile la ripetizione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.247Z

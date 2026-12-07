@@ -22,6 +22,8 @@ image_subjects:
   - it:Consequenzialismo
   - en:Consequentialism
 image_miss: "voce senza immagine libera: it:Consequenzialismo, e voce senza immagine libera: en:Consequentialism · voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo"
+deep: "Un ordinamento dei risultati che dipende da chi agisce cambia il conto in modo mirato: la promessa che io ho fatto pesa su di me più di quella che altri hanno fatto. Da qui la conseguenza che chi agisce può preferire che altri violino un vincolo piuttosto che violarlo lui stesso. Il mondo resta valutato in modo comune, ma le ragioni dipendono dal ruolo di chi decide."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.592Z

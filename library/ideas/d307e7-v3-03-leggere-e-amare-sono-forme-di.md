@@ -22,6 +22,8 @@ quiz:
   a: La lettura e l'amore, che richiedono un'attenzione difficile da misurare ma centrale nell'esperienza umana.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Mettere sullo stesso piano la lettura di un libro, l'amore per una persona e la risposta rapida a uno stimolo allarga il concetto di attenzione oltre ciò che si può misurare. La differenza non sta nel grado ma nella difficoltà di quantificarla. Ne segue che il criterio della misurazione non basta a stabilire che cosa conti come attenzione. Distinguere ciò che lo schermo richiede da ciò che una persona decide di dare diventa una distinzione necessaria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.225Z

@@ -35,6 +35,8 @@ image:
     x: 0.7
     y: 0.35
   subject: Feudalesimo
+deep: "Se il feudalesimo pesava soprattutto su chi comandava, allora chi lavorava la terra viveva dentro un altro ordine, fatto di consuetudini del villaggio e di fatica quotidiana. Ne segue che un'unica parola non basta a descrivere due mondi così distanti: la domanda utile è quale gruppo sociale il termine indichi in ogni passaggio del discorso storico, e con quale peso reale sulla vita delle persone coinvolte."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.604Z

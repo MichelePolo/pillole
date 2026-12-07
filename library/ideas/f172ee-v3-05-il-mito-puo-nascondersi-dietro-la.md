@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:FMNH_SUE_Trex.jpg
   article: it:Tyrannosaurus
   subject: Tyrannosaurus
+deep: "Quando una descrizione scientifica di un rettile gigante prende una coda da serpente, la scena richiama il serpente dell'Eden e i draghi antichi, anche senza dichiararlo. Genesi e geologia si sovrappongono in un unico corpo, e diventa difficile separare ciò che appartiene all'osservazione da ciò che appartiene al racconto delle origini. Il mito non sta accanto al fatto: ne decide la forma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.390Z

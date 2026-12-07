@@ -31,6 +31,8 @@ image:
   article: en:Formative assessment
   bg: "#e7e7e7"
   subject: Formative assessment
+deep: "Un voto finale dice poco su come lo studente è arrivato al risultato. Se si guardano feedback, discussioni e autovalutazione, si vede il percorso e si capisce dove il ragionamento si inceppa. Questo sposta la valutazione dal giudizio al sostegno: serve a orientare il prossimo passo dell'insegnante e dello studente. È un'impostazione che la serie propone come strumento e non solo come verdetto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.546Z

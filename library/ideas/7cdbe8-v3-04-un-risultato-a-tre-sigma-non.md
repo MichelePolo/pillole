@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: it:Fisica delle particelle
   subject: Fisica delle particelle
+deep: Un risultato può sembrare solido quando il modello alternativo appare favorito, ma la forza dell'indizio dipende dalla soglia che si fissa in anticipo. Tre sigma indica una probabilità di errore ancora non trascurabile, quindi il dato merita attenzione senza essere accolto come acquisito. Con l'aumentare dei dati le anomalie più deboli tendono a svanire, e la soglia di cinque sigma serve proprio a non confondere quel momento con una prova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.383Z

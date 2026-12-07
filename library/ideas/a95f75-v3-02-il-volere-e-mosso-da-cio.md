@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Practical reason
 image_miss: "voce senza immagine libera: en:Practical reason"
+deep: "La volontà non si muove nel vuoto: ha bisogno di un fine che appaia buono. Il lavoro dell'intelletto è presentare ciò che va desiderato, ma la volontà porta già con sé un'inclinazione naturale verso il bene. Il fine ultimo, la beatitudine, è però troppo generale per dire da solo cosa sia giusto in un caso concreto. Servono quindi principi più precisi, come la legge naturale e la sinderesi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.586Z

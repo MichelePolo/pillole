@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Horsemen,_probably_c._1496-1498,_NGA_57123.jpg
   article: en:Woodcut
   subject: Xilografia
+deep: "Caccia alle streghe e xilografia a larga tiratura crescono nello stesso periodo, e secondo Jon Crabb la coincidenza non è casuale. Le stampe prodotte in serie hanno contribuito a fissare un'immagine precisa: la vecchia sulla scopa, con calderone e gatti. Oggi quell'immagine ci appare riconoscibile, ma in parte è il risultato di una tecnica di stampa. Un tema diffuso in copie può plasmare l'immaginario quanto la realtà che descrive."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.261Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Liegi
   - it:Georges Simenon
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Per Simenon, ricordare la Liegi occupata dai tedeschi significa ricordare un clima più che una successione di eventi. Il vissuto si fissa come condizione emotiva, e il racconto che nasce da quella sensazione restituisce qualcosa che una cronaca precisa non riesce a dare. Ne segue che la verità di un'esperienza può trovarsi nel tono che lascia, anche quando la cronologia dei fatti resta sfocata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.190Z

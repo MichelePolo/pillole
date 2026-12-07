@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
   article: en:Carbon tax
   subject: Carbon tax
+deep: Separare le due domande cambia il modo in cui si valutano le imposte sui combustibili. Se la fiscalità nasce per fare cassa e insieme scoraggia i consumi inquinanti, un bilancio pubblico che elenchi accise, proventi del carbonio e spese per la decarbonizzazione rende visibile quale parte di ciascun euro svolge quale funzione. Così il dibattito può discutere il livello delle emissioni senza essere ostaggio delle entrate di bilancio, e viceversa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.648Z

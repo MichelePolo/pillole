@@ -36,6 +36,8 @@ image:
     x: 0.35
     y: 0.26
   subject: Ferde Grofé
+deep: Il genere di un brano non è un dato fisso ma il risultato di una serie di scelte di orchestrazione. Ogni nuova versione sposta il baricentro verso il jazz o verso la sinfonia, così la stessa pagina musicale può appartenere a mondi diversi a seconda della strumentazione che la sostiene. Le letture successive, dal pianoforte jazz al bluegrass, mostrano quanto il confine resti mobile.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.597Z

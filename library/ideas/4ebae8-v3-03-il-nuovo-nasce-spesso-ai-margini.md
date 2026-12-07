@@ -34,6 +34,8 @@ image:
     x: 0.53
     y: 0.23
   subject: Rapping
+deep: Le forme nuove, come i versi dei rapper o le storie diffuse su Wattpad, nascono lontano dai luoghi che istituzionalizzano la letteratura. La letteratura di mezzo, più levigata e compiaciuta di sé, rischia di essere il punto di arrivo più che di partenza. Il richiamo a Spinazzola sta nel valore dato all'intrattenimento come terreno di possibilità. Dove i critici di professione non guardano ancora, possono già covare i cambiamenti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.608Z

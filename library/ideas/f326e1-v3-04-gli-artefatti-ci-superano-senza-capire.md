@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff
   article: it:Tostapane
   subject: Tostapane
+deep: "Dopo Copernico, Darwin e Freud, la quarta rivoluzione riguarda il primato dell'intelligenza, che non è più solo nostro. Un tostapane non è intelligente, eppure le tecnologie digitali superano le nostre prestazioni in compiti sempre più numerosi, elaborando enormi quantità di dati. Ne segue che la capacità di riuscire in un compito non basta a distinguerci: ciò che resta nostro è la comprensione, le intenzioni e la coscienza, che le macchine non hanno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.970Z

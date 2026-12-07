@@ -36,6 +36,8 @@ image:
     x: 0.52
     y: 0.43
   subject: Zdzisław Beksiński
+deep: La questione non è la fede di Beksiński, ma ciò che accade quando una paura non trova risposte già pronte. Senza la consolazione cristiana, l'angoscia dell'annientamento resta senza uscita e si traduce in immagini. I crocifissi che tornano nei quadri mostrano che un simbolo può sopravvivere alla fede che lo sosteneva, come una parola appresa che continua a suonare anche quando il significato si è spento. Le contraddizioni lasciate aperte rendono il lavoro più inquieto di qualsiasi spiegazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

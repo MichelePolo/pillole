@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
   article: en:Paris Agreement
   subject: Accordo di Parigi (2015)
+deep: "Un obiettivo pubblico diventa un riferimento a cui società civile, giudici, giornalisti e organizzazioni non governative possono richiamare i governi, anche senza un vincolo legale. Ha poi un effetto sui mercati: se molti paesi sottoscrivono lo stesso impegno, i capitali privati tendono a orientarsi verso progetti sostenibili e il loro costo può scendere. Il target agisce così come segnale oltre che come promessa formale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.981Z

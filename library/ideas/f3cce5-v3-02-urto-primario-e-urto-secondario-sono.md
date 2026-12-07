@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vehicle_crash_test_at_the_General_Motors_Vehicle_Safety_and_crash_Worthiness_Laboratory.jpg
   article: it:Crash test
   subject: Crash test
+deep: Il primo è l'impatto tra i veicoli, il secondo quello tra i passeggeri e le superfici interne. Per chi progetta, separare le due fasi significa valutare in modo distinto la robustezza della struttura e la protezione offerta dentro la carrozza. Il dettaglio conta perché le lesioni dipendono spesso dal secondo urto, anche quando la scocca esterna resta integra. Ragionare solo sul mezzo lascerebbe scoperta una parte del rischio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.389Z

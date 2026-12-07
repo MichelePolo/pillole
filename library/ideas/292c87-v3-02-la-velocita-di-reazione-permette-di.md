@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:SN2018gv.gif
   article: en:Time-domain astronomy
   subject: Time-domain astronomy
+deep: Un evento che dura poco si perde se lo strumento impiega troppo a orientarsi verso la sorgente. Puntare rapidamente e avvisare altri osservatori permette di concentrare più strumenti sullo stesso bersaglio mentre è ancora attivo. Con dati disponibili quasi subito, l'analisi può seguire l'evoluzione dell'evento invece di ricostruirla a posteriori, e per i fenomeni transienti questo tempo di risposta pesa quanto la precisione della misura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.606Z

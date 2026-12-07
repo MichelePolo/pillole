@@ -32,6 +32,8 @@ image:
   article: en:Attention Is All You Need
   bg: "#ffffff"
   subject: Attention Is All You Need
+deep: "Pesare i valori in base alla somiglianza tra query e chiavi significa che l'output di un livello di attenzione non è un'etichetta ma un miscuglio che dipende dal contesto. Ne consegue che ogni posizione può ricevere informazione da punti lontani della sequenza, purché la corrispondenza sia abbastanza forte. Il meccanismo non recupera un elemento: ne costruisce una media ponderata, e il peso di ciascun contributo dipende dal confronto con la richiesta corrente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

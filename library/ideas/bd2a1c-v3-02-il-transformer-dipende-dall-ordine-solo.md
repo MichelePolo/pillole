@@ -25,6 +25,8 @@ image_subjects:
   - en:Positional encoding
   - en:Attention Is All You Need
 image_miss: "en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Positional encoding · en:Attention Is All You Need: immagine già usata da un'idea della stessa fonte"
+deep: "Un modello privo di informazioni sull'ordine tratta una frase come un insieme di parole, e cambiare la sequenza non produce differenze. Sommare un segnale di posizione a ogni elemento restituisce questa informazione al calcolo. Il tipo di segnale però conta: le codifiche sinusoidali, quelle apprese o quelle relative incidono sulla capacità del modello di applicarsi a sequenze più lunghe di quelle viste durante l'addestramento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

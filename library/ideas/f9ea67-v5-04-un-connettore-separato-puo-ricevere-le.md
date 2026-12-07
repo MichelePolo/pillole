@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Redis
 image_miss: "voce senza immagine libera: it:Redis, e voce senza immagine libera: en:Redis"
+deep: Un client che non legge gli eventi in modo continuo, perché bloccante, non riceverebbe in tempo le invalidazioni se condividesse il collegamento usato per i comandi. Separare la ricezione su una connessione dedicata toglie questo conflitto e lascia il lavoro di invalidazione in un canale a sé. Il beneficio pratico riguarda anche i pool di connessioni, dove il codice di gestione resta più semplice perché ogni parte ha un compito preciso.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.466Z

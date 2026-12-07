@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:300_35mm_film_frame.jpg
   article: it:Pellicola cinematografica
   subject: Pellicola cinematografica
+deep: "Il loop nasce come oggetto materiale: una striscia di pellicola unita alle estremità, che la macchina proietta senza interruzione. Prima ancora di indicare un'idea sul tempo, il termine descrive dunque un modo di montare le immagini. Nel titolo Jimoto Loop di Tsutsumi questa origine pesa, perché richiama una struttura formale prima ancora che un tema."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.934Z

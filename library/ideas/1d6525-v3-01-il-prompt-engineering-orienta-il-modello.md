@@ -23,6 +23,8 @@ image_subjects:
   - en:Prompt engineering
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Chi lo considera un insieme di accorgimenti per ottenere risposte migliori perde la parte più importante, cioè che si tratta di un approccio empirico. Lo stesso prompt può produrre risultati molto diversi da un modello all'altro, quindi ciò che funziona va verificato caso per caso. Lo sfondo è il controllo del comportamento del modello e il suo allineamento, senza modificarne i pesi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.820Z

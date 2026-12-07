@@ -25,6 +25,8 @@ image_subjects:
   - it:Il mondo salvato dai ragazzini
   - it:Aracoeli
 image_miss: "licenza non ammessa (Public domain): Elsa_morante_gatti.jpg · voce senza immagine libera: it:Il mondo salvato dai ragazzini · pagina di disambiguazione: it:Aracoeli"
+deep: Dividere la carriera di una scrittrice in due fasi obbliga a chiedersi che cosa sia cambiato tra un libro e l'altro. Nel caso di Morante il cambiamento viene collegato a viaggi e a letture precise, quindi a fatti esterni verificabili. Il romanzo che segna la svolta diventa così il punto da cui rileggere tutto ciò che è venuto prima e dopo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.440Z

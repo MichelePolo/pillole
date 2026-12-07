@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Benchmark (computing)
 image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png"
+deep: "Un test automatico trasforma un giudizio umano in un numero ripetibile, e questo lo rende confrontabile tra modelli diversi. La conseguenza meno ovvia riguarda l'uso: quando un benchmark diventa il riferimento comune, l'ottimizzazione tende a concentrarsi su ciò che quel test registra, mentre gli altri pregiudizi restano fuori dal radar. Misurare bene significa anche sapere che cosa il test lascia scoperto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

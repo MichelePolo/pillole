@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
   article: en:Self-driving car
   subject: Autovettura autonoma
+deep: Se la congettura regge, il sistema va diviso in zone con esigenze diverse. Un nucleo ristretto e ad alta certezza, come un controllore verificato formalmente, sta al centro, mentre percezione e modelli generativi, che tollerano errori, stanno intorno. Le interfacce tra le due parti diventano il luogo dove si gestisce il rischio. Secondo l'autore, sistemi agentici e veicoli autonomi già seguono questa strada.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.947Z

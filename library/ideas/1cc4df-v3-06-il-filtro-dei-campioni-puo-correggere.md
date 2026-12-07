@@ -22,6 +22,8 @@ image_subjects:
   - en:Sample weighting
   - en:Class imbalance
 image_miss: "voce inesistente: en:Sample weighting · voce inesistente: en:Class imbalance"
+deep: Scartare gli esempi sospetti sembra la soluzione più ovvia, ma le due esigenze non vanno nella stessa direzione. Il rumore suggerisce di eliminare i campioni difficili, che spesso sono proprio quelli con etichetta errata, mentre lo squilibrio tra classi chiede di conservare gli esempi rari, anche quando sembrano anomali. Per decidere da che parte andare serve un piccolo insieme di dati di cui ci si fida.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.692Z

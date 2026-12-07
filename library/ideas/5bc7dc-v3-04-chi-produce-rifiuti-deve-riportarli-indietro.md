@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite_(cropped).jpg
   article: en:Space debris
   subject: Detrito spaziale
+deep: Chi entra in un parco naturale riporta a casa ciò che ha portato con sé, e il principio vale anche per lo spazio. Applicato ai satelliti, significa che ogni oggetto lanciato dovrebbe poi rientrare in modo controllato, invece di restare abbandonato in orbita. Il peso di ciò che si lascia nell'ambiente ricade su chi lo ha introdotto, non su chi viene dopo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.673Z

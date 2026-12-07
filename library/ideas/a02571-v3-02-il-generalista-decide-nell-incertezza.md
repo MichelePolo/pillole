@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Physicians_attending_at_the_death_of_Albert,_Prince_Consort._Wellcome_V0006743.jpg
   article: it:Medicina generale
   subject: Medicina generale
+deep: La formazione specialistica si organizza attorno a malattie ben definite, mentre il medico di famiglia incontra spesso disturbi comuni che non hanno ancora un nome diagnostico. Deve scegliere se approfondire o attendere con informazioni parziali, e ogni scelta pesa sul paziente. Trattare questa capacità come una competenza clinica a sé, con un proprio modo di ragionare, significa riconoscere che non è una versione semplificata del lavoro dello specialista.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.148Z

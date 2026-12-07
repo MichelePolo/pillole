@@ -30,6 +30,8 @@ image:
   article: en:Autoencoder
   bg: "#ffffff"
   subject: Autocodificatore
+deep: "Il vincolo più interessante di questo metodo è il collo di bottiglia: la rete non può semplicemente copiare i dati, deve scegliere cosa conservare. Ne deriva che la rappresentazione compressa diventa una sorta di riassunto appreso, utile anche quando i dati sono rumorosi. Il confronto con l'analisi delle componenti principali chiarisce il punto: quella tecnica cerca assi dritti, mentre la rete può piegarsi seguendo la forma reale dei dati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

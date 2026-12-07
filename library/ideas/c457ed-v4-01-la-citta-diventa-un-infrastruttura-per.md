@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
   article: en:Overtourism
   subject: Iperturismo
+deep: Una casa in affitto breve smette di essere soltanto un'abitazione e diventa un elemento di un sistema di ospitalità. Il risultato è che una città può contare lo stesso numero di case e avere meno posti per chi ci vive davvero. La hotelizzazione, come la chiama Elena Granata, unisce residenza, offerta turistica e investimento immobiliare, e trasforma l'appartamento in un bene da rendimento.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.170Z

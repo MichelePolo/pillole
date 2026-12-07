@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_(noirlab2509a).jpg
   article: en:Nova
   subject: Nova
+deep: Una regolarità osservata in una famiglia di eventi tende a essere trattata come legge generale, e il caso di Sn 2024vjm mostra quanto sia rischioso. Se la relazione di Phillips valesse ovunque, una esplosione debole dovrebbe spegnersi in fretta; qui accade il contrario. Il confronto con le novae classiche sposta l'attenzione sulle somiglianze tra fenomeni che la classificazione teneva separati, e chiede di verificare caso per caso quale rapporto tra luce e tempo valga.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.235Z

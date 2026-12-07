@@ -34,6 +34,8 @@ image:
   article: it:Etica Nicomachea
   bg: "#ffffff"
   subject: Etica Nicomachea
+deep: "Una pianta si nutre senza muoversi verso nulla, e alcuni animali percepiscono senza spostarsi. Il movimento verso un fine richiede dunque qualcosa in più della nutrizione e della percezione. Nemmeno la mente contemplativa, da sola, muove: resta ferma. Per questo il desiderio, insieme alla ragione pratica, diventa la facoltà che porta verso ciò che appare buono. Il rapporto tra le due parti è ancora discusso tra gli studiosi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.538Z

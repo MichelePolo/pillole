@@ -32,6 +32,8 @@ image:
   article: en:Reinforcement learning from human feedback
   bg: "#ffffff"
   subject: Reinforcement learning from human feedback
+deep: Un modello addestrato sulle preferenze di un istante tende a premiare ciò che piace adesso, non ciò che fa stare bene dopo anni. La differenza pesa perché il benessere si misura su tempi lunghi, e quindi servono indicatori intermedi e dati che seguano le persone nel tempo, come i diari. Il giudizio di chi lavora ogni giorno per aiutare le persone a stare meglio offre un riferimento più solido della semplice valutazione espressa nel momento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

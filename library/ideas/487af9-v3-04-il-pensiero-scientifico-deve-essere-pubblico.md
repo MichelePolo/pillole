@@ -34,6 +34,8 @@ image:
     x: 0.36
     y: 0.14
   subject: Revisione paritaria
+deep: Un risultato che chiunque possa controllare non dipende dalla fiducia in chi lo annuncia. Questo spostamento rende il sapere condivisibile, e la verifica diventa il criterio pratico per distinguere la scienza dalle pratiche esoteriche. Le discipline occulte, al contrario, affidavano la conoscenza a una cerchia chiusa, che operava in segreto e non poteva essere esaminata dagli altri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.903Z

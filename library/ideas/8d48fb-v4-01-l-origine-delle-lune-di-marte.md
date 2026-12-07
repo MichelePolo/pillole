@@ -31,6 +31,8 @@ image:
   article: en:Phobos (moon)
   bg: "#000000"
   subject: Fobos (astronomia)
+deep: "Fobos e Deimos potrebbero essere asteroidi catturati, ma la cattura richiede che un corpo perda abbastanza energia per restare legato, e le orbite quasi circolari sul piano equatoriale risultano difficili da spiegare così. L'ipotesi dell'antico impatto produce simulazioni convincenti, eppure molti dettagli restano aperti. Nessuna delle due spiegazioni semplici basta da sola: per decidere servono misure dirette."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.199Z

@@ -32,6 +32,8 @@ image:
   article: en:Model organism
   bg: "#ffffff"
   subject: Organismo modello
+deep: Una rete neurale usata come modello computazionale resta uno strumento di calcolo, e il suo valore non dipende dalla somiglianza con un animale. Trattarla come organismo modello farebbe credere che il lavoro sugli animali si possa sostituire con un programma informatico, con conseguenze concrete su finanziamenti e scelte di ricerca. Per questo la parola andrebbe riservata ai sistemi biologici.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.938Z

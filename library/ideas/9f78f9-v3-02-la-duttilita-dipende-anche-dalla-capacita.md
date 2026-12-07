@@ -34,6 +34,8 @@ image:
   article: en:Dislocation
   bg: "#ffffff"
   subject: Dislocazione (cristallografia)
+deep: Il modello classico guarda soprattutto a quanto le dislocazioni riescono a muoversi, cioè a quanto facilmente il reticolo cristallino si deforma. Aggiungere la capacità del materiale di generarne di nuove cambia il quadro, perché la deformazione può proseguire anche dove il movimento è più difficile. Nella lega studiata, la geminazione nanometrica da deformazione e una trasformazione locale di fase lavorano insieme e sostengono la deformazione plastica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.237Z

@@ -36,6 +36,8 @@ image:
     x: 0.63
     y: 0.47
   subject: Imitazione
+deep: "Copiare anche i gesti inutili può sembrare uno spreco, ma la stessa tendenza potrebbe rendere trasmissibili pratiche di cui nessuno conosce l'effetto. Una tradizione complessa che si mantiene nel tempo può quindi sopravvivere proprio perché chi la usa non ne vede le ragioni. Questa lettura resta un'ipotesi discussa, ma collega un difetto apparente a una possibile funzione: la fedeltà ai dettagli diventa un mezzo di conservazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.113Z

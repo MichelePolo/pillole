@@ -34,6 +34,8 @@ image:
     x: 0.3
     y: 0.28
   subject: Geriatria
+deep: Una capacità non appartiene solo al corpo di chi la possiede, perché dipende dalle condizioni in cui va esercitata. Se uscire diventa pericoloso, chi camminava può smettere, anche senza un cambiamento nelle gambe. Per questo, nel soccorso, la domanda utile non riguarda solo l'essere salvati, ma se la persona riesca ancora a fare da sola le cose quotidiane nel luogo in cui si trova.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.861Z

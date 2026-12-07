@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:20190621_Thei%C3%9F_2834.jpg
   article: it:Centrale a gas
   subject: Centrale a gas
+deep: Un'infrastruttura digitale nuova può legare il sistema energetico a fonti vecchie. Se la domanda dei server resta costante e continua, le centrali a carbone o a gas restano in funzione più a lungo del previsto. In certi casi si costruiscono turbine a metano dedicate, che bypassano la rete pubblica. Così una tecnologia nuova rischia di consolidare la dipendenza dalle fonti fossili invece di superarla.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

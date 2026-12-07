@@ -23,6 +23,8 @@ image_subjects:
   - it:Regolamento generale sulla protezione dei dati
   - en:General Data Protection Regulation
 image_miss: "it:Regolamento generale sulla protezione dei dati: immagine già usata da 8 idee · en:General Data Protection Regulation: immagine già usata da 8 idee"
+deep: "Secondo l'autrice, il GDPR applica le stesse regole a ogni trattamento, qualunque sia il contesto. Per i dati sensibili, come quelli sulla salute o genetici, richiede un consenso specifico ed esplicito, mentre dati generici possono essere coperti da usi più ampi. Nella ricerca e nella sanità pubblica il consenso specifico non serve se ci sono garanzie adeguate: più il dato è sensibile, più il consenso pesa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

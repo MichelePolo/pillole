@@ -32,6 +32,8 @@ image:
   article: it:Saggio sull'intelletto umano
   bg: "#fefefe"
   subject: Saggio sull'intelletto umano
+deep: "Per Locke una regola diventa morale solo quando qualcuno ha il potere di imporla e obbliga chi la riceve. Senza un legislatore, la morale si ridurrebbe a costumi locali, e bene e male cambierebbero con il confine di ogni paese. Da qui la tesi che l'obbligo si fondi sul riconoscimento di un'autorità legittima, cioè di Dio. Il modello è giuridico: la morale funziona come una legge, non come un gusto condiviso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.391Z

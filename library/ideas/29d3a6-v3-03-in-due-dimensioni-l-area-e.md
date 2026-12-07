@@ -25,6 +25,8 @@ image_subjects:
   - en:Scissors congruence
   - en:Polygon
 image_miss: "en:Wallace–Bolyai–Gerwien theorem: immagine già usata da un'idea della stessa fonte · en:Scissors congruence: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Polygon, e voce senza immagine libera: it:Poligono"
+deep: Nel piano il taglia e incolla riduce ogni poligono a un rettangolo di lato unitario e di area pari a quella del poligono, e il percorso si può invertire. Così due poligoni di uguale area finiscono per essere trasformabili l'uno nell'altro. L'area, misura che si impara fin da piccoli, risulta quindi l'unica informazione che conta. Il caso piano mostra che un criterio semplice può coprire tutte le figure possibili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.251Z

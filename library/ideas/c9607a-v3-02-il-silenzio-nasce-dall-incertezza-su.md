@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Black_tea.jpg
   article: it:Tè
   subject: Tè
+deep: Il silenzio diventa pesante quando lo si legge come un esito negativo. Nella scena del tè la visita sembra già un fallimento al tasso, prima ancora che la conversazione cominci. Se l'incontro non deve produrre nulla, il silenzio torna a essere una delle cose che possono accadere tra due persone, senza che qualcuno debba rimediare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.780Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Uovo
   - it:Calcio
 image_miss: "licenza con attribuzione ma senza autore: Egg-rmh.jpg · pagina di disambiguazione: it:Uovo · pagina di disambiguazione: it:Calcio"
+deep: Man mano che il guscio perde calcio, la sua robustezza complessiva diminuisce e il legame tra coni e membrana si allenta. La preparazione alla schiusa non è quindi un evento improvviso, ma una trasformazione graduale che avviene durante lo sviluppo. Lo studio guidato da Mary Caswell Stoddard la legge come un fattore che opera dall'interno, insieme alla membrana, e collega così la composizione del guscio alla sua funzione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.261Z

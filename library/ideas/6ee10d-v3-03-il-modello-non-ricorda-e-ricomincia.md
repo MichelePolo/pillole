@@ -22,6 +22,8 @@ image_subjects:
   - en:Large language model
   - en:ChatGPT
 image_miss: "en:Large language model: immagine già usata da 10 idee · en:ChatGPT: immagine già usata da 3 idee"
+deep: Un sistema di questo tipo non confronta i propri sbagli con un archivio di esperienze vissute. La spiegazione di un errore viene generata a partire dal testo presente, come qualunque altra risposta. Ne segue che chiedere perché ha sbagliato produce una risposta verosimile, non un resoconto verificato di ciò che è accaduto. Chi lo usa può trattare queste spiegazioni come ipotesi da controllare, non come testimonianze.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.175Z

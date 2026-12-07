@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cost_of_Basic_but_Decent_Living.jpg
   article: en:Living wage
   subject: Salario di sussistenza
+deep: Chi perde il salario giusto perde anche un posto riconosciuto nella società, e questa perdita di status può pesare quanto quella economica. Il consenso, quindi, non si spiega solo con le cifre del reddito. Promesse che restituiscono dignità possono convincere anche senza migliorare le condizioni materiali, perché rispondono a un bisogno di riconoscimento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.762Z

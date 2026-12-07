@@ -22,6 +22,8 @@ image_subjects:
   - en:Argumentation theory
   - it:Argomentazione
 image_miss: "licenza non ammessa (Public domain): Whatley.png · voce senza immagine libera: it:Argomentazione, e licenza non ammessa (Public domain): Whatley.png"
+deep: "Il criterio proposto mette al centro il dubbio: una conversazione diventa argomentazione quando qualcuno domanda ragioni per una tesi già sostenuta. Questo permette di distinguere un confronto che richiede giustificazioni da uno scambio in cui non c'è nulla da difendere. La linea non dipende dal tono o dall'argomento, ma dalla richiesta di giustificare ciò che è stato detto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.056Z

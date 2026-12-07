@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Normal_Epidermis_and_Dermis_with_Intradermal_Nevus_10x.JPG
   article: it:Pelle
   subject: Pelle
+deep: Dentifricio e pelle lavorano in ambienti chimici diversi, e usare il primo sulla seconda significa spostare un equilibrio che regola la protezione. Quando l'acidità cutanea cala, alcuni enzimi legati alla produzione dei lipidi della barriera possono rallentare, e la difesa si assottiglia. Il confronto con la bocca mostra che un prodotto nato per un tessuto non porta con sé le condizioni adatte a un altro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.640Z

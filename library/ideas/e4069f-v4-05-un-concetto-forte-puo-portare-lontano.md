@@ -34,6 +34,8 @@ image:
     x: 0.48
     y: 0.37
   subject: Emily St. John Mandel
+deep: Un romanzo riassumibile in una frase può generare libri, film e fumetti, e un concetto forte spinge un'opera anche se l'esecuzione è debole. Un mondo narrativo che si espande tra più titoli può reggersi su personaggi ripresi da opere precedenti, senza richiedere una lettura in ordine. Un'idea facile da dire in una riga si vende più facilmente, mentre il valore letterario può trovarsi altrove.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

@@ -36,6 +36,8 @@ image:
     x: 0.47
     y: 0.42
   subject: Henry Sidgwick
+deep: Quando il piacere diventa l'unico obiettivo, spesso se ne ottiene meno di quanto si otterrebbe senza inseguirlo. La ragione sta in parte nel fatto che prevedere che cosa ci darà piacere è difficile, e ogni previsione sbagliata pesa proprio mentre la si persegue. Il paradosso, già discusso da Sidgwick, mostra che il piacere spesso arriva come effetto collaterale, non come risultato di una ricerca diretta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.032Z

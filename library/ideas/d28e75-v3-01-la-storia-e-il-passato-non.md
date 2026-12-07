@@ -20,6 +20,8 @@ quiz:
   a: Perché la storia include anche il presente e il futuro, che diventano via via passato.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il doppio senso di storia fa vedere che accadimenti e racconto non coincidono. Il passato non esaurisce il tempo storico, perché il presente diventa passato e il futuro diventa presente. Così la definizione resta elastica: se gli storici studiassero eventi ancora futuri per noi, sarebbe la stessa storia a estendersi. Distinguere storia e storiografia evita di confondere ciò che è accaduto con il modo in cui lo si conosce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.827Z

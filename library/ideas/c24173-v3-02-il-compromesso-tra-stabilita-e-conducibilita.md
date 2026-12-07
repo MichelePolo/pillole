@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Perovskite solar cell
 image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
+deep: "Rinforzare un'interfaccia con un polimero morbido sembra una buona idea, ma il materiale tende a isolare elettricamente. Se le barriere polimeriche si estendono in modo continuo, le cariche faticano a uscire e a muoversi, e il fill factor scende. Il fill factor misura quanto la cella si avvicina alla sua potenza massima teorica. Il vincolo quindi è duplice: scaricare lo stress senza interrompere i percorsi elettrici."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.294Z

@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Heat_engine.png
   article: en:Heat engine
   subject: Macchina termica
+deep: Il paragone con il motore termico mostra dove la descrizione dei componenti si ferma. Una spiegazione dei chatbot che resta alle regole del singolo pezzo non dice perché certi effetti emergano solo nell'insieme. La conseguenza è che chi sostiene la frase deve indicare quale livello conta, altrimenti la discussione si chiude prima di cominciare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.261Z

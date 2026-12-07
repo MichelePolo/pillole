@@ -24,6 +24,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - en:Software bug
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 11 idee · en:Software bug: immagine già usata da 3 idee"
+deep: "Un agente che indovina la causa di un errore risponde con sicurezza, e il tono deciso non dice nulla sulla correttezza della risposta. Il confine tra spiegazione e invenzione passa dalla possibilità di verifica: un'ipotesi che si può eseguire sul codice si conferma o si smentisce. Un video di un bug riprodotto, se è stato costruito anziché registrato, sembra una prova ma non ne è una, perché non documenta il comportamento reale del programma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.808Z

@@ -26,6 +26,8 @@ image_subjects:
   - it:Competenza linguistica
   - en:Linguistic competence
 image_miss: "voce senza immagine libera: it:Competenza linguistica, e voce senza immagine libera: en:Linguistic competence · voce senza immagine libera: en:Linguistic competence, e voce senza immagine libera: it:Competenza linguistica"
+deep: Se la conoscenza tacita e l'uso reale sono due cose diverse, serve un criterio per separarle, e quel criterio decide che cosa un modello può lasciare fuori. Gli emergentisti sostengono che, togliendo l'uso dalla scena, si perde proprio ciò che forma le rappresentazioni. Il disaccordo non riguarda quindi se idealizzare, ma fino a che punto allontanarsi dai dati senza smettere di spiegarli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.569Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Piazza_Rossini_(Bologna)_01.jpg
   article: it:Basilica di San Giacomo Maggiore
   subject: Basilica di San Giacomo Maggiore
+deep: Una pala d'altare era di norma affidata a pittori uomini affermati, e la sua collocazione in una basilica la rendeva un'opera pubblica, esposta al giudizio di tutti. La processione prima della benedizione aggiungeva al lavoro un valore civico, come se la città stessa riconoscesse il dipinto. Il fatto che il riconoscimento toccasse una donna cambia il modo in cui si legge il ruolo sociale dell'arte nella Bologna del Seicento.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.844Z

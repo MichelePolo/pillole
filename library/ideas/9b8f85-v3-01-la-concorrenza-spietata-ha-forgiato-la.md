@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Jeju_beer_09_(cropped).jpg
   article: en:Beer
   subject: Birra
+deep: "La guerra dei prezzi tra birrai funzionava come una selezione: chi vendeva sotto costo consumava capitale, e chi resisteva più a lungo restava sul mercato. Il profitto passava in secondo piano rispetto alla possibilità di durare. Secondo Neihart, da questo scontro uscirono i pochi grandi produttori che poi dominarono il settore. Un mercato con poche regole tende a concentrarsi, e la concentrazione è il risultato di una lotta, non di una scelta iniziale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.407Z

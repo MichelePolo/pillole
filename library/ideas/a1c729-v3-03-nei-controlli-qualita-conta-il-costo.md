@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
   article: en:Quality control
   subject: Controllo della qualità
+deep: Un sistema che sbaglia raramente può comunque produrre danni gravi se gli errori cadono proprio sui difetti più pericolosi, e per questo la percentuale complessiva non dice nulla sul costo degli errori. Fissare la soglia di accettazione in base al rischio di ciascun tipo di anomalia porta a decisioni diverse da quelle che si otterrebbero guardando solo il dato medio di correttezza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.405Z

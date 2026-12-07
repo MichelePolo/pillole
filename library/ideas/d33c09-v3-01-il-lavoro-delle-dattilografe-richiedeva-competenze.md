@@ -33,6 +33,8 @@ image:
   article: en:Typewriter
   bg: "#eae7e6"
   subject: Macchina per scrivere
+deep: Il lavoro di dattilografia sembrava semplice perché a svolgerlo erano donne, e questa percezione ha nascosto competenze reali. Chi batteva a macchina doveva saper gestire grafica, ricerca e revisione, cioè una professionalità che il giudizio comune non riconosceva. La conseguenza è che la fatica intellettuale finisce fuori dal conto del lavoro, e la sua complessità diventa invisibile proprio perché attribuita a un ruolo considerato naturale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.145Z

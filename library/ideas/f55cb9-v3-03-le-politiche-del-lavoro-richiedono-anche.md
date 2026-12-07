@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Memphis_Tennessee-2014.jpg
   article: en:Affordable housing
   subject: Affordable housing
+deep: Un percorso di formazione che porta a un posto di lavoro lontano dalla propria residenza può fallire proprio sul costo dell'affitto o dell'acquisto. Ne discende che chi progetta politiche per l'occupazione dovrebbe chiedersi, prima ancora di organizzare i corsi, dove le persone potranno abitare con il reddito che quel lavoro garantisce. Il sostegno alla casa diventa così una condizione dell'inserimento lavorativo, non un capitolo separato dell'assistenza sociale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.195Z

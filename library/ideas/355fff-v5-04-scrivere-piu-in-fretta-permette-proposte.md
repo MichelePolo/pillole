@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Computer keyboard
 image_miss: "formato non gestito (application/ogg): Typing_example.ogv"
+deep: "Quando scrivere costa poco, le proposte rischiose diventano sostenibili, perché servono molti tentativi per ottenerne uno riuscito. Con una probabilità del cinque per cento di successo, chi scrive lentamente rinuncia quasi per forza alle idee più strane. La battitura pesa più di quanto si pensi, visto che metà del tempo di scrittura va lì: migliorarla rende più accessibile proprio l'audacia."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.510Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Organizational culture
   - it:Azienda
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi pensa alla cultura come a qualcosa di impalpabile la trascura nei momenti in cui si progetta un'organizzazione. Gli incentivi e i processi agiscono in modo diretto, ma ciò che le persone ritengono importante resta attivo anche dove nessuna regola arriva. Per questo la cultura va considerata accanto alle altre due leve, non al loro posto.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.391Z

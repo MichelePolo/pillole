@@ -23,6 +23,8 @@ image_subjects:
   - it:Unione bancaria europea
   - it:Banca
 image_miss: "voce senza immagine libera: it:Salvataggio interno · voce senza immagine libera: it:Unione bancaria, e voce senza immagine libera: en:European banking union · it:Banca: immagine già usata da un'idea della stessa fonte"
+deep: Quando la decisione dipende da una valutazione discrezionale, la regola scritta diventa una possibilità tra le altre. Se le crisi di solito si chiudono con procedure nazionali, il bail-in resta uno strumento raramente usato, anche quando le norme lo prevedono. Per chi lavora con il diritto bancario, la differenza tra norma e applicazione pesa più del testo stesso, perché decide chi paga le perdite e chi resta protetto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.333Z

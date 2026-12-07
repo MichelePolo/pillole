@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.27
   subject: Terry Riley
+deep: "Dove non domina una tradizione, nessun modello dice quale strada seguire, e chi lavora può tentare percorsi che altrove sarebbero stati scartati in partenza. Un ambiente poco vincolato non produce idee nuove da solo, ma toglie l'ostacolo più comune: l'obbligo di conformarsi a ciò che già funziona. È una condizione concreta, che si vede nei materiali d'archivio di chi sperimentava."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

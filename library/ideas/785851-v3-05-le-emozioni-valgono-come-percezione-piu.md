@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Religious experience
 image_miss: "voce senza immagine libera: en:Mystical or religious experience"
+deep: "Un'emozione religiosa può far sentire vicina una verità, ad esempio che il perdono è possibile, ma non dimostra che quella verità valga. Il problema è la circolarità: chi percepisce il peccato come offesa a Dio ha già in mente la dottrina che la percezione dovrebbe confermare. Il ruolo più solido dell'emozione è quindi richiamare e approfondire convinzioni già possedute."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.338Z

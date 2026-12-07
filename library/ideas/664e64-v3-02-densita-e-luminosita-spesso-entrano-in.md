@@ -34,6 +34,8 @@ image:
     x: 0.45
     y: 0.54
   subject: Terre rare
+deep: "Il compromesso pesa sulla scelta dei materiali: chi cerca solo l'assorbimento rischia di ottenere un corpo che non restituisce abbastanza luce. Vale la pena notare che il vetro, pur con una resa più bassa, mantiene vantaggi pratici come il costo contenuto e la facilità di lavorazione, quindi la resa non decide da sola."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.945Z

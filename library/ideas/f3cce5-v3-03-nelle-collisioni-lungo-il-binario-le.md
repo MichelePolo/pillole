@@ -34,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Frecciarossa_di_Trenitalia.jpg
   article: it:Treno
   subject: Treno
+deep: Nello scontro lungo il binario l'energia si attenua man mano che attraversa il convoglio, quindi le carrozze lontane dalle estremità ricevono meno carico. Quando non si sa da quale parte arriverà il colpo, la posizione più prudente è quella al centro. Il vantaggio dipende dalla propagazione dell'energia lungo la struttura del convoglio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.390Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Stylometry
   - en:Burrows's Delta
 image_miss: "voce senza immagine libera: it:Stilometria, e voce senza immagine libera: en:Stylometry · voce senza immagine libera: en:Stylometry, e voce senza immagine libera: it:Stilometria · voce inesistente: en:Burrows's Delta"
+deep: Con troppe parole frequenti nel confronto, il risultato finisce per riflettere l'argomento e non la mano di chi scrive. L'autore riporta che bastano circa 150 parole e che la letteratura considera ottimale un intervallo fra 150 e 500. La scelta di questo parametro non è quindi un dettaglio tecnico, perché cambia il tipo di somiglianza che il metodo misura. Anche i nomi di prodotti, quando entrano nel conteggio, spingono i testi a sembrare simili per argomento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.052Z

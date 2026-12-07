@@ -22,6 +22,8 @@ quiz:
   a: Perché definire obiettivi, vincoli e strumenti è proprio ciò che fa un ingegnere del software, e i modelli lo sfruttano solo se è fatto bene.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il punto che rende la tesi interessante è la somiglianza tra ciò che i nuovi modelli fanno bene e ciò che un ingegnere del software fa di mestiere. Se un sistema risolve per forza bruta solo dopo che l'obiettivo è stato fissato con precisione, la competenza di base resta nella formulazione del problema, non nella sua soluzione. Chi teme di essere sostituito dal codice dovrebbe quindi guardare alla qualità delle specifiche, che da tempo costituisce il vero terreno del lavoro.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.869Z

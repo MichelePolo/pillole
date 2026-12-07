@@ -22,6 +22,8 @@ image_subjects:
   - en:Redis
   - en:Cryptographically secure pseudorandom number generator
 image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · voce senza immagine libera: en:Cryptographically secure pseudorandom number generator, e voce senza immagine libera: it:Generatore di numeri pseudocasuali crittograficamente sicuro"
+deep: "Leggere ogni volta la sorgente di casualità del sistema è lento e raro, mentre una semina vera può alimentare un'espansione deterministica. All'avvio la chiave interna si inizializza con dati da /dev/urandom, poi un HMAC con SHA256 in modalità contatore produce i valori successivi. Il risultato è difficile da indovinare e veloce da generare, adatto a creare identificativi di sessione in quantità. La distinzione conta: separare la fonte rara dalla sua espansione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.211Z

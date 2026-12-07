@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Verdun_and_Vincinity_-_Map.jpg
   article: it:Battaglia di Verdun
   subject: Battaglia di Verdun
+deep: "Se si misura il costo di una guerra solo al momento dell'ultimo sparo, si sottovaluta un conto che resta aperto: foreste, suolo, acque e centrali continuano a pesare sugli anni successivi. Il caso di Verdun rende concreta questa durata, perché il terreno porta segni riconoscibili per decenni. Chi analizza un conflitto dovrebbe quindi fissare il bilancio su un arco di tempo molto più lungo della battaglia."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.195Z

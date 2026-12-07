@@ -20,6 +20,8 @@ quiz:
   a: Significa che i mezzi usati per diffondere la gentilezza devono essere essi stessi gentili, non coercitivi o disonesti.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "La formula «promuovi x x-ingly» ha una conseguenza precisa: il mezzo non può avere un carattere diverso dal fine. Se la gentilezza si promuovesse in modo sgarbato, perderebbe proprio ciò che voleva difendere. Applicata all'eccellenza, la struttura suggerisce che un buon risultato tende a produrne altri, perché anche il modo di arrivarci è eccellente. Resta una tesi dell'autore, da verificare caso per caso, non un principio dimostrato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.680Z

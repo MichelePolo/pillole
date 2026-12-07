@@ -34,6 +34,8 @@ image:
   article: it:Rete neurale artificiale
   bg: "#ffffff"
   subject: Rete neurale artificiale
+deep: Ciò che lo studente eredita dall'insegnante è un comportamento, cioè il modo in cui risponde, e non la sua struttura interna. Per questo le due reti possono avere forme molto diverse e restare confrontabili, purché producano uscite nello stesso spazio. Il caso di DistilBERT, con il 40% di parametri in meno e il 97% delle prestazioni conservate, mostra che una parte rilevante di ciò che il modello grande sa può passare per imitazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.320Z

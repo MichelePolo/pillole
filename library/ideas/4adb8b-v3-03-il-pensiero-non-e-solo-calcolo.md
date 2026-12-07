@@ -25,6 +25,8 @@ image_subjects:
   - en:Embodied cognition
   - en:Andy Clark
 image_miss: "voce senza immagine libera: en:Extended mind thesis · en:Embodied cognition: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Andy Clark"
+deep: La questione non è solo filosofica, perché decide cosa conti come parte di un processo mentale. Distinguere un costituente da una semplice causa permette di dire che il lievito fa parte dell'impasto, mentre il forno ne è solo la condizione. Quando le componenti si legano in un ciclo di dipendenze reciproche, il processo può dirsi esteso oltre la testa. La tesi resta contestata da chi considera la cognizione un fatto interno all'organismo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.379Z

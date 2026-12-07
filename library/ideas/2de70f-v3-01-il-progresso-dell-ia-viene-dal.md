@@ -25,6 +25,8 @@ image_subjects:
   - it:AlphaGo
   - en:Go (gioco)
 image_miss: "voce senza immagine libera: en:AlphaGo, e voce senza immagine libera: it:AlphaGo · voce senza immagine libera: it:AlphaGo, e voce senza immagine libera: en:AlphaGo · voce inesistente: en:Go (gioco)"
+deep: "Se il progresso dipendesse soprattutto dalla potenza, bastrebbe aspettare processori più veloci. Il successo di AlphaGo indica invece che il metodo decide dove vanno le risorse disponibili. Il Go, con uno spazio di possibilità troppo vasto per essere esplorato per intero, rende visibile la differenza: un sistema che sceglie quali strade approfondire non ha bisogno di calcolare tutto. Chi guarda solo ai numeri dei processori perde proprio la parte che cambia i risultati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.766Z

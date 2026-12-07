@@ -22,6 +22,8 @@ image_subjects:
   - it:Salario minimo
   - en:Collective bargaining
 image_miss: "it:Salario minimo: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): Chicago_Tenants_Win_Rent_Strike,_Collective_Bargaining_Agreement_(cropped).png"
+deep: Un minimo uguale per imprese e territori molto diversi può spingere le aziende più deboli fuori dalle regole, quando le vie d'uscita sono chiuse. Il rischio è che l'elusione diventi meno visibile, e quindi più difficile da correggere. Un decentramento regolato, che tenga conto di settori e aree, offre invece canali di adattamento alle imprese senza lasciarle sole. La rigidità, in questo senso, produce proprio ciò che vorrebbe evitare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.178Z

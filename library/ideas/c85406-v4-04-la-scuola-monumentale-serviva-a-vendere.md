@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Withrow_tower_nice_500_pix.jpg
   article: en:Withrow High School
   subject: Withrow High School
+deep: Un edificio scolastico che colpisce chi passa serve a mostrare cosa offre la scuola, non solo dove si studia. Per questo le superiori del primo Novecento assomigliavano a municipi e tribunali, con decorazioni che dovevano generare orgoglio. Un architetto, John Donovan, scriveva nel 1921 che una funzione dell'architettura scolastica è vendere l'istruzione al pubblico. Le iscrizioni sulla Withrow High School di Cincinnati dichiaravano lo scopo dell'edificio e dell'educazione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.271Z

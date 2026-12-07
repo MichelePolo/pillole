@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Degree_distribution_for_a_network_with_150000_vertices_and_mean_degree_%3D_6_created_using_the_Barabasi-Albert_model..png
   article: en:Scale-free network
   subject: Rete a invarianza di scala
+deep: "Se la somiglianza non si spiega con i componenti, i sistemi vanno confrontati per la forma dei collegamenti, non per la sostanza di ciò che collegano. Questo sposta la domanda: prima di chiedersi che cosa sia un nodo, si chiede come si formano le connessioni tra nodi. Una regolarità che attraversa scale e scopi così diversi suggerisce che la struttura conti più dei materiali."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.063Z

@@ -35,6 +35,8 @@ image:
     x: 0.28
     y: 0.49
   subject: Teatro
+deep: "La guerra ha un inizio, un nemico e un obiettivo, quindi si racconta quasi da sola. La pace è un processo lento fatto di negoziazioni, rinunce e compromessi, che non offre una trama lineare. Per l'autrice il limite è di forma prima che di contenuto: la struttura drammatica della violenza è più semplice da seguire. Il teatro, secondo lei, deve inventare modi nuovi per far desiderare la pace."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.956Z

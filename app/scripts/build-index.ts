@@ -65,6 +65,7 @@ const ideas: Idea[] = all
   .map(({ meta, title, body }) => ({
     id: meta.id,
     ...(meta.context ? { context: meta.context } : {}),
+    ...(meta.deep ? { deep: meta.deep } : {}),
     title,
     body,
     kind: meta.kind,

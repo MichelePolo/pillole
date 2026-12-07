@@ -22,6 +22,8 @@ image_subjects:
   - en:Emily Elizabeth Constance Jones
   - it:Amore di sé
 image_miss: "en:Emily Elizabeth Constance Jones: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Amore di sé"
+deep: "Se il valore della nostra felicità non fosse riconosciuto, non avremmo una misura per quella degli altri. Per questo il principio di benevolenza dipende da quello dell'amore di sé: far crollare il secondo trascina con sé il primo. Il legame è di presupposizione, più debole di una deduzione, e l'autore ne ricava una conclusione precisa: chi accetta la benevolenza non può respingere l'amore di sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.164Z

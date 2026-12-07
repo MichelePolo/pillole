@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png
   article: en:Ethology
   subject: Etologia
+deep: Pensare che la sessualità serva solo a riprodursi porta a non vedere funzioni come la riconciliazione dopo un conflitto o la costruzione di alleanze. Anche le spiegazioni più ovvie, come la scarsità di partner dell'altro sesso, lasciano scoperto il caso osservato. Ne segue che ogni categoria va verificata sui comportamenti, prima di essere data per scontata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.709Z

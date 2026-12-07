@@ -22,6 +22,8 @@ image_subjects:
   - it:Herbert Spencer
   - en:Herbert Spencer
 image_miss: "licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551).jpg · licenza non ammessa (No restrictions): Portrait_of_Herbert_Spencer_(1820-1903),_Physicist_and_Biologist_(2552868551)_(cropped).jpg"
+deep: La definizione di Spencer come darwinista sociale puro semplifica un pensiero in cui la giustizia discende dal principio della libertà uguale per tutti. Se la sua base è questa, le ritrattazioni su terra e suffragio non sono un tradimento, ma l'effetto di un metodo che corregge le posizioni alla luce delle conseguenze osservate. Chi lo legge come libertario coerente dovrebbe spiegare perché abbandonò proprio i punti più estremi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.683Z

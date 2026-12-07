@@ -20,6 +20,8 @@ quiz:
   a: Perché la vicinanza emotiva è socialmente accettata per gli uomini solo dentro la coppia.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una norma che vieta di mostrare tristezza non elimina la tristezza: la rende invisibile, e chi non può esprimerla la porta da solo. Gli uomini provano paura e dolore con la stessa intensità delle donne, ma la fragilità maschile viene giudicata anche dagli altri uomini, quindi il silenzio si rafforza. Così la vicinanza emotiva resta quasi permessa soltanto dentro la coppia, e quando questa finisce il vuoto è improvviso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da 72 idee"
+deep: "Un modello linguistico di tipo token-completion produce la continuazione più probabile secondo le correlazioni apprese dai testi di addestramento. Per gli autori questo non implica un controllo dei fatti né un concetto interno di verità. Da qui la regola pratica: trattare le risposte con spirito critico prima di accettarle come vere, perché la sua forza è statistica e non epistemica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.015Z

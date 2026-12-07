@@ -25,6 +25,8 @@ image_subjects:
   - en:Virtual economy
   - en:Court of Justice of the European Union
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Se la valuta di gioco è già il contenuto che il giocatore consuma, non c'è un passaggio di pagamento seguito da una prestazione separata. Questo spostamento cambia il modo di qualificare l'acquisto: la valuta non funziona come denaro che compra qualcosa, ma come parte del prodotto stesso. Le conseguenze si estendono oltre il fisco, perché toccano anche come si giudica il rapporto tra venditore e consumatore."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.109Z

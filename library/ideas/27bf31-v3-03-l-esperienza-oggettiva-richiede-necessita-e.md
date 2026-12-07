@@ -23,6 +23,8 @@ image_subjects:
   - it:Immanuel Kant
   - it:David Hume
 image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · it:David Hume: immagine già usata da 4 idee"
+deep: Un'abitudine personale di collegare le idee non basta a rendere una successione valida per tutti. Se l'ordine dipendesse solo dalle associazioni di ciascuno, due persone davanti alla stessa casa potrebbero percepirne le parti in sequenze diverse senza che nessuna sbagli. Kant cerca quindi una regola che valga per tutti e non sia casuale, e qui sta la distanza dall'empirismo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

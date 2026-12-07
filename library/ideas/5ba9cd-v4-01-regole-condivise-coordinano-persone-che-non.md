@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Table-cloth_2008-1.jpg
   article: en:Crochet
   subject: Crochet
+deep: "Ottenere un insieme coerente non richiede un coordinatore: basta che ciascuno applichi la stessa regola locale. Nei quadrati, istruzioni e automa cellulare fissano la logica di ogni motivo, così chi lavora in un paese e chi lavora in un altro produce pezzi che si incastrano. La coordinazione passa dalla regola condivisa e non dai contatti tra le persone, e questo permette al progetto di crescere senza un centro."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.989Z

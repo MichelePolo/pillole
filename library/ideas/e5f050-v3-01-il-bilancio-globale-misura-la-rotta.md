@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
   article: en:Paris Agreement
   subject: Accordo di Parigi (2015)
+deep: "Il bilancio funziona come un controllo di rotta: non giudica il singolo paese, ma guarda se l'insieme delle azioni porta dove ci si era proposti di arrivare. Serve quindi a orientare gli impegni successivi sulla base dell'insieme. Secondo la fonte, il primo ciclo ha spinto verso l'uscita graduale dai combustibili fossili e la triplicazione delle rinnovabili entro il 2030."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.426Z

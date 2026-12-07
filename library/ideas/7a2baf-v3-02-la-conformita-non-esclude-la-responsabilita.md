@@ -23,6 +23,8 @@ image_subjects:
   - it:Regolamento sull'intelligenza artificiale
   - en:Medical malpractice
 image_miss: "en:Artificial intelligence: immagine già usata da 7 idee · voce inesistente: it:Regolamento sull'intelligenza artificiale · en:Medical malpractice: immagine già usata da un'idea della stessa fonte"
+deep: "Un sistema può rispettare l'AI Act, cioè aver superato la verifica prevista dal regolamento, e tuttavia la responsabilità resta da accertare. La certificazione conta, ma non sostituisce la ricostruzione dei fatti: come ha funzionato nel caso concreto, quali informazioni erano disponibili, quali controlli sono stati fatti e chi lo sorvegliava. Né l'errore di un output basta a incolpare medico, struttura o fornitore: ciascuno va valutato per la propria condotta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.735Z

@@ -36,6 +36,8 @@ image:
     x: 0.47
     y: 0.3
   subject: Whitelaw Reid
+deep: Quando la logica dell'efficienza guarda un reparto solo come costo, il valore di chi vi lavora scompare dai conti. La soluzione appare allora tecnica, perché ogni problema si risolve con un macchinario in più, mentre la competenza accumulata non compare in nessuna voce. Il caso mostra che la modernizzazione può avanzare sottraendo persone, senza che nessuno decida esplicitamente di farlo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.846Z

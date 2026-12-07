@@ -20,6 +20,8 @@ quiz:
   a: Riservando le posizioni di tenure track a chi ha avuto almeno 36 mesi di contratti fuori dall'ateneo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "La regola toglie al concorso interno il vantaggio di partenza: chi entra in ruolo deve aver lavorato anche fuori, e questo sposta la selezione dal legame con l'ateneo alle esperienze accumulate altrove. Il dato che l'autore richiama, cioè l'assenza del fenomeno in Germania e nei paesi anglosassoni, suggerisce che la differenza stia nelle regole del sistema più che in una inclinazione dei singoli. Se la norma è già applicabile, il cambiamento dipende dalla volontà di attuarla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.078Z

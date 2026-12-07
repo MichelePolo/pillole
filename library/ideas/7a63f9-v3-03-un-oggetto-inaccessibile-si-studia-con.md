@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hexahedron.svg
   article: en:Hypercube
   subject: Ipercubo
+deep: Un'intuizione che non regge sulle figure a tre dimensioni può ancora funzionare se la si traduce in termini astratti. Dimensione, curvatura e topologia restano utili anche quando non c'è più nulla da disegnare, perché il loro significato si estende oltre lo spazio visibile. Così una rotazione in molte dimensioni diventa un oggetto di cui misurare distanze e buchi, e lo stesso strumento serve a leggere pesi e attivazioni interne di una rete.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.387Z

@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:International_Criminal_Court_%E2%80%93_State_Parties.svg
   article: en:International Criminal Court
   subject: Corte penale internazionale
+deep: "Le sanzioni tra Stati sono ordinaria politica estera e non violano il diritto in quanto tali. Diverso è colpire la Corte o chi vi lavora: secondo alcuni giuristi si scontrerebbe con l'obbligo di cooperare con la Corte e con il divieto di interferire nei processi internazionali. Il confine non passa quindi dalla forza della misura, ma dal bersaglio: un organo giudiziario non è un governo, e la stessa sanzione assume un significato giuridico diverso a seconda di chi colpisce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.090Z

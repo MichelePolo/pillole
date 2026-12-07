@@ -23,6 +23,8 @@ image_subjects:
   - it:Salute mentale
   - it:Cronaca nera
 image_miss: "voce senza immagine libera: it:Stigmatizzazione (scienze sociali), e immagine non adatta a tutti (Category:Bisexual community): Social_Stigma_and_Discrimination_against_Bisexuals.jpg · licenza non ammessa (Attribution): The_prevalence_of_mental_illness_is_higher_in_more_unequal_rich_countries.jpg · voce senza immagine libera: it:Cronaca (giornalismo)"
+deep: "Ogni caso di cronaca che lega un autore di violenza a un disturbo psichico consolida l'idea che malattia e pericolosità coincidano. Secondo l'autore le evidenze dicono il contrario: chi ha disturbi gravi subisce violenza molto più spesso di quanto la eserciti. Quando il dibattito cerca nella malattia un colpevole, la falsa immagine si diffonde e rende più difficile chiedere servizi e inclusione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.706Z

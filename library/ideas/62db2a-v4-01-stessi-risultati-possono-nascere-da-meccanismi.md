@@ -33,6 +33,8 @@ image:
   article: it:Estradiolo
   bg: "#ffffff"
   subject: Estradiolo
+deep: "Se due gruppi reagiscono allo stesso modo, la somiglianza osservata non dice nulla su come il risultato sia stato prodotto. Chi progetta una ricerca o una cura deve quindi chiedersi quale via biologica sta davvero percorrendo, perché due strade possono portare alla stessa memoria passando da molecole diverse. Una conseguenza pratica: un farmaco che funziona nei test comportamentali potrebbe agire attraverso un canale diverso in ciascun sesso, e questo resterebbe nascosto finché si osservano solo i risultati finali."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.878Z

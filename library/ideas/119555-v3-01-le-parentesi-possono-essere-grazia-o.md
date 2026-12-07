@@ -32,6 +32,8 @@ image:
   article: it:Parentesi
   bg: "#ffffff"
   subject: Parentesi
+deep: "Secondo Hoskins, nei casi estremi una parentesi è grazia o disgrazia per il discorso. Non conta se interrompa la frase, perché lo fa sempre, ma come: una digressione con una ragione arricchisce il testo, mentre una inserita per mancanza di idee lo appesantisce. Lo stile si misura dal modo in cui il lettore torna al filo principale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.824Z

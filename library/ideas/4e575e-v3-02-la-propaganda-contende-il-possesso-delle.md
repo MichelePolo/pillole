@@ -38,6 +38,8 @@ image:
     x: 0.67
     y: 0.84
   subject: Guerra fredda
+deep: Nelle parole più comuni, come patria, libertà e cultura, si gioca una partita di legittimità che precede le armi. Quando entrambi i governi rivendicano gli stessi termini e la stessa figura di Goethe, il controllo del linguaggio diventa un modo di possedere la memoria condivisa. Chi riesce a definire ciò che un nome significa può presentarsi come continuatore di una tradizione, anche se il proprio passato non regge un esame attento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

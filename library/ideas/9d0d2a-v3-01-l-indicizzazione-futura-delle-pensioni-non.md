@@ -24,6 +24,8 @@ image_subjects:
   - it:Pensione
   - it:Corte costituzionale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La distinzione tra importo già maturato e indicizzazione futura separa due piani: il primo resta fermo, il secondo viene deciso di volta in volta. Chi ritiene che l'adeguamento all'inflazione sia garantito per sempre trova che la norma non lo prevede. Una modifica può riguardare gli aumenti ancora da erogare senza ridurre la cifra già raggiunta, e questo chiarisce quale parte del sistema è stabile e quale è affidata alle scelte politiche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.501Z

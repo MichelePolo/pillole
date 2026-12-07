@@ -23,6 +23,8 @@ image_subjects:
   - en:Artificial neural network
   - en:Weight (machine learning)
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · en:Artificial neural network: immagine già usata da 8 idee · voce inesistente: en:Weight (machine learning)"
+deep: Secondo gli autori dell'articolo, un modello linguistico molto capace può leggere direttamente i pesi numerici di una rete neurale e ricavarne lo scopo per cui è stato addestrato. Il metodo consiste nel capire quale parte della rete calcola cosa. Per un essere umano quei numeri restano quasi illeggibili, mentre per il modello diventano un testo interpretabile. È una tesi degli autori, e va trattata come tale finché non viene verificata da altri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.686Z

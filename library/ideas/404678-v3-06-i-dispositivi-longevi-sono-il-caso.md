@@ -23,6 +23,8 @@ image_subjects:
   - it:Internet delle cose
   - en:Internet of things
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un apparato industriale o medicale può restare in funzione per quindici o vent'anni, molto più a lungo di un normale ciclo di aggiornamento dei programmi. Se la radice di fiducia che verifica il firmware non può essere sostituita, il dispositivo resta vincolato proprio nel momento in cui gli algoritmi diventano deboli. In quel caso il problema non si risolve con un aggiornamento, perché l'aggiornamento stesso dovrebbe essere verificato da una chiave ormai insicura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.700Z

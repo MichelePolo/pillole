@@ -25,6 +25,8 @@ image_subjects:
   - it:James Mirrlees
   - en:Optimal tax theory
 image_miss: "voce senza immagine libera: en:James Mirrlees, e immagine troppo piccola (190 px): Sir_James_Mirrlees.jpg · immagine troppo piccola (190 px): Sir_James_Mirrlees.jpg · voce inesistente: en:Optimal tax theory"
+deep: "Il dilemma non nasce dalla cattiva volontà del fisco ma dalla sua ignoranza: il reddito è l'unico segnale visibile, e proprio perché può cambiare con le scelte di lavoro, tassarlo spinge a lavorare meno. Ne deriva che ogni redistribuzione porta con sé una perdita di efficienza, finché restano vere le tre condizioni. Il valore del modello sta nel mostrare che la perdita non è un difetto accidentale, ma una conseguenza della struttura stessa del problema."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.538Z

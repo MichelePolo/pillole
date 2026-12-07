@@ -26,6 +26,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - it:Monopolio
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: Il nodo sta nella differenza tra proprietà e accesso. Con un libro o una pentola il diritto di usarli resta anche se il negozio chiude o cambia idea; con un servizio di IA quel diritto dura finché il fornitore lo consente. Ne deriva che l'utente non possiede lo strumento ma ne è ospite, e un monopolista può decidere prezzi e condizioni senza doverlo spiegare a nessuno.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.440Z

@@ -29,6 +29,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dry_pond.jpg
   article: it:Bacino di espansione
   subject: Bacino di espansione
+deep: "Il costo unitario scende quando si concentra la capacità in pochi invasi, perché le spese fisse si distribuiscono su un volume maggiore. Il peso degli espropri, che può salire molto più delle opere, spiega perché un bacino piccolo possa risultare molto caro per metro cubo. La scelta conta solo dove il fiume già esonda: fuori da quei punti, un grande invaso non serve alla stessa funzione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

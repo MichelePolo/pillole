@@ -20,6 +20,8 @@ quiz:
   a: Dalla prima attrazione fino alla fine della relazione, cioè in ogni fase.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: L'immagine dell'uomo che sta bene da solo è una finzione che la ricerca non regge. Se la dipendenza dal partner è più forte per gli uomini in ogni fase, dalla prima attrazione alla fine della relazione, la rottura pesa su di loro più che sull'altra persona. Il malinteso da correggere non riguarda il bisogno d'amore, che è di tutti, ma la sua intensità, che qui risulta maggiore per i maschi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

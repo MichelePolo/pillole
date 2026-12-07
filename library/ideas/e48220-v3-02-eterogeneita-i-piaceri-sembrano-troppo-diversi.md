@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Role_of_pleasure_in_hedonism.svg
   article: en:Hedonism
   subject: Edonismo
+deep: Contro le teorie fenomenali si obietta che tra i piaceri non ci sia un elemento sentito comune. Il piacere di un gioco, quello della poesia e quello di una conversazione tra amici sembrano esperienze diverse. Il dibattito resta aperto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

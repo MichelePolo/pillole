@@ -22,6 +22,8 @@ image_subjects:
   - en:Rocky II
   - en:John G. Avildsen
 image_miss: "voce senza immagine libera: en:Rocky II, e licenza non ammessa (Copyrighted): Rocky_II.png · licenza non ammessa (Public domain): John_G._Avildsen_(1986).png"
+deep: Ripetere la struttura di un film non equivale a ripeterne il senso. Un seguito che riprende scene e personaggi può passare da un'ambiguità aperta su individuo e sogno americano a una celebrazione dell'individualismo senza cambiare una sola scena. Chi giudica un sequel guardando solo la somiglianza con l'originale perde proprio lo spostamento, che sta nella regia e nel modo in cui orienta lo sguardo di chi guarda.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.817Z

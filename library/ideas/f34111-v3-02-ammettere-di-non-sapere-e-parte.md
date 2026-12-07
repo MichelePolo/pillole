@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - en:Hallucination (artificial intelligence)
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · formato non gestito (video/webm): Photoreal-train.webm"
+deep: "Dire di non sapere richiede che la risposta sia legata a una valutazione di ciò che il modello conosce, non solo a una scelta di parole. Per questo il tema tocca il modo in cui le risposte vengono generate: un silenzio prudente non basta se il sistema non distingue il noto dall'ignoto. La differenza pesa soprattutto quando l'utente non ha modo di verificare da solo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.631Z

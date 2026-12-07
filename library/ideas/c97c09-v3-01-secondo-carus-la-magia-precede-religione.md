@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Historia_Mundi_Naturalis,_Plinii_Secundi.jpg
   article: it:Magia
   subject: Magia
+deep: "Collocare la magia prima di religione e scienza significa trattarla come una tappa superata, non come una credenza parallela alle altre. Il paragone tra astrologia e astronomia mostra la logica: ciò che un tempo sembrava sapere si trasforma in conoscenza vera. L'ispirazione a Tylor e a Darwin spiega il quadro di fondo, ma la scala di progresso è proprio ciò che rende questa tesi difficile da accettare oggi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.767Z

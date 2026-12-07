@@ -20,6 +20,8 @@ quiz:
   a: "La ricerca di sé fuori dai recinti: la curiosità verso tutto ciò che sta oltre il corpo della madre, la culla, la casa e la città."
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Per Thierry Paquot il bambino è un cercatore di esterni, che si cerca fuori dal corpo materno, poi dalla culla, dalla casa, dalla classe e infine dalla città. Questo slancio verso ciò che sta oltre i recinti dice molto della natura umana. Non si esaurisce con l'età: resta negli adulti come bisogno di avventura. Il problema è che il mondo fuori dai gusci protettivi non sempre accoglie chi lo cerca."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

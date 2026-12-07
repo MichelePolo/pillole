@@ -35,6 +35,8 @@ image:
   article: en:Ethical dilemma
   bg: "#ffffff"
   subject: Dilemma morale
+deep: Trasformare una questione pubblica in due opzioni concrete, ciascuna con il proprio costo, toglie spazio alle formule vaghe. Chi sceglie deve dire quale priorità mette prima, su temi come debito o pensioni, e accettarne le conseguenze. Il metodo non indica la risposta giusta, ma porta alla luce i compromessi che altrimenti resterebbero nascosti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.965Z

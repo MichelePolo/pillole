@@ -32,6 +32,8 @@ image:
   article: it:65803 Didymos
   bg: "#000000"
   subject: 65803 Didymos
+deep: "Un corpo piccolo non deve per forza essere una roccia unica e compatta: può essere un insieme di frammenti che la gravità tiene uniti. Questo cambia il modo di leggere un urto, perché il materiale espulso non si disperde subito e continua a girare attorno al sistema. Il materiale rimasto in orbita dopo l'impatto diventa così una traccia della struttura interna, perché mostra come i frammenti restano legati tra loro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.149Z

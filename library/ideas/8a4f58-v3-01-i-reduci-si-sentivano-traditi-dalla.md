@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CivilWarUSAColl.png
   article: it:Guerra civile americana
   subject: Guerra civile americana
+deep: Chi tornava dalla guerra trovava un Paese disposto a celebrarlo nei discorsi ma restio a sostenerlo nella vita quotidiana. Per questi uomini il clima di riconciliazione del Nord sembrava cancellare il valore dei sacrifici compiuti, e la loro rabbia nasceva da un affronto a ciò che avevano vissuto. Lo storico Brian Matthew Jordan mostra quindi che il risentimento toccava il senso stesso dell'esperienza, non solo i bisogni materiali.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.000Z

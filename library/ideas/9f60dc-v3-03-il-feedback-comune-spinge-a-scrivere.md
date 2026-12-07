@@ -34,6 +34,8 @@ image:
     x: 0.5
     y: 0.34
   subject: Scrittura
+deep: "Chi chiede a un collega di rileggere un testo spesso cerca conferma del proprio stile, e così il testo finisce per somigliare a chi lo corregge. Il rischio è doppio: si perdono le voci diverse e si trascurano i difetti di costruzione, che non si vedono a livello di frase. Un giudizio buono si riconosce da come la stessa persona valuta i testi degli altri, perché mostra se distingue ciò che funziona da ciò che è semplicemente lontano dal suo gusto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.091Z

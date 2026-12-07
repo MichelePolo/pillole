@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Clinton_Monument_Brookwood_2016.jpg
   article: en:Brookwood Cemetery
   subject: Brookwood Cemetery
+deep: La sepoltura fuori dal controllo della Chiesa cambia chi decide come si muore e come si viene ricordati. Un cimitero privato che accoglie persone di ogni fede rende visibile una scelta che prima era impensabile. La sezione per gli zoroastriani a Brookwood è un dettaglio concreto di questa apertura. Secondo l'autore, il progetto minava l'autorità ecclesiastica anche senza dichiararlo, e la morte passava a un'impresa privata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

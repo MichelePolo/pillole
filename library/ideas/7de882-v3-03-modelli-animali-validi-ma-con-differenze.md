@@ -33,6 +33,8 @@ image:
   article: it:Mus musculus
   bg: "#ffffff"
   subject: Mus musculus
+deep: Se topi e primati condividono l'architettura molecolare di base, un risultato ottenuto sul topo ha un senso di partenza anche per noi. Ma la stessa popolazione neuronale può occupare una zona diversa del cervello, e i geni possono essere più o meno attivi da una specie all'altra. Il modello animale diventa così uno strumento da usare con una verifica specifica per ogni conclusione che si vuole portare all'uomo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

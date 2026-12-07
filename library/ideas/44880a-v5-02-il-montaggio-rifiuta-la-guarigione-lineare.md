@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Film editing
 image_miss: "en:Film editing: immagine già usata da 3 idee"
+deep: Se le scene si susseguono fuori ordine, il trauma non ha una data di fine che l'autore possa indicare. Il passato che ritorna dentro le prove teatrali e i pranzi di famiglia impedisce di leggere il disagio come una fase conclusa. Chi cerca nel film un progresso netto si trova davanti a una sofferenza che resta presente nella struttura stessa, più che nei singoli momenti raccontati.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.265Z

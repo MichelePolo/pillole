@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Growth_rings2.JPG
   article: it:Anello di accrescimento
   subject: Anello di accrescimento
+deep: Per ricostruire El Niño prima dell'Ottocento non si dispone di misure dirette, quindi si lavora su tracce indirette. Da un lato ci sono le fonti umane, come diari di bordo, reperti archeologici e tradizioni orali, che registrano attività sensibili al tempo. Dall'altro ci sono gli archivi naturali, come gli anelli degli alberi e gli strati dei coralli, che reagiscono alle condizioni del Pacifico. Le ricostruzioni che ne risultano restano incerte, ma servono a leggere tendenze e cause probabili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.188Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:HarrisCoJuvenileDetentionCenter.JPG
   article: en:Youth detention center
   subject: Carcere minorile
+deep: "Se la detenzione in adolescenza favorisce depressione, stress post-traumatico e dipendenze, la misura non può essere giudicata solo dalla sicurezza immediata. Il dato sulla recidiva è il più scomodo: tassi più alti rispetto ai programmi di comunità, anche per reati violenti. La conseguenza è che l'istituzione rischia di rafforzare il problema che dovrebbe contenere. Gli autori presentano questa come la conclusione convergente delle ricerche che citano."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.464Z

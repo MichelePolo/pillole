@@ -25,6 +25,8 @@ image_subjects:
   - en:Homotopy type theory
   - en:Vladimir Voevodsky
 image_miss: "voce senza immagine libera: en:Univalent foundations · immagine troppo piccola (300 px): Hott_book_cover.png · immagine troppo piccola (260 px): VladimirVoevodsky.jpg"
+deep: Se l'equivalenza tra tipi coincide con l'uguaglianza, la teoria non può distinguere due strutture che si possono trasportare l'una nell'altra. Ciò che vale per una vale quindi per ogni struttura isomorfa, e la trasposizione delle proprietà diventa una conseguenza delle regole formali. Il principio estende l'estensionalità dalle proposizioni agli insiemi e toglie alla trasposizione lo statuto di ipotesi aggiuntiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.141Z

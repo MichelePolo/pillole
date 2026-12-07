@@ -34,6 +34,8 @@ image:
     x: 0.52
     y: 0.22
   subject: Marco Aurelio
+deep: "Il gesto non cambia: cambia la misura con cui lo si compie. Chi rimanda una decisione o liquida una conversazione con fretta tratta quel momento come uno dei tanti, e così ne perde la cura. Pensare all'ultimo atto significa dare peso a ciò che si ha davanti, senza aspettare un tempo migliore che potrebbe non arrivare. Il criterio riguarda la qualità dell'azione, non la sua durata."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

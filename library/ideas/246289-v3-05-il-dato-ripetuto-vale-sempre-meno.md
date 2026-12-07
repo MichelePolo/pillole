@@ -25,6 +25,8 @@ image_subjects:
   - en:Deep learning
   - en:Machine learning
 image_miss: "voce senza immagine libera: en:Power law, e voce senza immagine libera: it:Legge di potenza · en:Deep learning: immagine già usata da un'idea della stessa fonte · en:Machine learning: immagine già usata da 14 idee"
+deep: "La perdita di valore non è lineare: il primo passaggio sul dato è il più utile, poi ogni ripetizione rende un po' meno della precedente. Modellare questo calo con una curva esponenziale verso un limite spiega perché aggiungere epoche non compensa la scarsità di dati unici. La ripetizione può anche far peggiorare il loss a metà del percorso, prima di una ripresa. Quando i dati unici sono pochi, la quantità di addestramento smette di essere la leva principale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

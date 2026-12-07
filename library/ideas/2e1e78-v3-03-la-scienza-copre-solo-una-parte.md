@@ -34,6 +34,8 @@ image:
     x: 0.54
     y: 0.31
   subject: Werner Karl Heisenberg
+deep: Quando un concetto scientifico copre solo una porzione del reale, la conseguenza pratica riguarda chi lo applica. Una linea guida descrive la media dei casi, non il singolo individuo, e il medico che ricorda questo limite resta più attento alle eccezioni e ai sintomi che non rientrano nello schema. Il dubbio, in questo senso, funziona come uno strumento di lavoro più che come un'esitazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.750Z

@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NIEdot362.jpg
   article: en:Astrophysics
   subject: Astrofisica
+deep: "La relatività generale ha trasformato il cielo in un luogo dove verificare teorie sulla gravità e sulla struttura dello spazio-tempo. Materia ed energia oscure, scoperte attraverso le osservazioni astronomiche, mostrano che il laboratorio celeste può mettere in crisi la fisica stessa. Il nome astrofisica segnala questa subordinazione: lo studio del cielo viene letto in funzione delle leggi fondamentali, e il termine più antico ne esce ridimensionato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

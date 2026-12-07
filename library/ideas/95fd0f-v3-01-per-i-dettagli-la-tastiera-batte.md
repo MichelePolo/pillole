@@ -20,6 +20,8 @@ quiz:
   a: Perché incollare esempi, errori o evidenziare il codice comunica meglio di quanto si possa fare a parole.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il punto pratico riguarda il passaggio dalla descrizione generale alla correzione puntuale: a voce si indica una direzione, ma un errore preciso richiede un riferimento visibile. Il metodo più efficace è alternare i mezzi, lasciando alla parola l'orientamento e affidando a testo e puntamento ciò che va definito con esattezza. Il ragionamento vale per chiunque comunichi con strumenti simili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.764Z

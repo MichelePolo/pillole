@@ -33,6 +33,8 @@ image:
   article: en:Printing press
   bg: "#ffffff"
   subject: Torchio tipografico
+deep: Una tecnica si afferma in fretta quando è nettamente migliore di quelle che sostituisce, e la stampa lo mostra bene. Già nel 1480 erano presenti circa 110 macchine nel continente, 50 delle quali in Italia. In appena cinquant'anni furono stampati circa 30 000 titoli. La rapidità indica un bisogno di libri più economici e numerosi già esistente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.128Z

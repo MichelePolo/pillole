@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg
   article: it:Shanghai
   subject: Shanghai
+deep: "Il prestigio di una figura dipende dal sistema di valori che la sostiene. Quando il denaro diventa il criterio principale, la relazione fondata su doni e status perde senso, e con essa il fascino di chi la incarnava. Il caso di Shanghai mostra come un cambiamento economico possa svalutare un ruolo sociale senza cancellarlo: la domanda cresce, ma la figura che prima dava lustro viene sostituita da un'offerta più accessibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.436Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Key size
   - en:Brute-force attack
 image_miss: "voce senza immagine libera: en:Key size, e voce senza immagine libera: it:Dimensione della chiave · voce senza immagine libera: en:Brute-force attack"
+deep: Tradurre un numero di bit in energia trasforma una grandezza astratta in qualcosa che si può immaginare. Quando lo sforzo viene espresso come quantità di energia, due livelli di sicurezza si possono confrontare in base a ciò che servirebbe per realizzarli, non soltanto in base a una cifra. Così la distanza tra un sistema e la portata di un attacco diventa visibile anche a chi non lavora di calcoli.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.324Z

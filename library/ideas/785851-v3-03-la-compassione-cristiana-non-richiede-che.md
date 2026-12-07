@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg
   article: en:The Return of the Prodigal Son (Rembrandt)
   subject: Ritorno del figliol prodigo
+deep: "Nel dramma greco la pietà regge su due condizioni: la vittima non merita il male, e chi guarda potrebbe trovarsi nello stesso posto. La parabola del figlio prodigo mostra che la compassione cristiana può prescindere da entrambe. Il padre compatisce sapendo che il figlio se l'è meritata, perché il suo gesto nasce dalla grazia e non dalla giustizia che retribuisce. Da qui una differenza netta tra le due forme di compassione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.337Z

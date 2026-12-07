@@ -35,6 +35,8 @@ image:
     x: 0.45
     y: 0.28
   subject: Elisabetta Sirani
+deep: "Quando un soggetto sacro indossa un copricapo che il pubblico riconosce dalla vita quotidiana, la distanza tra la devozione e la strada si accorcia. Il dettaglio non è un vezzo decorativo: lo spettatore incontra la Vergine in un abbigliamento della propria terra. Conta anche la sovrapposizione di tempi, perché un elemento contemporaneo convive con un motivo antichissimo e lo rinnova senza cancellarlo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.887Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Cyclic redundancy check
   - en:Checksum
 image_miss: "voce senza immagine libera: en:Cyclic redundancy check, e voce senza immagine libera: it:Cyclic redundancy check · en:Checksum: immagine già usata da un'idea della stessa fonte"
+deep: "Un unico checksum per il file trasferisce il rischio dalla riga al documento intero. Ogni modifica estranea, anche una riga in fondo, obbliga l'agente a rileggere e riprovare, e il tempo speso in questi cicli può annullare il risparmio di token. La scelta dipende da quanto spesso il file cambia mentre l'agente lavora: se cambia poco, il conto torna; se cambia molto, le etichette per riga diventano la strada meno costosa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

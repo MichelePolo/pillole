@@ -36,6 +36,8 @@ image:
     x: 0.45
     y: 0.49
   subject: John C. Reynolds
+deep: Se un tipo è una disciplina sintattica, il suo effetto pratico è escludere dal linguaggio le domande sulla costruzione interna degli oggetti. Nella teoria degli insiemi l'appartenenza è un dato, e una proprietà come contenere lo zero può cambiare tra strutture equivalenti. Il vincolo di astrazione non è una rinuncia arbitraria, ma la condizione che rende un enunciato indipendente dalla scelta di rappresentazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.142Z

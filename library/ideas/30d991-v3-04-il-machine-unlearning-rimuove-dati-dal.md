@@ -22,6 +22,8 @@ image_subjects:
   - en:Machine unlearning
   - en:Right to be forgotten
 image_miss: "voce senza immagine libera: en:Machine unlearning · voce senza immagine libera: en:Right to be forgotten, e voce senza immagine libera: it:Diritto all'oblio"
+deep: "Il blocco delle risposte lascia il modello con la conoscenza intatta e cambia solo ciò che dice all'esterno. Il machine unlearning cerca invece di eliminare dal modello addestrato le tracce di dati specifici, senza degradarne le prestazioni. Il campo nasce nell'intelligenza artificiale e, secondo la tesi presentata, è ancora agli inizi: efficienza, affidabilità e possibilità di verificare che il dato sia davvero sparito restano questioni aperte. Per una richiesta di oblio potrebbe comunque essere un modo più adeguato di agire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.940Z

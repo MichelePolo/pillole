@@ -23,6 +23,8 @@ image_subjects:
   - en:Mixture of experts
   - en:Perplexity
 image_miss: "voce senza immagine libera: en:Ensemble learning, e voce senza immagine libera: it:Apprendimento d'insieme · voce senza immagine libera: en:Mixture of experts, e voce senza immagine libera: it:Mistura di esperti · voce senza immagine libera: en:Perplexity, e voce senza immagine libera: it:Perplessità"
+deep: "Far collaborare modelli diversi non richiede che usino lo stesso vocabolario: anche con lessici differenti la risposta può essere scelta confrontando la sicurezza di ciascuno. Il valore dell'insieme sta nel fatto che ogni modello ha una propria visione di cosa viene dopo, quindi le risposte non dipendono da un solo punto di vista. Combinare i logit prima del campionamento sposta la fusione a un livello più fine della semplice scelta finale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.568Z

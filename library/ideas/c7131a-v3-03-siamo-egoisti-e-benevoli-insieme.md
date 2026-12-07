@@ -35,6 +35,8 @@ image:
     x: 0.49
     y: 0.33
   subject: David Hume
+deep: Un'osservazione così semplice cambia il modo di pensare le istituzioni. Se la benevolenza è reale ma ristretta a cerchie vicine, la collaborazione tra sconosciuti non può reggersi sulla buona volontà spontanea. Servono regole che coprano chi non conosciamo, perché il legame affettivo da solo non arriva così lontano. La condizione umana senza società organizzata, così letta, non è una guerra permanente, ma nemmeno una comunità spontaneamente armoniosa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.600Z

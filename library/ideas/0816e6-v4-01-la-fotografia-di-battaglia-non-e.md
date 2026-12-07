@@ -36,6 +36,8 @@ image:
     x: 0.63
     y: 0.39
   subject: Letizia Battaglia
+deep: La fotografia di Battaglia non è mai un gesto neutro, perché chi scatta fa parte della scena. Con i vivi la presenza della fotografa può provocare gesti e reazioni; con i morti contribuisce a stabilire il modo in cui la morte viene mostrata e guardata. Ne deriva che la testimonianza include anche chi la produce, e il reportage diventa una questione di forma oltre che di documento.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.257Z

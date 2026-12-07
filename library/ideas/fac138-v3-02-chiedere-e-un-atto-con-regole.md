@@ -22,6 +22,8 @@ image_subjects:
   - it:Domanda
   - en:Question
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se domandare è governato da norme, chi chiede qualcosa che già sa o che non vuole sentirsi rispondere infrange un vincolo, e non si limita a usare male una forma grammaticale. Da qui nasce la distinzione tra domanda retorica, domanda di cortesia e domanda genuina: la differenza non sta nella forma della frase ma nelle attese che l'atto fa scattare. Se la tesi dei teorici regge, anche il tono con cui chiediamo obbedisce a regole che nessuno ha mai scritto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.922Z

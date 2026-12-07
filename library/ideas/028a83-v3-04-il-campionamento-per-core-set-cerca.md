@@ -25,6 +25,8 @@ image_subjects:
   - it:Apprendimento automatico
   - it:Insieme di dati
 image_miss: "voce senza immagine libera: en:Coreset · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Insieme di dati"
+deep: Qui la selezione non guarda quali esempi confondono il modello, ma quali punti coprono bene la varietà del dataset. Un buon sottoinsieme deve somigliare all'insieme completo, così che il modello addestrato sul primo si comporti come quello addestrato sul secondo. Il problema è difficile da risolvere con precisione, e si ricorre a un approccio greedy. Con poche classi funziona, ma quando crescono classi o dimensioni la copertura perde efficacia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.410Z

@@ -30,6 +30,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Desserts.jpg
   article: it:Dessert
   subject: Dessert
+deep: "Con interventi minimi, come qualche stecchino, un po' di carta e una glassa, un frutto può cambiare identità e diventare un animale riconoscibile. La conseguenza è che la distinzione tra materia prima e oggetto finito dipende dal modo in cui gli elementi vengono disposti più che dalla loro sostanza. Lo stesso principio regge fuori dalla cucina: un materiale modesto può essere riorganizzato in forme molto diverse, purché si cerchi una combinazione nuova."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.195Z

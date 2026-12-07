@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg
   article: en:Parallel computing
   subject: Calcolo parallelo
+deep: "Senza microbatch, la pipeline sarebbe una catena di attese in cui ogni stadio aspetta quello precedente. Dividere il minibatch permette agli stadi di lavorare su pezzi diversi nello stesso momento, e la bolla di inattività diminuisce quando i microbatch superano di molto le partizioni. Il vantaggio non è gratuito: la comunicazione tra macchine e la sincronizzazione dei gradienti restano costi da pagare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.095Z

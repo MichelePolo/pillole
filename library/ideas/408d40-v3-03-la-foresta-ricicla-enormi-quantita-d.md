@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg
   article: it:Amazzonia
   subject: Amazzonia
+deep: L'evapotraspirazione fa sì che la foresta restituisca all'atmosfera enormi quantità d'acqua, e il ricercatore Antonio Nobre ha reso popolare la stima di circa venti miliardi di tonnellate al giorno. Quel vapore alimenta i fiumi volanti, che portano piogge fino al Brasile meridionale, al Paraguay e al nord dell'Argentina. Ne segue che abbattere la foresta altera il ciclo delle piogge anche molto lontano da essa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.322Z

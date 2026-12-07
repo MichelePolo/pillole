@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
   article: it:Rete elettrica
   subject: Rete elettrica
+deep: Le batterie funzionano bene quando la differenza da colmare dura qualche ora, come tra il pomeriggio solare e la sera. Se il deficit si prolunga per giorni o settimane, la capacità accumulata non basta più e il ragionamento cambia. Secondo la tesi dell'autore, un investimento in accumuli affianca la generazione programmabile sul breve periodo, senza sostituirla del tutto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.799Z

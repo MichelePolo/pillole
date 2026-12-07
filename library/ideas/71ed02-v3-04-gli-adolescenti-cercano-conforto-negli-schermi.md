@@ -34,6 +34,8 @@ image:
   article: en:Chatbot
   bg: "#23272a"
   subject: Chat bot
+deep: Quando la solitudine pesa, una richiesta di aiuto può finire davanti a un assistente artificiale invece che davanti a una persona. Il fenomeno si lega a un senso di solitudine in crescita e alla sensazione di non essere ascoltati in famiglia, cioè proprio dove l'ascolto dovrebbe essere più naturale. Un algoritmo risponde, ma non può sostituire l'attenzione di chi ti conosce e ti guarda in faccia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.383Z

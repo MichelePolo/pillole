@@ -24,6 +24,8 @@ image_subjects:
   - it:Centro Studi e Archivio della Comunicazione
   - it:Arturo Carlo Quintavalle
 image_miss: "voce inesistente: it:Centro Studi e Archivio della Comunicazione · voce senza immagine libera: it:Arturo Carlo Quintavalle, e voce senza immagine libera: en:Arturo Quintavalle"
+deep: Considerare la fotografia parte di un sistema di comunicazione cambia la domanda da porre. Invece di chiedersi chi ha scattato, ci si chiede dove l'immagine è circolata, come è stata conservata e a quale pubblico si è rivolta. Il Centro di Parma, sotto la guida di Arturo Carlo Quintavalle, ha fatto di questo sguardo il proprio metodo, unendo storia dell'arte, archivio e pratica. Ne deriva un'attenzione ai documenti della vita culturale più che ai capolavori isolati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.944Z

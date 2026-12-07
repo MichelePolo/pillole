@@ -23,6 +23,8 @@ warnings:
   - titolo di 11 parole (max 8)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando una misura viene presentata come buon senso, la discussione si chiude prima di cominciare, perché dissentire sembra una mancanza di ragionevolezza. La forza di questa formula sta nell'autorità sociale che porta con sé: non dimostra nulla, ma pesa. Il confronto scivola così verso un terreno più simile alla fede che alla politica, dove le proposte più dure, come la deportazione, diventano difficili da mettere in discussione. Per riportarle sul piano politico e morale serve prima dare un nome al meccanismo."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.945Z

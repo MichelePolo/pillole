@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.39
   subject: Computer literacy
+deep: "Chi usa un programma per anni finisce per non accorgersi di queste manovre, che diventano gesti automatici. Il loro valore sta nel fatto che nessun manuale le elenca: si imparano osservando, sbagliando e ricordando, e chi le possiede lavora senza intoppi dove altri si bloccano. Se la competenza si misurasse solo dalle funzioni conosciute, questo sapere resterebbe invisibile, pur pesando sul lavoro quotidiano di chi scrive documenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.541Z

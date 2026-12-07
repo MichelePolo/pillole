@@ -24,6 +24,8 @@ image_subjects:
   - it:Prima guerra mondiale
   - it:Soldato
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "Nel dramma di Civica il soldato francese scopre che il nemico ucciso era un musicista, con una vita, una fidanzata e dei genitori, quando ormai è morto. Per l'autrice lo schema torna in molte storie di guerra: la pace c'è stata per un attimo, ma non è stata trattenuta. Riconoscere l'altro dopo la violenza non salva nessuno. Il valore del riconoscimento dipende dal suo tempo, prima ancora che dal suo contenuto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.958Z

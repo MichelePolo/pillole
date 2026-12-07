@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Large language model
 image_miss: "en:Large language model: immagine già usata da 58 idee"
+deep: "Un token che non porta parole, usato come pausa, può migliorare le prestazioni semplicemente perché offre al modello più calcolo. Ne discende che una parte del vantaggio non sta nel ragionamento scritto, ma nel tempo di elaborazione in sé. Il beneficio però non è automatico: il modello deve essere addestrato con quei token, e il risultato cambia a seconda del compito."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.418Z

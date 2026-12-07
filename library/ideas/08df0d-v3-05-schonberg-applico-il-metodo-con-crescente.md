@@ -25,6 +25,8 @@ image_subjects:
   - it:Arnold Schönberg
   - en:Twelve-tone technique
 image_miss: "it:Dodecafonia: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Attribution): Arnold_Schoenberg_la_1948.jpg · licenza non ammessa (Attribution): Arnold_Schoenberg_la_1948.jpg"
+deep: "Schönberg non passò al metodo dodecafonico in un colpo solo: prima lo usò in parte, poi in modo completo, e nei lavori seguenti la rigidità della tecnica si allentò. Berg e Webern offrono due modi diversi di praticarla, uno più libero e l'altro più severo. Il passo successivo, la serialità integrale, estese il principio seriale anche alla durata e al timbro, e nacque proprio da questa diversità di approcci."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.929Z

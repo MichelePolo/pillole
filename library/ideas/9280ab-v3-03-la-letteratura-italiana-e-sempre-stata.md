@@ -36,6 +36,8 @@ image:
     x: 0.5
     y: 0.53
   subject: Andrea Camilleri
+deep: Pensare la letteratura italiana come un blocco omogeneo non regge davanti a testi che mescolano lingue diverse. Il latino di Folengo, il dialetto in parte inventato di Camilleri e l'inglese nelle pagine di Fenoglio mostrano una tradizione fatta di passaggi più che di confini. Ne deriva che la purezza nazionale è un criterio inadatto a descriverla, mentre la capacità di ricombinare forme e linguaggi appare il tratto che ne regge la continuità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.888Z

@@ -34,6 +34,8 @@ image:
     x: 0.46
     y: 0.35
   subject: Pragmatismo
+deep: "Secondo Harvey Cormier, citato dall'autore, la verità si misura sul funzionare reale, non su ciò che sembra utile a una persona in un dato momento. Il caso dei modelli atomici mostra la conseguenza: un modello era vero mentre funzionava, e cessa di esserlo quando nuove prove lo rendono inadeguato. Questo sposta la domanda. Per sapere se un modello attuale sia vero, bisogna chiedersi se stia funzionando, non se sia comodo o convincente per chi lo usa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.889Z

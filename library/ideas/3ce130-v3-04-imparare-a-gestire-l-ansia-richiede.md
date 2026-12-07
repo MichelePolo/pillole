@@ -22,6 +22,8 @@ image_subjects:
   - en:Anxiety disorder
   - en:Psychotherapy
 image_miss: "en:Anxiety disorder: immagine già usata da un'idea della stessa fonte · en:Psychotherapy: immagine già usata da 6 idee"
+deep: Un percorso misurato in mesi cambia le aspettative con cui si affronta un disagio. Chi si aspetta una svolta in pochi giorni interpreta ogni ricaduta come un fallimento, e può smettere proprio quando il progresso sta avvenendo. Il recupero a saliscendi significa che una settimana peggiore non cancella quelle precedenti, e che la durata del problema non decide da sola se si potrà migliorare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.740Z

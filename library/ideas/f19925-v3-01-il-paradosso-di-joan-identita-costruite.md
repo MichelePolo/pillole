@@ -33,6 +33,8 @@ image:
     x: 0.52
     y: 0.42
   subject: Margaret Atwood
+deep: "Ogni nuovo nome porta con sé un passato di ricambio, e la fuga dalle responsabilità diventa un'abitudine più che un gesto isolato. Cambiare identità, però, non cambia ciò che si porta dentro: la protagonista ritrova sempre lo stesso peso davanti a sé. Il romanzo mostra così come le versioni di sé offerte agli altri possano diventare una cella, se servono soltanto a non guardare il passato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

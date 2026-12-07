@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:All-domain_Anomaly_Resolution_Office_AARO_Logo.png
   article: en:All-domain Anomaly Resolution Office
   subject: All-domain Anomaly Resolution Office
+deep: L'espressione oggetto volante non identificato descrive soltanto un fenomeno di natura ignota, e non dice nulla sulla sua origine. Confondere il significato letterale con l'ipotesi extraterrestre trasforma un'ammissione di ignoranza in una rivelazione. Il rischio concreto è cercare segreti dove mancano prove, perché il termine suggerisce un mistero che i dati non documentano.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.099Z

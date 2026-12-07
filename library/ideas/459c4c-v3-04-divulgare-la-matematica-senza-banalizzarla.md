@@ -20,6 +20,8 @@ quiz:
   a: Semplificare significa rendere accessibile l'idea senza perderne il nucleo; banalizzare significa svuotarla fino a renderla falsa o insignificante.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Una divulgazione che si ferma ai concetti più semplici lascia il pubblico con un'idea incompleta della matematica. Metafore, parafrasi e uno schema generale permettono invece di far arrivare il nucleo di un'idea profonda senza spiegare ogni dettaglio. Il rischio da evitare è semplificare fino a svuotarla, mentre raccontare storia e personaggi aiuta a capire perché una strada ha prevalso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.545Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Graphics processing unit
   - en:Large language model
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Nella sicurezza futura, secondo l'autore, conteranno più la qualità dei modelli e la rapidità di accesso che il numero di GPU. Un modello forte separa un difetto reale dalla somiglianza con bug noti, mentre uno debole riconosce schemi nel codice sospetto. Per chi difende un sistema, disporre di modelli migliori e reperibili in fretta pesa più che moltiplicare le esecuzioni. Conta la comprensione, non la quantità di calcolo.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.462Z

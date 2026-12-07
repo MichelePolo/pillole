@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Algorithmic bias
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Un modello non è uno specchio neutro: assorbe libri, fotografie e testi scritti da persone, e nel processo può accentuare ciò che in quei materiali è già sbilanciato. Da qui la necessità di misurare i pregiudizi prima di intervenire, perché senza una misura non si sa nemmeno quale correzione servirebbe. Il problema nasce dai dati, ma si vede nei risultati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.644Z

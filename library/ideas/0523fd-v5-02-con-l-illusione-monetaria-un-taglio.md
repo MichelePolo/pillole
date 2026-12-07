@@ -26,6 +26,8 @@ image_subjects:
   - it:Pensione
   - it:Economia
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: Un importo nominale resta uguale a se stesso, mentre il suo potere d'acquisto cambia con i prezzi. Se la rivalutazione delle pensioni è inferiore all'inflazione, l'assegno sale sulla carta ma compra di meno, e la differenza si accumula ogni anno. Il pensionato vede una cifra più alta sul cedolino e fatica a notare la perdita, che invece è reale e continua.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.403Z

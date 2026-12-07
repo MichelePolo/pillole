@@ -35,6 +35,8 @@ image:
     x: 0.36
     y: 0.22
   subject: Daniel Kahneman
+deep: "La tesi sposta l'investimento dal solo addestramento al momento in cui il modello risponde. Il rimando al Sistema 1 e al Sistema 2 di Kahneman aiuta a capirne il senso: la risposta immediata è rapida, quella deliberata costa di più. Concedere più calcolo ai problemi difficili significa che la quantità di lavoro può crescere con la complessità, per esempio allungando la catena di ragionamento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.416Z

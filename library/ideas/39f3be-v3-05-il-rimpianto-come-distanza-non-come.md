@@ -24,6 +24,8 @@ image_subjects:
   - it:Kazuo Ishiguro
   - en:Kazuo Ishiguro
 image_miss: "it:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte · en:Kazuo Ishiguro: immagine già usata da un'idea della stessa fonte"
+deep: "Non è stato un soffio a far perdere l'amore ai personaggi di Ishiguro: secondo l'autrice della recensione, non lo hanno mancato di secondi, ma di miglia. La distanza nasce dalle scelte già compiute, non da un caso sfortunato. I protagonisti vivono dentro una finzione fragile e tenace, quella di avere il controllo del proprio destino, e il rimpianto è ciò che resta quando quella finzione cade."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.443Z

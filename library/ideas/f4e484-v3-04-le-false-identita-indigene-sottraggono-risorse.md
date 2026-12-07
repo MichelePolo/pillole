@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Native Americans in the United States
 image_miss: "en:Native Americans in the United States: immagine già usata da un'idea della stessa fonte"
+deep: "Un finanziamento destinato a una comunità ha beneficiari precisi, e ogni posto occupato da chi non ne fa parte lo sottrae a chi ne avrebbe diritto. Il torto non si ferma al singolo bando: quando le frodi diventano visibili, anche le organizzazioni che lavorano davvero con i nativi devono dimostrare la propria legittimità, e la fiducia si consuma in tutto il settore. Il danno ha così una dimensione collettiva oltre a quella economica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.140Z

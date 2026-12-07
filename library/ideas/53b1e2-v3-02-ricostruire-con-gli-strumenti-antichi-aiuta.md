@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp
   article: en:Antikythera mechanism
   subject: Macchina di Anticitera
+deep: Rifare un oggetto antico con le stesse tecniche è un modo per verificare le ipotesi, non solo per illustrarle. Se la precisione di quei componenti non si riproduce con utensili tradizionali, l'ipotesi sugli artigiani va corretta. Il lavoro sul meccanismo di Antikythera trasforma così una teoria sul passato in una prova materiale, con la quale ogni affermazione storica si confronta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.829Z

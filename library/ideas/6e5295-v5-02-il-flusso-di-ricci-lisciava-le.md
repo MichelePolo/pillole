@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ricci_flow.png
   article: en:Ricci flow
   subject: Ricci flow
+deep: "Il comportamento del flusso somiglia a quello del calore: come il calore si distribuisce in un corpo, la curvatura si distribuisce nello spazio, fino a lisciare la forma. Il dettaglio decisivo è che in tre dimensioni il processo può produrre singolarità, punti in cui la lisciatura si interrompe. Il metodo procede quindi per gradi e può inciampare proprio dove servirebbe di più."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.216Z

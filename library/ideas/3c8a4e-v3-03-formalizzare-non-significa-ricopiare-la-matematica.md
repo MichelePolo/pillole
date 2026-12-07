@@ -34,6 +34,8 @@ image:
   article: en:Classification of finite simple groups
   bg: "#ffffff"
   subject: Classificazione dei gruppi semplici finiti
+deep: Tradurre una dimostrazione in linguaggio formale fa emergere lacune, ipotesi sottintese e passaggi da giustificare, e può suggerire risultati o semplificazioni nuove. Nel caso della classificazione, il tentativo ha individuato un passaggio problematico nell'Unbalanced Group Theorem, ha portato a un percorso alternativo, e una strada più breve è stata poi trovata dagli esseri umani.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.729Z

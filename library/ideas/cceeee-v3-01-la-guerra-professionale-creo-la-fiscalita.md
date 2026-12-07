@@ -34,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Urs_Graf_001.jpg
   article: it:Urs Graf
   subject: Urs Graf
+deep: Un esercito stipendiato in modo continuo richiede entrate regolari anche in tempo di pace, e questo spinge a costruire imposte, prestiti e apparati amministrativi. Ne segue che la storia della fiscalità non si capisce senza guardare alla competizione militare. Lo stato moderno, in questa lettura, deve la sua struttura finanziaria alla necessità di pagare soldati a lungo termine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

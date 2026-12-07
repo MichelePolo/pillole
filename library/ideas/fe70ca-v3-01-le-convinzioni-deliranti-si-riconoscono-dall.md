@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Delusion
 image_miss: "voce senza immagine libera: en:Delusion, e voce senza immagine libera: it:Delirio"
+deep: Nel giudicare una convinzione, il criterio decisivo è l'effetto che produce sulla vita di chi la sostiene, e non il suo grado di verità. Una credenza può essere falsa e condivisa senza che nessuno parli di delirio, mentre una credenza insolita diventa un problema quando occupa i pensieri, resiste alle altre spiegazioni e guida le scelte. Questo sposta la domanda dal contenuto alla funzione che la convinzione ha nella persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.141Z

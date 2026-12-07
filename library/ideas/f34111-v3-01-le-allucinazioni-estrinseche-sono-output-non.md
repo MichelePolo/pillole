@@ -23,6 +23,8 @@ image_subjects:
   - en:Hallucination (artificial intelligence)
   - en:Large language model
 image_miss: "formato non gestito (video/webm): Photoreal-train.webm · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Separare le allucinazioni estrinseche dagli altri errori cambia il modo di intervenire. Se il problema è un'invenzione non radicata né nel contesto né nel sapere generale, la cura non è la stessa di un errore di calcolo o di una citazione sbagliata da una fonte fornita. Chi progetta un rimedio deve prima sapere quale tipo di errore sta combattendo, altrimenti rischia di correggere il sintomo sbagliato e di lasciare intatta la causa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.630Z

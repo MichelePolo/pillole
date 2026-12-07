@@ -25,6 +25,8 @@ image_subjects:
   - it:New Mexico
   - it:Stati Uniti d'America
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una retorica contro gli immigrati può portare voti anche quando il provvedimento ha scarso effetto reale. Il blocco al confine, presentato come difesa da un'invasione, ha ottenuto un forte sostegno pubblico senza cambiare in modo concreto il lavoro agricolo o i sussidi. Il vantaggio politico è rimasto reale anche così: il governatore che l'aveva promosso è poi entrato al Senato degli Stati Uniti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.355Z

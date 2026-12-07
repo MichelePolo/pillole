@@ -23,6 +23,8 @@ image_subjects:
   - en:Paris Agreement
   - it:Cambiamento climatico
 image_miss: "pagina di disambiguazione: it:Accordo di Parigi · en:Paris Agreement: immagine già usata da un'idea della stessa fonte · it:Cambiamento climatico: immagine già usata da 3 idee"
+deep: "Quando una parte del piano dipende da fondi che non sono ancora arrivati, il taglio ambizioso resta sulla carta e quello minimo diventa il dato reale. Così il clima entra nei bilanci dei governi: ogni tonnellata in meno richiede un trasferimento di risorse che qualcun altro deve decidere di versare. Il meccanismo rende visibile un legame che i dibattiti sulle emissioni spesso lasciano nel vago."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.981Z

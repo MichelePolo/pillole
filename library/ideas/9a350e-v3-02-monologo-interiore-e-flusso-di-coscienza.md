@@ -24,6 +24,8 @@ image_subjects:
   - it:Monologo interiore
   - en:Interior monologue
 image_miss: "voce senza immagine libera: it:Flusso di coscienza, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: it:Monologo interiore, e voce senza immagine libera: en:Stream of consciousness · voce senza immagine libera: en:Stream of consciousness, e voce senza immagine libera: it:Flusso di coscienza"
+deep: Monologo interiore e flusso di coscienza vengono spesso usati come sinonimi, ma la distinzione dei narratologi li separa. Il monologo interiore svolge pensieri senza legami sintattici e senza interlocutore, come se il personaggio parlasse tra sé. Il flusso di coscienza, secondo la distinzione di Chatman, è più casuale e accoglie anche sensazioni legate ai sensi. Tenere separate le due nozioni permette di descrivere con precisione un testo che le combina.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.956Z

@@ -26,6 +26,8 @@ image_subjects:
   - en:Object detection
   - en:Convolutional neural network
 image_miss: "en:Object detection: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Convolutional neural network, e voce senza immagine libera: it:Rete neurale convoluzionale"
+deep: Il vantaggio di una piramide di mappe sta nel fatto che la risoluzione non è un compromesso unico per tutta l'immagine. Un rilevatore che lavorasse su una sola scala dovrebbe scegliere che cosa sacrificare, o piccoli oggetti o grandi. Con più livelli, ogni dimensione trova il suo livello naturale, e il costo di calcolo non cresce come quello di ripetere l'analisi su copie ridimensionate dell'immagine.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.970Z

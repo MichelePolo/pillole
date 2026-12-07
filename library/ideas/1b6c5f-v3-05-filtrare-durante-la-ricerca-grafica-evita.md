@@ -24,6 +24,8 @@ image_subjects:
   - en:Hierarchical navigable small world
   - en:Nearest neighbor search
 image_miss: "en:Hierarchical navigable small world: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Nearest neighbor search"
+deep: Se il filtro arriva dopo la ricerca, può capitare di scartare quasi tutti i candidati e ritrovarsi con un elenco povero. Applicarlo già durante la discesa nel grafo fa sì che il percorso segua solo nodi compatibili, e l'esplorazione si ferma prima di toccare regioni inutili. Chi usa spesso le stesse categorie ha quindi un motivo concreto per separarle in chiavi proprie, invece di affidarsi al filtro in ogni richiesta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.327Z

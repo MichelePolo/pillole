@@ -22,6 +22,8 @@ image_subjects:
   - it:Chiaroscuro
   - it:Gustave Caillebotte
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Una scena fatta soprattutto di bianco e grigio rischia di perdere forza se non ha punti di riferimento netti. Il nero dei comignoli spezza la linea orizzontale dei tetti e dà allo sguardo una direzione verticale. Ciò che conta è la gamma completa, dal nero al bianco, perché senza i due estremi di luce e ombra l'immagine perde profondità, come accade nelle migliori fotografie in bianco e nero.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

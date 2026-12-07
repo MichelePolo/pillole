@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anna_Magdalena_Bach.jpg
   article: it:Anna Magdalena Bach
   subject: Anna Magdalena Bach
+deep: "Il ruolo di Anna Magdalena va letto oltre la figura di seconda moglie. Cantava in pubblico, copiava i manoscritti del marito per le esecuzioni e insegnava musica ai figli, quindi la sua competenza era operativa dentro il lavoro della famiglia. Il dato che conta è la continuità: anche dopo il matrimonio la musica professionale restò al centro della sua vita."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.578Z

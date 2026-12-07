@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Transcription_Factors.svg
   article: en:Transcription factor
   subject: Fattore di trascrizione
+deep: "Se ogni tipo di neurone dipende dalla combinazione di due o tre proteine, il numero di tipi possibili cresce molto più in fretta del numero di geni necessari. Il malinteso da evitare è pensare che ogni funzione richieda un gene dedicato: l'identità nasce dall'insieme, non dal singolo elemento. Lo stesso schema vale anche fuori dalle cellule, dove poche parti collegate in modi diversi producono una varietà considerevole."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.105Z

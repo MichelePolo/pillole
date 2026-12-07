@@ -33,6 +33,8 @@ image:
   article: en:Geopositioning
   bg: "#ffffff"
   subject: Geolocalizzazione
+deep: "La questione non riguarda solo quanto il modello sia preciso. Il rischio nasce dal fatto che una capacità tecnica tende comunque a diffondersi: il freno di non pubblicare i pesi resta parziale quando esistono modelli commerciali. Ne discende che la protezione della privacy va pensata nella fase in cui la tecnologia viene costruita e resa disponibile, non soltanto quando qualcuno la impiega."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.131Z

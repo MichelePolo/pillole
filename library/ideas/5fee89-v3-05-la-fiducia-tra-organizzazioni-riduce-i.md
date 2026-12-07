@@ -32,6 +32,8 @@ image:
   article: en:Trust (sentiment)
   bg: "#ffffff"
   subject: Fiducia
+deep: Quando tra le organizzazioni manca fiducia, negoziare contratti abbastanza dettagliati da garantire un servizio decente può costare più di quanto valga il risultato, e allora conviene fare tutto in casa. Lo stesso accade dentro un'azienda, dove i team che non si fidano l'uno dell'altro si chiudono nei propri feudi. Secondo l'autore, una leadership che fa rispettare l'onestà può ridurre questi costi, e la fiducia conta più dei contratti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.445Z

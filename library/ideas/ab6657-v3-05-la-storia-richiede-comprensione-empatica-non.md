@@ -23,6 +23,8 @@ image_subjects:
   - it:Storiografia
   - it:Empatia
 image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Storiografia, e voce senza immagine libera: en:Historiography · it:Empatia: immagine già usata da 3 idee"
+deep: Uno storico che parte dalle leggi finisce per vedere soltanto casi di una regola e perde ciò che rendeva unica una singola decisione. Ricostruire il passato come appariva a chi lo viveva significa lavorare sulle intenzioni e sui timori degli attori, cosa che nessun modello generale raggiunge. Il sapere storico assomiglia così al modo in cui riconosciamo una persona conosciuta, più che a una formula applicata a un caso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.722Z

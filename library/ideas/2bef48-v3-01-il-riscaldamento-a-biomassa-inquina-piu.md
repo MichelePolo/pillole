@@ -24,6 +24,8 @@ image_subjects:
   - it:Biomassa
   - it:Particolato atmosferico
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il dato utile non è il peso della legna bruciata, ma il tipo di apparecchio che la brucia. Una stufa vecchia e una nuova possono consumare la stessa quantità di combustibile e disperdere polveri in misura molto diversa. Il confronto con il traffico cambia quindi prospettiva: le polveri sottili nascono anche dentro case e cortili, non solo lungo le strade. La biomassa, pur rinnovabile, non è neutra per chi respira l'aria vicino al camino."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.374Z

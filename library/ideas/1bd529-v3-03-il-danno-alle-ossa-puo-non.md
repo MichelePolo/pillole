@@ -31,6 +31,8 @@ image:
   article: it:Osteoporosi
   bg: "#ffffff"
   subject: Osteoporosi
+deep: "Quando si parla di ciclo, lo scheletro resta quasi sempre fuori dal discorso, eppure il tessuto osseo si rinnova in continuazione e ha bisogno degli estrogeni per farlo. Se questa produzione manca per lungo tempo, la perdita di densità può non tornare indietro. La conseguenza pratica è che il tempo perso conta: un'assenza prolungata può lasciare segni che la ripresa successiva non cancella."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.384Z

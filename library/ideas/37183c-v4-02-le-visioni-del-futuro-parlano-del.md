@@ -31,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
   article: it:Utopia
   subject: Utopia
+deep: "Un'utopia rivela soprattutto le ansie di chi la scrive: la casa isolata, che sembra una colonia spaziale, dice più dell'epoca che del futuro. Il rapporto tra lavoro e famiglia, con il padre che lavora pochi giorni e la madre che dipinge, riflette un'idea di benessere del suo tempo. Quando il domani diventa passato, queste immagini formano un archivio di speranze e timori, utile a capire che cosa si desiderava e che cosa si temeva."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

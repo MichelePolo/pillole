@@ -35,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
   article: en:Smartphone
   subject: Smartphone
+deep: Chi scrive codice lavora spesso su macchine recenti e tende a prendere quell'esperienza come misura di tutti. La conseguenza è che le scelte di sviluppo finiscono per escludere chi usa telefoni economici o computer vecchi, cioè le persone più lontane dal contesto di chi progetta. Trattare la performance come questione di equità significa riconoscere che la velocità di una pagina distribuisce accesso, non solo comodità.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.476Z

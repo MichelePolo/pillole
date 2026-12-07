@@ -22,6 +22,8 @@ quiz:
   a: Il modo generale di pensare, cioè la maturità di ragionamento sul campo, più che il possesso di conoscenze specifiche.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Per leggere un testo avanzato di matematica non serve conoscere tutte le formule, ma aver imparato a ragionare sulle affermazioni senza confondere ciò che si dice con ciò che si pensa di dire. Questa disciplina mentale si trasferisce altrove: chi esamina un progetto edilizio, un costo o un ritardo deve distinguere le cause plausibili da quelle solo intuite. Il ragionamento è reale anche se manca un nome comune per indicarlo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.875Z

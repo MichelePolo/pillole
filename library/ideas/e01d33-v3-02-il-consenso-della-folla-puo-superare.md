@@ -36,6 +36,8 @@ image:
     x: 0.51
     y: 0.32
   subject: Francis Galton
+deep: "La mediana delle stime di molte persone può avvicinarsi al valore vero anche quando nessuna di esse è esperta. Il principio è antico, ma ritorna nelle valutazioni di traduzioni fatte da non specialisti su piattaforme di micro-lavoro. La conseguenza pratica è precisa: il consenso collettivo è utile solo se le risposte casuali vengono separate da quelle ragionate. Senza questo filtro, la media rischia di misurare il rumore invece del segnale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

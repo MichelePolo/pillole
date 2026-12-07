@@ -33,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg
   article: en:Conservation finance
   subject: Conservation finance
+deep: "Un fondo arrivato in ritardo può trovare le squadre già disperse e il momento giusto per agire ormai passato, quindi il tempismo dei soldi conta quanto il loro ammontare. Lo stesso vale per il personale: se ogni progetto riparte da zero, le competenze accumulate si perdono a ogni ciclo di finanziamento. La prevedibilità permette di trattenere persone e sapere, e rende le somme ricevute davvero utili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.370Z

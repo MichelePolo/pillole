@@ -24,6 +24,8 @@ image_subjects:
   - it:Il Gatto Selvatico
   - it:Eni
 image_miss: "voce inesistente: it:Il Gatto Selvatico · it:Eni: immagine già usata da un'idea della stessa fonte"
+deep: Una rivista interna può diventare un luogo in cui scienziati, ingegneri e poeti si leggono a vicenda, e non soltanto un veicolo di immagine. Il rischio che umanisti e tecnici restino chiusi nei propri linguaggi è reale, e un periodico ben fatto lo affronta mettendo gli uni accanto agli altri. Il valore sta nel fatto che il dialogo non era decorativo ma voluto come parte della missione del giornale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.954Z

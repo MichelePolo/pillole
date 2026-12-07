@@ -36,6 +36,8 @@ image:
     x: 0.49
     y: 0.27
   subject: Pessimismo
+deep: Nella visione di Schopenhauer il desiderio è la condizione normale, e la soddisfazione non porta a una quiete stabile ma a un vuoto che presto si trasforma in noia. Ne segue che il dolore e la noia non sono due accidenti, ma i due poli tra cui la vita si muove. Questa tesi è il fondamento del suo pessimismo, che attraversa l'intero libro.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.863Z

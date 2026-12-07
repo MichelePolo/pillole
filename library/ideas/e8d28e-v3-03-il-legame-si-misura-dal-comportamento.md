@@ -22,6 +22,8 @@ image_subjects:
   - en:Ethology
   - en:Allogrooming
 image_miss: "en:Ethology: immagine già usata da un'idea della stessa fonte · licenza non ammessa (GFDL 1.2): Grooming_monkeys_PLW_edit.jpg"
+deep: "Un criterio concreto è il comportamento misurabile: vicinanza, frequenza dei gesti affiliativi, confronto con i contatti verso gli altri. Quando questi segnali sono più intensi tra due individui, il legame diventa selettivo e reciproco. Il limite sta nella brevità dell'osservazione e nel numero ridotto di individui coinvolti, che rendono prudente ogni generalizzazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.709Z

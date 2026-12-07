@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - it:Intelligenza artificiale
 image_miss: "voce inesistente: en:ReAct (language model) · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 13 idee"
+deep: "Pensare e agire non sono due fasi separate: il ragionamento decide quale ricerca o chiamata fare, e il risultato ottenuto diventa materiale per il passo successivo. La conseguenza pratica è che un'azione senza ragionamento lascia l'agente incapace di interpretare ciò che ottiene. Gli esperimenti riportati dall'autore indicano che la versione con il passo di pensiero supera quella che agisce soltanto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.716Z

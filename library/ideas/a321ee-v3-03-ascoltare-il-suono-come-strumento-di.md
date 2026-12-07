@@ -32,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lydinstallation_ARoS.jpg
   article: en:Sound art
   subject: Sound art
+deep: "Nelle cerimonie la musica e i suoni non fanno solo da sfondo: possono orientare il modo in cui gli spettatori ricordano il passato e immaginano la nazione. Chiedersi quali persone e quali storie il suono porta in primo piano, e quali lascia in penombra, cambia il modo di assistere. Ascoltare diventa così una forma di lettura critica, non un semplice piacere sensoriale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.431Z

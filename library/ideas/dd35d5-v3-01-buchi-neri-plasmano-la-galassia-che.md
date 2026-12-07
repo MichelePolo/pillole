@@ -23,6 +23,8 @@ image_subjects:
   - it:Buco nero
   - en:Supermassive black hole
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "L'influenza di un buco nero supermassiccio sulla galassia non si limita al suo intorno immediato: secondo i ricercatori, le energie emesse durante le fasi più intense possono modificare la formazione di nuove stelle. Il buco nero, quindi, partecipa all'evoluzione della galassia come parte attiva del sistema. Gli effetti si dispiegano però su tempi lunghissimi, dell'ordine di milioni di anni, e un singolo istante ne mostra solo una parte."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.802Z

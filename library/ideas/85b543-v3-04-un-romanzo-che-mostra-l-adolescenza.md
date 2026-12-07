@@ -22,6 +22,8 @@ image_subjects:
   - en:The Adolescent (novel)
   - it:Fëdor Dostoevskij
 image_miss: "voce inesistente: en:The Adolescent (novel) · it:Fëdor Dostoevskij: immagine già usata da un'idea della stessa fonte"
+deep: "L'adolescenza del romanzo è quella del genere stesso, diviso tra realismo e modernismo. Le grandi aspirazioni non trovano una forma compiuta, e la turbolenza dell'esecuzione resta visibile: come il narratore, anche Dostoevskij cerca un ordine che non trova. Proprio questo rende la lettura avvincente, perché si vede il lavoro di chi tenta una forma invece del suo risultato finito. Giudicarlo soltanto dalla riuscita significa perdere la parte in cui il romanzo si mette alla prova."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.981Z
