@@ -24,6 +24,8 @@ image_subjects:
   - it:Stadio Renzo Barbera
   - it:Palermo Football Club
   - it:Tifoseria
+deep: "Il valore della curva sta in una regola semplice: l'appartenenza si misura dal coinvolgimento e non dal reddito. In un luogo dove la partecipazione conta più della disponibilità economica, si può stare accanto a persone molto diverse e riconoscersi nello stesso gruppo. Questo senso di appartenenza collettiva resta anche quando il calcio cambia forma."
+deep_from: idea
 image:
   key: c06a3dbc0247c2b353222338.webp
   w: 800
@@ -33,8 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Cremonese,_26_December_2023_01.jpg
   article: it:Stadio Renzo Barbera
   subject: Stadio Renzo Barbera
-deep: "Il valore della curva sta in una regola semplice: l'appartenenza si misura dal coinvolgimento e non dal reddito. In un luogo dove la partecipazione conta più della disponibilità economica, si può stare accanto a persone molto diverse e riconoscersi nello stesso gruppo. Questo senso di appartenenza collettiva resta anche quando il calcio cambia forma."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.110Z

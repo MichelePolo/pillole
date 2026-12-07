@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Filter bubble
   - it:Social network
+deep: "Un contenuto che fa paura trattiene più a lungo chi guarda, e le piattaforme lo premiano proprio per questo. Nella salute la conseguenza è precisa: i post drastici raccolgono più reazioni, mentre le spiegazioni equilibrate passano inosservate. Chi produce informazione si trova davanti a una scelta tra adeguarsi a questa logica e perdere pubblico. Chi legge, a sua volta, riceve una versione della malattia più allarmante di quanto sia."
+deep_from: idea
 image:
   key: efec33bbf06999937e9008e0.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Filter_bubbles.svg
   article: en:Filter bubble
-  subject: Bolla di filtraggio
-deep: "Un contenuto che fa paura trattiene più a lungo chi guarda, e le piattaforme lo premiano proprio per questo. Nella salute la conseguenza è precisa: i post drastici raccolgono più reazioni, mentre le spiegazioni equilibrate passano inosservate. Chi produce informazione si trova davanti a una scelta tra adeguarsi a questa logica e perdere pubblico. Chi legge, a sua volta, riceve una versione della malattia più allarmante di quanto sia."
-deep_from: idea
+  subject: Schema di una bolla di filtraggio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.956Z

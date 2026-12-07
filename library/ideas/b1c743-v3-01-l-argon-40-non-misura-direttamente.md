@@ -23,6 +23,8 @@ image_subjects:
   - it:Urano (pianeta)
   - en:Uranus
   - it:Nettuno (pianeta)
+deep: Un indicatore chimico è utile solo se il suo segnale si legge in un solo modo. Qui l'argon atmosferico porta con sé la memoria di come il pianeta si è formato, e questo complica la lettura della composizione interna. Chi cerca la roccia nell'atmosfera deve quindi chiedersi quale dei due contributi domina, perché il dato cambia significato a seconda di quello.
+deep_from: idea
 image:
   key: 4791cef76e3d7aa7aa83ff0f.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png
   article: it:Urano (astronomia)
   bg: "#000000"
-  subject: Urano (astronomia)
-deep: Un indicatore chimico è utile solo se il suo segnale si legge in un solo modo. Qui l'argon atmosferico porta con sé la memoria di come il pianeta si è formato, e questo complica la lettura della composizione interna. Chi cerca la roccia nell'atmosfera deve quindi chiedersi quale dei due contributi domina, perché il dato cambia significato a seconda di quello.
-deep_from: idea
+  subject: Urano fotografato dalla Voyager 2
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Francesco Guccini
   - it:Fabrizio De André
   - it:Bob Dylan
+deep: "Quando il pubblico attribuisce al cantautore una missione quasi religiosa, gli chiede di parlare a ciascuno e insieme a una folla intera. Questa aspettativa, però, presto si rovescia: il successo obbliga l'artista a farsi severo proprio con chi lo ama. Il pubblico finisce per lasciare in pace i cantautori, ma nel frattempo li ha anche digeriti."
+deep_from: idea
 image:
   key: 40dc6b830314adccb8d06e4a.webp
   w: 651
@@ -36,8 +38,7 @@ image:
     x: 0.62
     y: 0.39
   subject: Fabrizio De André
-deep: "Quando il pubblico attribuisce al cantautore una missione quasi religiosa, gli chiede di parlare a ciascuno e insieme a una folla intera. Questa aspettativa, però, presto si rovescia: il successo obbliga l'artista a farsi severo proprio con chi lo ama. Il pubblico finisce per lasciare in pace i cantautori, ma nel frattempo li ha anche digeriti."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.269Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Self-determination
   - it:Referendum
+deep: Il referendum è un mezzo, mentre il principio di autodeterminazione riguarda la possibilità concreta di scegliere il proprio futuro politico. Se la consultazione esiste ma l'esito è già stabilito da altri, la forma resta e la sostanza scompare. Distinguere questi due piani permette di giudicare una decisione internazionale anche quando si presenta con il linguaggio corretto di una procedura democratica.
+deep_from: idea
 image:
   key: b52f48b118a349a46f5ba17d.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.39
     y: 0.56
-  subject: Autodeterminazione dei popoli
-deep: Il referendum è un mezzo, mentre il principio di autodeterminazione riguarda la possibilità concreta di scegliere il proprio futuro politico. Se la consultazione esiste ma l'esito è già stabilito da altri, la forma resta e la sostanza scompare. Distinguere questi due piani permette di giudicare una decisione internazionale anche quando si presenta con il linguaggio corretto di una procedura democratica.
-deep_from: idea
+  subject: Protesta davanti all'ambasciata indonesiana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.159Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Morning Sun (painting)
   - en:Edward Hopper
+deep: "Il volto che sparisce non è un'omissione ma un risultato calcolato: a ogni passaggio i tratti perdono precisione, finché la figura resta una presenza senza biografia. Questo rovescia l'idea che un ritratto debba trattenere l'identità della persona. Qui è la composizione, cioè la luce del mattino e la posizione della figura, a portare il significato che i lineamenti hanno smesso di portare."
+deep_from: idea
 image:
   key: 664238edfbf7ef90fbc552a9.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.46
     y: 0.45
-  subject: Morning Sun (painting)
-deep: "Il volto che sparisce non è un'omissione ma un risultato calcolato: a ogni passaggio i tratti perdono precisione, finché la figura resta una presenza senza biografia. Questo rovescia l'idea che un ritratto debba trattenere l'identità della persona. Qui è la composizione, cioè la luce del mattino e la posizione della figura, a portare il significato che i lineamenti hanno smesso di portare."
-deep_from: idea
+  subject: Morning Sun di Edward Hopper
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.181Z

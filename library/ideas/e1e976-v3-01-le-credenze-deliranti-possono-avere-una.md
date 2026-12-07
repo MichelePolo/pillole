@@ -24,6 +24,8 @@ image_subjects:
   - it:Sigmund Freud
   - en:Delusion
   - en:Religious belief
+deep: "Trattare una convinzione come sintomo non dice ancora che cosa faccia per chi la prova. Freud vedeva nel delirio un riparo, e questa lettura sposta lo sguardo dal contenuto alla funzione: una credenza può proteggere da un'angoscia anche quando appare assurda a chi guarda da fuori. Estendere il discorso alle convinzioni religiose o personali obbliga a riconoscere che il bisogno emotivo non è un difetto esclusivo della malattia."
+deep_from: idea
 image:
   key: 3dacf3b26e6e6784ae660d46.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.47
     y: 0.21
   subject: Sigmund Freud
-deep: "Trattare una convinzione come sintomo non dice ancora che cosa faccia per chi la prova. Freud vedeva nel delirio un riparo, e questa lettura sposta lo sguardo dal contenuto alla funzione: una credenza può proteggere da un'angoscia anche quando appare assurda a chi guarda da fuori. Estendere il discorso alle convinzioni religiose o personali obbliga a riconoscere che il bisogno emotivo non è un difetto esclusivo della malattia."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.632Z

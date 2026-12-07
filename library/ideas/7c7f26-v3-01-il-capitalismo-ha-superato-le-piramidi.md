@@ -24,6 +24,8 @@ image_subjects:
   - it:Manifesto del Partito Comunista
   - it:Karl Marx
   - it:Piramide di Cheope
+deep: Riconoscere che la borghesia ha prodotto opere superiori alle piramidi, agli acquedotti e alle cattedrali significa ammettere che la capacità tecnica non è legata per natura all'ordine che l'ha generata. Da questa premessa Marx ed Engels si chiedevano se le stesse tecnologie potessero servire una società diversa. La stessa potenza produttiva, guidata da altri fini, diventa quindi una questione sociale e non tecnica.
+deep_from: idea
 image:
   key: c88e564448d2ae5d40bad4c1.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Communist-manifesto.png
   article: it:Manifesto del Partito Comunista
-  subject: Manifesto del Partito Comunista
-deep: Riconoscere che la borghesia ha prodotto opere superiori alle piramidi, agli acquedotti e alle cattedrali significa ammettere che la capacità tecnica non è legata per natura all'ordine che l'ha generata. Da questa premessa Marx ed Engels si chiedevano se le stesse tecnologie potessero servire una società diversa. La stessa potenza produttiva, guidata da altri fini, diventa quindi una questione sociale e non tecnica.
-deep_from: idea
+  subject: Copertina del Manifesto del Partito Comunista
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.080Z

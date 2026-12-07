@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Stellafane
   - en:Russell W. Porter
+deep: La differenza sta tra comprare uno strumento e saperlo costruire. Quando il telescopio era un bene costoso e raro, possederlo dipendeva dal denaro; insegnare a levigare lo specchio, invece, trasferiva una capacità che restava in mano a chi l'aveva imparata. Un sapere così può sopravvivere anche quando i primi maestri non ci sono più, perché ogni allievo diventa a sua volta un punto da cui ripartire.
+deep_from: idea
 image:
   key: 12a8322837b540faafbab9ec.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Stellafane_Observatory.JPG
   article: en:Stellafane
-  subject: Stellafane
-deep: La differenza sta tra comprare uno strumento e saperlo costruire. Quando il telescopio era un bene costoso e raro, possederlo dipendeva dal denaro; insegnare a levigare lo specchio, invece, trasferiva una capacità che restava in mano a chi l'aveva imparata. Un sapere così può sopravvivere anche quando i primi maestri non ci sono più, perché ogni allievo diventa a sua volta un punto da cui ripartire.
-deep_from: idea
+  subject: Osservatorio Stellafane
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.131Z

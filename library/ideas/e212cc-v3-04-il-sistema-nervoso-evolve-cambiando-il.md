@@ -23,6 +23,8 @@ image_subjects:
   - en:Caenorhabditis elegans
   - en:Pristionchus pacificus
   - en:Nervous system
+deep: "Il dato sorprendente è che due specie vicine condividono quasi gli stessi tipi cellulari, eppure i loro circuiti divergono. Ne deriva che l'evoluzione non deve inventare nuovi tipi per cambiare il comportamento: può riscrivere chi si collega a chi, modificando assoni, dendriti e recettori. La diversità di funzione non nasce per forza dalla diversità dei componenti; qui la stessa lista di componenti lascia spazio a reti differenti, e la differenza sta nei collegamenti."
+deep_from: idea
 image:
   key: 66090713d12a1c896ad384c6.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg
   article: en:Caenorhabditis elegans
   bg: "#747474"
-  subject: Caenorhabditis elegans
-deep: "Il dato sorprendente è che due specie vicine condividono quasi gli stessi tipi cellulari, eppure i loro circuiti divergono. Ne deriva che l'evoluzione non deve inventare nuovi tipi per cambiare il comportamento: può riscrivere chi si collega a chi, modificando assoni, dendriti e recettori. La diversità di funzione non nasce per forza dalla diversità dei componenti; qui la stessa lista di componenti lascia spazio a reti differenti, e la differenza sta nei collegamenti."
-deep_from: idea
+  subject: Caenorhabditis elegans adulto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.107Z

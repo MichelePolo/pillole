@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Philip M. Bromberg
   - en:Galit Atlas
+deep: "Se la psiche è composta da più stati simultanei, il disagio di sentirsi diversi in contesti diversi non va letto come una prova di doppiezza. Il ragionamento sposta il problema: non si tratta di decidere quale versione di sé sia autentica, ma di tenere insieme più parti senza spezzarle. Il senso di unità diventa così qualcosa da costruire, non una condizione data in partenza."
+deep_from: idea
 image:
   key: e1b17c77bf4fe56b6b15d057.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.47
     y: 0.32
   subject: Galit Atlas
-deep: "Se la psiche è composta da più stati simultanei, il disagio di sentirsi diversi in contesti diversi non va letto come una prova di doppiezza. Il ragionamento sposta il problema: non si tratta di decidere quale versione di sé sia autentica, ma di tenere insieme più parti senza spezzarle. Il senso di unità diventa così qualcosa da costruire, non una condizione data in partenza."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.412Z

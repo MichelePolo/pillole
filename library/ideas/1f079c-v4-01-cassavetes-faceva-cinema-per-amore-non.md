@@ -23,6 +23,8 @@ image_subjects:
   - en:John Cassavetes
   - en:Minnie and Moskowitz
   - en:New Hollywood
+deep: "Lavorare per amore cambia il modo di girare: le regole degli studi perdono peso quando lo scopo è stare bene sul set. In Minnie e Moskowitz la casa del regista e quelle degli amici diventano lo spazio delle riprese, e familiari e amici entrano nel film come interpreti. Ne deriva un cinema che nasce da relazioni reali, dove la vita quotidiana fornisce il materiale e il mestiere ha un ruolo secondario."
+deep_from: idea
 image:
   key: 511272891686556204094ec9.webp
   w: 630
@@ -35,8 +37,7 @@ image:
     x: 0.5
     y: 0.31
   subject: John Cassavetes
-deep: "Lavorare per amore cambia il modo di girare: le regole degli studi perdono peso quando lo scopo è stare bene sul set. In Minnie e Moskowitz la casa del regista e quelle degli amici diventano lo spazio delle riprese, e familiari e amici entrano nel film come interpreti. Ne deriva un cinema che nasce da relazioni reali, dove la vita quotidiana fornisce il materiale e il mestiere ha un ruolo secondario."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.153Z

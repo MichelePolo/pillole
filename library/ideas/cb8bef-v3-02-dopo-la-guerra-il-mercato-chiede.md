@@ -24,6 +24,8 @@ image_subjects:
   - en:The Laughing Record
   - it:Influenza spagnola
   - it:Disco
+deep: "Il legame tra storia e mercato è qui il tema centrale: dopo anni di lutti e malattia, la domanda di svago diventa abbastanza forte da orientare la produzione discografica. Dischi di gatti e risate registrate appaiono allora meno come bizzarrie che come risposte a un bisogno preciso. Secondo la tesi dell'autrice, l'industria non crea soltanto il desiderio di ridere, ma lo riconosce quando la vita quotidiana si fa pesante."
+deep_from: idea
 image:
   key: 306b5cba7e7afe7cebfd2c12.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Reconstructed_Spanish_Flu_Virus.jpg
   article: it:Influenza spagnola
-  subject: Influenza spagnola
-deep: "Il legame tra storia e mercato è qui il tema centrale: dopo anni di lutti e malattia, la domanda di svago diventa abbastanza forte da orientare la produzione discografica. Dischi di gatti e risate registrate appaiono allora meno come bizzarrie che come risposte a un bisogno preciso. Secondo la tesi dell'autrice, l'industria non crea soltanto il desiderio di ridere, ma lo riconosce quando la vita quotidiana si fa pesante."
-deep_from: idea
+  subject: Virus dell'influenza spagnola
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.764Z

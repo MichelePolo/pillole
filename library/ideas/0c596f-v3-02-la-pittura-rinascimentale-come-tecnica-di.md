@@ -22,6 +22,8 @@ image_subjects:
   - en:Piero della Francesca
   - it:Tiziano Vecellio
   - en:Virgilio Sieni
+deep: "Nella lettura di La Cecla, un'immagine dipinta non si limita a rappresentare una scena religiosa: il gesto dei corpi diventa il mezzo stesso della preghiera. Da qui deriva una conseguenza precisa, cioè che guardare il quadro equivale a osservare un atto compiuto più che un oggetto. Il parallelo con la danza di Sieni estende la stessa tesi al presente, dove un corpo che si muove prende il posto della figura dipinta."
+deep_from: idea
 image:
   key: 46cb770cc83b5aa28108f262.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.53
-  subject: Piero della Francesca
-deep: "Nella lettura di La Cecla, un'immagine dipinta non si limita a rappresentare una scena religiosa: il gesto dei corpi diventa il mezzo stesso della preghiera. Da qui deriva una conseguenza precisa, cioè che guardare il quadro equivale a osservare un atto compiuto più che un oggetto. Il parallelo con la danza di Sieni estende la stessa tesi al presente, dove un corpo che si muove prende il posto della figura dipinta."
-deep_from: idea
+  subject: Frontespizio delle Vite di Giorgio Vasari
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.968Z

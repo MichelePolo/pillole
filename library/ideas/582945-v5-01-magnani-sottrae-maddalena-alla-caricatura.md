@@ -23,6 +23,8 @@ image_subjects:
   - it:Bellissima
   - it:Anna Magnani
   - it:Luchino Visconti
+deep: "Nel cinema del dopoguerra la popolana è spesso una figura da ridere, e chi la interpreta rischia di ridurla a un tic. Il merito di Magnani, secondo Marchesini, è rendere credibili i difetti di Maddalena, così che il suo amore per la figlia non appaia una farsa. Il finale lasciato aperto completa questo effetto: il personaggio non viene giudicato in anticipo, e per questo resta vero."
+deep_from: idea
 image:
   key: 8ef78649cbdd0d3817d8115b.webp
   w: 480
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.44
     y: 0.5
-  subject: Bellissima
-deep: "Nel cinema del dopoguerra la popolana è spesso una figura da ridere, e chi la interpreta rischia di ridurla a un tic. Il merito di Magnani, secondo Marchesini, è rendere credibili i difetti di Maddalena, così che il suo amore per la figlia non appaia una farsa. Il finale lasciato aperto completa questo effetto: il personaggio non viene giudicato in anticipo, e per questo resta vero."
-deep_from: idea
+  subject: Tina Apicella e Anna Magnani
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.229Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Lady Oracle
   - it:Margaret Atwood
+deep: "Ogni nuovo nome porta con sé un passato di ricambio, e la fuga dalle responsabilità diventa un'abitudine più che un gesto isolato. Cambiare identità, però, non cambia ciò che si porta dentro: la protagonista ritrova sempre lo stesso peso davanti a sé. Il romanzo mostra così come le versioni di sé offerte agli altri possano diventare una cella, se servono soltanto a non guardare il passato."
+deep_from: idea
 image:
   key: 811f6f1c82d3e79eab16a914.webp
   w: 800
@@ -33,8 +35,7 @@ image:
     x: 0.52
     y: 0.42
   subject: Margaret Atwood
-deep: "Ogni nuovo nome porta con sé un passato di ricambio, e la fuga dalle responsabilità diventa un'abitudine più che un gesto isolato. Cambiare identità, però, non cambia ciò che si porta dentro: la protagonista ritrova sempre lo stesso peso davanti a sé. Il romanzo mostra così come le versioni di sé offerte agli altri possano diventare una cella, se servono soltanto a non guardare il passato."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.041Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Bedford Level Experiment
   - en:Samuel Rowbotham
   - en:Flat Earth
+deep: Una barca osservata su un canale lungo venti miglia sembra una prova decisiva, ma su distanze simili la curvatura terrestre è minima e dipende dal modo di misurare. Un test così può essere costruito per confermare la tesi di partenza. Conviene chiedersi quali condizioni siano state scelte e se l'esito sarebbe potuto essere diverso.
+deep_from: idea
 image:
   key: a3895c8a4f3153ab70371769.webp
   w: 456
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Old_Bedford_River_at_Welney_-_geograph.org.uk_-_688607.jpg
   article: en:Bedford Level experiment
-  subject: Bedford Level experiment
-deep: Una barca osservata su un canale lungo venti miglia sembra una prova decisiva, ma su distanze simili la curvatura terrestre è minima e dipende dal modo di misurare. Un test così può essere costruito per confermare la tesi di partenza. Conviene chiedersi quali condizioni siano state scelte e se l'esito sarebbe potuto essere diverso.
-deep_from: idea
+  subject: Vecchio fiume Bedford a Welney
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.456Z

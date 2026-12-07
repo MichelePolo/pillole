@@ -22,6 +22,8 @@ image_subjects:
   - it:Bell hooks
   - en:Bell hooks
   - it:Femminismo
+deep: "Definire il femminismo come critica delle gerarchie sposta il bersaglio dalle persone alle strutture che le ordinano. Di conseguenza anche chi appartiene al gruppo dominante può riconoscere i propri privilegi e lavorare sul sessismo interiorizzato, senza per questo essere trattato come un nemico. La differenza è netta: combattere il patriarcato non equivale a combattere gli uomini, ma a smontare un sistema di gerarchie."
+deep_from: idea
 image:
   key: f54b2f2e4c677347930a0922.webp
   w: 490
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.4
     y: 0.21
-  subject: Bell hooks
-deep: "Definire il femminismo come critica delle gerarchie sposta il bersaglio dalle persone alle strutture che le ordinano. Di conseguenza anche chi appartiene al gruppo dominante può riconoscere i propri privilegi e lavorare sul sessismo interiorizzato, senza per questo essere trattato come un nemico. La differenza è netta: combattere il patriarcato non equivale a combattere gli uomini, ma a smontare un sistema di gerarchie."
-deep_from: idea
+  subject: bell hooks
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

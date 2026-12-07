@@ -24,6 +24,8 @@ image_subjects:
   - it:Rembrandt
   - en:Modernism
   - it:Modernismo
+deep: "Secondo l'autrice, Sibley Watson sosteneva che un'opera può commuovere senza riprodurre fedelmente la realtà. Il riferimento a Rembrandt chiarisce il punto: la forza dei suoi quadri sta nella costruzione solida, non nella somiglianza dei soggetti. Il film segue la stessa linea, affidandosi a immagini distorte, caleidoscopi e dissolvenze al posto della trama. Così l'arte cerca una struttura interna piuttosto che la copia del mondo."
+deep_from: idea
 image:
   key: 2ec200520020a8e3bde165c6.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.45
     y: 0.37
-  subject: Rembrandt
-deep: "Secondo l'autrice, Sibley Watson sosteneva che un'opera può commuovere senza riprodurre fedelmente la realtà. Il riferimento a Rembrandt chiarisce il punto: la forza dei suoi quadri sta nella costruzione solida, non nella somiglianza dei soggetti. Il film segue la stessa linea, affidandosi a immagini distorte, caleidoscopi e dissolvenze al posto della trama. Così l'arte cerca una struttura interna piuttosto che la copia del mondo."
-deep_from: idea
+  subject: Autoritratto di Rembrandt
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.002Z

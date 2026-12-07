@@ -22,6 +22,8 @@ image_subjects:
   - en:P-22 (cougar)
   - en:Griffith Park
   - it:Puma
+deep: Arrivare in un luogo non equivale a raggiungere lo scopo del viaggio. Nel caso di questo puma, il superamento di due grandi autostrade portò un animale in un'area dove le possibilità di incontrare una femmina restavano scarse. L'esito riproduttivo dipende quindi dalla qualità dello spazio di arrivo, non dalla sola capacità di spostarsi. Il suo percorso è diventato un argomento per chi chiede di proteggere i puma in città.
+deep_from: idea
 image:
   key: 46ab5c1b9a53bbae9fa0f641.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Ferndell_griffith_park.jpg
   article: en:Griffith Park
-  subject: Griffith Park
-deep: Arrivare in un luogo non equivale a raggiungere lo scopo del viaggio. Nel caso di questo puma, il superamento di due grandi autostrade portò un animale in un'area dove le possibilità di incontrare una femmina restavano scarse. L'esito riproduttivo dipende quindi dalla qualità dello spazio di arrivo, non dalla sola capacità di spostarsi. Il suo percorso è diventato un argomento per chi chiede di proteggere i puma in città.
-deep_from: idea
+  subject: Ferndell al Griffith Park
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.414Z

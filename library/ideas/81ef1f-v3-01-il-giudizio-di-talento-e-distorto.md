@@ -24,6 +24,8 @@ image_subjects:
   - en:Baseball scout
   - en:Baseball
   - en:Dan Luu
+deep: Quando un criterio errato viene ripetuto per anni, nessuno lo sente più come una scelta, e diventa il modo normale di vedere le persone. Negli stessi meccanismi entrano i colloqui di lavoro e le promozioni nel settore tecnologico, dove una prima impressione può pesare più dei risultati misurabili. Il danno si vede solo confrontando le decisioni con ciò che le persone hanno poi prodotto, perché chi valuta tende a confermare il proprio giudizio iniziale.
+deep_from: idea
 image:
   key: 675f9f8d542d421dbf322038.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.72
     y: 0.22
   subject: Talent scout
-deep: Quando un criterio errato viene ripetuto per anni, nessuno lo sente più come una scelta, e diventa il modo normale di vedere le persone. Negli stessi meccanismi entrano i colloqui di lavoro e le promozioni nel settore tecnologico, dove una prima impressione può pesare più dei risultati misurabili. Il danno si vede solo confrontando le decisioni con ciò che le persone hanno poi prodotto, perché chi valuta tende a confermare il proprio giudizio iniziale.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

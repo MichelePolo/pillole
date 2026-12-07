@@ -24,6 +24,8 @@ image_subjects:
   - it:William James
   - en:Friedrich Schleiermacher
   - it:Friedrich Schleiermacher
+deep: Se le emozioni religiose fossero un genere a sé, si potrebbe isolarne l'essenza. Invece gioia, paura e gratitudine restano quelle di sempre, e a renderle religiose è l'oggetto verso cui si rivolgono, cioè ciò che la dottrina dice di Dio. Cercare un nucleo unico del sentimento religioso produce definizioni troppo strette per la varietà dell'esperienza reale.
+deep_from: idea
 image:
   key: 947f6c29a8d3e0a11efdc04a.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.53
     y: 0.35
   subject: William James
-deep: Se le emozioni religiose fossero un genere a sé, si potrebbe isolarne l'essenza. Invece gioia, paura e gratitudine restano quelle di sempre, e a renderle religiose è l'oggetto verso cui si rivolgono, cioè ciò che la dottrina dice di Dio. Cercare un nucleo unico del sentimento religioso produce definizioni troppo strette per la varietà dell'esperienza reale.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.336Z

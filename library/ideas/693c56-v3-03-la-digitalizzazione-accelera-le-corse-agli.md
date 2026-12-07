@@ -24,6 +24,8 @@ image_subjects:
   - en:Silicon Valley Bank
   - en:Bank run
   - en:Online banking
+deep: Quando i clienti possono ritirare i depositi dal telefono, la corsa agli sportelli non ha più bisogno di code né di filiali. Il tempo che le autorità hanno per reagire si riduce, e una vigilanza pensata per gli sportelli fisici rischia di arrivare in ritardo. Il pericolo cresce se i depositi non sono assicurati, come accadeva per gran parte di quelli di Silicon Valley Bank, e la sfiducia può diffondersi in fretta anche sui social.
+deep_from: idea
 image:
   key: 1a6420d2cdb6670ff91805b8.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg
   article: en:Bank run
-  subject: Panico bancario
-deep: Quando i clienti possono ritirare i depositi dal telefono, la corsa agli sportelli non ha più bisogno di code né di filiali. Il tempo che le autorità hanno per reagire si riduce, e una vigilanza pensata per gli sportelli fisici rischia di arrivare in ritardo. Il pericolo cresce se i depositi non sono assicurati, come accadeva per gran parte di quelli di Silicon Valley Bank, e la sfiducia può diffondersi in fretta anche sui social.
-deep_from: idea
+  subject: Correntisti davanti alla American Union Bank
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.644Z

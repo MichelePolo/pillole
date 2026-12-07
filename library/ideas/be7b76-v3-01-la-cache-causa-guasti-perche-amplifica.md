@@ -21,6 +21,8 @@ quiz:
   a: Perché un'anomalia sottostante innesca un ciclo di retroazione positiva che non viene contenuto e diventa incontrollabile.
 image_subjects:
   - en:Cache (computing)
+deep: "Il guasto nasce spesso da un effetto a catena: un rallentamento improvviso fa accumulare richieste in attesa, che occupano memoria e rallentano ancora di più il sistema. Con carichi molto alti e latenze bassissime, questo circolo vizioso accelera fino a diventare incontrollabile. Il componente può essere semplice e corretto nella sua logica, eppure contribuire a un disastro, perché il problema sta nel modo in cui reagisce all'anomalia."
+deep_from: idea
 image:
   key: abcabe1b88059bfebf7c37db.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
   article: en:Cache (computing)
-  subject: Cache
-deep: "Il guasto nasce spesso da un effetto a catena: un rallentamento improvviso fa accumulare richieste in attesa, che occupano memoria e rallentano ancora di più il sistema. Con carichi molto alti e latenze bassissime, questo circolo vizioso accelera fino a diventare incontrollabile. Il componente può essere semplice e corretto nella sua logica, eppure contribuire a un disastro, perché il problema sta nel modo in cui reagisce all'anomalia."
-deep_from: idea
+  subject: Schema del funzionamento di una cache
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.281Z

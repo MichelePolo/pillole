@@ -24,6 +24,8 @@ image_subjects:
   - it:John Locke
   - it:Saggio sull'intelletto umano
   - it:Filosofia morale
+deep: "Se per Locke la morale è uno dei due soli ambiti di certezza, allora non è un capitolo accessorio ma il cuore del suo progetto sulla conoscenza. Questo rende più pesante il fallimento: Locke non riuscì a costruire una scienza morale dimostrativa, né nell'Essay né dopo. La distanza tra ambizione e risultato mostra quanto gli stesse a cuore quel progetto, più che una sua debolezza marginale."
+deep_from: idea
 image:
   key: ef37a64f51412447063ee9fe.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.5
     y: 0.31
   subject: John Locke
-deep: "Se per Locke la morale è uno dei due soli ambiti di certezza, allora non è un capitolo accessorio ma il cuore del suo progetto sulla conoscenza. Questo rende più pesante il fallimento: Locke non riuscì a costruire una scienza morale dimostrativa, né nell'Essay né dopo. La distanza tra ambizione e risultato mostra quanto gli stesse a cuore quel progetto, più che una sua debolezza marginale."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.391Z

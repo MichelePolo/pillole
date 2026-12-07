@@ -22,6 +22,8 @@ image_subjects:
   - en:L'Arrivée d'un train en gare de La Ciotat
   - en:Lumière brothers
   - en:Film editing
+deep: Perfino il treno dei Lumière era una simulazione costruita con luce, meccanica e proiezione, e a stupire il pubblico era proprio questo. Ogni film passa poi attraverso inquadratura e montaggio, che selezionano e ricompongono il materiale. Ne segue che le immagini generate dall'intelligenza artificiale non sono più false di quelle cinematografiche, perché entrambe sono costruzioni e non documenti.
+deep_from: idea
 image:
   key: 8348bd0e23df15bec9481abb.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.43
     y: 0.7
-  subject: L'arrivo di un treno alla stazione di La Ciotat
-deep: Perfino il treno dei Lumière era una simulazione costruita con luce, meccanica e proiezione, e a stupire il pubblico era proprio questo. Ogni film passa poi attraverso inquadratura e montaggio, che selezionano e ricompongono il materiale. Ne segue che le immagini generate dall'intelligenza artificiale non sono più false di quelle cinematografiche, perché entrambe sono costruzioni e non documenti.
-deep_from: idea
+  subject: Manifesto del cinématographe dei Lumière
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.947Z

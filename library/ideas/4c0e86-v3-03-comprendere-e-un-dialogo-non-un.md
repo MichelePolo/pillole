@@ -22,6 +22,8 @@ image_subjects:
   - it:Verità e metodo
   - it:Hans-Georg Gadamer
   - it:Dialogo
+deep: Trattare la comprensione come un dialogo cambia cosa ci si aspetta da un testo o da un'altra persona. Non si arriva a una verità da applicare, ma a un accordo provvisorio su qualcosa che nessuno dei due possiede interamente. Ne deriva che il metodo, quando serve, resta un aiuto parziale, e che capire qualcuno richiede di continuare a rispondere a ciò che dice, senza considerarsi arrivati.
+deep_from: idea
 image:
   key: 4b7c2977ce858019998a7511.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.42
     y: 0.41
-  subject: Dialogo
-deep: Trattare la comprensione come un dialogo cambia cosa ci si aspetta da un testo o da un'altra persona. Non si arriva a una verità da applicare, ma a un accordo provvisorio su qualcosa che nessuno dei due possiede interamente. Ne deriva che il metodo, quando serve, resta un aiuto parziale, e che capire qualcuno richiede di continuare a rispondere a ciò che dice, senza considerarsi arrivati.
-deep_from: idea
+  subject: Socrate
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.925Z

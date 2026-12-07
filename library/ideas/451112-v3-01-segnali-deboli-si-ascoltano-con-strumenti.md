@@ -24,6 +24,8 @@ image_subjects:
   - it:Voyager 1
   - en:Noto Radio Observatory
   - it:Radioastronomia
+deep: "Il rilevamento di un segnale così debole mostra che la somma di più antenne può contare più della potenza di una sola. Un radiotelescopio pensato per osservare il cielo diventa così parte di una rete, non un'eccezione isolata. Il vantaggio di questo lavoro comune sta nel coordinamento: un'antenna grande guida l'elaborazione e quelle più piccole aggiungono copertura, e questo cambia il modo di seguire le sonde spaziali."
+deep_from: idea
 image:
   key: 93d161a1094af09aa08703d6.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voyager_probe.jpg
   article: it:Voyager 1
   bg: "#000000"
-  subject: Voyager 1
-deep: "Il rilevamento di un segnale così debole mostra che la somma di più antenne può contare più della potenza di una sola. Un radiotelescopio pensato per osservare il cielo diventa così parte di una rete, non un'eccezione isolata. Il vantaggio di questo lavoro comune sta nel coordinamento: un'antenna grande guida l'elaborazione e quelle più piccole aggiungono copertura, e questo cambia il modo di seguire le sonde spaziali."
-deep_from: idea
+  subject: Sonda Voyager 1
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.981Z

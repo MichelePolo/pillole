@@ -22,6 +22,8 @@ image_subjects:
   - it:Disuguaglianza di Bell
   - en:Bell's theorem
   - it:John Stewart Bell
+deep: "Il risultato stringe lo spazio delle spiegazioni: non basta scegliere la località per salvare la realtà delle proprietà, né viceversa. Chi vuole conservarle entrambe deve rinunciare a una delle due. Gli esperimenti degli anni Ottanta hanno dato ragione alla meccanica quantistica, quindi la scelta riguarda la struttura stessa del mondo e non un dettaglio tecnico della teoria."
+deep_from: idea
 image:
   key: 9cce58cae8abb04d885704c6.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.48
     y: 0.4
   subject: John Stewart Bell
-deep: "Il risultato stringe lo spazio delle spiegazioni: non basta scegliere la località per salvare la realtà delle proprietà, né viceversa. Chi vuole conservarle entrambe deve rinunciare a una delle due. Gli esperimenti degli anni Ottanta hanno dato ragione alla meccanica quantistica, quindi la scelta riguarda la struttura stessa del mondo e non un dettaglio tecnico della teoria."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.378Z

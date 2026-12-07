@@ -22,6 +22,8 @@ image_subjects:
   - en:Reinforcement learning
   - en:AlphaGo
   - en:Large language model
+deep: Quando il risultato si può misurare senza ambiguità, come il tempo di esecuzione di un programma, il segnale di ricompensa è preciso e il miglioramento può proseguire per un tempo lungo. Il limite dei token pesa meno proprio dove il giudizio è automatico. La forza del metodo dipende dunque dalla chiarezza del criterio di successo più che dalla quantità di testo disponibile.
+deep_from: idea
 image:
   key: 8c10b588fc490d5fa9a878b0.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
   article: en:Reinforcement learning
   bg: "#ffffff"
-  subject: Apprendimento per rinforzo
-deep: Quando il risultato si può misurare senza ambiguità, come il tempo di esecuzione di un programma, il segnale di ricompensa è preciso e il miglioramento può proseguire per un tempo lungo. Il limite dei token pesa meno proprio dove il giudizio è automatico. La forza del metodo dipende dunque dalla chiarezza del criterio di successo più che dalla quantità di testo disponibile.
-deep_from: idea
+  subject: Schema dell'apprendimento per rinforzo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

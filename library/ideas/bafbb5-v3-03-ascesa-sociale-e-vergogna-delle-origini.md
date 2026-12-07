@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Mémoire de fille
   - en:Annie Ernaux
+deep: "La vergogna delle origini non sparisce con il successo: spesso si sposta, diventando la sensazione di non avere un posto chiaro in nessuno dei due mondi. Per chi studia e legge, il linguaggio stesso può diventare il luogo in cui si percepisce questa distanza, con parole e modi che in famiglia non esistevano. Riconoscerla è il primo passo per raccontarla senza ridurla a colpa."
+deep_from: idea
 image:
   key: 307245cbf334722d2bdc5d4d.webp
   w: 800
@@ -33,8 +35,7 @@ image:
     x: 0.52
     y: 0.29
   subject: Annie Ernaux
-deep: "La vergogna delle origini non sparisce con il successo: spesso si sposta, diventando la sensazione di non avere un posto chiaro in nessuno dei due mondi. Per chi studia e legge, il linguaggio stesso può diventare il luogo in cui si percepisce questa distanza, con parole e modi che in famiglia non esistevano. Riconoscerla è il primo passo per raccontarla senza ridurla a colpa."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.456Z

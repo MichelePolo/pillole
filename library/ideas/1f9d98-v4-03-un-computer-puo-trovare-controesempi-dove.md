@@ -26,6 +26,8 @@ image_subjects:
   - en:Boolean satisfiability problem
   - en:Automated theorem proving
   - en:Kurt Mehlhorn
+deep: Tradurre un problema in una formula trasforma una domanda aperta in un compito che una macchina può esplorare sistematicamente. Un risolutore di soddisfacibilità, cioè uno strumento che cerca valori di verità che rendano vera una formula, può trovare controesempi che la ricerca manuale non raggiunge. La conseguenza è che metodi diversi possono sbloccare questioni rimaste ferme per molto tempo.
+deep_from: idea
 image:
   key: a8243462370d39cd084bb405.webp
   w: 800
@@ -38,8 +40,7 @@ image:
     x: 0.46
     y: 0.32
   subject: Kurt Mehlhorn
-deep: Tradurre un problema in una formula trasforma una domanda aperta in un compito che una macchina può esplorare sistematicamente. Un risolutore di soddisfacibilità, cioè uno strumento che cerca valori di verità che rendano vera una formula, può trovare controesempi che la ricerca manuale non raggiunge. La conseguenza è che metodi diversi possono sbloccare questioni rimaste ferme per molto tempo.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.254Z

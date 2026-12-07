@@ -24,6 +24,8 @@ image_subjects:
   - en:Pastoralism
   - en:Pack animal
   - en:Origin of the state
+deep: Animali da soma e barche allargano il raggio di spostamento oltre la forza delle braccia. Con questi mezzi le comunità restano meno disperse e più difficili da conquistare, dunque più stabili. Da qui la tesi che il trasporto, più che il grano, sia stato la vera base dello Stato, in contrasto con chi attribuisce il ruolo principale all'agricoltura.
+deep_from: idea
 image:
   key: 1d721ce50b80a2f662b09021.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Pastoralism_in_the_western_Himalayas.jpg
   article: en:Pastoralism
-  subject: Pastorizia
-deep: Animali da soma e barche allargano il raggio di spostamento oltre la forza delle braccia. Con questi mezzi le comunità restano meno disperse e più difficili da conquistare, dunque più stabili. Da qui la tesi che il trasporto, più che il grano, sia stato la vera base dello Stato, in contrasto con chi attribuisce il ruolo principale all'agricoltura.
-deep_from: idea
+  subject: Capre al pascolo nell'Himalaya occidentale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.400Z

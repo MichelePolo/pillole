@@ -22,6 +22,8 @@ image_subjects:
   - it:Michail Bachtin
   - it:Carnevale
   - en:Mikhail Bakhtin
+deep: "Nella festa popolare l'ingiuria diventa un gesto collettivo: mostra il sovrano come vecchio e mortale, ricordando che ogni potere finisce. Chi smaschera la rispettabilità del potere ne mina la legittimità. Per Bachtin questa funzione appartiene alla vita delle società che si rinnovano, non allo sfogo individuale di chi insulta."
+deep_from: idea
 image:
   key: 1a8612f601d42cdee085bd9c.webp
   w: 722
@@ -34,8 +36,7 @@ image:
     x: 0.46
     y: 0.36
   subject: Michail Michajlovič Bachtin
-deep: "Nella festa popolare l'ingiuria diventa un gesto collettivo: mostra il sovrano come vecchio e mortale, ricordando che ogni potere finisce. Chi smaschera la rispettabilità del potere ne mina la legittimità. Per Bachtin questa funzione appartiene alla vita delle società che si rinnovano, non allo sfogo individuale di chi insulta."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.429Z

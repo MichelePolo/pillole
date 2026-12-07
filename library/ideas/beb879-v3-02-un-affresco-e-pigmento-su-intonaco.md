@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Affresco
   - it:Cappella degli Scrovegni
+deep: "Il colore non viene steso sopra un muro finito: viene assorbito dalla superficie mentre l'intonaco è ancora bagnato, e asciugando resta dentro di esso. Ne segue che l'artista lavora per parti, in tempi stretti, prima che l'intonaco asciughi troppo. Per questo il metodo spiega sia la durata di questi dipinti sia la precisione richiesta a chi li esegue."
+deep_from: idea
 image:
   key: f37cf45d391ff5853aa67d35.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_Il_Giudizio_Universale.jpg
   article: it:Affresco
-  subject: Affresco
-deep: "Il colore non viene steso sopra un muro finito: viene assorbito dalla superficie mentre l'intonaco è ancora bagnato, e asciugando resta dentro di esso. Ne segue che l'artista lavora per parti, in tempi stretti, prima che l'intonaco asciughi troppo. Per questo il metodo spiega sia la durata di questi dipinti sia la precisione richiesta a chi li esegue."
-deep_from: idea
+  subject: Il Giudizio Universale di Michelangelo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.156Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Dark matter
   - en:White dwarf
   - en:Neutron star
+deep: Se la gravità trattenesse queste particelle, stelle e pianeti si comporterebbero come trappole lente, e il loro interno custodirebbe un'informazione sul materiale invisibile del cosmo. Un corpo celeste che accumula particelle nel tempo diventa un luogo dove i segnali si sommano, invece di disperdersi nello spazio. Resta da vedere se le proprietà necessarie alla cattura siano davvero quelle ipotizzate.
+deep_from: idea
 image:
   key: d77cd9155c9940e3251ae771.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
   article: en:Dark matter
-  subject: Materia oscura
-deep: Se la gravità trattenesse queste particelle, stelle e pianeti si comporterebbero come trappole lente, e il loro interno custodirebbe un'informazione sul materiale invisibile del cosmo. Un corpo celeste che accumula particelle nel tempo diventa un luogo dove i segnali si sommano, invece di disperdersi nello spazio. Resta da vedere se le proprietà necessarie alla cattura siano davvero quelle ipotizzate.
-deep_from: idea
+  subject: Mappa della radiazione cosmica di fondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.924Z

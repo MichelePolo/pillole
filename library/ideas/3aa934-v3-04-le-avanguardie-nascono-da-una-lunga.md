@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Romanticismo
   - it:Realismo (arte)
+deep: "Le rotture artistiche hanno una storia interna: l'impressionismo appare come l'esito di correnti precedenti, non come un salto improvviso. Romanticismo e Realismo avevano già ridimensionato il soggetto storico e religioso, dato spazio al paesaggio e messo il colore davanti al disegno. Chi osserva solo la novità del risultato rischia di non vedere questa lunga preparazione, che spesso precede di molto l'accettazione del pubblico."
+deep_from: idea
 image:
   key: 3255ba47d1e1276248975f92.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:El_Beso_(Pinacoteca_de_Brera,_Mil%C3%A1n,_1859).jpg
   article: it:Romanticismo
-  subject: Romanticismo
-deep: "Le rotture artistiche hanno una storia interna: l'impressionismo appare come l'esito di correnti precedenti, non come un salto improvviso. Romanticismo e Realismo avevano già ridimensionato il soggetto storico e religioso, dato spazio al paesaggio e messo il colore davanti al disegno. Chi osserva solo la novità del risultato rischia di non vedere questa lunga preparazione, che spesso precede di molto l'accettazione del pubblico."
-deep_from: idea
+  subject: Il bacio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.245Z

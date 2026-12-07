@@ -22,6 +22,8 @@ image_subjects:
   - en:Liquid metal
   - it:Metallo liquido
   - en:Soft robotics
+deep: Un materiale che conduce, scorre e reagisce in superficie può svolgere ruoli che di solito sono affidati a componenti diversi. Secondo Weihua Li, questa combinazione permette di usare il metallo liquido come parte elettrica che si deforma e come interfaccia chimica attiva, nello stesso punto. Per i dispositivi morbidi, cioè quelli che si piegano durante l'uso, ciò significa meno pezzi separati e una struttura più semplice.
+deep_from: idea
 image:
   key: 2c1c6a1d1a4642ce6e9b3a1a.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Liquid_gallium_pouring.png
   article: en:Liquid metal
-  subject: Liquid metal
-deep: Un materiale che conduce, scorre e reagisce in superficie può svolgere ruoli che di solito sono affidati a componenti diversi. Secondo Weihua Li, questa combinazione permette di usare il metallo liquido come parte elettrica che si deforma e come interfaccia chimica attiva, nello stesso punto. Per i dispositivi morbidi, cioè quelli che si piegano durante l'uso, ciò significa meno pezzi separati e una struttura più semplice.
-deep_from: idea
+  subject: Gallio liquido versato in una mano
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.435Z

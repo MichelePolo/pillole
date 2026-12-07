@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Lupo
   - en:Gray wolf
+deep: "Spostare l'obiettivo dal genoma al processo cambia il criterio con cui si decide un intervento. Un lupo che porta tracce di incrocio non è per questo un fallimento della specie, se ciò che conta è la storia evolutiva che lo ha prodotto. Ma il criterio ha un limite concreto: quando tratti di origine domestica, come la docilità, passano nelle popolazioni selvatiche tramite ibridi che si riproducono, quel processo rischia di essere alterato dall'interno."
+deep_from: idea
 image:
   key: 14f397724104e33dfa2439ba.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:European_grey_wolf_in_Prague_zoo_2.jpg
   article: it:Canis lupus
-  subject: Canis lupus
-deep: "Spostare l'obiettivo dal genoma al processo cambia il criterio con cui si decide un intervento. Un lupo che porta tracce di incrocio non è per questo un fallimento della specie, se ciò che conta è la storia evolutiva che lo ha prodotto. Ma il criterio ha un limite concreto: quando tratti di origine domestica, come la docilità, passano nelle popolazioni selvatiche tramite ibridi che si riproducono, quel processo rischia di essere alterato dall'interno."
-deep_from: idea
+  subject: Lupo grigio europeo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.149Z

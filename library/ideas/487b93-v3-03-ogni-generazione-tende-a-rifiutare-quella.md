@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Cahiers du cinéma
   - it:Marcel Carné
+deep: "Un giovane che rifiuta il padre non ha ancora un'alternativa costruita. Vale anche per Carné: l'etichetta di cinema di papà attaccava un'intera stagione, non solo i suoi film. Chi lo aveva sognato in strada si trovò collocato dalla parte sbagliata della linea, senza aver cambiato idea. Il cambiamento di posizione dipende dalla cornice di chi guarda, più che dal contenuto del lavoro."
+deep_from: idea
 image:
   key: 0d40f1c32151302926d3dee1.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cahiers_du_Cin%C3%A9ma_logo.svg
   article: it:Cahiers du cinéma
-  subject: Cahiers du cinéma
-deep: "Un giovane che rifiuta il padre non ha ancora un'alternativa costruita. Vale anche per Carné: l'etichetta di cinema di papà attaccava un'intera stagione, non solo i suoi film. Chi lo aveva sognato in strada si trovò collocato dalla parte sbagliata della linea, senza aver cambiato idea. Il cambiamento di posizione dipende dalla cornice di chi guarda, più che dal contenuto del lavoro."
-deep_from: idea
+  subject: Logo dei Cahiers du cinéma
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

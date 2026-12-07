@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Version control
   - en:Hallucination (artificial intelligence)
+deep: "Una modifica CAS chiede all'agente il testo vecchio e quello nuovo, e il sistema la applica solo se il testo vecchio corrisponde ancora al file. La verifica protegge da due rischi: altri possono aver cambiato il file, e un modello può immaginare una riga che non esiste. Il prezzo è che il modello deve riscrivere il testo originale, consumando token e rischiando errori con caratteri speciali e spazi."
+deep_from: idea
 image:
   key: c60cb969f7f7f4dcd84953fb.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
   article: it:Controllo versione
   bg: "#ffffff"
-  subject: Controllo versione
-deep: "Una modifica CAS chiede all'agente il testo vecchio e quello nuovo, e il sistema la applica solo se il testo vecchio corrisponde ancora al file. La verifica protegge da due rischi: altri possono aver cambiato il file, e un modello può immaginare una riga che non esiste. Il prezzo è che il modello deve riscrivere il testo originale, consumando token e rischiando errori con caratteri speciali e spazi."
-deep_from: idea
+  subject: Albero delle revisioni di un progetto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.468Z

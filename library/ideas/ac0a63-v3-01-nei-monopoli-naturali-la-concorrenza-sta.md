@@ -22,6 +22,8 @@ image_subjects:
   - it:Monopolio naturale
   - it:Rete elettrica
   - it:Distribuzione dell'energia elettrica
+deep: Quando una rete non può essere duplicata, la concorrenza non riguarda il percorso dei cavi ma la scelta di chi la gestisce. Una gara permette di fissare nel bando gli investimenti richiesti e di confrontare candidati diversi, invece di riconfermare il gestore uscente per abitudine. Ogni proroga senza gara conserva l'assetto attuale, con i suoi limiti, e rende più difficile verificare se un'alternativa avrebbe fatto meglio.
+deep_from: idea
 image:
   key: fea5fad82485bbbc40aaf2b3.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:NIGU_transmision_line_near_Te_Kauwhata.JPG
   article: en:Natural monopoly
-  subject: Monopolio naturale
-deep: Quando una rete non può essere duplicata, la concorrenza non riguarda il percorso dei cavi ma la scelta di chi la gestisce. Una gara permette di fissare nel bando gli investimenti richiesti e di confrontare candidati diversi, invece di riconfermare il gestore uscente per abitudine. Ogni proroga senza gara conserva l'assetto attuale, con i suoi limiti, e rende più difficile verificare se un'alternativa avrebbe fatto meglio.
-deep_from: idea
+  subject: Linea ad alta tensione in Nuova Zelanda
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

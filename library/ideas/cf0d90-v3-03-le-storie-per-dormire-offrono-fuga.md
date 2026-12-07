@@ -24,6 +24,8 @@ image_subjects:
   - en:Sleep story
   - it:Sonno
   - en:Escapism
+deep: "Un personaggio poco definito lascia spazio a chi ascolta, che può inserirvisi senza confrontarsi con nessuna differenza. Per l'autore questo tratto risponde a un disagio diffuso: una cultura che invita a guardare continuamente dentro di sé produce il bisogno di uscirne. La vaghezza diventa così una via di fuga dal proprio io, e aiuta a capire il successo del genere negli ultimi anni."
+deep_from: idea
 image:
   key: e5bf041fcebf2112dfce0a64.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.19
     y: 0.15
-  subject: Sonno
-deep: "Un personaggio poco definito lascia spazio a chi ascolta, che può inserirvisi senza confrontarsi con nessuna differenza. Per l'autore questo tratto risponde a un disagio diffuso: una cultura che invita a guardare continuamente dentro di sé produce il bisogno di uscirne. La vaghezza diventa così una via di fuga dal proprio io, e aiuta a capire il successo del genere negli ultimi anni."
-deep_from: idea
+  subject: Collage di animali addormentati
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.342Z

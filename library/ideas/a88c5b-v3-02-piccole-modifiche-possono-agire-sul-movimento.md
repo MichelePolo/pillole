@@ -24,6 +24,8 @@ image_subjects:
   - en:Ribozyme
   - it:RNA
   - en:Catalysis
+deep: "Due gruppi metile vicino al sito attivo possono accelerare una reazione senza prendervi parte chimicamente. Agiscono irrigidendo la zona in cui avviene la reazione, così gli atomi restano nella posizione giusta più a lungo e il passaggio più lento richiede meno energia. Un effetto di questo tipo non si vede guardando solo i legami coinvolti: serve osservare come la molecola si muove e quanto è rigida."
+deep_from: idea
 image:
   key: df6e5f1aedf4ba29fd2c5032.webp
   w: 800
@@ -34,8 +36,7 @@ image:
   article: it:RNA
   bg: "#ffffff"
   subject: RNA
-deep: "Due gruppi metile vicino al sito attivo possono accelerare una reazione senza prendervi parte chimicamente. Agiscono irrigidendo la zona in cui avviene la reazione, così gli atomi restano nella posizione giusta più a lungo e il passaggio più lento richiede meno energia. Un effetto di questo tipo non si vede guardando solo i legami coinvolti: serve osservare come la molecola si muove e quanto è rigida."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.643Z

@@ -26,6 +26,8 @@ image_subjects:
   - en:Vibe coding
   - en:Video game design
   - it:Videogioco
+deep: Se la generazione è facile, ciò che resta distintivo è il tempo speso sul progetto e la qualità delle prove fatte sul gioco. Chi affina il proprio gusto nel design e ripete i playtest può arrivare a risultati che prima non esistevano. Il giudizio sul valore si sposta così dall'atto di creare alla cura dell'intenzione e dell'iterazione, cioè a ciò che una persona aggiunge.
+deep_from: idea
 image:
   key: 342fd6b2e762dbe7aa0fbb0d.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Microphone_to_chat_with_the_chat_bot.jpg
   article: en:Vibe coding
-  subject: Vibe coding
-deep: Se la generazione è facile, ciò che resta distintivo è il tempo speso sul progetto e la qualità delle prove fatte sul gioco. Chi affina il proprio gusto nel design e ripete i playtest può arrivare a risultati che prima non esistevano. Il giudizio sul valore si sposta così dall'atto di creare alla cura dell'intenzione e dell'iterazione, cioè a ciò che una persona aggiunge.
-deep_from: idea
+  subject: Microfono per chattare con un chatbot
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

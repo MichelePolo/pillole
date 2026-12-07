@@ -24,6 +24,8 @@ image_subjects:
   - en:Gideon Klein
   - en:Alois Hába
   - en:Theresienstadt Ghetto
+deep: Gideon Klein ebbe una breve formazione formale, ma da ragazzo passava le notti a leggere partiture, e da quello studio solitario nacque un linguaggio solido. Il caso suggerisce che i testi musicali, letti direttamente, possano sostituire in parte un percorso accademico. Va però ricordato che era già un pianista molto preparato, quindi il punto di partenza non era nullo.
+deep_from: idea
 image:
   key: b5e6a73d4292ff57fea04677.webp
   w: 628
@@ -36,8 +38,7 @@ image:
     x: 0.45
     y: 0.45
   subject: Alois Hába
-deep: Gideon Klein ebbe una breve formazione formale, ma da ragazzo passava le notti a leggere partiture, e da quello studio solitario nacque un linguaggio solido. Il caso suggerisce che i testi musicali, letti direttamente, possano sostituire in parte un percorso accademico. Va però ricordato che era già un pianista molto preparato, quindi il punto di partenza non era nullo.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

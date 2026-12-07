@@ -21,6 +21,8 @@ image_subjects:
   - it:Ipermobilità articolare
   - it:Sindrome di Ehlers-Danlos
   - it:Lussazione
+deep: Il fatto che il corpo si muova più della media non dice nulla, da solo, sullo stato di salute. Trattare ogni movimento ampio come un segnale d'allarme porterebbe a esami e preoccupazioni inutili per molte persone. Il criterio utile è guardare ai sintomi che compaiono nel tempo, come un dolore che non passa o cedimenti ripetuti, perché sono quelli che cambiano davvero la valutazione.
+deep_from: idea
 image:
   key: 8a6cdbde4cfef314c647ef51.webp
   w: 369
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Hypermobile_fingers_and_thumb.jpg
   article: en:Hypermobility (joints)
-  subject: Lassità legamentosa
-deep: Il fatto che il corpo si muova più della media non dice nulla, da solo, sullo stato di salute. Trattare ogni movimento ampio come un segnale d'allarme porterebbe a esami e preoccupazioni inutili per molte persone. Il criterio utile è guardare ai sintomi che compaiono nel tempo, come un dolore che non passa o cedimenti ripetuti, perché sono quelli che cambiano davvero la valutazione.
-deep_from: idea
+  subject: Dita e pollice iperestensibili
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.038Z

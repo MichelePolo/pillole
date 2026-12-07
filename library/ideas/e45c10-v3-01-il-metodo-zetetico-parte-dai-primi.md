@@ -24,6 +24,8 @@ image_subjects:
   - en:Zetetic astronomy
   - en:Samuel Rowbotham
   - en:Flat Earth
+deep: "Un metodo che parte dai primi principi valuta un argomento dalla qualità delle prove, non dal consenso di esperti o istituzioni. Ma dichiararsi indipendenti non protegge dall'errore: se gli esperimenti sono scelti o letti in modo parziale, il metodo può portare a conclusioni false. La garanzia sta nel controllo continuo delle prove, non nella diffidenza verso il sapere consolidato in quanto tale."
+deep_from: idea
 image:
   key: 6fe6a1472bcdc721da014001.webp
   w: 543
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flat_earth.png
   article: en:Modern flat Earth beliefs
-  subject: Modern flat Earth beliefs
-deep: "Un metodo che parte dai primi principi valuta un argomento dalla qualità delle prove, non dal consenso di esperti o istituzioni. Ma dichiararsi indipendenti non protegge dall'errore: se gli esperimenti sono scelti o letti in modo parziale, il metodo può portare a conclusioni false. La garanzia sta nel controllo continuo delle prove, non nella diffidenza verso il sapere consolidato in quanto tale."
-deep_from: idea
+  subject: Modello della Terra piatta
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

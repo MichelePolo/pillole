@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Lattato
   - en:Lactic acid
+deep: Le due forme del lattato hanno la stessa composizione e si distinguono solo per la disposizione nello spazio, ma la forma D nasce da un percorso di smaltimento di una sostanza reattiva, quindi lega la chimica della cellula alla sua difesa interna. Trovarne di più, insieme a più GLO1, nelle cellule resistenti collega questo percorso alla resistenza. Il nesso con i farmaci va ancora chiarito, ma la pista è concreta e precisa.
+deep_from: idea
 image:
   key: 5a69c072b972bb1d373ab498.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Acido_S-lattico_struttura.svg
   article: it:Acido lattico
   bg: "#ffffff"
-  subject: Acido lattico
-deep: Le due forme del lattato hanno la stessa composizione e si distinguono solo per la disposizione nello spazio, ma la forma D nasce da un percorso di smaltimento di una sostanza reattiva, quindi lega la chimica della cellula alla sua difesa interna. Trovarne di più, insieme a più GLO1, nelle cellule resistenti collega questo percorso alla resistenza. Il nesso con i farmaci va ancora chiarito, ma la pista è concreta e precisa.
-deep_from: idea
+  subject: Formula di struttura dell'acido S-lattico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.108Z

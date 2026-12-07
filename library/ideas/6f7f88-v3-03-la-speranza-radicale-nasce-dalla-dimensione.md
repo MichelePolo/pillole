@@ -24,6 +24,8 @@ image_subjects:
   - it:Speranza
   - it:Comunità
   - it:Psicoanalisi
+deep: "Se l'io si forma nel rapporto con gli altri, la speranza non può essere un atteggiamento privato da coltivare da soli. Il testo la lega al desiderio di comunità, cioè a un legame che si costruisce insieme. Così la domanda cambia: non più se il mondo finirà, ma quali relazioni rendono possibile un futuro. È una tesi degli autori, e il suo peso sta nel contrapporla alla sola visione della catastrofe."
+deep_from: idea
 image:
   key: bb47655b286a46f288c08bcf.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.51
     y: 0.29
-  subject: Speranza
-deep: "Se l'io si forma nel rapporto con gli altri, la speranza non può essere un atteggiamento privato da coltivare da soli. Il testo la lega al desiderio di comunità, cioè a un legame che si costruisce insieme. Così la domanda cambia: non più se il mondo finirà, ma quali relazioni rendono possibile un futuro. È una tesi degli autori, e il suo peso sta nel contrapporla alla sola visione della catastrofe."
-deep_from: idea
+  subject: Speranza di Ludwik Stasiak
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.891Z

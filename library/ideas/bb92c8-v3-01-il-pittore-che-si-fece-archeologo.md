@@ -24,6 +24,8 @@ image_subjects:
   - it:Marian Wawrzeniecki
   - en:Obsidian
   - en:Archaeology
+deep: "Il caso di Wawrzeniecki mostra un passaggio poco ovvio: il lavoro di chi scava e classifica reperti può diventare materia per l'immaginazione. Un archeologo che dipinge tende a leggere le tracce alla luce di ciò che ha visto sul campo, e la sua pittura finisce per riflettere una lettura già orientata. Il confine tra prova e suggestione diventa così difficile da tracciare, anche per chi l'ha vissuto in prima persona."
+deep_from: idea
 image:
   key: 7dec1a8d2f452a2351e2b255.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg
   article: en:Obsidian
-  subject: Ossidiana
-deep: "Il caso di Wawrzeniecki mostra un passaggio poco ovvio: il lavoro di chi scava e classifica reperti può diventare materia per l'immaginazione. Un archeologo che dipinge tende a leggere le tracce alla luce di ciò che ha visto sul campo, e la sua pittura finisce per riflettere una lettura già orientata. Il confine tra prova e suggestione diventa così difficile da tracciare, anche per chi l'ha vissuto in prima persona."
-deep_from: idea
+  subject: Campione di ossidiana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.723Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Convolutional neural network
   - en:Attention (machine learning)
   - en:The Bitter Lesson
+deep: "Secondo l'autore, la lezione amara viene letta male se si pensa che ogni struttura sia un ostacolo. Le reti convoluzionali hanno incorporato l'invarianza alla traslazione, e l'attenzione ha modellato relazioni a lunga distanza tra simboli. Queste scelte nascono dall'osservazione di come è fatto il problema. Una struttura vale però solo dove corrisponde ai dati reali: non in ogni dominio possibile, ma in quelli che le persone hanno raccolto e interpretato."
+deep_from: idea
 image:
   key: e2c0558ad5c8aae475584485.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
-  subject: Attention (machine learning)
-deep: "Secondo l'autore, la lezione amara viene letta male se si pensa che ogni struttura sia un ostacolo. Le reti convoluzionali hanno incorporato l'invarianza alla traslazione, e l'attenzione ha modellato relazioni a lunga distanza tra simboli. Queste scelte nascono dall'osservazione di come è fatto il problema. Una struttura vale però solo dove corrisponde ai dati reali: non in ogni dominio possibile, ma in quelli che le persone hanno raccolto e interpretato."
-deep_from: idea
+  subject: Schema del meccanismo di attenzione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.322Z

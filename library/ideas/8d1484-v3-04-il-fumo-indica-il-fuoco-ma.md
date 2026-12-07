@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Jerry Fodor
   - en:Smoke
+deep: "Fodor distingue portare informazione da avere contenuto semantico. Il fumo indica un fuoco, mentre la parola fumo significa fumo: sono due relazioni diverse, e nell'uso quotidiano si sovrappongono così spesso da sembrare una sola. Tenerle separate permette di capire quando un segnale ci dice qualcosa su altro e quando un termine esprime il proprio oggetto. È una distinzione dell'autore sul rapporto tra questi due concetti."
+deep_from: idea
 image:
   key: a02de05c1c7ce6b23a51e900.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Ognisko_ubt_0126.jpeg
   article: en:Smoke
-  subject: Fumo
-deep: "Fodor distingue portare informazione da avere contenuto semantico. Il fumo indica un fuoco, mentre la parola fumo significa fumo: sono due relazioni diverse, e nell'uso quotidiano si sovrappongono così spesso da sembrare una sola. Tenerle separate permette di capire quando un segnale ci dice qualcosa su altro e quando un termine esprime il proprio oggetto. È una distinzione dell'autore sul rapporto tra questi due concetti."
-deep_from: idea
+  subject: Un falò
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.960Z

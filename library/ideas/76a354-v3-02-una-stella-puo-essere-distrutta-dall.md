@@ -23,6 +23,8 @@ image_subjects:
   - en:Accretion disk
   - en:Primordial black hole
   - en:Black hole
+deep: La conseguenza centrale è che la stessa stella può finire consumata lentamente oppure saltare in aria in pochi minuti, a seconda di quanta massa il buco nero riesce ad accumulare prima di esaurire la stella. Se la massa critica viene raggiunta, i getti relativistici gonfiano un bozzolo di plasma che distrugge la stella dall'interno. Le condizioni della cattura decidono quindi l'esito.
+deep_from: idea
 image:
   key: a182d327a1f73cf0b7615741.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BlackHoleMovementsmoother.gif
   article: en:Accretion disk
   bg: "#000000"
-  subject: Disco di accrescimento
-deep: La conseguenza centrale è che la stessa stella può finire consumata lentamente oppure saltare in aria in pochi minuti, a seconda di quanta massa il buco nero riesce ad accumulare prima di esaurire la stella. Se la massa critica viene raggiunta, i getti relativistici gonfiano un bozzolo di plasma che distrugge la stella dall'interno. Le condizioni della cattura decidono quindi l'esito.
-deep_from: idea
+  subject: Buco nero simulato con disco di accrescimento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.246Z

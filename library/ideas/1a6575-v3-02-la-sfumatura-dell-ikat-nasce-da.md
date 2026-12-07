@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Ikat
   - it:Tessitura
+deep: I legacci non chiudono del tutto i fili, e il colorante passa oltre il contorno previsto. La sfumatura dell'ikat nasce da questo scarto, e diventa il segno riconoscibile della tecnica. Una caratteristica che sembrerebbe un difetto si trasforma così in valore estetico. Il pregio dell'oggetto sta nel modo in cui il processo sfugge al controllo.
+deep_from: idea
 image:
   key: f51e74afbd8cd8c4f3ef9e6b.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Tessitura.jpg
   article: it:Tessitura
-  subject: Tessitura
-deep: I legacci non chiudono del tutto i fili, e il colorante passa oltre il contorno previsto. La sfumatura dell'ikat nasce da questo scarto, e diventa il segno riconoscibile della tecnica. Una caratteristica che sembrerebbe un difetto si trasforma così in valore estetico. Il pregio dell'oggetto sta nel modo in cui il processo sfugge al controllo.
-deep_from: idea
+  subject: Navetta che inserisce la trama
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.627Z

@@ -22,7 +22,10 @@ export interface ImageMeta {
   license: string; // "CC BY-SA 4.0", "Pubblico dominio"…
   page: string; // la pagina del file su Commons (o su Wikipedia)
   article: string; // la voce da cui viene, "en:Metropolis (Dix)"
-  subject?: string; // il soggetto, da mostrare sopra l'immagine intera: il titolo della voce in italiano, se c'è (subjectOf)
+  // Il soggetto, da mostrare sopra l'immagine intera: prima il titolo della voce in italiano, se c'è
+  // (subjectOf); poi la didascalia scelta dal modello (images-captions.ts, subject_by: model).
+  subject?: string;
+  subject_by?: 'model';
   focus?: { x: number; y: number }; // il centro dei volti, da tenere nel ritaglio (images-focus.ts)
   bg?: string; // il colore del bordo uniforme (schemi, formule): l'app la mostra intera su di esso
 }
@@ -159,8 +162,15 @@ async function get(url: string | URL): Promise<Response> {
 }
 
 // host: "it.wikipedia.org", "en.wikipedia.org" o "commons.wikimedia.org"
-async function api(host: string, params: Record<string, string>): Promise<any> {
+export async function api(host: string, params: Record<string, string>): Promise<any> {
   const res = await get(`https://${host}/w/api.php?${new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', ...params })}`);
+  if (!res.ok) throw new Error(`${host}: HTTP ${res.status}`);
+  return res.json();
+}
+
+// Le entità di Wikidata o di Commons (dati strutturati dei file): action=wbgetentities.
+export async function wb(host: string, params: Record<string, string>): Promise<any> {
+  const res = await get(`https://${host}/w/api.php?${new URLSearchParams({ action: 'wbgetentities', format: 'json', ...params })}`);
   if (!res.ok) throw new Error(`${host}: HTTP ${res.status}`);
   return res.json();
 }

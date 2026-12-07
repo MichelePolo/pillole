@@ -24,6 +24,8 @@ image_subjects:
   - it:John D. Rockefeller Jr.
   - it:Palisades Interstate Park
   - it:Automobile
+deep: La convinzione di Rockefeller spiega perché le strade per auto siano diventate parte dei parchi. Vedere la tutela e l'automobile come compatibili rendeva plausibile l'idea che le strade proteggessero la natura invece di sfigurarla. È una tesi che oggi suona discutibile, ma mostra quanto la difesa della natura potesse convivere con l'automobile.
+deep_from: idea
 image:
   key: 3d13311f4fc69558c286a565.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.37
-  subject: John Davison Rockefeller Jr.
-deep: La convinzione di Rockefeller spiega perché le strade per auto siano diventate parte dei parchi. Vedere la tutela e l'automobile come compatibili rendeva plausibile l'idea che le strade proteggessero la natura invece di sfigurarla. È una tesi che oggi suona discutibile, ma mostra quanto la difesa della natura potesse convivere con l'automobile.
-deep_from: idea
+  subject: John Davison Rockefeller Jr
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.689Z

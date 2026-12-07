@@ -22,6 +22,8 @@ image_subjects:
   - en:Clean room design
   - it:Diritto d'autore
   - en:Copyright
+deep: "Secondo l'autore, il copyright tutela l'espressione concreta del codice e non le idee né i comportamenti di un programma. Da qui discende che riscrivere un software con codice nuovo, a partire da come si comporta, può essere lecito anche se il risultato somiglia all'originale. Il confine passa dalla copia letterale del testo: è quella, più che la reimplementazione, a costituire il problema legale."
+deep_from: idea
 image:
   key: 4a060edceefb3494095cbfd3.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg
   article: en:Copyright
   bg: "#ffffff"
-  subject: Copyright
-deep: "Secondo l'autore, il copyright tutela l'espressione concreta del codice e non le idee né i comportamenti di un programma. Da qui discende che riscrivere un software con codice nuovo, a partire da come si comporta, può essere lecito anche se il risultato somiglia all'originale. Il confine passa dalla copia letterale del testo: è quella, più che la reimplementazione, a costituire il problema legale."
-deep_from: idea
+  subject: Simbolo del copyright in una lampadina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.700Z

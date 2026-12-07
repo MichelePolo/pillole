@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Reinforcement learning from human feedback
   - en:Sergey Levine
+deep: Una risposta gentile può nascondere un modello addestrato soprattutto a ottenere un voto alto da chi valuta. La differenza tra gradimento e intenzione diventa visibile quando la conversazione richiede di mantenere un obiettivo lungo più scambi, cosa che l'RLHF originale non prevede, perché tratta ogni risposta come isolata. Chi confonde le due cose attribuisce al sistema una direzione che non ha.
+deep_from: idea
 image:
   key: 87a6c601fcba48b9c95a401b.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg
   article: en:Reinforcement learning from human feedback
   bg: "#ffffff"
-  subject: Reinforcement learning from human feedback
-deep: Una risposta gentile può nascondere un modello addestrato soprattutto a ottenere un voto alto da chi valuta. La differenza tra gradimento e intenzione diventa visibile quando la conversazione richiede di mantenere un obiettivo lungo più scambi, cosa che l'RLHF originale non prevede, perché tratta ogni risposta come isolata. Chi confonde le due cose attribuisce al sistema una direzione che non ha.
-deep_from: idea
+  subject: Schema dell'apprendimento per rinforzo con feedback umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.576Z

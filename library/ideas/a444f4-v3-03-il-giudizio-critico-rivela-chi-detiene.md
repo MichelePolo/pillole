@@ -22,6 +22,8 @@ image_subjects:
   - it:Ingeborg Bachmann
   - en:Film criticism
   - en:Sandra Hüller
+deep: "Il linguaggio delle recensioni non è neutro quando parla di una scrittrice. Le domande sulla vita privata e i sospetti sulla fama spostano l'attenzione dal testo alla donna, come se il giudizio dovesse prima verificare se lei corrisponde a un'immagine. Questo rivela chi ha il diritto di definire il valore di un'opera. Il meccanismo non riguarda solo i toni dichiaratamente ostili: anche le lodi condiscendenti rientrano nella stessa logica."
+deep_from: idea
 image:
   key: f2ad9d3b1d5652a1cafccdf6.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.48
     y: 0.2
-  subject: Critica cinematografica
-deep: "Il linguaggio delle recensioni non è neutro quando parla di una scrittrice. Le domande sulla vita privata e i sospetti sulla fama spostano l'attenzione dal testo alla donna, come se il giudizio dovesse prima verificare se lei corrisponde a un'immagine. Questo rivela chi ha il diritto di definire il valore di un'opera. Il meccanismo non riguarda solo i toni dichiaratamente ostili: anche le lodi condiscendenti rientrano nella stessa logica."
-deep_from: idea
+  subject: Russ Meyer e Roger Ebert
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.385Z

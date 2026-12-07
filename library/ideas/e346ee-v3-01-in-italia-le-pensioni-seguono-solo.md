@@ -22,6 +22,8 @@ image_subjects:
   - it:Pensione
   - it:Istituto nazionale di statistica
   - it:Indice dei prezzi al consumo
+deep: Se la pensione cresce solo con i prezzi, il suo valore reale dipende da un'unica variabile e non dal benessere del paese. Chi lavora vede salari che possono salire con la produttività, mentre chi è in pensione resta agganciato al costo della vita. La distanza tra questi due percorsi, col tempo, si allarga e può spiegare perché la spesa previdenziale resti così contestata.
+deep_from: idea
 image:
   key: e4f4b827fe57b8d240dabdc0.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Consumer_price_index_2024_relative_to_2010.svg
   article: en:Consumer price index
-  subject: Indice dei prezzi al consumo
-deep: Se la pensione cresce solo con i prezzi, il suo valore reale dipende da un'unica variabile e non dal benessere del paese. Chi lavora vede salari che possono salire con la produttività, mentre chi è in pensione resta agganciato al costo della vita. La distanza tra questi due percorsi, col tempo, si allarga e può spiegare perché la spesa previdenziale resti così contestata.
-deep_from: idea
+  subject: Mappa dell'indice dei prezzi al consumo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

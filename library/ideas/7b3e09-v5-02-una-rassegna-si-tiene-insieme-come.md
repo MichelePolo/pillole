@@ -23,6 +23,8 @@ image_subjects:
   - it:Le città invisibili
   - it:Italo Calvino
   - en:Invisible Cities
+deep: "Il ponte di Marco Polo illustra un'unità che non viene prima dei pezzi ma nasce dal loro accostamento: senza pietre non esiste arco. Una rassegna può dunque comporre un quadro della creatività under 35 mettendo insieme spettacoli diversi per forma e carattere. Il senso emerge dalla sequenza stessa, e può mostrare il passaggio dalla formazione alla professionalizzazione senza che un tema sia dichiarato in partenza."
+deep_from: idea
 image:
   key: 412c9ee84853bf9589d29f71.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.52
     y: 0.52
   subject: Italo Calvino
-deep: "Il ponte di Marco Polo illustra un'unità che non viene prima dei pezzi ma nasce dal loro accostamento: senza pietre non esiste arco. Una rassegna può dunque comporre un quadro della creatività under 35 mettendo insieme spettacoli diversi per forma e carattere. Il senso emerge dalla sequenza stessa, e può mostrare il passaggio dalla formazione alla professionalizzazione senza che un tema sia dichiarato in partenza."
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.386Z

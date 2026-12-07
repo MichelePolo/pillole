@@ -24,6 +24,8 @@ image_subjects:
   - it:Hans-Georg Gadamer
   - it:Verità e metodo
   - it:Ermeneutica
+deep: Restituire al pregiudizio il senso di giudizio anticipato cambia il modo di affrontare l'errore. Se ogni comprensione parte da attese, la questione non è liberarsene del tutto, ma accorgersi di quali reggono e quali vanno corrette durante la conversazione. Chi tratta ogni pregiudizio come una distorsione rinuncia in partenza a qualcosa che rende possibile capire, e finisce per fidarsi solo di ciò che pensa di sapere senza verificarlo.
+deep_from: idea
 image:
   key: b55c1392747ad5dc38087ebe.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.57
     y: 0.21
   subject: Hans-Georg Gadamer
-deep: Restituire al pregiudizio il senso di giudizio anticipato cambia il modo di affrontare l'errore. Se ogni comprensione parte da attese, la questione non è liberarsene del tutto, ma accorgersi di quali reggono e quali vanno corrette durante la conversazione. Chi tratta ogni pregiudizio come una distorsione rinuncia in partenza a qualcosa che rende possibile capire, e finisce per fidarsi solo di ciò che pensa di sapere senza verificarlo.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.923Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Giustizia retributiva
   - en:Retributive justice
+deep: "Chi pensa che la pena serva solo a prevenire reati deve spiegare perché un colpevole debba soffrire anche quando la sofferenza non produce nulla di utile. La teoria retributiva risponde che il torto già commesso basta a giustificare la sanzione. Resta però che l'intuizione, da sola, convince poco: senza principi più generali sul valore della colpa, il suo appoggio rimane fragile davanti a chi non la condivide."
+deep_from: idea
 image:
   key: b3466d55f89ccca669c66a98.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Pentonvilleiso19.jpg
   article: en:Retributive justice
   bg: "#ffffff"
-  subject: Retributive justice
-deep: "Chi pensa che la pena serva solo a prevenire reati deve spiegare perché un colpevole debba soffrire anche quando la sofferenza non produce nulla di utile. La teoria retributiva risponde che il torto già commesso basta a giustificare la sanzione. Resta però che l'intuizione, da sola, convince poco: senza principi più generali sul valore della colpa, il suo appoggio rimane fragile davanti a chi non la condivide."
-deep_from: idea
+  subject: Prospettiva isometrica del carcere di Pentonville
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.978Z

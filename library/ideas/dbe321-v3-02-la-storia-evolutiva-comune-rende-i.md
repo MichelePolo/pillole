@@ -20,6 +20,8 @@ quiz:
   a: Perché le soluzioni simili possono nascere per evoluzione convergente, senza una storia comune, e quindi non predicono allo stesso modo.
 image_subjects:
   - en:Homology (biology)
+deep: Il risultato sul topo vale per l'uomo perché le soluzioni sono state ereditate da un antenato comune, non perché l'evoluzione ripeta le stesse soluzioni. Due linee lontane che trovano soluzioni simili, come l'occhio del polpo e quello dei vertebrati, non offrono la stessa garanzia predittiva, perché quella somiglianza non ha una storia condivisa con noi.
+deep_from: idea
 image:
   key: d87ffe2fc0c04f35bb6c99e4.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Homology_vertebrates-en.svg
   article: en:Homology (biology)
   bg: "#ffffff"
-  subject: Omologia (biologia)
-deep: Il risultato sul topo vale per l'uomo perché le soluzioni sono state ereditate da un antenato comune, non perché l'evoluzione ripeta le stesse soluzioni. Due linee lontane che trovano soluzioni simili, come l'occhio del polpo e quello dei vertebrati, non offrono la stessa garanzia predittiva, perché quella somiglianza non ha una storia condivisa con noi.
-deep_from: idea
+  subject: Omologia negli arti dei vertebrati
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.939Z

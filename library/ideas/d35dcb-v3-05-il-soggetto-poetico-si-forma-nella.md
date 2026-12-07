@@ -24,6 +24,8 @@ image_subjects:
   - it:Poesia
   - it:Soggetto (filosofia)
   - en:Lyric poetry
+deep: "Se la voce di una poesia nasce dalla ripetizione, cercare un io anteriore alla pagina diventa un'operazione sbagliata in partenza. Chi legge una serie di versi riconosce un soggetto nel modo in cui le parole tornano e si variano. Così l'impersonalità cambia significato: non è un io scomparso, ma un io che smette di possedere la propria immagine e lascia che la forma lo costruisca passo dopo passo."
+deep_from: idea
 image:
   key: ae414c229c3d893cc705e9fc.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lyric-poetry-Walker-Highsmith.jpeg
   article: en:Lyric poetry
-  subject: Poesia lirica
-deep: "Se la voce di una poesia nasce dalla ripetizione, cercare un io anteriore alla pagina diventa un'operazione sbagliata in partenza. Chi legge una serie di versi riconosce un soggetto nel modo in cui le parole tornano e si variano. Così l'impersonalità cambia significato: non è un io scomparso, ma un io che smette di possedere la propria immagine e lascia che la forma lo costruisca passo dopo passo."
-deep_from: idea
+  subject: Poesia lirica di Henry O. Walker
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.580Z

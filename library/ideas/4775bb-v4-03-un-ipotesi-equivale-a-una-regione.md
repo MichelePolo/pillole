@@ -22,6 +22,8 @@ image_subjects:
   - en:Riemann zeta function
   - en:Complex plane
   - en:Riemann hypothesis
+deep: Spostare la domanda dalla retta a una regione del piano sembra un semplice cambio di formulazione, ma cambia il tipo di prova richiesta. Per escludere zeri a destra della retta basta mostrare che la funzione non si annulla in un'area aperta, senza elencare i punti uno per uno. La simmetria tra le due metà della striscia critica estende poi lo stesso argomento all'altra parte.
+deep_from: idea
 image:
   key: b0e3375638bb638a8b2309b1.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Domain_coloring_of_the_Riemann_zeta_function.png
   article: en:Riemann zeta function
   bg: "#ffffff"
-  subject: Funzione zeta di Riemann
-deep: Spostare la domanda dalla retta a una regione del piano sembra un semplice cambio di formulazione, ma cambia il tipo di prova richiesta. Per escludere zeri a destra della retta basta mostrare che la funzione non si annulla in un'area aperta, senza elencare i punti uno per uno. La simmetria tra le due metà della striscia critica estende poi lo stesso argomento all'altra parte.
-deep_from: idea
+  subject: Colorazione di dominio della funzione zeta
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

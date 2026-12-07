@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Laura Mulvey
   - en:Visual pleasure and narrative cinema
+deep: Negli anni Settanta alcuni teorici consideravano il piacere dello spettatore un cedimento all'ideologia, perché distoglieva dalla riflessione. L'idea opposta sostiene che l'esperienza sensoriale possa aprire a percezioni inedite, e quindi a immaginare alternative. Ne consegue che un film duro non va per forza preferito a uno godibile, e che il valore politico di un'opera dipende anche da ciò che fa sentire, non solo da ciò che dimostra.
+deep_from: idea
 image:
   key: af37f4766bc7a85cd3cdc45a.webp
   w: 360
@@ -35,8 +37,7 @@ image:
     x: 0.54
     y: 0.5
   subject: Laura Mulvey
-deep: Negli anni Settanta alcuni teorici consideravano il piacere dello spettatore un cedimento all'ideologia, perché distoglieva dalla riflessione. L'idea opposta sostiene che l'esperienza sensoriale possa aprire a percezioni inedite, e quindi a immaginare alternative. Ne consegue che un film duro non va per forza preferito a uno godibile, e che il valore politico di un'opera dipende anche da ciò che fa sentire, non solo da ciò che dimostra.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.525Z

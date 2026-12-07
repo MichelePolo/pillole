@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Jared Diamond
   - it:Jared Diamond
+deep: Se il peso di un leader varia con il regime, un giudizio su una figura storica dovrebbe partire dalle istituzioni in cui ha agito. Il carisma da solo spiega poco quando la fortuna e le congiunture pesano così tanto. Una biografia che isola la persona dal contesto rischia di attribuirle esiti che dipendevano anche da altro, soprattutto nei periodi in cui il margine personale era ampio.
+deep_from: idea
 image:
   key: ab1133bcd12dfc5ca9978033.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.53
     y: 0.24
   subject: Jared Diamond
-deep: Se il peso di un leader varia con il regime, un giudizio su una figura storica dovrebbe partire dalle istituzioni in cui ha agito. Il carisma da solo spiega poco quando la fortuna e le congiunture pesano così tanto. Una biografia che isola la persona dal contesto rischia di attribuirle esiti che dipendevano anche da altro, soprattutto nei periodi in cui il margine personale era ampio.
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.247Z

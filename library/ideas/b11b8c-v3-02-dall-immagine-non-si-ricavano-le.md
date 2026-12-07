@@ -22,6 +22,8 @@ image_subjects:
   - en:Perspective (graphical)
   - it:Prospettiva
   - it:Leon Battista Alberti
+deep: "Una foto o un disegno prospettico non bastano da soli a dire quanto è grande ciò che rappresentano, perché la dimensione dell'immagine dipende anche dalla distanza del piano. Chi voglia ricavare la grandezza reale deve disporre di un elemento di confronto di misura nota, presente nella scena o indicato a parte. Il limite non è un difetto del metodo: discende direttamente dal modo in cui la proiezione centrale trasforma le distanze."
+deep_from: idea
 image:
   key: 7aeaf4415460bafdefb78cd3.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Comparison_of_graphical_projections.svg
   article: en:Perspective (graphical)
-  subject: Prospettiva
-deep: "Una foto o un disegno prospettico non bastano da soli a dire quanto è grande ciò che rappresentano, perché la dimensione dell'immagine dipende anche dalla distanza del piano. Chi voglia ricavare la grandezza reale deve disporre di un elemento di confronto di misura nota, presente nella scena o indicato a parte. Il limite non è un difetto del metodo: discende direttamente dal modo in cui la proiezione centrale trasforma le distanze."
-deep_from: idea
+  subject: Confronto tra proiezioni grafiche
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

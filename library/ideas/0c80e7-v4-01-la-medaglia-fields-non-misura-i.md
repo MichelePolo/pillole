@@ -24,6 +24,8 @@ image_subjects:
   - it:Medaglia Fields
   - en:Fields Medal
   - it:John Charles Fields
+deep: "Per anni il premio fu poco noto anche tra i matematici, e il confronto con il Nobel arrivò tardi e spesso per scherzo. Il limite d'età adottato nel 1966 ha un effetto preciso: favorisce chi si era già affermato da giovane, e lascia fuori chi maturava più tardi. Così il palmarès diventa uno specchio delle decisioni prese nel tempo, più che una graduatoria stabile del talento."
+deep_from: idea
 image:
   key: f8686b42113134dc326c183b.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
   article: it:Medaglia Fields
   bg: "#7b010b"
-  subject: Medaglia Fields
-deep: "Per anni il premio fu poco noto anche tra i matematici, e il confronto con il Nobel arrivò tardi e spesso per scherzo. Il limite d'età adottato nel 1966 ha un effetto preciso: favorisce chi si era già affermato da giovane, e lascia fuori chi maturava più tardi. Così il palmarès diventa uno specchio delle decisioni prese nel tempo, più che una graduatoria stabile del talento."
-deep_from: idea
+  subject: Medaglia Fields con Archimede
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

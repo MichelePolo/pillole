@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Inductive reasoning
   - en:Abductive reasoning
+deep: "Chi passa da casi osservati a casi non osservati, o sceglie la spiegazione più plausibile di un fatto, accetta un rischio che la deduzione non corre. Nessuna buona spiegazione o generalizzazione chiude il discorso: resta la possibilità di un'alternativa vera. Per questo la solidità di questi argomenti si misura caso per caso, con verifiche e confronti che il solo schema logico non fornisce."
+deep_from: idea
 image:
   key: 579616d78c389f0baf9490dd.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Schema_Deduzione_Induzione.png
   article: it:Induzione
   bg: "#ffffff"
-  subject: Induzione
-deep: "Chi passa da casi osservati a casi non osservati, o sceglie la spiegazione più plausibile di un fatto, accetta un rischio che la deduzione non corre. Nessuna buona spiegazione o generalizzazione chiude il discorso: resta la possibilità di un'alternativa vera. Per questo la solidità di questi argomenti si misura caso per caso, con verifiche e confronti che il solo schema logico non fornisce."
-deep_from: idea
+  subject: Schema della deduzione e dell'induzione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.071Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Salmonella
   - it:Clostridium botulinum
   - en:Foodborne illness
+deep: "Una cottura agisce sui batteri vivi, ma la tossina già formata segue un percorso diverso. Il calore non è quindi un rimedio universale: il problema va cercato nel tempo e nelle condizioni in cui l'alimento è stato lasciato. Ciò sposta l'attenzione dalla fase finale della cottura alla conservazione precedente, che è il momento in cui il rischio si forma."
+deep_from: idea
 image:
   key: 1462b94ac29d3389413e69ac.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SalmonellaNIAID.jpg
   article: it:Salmonella
-  subject: Salmonella
-deep: "Una cottura agisce sui batteri vivi, ma la tossina già formata segue un percorso diverso. Il calore non è quindi un rimedio universale: il problema va cercato nel tempo e nelle condizioni in cui l'alimento è stato lasciato. Ciò sposta l'attenzione dalla fase finale della cottura alla conservazione precedente, che è il momento in cui il rischio si forma."
-deep_from: idea
+  subject: Salmonella Typhimurium invade cellule umane
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.440Z

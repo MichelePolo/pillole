@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Barbara Kopple
   - en:Amazon (company)
+deep: Il nome contrattuale stabilisce quali tutele esistono, e per questo la qualifica di autonomo pesa più di quanto sembri. Se il lavoratore non è dipendente, le protezioni previste per i dipendenti non si applicano e le spese che in altri casi ricadrebbero sull'azienda passano a lui. Kopple considera questa tecnica una forma di sfruttamento moderna proprio perché non nega il lavoro, ma si limita a chiamarlo in un altro modo.
+deep_from: idea
 image:
   key: be5570aa45fee98532b8a4f8.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg
   article: en:Amazon (company)
-  subject: Amazon
-deep: Il nome contrattuale stabilisce quali tutele esistono, e per questo la qualifica di autonomo pesa più di quanto sembri. Se il lavoratore non è dipendente, le protezioni previste per i dipendenti non si applicano e le spese che in altri casi ricadrebbero sull'azienda passano a lui. Kopple considera questa tecnica una forma di sfruttamento moderna proprio perché non nega il lavoro, ma si limita a chiamarlo in un altro modo.
-deep_from: idea
+  subject: Amazon Tower I in costruzione a Seattle
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.353Z

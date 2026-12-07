@@ -22,6 +22,8 @@ image_subjects:
   - it:Il medico condotto
   - en:The Doctor (painting)
   - it:Luke Fildes
+deep: Una scena si legge anche da ciò che esclude. Quando uno strumento che esisteva al tempo manca, lo sguardo non si ferma sulla tecnica ma si sposta su chi resta nella stanza. Che cosa l'opera lascia fuori diventa quindi parte del suo significato, e chiedersi cosa manca aiuta a vedere dove l'attenzione è davvero concentrata.
+deep_from: idea
 image:
   key: d420abf1e264322d21a54689.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.38
     y: 0.45
-  subject: The Doctor (painting)
-deep: Una scena si legge anche da ciò che esclude. Quando uno strumento che esisteva al tempo manca, lo sguardo non si ferma sulla tecnica ma si sposta su chi resta nella stanza. Che cosa l'opera lascia fuori diventa quindi parte del suo significato, e chiedersi cosa manca aiuta a vedere dove l'attenzione è davvero concentrata.
-deep_from: idea
+  subject: Il dottore di Luke Fildes
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.939Z

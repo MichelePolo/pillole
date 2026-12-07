@@ -24,6 +24,8 @@ image_subjects:
   - en:Solar nebula
   - it:Sistema solare
   - en:Potassium-40
+deep: Un dato misurato in superficie può avere più cause, e confonderle porta a conclusioni sbagliate sull'interno. Una parte dell'argon risale al gas da cui si è formato il Sistema solare, l'altra alla lenta trasformazione del potassio presente nelle rocce. Solo la seconda parte racconta quanta roccia c'è, quindi separarle diventa la condizione per usare l'argon come misura. Senza questa separazione, il gas dice poco sulla massa rocciosa.
+deep_from: idea
 image:
   key: 4bffa7a2e0a4e0a66d8eb516.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Mysterious_Case_of_the_Disappearing_Dust.jpg
   article: en:Formation and evolution of the Solar System
-  subject: Formazione ed evoluzione del sistema solare
-deep: Un dato misurato in superficie può avere più cause, e confonderle porta a conclusioni sbagliate sull'interno. Una parte dell'argon risale al gas da cui si è formato il Sistema solare, l'altra alla lenta trasformazione del potassio presente nelle rocce. Solo la seconda parte racconta quanta roccia c'è, quindi separarle diventa la condizione per usare l'argon come misura. Senza questa separazione, il gas dice poco sulla massa rocciosa.
-deep_from: idea
+  subject: Disco protoplanetario che scompare attorno a una stella
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

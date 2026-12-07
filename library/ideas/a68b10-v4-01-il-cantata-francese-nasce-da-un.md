@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Louis-Nicolas Clérambault
   - it:Cantata
+deep: "Adattare una forma straniera non significa copiarla: la cantata italiana, arrivata in Francia, perse parte della sua drammaticità per guadagnare chiarezza nel testo. Il confronto con i modelli italiani rende visibile una differenza di gusto nazionale. Nelle cantate di Clérambault l'alternanza di recitativi e arie più liriche mostra questo equilibrio, pensato per un ascolto raccolto."
+deep_from: idea
 image:
   key: aba65e04c476673d84479f54.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.43
     y: 0.21
   subject: Louis-Nicolas Clérambault
-deep: "Adattare una forma straniera non significa copiarla: la cantata italiana, arrivata in Francia, perse parte della sua drammaticità per guadagnare chiarezza nel testo. Il confronto con i modelli italiani rende visibile una differenza di gusto nazionale. Nelle cantate di Clérambault l'alternanza di recitativi e arie più liriche mostra questo equilibrio, pensato per un ascolto raccolto."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.179Z

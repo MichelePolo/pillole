@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Cappella degli Scrovegni
   - it:Giotto di Bondone
+deep: "Quando la figura smette di essere un segno convenzionale e diventa un corpo riconoscibile, cambia anche ciò che lo spettatore deve cercare nel dipinto. Una scena sacra può quindi mostrare affetto e fragilità umane senza perdere il suo significato religioso. Il legame con il Rinascimento sta proprio qui: l'osservazione del reale diventa un criterio per dipingere."
+deep_from: idea
 image:
   key: fd328f6eebf144fc8ec540f5.webp
   w: 800
@@ -30,8 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:La_Cappella_degli_Scrovegni.JPG
   article: it:Cappella degli Scrovegni
   subject: Cappella degli Scrovegni
-deep: "Quando la figura smette di essere un segno convenzionale e diventa un corpo riconoscibile, cambia anche ciò che lo spettatore deve cercare nel dipinto. Una scena sacra può quindi mostrare affetto e fragilità umane senza perdere il suo significato religioso. Il legame con il Rinascimento sta proprio qui: l'osservazione del reale diventa un criterio per dipingere."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.155Z

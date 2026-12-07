@@ -24,6 +24,8 @@ image_subjects:
   - it:Daniel Arasse
   - en:Daniel Arasse
   - it:Storia dell'arte
+deep: "Per Arasse un quadro antico non resta confinato nel secolo in cui è nato: porta con sé almeno tre tempi, e quello di chi lo guarda oggi è spesso il primo a farsi sentire. Davanti a un'opera, il presente di chi osserva entra nella lettura senza chiedere permesso. Il rischio non è l'anacronismo in sé, ma la tentazione di caricare l'immagine di significati che appartengono soltanto a noi."
+deep_from: idea
 image:
   key: 5655726bad878b4c116ed311.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Collage_Arte.jpg
   article: it:Storia dell'arte
-  subject: Storia dell'arte
-deep: "Per Arasse un quadro antico non resta confinato nel secolo in cui è nato: porta con sé almeno tre tempi, e quello di chi lo guarda oggi è spesso il primo a farsi sentire. Davanti a un'opera, il presente di chi osserva entra nella lettura senza chiedere permesso. Il rischio non è l'anacronismo in sé, ma la tentazione di caricare l'immagine di significati che appartengono soltanto a noi."
-deep_from: idea
+  subject: Collage sulla storia dell'arte
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.243Z

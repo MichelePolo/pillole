@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Tardigrado
   - en:Cryptobiosis
+deep: "La criptobiosi è un modo di sospendere la vita più che di resistere al danno: l'organismo abbassa quasi a zero il metabolismo e perde gran parte dell'acqua. Così il corpo non ha processi attivi da proteggere quando arrivano temperature estreme o il vuoto. Il ritorno dell'acqua riattiva le funzioni, e l'animale riprende la normale attività. La sopravvivenza dipende quindi dal fermarsi in tempo, non dal combattere ogni stress con la stessa forza."
+deep_from: idea
 image:
   key: 6c50bce46995e034b181eee5.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png
   article: it:Tardigrada
   bg: "#ffffff"
-  subject: Tardigrada
-deep: "La criptobiosi è un modo di sospendere la vita più che di resistere al danno: l'organismo abbassa quasi a zero il metabolismo e perde gran parte dell'acqua. Così il corpo non ha processi attivi da proteggere quando arrivano temperature estreme o il vuoto. Il ritorno dell'acqua riattiva le funzioni, e l'animale riprende la normale attività. La sopravvivenza dipende quindi dal fermarsi in tempo, non dal combattere ogni stress con la stessa forza."
-deep_from: idea
+  subject: Tardigrado Milnesium tardigradum
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.244Z

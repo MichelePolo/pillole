@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Abe Beame
   - en:Austerity
+deep: Secondo la ricerca citata, il modo in cui un bambino viene al mondo non predice il suo benessere.
+deep_from: idea
 image:
   key: 415262a4892673ef8c79ffae.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.45
     y: 0.44
   subject: Abraham Beame
-deep: Secondo la ricerca citata, il modo in cui un bambino viene al mondo non predice il suo benessere.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.623Z

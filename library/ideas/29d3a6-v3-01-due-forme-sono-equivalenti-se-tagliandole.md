@@ -22,6 +22,8 @@ image_subjects:
   - en:Scissors congruence
   - en:Beach ball
   - en:Torus
+deep: "Il taglia e incolla amplia il concetto di uguaglianza di forma: due figure diverse per aspetto possono risultare equivalenti. La nozione di uguaglianza usata a scuola, basata solo su traslazioni e rotazioni, è più restrittiva. Stabilire con certezza quando due oggetti sono equivalenti, però, resta difficile in generale, e questo rende la definizione più un punto di partenza che una risposta."
+deep_from: idea
 image:
   key: 91fd641a2c2a8a2ff2073973.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Triangledissection.svg
   article: en:Wallace–Bolyai–Gerwien theorem
   bg: "#ffffff"
-  subject: Teorema di Bolyai-Gerwien
-deep: "Il taglia e incolla amplia il concetto di uguaglianza di forma: due figure diverse per aspetto possono risultare equivalenti. La nozione di uguaglianza usata a scuola, basata solo su traslazioni e rotazioni, è più restrittiva. Stabilire con certezza quando due oggetti sono equivalenti, però, resta difficile in generale, e questo rende la definizione più un punto di partenza che una risposta."
-deep_from: idea
+  subject: Dissezione del triangolo in un quadrato
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.250Z

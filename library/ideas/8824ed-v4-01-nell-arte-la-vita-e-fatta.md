@@ -22,6 +22,8 @@ image_subjects:
   - it:Gustave Caillebotte
   - it:Impressionismo
   - en:Gustave Caillebotte
+deep: "Caillebotte non abbellisce la vita urbana: lascia i dettagli spenti e i colori comuni così come si presentano. Il realismo che ne deriva rifiuta l'idea che un soggetto debba essere bello per meritare un quadro. Ne segue una lettura della pittura come sguardo sul quotidiano, in cui il banale non viene trasformato in eccezione. La scelta riflette la tesi che la vita sia fatta soprattutto di istanti ordinari, e che dipingerla così com'è significhi riconoscerne la verità."
+deep_from: idea
 image:
   key: f4e9f87af8c9f04b4b6751d6.webp
   w: 653
@@ -34,8 +36,7 @@ image:
     x: 0.43
     y: 0.45
   subject: Gustave Caillebotte
-deep: "Caillebotte non abbellisce la vita urbana: lascia i dettagli spenti e i colori comuni così come si presentano. Il realismo che ne deriva rifiuta l'idea che un soggetto debba essere bello per meritare un quadro. Ne segue una lettura della pittura come sguardo sul quotidiano, in cui il banale non viene trasformato in eccezione. La scelta riflette la tesi che la vita sia fatta soprattutto di istanti ordinari, e che dipingerla così com'è significhi riconoscerne la verità."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.349Z

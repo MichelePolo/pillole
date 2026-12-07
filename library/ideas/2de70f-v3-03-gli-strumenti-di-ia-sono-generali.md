@@ -24,6 +24,8 @@ image_subjects:
   - en:AlphaGo
   - en:Machine learning
   - it:Apprendimento per rinforzo
+deep: Se i componenti di AlphaGo non erano costruiti solo per il Go, un progresso ottenuto in un campo può trasferirsi ad altri. Uno strumento nato per analizzare immagini o per apprendere per rinforzo può essere ricombinato e inserito in software diversi. Ne segue che la competenza accumulata nei giochi non resta chiusa nei giochi, e il lavoro su un problema può portare vantaggi in ambiti lontani, come la guida autonoma o gli assistenti digitali.
+deep_from: idea
 image:
   key: 70ea0fbf8afb4de31e94fc1f.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Feed-forward-perceptron.svg
   article: it:Apprendimento automatico
   bg: "#ffffff"
-  subject: Apprendimento automatico
-deep: Se i componenti di AlphaGo non erano costruiti solo per il Go, un progresso ottenuto in un campo può trasferirsi ad altri. Uno strumento nato per analizzare immagini o per apprendere per rinforzo può essere ricombinato e inserito in software diversi. Ne segue che la competenza accumulata nei giochi non resta chiusa nei giochi, e il lavoro su un problema può portare vantaggi in ambiti lontani, come la guida autonoma o gli assistenti digitali.
-deep_from: idea
+  subject: Schema di un perceptron feed-forward
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.767Z

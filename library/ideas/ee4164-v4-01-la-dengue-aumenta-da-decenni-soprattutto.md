@@ -21,6 +21,8 @@ image_subjects:
   - it:Dengue
   - en:Aedes aegypti
   - it:Zanzara
+deep: "Una malattia che aumenta più di dodici volte in trent'anni, mentre le altre ne esaminate non crescono allo stesso modo, segnala che il problema non dipende solo dai virus in circolazione. Clima e città cambiano l'ambiente in cui vivono le zanzare: il caldo le fa sopravvivere più a lungo, i centri urbani offrono più punti dove deporre le uova e più persone da pungere. Lo stesso virus, in luoghi nuovi, trova condizioni che prima mancavano."
+deep_from: idea
 image:
   key: 3ff0f48b9098d455b0e2cc43.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg
   article: it:Culicidae
-  subject: Culicidae
-deep: "Una malattia che aumenta più di dodici volte in trent'anni, mentre le altre ne esaminate non crescono allo stesso modo, segnala che il problema non dipende solo dai virus in circolazione. Clima e città cambiano l'ambiente in cui vivono le zanzare: il caldo le fa sopravvivere più a lungo, i centri urbani offrono più punti dove deporre le uova e più persone da pungere. Lo stesso virus, in luoghi nuovi, trova condizioni che prima mancavano."
-deep_from: idea
+  subject: Zanzara Aedes aegypti che punge un uomo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.383Z

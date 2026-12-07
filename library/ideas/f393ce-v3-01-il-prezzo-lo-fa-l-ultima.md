@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Mercato elettrico
   - en:Electricity market
+deep: "Chi controlla una centrale in mezzo all'ordine non è un semplice venditore: con una mossa può cambiare il prezzo pagato da tutti. Questo rende il meccanismo efficiente ma anche vulnerabile, perché il valore finale dipende da un solo punto della curva di offerta. Distinguere una strategia legittima da un abuso richiede di sapere dove si colloca l'ultima offerta necessaria a coprire la domanda."
+deep_from: idea
 image:
   key: 123770949961711db53a168e.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Retail_and_wholesale_market_interactions.png
   article: en:Electricity market
-  subject: Mercato elettrico
-deep: "Chi controlla una centrale in mezzo all'ordine non è un semplice venditore: con una mossa può cambiare il prezzo pagato da tutti. Questo rende il meccanismo efficiente ma anche vulnerabile, perché il valore finale dipende da un solo punto della curva di offerta. Distinguere una strategia legittima da un abuso richiede di sapere dove si colloca l'ultima offerta necessaria a coprire la domanda."
-deep_from: idea
+  subject: Schema delle interazioni nel mercato elettrico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.274Z

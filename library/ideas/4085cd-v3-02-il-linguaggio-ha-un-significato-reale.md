@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Hayashi Razan
   - it:Neoconfucianesimo
+deep: "Nel Giappone dell'epoca Tokugawa, il neoconfucianesimo trattava le parole come portatrici di un significato sostanziale, contro l'idea buddhista di un linguaggio vuoto e convenzionale. Da qui la conseguenza: capire la mente dei saggi passa per il significato delle loro parole, quindi la filologia dei testi diventa un lavoro che riguarda la filosofia e la politica."
+deep_from: idea
 image:
   key: da7bb109b79ba090b7cb7fac.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.52
     y: 0.42
   subject: Hayashi Razan
-deep: "Nel Giappone dell'epoca Tokugawa, il neoconfucianesimo trattava le parole come portatrici di un significato sostanziale, contro l'idea buddhista di un linguaggio vuoto e convenzionale. Da qui la conseguenza: capire la mente dei saggi passa per il significato delle loro parole, quindi la filologia dei testi diventa un lavoro che riguarda la filosofia e la politica."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.060Z

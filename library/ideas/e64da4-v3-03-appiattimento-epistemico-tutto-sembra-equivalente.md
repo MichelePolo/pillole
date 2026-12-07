@@ -24,6 +24,8 @@ image_subjects:
   - en:Epistemology
   - en:Misinformation
   - en:Pseudoscience
+deep: Quando affermazioni nate da metodi molto diversi ricevono la stessa visibilità, chi legge perde il criterio per pesarle. Una testimonianza personale, un annuncio commerciale e uno studio controllato finiscono per sembrare comparabili, e il lavoro di distinguerli ricade sul singolo. Il danno sta meno nel singolo errore che nell'indebolirsi dell'abitudine a chiedersi da dove arriva un'affermazione, cioè la base per giudicarla.
+deep_from: idea
 image:
   key: bd59c1e7def0d2e7a9f175fc.webp
   w: 640
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Vote_Leave_poster,_Omagh.jpg
   article: en:Misinformation
-  subject: Misinformazione
-deep: Quando affermazioni nate da metodi molto diversi ricevono la stessa visibilità, chi legge perde il criterio per pesarle. Una testimonianza personale, un annuncio commerciale e uno studio controllato finiscono per sembrare comparabili, e il lavoro di distinguerli ricade sul singolo. Il danno sta meno nel singolo errore che nell'indebolirsi dell'abitudine a chiedersi da dove arriva un'affermazione, cioè la base per giudicarla.
-deep_from: idea
+  subject: Manifesto Vote Leave a Omagh
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.618Z

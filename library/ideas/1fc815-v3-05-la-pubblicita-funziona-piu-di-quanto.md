@@ -24,6 +24,8 @@ image_subjects:
   - it:Pubblicità
   - en:Advertising
   - en:A/B testing
+deep: Un test geografico, in cui gli annunci venivano acquistati in certe aree e non in altre, permette di confrontare direttamente due situazioni simili. Secondo questo esperimento la pubblicità si ripaga già con i ricavi immediati, e in più porta nuovi utenti che potrebbero generare guadagni in seguito. Il sospetto che la pubblicità non serva nasce spesso da chi la vede poco, perché usa blocchi di annunci e osserva solo una parte del fenomeno.
+deep_from: idea
 image:
   key: 5811fed95d7ccb703cf3fad1.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.37
-  subject: Pubblicità
-deep: Un test geografico, in cui gli annunci venivano acquistati in certe aree e non in altre, permette di confrontare direttamente due situazioni simili. Secondo questo esperimento la pubblicità si ripaga già con i ricavi immediati, e in più porta nuovi utenti che potrebbero generare guadagni in seguito. Il sospetto che la pubblicità non serva nasce spesso da chi la vede poco, perché usa blocchi di annunci e osserva solo una parte del fenomeno.
-deep_from: idea
+  subject: Manifesto pubblicitario di ortaggi e salse
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.543Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Dislocation
   - it:Dislocazione
   - en:Deformation (engineering)
+deep: Il modello classico guarda soprattutto a quanto le dislocazioni riescono a muoversi, cioè a quanto facilmente il reticolo cristallino si deforma. Aggiungere la capacità del materiale di generarne di nuove cambia il quadro, perché la deformazione può proseguire anche dove il movimento è più difficile. Nella lega studiata, la geminazione nanometrica da deformazione e una trasformazione locale di fase lavorano insieme e sostengono la deformazione plastica.
+deep_from: idea
 image:
   key: 0249ca7163c818bf932e91d4.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Burgers_Vector_and_dislocations_(screw_and_edge_type).svg
   article: en:Dislocation
   bg: "#ffffff"
-  subject: Dislocazione (cristallografia)
-deep: Il modello classico guarda soprattutto a quanto le dislocazioni riescono a muoversi, cioè a quanto facilmente il reticolo cristallino si deforma. Aggiungere la capacità del materiale di generarne di nuove cambia il quadro, perché la deformazione può proseguire anche dove il movimento è più difficile. Nella lega studiata, la geminazione nanometrica da deformazione e una trasformazione locale di fase lavorano insieme e sostengono la deformazione plastica.
-deep_from: idea
+  subject: Vettore di Burgers nelle dislocazioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.237Z

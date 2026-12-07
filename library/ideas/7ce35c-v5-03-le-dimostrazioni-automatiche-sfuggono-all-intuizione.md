@@ -30,7 +30,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:P._Oxy._I_29.jpg
   article: en:Mathematical proof
-  subject: Dimostrazione matematica
+  subject: Frammento degli Elementi di Euclide
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.254Z

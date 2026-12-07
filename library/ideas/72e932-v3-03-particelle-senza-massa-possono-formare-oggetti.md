@@ -22,6 +22,8 @@ image_subjects:
   - en:Glueball
   - en:Gluon
   - en:Yang–Mills existence and mass gap
+deep: "Il passaggio da costituenti senza massa a composti con massa non è solo un dettaglio contabile: è il meccanismo che tiene la forza forte confinata nel nucleo. Il problema del salto di massa chiede di dimostrare che le palline di colla non possano diventare leggere quanto si vuole. Le simulazioni al computer sostengono il fenomeno da decenni, ma sul piano matematico la conclusione resta aperta."
+deep_from: idea
 image:
   key: e7346c735cd4b0a892f7f4bc.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg
   article: en:Glueball
   bg: "#ffffff"
-  subject: Glueball
-deep: "Il passaggio da costituenti senza massa a composti con massa non è solo un dettaglio contabile: è il meccanismo che tiene la forza forte confinata nel nucleo. Il problema del salto di massa chiede di dimostrare che le palline di colla non possano diventare leggere quanto si vuole. Le simulazioni al computer sostengono il fenomeno da decenni, ma sul piano matematico la conclusione resta aperta."
-deep_from: idea
+  subject: Modello standard delle particelle elementari
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

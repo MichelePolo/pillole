@@ -30,7 +30,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Enryaku-ji_building.jpg
   article: it:Eihei Dōgen
-  subject: Eihei Dōgen
+  subject: Tempio Enryaku-ji a Ōtsu
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.209Z

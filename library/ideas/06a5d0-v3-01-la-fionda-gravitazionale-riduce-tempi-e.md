@@ -22,6 +22,8 @@ image_subjects:
   - en:Gravity assist
   - it:Fionda gravitazionale
   - en:Voyager 2
+deep: "Ciò che conta è che la sonda non porta da sola tutta la spinta necessaria: la prende dal moto del pianeta, come da un serbatoio che non si consuma. Chi immagina lo spazio come un problema di carburante sottovaluta quanto il percorso dipenda dalla gravità già presente. Nel caso di Nettuno, il passaggio da trent'anni a otto mostra che il viaggio si può accorciare senza motori più potenti."
+deep_from: idea
 image:
   key: 758cbf3bd1f3d65ced1d3e05.webp
   w: 560
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
   article: en:Gravity assist
-  subject: Fionda gravitazionale
-deep: "Ciò che conta è che la sonda non porta da sola tutta la spinta necessaria: la prende dal moto del pianeta, come da un serbatoio che non si consuma. Chi immagina lo spazio come un problema di carburante sottovaluta quanto il percorso dipenda dalla gravità già presente. Nel caso di Nettuno, il passaggio da trent'anni a otto mostra che il viaggio si può accorciare senza motori più potenti."
-deep_from: idea
+  subject: Animazione della traiettoria di Voyager 1
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.389Z

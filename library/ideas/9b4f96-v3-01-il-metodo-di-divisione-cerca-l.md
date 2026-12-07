@@ -22,6 +22,8 @@ image_subjects:
   - it:Sofista (dialogo)
   - it:Platone
   - it:Dialettica
+deep: Platone non presenta la divisione come una ricetta da applicare a ogni problema, ma come un percorso in cui ogni scelta tra due rami elimina una parte del campo e avvicina alla definizione cercata. Il risultato è una specie di mappa dei passi compiuti, e questo rende visibile perché un concetto è quello che è. Chi legge il dialogo può quindi seguire il ragionamento e controllarne ogni bivio, invece di accettare una definizione calata dall'alto.
+deep_from: idea
 image:
   key: 0f10fae8320bf2a5d83baad1.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.48
     y: 0.48
-  subject: Sofista (dialogo)
-deep: Platone non presenta la divisione come una ricetta da applicare a ogni problema, ma come un percorso in cui ogni scelta tra due rami elimina una parte del campo e avvicina alla definizione cercata. Il risultato è una specie di mappa dei passi compiuti, e questo rende visibile perché un concetto è quello che è. Chi legge il dialogo può quindi seguire il ragionamento e controllarne ogni bivio, invece di accettare una definizione calata dall'alto.
-deep_from: idea
+  subject: Platone
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.542Z

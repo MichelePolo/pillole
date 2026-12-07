@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Othello (game)
   - en:Large language model
+deep: "L'Othello è un buon esempio di gioco che vive interamente nei simboli: basta una penna per giocarlo. Pulire un pavimento o guidare un'auto dipendono invece da una presa diretta sul mondo fisico, che nessuna descrizione verbale sostituisce. La conseguenza è che molte competenze utili non si lasciano catturare dal solo testo. Un sistema addestrato sul linguaggio può quindi essere bravo in un dominio simbolico senza avere una comprensione del mondo reale."
+deep_from: idea
 image:
   key: 0df6ccb21ca3d10f06b7af2f.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Othello_Spielbrett.jpg
   article: en:Reversi
-  subject: Othello (gioco)
-deep: "L'Othello è un buon esempio di gioco che vive interamente nei simboli: basta una penna per giocarlo. Pulire un pavimento o guidare un'auto dipendono invece da una presa diretta sul mondo fisico, che nessuna descrizione verbale sostituisce. La conseguenza è che molte competenze utili non si lasciano catturare dal solo testo. Un sistema addestrato sul linguaggio può quindi essere bravo in un dominio simbolico senza avere una comprensione del mondo reale."
-deep_from: idea
+  subject: Scacchiera di Othello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.317Z

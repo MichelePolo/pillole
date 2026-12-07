@@ -23,6 +23,8 @@ image_subjects:
   - it:Xenien
   - it:Johann Wolfgang von Goethe
   - it:Friedrich Schiller
+deep: "Le offese dei distici di Goethe e Schiller non sono solo colpi personali: indicano anche da quale parte stanno. Difendere ciò che è buono e attaccare il filisteismo, il fanatismo e l'ipocrisia significa dichiarare un gusto. La polemica diventa così il luogo in cui una poetica prende forma. Un litigio letterario può quindi contenere un'idea precisa di che cosa valga la pena scrivere, oltre alla rivalità."
+deep_from: idea
 image:
   key: 6a118754e1eefbd458083957.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.5
     y: 0.27
   subject: Johann Wolfgang von Goethe
-deep: "Le offese dei distici di Goethe e Schiller non sono solo colpi personali: indicano anche da quale parte stanno. Difendere ciò che è buono e attaccare il filisteismo, il fanatismo e l'ipocrisia significa dichiarare un gusto. La polemica diventa così il luogo in cui una poetica prende forma. Un litigio letterario può quindi contenere un'idea precisa di che cosa valga la pena scrivere, oltre alla rivalità."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.653Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Olympic Games
   - it:Giochi olimpici
   - en:International Olympic Committee
+deep: La cerimonia è regolata dal CIO, che ne rivendica la neutralità politica, ma quella neutralità si interpreta in modo elastico. Così i riferimenti storici e culturali del paese ospitante entrano comunque nello spettacolo. Chi guarda dovrebbe chiedersi chi ha scelto ogni scena e a quale racconto serve, perché nessuna immagine arriva davvero senza una scelta alle spalle.
+deep_from: idea
 image:
   key: 5d6c2e1db9ec750a8ff0d18a.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg
   article: en:Olympic Games
-  subject: Giochi olimpici
-deep: La cerimonia è regolata dal CIO, che ne rivendica la neutralità politica, ma quella neutralità si interpreta in modo elastico. Così i riferimenti storici e culturali del paese ospitante entrano comunque nello spettacolo. Chi guarda dovrebbe chiedersi chi ha scelto ogni scena e a quale racconto serve, perché nessuna immagine arriva davvero senza una scelta alle spalle.
-deep_from: idea
+  subject: Anelli olimpici senza spazi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.430Z

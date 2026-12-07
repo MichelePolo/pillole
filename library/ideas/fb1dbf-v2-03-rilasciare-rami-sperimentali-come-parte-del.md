@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - it:Salvatore Sanfilippo
   - en:Git
+deep: "Pubblicare un ramo sperimentale non come anticamera ma come parte del progetto sposta il momento della decisione. La comunità può provarlo, affinarlo con i propri agenti e farsi un giudizio concreto prima di integrarlo. Così il ramo instabile non resta fuori dalla storia ufficiale: diventa il luogo in cui si decide collettivamente che cosa entra nel progetto e che cosa no."
+deep_from: idea
 image:
   key: 9c2800dc8178dc1c563ebe72.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Git-logo.svg
   article: en:Git
-  subject: Git (software)
-deep: "Pubblicare un ramo sperimentale non come anticamera ma come parte del progetto sposta il momento della decisione. La comunità può provarlo, affinarlo con i propri agenti e farsi un giudizio concreto prima di integrarlo. Così il ramo instabile non resta fuori dalla storia ufficiale: diventa il luogo in cui si decide collettivamente che cosa entra nel progetto e che cosa no."
-deep_from: idea
+  subject: Logo di Git
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Neopaganism
   - it:Paganesimo
   - en:Romantic nationalism
+deep: "Immaginare un'origine pura e anteriore alla storia conviene a chi vuole presentare il presente come una perdita. In questa logica ogni stile venuto dopo appare un'imposizione estranea, e la storia si legge come un processo di corruzione. Il meccanismo è utile da riconoscere perché tende a ripetersi in contesti diversi: basta collocare il vero passato in un tempo già perduto e ogni trasformazione successiva risulta un danno."
+deep_from: idea
 image:
   key: 4db149fd898ade99f6357e15.webp
   w: 646
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.35
-  subject: Paganesimo
-deep: "Immaginare un'origine pura e anteriore alla storia conviene a chi vuole presentare il presente come una perdita. In questa logica ogni stile venuto dopo appare un'imposizione estranea, e la storia si legge come un processo di corruzione. Il meccanismo è utile da riconoscere perché tende a ripetersi in contesti diversi: basta collocare il vero passato in un tempo già perduto e ogni trasformazione successiva risulta un danno."
-deep_from: idea
+  subject: Ave Natura di Saccaggi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.725Z

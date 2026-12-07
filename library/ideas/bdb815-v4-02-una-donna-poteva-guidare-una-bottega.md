@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Elisabetta Sirani
   - en:Elisabetta Sirani
+deep: "Dirigere una bottega significa scegliere commesse, gestire i collaboratori e tenere in ordine i conti, quindi l'arte diventa un'impresa da far stare in piedi. Quando il padre si ammalò, Elisabetta non si limitò a dipingere: prese in mano le finanze dello studio e il sostegno della famiglia. Il suo caso smentisce l'idea che talento creativo e capacità economica siano mondi separati, perché il successo commerciale nacque da entrambi."
+deep_from: idea
 image:
   key: a079457138145f03b2ada7f4.webp
   w: 595
@@ -35,8 +37,7 @@ image:
     x: 0.43
     y: 0.3
   subject: Elisabetta Sirani
-deep: "Dirigere una bottega significa scegliere commesse, gestire i collaboratori e tenere in ordine i conti, quindi l'arte diventa un'impresa da far stare in piedi. Quando il padre si ammalò, Elisabetta non si limitò a dipingere: prese in mano le finanze dello studio e il sostegno della famiglia. Il suo caso smentisce l'idea che talento creativo e capacità economica siano mondi separati, perché il successo commerciale nacque da entrambi."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.886Z

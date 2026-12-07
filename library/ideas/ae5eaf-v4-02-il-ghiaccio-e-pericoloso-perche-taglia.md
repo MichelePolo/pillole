@@ -22,6 +22,8 @@ image_subjects:
   - en:Ice nucleation
   - en:Frost
   - en:Freezing
+deep: Il danno non viene dal freddo in sé ma dalla forma che il ghiaccio assume mentre cresce. Ne segue che un organismo può sopravvivere solo se impedisce la formazione dei cristalli o se ne tollera la presenza senza subire lacerazioni. Anche le proteine, perdendo la loro struttura, contribuiscono al danno, e questo collega il rischio del gelo a un problema molecolare più generale.
+deep_from: idea
 image:
   key: 5279706de48989ce05ab39ee.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ice_Nucleation_Mechanisms.png
   article: en:Ice nucleus
-  subject: Germe cristallino
-deep: Il danno non viene dal freddo in sé ma dalla forma che il ghiaccio assume mentre cresce. Ne segue che un organismo può sopravvivere solo se impedisce la formazione dei cristalli o se ne tollera la presenza senza subire lacerazioni. Anche le proteine, perdendo la loro struttura, contribuiscono al danno, e questo collega il rischio del gelo a un problema molecolare più generale.
-deep_from: idea
+  subject: Meccanismi di nucleazione del ghiaccio
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.340Z

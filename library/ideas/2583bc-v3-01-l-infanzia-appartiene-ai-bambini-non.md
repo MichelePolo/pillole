@@ -22,6 +22,8 @@ image_subjects:
   - it:Hayao Miyazaki
   - it:Il mio vicino Totoro
   - it:Studio Ghibli
+deep: "Quando il tempo dell'infanzia viene sottratto, a perdere non sono solo i bambini: si perde il tempo in cui ogni giorno può essere una scoperta. Il diritto dei bambini a quel tempo non dipende dal fatto che diventeranno adulti. Trattare l'infanzia come fase di passaggio la riduce a una tappa, mentre per Miyazaki vale in sé."
+deep_from: idea
 image:
   key: b567c98b809a5eca6d26019a.webp
   w: 342
@@ -34,8 +36,7 @@ image:
     x: 0.61
     y: 0.29
   subject: Hayao Miyazaki
-deep: "Quando il tempo dell'infanzia viene sottratto, a perdere non sono solo i bambini: si perde il tempo in cui ogni giorno può essere una scoperta. Il diritto dei bambini a quel tempo non dipende dal fatto che diventeranno adulti. Trattare l'infanzia come fase di passaggio la riduce a una tappa, mentre per Miyazaki vale in sé."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.150Z

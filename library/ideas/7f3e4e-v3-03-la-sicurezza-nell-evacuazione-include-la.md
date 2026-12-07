@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Evacuation
   - en:Hearing aid
+deep: Portare in salvo una persona anziana è solo una parte del compito, perché subito dopo servono terapie, occhiali, apparecchi acustici e ausili. In caso di demenza contano anche volti e voci familiari. Secondo l'autore, un trasferimento sicuro sul piano fisico può comunque spezzare i legami che la sostenevano, e per questo va pensato insieme alla continuità delle cure.
+deep_from: idea
 image:
   key: c69babd6f6124b256972b1ec.webp
   w: 800
@@ -32,8 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg
   article: en:Hearing aid
   subject: Apparecchio acustico
-deep: Portare in salvo una persona anziana è solo una parte del compito, perché subito dopo servono terapie, occhiali, apparecchi acustici e ausili. In caso di demenza contano anche volti e voci familiari. Secondo l'autore, un trasferimento sicuro sul piano fisico può comunque spezzare i legami che la sostenevano, e per questo va pensato insieme alla continuità delle cure.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.861Z

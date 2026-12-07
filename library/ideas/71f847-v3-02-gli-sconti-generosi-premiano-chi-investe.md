@@ -22,6 +22,8 @@ image_subjects:
   - it:Danimarca
   - en:Tax incentive
   - en:Raj Chetty
+deep: Un beneficio fiscale molto generoso finisce soprattutto nelle mani di chi investe già, perché è chi investe a incassarne subito il vantaggio. Nello studio di Chetty e coautori sulla Danimarca la maggior parte dei risparmiatori non reagisce; chi reagisce spesso sposta denaro da un conto all'altro senza aumentare il risparmio complessivo. Più l'agevolazione è ampia, più il suo effetto si concentra su chi è già nei mercati.
+deep_from: idea
 image:
   key: 8432e39491e34a0e76501453.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg
   article: it:Danimarca
-  subject: Danimarca
-deep: Un beneficio fiscale molto generoso finisce soprattutto nelle mani di chi investe già, perché è chi investe a incassarne subito il vantaggio. Nello studio di Chetty e coautori sulla Danimarca la maggior parte dei risparmiatori non reagisce; chi reagisce spesso sposta denaro da un conto all'altro senza aumentare il risparmio complessivo. Più l'agevolazione è ampia, più il suo effetto si concentra su chi è già nei mercati.
-deep_from: idea
+  subject: Bandiera della Danimarca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.806Z

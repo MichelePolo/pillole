@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Formative assessment
   - en:Mathematics education
+deep: "Un voto finale dice poco su come lo studente è arrivato al risultato. Se si guardano feedback, discussioni e autovalutazione, si vede il percorso e si capisce dove il ragionamento si inceppa. Questo sposta la valutazione dal giudizio al sostegno: serve a orientare il prossimo passo dell'insegnante e dello studente. È un'impostazione che la serie propone come strumento e non solo come verdetto."
+deep_from: idea
 image:
   key: c1dad09f2f8ad153cec01a22.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Formative_vs_Summative_Assessments.png
   article: en:Formative assessment
   bg: "#e7e7e7"
-  subject: Formative assessment
-deep: "Un voto finale dice poco su come lo studente è arrivato al risultato. Se si guardano feedback, discussioni e autovalutazione, si vede il percorso e si capisce dove il ragionamento si inceppa. Questo sposta la valutazione dal giudizio al sostegno: serve a orientare il prossimo passo dell'insegnante e dello studente. È un'impostazione che la serie propone come strumento e non solo come verdetto."
-deep_from: idea
+  subject: Il perdono in Bretagna di Dagnan-Bouveret
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.546Z

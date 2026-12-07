@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Immanuel Kant
   - en:Transcendental argument
+deep: Il metodo serve a non dover vincere lo scettico con dimostrazioni dall'esterno. Si parte da una premessa che lo scettico stesso fatica a negare, come il fatto di pensare o di conoscere, e si risale alle sue condizioni. Così la conclusione non è ovvia, ma conta perché la necessità in gioco è quella di una spiegazione unica, più che di una deduzione logica rigorosa.
+deep_from: idea
 image:
   key: e0e580221abc8ee0c9e78dc1.webp
   w: 800
@@ -33,8 +35,7 @@ image:
     x: 0.46
     y: 0.3
   subject: Immanuel Kant
-deep: Il metodo serve a non dover vincere lo scettico con dimostrazioni dall'esterno. Si parte da una premessa che lo scettico stesso fatica a negare, come il fatto di pensare o di conoscere, e si risale alle sue condizioni. Così la conclusione non è ovvia, ma conta perché la necessità in gioco è quella di una spiegazione unica, più che di una deduzione logica rigorosa.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.430Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Foglie d'erba
   - it:Walt Whitman
   - en:Horace Traubel
+deep: Cercare una prova dell'immortalità trasforma la domanda in un problema di logica, e la vita diventa un elenco di argomenti. Guardare invece la vita, l'amore e l'anima porta a un tipo di certezza che non passa per le premesse. Il paragone con Spinoza mostra che anche in filosofia alcune convinzioni profonde reggono meglio davanti all'attenzione che davanti alla dimostrazione.
+deep_from: idea
 image:
   key: 7a029dc2c2362a5e0394f33a.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.19
-  subject: Foglie d'erba
-deep: Cercare una prova dell'immortalità trasforma la domanda in un problema di logica, e la vita diventa un elenco di argomenti. Guardare invece la vita, l'amore e l'anima porta a un tipo di certezza che non passa per le premesse. Il paragone con Spinoza mostra che anche in filosofia alcune convinzioni profonde reggono meglio davanti all'attenzione che davanti alla dimostrazione.
-deep_from: idea
+  subject: Walt Whitman
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

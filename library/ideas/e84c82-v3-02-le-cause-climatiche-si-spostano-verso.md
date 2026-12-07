@@ -24,6 +24,8 @@ image_subjects:
   - it:Data center
   - it:Cambiamento climatico
   - it:Contenzioso climatico
+deep: "Se il contenzioso si sposta sui data center, la responsabilità climatica viene collocata dove l'energia si consuma, non solo dove si produce. È un cambiamento di bersaglio: le cause non riguardano più soltanto le fonti storiche di emissione, ma anche la domanda di elettricità. Secondo l'autrice, questo riflette la consapevolezza che la quantità di energia richiesta è una leva di responsabilità."
+deep_from: idea
 image:
   key: 43d8d0026ccffa1bf6b1eaa1.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati
-  subject: Centro elaborazione dati
-deep: "Se il contenzioso si sposta sui data center, la responsabilità climatica viene collocata dove l'energia si consuma, non solo dove si produce. È un cambiamento di bersaglio: le cause non riguardano più soltanto le fonti storiche di emissione, ma anche la domanda di elettricità. Secondo l'autrice, questo riflette la consapevolezza che la quantità di energia richiesta è una leva di responsabilità."
-deep_from: idea
+  subject: Rack di computer in un centro dati
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

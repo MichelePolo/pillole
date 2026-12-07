@@ -22,6 +22,8 @@ image_subjects:
   - it:Duna
   - it:Anemometro
   - en:Aeolian processes
+deep: "Di solito il vento si misura con strumenti installati in un punto preciso e per periodi brevi. Una duna, invece, è una registrazione accumulata nel tempo: la dimensione media dei suoi granelli conserva la forza del vento che li ha sollevati e depositati, anche molto dopo che quel vento è cessato. Per questo la sabbia può raccontare i climi passati, e perfino quelli di altri pianeti, dove nessuno ha mai piazzato uno strumento."
+deep_from: idea
 image:
   key: edef63bf16528aaf3305b3d7.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Sahara_tunisino.jpg
   article: it:Duna
-  subject: Duna
-deep: "Di solito il vento si misura con strumenti installati in un punto preciso e per periodi brevi. Una duna, invece, è una registrazione accumulata nel tempo: la dimensione media dei suoi granelli conserva la forza del vento che li ha sollevati e depositati, anche molto dopo che quel vento è cessato. Per questo la sabbia può raccontare i climi passati, e perfino quelli di altri pianeti, dove nessuno ha mai piazzato uno strumento."
-deep_from: idea
+  subject: Sahara tunisino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.940Z

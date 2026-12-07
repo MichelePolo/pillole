@@ -24,6 +24,8 @@ image_subjects:
   - en:Crowdsourcing
   - it:Crowdsourcing
   - en:Amazon Mechanical Turk
+deep: Quando il compenso cresce con il numero di compiti completati, rispondere a caso diventa un modo razionale per guadagnare di più, e a rimetterci è la qualità del dataset. Per individuarli si possono confrontare le risposte con esempi verificati da esperti, oppure misurare quanto ciascuno concorda con gli altri. Il modello MACE stima la probabilità che un annotatore faccia spam, cioè risponda a caso, offrendo un criterio per pesare i contributi.
+deep_from: idea
 image:
   key: 93ebfcb5e033b018b9db3058.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.43
     y: 0.38
-  subject: Crowdsourcing
-deep: Quando il compenso cresce con il numero di compiti completati, rispondere a caso diventa un modo razionale per guadagnare di più, e a rimetterci è la qualità del dataset. Per individuarli si possono confrontare le risposte con esempi verificati da esperti, oppure misurare quanto ciascuno concorda con gli altri. Il modello MACE stima la probabilità che un annotatore faccia spam, cioè risponda a caso, offrendo un criterio per pesare i contributi.
-deep_from: idea
+  subject: Schema di crowdtesting
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.784Z

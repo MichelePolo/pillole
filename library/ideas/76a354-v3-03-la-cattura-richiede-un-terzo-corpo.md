@@ -22,6 +22,8 @@ image_subjects:
   - en:Gravity assist
   - it:Fionda gravitazionale
   - en:Jupiter
+deep: "Senza un terzo corpo il buco nero scivola via, perché un passaggio ravvicinato non sottrae abbastanza energia. Il pianeta gigante agisce come una fionda: scambia energia con il buco nero e rende il legame possibile. Il tempo richiesto cresce con il quadrato del rapporto tra le masse, e per il sistema Giove-Sole la cattura richiederebbe circa dieci milioni di anni, un'attesa che rende l'evento raro."
+deep_from: idea
 image:
   key: 758cbf3bd1f3d65ced1d3e05.webp
   w: 560
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
   article: en:Gravity assist
-  subject: Fionda gravitazionale
-deep: "Senza un terzo corpo il buco nero scivola via, perché un passaggio ravvicinato non sottrae abbastanza energia. Il pianeta gigante agisce come una fionda: scambia energia con il buco nero e rende il legame possibile. Il tempo richiesto cresce con il quadrato del rapporto tra le masse, e per il sistema Giove-Sole la cattura richiederebbe circa dieci milioni di anni, un'attesa che rende l'evento raro."
-deep_from: idea
+  subject: Animazione della traiettoria di Voyager 1
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.247Z

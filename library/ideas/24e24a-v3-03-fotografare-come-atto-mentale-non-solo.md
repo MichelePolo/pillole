@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Lee Friedlander
   - en:Robert Frank
+deep: Guardare l'ordinario con rigore critico, senza cercare il soggetto spettacolare, è una scelta che riguarda l'attenzione prima ancora dello strumento. Quando la qualsiasità diventa oggetto di sguardo, la banalità quotidiana smette di essere sfondo e chiede di essere pensata. Il riferimento a una sensibilità oggi diffusa suggerisce che questo modo di guardare non è rimasto isolato, ma è entrato nel modo comune di intendere la fotografia.
+deep_from: idea
 image:
   key: 2354422aee8a1a753b3efe9d.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.49
     y: 0.5
   subject: Lee Friedlander
-deep: Guardare l'ordinario con rigore critico, senza cercare il soggetto spettacolare, è una scelta che riguarda l'attenzione prima ancora dello strumento. Quando la qualsiasità diventa oggetto di sguardo, la banalità quotidiana smette di essere sfondo e chiede di essere pensata. Il riferimento a una sensibilità oggi diffusa suggerisce che questo modo di guardare non è rimasto isolato, ma è entrato nel modo comune di intendere la fotografia.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.946Z

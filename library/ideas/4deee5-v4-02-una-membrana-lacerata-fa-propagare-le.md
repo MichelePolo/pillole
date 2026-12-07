@@ -22,6 +22,8 @@ image_subjects:
   - it:Uovo
   - it:Guscio d'uovo
   - it:Pulcino
+deep: La membrana funziona come un sistema di ripartizione della forza finché resta integra. Se viene strappata dall'interno, i coni non trasmettono più la pressione in modo uniforme e il colpo del becco trova un punto da cui la crepa si allarga con facilità. Ne deriva che la struttura che rende il guscio resistente dall'esterno può diventare un punto di rottura quando perde continuità, proprio come serve alla schiusa.
+deep_from: idea
 image:
   key: 79b6918e7c37ef43b9d90d2a.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Basque_Hen_(Euskal_Oiloa)_chick_1.jpg
   article: it:Pulcino
-  subject: Pulcino
-deep: La membrana funziona come un sistema di ripartizione della forza finché resta integra. Se viene strappata dall'interno, i coni non trasmettono più la pressione in modo uniforme e il colpo del becco trova un punto da cui la crepa si allarga con facilità. Ne deriva che la struttura che rende il guscio resistente dall'esterno può diventare un punto di rottura quando perde continuità, proprio come serve alla schiusa.
-deep_from: idea
+  subject: Pulcino di gallina basca
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

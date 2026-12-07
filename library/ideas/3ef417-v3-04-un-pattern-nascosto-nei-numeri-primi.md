@@ -21,6 +21,8 @@ image_subjects:
   - en:Murmuration
   - en:Elliptic curve
   - en:Prime number
+deep: La forma a nuvola deriva da una media insolita calcolata sui dati delle curve ellittiche, scelta che spiega perché nessuno l'avesse mai osservata. Gli stessi autori la ritenevano banale all'inizio, segno che un pattern può restare sotto gli occhi finché qualcuno non prova la media giusta. Se la regolarità valesse in generale, dovrebbe emergere anche in altri insiemi di dati, e le verifiche successive servono proprio a questo.
+deep_from: idea
 image:
   key: da419e09bddab218d36eef84.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Lamprotornis_hildebrandti_-Tanzania-8-2c.jpg
   article: en:Starling
-  subject: Sturnidae
-deep: La forma a nuvola deriva da una media insolita calcolata sui dati delle curve ellittiche, scelta che spiega perché nessuno l'avesse mai osservata. Gli stessi autori la ritenevano banale all'inizio, segno che un pattern può restare sotto gli occhi finché qualcuno non prova la media giusta. Se la regolarità valesse in generale, dovrebbe emergere anche in altri insiemi di dati, e le verifiche successive servono proprio a questo.
-deep_from: idea
+  subject: Storno di Hildebrandt
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.113Z

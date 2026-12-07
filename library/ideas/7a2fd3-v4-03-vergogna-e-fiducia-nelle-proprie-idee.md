@@ -23,6 +23,8 @@ image_subjects:
   - en:Shame
   - en:Self-confidence
   - en:Courage
+deep: Molte persone preferiscono sbagliare piuttosto che sembrare sciocche davanti a chi non capisce. Un responsabile, raccontato da Dan Luu, rifiutò i test più utili per paura di passare per incompetente se un bug fosse sfuggito. Il rischio di qualche figuraccia occasionale pesa molto meno di ciò che si guadagna difendendo ciò che si ritiene giusto. Chi evita di sembrare stupido, così, spesso danneggia sé stesso.
+deep_from: idea
 image:
   key: 940776184221fec7e64feb2e.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:75_-_Mus%C3%A9e_Rodin_-_%C3%88ve_au_rocher,_grand_mod%C3%A8le_%E2%80%93_Auguste_Rodin.jpg
   article: en:Shame
   bg: "#ffffff"
-  subject: Vergogna
-deep: Molte persone preferiscono sbagliare piuttosto che sembrare sciocche davanti a chi non capisce. Un responsabile, raccontato da Dan Luu, rifiutò i test più utili per paura di passare per incompetente se un bug fosse sfuggito. Il rischio di qualche figuraccia occasionale pesa molto meno di ciò che si guadagna difendendo ciò che si ritiene giusto. Chi evita di sembrare stupido, così, spesso danneggia sé stesso.
-deep_from: idea
+  subject: Eva sulla roccia di Rodin
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

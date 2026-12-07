@@ -24,6 +24,8 @@ image_subjects:
   - it:Serialità
   - it:Poesia
   - en:Serialism
+deep: Un oggetto appare come individuo solo dentro una rete di somiglianze e differenze, non nel vuoto. Togliere una cosa dal suo insieme le toglierebbe proprio ciò che la rende riconoscibile. Ne discende che la questione per la poesia non è liberare il singolo dalla ripetizione, ma capire come una forma che ritorna possa far affiorare uno scarto minimo che la distingue dalle altre.
+deep_from: idea
 image:
   key: 9118d0f5f5ad561e81fc0023.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.27
-  subject: Poesia
-deep: Un oggetto appare come individuo solo dentro una rete di somiglianze e differenze, non nel vuoto. Togliere una cosa dal suo insieme le toglierebbe proprio ciò che la rende riconoscibile. Ne discende che la questione per la poesia non è liberare il singolo dalla ripetizione, ma capire come una forma che ritorna possa far affiorare uno scarto minimo che la distingue dalle altre.
-deep_from: idea
+  subject: Allegoria della Poesia di Raffaello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.577Z

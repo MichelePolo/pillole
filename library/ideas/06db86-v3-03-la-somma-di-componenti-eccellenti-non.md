@@ -22,6 +22,8 @@ quiz:
   a: Perché le prestazioni del sistema dipendono dalle interazioni tra i componenti, non solo dalla bravura di ciascuno preso da solo.
 image_subjects:
   - en:Multi-agent system
+deep: Mettere insieme agenti ciascuno eccellente non produce necessariamente un insieme eccellente, perché le prestazioni dei singoli pezzi non si sommano nel risultato complessivo. In uno studio su sistemi multi-agente la diagnosi finale è peggiorata proprio dopo aver ottimizzato ogni componente. Chi progetta reti di strumenti o di modelli deve quindi valutare i collegamenti tra le parti, non soltanto la bravura di ciascuna presa da sola.
+deep_from: idea
 image:
   key: da4fd68aa36d48d4858a4f58.webp
   w: 480
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
   article: en:Multi-agent system
-  subject: Sistema multiagente
-deep: Mettere insieme agenti ciascuno eccellente non produce necessariamente un insieme eccellente, perché le prestazioni dei singoli pezzi non si sommano nel risultato complessivo. In uno studio su sistemi multi-agente la diagnosi finale è peggiorata proprio dopo aver ottimizzato ogni componente. Chi progetta reti di strumenti o di modelli deve quindi valutare i collegamenti tra le parti, non soltanto la bravura di ciascuna presa da sola.
-deep_from: idea
+  subject: Schema di un agente a riflessi semplici
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.026Z

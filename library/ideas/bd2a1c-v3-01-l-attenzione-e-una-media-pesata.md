@@ -22,6 +22,8 @@ image_subjects:
   - en:Attention Is All You Need
   - en:Transformer (deep learning architecture)
   - en:Dot product
+deep: "Pesare i valori in base alla somiglianza tra query e chiavi significa che l'output di un livello di attenzione non è un'etichetta ma un miscuglio che dipende dal contesto. Ne consegue che ogni posizione può ricevere informazione da punti lontani della sequenza, purché la corrispondenza sia abbastanza forte. Il meccanismo non recupera un elemento: ne costruisce una media ponderata, e il peso di ciascun contributo dipende dal confronto con la richiesta corrente."
+deep_from: idea
 image:
   key: fb63c103c4adc5617061f6ad.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:The-Transformer-model-architecture_(2017,_color).png
   article: en:Attention Is All You Need
   bg: "#ffffff"
-  subject: Attention Is All You Need
-deep: "Pesare i valori in base alla somiglianza tra query e chiavi significa che l'output di un livello di attenzione non è un'etichetta ma un miscuglio che dipende dal contesto. Ne consegue che ogni posizione può ricevere informazione da punti lontani della sequenza, purché la corrispondenza sia abbastanza forte. Il meccanismo non recupera un elemento: ne costruisce una media ponderata, e il peso di ciascun contributo dipende dal confronto con la richiesta corrente."
-deep_from: idea
+  subject: Architettura del modello Transformer
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.450Z

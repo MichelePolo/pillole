@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - en:Harris's hawk
   - en:Bird flight
+deep: "Fermarsi esattamente sul punto d'arrivo sembra la cosa più semplice, ma per un uccello richiede di accumulare prima velocità. La traiettoria che ne risulta è insolita: una discesa rapida seguita da una risalita ripida che azzera lo slancio. Il dettaglio che sorprende è quanto questo percorso differisca da quello abituale, più lungo e veloce di ciò che l'animale fa di solito."
+deep_from: idea
 image:
   key: a6451ca6c9920656042719c7.webp
   w: 683
@@ -31,9 +33,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Harris%27s_Hawk_(Parabuteo_unicinctus)_3_of_4_in_set.jpg
   article: en:Harris's hawk
-  subject: Parabuteo unicinctus
-deep: "Fermarsi esattamente sul punto d'arrivo sembra la cosa più semplice, ma per un uccello richiede di accumulare prima velocità. La traiettoria che ne risulta è insolita: una discesa rapida seguita da una risalita ripida che azzera lo slancio. Il dettaglio che sorprende è quanto questo percorso differisca da quello abituale, più lungo e veloce di ciò che l'animale fa di solito."
-deep_from: idea
+  subject: Poiana di Harris
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.122Z

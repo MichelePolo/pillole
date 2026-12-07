@@ -24,6 +24,8 @@ image_subjects:
   - it:Intrusione salina
   - en:Saltwater intrusion
   - it:Falda acquifera
+deep: Il legame tra quantità prelevata e qualità dell'acqua non è intuitivo. Quando la pressione dell'acqua dolce si attenua, il mare occupa spazio nel sottosuolo e cambia la chimica di ciò che si beve. Chi pensa a una falda solo come a un serbatoio da svuotare trascura che il suo equilibrio idraulico regola anche ciò che vi si trova disciolto. Il danno, perciò, non si misura soltanto in litri.
+deep_from: idea
 image:
   key: f8f4abee3a24045d0aed45da.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Saltwater_intrusion_en.svg
   article: it:Cuneo salino
-  subject: Cuneo salino
-deep: Il legame tra quantità prelevata e qualità dell'acqua non è intuitivo. Quando la pressione dell'acqua dolce si attenua, il mare occupa spazio nel sottosuolo e cambia la chimica di ciò che si beve. Chi pensa a una falda solo come a un serbatoio da svuotare trascura che il suo equilibrio idraulico regola anche ciò che vi si trova disciolto. Il danno, perciò, non si misura soltanto in litri.
-deep_from: idea
+  subject: Schema del cuneo salino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.358Z

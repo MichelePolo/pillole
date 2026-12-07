@@ -26,6 +26,8 @@ image_subjects:
   - en:Wood rot
   - en:Mediterranean climate
   - en:Fungus
+deep: Il legno marcisce dove il calore e l'acqua coincidono, e per questo il clima freddo ha finora frenato il degrado in alcune aree del Nord e in montagna. Il riscaldamento sta spostando quella soglia, e un indice che combina temperatura e giorni di pioggia lo rende visibile. Il rischio riguarda quindi proprio i patrimoni che sembravano più al sicuro, non quelli già esposti alla siccità del Mediterraneo.
+deep_from: idea
 image:
   key: 9b61438f12d7a5683a27f8cd.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Braunfaeule_Holz_FI20070208.jpg
   article: en:Wood-decay fungus
-  subject: Carie del legno
-deep: Il legno marcisce dove il calore e l'acqua coincidono, e per questo il clima freddo ha finora frenato il degrado in alcune aree del Nord e in montagna. Il riscaldamento sta spostando quella soglia, e un indice che combina temperatura e giorni di pioggia lo rende visibile. Il rischio riguarda quindi proprio i patrimoni che sembravano più al sicuro, non quelli già esposti alla siccità del Mediterraneo.
-deep_from: idea
+  subject: Carie secca causata da Serpula lacrymans
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

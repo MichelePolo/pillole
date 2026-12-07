@@ -22,6 +22,8 @@ image_subjects:
   - en:Scaling law
   - it:Legge di scala
   - en:Deep learning
+deep: Una regola che lega errore e risorse in una relazione regolare cambia il modo di pianificare. Se il loss segue una retta in scala logaritmica, chi conosce l'andamento di piccoli modelli può anticipare cosa succederà con quelli grandi, senza pagare il prezzo del addestramento completo. Il valore pratico sta in questa proiezione. Le costanti cambiano da uno studio all'altro, ma la forma della relazione resta, ed è proprio la forma a dire quanto conviene investire prima di partire.
+deep_from: idea
 image:
   key: 339d68629ae323793bc25c7a.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
   article: en:Deep learning
-  subject: Apprendimento profondo
-deep: Una regola che lega errore e risorse in una relazione regolare cambia il modo di pianificare. Se il loss segue una retta in scala logaritmica, chi conosce l'andamento di piccoli modelli può anticipare cosa succederà con quelli grandi, senza pagare il prezzo del addestramento completo. Il valore pratico sta in questa proiezione. Le costanti cambiano da uno studio all'altro, ma la forma della relazione resta, ed è proprio la forma a dire quanto conviene investire prima di partire.
-deep_from: idea
+  subject: Schema dell'apprendimento profondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.472Z

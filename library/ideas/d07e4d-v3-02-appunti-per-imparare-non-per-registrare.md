@@ -22,6 +22,8 @@ image_subjects:
   - it:Appunti
   - en:Note-taking
   - it:Apprendimento
+deep: La differenza tra registrare e imparare riguarda anche il momento in cui si prendono gli appunti. Chi registra li scrive per poterli rileggere più tardi, come prima di un esame o per un verbale, e in quel caso il criterio è non perdere nulla. Chi impara li usa come materiale da lavorare, riscrivendo con parole proprie e collegando ogni nozione a ciò che già conosce. Un appunto che non richiede questo passaggio serve a conservare il testo, non a farlo entrare nella testa.
+deep_from: idea
 image:
   key: a4f58566d13d215aa1407993.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg
   article: en:Note-taking
-  subject: Appunto
-deep: La differenza tra registrare e imparare riguarda anche il momento in cui si prendono gli appunti. Chi registra li scrive per poterli rileggere più tardi, come prima di un esame o per un verbale, e in quel caso il criterio è non perdere nulla. Chi impara li usa come materiale da lavorare, riscrivendo con parole proprie e collegando ogni nozione a ciò che già conosce. Un appunto che non richiede questo passaggio serve a conservare il testo, non a farlo entrare nella testa.
-deep_from: idea
+  subject: Appunti di Jimmy Carter
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.693Z

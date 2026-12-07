@@ -22,6 +22,8 @@ image_subjects:
   - en:Epistemology
   - en:Scientific method
   - en:Scientific literacy
+deep: "Possedere molte informazioni non basta, se non si sa perché una affermazione merita di essere chiamata conoscenza. Questa competenza non richiede di fare lo scienziato: significa porsi domande precise su quali evidenze sostengano un'affermazione, su come si è arrivati alla conclusione e su dove finiscano i limiti di ciò che sappiamo. Così si distingue un dato solido da una semplice opinione che suona autorevole."
+deep_from: idea
 image:
   key: 94cd4340d7e558ad04985fac.webp
   w: 711
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.65
     y: 0.25
-  subject: Metodo scientifico
-deep: "Possedere molte informazioni non basta, se non si sa perché una affermazione merita di essere chiamata conoscenza. Questa competenza non richiede di fare lo scienziato: significa porsi domande precise su quali evidenze sostengano un'affermazione, su come si è arrivati alla conclusione e su dove finiscano i limiti di ciò che sappiamo. Così si distingue un dato solido da una semplice opinione che suona autorevole."
-deep_from: idea
+  subject: Statua di Galileo Galilei di Costoli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.618Z

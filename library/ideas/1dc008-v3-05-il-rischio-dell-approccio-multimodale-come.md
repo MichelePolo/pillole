@@ -24,6 +24,8 @@ image_subjects:
   - en:Multimodal learning
   - en:Embodied cognition
   - en:Artificial general intelligence
+deep: Mettere insieme moduli separati per linguaggio, visione e azione significa spesso contare su una coerenza che nessuno ha progettato. Ogni pezzo ottimizza il proprio obiettivo, e il significato si distribuisce in modo irregolare tra chi codifica e chi decodifica. Il risultato rischia di restare un insieme di competenze accostate. Secondo l'autore, la via più promettente è una cognizione incarnata, in cui percezione e azione producono le modalità insieme.
+deep_from: idea
 image:
   key: 2f5fc4666bb45b011750f657.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.46
     y: 0.11
-  subject: Filosofia del corpo
-deep: Mettere insieme moduli separati per linguaggio, visione e azione significa spesso contare su una coerenza che nessuno ha progettato. Ogni pezzo ottimizza il proprio obiettivo, e il significato si distribuisce in modo irregolare tra chi codifica e chi decodifica. Il risultato rischia di restare un insieme di competenze accostate. Secondo l'autore, la via più promettente è una cognizione incarnata, in cui percezione e azione producono le modalità insieme.
-deep_from: idea
+  subject: Figura maschile umana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.323Z

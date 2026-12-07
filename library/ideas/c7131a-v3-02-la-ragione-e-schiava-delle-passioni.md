@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:A Treatise of Human Nature
   - it:David Hume
+deep: "Se la ragione non produce da sola l'azione, il suo compito è scegliere la strada più adatta a un fine già dato. Il fine dipende da un desiderio o da un'avversione, e nessun calcolo può farlo nascere dal nulla. Ne deriva che la razionalità non è giudice dei valori: può dire quanto un mezzo sia efficace, ma non quale scopo meriti di essere perseguito."
+deep_from: idea
 image:
   key: 201956b591d2ea5334f3808b.webp
   w: 800
@@ -32,8 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:A_Treatise_of_Human_Nature_by_David_Hume.jpg
   article: en:A Treatise of Human Nature
   subject: Trattato sulla natura umana
-deep: "Se la ragione non produce da sola l'azione, il suo compito è scegliere la strada più adatta a un fine già dato. Il fine dipende da un desiderio o da un'avversione, e nessun calcolo può farlo nascere dal nulla. Ne deriva che la razionalità non è giudice dei valori: può dire quanto un mezzo sia efficace, ma non quale scopo meriti di essere perseguito."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.599Z

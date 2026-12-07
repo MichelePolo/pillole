@@ -24,6 +24,8 @@ image_subjects:
   - it:Benjamin Britten
   - en:Benjamin Britten
   - en:A Ceremony of Carols
+deep: Britten a sedici anni scriveva con una padronanza che sorprende solo se si immagina il talento isolato. La sua musica poggiava su una tradizione ricchissima, da cui ha preso il doppio coro rinascimentale e lo ha innestato su un linguaggio tonale. Ne deriva che la novità va cercata nel modo in cui si rielabora ciò che esiste, più che in una rottura con il passato. Il confronto con i predecessori resta la condizione di partenza.
+deep_from: idea
 image:
   key: f99f9d62ba0d2e934e01367e.webp
   w: 620
@@ -36,8 +38,7 @@ image:
     x: 0.53
     y: 0.28
   subject: Benjamin Britten
-deep: Britten a sedici anni scriveva con una padronanza che sorprende solo se si immagina il talento isolato. La sua musica poggiava su una tradizione ricchissima, da cui ha preso il doppio coro rinascimentale e lo ha innestato su un linguaggio tonale. Ne deriva che la novità va cercata nel modo in cui si rielabora ciò che esiste, più che in una rottura con il passato. Il confronto con i predecessori resta la condizione di partenza.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.219Z

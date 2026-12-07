@@ -23,6 +23,8 @@ image_subjects:
   - en:Software bill of materials
   - en:Software supply chain
   - en:Dependency (software)
+deep: Sapere che un componente è noto e di provenienza chiara non dice ancora nulla sulla sua sicurezza. Una funzione vulnerabile può non comparire nel programma compilato, mentre un'interfaccia poco considerata può renderla raggiungibile. La valutazione, quindi, deve seguire il componente fino al prodotto consegnato. Una distinta software leggibile automaticamente permette poi di ritrovare gli esemplari coinvolti quando arriva una segnalazione.
+deep_from: idea
 image:
   key: 8f8887a11730385a0a867a4b.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:CouplingVsCohesion.svg
   article: en:Coupling (computer programming)
-  subject: Accoppiamento (informatica)
-deep: Sapere che un componente è noto e di provenienza chiara non dice ancora nulla sulla sua sicurezza. Una funzione vulnerabile può non comparire nel programma compilato, mentre un'interfaccia poco considerata può renderla raggiungibile. La valutazione, quindi, deve seguire il componente fino al prodotto consegnato. Una distinta software leggibile automaticamente permette poi di ritrovare gli esemplari coinvolti quando arriva una segnalazione.
-deep_from: idea
+  subject: Accoppiamento e coesione a confronto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.172Z

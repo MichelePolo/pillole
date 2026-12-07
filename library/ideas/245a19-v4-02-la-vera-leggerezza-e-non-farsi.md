@@ -22,6 +22,8 @@ image_subjects:
   - it:Pier Paolo Pasolini
   - it:Gabriele Baldini
   - en:Feather
+deep: "Secondo Pasolini, la prosa di Baldini è leggera come un turacciolo, ma non possiede la qualità più alta della leggerezza, che consiste nel non farsi sentire. Quando il lettore avverte lo sforzo dietro la frase, la leggerezza resta un'apparenza. Il criterio vale oltre il caso: la grazia di uno stile si misura dall'assenza di fatica visibile, non dal peso ridotto delle parole."
+deep_from: idea
 image:
   key: 159b84689dae2cedf066a7b2.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.46
     y: 0.49
   subject: Pier Paolo Pasolini
-deep: "Secondo Pasolini, la prosa di Baldini è leggera come un turacciolo, ma non possiede la qualità più alta della leggerezza, che consiste nel non farsi sentire. Quando il lettore avverte lo sforzo dietro la frase, la leggerezza resta un'apparenza. Il criterio vale oltre il caso: la grazia di uno stile si misura dall'assenza di fatica visibile, non dal peso ridotto delle parole."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

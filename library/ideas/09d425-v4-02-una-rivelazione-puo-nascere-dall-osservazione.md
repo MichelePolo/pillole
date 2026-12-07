@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Peter Kropotkin
   - en:Finland
+deep: "Il passaggio dalla ricerca accademica alla vita con il popolo cambia il senso stesso del lavoro scientifico: chi vede contadini oppressi che ammirano un paesaggio scopre che la povertà non spegne il pensiero. Da questa constatazione nasce il rifiuto della carriera universitaria, perché un progresso deciso dall'alto, lontano da chi dovrebbe beneficiarne, appare a Kropotkin una contraddizione che non regge."
+deep_from: idea
 image:
   key: 6287d06940d7080190a09ce1.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.51
     y: 0.34
   subject: Pëtr Alekseevič Kropotkin
-deep: "Il passaggio dalla ricerca accademica alla vita con il popolo cambia il senso stesso del lavoro scientifico: chi vede contadini oppressi che ammirano un paesaggio scopre che la povertà non spegne il pensiero. Da questa constatazione nasce il rifiuto della carriera universitaria, perché un progresso deciso dall'alto, lontano da chi dovrebbe beneficiarne, appare a Kropotkin una contraddizione che non regge."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.211Z

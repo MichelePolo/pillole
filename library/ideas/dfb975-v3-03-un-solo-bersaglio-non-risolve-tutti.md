@@ -22,6 +22,8 @@ image_subjects:
   - it:Sindrome di Angelman
   - en:Angelman syndrome
   - en:Mouse
+deep: Quando un intervento su un solo punto sistema alcuni effetti e lascia intatti altri, la conclusione più plausibile è che la causa non sia concentrata in quel punto. La sindrome si manifesta come una rete di conseguenze che si diramano su più vie, e ciascuna richiede attenzione. Ne deriva che obiettivi multipli sono la strada più probabile, non un'eccezione.
+deep_from: idea
 image:
   key: a56f316b5db753b92f1a921e.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
   article: en:Mouse
   bg: "#ffffff"
-  subject: Mouse
-deep: Quando un intervento su un solo punto sistema alcuni effetti e lascia intatti altri, la conclusione più plausibile è che la causa non sia concentrata in quel punto. La sindrome si manifesta come una rete di conseguenze che si diramano su più vie, e ciascuna richiede attenzione. Ne deriva che obiettivi multipli sono la strada più probabile, non un'eccezione.
-deep_from: idea
+  subject: Topo domestico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.974Z

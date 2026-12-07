@@ -24,6 +24,8 @@ image_subjects:
   - en:Functional magnetic resonance imaging
   - en:Functional connectivity
   - it:Cervello umano
+deep: Chi interpreta dati di attivazione assume spesso, senza dichiararlo, che i segnali si propaghino da un'area all'altra in un certo modo. Se queste ipotesi restano implicite, le conclusioni ereditano limiti che nessuno ha verificato. Affidare l'inferenza al machine learning sposta il problema anziché risolverlo, perché un modello addestrato può essere difficile da interpretare quanto erano opache le assunzioni di partenza.
+deep_from: idea
 image:
   key: e08b2b68b1e1e12e4c27aa3c.webp
   w: 452
@@ -36,8 +38,7 @@ image:
     x: 0.61
     y: 0.47
   subject: Risonanza magnetica funzionale
-deep: Chi interpreta dati di attivazione assume spesso, senza dichiararlo, che i segnali si propaghino da un'area all'altra in un certo modo. Se queste ipotesi restano implicite, le conclusioni ereditano limiti che nessuno ha verificato. Affidare l'inferenza al machine learning sposta il problema anziché risolverlo, perché un modello addestrato può essere difficile da interpretare quanto erano opache le assunzioni di partenza.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

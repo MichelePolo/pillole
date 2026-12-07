@@ -24,6 +24,8 @@ image_subjects:
   - it:Metabolismo
   - it:Cervello
   - it:Omeostasi
+deep: Un modello della mente che ignora l'energia può proporre meccanismi che nessun organismo potrebbe sostenere. Il metabolismo, cioè il modo in cui il cervello ricava energia, mantiene l'equilibrio interno e smaltisce i rifiuti, fissa un confine concreto. Non indica quale tra le soluzioni sia quella giusta, ma elimina quelle che il sistema non riesce a pagare. Così la plausibilità diventa una questione di bilancio energetico.
+deep_from: idea
 image:
   key: d22eb7cf2eab5bd20e1a1e75.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png
   article: it:Metabolismo
   bg: "#ffffff"
-  subject: Metabolismo
-deep: Un modello della mente che ignora l'energia può proporre meccanismi che nessun organismo potrebbe sostenere. Il metabolismo, cioè il modo in cui il cervello ricava energia, mantiene l'equilibrio interno e smaltisce i rifiuti, fissa un confine concreto. Non indica quale tra le soluzioni sia quella giusta, ma elimina quelle che il sistema non riesce a pagare. Così la plausibilità diventa una questione di bilancio energetico.
-deep_from: idea
+  subject: Molecola di ATP
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.086Z

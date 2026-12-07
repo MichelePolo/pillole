@@ -20,6 +20,8 @@ quiz:
   a: Perché i costi fissi, soprattutto gli espropri, pesano in modo sproporzionato sulle casse piccole.
 image_subjects:
   - it:Cassa di espansione
+deep: "Il costo unitario scende quando si concentra la capacità in pochi invasi, perché le spese fisse si distribuiscono su un volume maggiore. Il peso degli espropri, che può salire molto più delle opere, spiega perché un bacino piccolo possa risultare molto caro per metro cubo. La scelta conta solo dove il fiume già esonda: fuori da quei punti, un grande invaso non serve alla stessa funzione."
+deep_from: idea
 image:
   key: bbde446ff32e0326eda7382e.webp
   w: 743
@@ -28,9 +30,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dry_pond.jpg
   article: it:Bacino di espansione
-  subject: Bacino di espansione
-deep: "Il costo unitario scende quando si concentra la capacità in pochi invasi, perché le spese fisse si distribuiscono su un volume maggiore. Il peso degli espropri, che può salire molto più delle opere, spiega perché un bacino piccolo possa risultare molto caro per metro cubo. La scelta conta solo dove il fiume già esonda: fuori da quei punti, un grande invaso non serve alla stessa funzione."
-deep_from: idea
+  subject: Bacino di espansione a secco
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

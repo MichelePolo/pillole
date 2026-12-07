@@ -22,6 +22,8 @@ image_subjects:
   - en:Space debris
   - en:Satellite
   - en:Outer space
+deep: Chi entra in un parco naturale riporta a casa ciò che ha portato con sé, e il principio vale anche per lo spazio. Applicato ai satelliti, significa che ogni oggetto lanciato dovrebbe poi rientrare in modo controllato, invece di restare abbandonato in orbita. Il peso di ciò che si lascia nell'ambiente ricade su chi lo ha introdotto, non su chi viene dopo.
+deep_from: idea
 image:
   key: 16d0fdbcea7d2ab83912ce5d.webp
   w: 755
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite_(cropped).jpg
   article: en:Space debris
-  subject: Detrito spaziale
-deep: Chi entra in un parco naturale riporta a casa ciò che ha portato con sé, e il principio vale anche per lo spazio. Applicato ai satelliti, significa che ogni oggetto lanciato dovrebbe poi rientrare in modo controllato, invece di restare abbandonato in orbita. Il peso di ciò che si lascia nell'ambiente ricade su chi lo ha introdotto, non su chi viene dopo.
-deep_from: idea
+  subject: Satellite Black Knight
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.673Z

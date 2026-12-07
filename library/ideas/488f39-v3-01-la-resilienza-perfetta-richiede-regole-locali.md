@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Router (computing)
   - en:Computer network
+deep: Un vincolo di tempo può cambiare la natura stessa di un problema, non solo la sua difficoltà. Quando ogni nodo deve scegliere con i soli dati vicini, la rete perde la visione d'insieme che garantirebbe percorsi sicuri. Senza coordinamento, i pacchetti possono restare intrappolati in cicli. Per questo la domanda su quali reti reggano ai guasti diventa una domanda su quali regole locali bastino.
+deep_from: idea
 image:
   key: e0fb04cc6297484f2e832882.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:ASR9006.jpg
   article: en:Router (computing)
-  subject: Router
-deep: Un vincolo di tempo può cambiare la natura stessa di un problema, non solo la sua difficoltà. Quando ogni nodo deve scegliere con i soli dati vicini, la rete perde la visione d'insieme che garantirebbe percorsi sicuri. Senza coordinamento, i pacchetti possono restare intrappolati in cicli. Per questo la domanda su quali reti reggano ai guasti diventa una domanda su quali regole locali bastino.
-deep_from: idea
+  subject: Router Cisco ASR 9006
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.977Z

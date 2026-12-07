@@ -26,6 +26,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - en:FlashAttention
   - en:Key-value database
+deep: Il costo cresce con il quadrato della lunghezza perché ogni nuovo token deve confrontarsi con tutti quelli precedenti, mentre la cache chiave-valore occupa memoria in modo lineare. Su contesti molto lunghi questo significa rallentamenti e spese crescenti, che non si risolvono con un semplice ritocco. Le soluzioni a finestra o a calcolo ottimizzato alleggeriscono il peso, ma non cambiano la logica del confronto tra tutti i token.
+deep_from: idea
 image:
   key: 1bf9d23565a430e01fd69d2e.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
   article: en:Transformer (deep learning)
   bg: "#ffffff"
-  subject: Trasformatore (informatica)
-deep: Il costo cresce con il quadrato della lunghezza perché ogni nuovo token deve confrontarsi con tutti quelli precedenti, mentre la cache chiave-valore occupa memoria in modo lineare. Su contesti molto lunghi questo significa rallentamenti e spese crescenti, che non si risolvono con un semplice ritocco. Le soluzioni a finestra o a calcolo ottimizzato alleggeriscono il peso, ma non cambiano la logica del confronto tra tutti i token.
-deep_from: idea
+  subject: Architettura del trasformatore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

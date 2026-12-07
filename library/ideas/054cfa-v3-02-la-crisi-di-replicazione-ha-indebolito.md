@@ -22,6 +22,8 @@ image_subjects:
   - en:Priming (psychology)
   - it:Psicologia sociale
   - en:Social psychology
+deep: Quando un risultato non si ripete in nuovi esperimenti, il dubbio ricade sul metodo originale, non necessariamente sul fenomeno in sé. Nel caso del priming sociale, analisi statistiche discutibili e pratiche di ricerca poco rigorose possono aver prodotto effetti apparenti. Per la psicologia situazionale questo significa che una parte del suo impianto sperimentale va riverificata prima di essere assunta come base.
+deep_from: idea
 image:
   key: 9e4fdcc19c8d9662c8c36bb6.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Priming_Web_Diagram.svg
   article: it:Priming (psicologia)
-  subject: Priming (psicologia)
-deep: Quando un risultato non si ripete in nuovi esperimenti, il dubbio ricade sul metodo originale, non necessariamente sul fenomeno in sé. Nel caso del priming sociale, analisi statistiche discutibili e pratiche di ricerca poco rigorose possono aver prodotto effetti apparenti. Per la psicologia situazionale questo significa che una parte del suo impianto sperimentale va riverificata prima di essere assunta come base.
-deep_from: idea
+  subject: Rete di priming
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

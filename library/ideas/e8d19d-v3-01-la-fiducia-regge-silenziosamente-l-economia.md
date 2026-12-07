@@ -22,6 +22,8 @@ image_subjects:
   - en:Donald Trump
   - en:Trust (social science)
   - it:Fiducia
+deep: Quando le aspettative condivise sul futuro si indeboliscono, il rallentamento di investimenti e consumi non resta confinato ai mercati e si traduce in tensioni politiche. Ne segue che un gesto che appare come follia personale può avere una logica collettiva. Prima di giudicare una scelta come individuale, conviene chiedersi quale fiducia si sia incrinata intorno a chi la compie.
+deep_from: idea
 image:
   key: 5ad8cd8f69feab1f0ad6f827.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.53
     y: 0.46
   subject: Donald Trump
-deep: Quando le aspettative condivise sul futuro si indeboliscono, il rallentamento di investimenti e consumi non resta confinato ai mercati e si traduce in tensioni politiche. Ne segue che un gesto che appare come follia personale può avere una logica collettiva. Prima di giudicare una scelta come individuale, conviene chiedersi quale fiducia si sia incrinata intorno a chi la compie.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.761Z

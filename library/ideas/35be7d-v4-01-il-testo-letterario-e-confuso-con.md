@@ -22,6 +22,8 @@ image_subjects:
   - it:Alessandro Metlica
   - it:Letteratura
   - en:Literary studies
+deep: "Quando una parola si estende a ogni oggetto, perde il suo peso specifico, e il romanzo finisce accanto a una formula. La conseguenza è pratica: se la forma conta poco, l'analisi letteraria si riduce al contenuto e perde il proprio strumento più preciso. Il problema non riguarda solo una moda degli studi culturali, ma l'idea che lo stile sia secondario. Chi legge con attenzione sa che il modo di dire cambia il senso di ciò che si dice."
+deep_from: idea
 image:
   key: 7665bfb21f9bf88ee5611ad4.webp
   w: 540
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Printing3_Walk_of_Ideas_Berlin.JPG
   article: it:Letteratura
-  subject: Letteratura
-deep: "Quando una parola si estende a ogni oggetto, perde il suo peso specifico, e il romanzo finisce accanto a una formula. La conseguenza è pratica: se la forma conta poco, l'analisi letteraria si riduce al contenuto e perde il proprio strumento più preciso. Il problema non riguarda solo una moda degli studi culturali, ma l'idea che lo stile sia secondario. Chi legge con attenzione sa che il modo di dire cambia il senso di ciò che si dice."
-deep_from: idea
+  subject: Scultura Modern Book Printing a Berlino
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.868Z

@@ -26,6 +26,8 @@ image_subjects:
   - it:Umidità relativa
   - en:Relative humidity
   - en:Lime mortar
+deep: Se il ritmo dell'umidità conta più della CO₂, la protezione di una malta non dipende soltanto da quanto gas c'è nell'aria. Un'umidità che sale e scende in fretta, come accade con siccità seguite da piogge intense, può logorare il materiale con gonfiamenti e microfessure, anche quando la temperatura media sembra stabile. Un intervento calibrato sul clima di ieri rischia così di perdere efficacia senza segnali evidenti.
+deep_from: idea
 image:
   key: 1ff21f63264240418cdb46de.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Diagramma_psicrometrico.svg
   article: it:Umidità relativa
   bg: "#ffffff"
-  subject: Umidità relativa
-deep: Se il ritmo dell'umidità conta più della CO₂, la protezione di una malta non dipende soltanto da quanto gas c'è nell'aria. Un'umidità che sale e scende in fretta, come accade con siccità seguite da piogge intense, può logorare il materiale con gonfiamenti e microfessure, anche quando la temperatura media sembra stabile. Un intervento calibrato sul clima di ieri rischia così di perdere efficacia senza segnali evidenti.
-deep_from: idea
+  subject: Diagramma psicrometrico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.625Z

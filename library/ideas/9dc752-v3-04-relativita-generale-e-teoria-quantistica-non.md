@@ -23,6 +23,8 @@ image_subjects:
   - en:Quantum gravity
   - it:Relatività generale
   - it:Teoria quantistica dei campi
+deep: "Il contrasto non riguarda solo la teoria: significa che la gravità resta fuori dal linguaggio con cui si descrivono le particelle. Per questo lo studio di come la gravità agisca su sistemi quantistici è il raccordo più diretto, anche se gli effetti attesi sono troppo piccoli per essere osservati direttamente."
+deep_from: idea
 image:
   key: db7a3a31e66049f55b61b1bc.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cube_of_theoretical_physics.svg
   article: en:Quantum gravity
   bg: "#ffffff"
-  subject: Gravità quantistica
-deep: "Il contrasto non riguarda solo la teoria: significa che la gravità resta fuori dal linguaggio con cui si descrivono le particelle. Per questo lo studio di come la gravità agisca su sistemi quantistici è il raccordo più diretto, anche se gli effetti attesi sono troppo piccoli per essere osservati direttamente."
-deep_from: idea
+  subject: Cubo della fisica teorica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

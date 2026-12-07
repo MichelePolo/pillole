@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Vegetable Lamb of Tartary
   - en:Hans Sloane
+deep: "Il valore di questo caso sta nel metodo più che nel singolo reperto: prima di attribuire a un oggetto un'origine fantastica, si verifica se forma e materiale bastano a spiegarlo. Le zampe e la lana richiamano piante e fibre reali, e questo basta a restringere le ipotesi. Anche la spiegazione commerciale di Kaempfer parte da un prodotto noto, la pelliccia di agnelli non ancora nati, e non da una creatura inventata."
+deep_from: idea
 image:
   key: ee1f64d00960b1515b34e905.webp
   w: 642
@@ -35,8 +37,7 @@ image:
     x: 0.51
     y: 0.28
   subject: Hans Sloane
-deep: "Il valore di questo caso sta nel metodo più che nel singolo reperto: prima di attribuire a un oggetto un'origine fantastica, si verifica se forma e materiale bastano a spiegarlo. Le zampe e la lana richiamano piante e fibre reali, e questo basta a restringere le ipotesi. Anche la spiegazione commerciale di Kaempfer parte da un prodotto noto, la pelliccia di agnelli non ancora nati, e non da una creatura inventata."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.285Z

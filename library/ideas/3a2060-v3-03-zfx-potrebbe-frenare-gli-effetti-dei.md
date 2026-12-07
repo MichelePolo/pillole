@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:ZFX
   - it:Cromosoma X
+deep: "ZFX è presente su entrambi i cromosomi X, e questo si collega naturalmente al fatto che nelle femmine ne compaia di più. Il suo calo sotto le alterazioni dei geni autistici lo rende un candidato interessante, perché un regolatore abbassato può trascinare con sé diversi bersagli. L'ipotesi è che più ZFX possa compensare una mutazione, ma il quadro resta parziale: altri geni dello stesso cromosoma potrebbero contare in modo simile."
+deep_from: idea
 image:
   key: 3ed57a9b81f6ca2f47e7b4c4.webp
   w: 737
@@ -30,9 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Protein_ZFX_PDB_5znf.png
   article: en:ZFX
   bg: "#ffffff"
-  subject: ZFX
-deep: "ZFX è presente su entrambi i cromosomi X, e questo si collega naturalmente al fatto che nelle femmine ne compaia di più. Il suo calo sotto le alterazioni dei geni autistici lo rende un candidato interessante, perché un regolatore abbassato può trascinare con sé diversi bersagli. L'ipotesi è che più ZFX possa compensare una mutazione, ma il quadro resta parziale: altri geni dello stesso cromosoma potrebbero contare in modo simile."
-deep_from: idea
+  subject: Struttura della proteina ZFX
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.380Z

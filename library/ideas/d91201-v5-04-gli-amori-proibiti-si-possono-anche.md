@@ -31,7 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Drapeau_des_armes_de_la_ville_de_Paris.svg
   article: it:Parigi
-  subject: Parigi
+  subject: Bandiera con lo stemma di Parigi
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.159Z

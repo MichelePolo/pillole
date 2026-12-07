@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Surrealism
   - en:André Breton
+deep: Una parola cambia senso anche senza che nessuno decida di cambiarla, perché l'uso quotidiano la sposta poco alla volta. Quello che era un modo di superare la realtà diventa, a un certo punto, un modo di descriverne lo smarrimento. Chi usa oggi «surreale» per dire incredibile o assurdo parla quindi una lingua diversa da quella dei primi manifesti, pur usando la stessa parola.
+deep_from: idea
 image:
   key: 1cfed0198d24f6e629c0dfcf.webp
   w: 626
@@ -35,8 +37,7 @@ image:
     x: 0.42
     y: 0.42
   subject: André Breton
-deep: Una parola cambia senso anche senza che nessuno decida di cambiarla, perché l'uso quotidiano la sposta poco alla volta. Quello che era un modo di superare la realtà diventa, a un certo punto, un modo di descriverne lo smarrimento. Chi usa oggi «surreale» per dire incredibile o assurdo parla quindi una lingua diversa da quella dei primi manifesti, pur usando la stessa parola.
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.194Z

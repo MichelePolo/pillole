@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Solid oxide fuel cell
   - en:Fuel cell
+deep: La stabilità nel tempo conta più di un picco iniziale, perché un materiale può dare ottimi risultati e poi degradarsi per segregazione superficiale o reazioni chimiche. Vargas-Mena auspica prove di migliaia di ore in condizioni vicine all'uso reale, con esposizione al vapore e cicli elettrochimici. Una misura breve può non mostrare il degrado, e il giudizio sul materiale cambia prima ancora di usarlo.
+deep_from: idea
 image:
   key: 496d2b0bbbbfa7ef77a476fb.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell.svg
   article: en:Solid oxide fuel cell
   bg: "#ffffff"
-  subject: Pila ad ossido solido
-deep: La stabilità nel tempo conta più di un picco iniziale, perché un materiale può dare ottimi risultati e poi degradarsi per segregazione superficiale o reazioni chimiche. Vargas-Mena auspica prove di migliaia di ore in condizioni vicine all'uso reale, con esposizione al vapore e cicli elettrochimici. Una misura breve può non mostrare il degrado, e il giudizio sul materiale cambia prima ancora di usarlo.
-deep_from: idea
+  subject: Schema di pila ad ossido solido
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.318Z

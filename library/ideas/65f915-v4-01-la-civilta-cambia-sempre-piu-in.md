@@ -23,6 +23,8 @@ image_subjects:
   - it:Pino Aprile
   - en:Stone Age
   - en:Industrial Revolution
+deep: Se le ere durano circa duecentomila anni, poi diecimila, poi duecento, il tempo a disposizione per adattarsi si restringe a ogni passaggio. Ogni salto di civiltà è passato attraverso violenza e crisi, e più il successivo arriva presto, meno lo si riesce a immaginare in anticipo. La previsione diventa fragile proprio quando la posta in gioco cresce, e conta più la tendenza che la singola cifra.
+deep_from: idea
 image:
   key: 67ffecc7275cef7572eaa5ba.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ggantija_Temples,_Xaghra,_Gozo.jpg
   article: en:Stone Age
-  subject: Età della pietra
-deep: Se le ere durano circa duecentomila anni, poi diecimila, poi duecento, il tempo a disposizione per adattarsi si restringe a ogni passaggio. Ogni salto di civiltà è passato attraverso violenza e crisi, e più il successivo arriva presto, meno lo si riesce a immaginare in anticipo. La previsione diventa fragile proprio quando la posta in gioco cresce, e conta più la tendenza che la singola cifra.
-deep_from: idea
+  subject: Templi di Ggantija a Gozo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.420Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Quality control
   - en:Statistical process control
   - en:Concept drift
+deep: Un controllo fatto una volta all'inizio fotografa lo stato del sistema in un momento preciso, mentre i dati reali cambiano nel tempo e possono allontanarsi da quelli usati per la validazione. Il monitoraggio continuo, con il riesame di un campione di pezzi con metodi di riferimento, produce una stima aggiornata degli errori veri, e questo cambia il tipo di fiducia che si può attribuire al sistema.
+deep_from: idea
 image:
   key: f370a406401eb7ffa786085d.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_Control_Chart_-_DSE_Si_Etch.jpg
   article: en:Statistical process control
   bg: "#ffffff"
-  subject: Statistical process control
-deep: Un controllo fatto una volta all'inizio fotografa lo stato del sistema in un momento preciso, mentre i dati reali cambiano nel tempo e possono allontanarsi da quelli usati per la validazione. Il monitoraggio continuo, con il riesame di un campione di pezzi con metodi di riferimento, produce una stima aggiornata degli errori veri, e questo cambia il tipo di fiducia che si può attribuire al sistema.
-deep_from: idea
+  subject: Carta di controllo per incisione del silicio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.406Z

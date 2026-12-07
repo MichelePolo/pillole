@@ -24,6 +24,8 @@ image_subjects:
   - it:Uomo di Neanderthal
   - en:Neanderthal
   - it:Homo sapiens
+deep: "L'incrocio tra le due specie cambia la lettura del nostro passato: non solo convivenza accanto, ma discendenza condivisa. Una parte del genoma delle popolazioni non africane deriva da quegli incontri, e ciò rende il ramo umano meno ordinato di una fila di specie che si succedono. Il quadro diventa una rete di contatti, in cui ogni linea si intreccia con altre."
+deep_from: idea
 image:
   key: c20ec6e4acfddcbc6910e889.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Ferrassie_skull.jpg
   article: it:Homo neanderthalensis
   bg: "#ffffff"
-  subject: Homo neanderthalensis
-deep: "L'incrocio tra le due specie cambia la lettura del nostro passato: non solo convivenza accanto, ma discendenza condivisa. Una parte del genoma delle popolazioni non africane deriva da quegli incontri, e ciò rende il ramo umano meno ordinato di una fila di specie che si succedono. Il quadro diventa una rete di contatti, in cui ogni linea si intreccia con altre."
-deep_from: idea
+  subject: Calco del cranio di La Ferrassie
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.118Z

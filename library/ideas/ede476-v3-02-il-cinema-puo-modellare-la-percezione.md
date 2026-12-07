@@ -24,6 +24,8 @@ image_subjects:
   - it:Cinema
   - en:Asylum (film)
   - it:Ospedale psichiatrico
+deep: "Se le immagini di un luogo si ripetono sullo schermo, finiscono per sostituire la conoscenza diretta. Così un tropo cinematografico può orientare il giudizio di un'intera società sul problema che rappresenta. Chi guarda non verifica se l'ospedale mostrato esista davvero: ne accetta la forma, e quella forma diventa la misura con cui valuta le istituzioni. Il cinema è dunque anche uno strumento di opinione."
+deep_from: idea
 image:
   key: 6e2ad4c3ea9ffdf895c7dbdd.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.51
     y: 0.35
-  subject: Cinema
-deep: "Se le immagini di un luogo si ripetono sullo schermo, finiscono per sostituire la conoscenza diretta. Così un tropo cinematografico può orientare il giudizio di un'intera società sul problema che rappresenta. Chi guarda non verifica se l'ospedale mostrato esista davvero: ne accetta la forma, e quella forma diventa la misura con cui valuta le istituzioni. Il cinema è dunque anche uno strumento di opinione."
-deep_from: idea
+  subject: Charlie Chaplin ne Il monello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

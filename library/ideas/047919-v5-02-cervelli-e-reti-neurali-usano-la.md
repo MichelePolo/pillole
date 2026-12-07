@@ -26,6 +26,8 @@ warnings:
 image_subjects:
   - en:Grid cell
   - en:Torus
+deep: La forma a ciambella dice che la navigazione non è un insieme di punti isolati, ma una geometria che si ripete allo stesso modo in organismi e macchine diversi. Il fatto che una rete artificiale, addestrata solo a orientarsi, arrivi alla stessa struttura suggerisce che il problema imponga la soluzione, più che l'architettura. Ne discende che la regolarità sia una proprietà del compito stesso, e non solo della biologia.
+deep_from: idea
 image:
   key: 733f844c649c0607477eb831.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Grid_Cells.png
   article: en:Grid cell
   bg: "#ffffff"
-  subject: Cellula griglia
-deep: La forma a ciambella dice che la navigazione non è un insieme di punti isolati, ma una geometria che si ripete allo stesso modo in organismi e macchine diversi. Il fatto che una rete artificiale, addestrata solo a orientarsi, arrivi alla stessa struttura suggerisce che il problema imponga la soluzione, più che l'architettura. Ne discende che la regolarità sia una proprietà del compito stesso, e non solo della biologia.
-deep_from: idea
+  subject: Illustrazione delle cellule griglia
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.322Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Acousmatic sound
   - it:Suono acusmatico
   - en:Voice-over
+deep: "Quando una voce arriva da fuori campo senza un corpo visibile, acquista un peso particolare: sembra sapere più di ciò che si vede. Nel film, secondo l'autore, questa tensione viene usata fin dall'inizio perché le voci dei genitori abbiano un'autorità che le immagini non possiedono. Il suono diventa così il luogo in cui si costruisce potere narrativo, mentre la suspense nasce dall'attesa di ritrovare quel corpo."
+deep_from: idea
 image:
   key: 7919769879788d16c4e613f2.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.56
     y: 0.17
-  subject: Fuori campo (cinema)
-deep: "Quando una voce arriva da fuori campo senza un corpo visibile, acquista un peso particolare: sembra sapere più di ciò che si vede. Nel film, secondo l'autore, questa tensione viene usata fin dall'inizio perché le voci dei genitori abbiano un'autorità che le immagini non possiedono. Il suono diventa così il luogo in cui si costruisce potere narrativo, mentre la suspense nasce dall'attesa di ritrovare quel corpo."
-deep_from: idea
+  subject: Microfono di un doppiatore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.657Z

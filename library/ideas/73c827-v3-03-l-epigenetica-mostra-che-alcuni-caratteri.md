@@ -25,6 +25,8 @@ image_subjects:
   - it:Epigenetica
   - it:Damigella spinosa del Pacifico
   - it:Jean-Baptiste de Lamarck
+deep: Se l'ereditarietà non passa soltanto dalla sequenza del DNA, la separazione netta tra corpo e linea germinale perde il carattere di barriera assoluta. Il caso della damigella spinosa del Pacifico mostra una risposta metabolica al riscaldamento delle acque che si trasmette alla discendenza. Secondo l'autrice, questo riapre una parte della visione lamarckiana, senza implicare che ogni carattere acquisito si erediti.
+deep_from: idea
 image:
   key: 6ba5667f437430e5bf95b3ce.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Epigenetic_mechanisms.png
   article: it:Epigenetica
-  subject: Epigenetica
-deep: Se l'ereditarietà non passa soltanto dalla sequenza del DNA, la separazione netta tra corpo e linea germinale perde il carattere di barriera assoluta. Il caso della damigella spinosa del Pacifico mostra una risposta metabolica al riscaldamento delle acque che si trasmette alla discendenza. Secondo l'autrice, questo riapre una parte della visione lamarckiana, senza implicare che ogni carattere acquisito si erediti.
-deep_from: idea
+  subject: Meccanismi epigenetici
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

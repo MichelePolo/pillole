@@ -24,6 +24,8 @@ image_subjects:
   - it:Epitteto
   - it:Marco Aurelio
   - it:Terapia cognitivo-comportamentale
+deep: "Il legame più sorprendente è con la terapia cognitivo-comportamentale, che nel tardo Novecento ha codificato tecniche molto simili: osservare i pensieri e correggerne gli schemi. Il corso non inventa un metodo nuovo, ma riporta in forma accessibile un esercizio di autoregolazione che ha radici stoiche. Chi conosce questa terapia riconosce così una tradizione più antica della psicologia clinica."
+deep_from: idea
 image:
   key: c1733bf36fadbeda29410ac1.webp
   w: 750
@@ -33,8 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Epictetus_from_L._Annaei_Senecae_philosophi_Opera,_1605,_title_page_detail.png
   article: it:Epitteto
   subject: Epitteto
-deep: "Il legame più sorprendente è con la terapia cognitivo-comportamentale, che nel tardo Novecento ha codificato tecniche molto simili: osservare i pensieri e correggerne gli schemi. Il corso non inventa un metodo nuovo, ma riporta in forma accessibile un esercizio di autoregolazione che ha radici stoiche. Chi conosce questa terapia riconosce così una tradizione più antica della psicologia clinica."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.071Z

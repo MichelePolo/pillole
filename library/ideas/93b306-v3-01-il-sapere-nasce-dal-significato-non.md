@@ -22,6 +22,8 @@ image_subjects:
   - it:Ibn Bâjja
   - en:Ibn Bajjah
   - it:Logica
+deep: Secondo Avempace, la differenza tra sapere e ripetere sta nel modo in cui si maneggiano i termini. Chi ha memorizzato un vocabolario tecnico può recitare una disciplina senza possederla, perché non ha formato i concetti che quei termini esprimono. Secondo lui la maggior parte delle persone smarrisce presto la capacità di distinguere i segni dei termini. Ne segue che la formazione dovrebbe partire dai significati fin dall'infanzia.
+deep_from: idea
 image:
   key: 1c74a05e47c369421510a239.webp
   w: 656
@@ -34,8 +36,7 @@ image:
     x: 0.49
     y: 0.45
   subject: Ibn Bajja
-deep: Secondo Avempace, la differenza tra sapere e ripetere sta nel modo in cui si maneggiano i termini. Chi ha memorizzato un vocabolario tecnico può recitare una disciplina senza possederla, perché non ha formato i concetti che quei termini esprimono. Secondo lui la maggior parte delle persone smarrisce presto la capacità di distinguere i segni dei termini. Ne segue che la formazione dovrebbe partire dai significati fin dall'infanzia.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.605Z

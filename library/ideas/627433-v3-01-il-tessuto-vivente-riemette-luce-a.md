@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Mexican hairy dwarf porcupine
   - en:Biofluorescence
+deep: "Un tessuto che alla luce ordinaria appare normale può brillare sotto ultravioletto, riemettendo luce a lunghezze d'onda più lunghe. Il fatto che circa 125 specie di mammiferi mostrino il fenomeno sposta l'attenzione dalla curiosità isolata alla regola più diffusa. Eppure la maggior parte delle osservazioni proviene da esemplari da museo, e quelle su animali vivi restano scarse: il limite sta proprio nel punto in cui si osserva."
+deep_from: idea
 image:
   key: 3518d64e424c16e22fb4d35b.webp
   w: 600
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Mexican-hairy-porcupine-1.jpg
   article: en:Mexican hairy dwarf porcupine
-  subject: Mexican hairy dwarf porcupine
-deep: "Un tessuto che alla luce ordinaria appare normale può brillare sotto ultravioletto, riemettendo luce a lunghezze d'onda più lunghe. Il fatto che circa 125 specie di mammiferi mostrino il fenomeno sposta l'attenzione dalla curiosità isolata alla regola più diffusa. Eppure la maggior parte delle osservazioni proviene da esemplari da museo, e quelle su animali vivi restano scarse: il limite sta proprio nel punto in cui si osserva."
-deep_from: idea
+  subject: Istrice nano messicano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.130Z

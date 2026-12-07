@@ -22,6 +22,8 @@ image_subjects:
   - it:Bias cognitivo
   - it:Razionalità
   - it:Psicologia cognitiva
+deep: "Se i bias nascono dal modo in cui la mente elabora le informazioni, il lavoro possibile è compensarli, non sperare di liberarsene. La statistica, per esempio, corregge le stime a posteriori, sapendo già in quale direzione tende a sbagliare. Chi decide può fare lo stesso: prevedere la direzione dell'errore e correggerla, invece di credere di giudicare in modo neutro."
+deep_from: idea
 image:
   key: 09ce643bfdd2c0804df3b01f.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Relation_between_Bias,_habit_and_convention.png
   article: it:Bias cognitivo
   bg: "#ffffff"
-  subject: Bias cognitivo
-deep: "Se i bias nascono dal modo in cui la mente elabora le informazioni, il lavoro possibile è compensarli, non sperare di liberarsene. La statistica, per esempio, corregge le stime a posteriori, sapendo già in quale direzione tende a sbagliare. Chi decide può fare lo stesso: prevedere la direzione dell'errore e correggerla, invece di credere di giudicare in modo neutro."
-deep_from: idea
+  subject: Schema di bias, abitudine e usanza
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.664Z

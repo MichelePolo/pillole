@@ -22,6 +22,8 @@ quiz:
   a: Se famiglie e imprese si aspettano rincari, possono chiedere salari più alti o alzare i prezzi, facendo diffondere l'aumento iniziale al resto dell'economia.
 image_subjects:
   - it:Inflazione
+deep: Il meccanismo conta perché sposta il problema dai prezzi di oggi alle attese di domani. Se un aumento iniziale viene letto come l'inizio di una tendenza, chi tratta un salario o fissa un listino anticipa l'aumento, e l'anticipazione stessa lo alimenta. Il rincaro smette così di essere un fatto isolato e diventa una spirale, in cui i costi del lavoro e i prezzi si rincorrono a vicenda.
+deep_from: idea
 image:
   key: 36c64c33c70776c2de4ecec4.webp
   w: 700
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
-  subject: Inflazione
-deep: Il meccanismo conta perché sposta il problema dai prezzi di oggi alle attese di domani. Se un aumento iniziale viene letto come l'inizio di una tendenza, chi tratta un salario o fissa un listino anticipa l'aumento, e l'anticipazione stessa lo alimenta. Il rincaro smette così di essere un fatto isolato e diventa una spirale, in cui i costi del lavoro e i prezzi si rincorrono a vicenda.
-deep_from: idea
+  subject: Tasso di crescita annuo dell'inflazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.043Z

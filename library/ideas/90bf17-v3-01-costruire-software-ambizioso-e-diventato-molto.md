@@ -24,6 +24,8 @@ image_subjects:
   - en:Rust (programming language)
   - en:Regular expression
   - it:Compilatore
+deep: Quando il costo di costruire software scende, cambia l'elenco di ciò che vale la pena tentare. Progetti che un tempo avrebbero richiesto anni, come un motore regex o un compilatore Rust più veloce, oggi possono arrivare a una qualità «funziona per me» in poche ore. Molti problemi quotidiani, come la lentezza della compilazione, si risolvono con poco sforzo. Chi ragiona con il costo di prima non prova nemmeno.
+deep_from: idea
 image:
   key: f134961f5186632995c462fe.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Rust_programming_language_black_logo.svg
   article: en:Rust (programming language)
-  subject: Rust (linguaggio di programmazione)
-deep: Quando il costo di costruire software scende, cambia l'elenco di ciò che vale la pena tentare. Progetti che un tempo avrebbero richiesto anni, come un motore regex o un compilatore Rust più veloce, oggi possono arrivare a una qualità «funziona per me» in poche ore. Molti problemi quotidiani, come la lentezza della compilazione, si risolvono con poco sforzo. Chi ragiona con il costo di prima non prova nemmeno.
-deep_from: idea
+  subject: Logo di Rust
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.613Z

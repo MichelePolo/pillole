@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Neutrino oscillation
   - en:Neutrino
+deep: "Nel primo picco la probabilità di cambiare sapore è massima, ma piccole differenze in δ-CP vi incidono poco. Nel secondo, lo stesso scarto produce variazioni molto più marcate, quindi ogni misura porta più informazione. Il costo è concreto: a quella distanza il flusso di neutrini arriva molto più debole, e raccogliere dati sufficienti richiede tempi più lunghi."
+deep_from: idea
 image:
   key: 5510bfb22565f86957ab207c.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: en:Neutrino oscillation
-  subject: Oscillazione del neutrino
-deep: "Nel primo picco la probabilità di cambiare sapore è massima, ma piccole differenze in δ-CP vi incidono poco. Nel secondo, lo stesso scarto produce variazioni molto più marcate, quindi ogni misura porta più informazione. Il costo è concreto: a quella distanza il flusso di neutrini arriva molto più debole, e raccogliere dati sufficienti richiede tempi più lunghi."
-deep_from: idea
+  subject: Evento simulato con bosone di Higgs
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.433Z

@@ -35,6 +35,7 @@ image:
     x: 0.45
     y: 0.45
   subject: David Kadouch
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.155Z

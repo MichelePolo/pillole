@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Well-being
   - en:Eudaimonia
+deep: Non avere una definizione completa del benessere non significa non sapere che cosa lo favorisca. Relazioni affettive solide, lavoro che abbia senso, la sensazione di crescere e di realizzarsi ed esperienze emotive positive sono elementi su cui c'è ampia convergenza. Ne deriva che una tecnologia può essere progettata per sostenerli senza attendere una teoria perfetta, come le comunità hanno sempre fatto.
+deep_from: idea
 image:
   key: be12972371a38f6a08908eb6.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.46
     y: 0.55
-  subject: Eudemonismo
-deep: Non avere una definizione completa del benessere non significa non sapere che cosa lo favorisca. Relazioni affettive solide, lavoro che abbia senso, la sensazione di crescere e di realizzarsi ed esperienze emotive positive sono elementi su cui c'è ampia convergenza. Ne deriva che una tecnologia può essere progettata per sostenerli senza attendere una teoria perfetta, come le comunità hanno sempre fatto.
-deep_from: idea
+  subject: L'età dell'oro di Lucas Cranach
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.839Z

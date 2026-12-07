@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Congedo di maternità
   - it:Congedo parentale
+deep: Il nome congedo obbligatorio può trarre in inganno, perché il vincolo grava sul datore di lavoro e non sulla madre. La legge gli vieta di adibire la lavoratrice a quella mansione, e la sanzione rende effettivo il divieto. Il termine nasce da una storia in cui molte donne venivano spinte a continuare a lavorare. Leggere le norme sui congedi richiede di distinguere una tutela da una costrizione.
+deep_from: idea
 image:
   key: 7011e7ef00e609d63e008dbe.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.16
     y: 0.72
-  subject: Congedo parentale
-deep: Il nome congedo obbligatorio può trarre in inganno, perché il vincolo grava sul datore di lavoro e non sulla madre. La legge gli vieta di adibire la lavoratrice a quella mansione, e la sanzione rende effettivo il divieto. Il termine nasce da una storia in cui molte donne venivano spinte a continuare a lavorare. Leggere le norme sui congedi richiede di distinguere una tutela da una costrizione.
-deep_from: idea
+  subject: Manifestazione per il congedo parentale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.180Z

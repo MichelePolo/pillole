@@ -22,6 +22,8 @@ image_subjects:
   - en:Python (programming language)
   - it:Python (linguaggio di programmazione)
   - it:Libreria (informatica)
+deep: Il vantaggio non riguarda la velocità del codice in sé, ma il momento in cui si paga il costo del caricamento. Per un programma che importa molte librerie e ne usa poche per volta, il tempo di avvio si riduce perché le parti inutilizzate non vengono toccate. Per uno strumento a riga di comando, dove ogni invocazione riparte da zero, la differenza si sente a ogni uso.
+deep_from: idea
 image:
   key: 7f4fd1355d02024c3ad5d0e7.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg
   article: en:Python (programming language)
-  subject: Python
-deep: Il vantaggio non riguarda la velocità del codice in sé, ma il momento in cui si paga il costo del caricamento. Per un programma che importa molte librerie e ne usa poche per volta, il tempo di avvio si riduce perché le parti inutilizzate non vengono toccate. Per uno strumento a riga di comando, dove ogni invocazione riparte da zero, la differenza si sente a ogni uso.
-deep_from: idea
+  subject: Logo di Python
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.392Z

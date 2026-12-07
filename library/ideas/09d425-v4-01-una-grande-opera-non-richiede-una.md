@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Georg Brandes
   - en:Peter Kropotkin
+deep: "Il critico Georg Brandes separa la grandezza di un'opera dall'interesse di una vita: si può produrre molto senza vivere in modo straordinario, e viceversa. Nel caso di Kropotkin le due cose coincidono, perché la sua biografia unisce imprese scientifiche e scelte politiche radicali. Il valore di ciò che una persona produce non coincide quindi con il fascino del racconto della sua vita."
+deep_from: idea
 image:
   key: 373861f7057fedfd5724db70.webp
   w: 800
@@ -35,8 +37,7 @@ image:
     x: 0.54
     y: 0.35
   subject: Georg Brandes
-deep: "Il critico Georg Brandes separa la grandezza di un'opera dall'interesse di una vita: si può produrre molto senza vivere in modo straordinario, e viceversa. Nel caso di Kropotkin le due cose coincidono, perché la sua biografia unisce imprese scientifiche e scelte politiche radicali. Il valore di ciò che una persona produce non coincide quindi con il fascino del racconto della sua vita."
-deep_from: idea
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.210Z

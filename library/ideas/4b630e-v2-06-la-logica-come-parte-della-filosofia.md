@@ -23,6 +23,8 @@ image_subjects:
   - en:Stoicism
   - en:Zeno of Citium
   - it:Filosofia ellenistica
+deep: "Immaginare la filosofia come un corpo vivente, con ossa, carne e anima, porta a una conseguenza precisa: separare la logica dall'etica equivale a togliere un organo che tiene in vita le altre parti. Con l'immagine dell'uovo, il guscio protegge il tuorlo e nessuna parte regge da sola. Quanto questa unità sia davvero stretta è oggetto di discussione tra gli studiosi, e l'immagine da sola non la dimostra."
+deep_from: idea
 image:
   key: b39d37a38baab2d7f076e791.webp
   w: 580
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Library_of_Alexandria_(detail).jpg
   article: it:Filosofia ellenistica
-  subject: Filosofia ellenistica
-deep: "Immaginare la filosofia come un corpo vivente, con ossa, carne e anima, porta a una conseguenza precisa: separare la logica dall'etica equivale a togliere un organo che tiene in vita le altre parti. Con l'immagine dell'uovo, il guscio protegge il tuorlo e nessuna parte regge da sola. Quanto questa unità sia davvero stretta è oggetto di discussione tra gli studiosi, e l'immagine da sola non la dimostra."
-deep_from: idea
+  subject: Antica Biblioteca di Alessandria
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.731Z

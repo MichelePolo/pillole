@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Georges-Eugène Haussmann
   - it:Parigi
+deep: "Haussmann non rinnovò Parigi con interventi isolati ma con un piano di demolizioni e ricostruzioni che cambiò il tessuto urbano. Gran parte della città che attraversiamo oggi deriva da quella trasformazione, quindi le strade e i palazzi attuali non sono un fondo antico ma il risultato di un'operazione ottocentesca. Anche la pittura registra questo stile: nel dipinto di Caillebotte si riconoscono i tetti mansardati e le finestre a timpano."
+deep_from: idea
 image:
   key: 6409624301811f21b4801b2b.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.27
-  subject: Barone Haussmann
-deep: "Haussmann non rinnovò Parigi con interventi isolati ma con un piano di demolizioni e ricostruzioni che cambiò il tessuto urbano. Gran parte della città che attraversiamo oggi deriva da quella trasformazione, quindi le strade e i palazzi attuali non sono un fondo antico ma il risultato di un'operazione ottocentesca. Anche la pittura registra questo stile: nel dipinto di Caillebotte si riconoscono i tetti mansardati e le finestre a timpano."
-deep_from: idea
+  subject: Georges-Eugène Haussmann
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.350Z

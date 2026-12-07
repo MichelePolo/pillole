@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:United Nations Climate Change Conference
   - en:Paris Agreement
+deep: Un obiettivo fissato per una scadenza lontana rende difficile sapere se sarà raggiunto, e questo ne riduce il peso nel presente. Moltiplicare i target può quindi spostare l'attenzione da ciò che i governi potrebbero fare già quest'anno. Un obiettivo pesa davvero quando è legato ad azioni verificabili, mentre la sola formulazione lascia spazio al rinvio.
+deep_from: idea
 image:
   key: 1f78f888f8c75ad0909c773f.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.81
     y: 0.38
-  subject: United Nations Climate Change Conference
-deep: Un obiettivo fissato per una scadenza lontana rende difficile sapere se sarà raggiunto, e questo ne riduce il peso nel presente. Moltiplicare i target può quindi spostare l'attenzione da ciò che i governi potrebbero fare già quest'anno. Un obiettivo pesa davvero quando è legato ad azioni verificabili, mentre la sola formulazione lascia spazio al rinvio.
-deep_from: idea
+  subject: Capi delegazione alla COP21 del 2015
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.980Z

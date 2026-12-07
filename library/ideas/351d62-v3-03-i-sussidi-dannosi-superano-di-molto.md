@@ -24,6 +24,8 @@ image_subjects:
   - en:Fossil fuel subsidies
   - en:Nature-based solutions
   - en:United Nations Environment Programme
+deep: Se i sussidi dannosi per l'ambiente superano di oltre dieci volte la spesa per le soluzioni basate sulla natura, il bilancio pubblico lavora contro la conservazione prima ancora che parta. Una politica di tutela può quindi fallire non per mancanza di fondi, ma perché altri incentivi spingono nella direzione opposta. Chi pensa che basti aumentare la spesa verde dovrebbe considerare che, senza rimuovere questi sussidi, il saldo resta negativo.
+deep_from: idea
 image:
   key: 46b0fb6815b95f6d9fb366fa.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Fossil_fuel_subsidies_per_capita,_World,_2021_(cropped).svg
   article: en:Fossil fuel subsidies
-  subject: Fossil fuel subsidies
-deep: Se i sussidi dannosi per l'ambiente superano di oltre dieci volte la spesa per le soluzioni basate sulla natura, il bilancio pubblico lavora contro la conservazione prima ancora che parta. Una politica di tutela può quindi fallire non per mancanza di fondi, ma perché altri incentivi spingono nella direzione opposta. Chi pensa che basti aumentare la spesa verde dovrebbe considerare che, senza rimuovere questi sussidi, il saldo resta negativo.
-deep_from: idea
+  subject: Sussidi ai combustibili fossili pro capite nel mondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.369Z

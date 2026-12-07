@@ -22,6 +22,8 @@ image_subjects:
   - en:Python (programming language)
   - en:WebAssembly
   - en:Pyodide
+deep: "Chi sviluppa un'app Python può mostrarla a un cliente o riprodurre un bug aprendo una pagina, senza configurare un server né un ambiente remoto. Il lavoro si sposta così dal server al browser, con un costo di infrastruttura molto basso. Le librerie con parti scritte in C o Rust, che prima non giravano, ora si compilano per Pyodide. Restano fuori i database client-server: SQLite è una scelta naturale, PostgreSQL e MySQL no."
+deep_from: idea
 image:
   key: 7f4fd1355d02024c3ad5d0e7.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg
   article: en:Python (programming language)
-  subject: Python
-deep: "Chi sviluppa un'app Python può mostrarla a un cliente o riprodurre un bug aprendo una pagina, senza configurare un server né un ambiente remoto. Il lavoro si sposta così dal server al browser, con un costo di infrastruttura molto basso. Le librerie con parti scritte in C o Rust, che prima non giravano, ora si compilano per Pyodide. Restano fuori i database client-server: SQLite è una scelta naturale, PostgreSQL e MySQL no."
-deep_from: idea
+  subject: Logo di Python
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.875Z

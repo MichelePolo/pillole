@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Magnetic reconnection
   - en:Plasma (physics)
+deep: "Un sistema che produce energia senza limiti sarebbe instabile, e l'equilibrio statistico serve proprio a evitarlo. Qui il bilancio passa per la riconnessione, che sottrae energia al campo e la trasferisce alle particelle del plasma. Il plasma non è fermo né caotico in modo cieco: produzione e perdita si compensano, e per questo il campo resta attivo senza esaurirsi."
+deep_from: idea
 image:
   key: b29c67084e7f3d633b778830.webp
   w: 550
@@ -29,9 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Reconnection.gif
   article: en:Magnetic reconnection
-  subject: Riconnessione magnetica
-deep: "Un sistema che produce energia senza limiti sarebbe instabile, e l'equilibrio statistico serve proprio a evitarlo. Qui il bilancio passa per la riconnessione, che sottrae energia al campo e la trasferisce alle particelle del plasma. Il plasma non è fermo né caotico in modo cieco: produzione e perdita si compensano, e per questo il campo resta attivo senza esaurirsi."
-deep_from: idea
+  subject: Schema di riconnessione magnetica
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.444Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Mathematical modelling
   - it:Alzheimer
   - en:Alzheimer's disease
+deep: Dire che la matematica integra la ricerca sposta il valore del lavoro dal risultato finale alla fase di selezione. Una simulazione non chiude la questione, ma restringe il campo, e questo può far risparmiare tempo e materiali in laboratorio. Il rischio sarebbe attribuire alla matematica un'autorità che non ha, perché le sue indicazioni restano ipotesi da mettere alla prova sperimentalmente.
+deep_from: idea
 image:
   key: 6600d2aba36795d49c5decbb.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Maxwell%27sEquations.svg
   article: it:Modello matematico
   bg: "#ffffff"
-  subject: Modello matematico
-deep: Dire che la matematica integra la ricerca sposta il valore del lavoro dal risultato finale alla fase di selezione. Una simulazione non chiude la questione, ma restringe il campo, e questo può far risparmiare tempo e materiali in laboratorio. Il rischio sarebbe attribuire alla matematica un'autorità che non ha, perché le sue indicazioni restano ipotesi da mettere alla prova sperimentalmente.
-deep_from: idea
+  subject: Equazioni di Maxwell in forma differenziale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.714Z

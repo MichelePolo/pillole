@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:De anima
   - it:Aristotele
+deep: "Chi immagina l'anima come un abitante separato del corpo si trova davanti a un problema difficile: come si uniscono due cose diverse? Se invece l'anima è la forma del corpo vivo, la domanda cambia. Forma e materia non sono due pezzi da incollare, e il nome ilomorfismo, dal greco materia e forma, indica proprio questa unità."
+deep_from: idea
 image:
   key: ae12ded34ae68a69c7f863f0.webp
   w: 360
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aristotelis_De_anima.jpg
   article: it:Sull'anima (Aristotele)
-  subject: Sull'anima (Aristotele)
-deep: "Chi immagina l'anima come un abitante separato del corpo si trova davanti a un problema difficile: come si uniscono due cose diverse? Se invece l'anima è la forma del corpo vivo, la domanda cambia. Forma e materia non sono due pezzi da incollare, e il nome ilomorfismo, dal greco materia e forma, indica proprio questa unità."
-deep_from: idea
+  subject: Sull'anima di Aristotele
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.536Z

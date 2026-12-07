@@ -22,6 +22,8 @@ image_subjects:
   - en:Yiyun Li
   - it:Arte giapponese
   - it:Calligrafia
+deep: "Quando lo stile cambia con la persona raccontata, la forma entra nel contenuto. Una prosa morbida per un figlio e una scrittura asciutta per l'altro non tradiscono la coerenza: riconoscono due persone diverse, ciascuna con un suo modo di essere ricordata. Una voce identica per tutti avrebbe appiattito le differenze, cancellando proprio ciò che il lutto tiene vivo."
+deep_from: idea
 image:
   key: 213dcf20f9f35de1a103e648.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
   article: en:Japanese art
-  subject: Arte giapponese
-deep: "Quando lo stile cambia con la persona raccontata, la forma entra nel contenuto. Una prosa morbida per un figlio e una scrittura asciutta per l'altro non tradiscono la coerenza: riconoscono due persone diverse, ciascuna con un suo modo di essere ricordata. Una voce identica per tutti avrebbe appiattito le differenze, cancellando proprio ciò che il lutto tiene vivo."
-deep_from: idea
+  subject: La grande onda di Kanagawa
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.403Z

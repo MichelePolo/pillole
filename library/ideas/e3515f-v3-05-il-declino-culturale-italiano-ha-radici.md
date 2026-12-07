@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Pasquale Villari
   - it:Terza guerra d'indipendenza
+deep: "Secondo l'autore, la sconfitta del 1866 dipese anche da un ritardo culturale, non solo dalle debolezze del quadrilatero. Il segno è l'analfabetismo: nel 1850 Italia e Spagna avevano tra il 75 e l'80 per cento di analfabeti, contro il 10-20 per cento di Prussia, Svezia e Scozia. La questione linguistica si intreccia così con quella sociale e politica, e una storia della lingua che la ignori resta incompleta."
+deep_from: idea
 image:
   key: 7f5cb1733d2fa05be7e2484e.webp
   w: 510
@@ -35,8 +37,7 @@ image:
     x: 0.48
     y: 0.38
   subject: Pasquale Villari
-deep: "Secondo l'autore, la sconfitta del 1866 dipese anche da un ritardo culturale, non solo dalle debolezze del quadrilatero. Il segno è l'analfabetismo: nel 1850 Italia e Spagna avevano tra il 75 e l'80 per cento di analfabeti, contro il 10-20 per cento di Prussia, Svezia e Scozia. La questione linguistica si intreccia così con quella sociale e politica, e una storia della lingua che la ignori resta incompleta."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.245Z

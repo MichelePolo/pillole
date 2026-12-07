@@ -26,6 +26,8 @@ image_subjects:
   - en:Joseph Bologne, Chevalier de Saint-Georges
   - it:Joseph Bologne, cavaliere di Saint-Georges
   - en:Guadeloupe
+deep: Qui il legame tra madre e figlio passa attraverso la schiavitù, condizione che le biografie dei musicisti tendono a tacere. Una carriera che sembra nata dal solo talento si regge su rapporti di proprietà e su una disuguaglianza che ne fissa le possibilità. Ricordare chi portò il figlio in Francia significa mettere la schiavitù al centro del racconto, non ai margini.
+deep_from: idea
 image:
   key: 627325f3050bbec14cfe9ef5.webp
   w: 672
@@ -38,8 +40,7 @@ image:
     x: 0.49
     y: 0.34
   subject: Joseph Boulogne Chevalier de Saint-George
-deep: Qui il legame tra madre e figlio passa attraverso la schiavitù, condizione che le biografie dei musicisti tendono a tacere. Una carriera che sembra nata dal solo talento si regge su rapporti di proprietà e su una disuguaglianza che ne fissa le possibilità. Ricordare chi portò il figlio in Francia significa mettere la schiavitù al centro del racconto, non ai margini.
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.579Z

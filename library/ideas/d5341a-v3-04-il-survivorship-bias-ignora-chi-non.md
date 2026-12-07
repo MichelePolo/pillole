@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Survivorship bias
   - en:Abraham Wald
+deep: "Un caso concreto è quello degli edifici antichi: appaiono solidissimi perché restano in piedi soltanto quelli migliori, mentre i crolli scompaiono dalla vista. Lo stesso errore riguarda finanza, economia e ingegneria, dove decisioni prese osservando solo chi ce l'ha fatta possono sottovalutare il rischio reale. Guardare soltanto i vincitori produce un quadro più ottimista di quello che i dati completi mostrerebbero."
+deep_from: idea
 image:
   key: 9912e9b48faef83aa6cc796c.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Survivorship-bias.svg
   article: en:Survivorship bias
   bg: "#ffffff"
-  subject: Survivorship bias
-deep: "Un caso concreto è quello degli edifici antichi: appaiono solidissimi perché restano in piedi soltanto quelli migliori, mentre i crolli scompaiono dalla vista. Lo stesso errore riguarda finanza, economia e ingegneria, dove decisioni prese osservando solo chi ce l'ha fatta possono sottovalutare il rischio reale. Guardare soltanto i vincitori produce un quadro più ottimista di quello che i dati completi mostrerebbero."
-deep_from: idea
+  subject: Bombardiere Lockheed Ventura e bias di sopravvivenza
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.667Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Tennis
   - it:Open (tennis)
   - it:Circuito ATP
+deep: "Quando la partecipazione a un torneo si misura in compensi, la scelta di un atleta può dipendere dal ritorno economico più che dal prestigio sportivo. Il circuito cambia forma: i tornei storici perdono attrattiva rispetto alle esibizioni pagate, e il calendario diventa uno spazio di contrattazione. Il corpo di un campione finisce per valere anche come immagine da vendere, oltre che come abilità da misurare in campo."
+deep_from: idea
 image:
   key: 996e97644e033b1c116f9a1c.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centre_Court.jpg
   article: it:Tennis
-  subject: Tennis
-deep: "Quando la partecipazione a un torneo si misura in compensi, la scelta di un atleta può dipendere dal ritorno economico più che dal prestigio sportivo. Il circuito cambia forma: i tornei storici perdono attrattiva rispetto alle esibizioni pagate, e il calendario diventa uno spazio di contrattazione. Il corpo di un campione finisce per valere anche come immagine da vendere, oltre che come abilità da misurare in campo."
-deep_from: idea
+  subject: Centre Court in ristrutturazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

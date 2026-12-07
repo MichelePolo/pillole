@@ -22,6 +22,8 @@ image_subjects:
   - it:Fiscal drag
   - en:Fiscal drag
   - it:Inflazione
+deep: Con scaglioni fissi in euro, l'inflazione alza il reddito nominale senza aumentare il potere d'acquisto, e il contribuente finisce in una fascia più alta. Lo sgravio approvato per un anno può così essere assorbito dai prezzi, soprattutto se questi crescono più del previsto. I pensionati, con redditi fissi o rivalutati solo in parte, sono tra quelli più esposti a questo effetto automatico.
+deep_from: idea
 image:
   key: 36c64c33c70776c2de4ecec4.webp
   w: 700
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
-  subject: Inflazione
-deep: Con scaglioni fissi in euro, l'inflazione alza il reddito nominale senza aumentare il potere d'acquisto, e il contribuente finisce in una fascia più alta. Lo sgravio approvato per un anno può così essere assorbito dai prezzi, soprattutto se questi crescono più del previsto. I pensionati, con redditi fissi o rivalutati solo in parte, sono tra quelli più esposti a questo effetto automatico.
-deep_from: idea
+  subject: Tasso di crescita annuo dell'inflazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.398Z

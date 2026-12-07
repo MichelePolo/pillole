@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Linguistics
   - it:Linguistica
+deep: "Le tre tendenze non si limitano a dare risposte diverse: scelgono prima quali dati meritano attenzione. Chi parte dai corpora guarda alle regolarità delle espressioni, chi cerca cause cognitive guarda alle capacità che il linguaggio condivide con altre funzioni della mente, chi cerca universali guarda a ciò che resta uguale in ogni lingua. Per questo un confronto tra studiosi comincia spesso dalla domanda su cosa conti come spiegazione."
+deep_from: idea
 image:
   key: 99369bdaf236b67056fd5eda.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Languages_world_map_actual.png
   article: it:Linguistica
   bg: "#fefefe"
-  subject: Linguistica
-deep: "Le tre tendenze non si limitano a dare risposte diverse: scelgono prima quali dati meritano attenzione. Chi parte dai corpora guarda alle regolarità delle espressioni, chi cerca cause cognitive guarda alle capacità che il linguaggio condivide con altre funzioni della mente, chi cerca universali guarda a ciò che resta uguale in ogni lingua. Per questo un confronto tra studiosi comincia spesso dalla domanda su cosa conti come spiegazione."
-deep_from: idea
+  subject: Mappa delle lingue del mondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.568Z

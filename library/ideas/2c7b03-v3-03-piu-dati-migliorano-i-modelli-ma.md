@@ -24,6 +24,8 @@ image_subjects:
   - en:Neural network (machine learning)
   - it:Rete neurale artificiale
   - en:Scaling law
+deep: Il dato che manca è la forma della curva. Le prestazioni salgono con più dati, ma non si sa fino a quando, e i modelli linguistici non offrono una misura sicura da trasferire. Ne deriva che ogni tipo di registrazione va studiato a parte, prima di decidere quante misure raccogliere. Senza quella legge, scegliere tra più partecipanti e un modello più grande è una scommessa.
+deep_from: idea
 image:
   key: 0400834b9e12cdcaeb7cb9d3.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
   article: en:Neural network (machine learning)
-  subject: Rete neurale artificiale
-deep: Il dato che manca è la forma della curva. Le prestazioni salgono con più dati, ma non si sa fino a quando, e i modelli linguistici non offrono una misura sicura da trasferire. Ne deriva che ogni tipo di registrazione va studiato a parte, prima di decidere quante misure raccogliere. Senza quella legge, scegliere tra più partecipanti e un modello più grande è una scommessa.
-deep_from: idea
+  subject: Schema di una rete neurale artificiale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.353Z

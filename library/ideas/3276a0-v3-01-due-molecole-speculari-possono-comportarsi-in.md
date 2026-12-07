@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Enantiomero
   - it:Chiralità (chimica)
+deep: "Due oggetti che si specchiano senza coincidere, come le mani destra e sinistra, mostrano una differenza che non si elimina ruotandoli. Nelle molecole questa asimmetria non è un'apparenza: cambia il modo in cui la sostanza si comporta con le altre molecole. Chi legge la formula chimica come una descrizione completa, senza considerare la disposizione degli atomi nello spazio, perde proprio la parte che determina il comportamento."
+deep_from: idea
 image:
   key: 15308bd6bae842ce91bec138.webp
   w: 569
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Chiralit%C3%A0_acido_lattico_enantiomeri.png
   article: it:Enantiomero
   bg: "#ffffff"
-  subject: Enantiomero
-deep: "Due oggetti che si specchiano senza coincidere, come le mani destra e sinistra, mostrano una differenza che non si elimina ruotandoli. Nelle molecole questa asimmetria non è un'apparenza: cambia il modo in cui la sostanza si comporta con le altre molecole. Chi legge la formula chimica come una descrizione completa, senza considerare la disposizione degli atomi nello spazio, perde proprio la parte che determina il comportamento."
-deep_from: idea
+  subject: Enantiomeri dell'acido lattico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.956Z

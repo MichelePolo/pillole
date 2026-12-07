@@ -24,6 +24,8 @@ image_subjects:
   - en:Dungeons & Dragons
   - it:Gioco di ruolo
   - en:Board game
+deep: "Un gioco descritto in un romanzo non deve funzionare al tavolo: basta che faccia riflettere. Per questo le sue regole possono restare incomplete, contraddittorie o affidate a poteri impossibili, senza che il racconto perda valore. Chi cerca di giocarlo davvero si accorge subito di quanto ciò che sembrava chiaro sulla pagina fosse in realtà vago. È un modo di mettere alla prova le proprie idee sul gioco stesso."
+deep_from: idea
 image:
   key: 8c504ac3ac4f7a7b66100cfc.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg
   article: en:Dungeons & Dragons
-  subject: Dungeons & Dragons
-deep: "Un gioco descritto in un romanzo non deve funzionare al tavolo: basta che faccia riflettere. Per questo le sue regole possono restare incomplete, contraddittorie o affidate a poteri impossibili, senza che il racconto perda valore. Chi cerca di giocarlo davvero si accorge subito di quanto ciò che sembrava chiaro sulla pagina fosse in realtà vago. È un modo di mettere alla prova le proprie idee sul gioco stesso."
-deep_from: idea
+  subject: Partita di Dungeons & Dragons
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

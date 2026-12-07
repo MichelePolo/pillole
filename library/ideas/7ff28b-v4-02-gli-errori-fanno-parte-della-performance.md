@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Algorave
   - en:Live coding
+deep: Un errore durante il live coding non si cancella con una nuova registrazione, perché avviene davanti a chi ascolta. Ne segue che la competenza del performer include anche la capacità di riprendersi dopo un crash, e che il pubblico giudica il gesto di riparare quanto il risultato. Il fallimento entra così nel ritmo dello spettacolo, senza restare un incidente da nascondere.
+deep_from: idea
 image:
   key: eeb9da484a973d482f3a248c.webp
   w: 607
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.55
     y: 0.41
-  subject: Algorave
-deep: Un errore durante il live coding non si cancella con una nuova registrazione, perché avviene davanti a chi ascolta. Ne segue che la competenza del performer include anche la capacità di riprendersi dopo un crash, e che il pubblico giudica il gesto di riparare quanto il risultato. Il fallimento entra così nel ritmo dello spettacolo, senza restare un incidente da nascondere.
-deep_from: idea
+  subject: Norah Lorway e Jeff Donaldson
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.176Z

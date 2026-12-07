@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Fantasia (1940 film)
   - en:Walt Disney
+deep: "Il film non usa le immagini come semplice sfondo: ogni scena aggiunge un senso al suono che accompagna. Secondo Clague, questo rende il brano accessibile a chi non ha grande preparazione, perché lo si ascolta attraverso ciò che si vede. La conseguenza è che un'immagine può cambiare il modo in cui sentiamo una musica, spesso senza che ce ne accorgiamo. La percezione di un brano dipende da ciò che lo accompagna, anche quando non se ne ha coscienza."
+deep_from: idea
 image:
   key: 5d9a1a2bdc073a5c4952a00a.webp
   w: 450
@@ -35,8 +37,7 @@ image:
     x: 0.51
     y: 0.46
   subject: Walt Disney
-deep: "Il film non usa le immagini come semplice sfondo: ogni scena aggiunge un senso al suono che accompagna. Secondo Clague, questo rende il brano accessibile a chi non ha grande preparazione, perché lo si ascolta attraverso ciò che si vede. La conseguenza è che un'immagine può cambiare il modo in cui sentiamo una musica, spesso senza che ce ne accorgiamo. La percezione di un brano dipende da ciò che lo accompagna, anche quando non se ne ha coscienza."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

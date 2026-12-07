@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Caesarism
   - it:Antonio Gramsci
+deep: "Un potere di questo tipo non nasce da un consenso largo: si regge sulla fragilità della forza progressista avversaria e su una repressione che entra nella vita di tutti i giorni. Da qui la differenza tra un sistema di polizia e uno militare: il primo controlla il tessuto sociale in modo capillare, il secondo interviene in modo puntuale."
+deep_from: idea
 image:
   key: d3ba6a2bd23c72d620113149.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.13
-  subject: Cesarismo
-deep: "Un potere di questo tipo non nasce da un consenso largo: si regge sulla fragilità della forza progressista avversaria e su una repressione che entra nella vita di tutti i giorni. Da qui la differenza tra un sistema di polizia e uno militare: il primo controlla il tessuto sociale in modo capillare, il secondo interviene in modo puntuale."
-deep_from: idea
+  subject: Statua di Giulio Cesare a Rimini
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

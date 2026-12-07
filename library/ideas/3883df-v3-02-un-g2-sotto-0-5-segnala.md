@@ -22,6 +22,8 @@ image_subjects:
   - en:Photon antibunching
   - it:Fotone
   - en:Quantum dot
+deep: "Un emettitore singolo ideale darebbe zero rivelazioni simultanee a ritardo nullo, ma le misure reali non arrivano a quel valore. Serve quindi una soglia operativa: sotto 0,5 l'emissione viene considerata dominata da una sorgente sola. Questo criterio non dimostra l'assenza di altre sorgenti in senso assoluto, però permette di confrontare la luce di un singolo emettitore con quella di più sorgenti su basi numeriche."
+deep_from: idea
 image:
   key: 3050fce17a13f4a7a8f63726.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:LASER.jpg
   article: it:Fotone
-  subject: Fotone
-deep: "Un emettitore singolo ideale darebbe zero rivelazioni simultanee a ritardo nullo, ma le misure reali non arrivano a quel valore. Serve quindi una soglia operativa: sotto 0,5 l'emissione viene considerata dominata da una sorgente sola. Questo criterio non dimostra l'assenza di altre sorgenti in senso assoluto, però permette di confrontare la luce di un singolo emettitore con quella di più sorgenti su basi numeriche."
-deep_from: idea
+  subject: Sei laser di diversi colori
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.962Z

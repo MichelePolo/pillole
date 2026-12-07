@@ -22,6 +22,8 @@ image_subjects:
   - it:Recupero crediti
   - it:Garante per la protezione dei dati personali
   - it:Privacy
+deep: "Il recupero di un credito richiede di sapere chi deve, quanto e come raggiungerlo, e nient'altro. Il dato che eccede questo perimetro diventa un rischio in più: se circola, può esporre il debitore e, in caso di errore sull'identità, attribuire un debito a qualcuno che non lo deve. Limitare gli accessi alle sole pratiche affidate significa quindi proteggere anche chi è in ritardo con i pagamenti, non soltanto l'azienda."
+deep_from: idea
 image:
   key: 1ecf3c4bd8379c76eafd4867.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Assicurazioni_Generali_in_Rom.jpg
   article: it:Garante per la protezione dei dati personali
-  subject: Garante per la protezione dei dati personali
-deep: "Il recupero di un credito richiede di sapere chi deve, quanto e come raggiungerlo, e nient'altro. Il dato che eccede questo perimetro diventa un rischio in più: se circola, può esporre il debitore e, in caso di errore sull'identità, attribuire un debito a qualcuno che non lo deve. Limitare gli accessi alle sole pratiche affidate significa quindi proteggere anche chi è in ritardo con i pagamenti, non soltanto l'azienda."
-deep_from: idea
+  subject: Palazzo delle Assicurazioni Generali a Roma
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.332Z

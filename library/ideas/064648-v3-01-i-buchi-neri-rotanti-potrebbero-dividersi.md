@@ -23,6 +23,8 @@ image_subjects:
   - en:Kerr black hole
   - it:Buco nero
   - en:Francesco Sannino
+deep: Sannino e colleghi ipotizzano che un buco nero che ruota vicino alla velocità massima possa dividersi in due frammenti. Il processo resta possibile solo se l'entropia non diminuisce, se energia e momento angolare si conservano e se i frammenti hanno energia sufficiente ad allontanarsi. Il risultato va letto come un'indicazione teorica, perché gli autori stessi non dimostrano che la divisione avvenga davvero.
+deep_from: idea
 image:
   key: 3a9e5286a8a8f925e1336cef.webp
   w: 494
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ergosphere_and_event_horizon_of_a_rotating_black_hole_(no_animation).gif
   article: en:Kerr metric
-  subject: Metrica di Kerr
-deep: Sannino e colleghi ipotizzano che un buco nero che ruota vicino alla velocità massima possa dividersi in due frammenti. Il processo resta possibile solo se l'entropia non diminuisce, se energia e momento angolare si conservano e se i frammenti hanno energia sufficiente ad allontanarsi. Il risultato va letto come un'indicazione teorica, perché gli autori stessi non dimostrano che la divisione avvenga davvero.
-deep_from: idea
+  subject: Ergosfera di un buco nero rotante
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.352Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Neural tangent kernel
   - it:Rete neurale artificiale
   - en:Taylor series
+deep: "Linearizzare la rete al primo ordine attorno ai pesi iniziali vuol dire trattarla come una funzione lineare dei parametri, e questo cambia il modo in cui si legge l'errore: con perdita quadratica la distanza dalle previsioni agli obiettivi si riduce a ritmo esponenziale, quindi la velocità di convergenza si può calcolare in anticipo. La tesi dell'autore è che, per reti molto larghe, questa lettura lineare descriva l'intero addestramento."
+deep_from: idea
 image:
   key: b610d7d361e03eb533039136.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sintay_SVG.svg
   article: en:Taylor series
   bg: "#ffffff"
-  subject: Serie di Taylor
-deep: "Linearizzare la rete al primo ordine attorno ai pesi iniziali vuol dire trattarla come una funzione lineare dei parametri, e questo cambia il modo in cui si legge l'errore: con perdita quadratica la distanza dalle previsioni agli obiettivi si riduce a ritmo esponenziale, quindi la velocità di convergenza si può calcolare in anticipo. La tesi dell'autore è che, per reti molto larghe, questa lettura lineare descriva l'intero addestramento."
-deep_from: idea
+  subject: Approssimazioni di Taylor del seno
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.364Z

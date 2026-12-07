@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Primitivism
   - it:Henri Matisse
+deep: Il rischio di una storia dell'arte raccontata solo da un centro è quello di scambiare la provenienza delle forme per un fatto interno alla tradizione europea. Se il linguaggio di un pittore si trasforma anche attraverso forme prese altrove, allora la sua novità dipende da scelte di selezione e adattamento che attraversano più mondi. Capire il modernismo significa seguire questi percorsi, non solo i nomi delle scuole.
+deep_from: idea
 image:
   key: abf6a28d876001935f568ec0.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_In_a_Tropical_Forest._Struggle_between_Tiger_and_Bull.jpg
   article: en:Primitivism
-  subject: Primitivismo (arte)
-deep: Il rischio di una storia dell'arte raccontata solo da un centro è quello di scambiare la provenienza delle forme per un fatto interno alla tradizione europea. Se il linguaggio di un pittore si trasforma anche attraverso forme prese altrove, allora la sua novità dipende da scelte di selezione e adattamento che attraversano più mondi. Capire il modernismo significa seguire questi percorsi, non solo i nomi delle scuole.
-deep_from: idea
+  subject: Tigre e toro in una foresta tropicale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

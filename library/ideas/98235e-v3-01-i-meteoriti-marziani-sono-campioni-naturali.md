@@ -22,6 +22,8 @@ image_subjects:
   - it:Meteorite marziano
   - en:Shergottite
   - it:Marte (pianeta)
+deep: "Il fatto che questi frammenti arrivino per caso non ne riduce il valore, perché la loro provenienza è determinata dalla dinamica dell'impatto. Ogni pezzo porta con sé la roccia originaria, con le sue caratteristiche chimiche e i suoi segni. Così la geologia marziana può essere studiata in laboratorio sulla Terra, senza costruire una sonda capace di tornare indietro. Il caso sostituisce la missione solo in parte: la selezione è cieca, quindi i campioni disponibili non rappresentano necessariamente tutto il pianeta."
+deep_from: idea
 image:
   key: 7669c889e74f4257aeee90bf.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:EETA79001_S80-37631.jpg
   article: it:Meteorite marziano
-  subject: Meteorite marziano
-deep: "Il fatto che questi frammenti arrivino per caso non ne riduce il valore, perché la loro provenienza è determinata dalla dinamica dell'impatto. Ogni pezzo porta con sé la roccia originaria, con le sue caratteristiche chimiche e i suoi segni. Così la geologia marziana può essere studiata in laboratorio sulla Terra, senza costruire una sonda capace di tornare indietro. Il caso sostituisce la missione solo in parte: la selezione è cieca, quindi i campioni disponibili non rappresentano necessariamente tutto il pianeta."
-deep_from: idea
+  subject: Meteorite marziano EETA79001
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.811Z

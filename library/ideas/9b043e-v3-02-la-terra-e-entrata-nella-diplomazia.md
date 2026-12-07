@@ -24,6 +24,8 @@ image_subjects:
   - it:Cambiamento climatico
   - it:Diplomazia
   - en:Climate change
+deep: Eventi come siccità, alluvioni o epidemie hanno cause che attraversano i confini e conseguenze che non si fermano alla frontiera di chi le subisce. La diplomazia, pensata per regolare rapporti tra soggetti sovrani, si trova così a dover trattare con qualcosa che non ha un governo e non riconosce la sovranità di nessuno. Il tema diventa comune perché il danno è comune, non perché gli Stati abbiano scelto di collaborare.
+deep_from: idea
 image:
   key: 57c331c3ff261d271f99360f.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
   article: it:Cambiamento climatico
   bg: "#020203"
-  subject: Cambiamento climatico
-deep: Eventi come siccità, alluvioni o epidemie hanno cause che attraversano i confini e conseguenze che non si fermano alla frontiera di chi le subisce. La diplomazia, pensata per regolare rapporti tra soggetti sovrani, si trova così a dover trattare con qualcosa che non ha un governo e non riconosce la sovranità di nessuno. Il tema diventa comune perché il danno è comune, non perché gli Stati abbiano scelto di collaborare.
-deep_from: idea
+  subject: La Terra vista dall'Apollo 17
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.371Z

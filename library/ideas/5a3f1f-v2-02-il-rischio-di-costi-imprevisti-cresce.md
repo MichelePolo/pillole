@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Intelligent agent
   - en:Cloud computing
+deep: "Quando creare un servizio diventa rapido e poco faticoso, cresce il numero di programmi che chiamano API a pagamento, ospitano applicazioni web o consumano calcolo, e qualcuno potrebbe non accorgersene. Chi comincia ha meno occasioni di capire come funziona la fatturazione del cloud, quindi il primo costo imprevisto arriva spesso come sorpresa. Il rischio non riguarda solo la competenza: dipende anche dalla facilità con cui si lancia qualcosa."
+deep_from: idea
 image:
   key: da4fd68aa36d48d4858a4f58.webp
   w: 480
@@ -33,9 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
   article: en:Intelligent agent
-  subject: Agente intelligente
-deep: "Quando creare un servizio diventa rapido e poco faticoso, cresce il numero di programmi che chiamano API a pagamento, ospitano applicazioni web o consumano calcolo, e qualcuno potrebbe non accorgersene. Chi comincia ha meno occasioni di capire come funziona la fatturazione del cloud, quindi il primo costo imprevisto arriva spesso come sorpresa. Il rischio non riguarda solo la competenza: dipende anche dalla facilità con cui si lancia qualcosa."
-deep_from: idea
+  subject: Schema di un agente a riflessi semplici
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:17.526Z

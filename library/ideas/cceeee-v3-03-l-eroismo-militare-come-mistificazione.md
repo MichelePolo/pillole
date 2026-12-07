@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Urs Graf
   - it:Urs Graf
+deep: "Graf guardava la guerra da dentro, e questo pesa sulla sua scelta: la gloria funziona come un linguaggio che copre fatica e paura. Rappresentare i soldati come frivoli, crudeli o gentili, a seconda dei momenti, significa rinunciare a un'immagine unitaria del combattente. Questa scelta toglie alla retorica eroica il monopolio della memoria e restituisce la contraddizione come materia di verità."
+deep_from: idea
 image:
   key: 2d0913bf4662362bc5183fd3.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Urs_Graf_Basler_Narr_und_Fiedlerin_1523.jpg
   article: en:Urs Graf
-  subject: Urs Graf
-deep: "Graf guardava la guerra da dentro, e questo pesa sulla sua scelta: la gloria funziona come un linguaggio che copre fatica e paura. Rappresentare i soldati come frivoli, crudeli o gentili, a seconda dei momenti, significa rinunciare a un'immagine unitaria del combattente. Questa scelta toglie alla retorica eroica il monopolio della memoria e restituisce la contraddizione come materia di verità."
-deep_from: idea
+  subject: Suonatrice nuda con buffone di Basilea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

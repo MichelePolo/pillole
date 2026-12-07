@@ -24,6 +24,8 @@ image_subjects:
   - en:Very-long-baseline interferometry
   - it:Event Horizon Telescope
   - en:Radio telescope
+deep: "Gli errori di una singola antenna restano nel risultato quando si confrontano le misure di due stazioni alla volta. Combinando le misure su triangoli, questi errori si compensano a vicenda, e ciò che sopravvive è la struttura della sorgente. La contropartita è non ottenere più la posizione assoluta né il flusso complessivo: si guadagna nitidezza sulla forma, a costo di rinunciare a informazioni che non si potevano separare dal rumore."
+deep_from: idea
 image:
   key: 0fd6aefb5dbcf4cb076c01af.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:The_Southern_Milky_Way_Above_ALMA.jpg
   article: en:Very-long-baseline interferometry
-  subject: Interferometria a lunghissima base
-deep: "Gli errori di una singola antenna restano nel risultato quando si confrontano le misure di due stazioni alla volta. Combinando le misure su triangoli, questi errori si compensano a vicenda, e ciò che sopravvive è la struttura della sorgente. La contropartita è non ottenere più la posizione assoluta né il flusso complessivo: si guadagna nitidezza sulla forma, a costo di rinunciare a informazioni che non si potevano separare dal rumore."
-deep_from: idea
+  subject: Antenne ALMA sotto la Via Lattea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

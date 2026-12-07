@@ -22,6 +22,8 @@ image_subjects:
   - it:Entropia
   - en:Entropy (classical thermodynamics)
   - en:Thermodynamics
+deep: "Dire che l'entropia è disordine funziona come immagine, ma porta con sé un rischio: si tende a pensare che un sistema più disordinato sia semplicemente più confuso in senso comune. In realtà l'entropia si lega alla quantità di energia che non può più produrre lavoro, e la sua unità, joule per kelvin, indica proprio questo rapporto tra calore e temperatura. Il disordine è una scorciatoia che conviene conoscere con i suoi limiti."
+deep_from: idea
 image:
   key: b02d46096f8c9246c56c110d.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
   article: en:Entropy
   bg: "#ffffff"
-  subject: Entropia
-deep: "Dire che l'entropia è disordine funziona come immagine, ma porta con sé un rischio: si tende a pensare che un sistema più disordinato sia semplicemente più confuso in senso comune. In realtà l'entropia si lega alla quantità di energia che non può più produrre lavoro, e la sua unità, joule per kelvin, indica proprio questo rapporto tra calore e temperatura. Il disordine è una scorciatoia che conviene conoscere con i suoi limiti."
-deep_from: idea
+  subject: Motore termico di Carnot
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.131Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Greenwashing
   - it:Energia rinnovabile
   - it:Data center
+deep: Un contratto d'acquisto di energia pulita non cambia da solo il mix della rete, se quella energia sarebbe stata prodotta comunque. Senza addizionalità la cifra sul bilancio può restare zero mentre la rete continua a usare fonti ad alte emissioni nelle ore in cui il data center consuma di più. Un conto annuale compensa i consumi, mentre uno orario ne mostra la provenienza reale.
+deep_from: idea
 image:
   key: 9e76b5ac1039a3c0040302d1.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg
   article: it:Greenwashing
   bg: "#ffffff"
-  subject: Greenwashing
-deep: Un contratto d'acquisto di energia pulita non cambia da solo il mix della rete, se quella energia sarebbe stata prodotta comunque. Senza addizionalità la cifra sul bilancio può restare zero mentre la rete continua a usare fonti ad alte emissioni nelle ore in cui il data center consuma di più. Un conto annuale compensa i consumi, mentre uno orario ne mostra la provenienza reale.
-deep_from: idea
+  subject: Vignetta sul greenwashing
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.418Z

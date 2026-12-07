@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Popolazione
   - it:Popolo
+deep: Dire popolazione o dire popolo non è un dettaglio lessicale. La popolazione è un insieme di individui su cui si calcolano tassi e rischi, mentre il popolo è un soggetto storico e politico che può formulare domande. Nelle zone di sacrificio questo passaggio trasforma l'oggetto di uno studio in un soggetto di conoscenza. Su questo si fonda l'epidemiologia popolare, intesa come sapere costruito insieme da ricercatori e comunità.
+deep_from: idea
 image:
   key: 22e06e6cca1bbe9dee258aa5.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.42
     y: 0.35
-  subject: Popolo
-deep: Dire popolazione o dire popolo non è un dettaglio lessicale. La popolazione è un insieme di individui su cui si calcolano tassi e rischi, mentre il popolo è un soggetto storico e politico che può formulare domande. Nelle zone di sacrificio questo passaggio trasforma l'oggetto di uno studio in un soggetto di conoscenza. Su questo si fonda l'epidemiologia popolare, intesa come sapere costruito insieme da ricercatori e comunità.
-deep_from: idea
+  subject: La Libertà che guida il popolo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.899Z

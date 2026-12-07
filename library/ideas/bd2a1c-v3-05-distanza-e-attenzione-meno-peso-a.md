@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Attention (machine learning)
   - en:Transformer (deep learning architecture)
+deep: Quando la penalità cresce con la distanza, il modello è spinto a guardare il contesto vicino senza doverlo imparare dai dati. Il dettaglio interessante è che ogni testa ha un'inclinazione diversa, quindi alcune guardano lontano e altre solo a ciò che è appena passato. La tesi è che la stessa struttura possa reggere sequenze più lunghe di quelle viste in addestramento, e che l'approccio ricordi nello spirito le codifiche posizionali relative.
+deep_from: idea
 image:
   key: e2c0558ad5c8aae475584485.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
-  subject: Attention (machine learning)
-deep: Quando la penalità cresce con la distanza, il modello è spinto a guardare il contesto vicino senza doverlo imparare dai dati. Il dettaglio interessante è che ogni testa ha un'inclinazione diversa, quindi alcune guardano lontano e altre solo a ciò che è appena passato. La tesi è che la stessa struttura possa reggere sequenze più lunghe di quelle viste in addestramento, e che l'approccio ricordi nello spirito le codifiche posizionali relative.
-deep_from: idea
+  subject: Schema del meccanismo di attenzione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.451Z

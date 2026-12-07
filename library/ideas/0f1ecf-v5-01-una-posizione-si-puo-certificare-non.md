@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:National Institute of Standards and Technology
   - en:Quantum entanglement
+deep: "La differenza rispetto a una semplice dichiarazione sta nel fatto che la posizione non si accetta sulla parola: il soggetto deve superare un controllo che lega tempi e correlazioni. Se il tempo di andata e ritorno non torna, o se le correlazioni non violano la disuguaglianza, la prova cade. La fiducia si sposta così dal soggetto ai bit casuali e alle leggi della fisica quantistica, che un segnale ingannevole non può falsificare."
+deep_from: idea
 image:
   key: 11ec43103fcbd9ca6c2d07b1.webp
   w: 701
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NIST_AML_building.jpg
   article: it:National Institute of Standards and Technology
-  subject: National Institute of Standards and Technology
-deep: "La differenza rispetto a una semplice dichiarazione sta nel fatto che la posizione non si accetta sulla parola: il soggetto deve superare un controllo che lega tempi e correlazioni. Se il tempo di andata e ritorno non torna, o se le correlazioni non violano la disuguaglianza, la prova cade. La fiducia si sposta così dal soggetto ai bit casuali e alle leggi della fisica quantistica, che un segnale ingannevole non può falsificare."
-deep_from: idea
+  subject: Edificio AML del NIST
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.500Z

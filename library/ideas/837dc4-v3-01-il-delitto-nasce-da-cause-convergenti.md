@@ -23,6 +23,8 @@ image_subjects:
   - it:Carlo Emilio Gadda
   - it:Il pasticciaccio brutto de via Merulana
   - it:Walter Siti
+deep: "Un delitto, secondo Siti, ripreso da Gadda, non risponde a una causa sola ma a un intreccio di motivi che si annodano tra loro. Chi indaga deve quindi tenere insieme più fili, senza fermarsi al colpevole e a una spiegazione lineare. La stessa logica vale per molti fatti che non riguardano il crimine: quando una spiegazione unica ne ignora le concause, finisce per semplificarli fino a travisarli."
+deep_from: idea
 image:
   key: 0063a5bcc3a59cb80d522d07.webp
   w: 416
@@ -35,8 +37,7 @@ image:
     x: 0.48
     y: 0.27
   subject: Walter Siti
-deep: "Un delitto, secondo Siti, ripreso da Gadda, non risponde a una causa sola ma a un intreccio di motivi che si annodano tra loro. Chi indaga deve quindi tenere insieme più fili, senza fermarsi al colpevole e a una spiegazione lineare. La stessa logica vale per molti fatti che non riguardano il crimine: quando una spiegazione unica ne ignora le concause, finisce per semplificarli fino a travisarli."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.339Z

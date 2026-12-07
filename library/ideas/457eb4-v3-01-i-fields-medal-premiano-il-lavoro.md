@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Fields Medal
   - it:Medaglia Fields
+deep: "Un premio che guarda insieme ai risultati già raggiunti e alle strade che quei risultati aprono cambia il modo di leggere una carriera: un lavoro eccezionale non basta da solo, e la promessa non vale senza una base. Il limite di età, sotto i quarant'anni, e il numero ristretto di vincitori, al massimo quattro, rendono il riconoscimento raro, a differenza di molti altri premi più legati alla carriera."
+deep_from: idea
 image:
   key: f8686b42113134dc326c183b.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg
   article: en:Fields Medal
   bg: "#7b010b"
-  subject: Medaglia Fields
-deep: "Un premio che guarda insieme ai risultati già raggiunti e alle strade che quei risultati aprono cambia il modo di leggere una carriera: un lavoro eccezionale non basta da solo, e la promessa non vale senza una base. Il limite di età, sotto i quarant'anni, e il numero ristretto di vincitori, al massimo quattro, rendono il riconoscimento raro, a differenza di molti altri premi più legati alla carriera."
-deep_from: idea
+  subject: Medaglia Fields con Archimede
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

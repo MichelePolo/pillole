@@ -22,6 +22,8 @@ image_subjects:
   - it:Heinrich Schütz
   - en:Musikalische Exequien
   - en:Heinrich Schütz
+deep: "La collocazione dei cantanti nello spazio è una scelta compositiva, non un dettaglio di esecuzione. Nelle Musikalische Exequien, un trio di solisti in lontananza sopra il coro fa sentire voci come se venissero da molto lontano, e chi ascolta immagina angeli. Così la musica rappresenta l'aldilà senza nominarlo: il suono costruisce l'immagine attraverso la distanza."
+deep_from: idea
 image:
   key: 57df1c8de49d1c9341bacdbf.webp
   w: 425
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.22
-  subject: Musikalische Exequien
-deep: "La collocazione dei cantanti nello spazio è una scelta compositiva, non un dettaglio di esecuzione. Nelle Musikalische Exequien, un trio di solisti in lontananza sopra il coro fa sentire voci come se venissero da molto lontano, e chi ascolta immagina angeli. Così la musica rappresenta l'aldilà senza nominarlo: il suono costruisce l'immagine attraverso la distanza."
-deep_from: idea
+  subject: Heinrich II Posthumus Reuß
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

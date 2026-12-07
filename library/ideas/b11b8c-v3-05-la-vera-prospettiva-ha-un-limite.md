@@ -24,6 +24,8 @@ image_subjects:
   - en:Field of view
   - it:Prospettiva
   - it:Leon Battista Alberti
+deep: Una prospettiva resta accettabile solo entro il cerchio di intersezione tra cono visivo e quadro, attorno al punto principale. Oltre quel bordo compaiono distorsioni che l'occhio non produce. Il testo indica 60 gradi come apertura di norma massima, la normativa tecnica 35. Le due soglie non coincidono, e questo mostra che il limite serve a far somigliare l'immagine a ciò che l'occhio percepisce.
+deep_from: idea
 image:
   key: b400b6440415605b813e78eb.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:FOV_both_eyes.svg
   article: en:Field of view
-  subject: Field of view
-deep: Una prospettiva resta accettabile solo entro il cerchio di intersezione tra cono visivo e quadro, attorno al punto principale. Oltre quel bordo compaiono distorsioni che l'occhio non produce. Il testo indica 60 gradi come apertura di norma massima, la normativa tecnica 35. Le due soglie non coincidono, e questo mostra che il limite serve a far somigliare l'immagine a ciò che l'occhio percepisce.
-deep_from: idea
+  subject: Campo visivo binoculare umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.376Z

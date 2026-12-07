@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Attention deficit hyperactivity disorder
   - it:Twitter
+deep: Se la fatica sta nella tenuta dell'attenzione e non nel gesto di scrivere, due formati diversi richiedono risorse diverse, anche quando il numero di parole è simile. Un thread obbliga a sostenere un'argomentazione che regga da un messaggio all'altro, mentre un post si chiude in un colpo solo. Chi valuta la scrittura dalle sole metriche di pubblicazione perde di vista questa differenza, che decide cosa una persona riesce effettivamente a pubblicare.
+deep_from: idea
 image:
   key: b0d0340a74aab7b68fbd5705.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:X_logo_2023.svg
   article: it:X (social network)
-  subject: X (social network)
-deep: Se la fatica sta nella tenuta dell'attenzione e non nel gesto di scrivere, due formati diversi richiedono risorse diverse, anche quando il numero di parole è simile. Un thread obbliga a sostenere un'argomentazione che regga da un messaggio all'altro, mentre un post si chiude in un colpo solo. Chi valuta la scrittura dalle sole metriche di pubblicazione perde di vista questa differenza, che decide cosa una persona riesce effettivamente a pubblicare.
-deep_from: idea
+  subject: Logo di X
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.099Z

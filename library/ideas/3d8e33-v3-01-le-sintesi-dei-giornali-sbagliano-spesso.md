@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Cruise (company)
   - en:Self-driving car
+deep: Un riassunto ben scritto può sembrare affidabile proprio perché è chiaro, e chi legge rischia di costruirci sopra commenti senza mai aprire il documento originale. Quando i commenti nascono da una storia che non riprende il rapporto, anche le critiche finiscono fuori bersaglio. Ogni passaggio di mano aggiunge una piccola distorsione, spesso nella direzione di una narrazione già scelta.
+deep_from: idea
 image:
   key: c7403c70a8047d284ccc533d.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
   article: en:Self-driving car
-  subject: Autovettura autonoma
-deep: Un riassunto ben scritto può sembrare affidabile proprio perché è chiaro, e chi legge rischia di costruirci sopra commenti senza mai aprire il documento originale. Quando i commenti nascono da una storia che non riprende il rapporto, anche le critiche finiscono fuori bersaglio. Ogni passaggio di mano aggiunge una piccola distorsione, spesso nella direzione di una narrazione già scelta.
-deep_from: idea
+  subject: Autovettura autonoma Zoox a Miami
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.413Z

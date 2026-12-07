@@ -24,6 +24,8 @@ image_subjects:
   - en:Rocky Flats Plant
   - en:Manhattan Project National Historical Park
   - en:Manhattan Project
+deep: Un parco storico ricorda il Progetto Manhattan, mentre i siti della produzione di armi della guerra fredda restano quasi senza memoriali. Quando esistono monumenti, parlano per lo più di bonifica e risanamento, e tacciono su ciò che vi si fabbricava. Il paesaggio così dimentica la sua funzione, ma l'inquinamento resta a ricordare che la produzione è avvenuta. Rocky Flats mostra come un sito industriale possa sparire dalla memoria pur lasciando conseguenze lunghe.
+deep_from: idea
 image:
   key: 615aa4b8de9277abd40dedd0.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Rocky_Flats_Site_in_July_1995_Prior_to_Final_Cleanup.jpg
   article: en:Rocky Flats Plant
-  subject: Rocky Flats Plant
-deep: Un parco storico ricorda il Progetto Manhattan, mentre i siti della produzione di armi della guerra fredda restano quasi senza memoriali. Quando esistono monumenti, parlano per lo più di bonifica e risanamento, e tacciono su ciò che vi si fabbricava. Il paesaggio così dimentica la sua funzione, ma l'inquinamento resta a ricordare che la produzione è avvenuta. Rocky Flats mostra come un sito industriale possa sparire dalla memoria pur lasciando conseguenze lunghe.
-deep_from: idea
+  subject: Sito di Rocky Flats
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.331Z

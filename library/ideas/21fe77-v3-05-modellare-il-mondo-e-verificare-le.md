@@ -24,6 +24,8 @@ image_subjects:
   - it:John Snow (medico)
   - en:John Snow (physician)
   - it:Colera
+deep: "Snow non conosceva la causa del colera, eppure costruì una mappa dei casi nel Soho del 1854 e vi riconobbe uno schema che portava a una sola pompa. Il gesto conta più del risultato: ipotizzare, verificare e seguire i dati anche quando contraddicono l'intuizione iniziale. Secondo l'autore, è questo il contributo che la fisica può offrire al ragionamento quotidiano, più utile della sua fama di esattezza."
+deep_from: idea
 image:
   key: ff184fe9d3b93775b2e77071.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.57
     y: 0.2
-  subject: John Snow (medico)
-deep: "Snow non conosceva la causa del colera, eppure costruì una mappa dei casi nel Soho del 1854 e vi riconobbe uno schema che portava a una sola pompa. Il gesto conta più del risultato: ipotizzare, verificare e seguire i dati anche quando contraddicono l'intuizione iniziale. Secondo l'autore, è questo il contributo che la fisica può offrire al ragionamento quotidiano, più utile della sua fama di esattezza."
-deep_from: idea
+  subject: John Snow
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

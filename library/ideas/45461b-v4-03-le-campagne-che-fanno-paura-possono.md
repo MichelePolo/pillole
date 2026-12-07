@@ -22,6 +22,8 @@ image_subjects:
   - it:HIV
   - it:AIDS
   - en:HIV/AIDS
+deep: "Una campagna che fa paura può ottenere attenzione, ma il confine si sposta quando la minaccia ricade su un gruppo di persone. Qui la questione non è l'urgenza, bensì il messaggio che ne esce: chi vive con il virus diventa il responsabile del contagio. Lo stigma che ne deriva colpisce persone reali. Oggi questa impostazione appare sbagliata, mentre altrove campagne simili restano in uso."
+deep_from: idea
 image:
   key: f09825d641035661b67936ef.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.78
     y: 0.44
-  subject: HIV
-deep: "Una campagna che fa paura può ottenere attenzione, ma il confine si sposta quando la minaccia ricade su un gruppo di persone. Qui la questione non è l'urgenza, bensì il messaggio che ne esce: chi vive con il virus diventa il responsabile del contagio. Lo stigma che ne deriva colpisce persone reali. Oggi questa impostazione appare sbagliata, mentre altrove campagne simili restano in uso."
-deep_from: idea
+  subject: Schema del virus HIV
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.386Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Monitoraggio ambientale
   - en:Environmental monitoring
   - it:Ecologia
+deep: Per sapere se un ripristino ha funzionato bisogna sapere da dove si partiva. Dati iniziali, indicatori scelti in anticipo e rilevazioni prima, durante e dopo i lavori sono ciò che rende possibile una valutazione, e senza di essi resta solo un'impressione. Anche il confronto con aree di controllo rimaste escluse dagli interventi pesa molto, perché separa l'effetto dei lavori da ciò che sarebbe accaduto comunque.
+deep_from: idea
 image:
   key: 215338f60c0c09d0073fe7b4.webp
   w: 720
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Athabasca_oil_sands.jpg
   article: it:Monitoraggio ambientale
-  subject: Monitoraggio ambientale
-deep: Per sapere se un ripristino ha funzionato bisogna sapere da dove si partiva. Dati iniziali, indicatori scelti in anticipo e rilevazioni prima, durante e dopo i lavori sono ciò che rende possibile una valutazione, e senza di essi resta solo un'impressione. Anche il confronto con aree di controllo rimaste escluse dagli interventi pesa molto, perché separa l'effetto dei lavori da ciò che sarebbe accaduto comunque.
-deep_from: idea
+  subject: Sabbie bituminose dell'Athabasca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

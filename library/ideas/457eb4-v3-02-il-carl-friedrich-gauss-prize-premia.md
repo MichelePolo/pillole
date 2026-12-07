@@ -22,6 +22,8 @@ image_subjects:
   - en:Carl Friedrich Gauss Prize
   - en:Carl Friedrich Gauss
   - en:International Congress of Mathematicians
+deep: Se il valore di una teoria si misura anche da ciò che rende possibile in altri campi, la matematica non può essere valutata soltanto dall'interno. Ne segue che un risultato astratto può avere un peso anche senza comparire tra le applicazioni più visibili, e che la sua importanza dipende anche dai rapporti con altre discipline e con la società.
+deep_from: idea
 image:
   key: 874613a4f05634033425f5cc.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.51
     y: 0.3
   subject: Carl Friedrich Gauss
-deep: Se il valore di una teoria si misura anche da ciò che rende possibile in altri campi, la matematica non può essere valutata soltanto dall'interno. Ne segue che un risultato astratto può avere un peso anche senza comparire tra le applicazioni più visibili, e che la sua importanza dipende anche dai rapporti con altre discipline e con la società.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

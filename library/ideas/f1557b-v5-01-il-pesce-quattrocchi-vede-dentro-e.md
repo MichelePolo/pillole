@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Anableps
   - en:Eye
+deep: "Acqua e aria piegano la luce in modo diverso, così chi esce dall'acqua si ritrova una vista molto sfocata. Il pesce quattrocchi non sceglie una delle due visioni: ha due pupille e una lente ellissoidale con focali diverse, che mette a fuoco sopra e sotto la superficie insieme. Il vantaggio sta nella contemporaneità, perché l'animale non deve alternare lo sguardo tra i due ambienti per vedere."
+deep_from: idea
 image:
   key: 38de0e5405f6cdd6f7c8ed3f.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anableps_anableps_D%C3%A9grad_des_Cannes_French_Guiana_2013.jpg
   article: en:Four-eyed fish
   bg: "#a79170"
-  subject: Four-eyed fish
-deep: "Acqua e aria piegano la luce in modo diverso, così chi esce dall'acqua si ritrova una vista molto sfocata. Il pesce quattrocchi non sceglie una delle due visioni: ha due pupille e una lente ellissoidale con focali diverse, che mette a fuoco sopra e sotto la superficie insieme. Il vantaggio sta nella contemporaneità, perché l'animale non deve alternare lo sguardo tra i due ambienti per vedere."
-deep_from: idea
+  subject: Pesci dai quattro occhi
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.329Z

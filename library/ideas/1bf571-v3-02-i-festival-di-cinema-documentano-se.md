@@ -22,6 +22,8 @@ image_subjects:
   - en:Karlovy Vary International Film Festival
   - en:Film festival
   - it:Festival cinematografico
+deep: Un festival può essere centrale nella cultura del cinema e lasciare pochissime tracce di sé. Ciò che resta sono gadget e materiali promozionali, mentre i cataloghi, che un tempo si conservavano, stanno scomparendo. Senza una storia scritta o filmata, la memoria dipende da chi decide di raccontarla, e il fatto che pochi festival ci abbiano provato rende fragile la storia di questi eventi.
+deep_from: idea
 image:
   key: 11bc7fae4d7cf7a476fdee8e.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Karlovy_Vary_International_Film_Festival_2024.jpg
   article: en:Karlovy Vary International Film Festival
-  subject: Festival internazionale del cinema di Karlovy Vary
-deep: Un festival può essere centrale nella cultura del cinema e lasciare pochissime tracce di sé. Ciò che resta sono gadget e materiali promozionali, mentre i cataloghi, che un tempo si conservavano, stanno scomparendo. Senza una storia scritta o filmata, la memoria dipende da chi decide di raccontarla, e il fatto che pochi festival ci abbiano provato rende fragile la storia di questi eventi.
-deep_from: idea
+  subject: Festival di Karlovy Vary
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.438Z

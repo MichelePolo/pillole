@@ -24,6 +24,8 @@ image_subjects:
   - it:Arnold Schönberg
   - en:Arnold Schoenberg
   - it:Dissonanza
+deep: Il passaggio alla dodecafonia appare meno improvviso se si guarda a ciò che accadeva prima. Quando gli accordi si caricano di note estranee alla tonalità fino a comprendere tutte le dodici, la tonalità perde la capacità di organizzare il materiale. Il nuovo metodo nasce dunque dall'interno di un problema concreto della musica di quel tempo, e non da una rottura gratuita con il passato.
+deep_from: idea
 image:
   key: 677e86085d8a5f3efe848655.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.5
     y: 0.36
   subject: Arnold Schönberg
-deep: Il passaggio alla dodecafonia appare meno improvviso se si guarda a ciò che accadeva prima. Quando gli accordi si caricano di note estranee alla tonalità fino a comprendere tutte le dodici, la tonalità perde la capacità di organizzare il materiale. Il nuovo metodo nasce dunque dall'interno di un problema concreto della musica di quel tempo, e non da una rottura gratuita con il passato.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.928Z

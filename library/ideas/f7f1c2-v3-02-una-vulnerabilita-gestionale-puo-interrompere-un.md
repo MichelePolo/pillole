@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:KA-SAT
   - en:Viasat
+deep: Chi pensa che un satellite si difenda soltanto nello spazio trascura il percorso che un attacco può seguire dalla sede di un fornitore fino ai terminali degli utenti. Un accesso remoto mal configurato basta a raggiungere la rete di gestione, e da lì a modificare dati negli apparati di terra. Per questo la sicurezza di un servizio orbitale riguarda anche la gestione ordinaria di reti e account.
+deep_from: idea
 image:
   key: b439afdb450daa4a44f29b26.webp
   w: 524
@@ -31,9 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:KA-SAT_artist_view.png
   article: en:KA-SAT
   bg: "#fefefe"
-  subject: KA-SAT
-deep: Chi pensa che un satellite si difenda soltanto nello spazio trascura il percorso che un attacco può seguire dalla sede di un fornitore fino ai terminali degli utenti. Un accesso remoto mal configurato basta a raggiungere la rete di gestione, e da lì a modificare dati negli apparati di terra. Per questo la sicurezza di un servizio orbitale riguarda anche la gestione ordinaria di reti e account.
-deep_from: idea
+  subject: Rappresentazione artistica del satellite KA-SAT
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.445Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Peter Diamond
   - en:Emmanuel Saez
   - en:Taxation
+deep: Dato che il peso sociale dei redditi più alti è quasi nullo anche per l'utilitarista, le teorie della giustizia si separano soprattutto nella parte bassa della scala, e l'aliquota massima resta quasi la stessa. Ne deriva che le discussioni filosofiche sull'aggregazione influenzano la politica fiscale meno di quanto la loro importanza teorica farebbe pensare. Il punto decisivo diventa la distribuzione vicino al fondo, non la scelta della teoria.
+deep_from: idea
 image:
   key: ad2d4bd21ad643f0469f2a1a.webp
   w: 527
@@ -37,8 +39,7 @@ image:
     x: 0.51
     y: 0.39
   subject: Peter Diamond
-deep: Dato che il peso sociale dei redditi più alti è quasi nullo anche per l'utilitarista, le teorie della giustizia si separano soprattutto nella parte bassa della scala, e l'aliquota massima resta quasi la stessa. Ne deriva che le discussioni filosofiche sull'aggregazione influenzano la politica fiscale meno di quanto la loro importanza teorica farebbe pensare. Il punto decisivo diventa la distribuzione vicino al fondo, non la scelta della teoria.
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.540Z

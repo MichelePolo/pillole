@@ -24,6 +24,8 @@ image_subjects:
   - en:Degenerate art
   - en:Entartete Kunst
   - it:Otto Dix
+deep: "Il caso mostra come un giudizio morale possa diventare uno strumento di governo. Dichiarare un'opera degenerata non serve solo a bocciarla sul piano estetico: sposta sotto il controllo dello Stato le idee che l'arte esprime. Quando l'unico modello ammesso è quello di famiglia, casa e chiesa, chi lavora fuori da quel perimetro perde la carriera."
+deep_from: idea
 image:
   key: 2d8a2768ec88ebd057932d27.webp
   w: 776
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.47
-  subject: Arte degenerata
-deep: "Il caso mostra come un giudizio morale possa diventare uno strumento di governo. Dichiarare un'opera degenerata non serve solo a bocciarla sul piano estetico: sposta sotto il controllo dello Stato le idee che l'arte esprime. Quando l'unico modello ammesso è quello di famiglia, casa e chiesa, chi lavora fuori da quel perimetro perde la carriera."
-deep_from: idea
+  subject: Esposizione di arte degenerata del 1937
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

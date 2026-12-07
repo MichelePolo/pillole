@@ -10,6 +10,7 @@ import { costUsd, IDEAS_DIR, MODEL } from './config.js';
 import { analyzeImage, type ImageHints } from './images-focus.js';
 import { cleanCredit, italianTitles, parseSubject, resolveImage, subjectOf, UA, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
+import * as captions from './images-captions.js';
 import { IMAGES_CACHE, imageUrl, uploadImages } from './images-upload.js';
 import { loadIdeas, setFrontKeys, type IdeaFile } from './markdown.js';
 import { loadReviews, publishedIdeas } from './reviews.js';
@@ -31,6 +32,7 @@ const { values } = parseArgs({
     hints: { type: 'boolean', default: false }, // calcola focus e bg per le immagini che non li hanno
     credits: { type: 'boolean', default: false }, // ripulisce i crediti già salvati con le regole attuali di cleanCredit
     titles: { type: 'boolean', default: false }, // aggiunge il soggetto (subjectOf) alle immagini che non l'hanno
+    captions: { type: 'boolean', default: false }, // solo le didascalie (images-captions.ts) delle immagini che non l'hanno
     reason: { type: 'string', default: 'tolta in revisione' },
   },
 });
@@ -88,6 +90,80 @@ if (values.titles) {
     }
   }
   console.log(`${list.length} soggetti · ${italian} in italiano · ${list.length - italian} solo in inglese${values['dry-run'] ? ' (prova a secco)' : ''}`);
+  process.exit(0);
+}
+// Le didascalie (images-captions.ts): il soggetto scelto dal modello per le immagini che non l'hanno
+// (subject_by assente). Con --captions solo questo, su tutta la biblioteca; senza, alla fine di ogni
+// giro, per le immagini appena trovate. Un errore qui non tocca le immagini: resta il soggetto di prima.
+async function captionIdeas(list: IdeaFile[]): Promise<void> {
+  const todo = list.filter((i) => i.meta.image && i.meta.image.subject_by !== 'model');
+  if (!todo.length) return;
+  const inputs = await captions.captionInputs(todo.map((i) => i.meta.image!));
+  const chunks: captions.CaptionInput[][] = [];
+  for (let k = 0; k < inputs.length; k += captions.IMAGES_PER_REQUEST) chunks.push(inputs.slice(k, k + captions.IMAGES_PER_REQUEST));
+  const sync = values.sync || chunks.length <= 2;
+  console.log(`Didascalie: ${todo.length} immagini (${chunks.length} richieste${sync ? '' : ' in batch'})`);
+  const got = new Map<string, string>();
+  let inTok = 0;
+  let outTok = 0;
+  const take = (chunk: captions.CaptionInput[], m: Anthropic.Message) => {
+    inTok += m.usage.input_tokens;
+    outTok += m.usage.output_tokens;
+    for (const [page, c] of captions.parseResponse(m, chunk)) got.set(page, c);
+  };
+  const client = new Anthropic();
+  if (sync) {
+    for (const [k, chunk] of chunks.entries()) {
+      try {
+        take(chunk, await client.messages.create(captions.buildRequest(values.model!, chunk)));
+      } catch (err) {
+        console.error(`  ✗ didascalie d${k}: ${err instanceof Error ? err.message : String(err)}`);
+      }
+    }
+  } else {
+    const batch = await client.messages.batches.create({ requests: chunks.map((c, k) => ({ custom_id: `d${k}`, params: captions.buildRequest(values.model!, c) })) });
+    console.log(`Batch ${batch.id}, in attesa…`);
+    let status = batch;
+    while (status.processing_status !== 'ended') {
+      await new Promise((r) => setTimeout(r, 30_000));
+      status = await client.messages.batches.retrieve(batch.id);
+    }
+    for await (const r of await client.messages.batches.results(batch.id)) {
+      if (r.result.type !== 'succeeded') {
+        console.error(`  ✗ didascalie ${r.custom_id}: ${r.result.type}`);
+        continue;
+      }
+      try {
+        take(chunks[Number(r.custom_id.slice(1))], r.result.message);
+      } catch (err) {
+        console.error(`  ✗ didascalie ${r.custom_id}: ${err instanceof Error ? err.message : String(err)}`);
+      }
+    }
+  }
+  let changed = 0;
+  for (const idea of todo) {
+    const img = idea.meta.image!;
+    const subject = got.get(img.page);
+    if (!subject) continue;
+    if (subject !== img.subject) changed++;
+    if (values['dry-run']) {
+      if (subject !== img.subject) console.log(`  ${img.subject ?? '—'} → ${subject}`);
+      continue;
+    }
+    const file = path.join(IDEAS_DIR, idea.path);
+    await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image: { ...img, subject, subject_by: 'model' } }));
+  }
+  const usd = costUsd(values.model!, inTok, outTok) * (sync ? 1 : 0.5);
+  console.log(`Didascalie: ${got.size} su ${todo.length} · ${changed} diverse dal titolo della voce · $${usd.toFixed(3)}${values['dry-run'] ? ' (prova a secco)' : ''}`);
+}
+if (values.captions) {
+  let list = (await loadIdeas()).filter((i) => i.meta.image);
+  if (values.ids) {
+    const want = new Set(values.ids.split(',').map((s) => s.trim()));
+    list = list.filter((i) => want.has(i.meta.id));
+  }
+  if (values.limit) list = list.slice(0, Number(values.limit));
+  await captionIdeas(list);
   process.exit(0);
 }
 const dryHints = values['dry-run'];
@@ -280,3 +356,8 @@ if (uploadFailed) {
   process.exitCode = 1;
 }
 if (values.report) await writeFile(values.report, JSON.stringify(report, null, 2));
+// Le didascalie delle immagini appena trovate (rilette dal disco: il frontmatter è cambiato).
+if (!dry) {
+  const found = new Set(report.filter((o) => o.image).map((o) => o.id));
+  await captionIdeas((await loadIdeas()).filter((i) => found.has(i.meta.id))).catch((err) => console.error(`Didascalie: ${err instanceof Error ? err.message : String(err)}`));
+}

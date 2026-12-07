@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Zoophyte
   - en:Great chain of being
+deep: "I coralli, a metà tra piante e animali, mostrano che la natura non si lascia sempre incasellare. Aristotele aveva notato che il passaggio dall'inanimato all'animato è graduale, quindi i confini tra le categorie restano sfumati. Lo zoofito nasce da questa stessa difficoltà: un organismo che tiene insieme qualità vegetali e animali."
+deep_from: idea
 image:
   key: f4ff07c6dbc5f07598c4057d.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Vegetable_lamb_(Lee,_1887).jpg
   article: en:Zoophyte
   bg: "#ffffff"
-  subject: Zoophyte
-deep: "I coralli, a metà tra piante e animali, mostrano che la natura non si lascia sempre incasellare. Aristotele aveva notato che il passaggio dall'inanimato all'animato è graduale, quindi i confini tra le categorie restano sfumati. Lo zoofito nasce da questa stessa difficoltà: un organismo che tiene insieme qualità vegetali e animali."
-deep_from: idea
+  subject: Illustrazione dell'agnello vegetale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.283Z

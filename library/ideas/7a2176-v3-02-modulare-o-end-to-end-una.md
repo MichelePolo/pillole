@@ -22,6 +22,8 @@ image_subjects:
   - en:Self-driving car
   - en:Autonomous car
   - en:Neural network
+deep: "La guida autonoma è stata costruita a lungo come catena di moduli: percezione, localizzazione, pianificazione e controllo. L'approccio end-to-end sostituisce l'intera catena con una sola rete neurale che va dai sensori ai comandi di guida. La semplicità è il suo vantaggio, ma quando qualcosa va storto la rete funziona come una scatola nera, difficile da ispezionare. Nell'architettura modulare ogni parte può essere spiegata, mentre nella rete unica spesso no."
+deep_from: idea
 image:
   key: c7403c70a8047d284ccc533d.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
   article: en:Self-driving car
-  subject: Autovettura autonoma
-deep: "La guida autonoma è stata costruita a lungo come catena di moduli: percezione, localizzazione, pianificazione e controllo. L'approccio end-to-end sostituisce l'intera catena con una sola rete neurale che va dai sensori ai comandi di guida. La semplicità è il suo vantaggio, ma quando qualcosa va storto la rete funziona come una scatola nera, difficile da ispezionare. Nell'architettura modulare ogni parte può essere spiegata, mentre nella rete unica spesso no."
-deep_from: idea
+  subject: Autovettura autonoma Zoox a Miami
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.858Z

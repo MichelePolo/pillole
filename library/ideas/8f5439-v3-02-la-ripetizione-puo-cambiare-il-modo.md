@@ -22,6 +22,8 @@ image_subjects:
   - en:Repetition (music)
   - it:Ciclo temporale
   - en:Time loop
+deep: "Nel film la ripetizione non è solo una trappola: è anche il punto in cui cambia lo sguardo. Ogni giro riporta la protagonista davanti alle stesse cose, ma le permette di accorgersi di ciò che prima sfuggiva, come la vita di vicinato. Il cambiamento, quindi, dipende più dal modo di riguardare che dalla possibilità di scappare."
+deep_from: idea
 image:
   key: 8dd55974d4e2da1a5a0ea476.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Repeatsign.svg
   article: en:Repetition (music)
-  subject: Repetition (music)
-deep: "Nel film la ripetizione non è solo una trappola: è anche il punto in cui cambia lo sguardo. Ogni giro riporta la protagonista davanti alle stesse cose, ma le permette di accorgersi di ciò che prima sfuggiva, come la vita di vicinato. Il cambiamento, quindi, dipende più dal modo di riguardare che dalla possibilità di scappare."
-deep_from: idea
+  subject: Segno di ripetizione musicale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.935Z

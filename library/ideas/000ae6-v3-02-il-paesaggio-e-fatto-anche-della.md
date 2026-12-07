@@ -24,6 +24,8 @@ image_subjects:
   - it:Lago di Garda
   - it:Malcesine
   - it:Johann Wolfgang von Goethe
+deep: Un paesaggio porta con sé le parole di chi lo ha guardato prima, e questo cambia il modo in cui si vede il lago oggi. Chi arriva a Malcesine con Goethe in testa non cerca soltanto una veduta, ma un'eco. Ne discende che leggere un luogo significa anche riconoscere le letture che lo hanno già trasformato, senza le quali la sua immagine resterebbe piatta.
+deep_from: idea
 image:
   key: a93e557c49586dd5ca1da6bb.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Malcesine_panorama.jpg
   article: it:Malcesine
-  subject: Malcesine
-deep: Un paesaggio porta con sé le parole di chi lo ha guardato prima, e questo cambia il modo in cui si vede il lago oggi. Chi arriva a Malcesine con Goethe in testa non cerca soltanto una veduta, ma un'eco. Ne discende che leggere un luogo significa anche riconoscere le letture che lo hanno già trasformato, senza le quali la sua immagine resterebbe piatta.
-deep_from: idea
+  subject: Malcesine sul lago di Garda
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.122Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Lime mortar
   - en:Lime (material)
   - en:Phenolphthalein
+deep: "Il dettaglio più sorprendente è che la calce non si rapprende per asciugatura, ma torna lentamente calcare assorbendo dall'aria l'anidride carbonica persa in cottura: il contrario di ciò che è accaduto nella fornace. Negli spessori dei muri questo scambio può procedere per secoli, lasciando la malta incompiuta. Per questo il colore rosa della fenolftaleina indica dove il processo non è ancora arrivato."
+deep_from: idea
 image:
   key: 249a1a83bfd939b3167d6cbd.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Enduit_chaux.JPG
   article: en:Lime mortar
-  subject: Malta di calce
-deep: "Il dettaglio più sorprendente è che la calce non si rapprende per asciugatura, ma torna lentamente calcare assorbendo dall'aria l'anidride carbonica persa in cottura: il contrario di ciò che è accaduto nella fornace. Negli spessori dei muri questo scambio può procedere per secoli, lasciando la malta incompiuta. Per questo il colore rosa della fenolftaleina indica dove il processo non è ancora arrivato."
-deep_from: idea
+  subject: Applicazione di malta di calce
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.624Z

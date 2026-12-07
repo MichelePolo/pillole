@@ -22,6 +22,8 @@ image_subjects:
   - en:Thomas Story Kirkbride
   - en:Magic lantern
   - en:Pennsylvania Hospital
+deep: "Per Kirkbride la lanterna magica non era solo svago: anche chi seguiva poco le spiegazioni restava a guardare le immagini, e questo la rendeva adatta ai malati mentali. La fotografia, secondo la storica Emily Godbey, avrebbe trasmesso immagini più accurate alla mente. Piacere e cura vi si univano quasi senza distinguerli. Resta da capire quanto l'effetto sia stato reale."
+deep_from: idea
 image:
   key: a78bc7cc8e69d0f0211d2914.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.5
     y: 0.24
   subject: Thomas Story Kirkbride
-deep: "Per Kirkbride la lanterna magica non era solo svago: anche chi seguiva poco le spiegazioni restava a guardare le immagini, e questo la rendeva adatta ai malati mentali. La fotografia, secondo la storica Emily Godbey, avrebbe trasmesso immagini più accurate alla mente. Piacere e cura vi si univano quasi senza distinguerli. Resta da capire quanto l'effetto sia stato reale."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.191Z

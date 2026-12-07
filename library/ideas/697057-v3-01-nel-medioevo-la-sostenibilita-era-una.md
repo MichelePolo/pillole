@@ -22,6 +22,8 @@ image_subjects:
   - it:Annette Kehnel
   - it:Medioevo
   - en:Medieval economy
+deep: "Per chi viveva prima dell'industria la questione non era proteggere l'ambiente, ma non perdere i mezzi di sussistenza. Il risultato somigliava però a ciò che oggi chiamiamo sostenibilità: riparare, riusare, consumare meno perché ogni risorsa costava fatica. Questo spiega perché la pratica sembrasse ovvia e nessuno la presentasse come una scelta morale. La necessità, più che l'ideale, produceva comportamenti simili a quelli che oggi chiediamo per convinzione."
+deep_from: idea
 image:
   key: 528afbdd3fc3ff54118ac261.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Tallinn_old_town_gate.jpg
   article: it:Medioevo
-  subject: Medioevo
-deep: "Per chi viveva prima dell'industria la questione non era proteggere l'ambiente, ma non perdere i mezzi di sussistenza. Il risultato somigliava però a ciò che oggi chiamiamo sostenibilità: riparare, riusare, consumare meno perché ogni risorsa costava fatica. Questo spiega perché la pratica sembrasse ovvia e nessuno la presentasse come una scelta morale. La necessità, più che l'ideale, produceva comportamenti simili a quelli che oggi chiediamo per convinzione."
-deep_from: idea
+  subject: Porta della città vecchia di Tallinn
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.975Z

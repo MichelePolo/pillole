@@ -22,6 +22,8 @@ image_subjects:
   - en:Karlovy Vary International Film Festival
   - en:Film festival
   - it:Cinema
+deep: Se un film viene trattenuto da vincoli di premiere, il pubblico che potrebbe vederlo resta fuori, e la prima mondiale diventa un ostacolo invece di un punto di partenza. La tesi qui è che, una volta presentata, l'opera debba poter circolare nelle rassegne e presso il pubblico più ampio possibile. Il festival riconosce che i produttori esordienti possono temere di sbagliare la scelta della prima, e per questo la collaborazione basata sul rispetto reciproco viene preferita alle pressioni.
+deep_from: idea
 image:
   key: 11bc7fae4d7cf7a476fdee8e.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Karlovy_Vary_International_Film_Festival_2024.jpg
   article: en:Karlovy Vary International Film Festival
-  subject: Festival internazionale del cinema di Karlovy Vary
-deep: Se un film viene trattenuto da vincoli di premiere, il pubblico che potrebbe vederlo resta fuori, e la prima mondiale diventa un ostacolo invece di un punto di partenza. La tesi qui è che, una volta presentata, l'opera debba poter circolare nelle rassegne e presso il pubblico più ampio possibile. Il festival riconosce che i produttori esordienti possono temere di sbagliare la scelta della prima, e per questo la collaborazione basata sul rispetto reciproco viene preferita alle pressioni.
-deep_from: idea
+  subject: Festival di Karlovy Vary
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.478Z

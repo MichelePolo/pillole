@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Philosophy of sport
   - en:Sportsmanship
+deep: "Pensare alla rivalità come a una lotta tra nemici porta a vedere ogni sconfitta come una perdita pura. Se invece l'avversario è la condizione che spinge a dare il meglio, la sconfitta può ancora lasciare qualcosa a chi la subisce. Da qui la conseguenza pratica: una sfida ha senso solo tra pari, perché un divario troppo ampio lascia uno dei due senza stimolo e impedisce all'altro di emergere."
+deep_from: idea
 image:
   key: 277d774813f9802ec854dbee.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG
   article: it:Filosofia dello sport
-  subject: Filosofia dello sport
-deep: "Pensare alla rivalità come a una lotta tra nemici porta a vedere ogni sconfitta come una perdita pura. Se invece l'avversario è la condizione che spinge a dare il meglio, la sconfitta può ancora lasciare qualcosa a chi la subisce. Da qui la conseguenza pratica: una sfida ha senso solo tra pari, perché un divario troppo ampio lascia uno dei due senza stimolo e impedisce all'altro di emergere."
-deep_from: idea
+  subject: Il Discobolo Lancelotti
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.212Z

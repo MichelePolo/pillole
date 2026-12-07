@@ -25,6 +25,8 @@ image_subjects:
   - en:Spin glass
   - it:Vetro di spin
   - it:Giorgio Parisi
+deep: Quando si giudica il lavoro di uno scienziato si tende a contare le scoperte, ma un metodo può durare più di un risultato. Il caso dei vetri di spin mostra come un metodo sviluppato in un ambito possa poi servire in biologia o in informatica. Lo stesso Parisi ha riconosciuto che, all'epoca, non attribuiva a quei risultati tutta l'importanza che hanno avuto dopo.
+deep_from: idea
 image:
   key: 7f1a47488440dd827b75da88.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Spin_glass_by_Zureks.svg
   article: en:Spin glass
   bg: "#ffffff"
-  subject: Vetro di spin
-deep: Quando si giudica il lavoro di uno scienziato si tende a contare le scoperte, ma un metodo può durare più di un risultato. Il caso dei vetri di spin mostra come un metodo sviluppato in un ambito possa poi servire in biologia o in informatica. Lo stesso Parisi ha riconosciuto che, all'epoca, non attribuiva a quei risultati tutta l'importanza che hanno avuto dopo.
-deep_from: idea
+  subject: Struttura di un vetro di spin
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.264Z

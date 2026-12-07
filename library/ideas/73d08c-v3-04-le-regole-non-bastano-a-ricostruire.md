@@ -24,6 +24,8 @@ image_subjects:
   - it:Corsa agli sportelli
   - it:Bail-in
   - it:Assicurazione dei depositi
+deep: "Una perdita ripartita e una liquidità disponibile sono due cose diverse, e confonderle porta a pensare che basti fissare chi paga. Chi ritira i depositi in fretta non chiede un riparto delle perdite, chiede di avere subito il proprio denaro. Il legame con la garanzia dei depositi è quindi diretto: senza una copertura comune, ogni sportello resta una questione nazionale e ogni correntista ragiona da solo."
+deep_from: idea
 image:
   key: 2adf54b7ce1e99c916f63cdb.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.91
     y: 0.58
-  subject: Panico bancario
-deep: "Una perdita ripartita e una liquidità disponibile sono due cose diverse, e confonderle porta a pensare che basti fissare chi paga. Chi ritira i depositi in fretta non chiede un riparto delle perdite, chiede di avere subito il proprio denaro. Il legame con la garanzia dei depositi è quindi diretto: senza una copertura comune, ogni sportello resta una questione nazionale e ogni correntista ragiona da solo."
-deep_from: idea
+  subject: Manifesto di The War of Wealth
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.336Z

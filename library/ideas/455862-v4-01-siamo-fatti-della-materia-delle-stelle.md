@@ -24,6 +24,8 @@ image_subjects:
   - en:Stellar nucleosynthesis
   - it:Nucleosintesi stellare
   - en:Supernova
+deep: Quasi tutti gli elementi del corpo, tranne l'idrogeno, come il calcio delle ossa e il ferro del sangue, si sono formati dentro una stella. Quando quella stella è morta, ha disperso questi elementi nello spazio, che si sono riaggregati in nuove stelle e pianeti, compreso il nostro. Guardare il cielo notturno significa quindi vedere parenti lontani. Non siamo ospiti dell'universo, ne siamo fatti.
+deep_from: idea
 image:
   key: c8704361739622d7970f889b.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Nuclear_energy_generation.svg
   article: en:Stellar nucleosynthesis
   bg: "#ffffff"
-  subject: Nucleosintesi stellare
-deep: Quasi tutti gli elementi del corpo, tranne l'idrogeno, come il calcio delle ossa e il ferro del sangue, si sono formati dentro una stella. Quando quella stella è morta, ha disperso questi elementi nello spazio, che si sono riaggregati in nuove stelle e pianeti, compreso il nostro. Guardare il cielo notturno significa quindi vedere parenti lontani. Non siamo ospiti dell'universo, ne siamo fatti.
-deep_from: idea
+  subject: Grafico della generazione di energia nucleare stellare
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.399Z

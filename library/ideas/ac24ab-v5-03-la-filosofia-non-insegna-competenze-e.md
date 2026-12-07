@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Plato
   - it:Immanuel Kant
+deep: Chiedere a una disciplina che non trasmette competenze precise di dimostrare un'utilità immediata significa applicarle un metro che non le appartiene. Le università, spinte a mostrare risultati verso il pubblico e il Ministero, tendono a misurare ogni sapere con il criterio del ritorno. La filosofia, restando lontana dai beni materiali, può pensare senza giustificarsi di continuo, come mostrano Platone, Kant e Arendt.
+deep_from: idea
 image:
   key: d65960bceb48ee35d0a9cfe2.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.48
     y: 0.46
   subject: Platone
-deep: Chiedere a una disciplina che non trasmette competenze precise di dimostrare un'utilità immediata significa applicarle un metro che non le appartiene. Le università, spinte a mostrare risultati verso il pubblico e il Ministero, tendono a misurare ogni sapere con il criterio del ritorno. La filosofia, restando lontana dai beni materiali, può pensare senza giustificarsi di continuo, come mostrano Platone, Kant e Arendt.
-deep_from: idea
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.210Z

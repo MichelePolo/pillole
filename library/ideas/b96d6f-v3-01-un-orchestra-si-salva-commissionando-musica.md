@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Louisville Orchestra
   - it:Orchestra sinfonica di Louisville
+deep: Quando l'orchestra di Louisville si trovò vicina al tracollo, nel 1953, la risposta non fu tagliare. Donatori e musicisti scelsero di farne un committente di musica nuova, con una reputazione internazionale. Senza il sostegno di una fondazione quella svolta non sarebbe stata possibile, ma da allora la città ha commissionato molte composizioni. Un'istituzione può quindi sopravvivere diventando motore di creazione, invece di limitarsi a eseguire un repertorio già scritto.
+deep_from: idea
 image:
   key: 56a0eef1193ffa25dd45fc8a.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.45
-  subject: Orchestra di Louisville
-deep: Quando l'orchestra di Louisville si trovò vicina al tracollo, nel 1953, la risposta non fu tagliare. Donatori e musicisti scelsero di farne un committente di musica nuova, con una reputazione internazionale. Senza il sostegno di una fondazione quella svolta non sarebbe stata possibile, ma da allora la città ha commissionato molte composizioni. Un'istituzione può quindi sopravvivere diventando motore di creazione, invece di limitarsi a eseguire un repertorio già scritto.
-deep_from: idea
+  subject: Membri dell'Orchestra di Louisville
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.227Z

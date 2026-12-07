@@ -22,6 +22,8 @@ image_subjects:
   - en:In the American West
   - it:Richard Avedon
   - it:Fotografia
+deep: Un'immagine che fa parte di una serie cambia senso a seconda di ciò che la precede e la segue. Un sorriso accanto a un'espressione impassibile cambia significato. Il racconto nasce dai legami tra le fotografie, non dalla forza di ciascuna presa da sola. Chi guarda deve ricostruire da sé i rapporti tra le figure, come in un romanzo che non segue una trama lineare.
+deep_from: idea
 image:
   key: 156260e308bcb240e7bcde6d.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.46
     y: 0.23
-  subject: Fotografia
-deep: Un'immagine che fa parte di una serie cambia senso a seconda di ciò che la precede e la segue. Un sorriso accanto a un'espressione impassibile cambia significato. Il racconto nasce dai legami tra le fotografie, non dalla forza di ciascuna presa da sola. Chi guarda deve ricostruire da sé i rapporti tra le figure, come in un romanzo che non segue una trama lineare.
-deep_from: idea
+  subject: Ansel Adams
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

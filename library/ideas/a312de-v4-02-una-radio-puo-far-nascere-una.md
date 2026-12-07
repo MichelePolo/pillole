@@ -22,6 +22,8 @@ image_subjects:
   - en:KPFA
   - en:San Francisco Tape Music Center
   - en:Charles Amirkhanian
+deep: "La radio non si limita a diffondere musica: crea un pubblico che la riconosce. Quando una stazione trasmette dal 1949 opere contemporanee, gli ascoltatori imparano a seguirle, e gli ensemble che le suonano trovano qualcuno che li ascolta davvero. È un rapporto di reciprocità: senza un pubblico competente, la sperimentazione dal vivo resta isolata e rischia di spegnersi."
+deep_from: idea
 image:
   key: 4e45db1a4c4fbf42b30aea21.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.44
-  subject: San Francisco Tape Music Center
-deep: "La radio non si limita a diffondere musica: crea un pubblico che la riconosce. Quando una stazione trasmette dal 1949 opere contemporanee, gli ascoltatori imparano a seguirle, e gli ensemble che le suonano trovano qualcuno che li ascolta davvero. È un rapporto di reciprocità: senza un pubblico competente, la sperimentazione dal vivo resta isolata e rischia di spegnersi."
-deep_from: idea
+  subject: Ramon Sender
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

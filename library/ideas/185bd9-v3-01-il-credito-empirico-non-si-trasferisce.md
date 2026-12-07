@@ -24,6 +24,8 @@ image_subjects:
   - it:Neuropsicoanalisi
   - it:Sigmund Freud
   - en:Mark Solms
+deep: Un risultato sperimentale vale per la teoria che lo ha prodotto, non per un'altra che porta lo stesso nome. Se parole come "Es" o "principio di piacere" cambiano significato, le prove raccolte per la versione originale restano legate al vecchio contenuto. Il rischio è che la neuropsicoanalisi appaia sostenuta dai dati senza averne di propri. Rinnovare una teoria è legittimo, ma il nome non trasferisce le prove.
+deep_from: idea
 image:
   key: 3dacf3b26e6e6784ae660d46.webp
   w: 800
@@ -36,8 +38,7 @@ image:
     x: 0.47
     y: 0.21
   subject: Sigmund Freud
-deep: Un risultato sperimentale vale per la teoria che lo ha prodotto, non per un'altra che porta lo stesso nome. Se parole come "Es" o "principio di piacere" cambiano significato, le prove raccolte per la versione originale restano legate al vecchio contenuto. Il rischio è che la neuropsicoanalisi appaia sostenuta dai dati senza averne di propri. Rinnovare una teoria è legittimo, ma il nome non trasferisce le prove.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.152Z

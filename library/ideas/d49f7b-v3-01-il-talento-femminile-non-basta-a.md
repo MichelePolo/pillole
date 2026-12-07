@@ -23,6 +23,8 @@ image_subjects:
   - it:Cantautore
   - it:Industria discografica
   - it:Produttore discografico
+deep: "La conseguenza più concreta è che la qualità di un disco non basta da sola a farlo ascoltare: serve una rete di relazioni che apra le porte. Quando il sostegno passa da un produttore o da un compagno, il merito diventa secondario rispetto all'accesso. Così il talento femminile risulta penalizzato in modo strutturale, mentre gli uomini con lo stesso valore non dovevano cercarsi una figura protettiva per lavorare."
+deep_from: idea
 image:
   key: 59561998de0cca3e40755749.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.45
     y: 0.34
-  subject: Cantautore
-deep: "La conseguenza più concreta è che la qualità di un disco non basta da sola a farlo ascoltare: serve una rete di relazioni che apra le porte. Quando il sostegno passa da un produttore o da un compagno, il merito diventa secondario rispetto all'accesso. Così il talento femminile risulta penalizzato in modo strutturale, mentre gli uomini con lo stesso valore non dovevano cercarsi una figura protettiva per lavorare."
-deep_from: idea
+  subject: Joan Baez e Bob Dylan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.320Z

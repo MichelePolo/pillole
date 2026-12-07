@@ -24,6 +24,8 @@ image_subjects:
   - it:Casa
   - en:House
   - it:Cultura
+deep: "Il divano letto, diffuso in molte case polacche, dice qualcosa sul modo di intendere lo spazio: non come proprietà esclusiva di ciascuno, ma come luogo da condividere. Lo stesso vale per le famiglie che vivono insieme su più generazioni, come accade in Cina, dove la convivenza nasce da esigenze di lavoro e cura dei figli. Osservare come è disposta un'abitazione permette di leggere che cosa una comunità ritiene giusto mettere in comune."
+deep_from: idea
 image:
   key: b9fe3ac40a7a064bdb39f091.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg
   article: en:House
-  subject: Casa
-deep: "Il divano letto, diffuso in molte case polacche, dice qualcosa sul modo di intendere lo spazio: non come proprietà esclusiva di ciascuno, ma come luogo da condividere. Lo stesso vale per le famiglie che vivono insieme su più generazioni, come accade in Cina, dove la convivenza nasce da esigenze di lavoro e cura dei figli. Osservare come è disposta un'abitazione permette di leggere che cosa una comunità ritiene giusto mettere in comune."
-deep_from: idea
+  subject: Villa Imperiale di Katsura
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.989Z

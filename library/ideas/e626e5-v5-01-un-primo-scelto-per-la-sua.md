@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Curve448
   - en:Elliptic-curve cryptography
+deep: "La struttura del numero segue quella del polinomio: al posto di φ compare 2 alla 224, e così la forma del primo richiama direttamente la proporzione aurea. Non serve risolvere l'equazione per trovarlo, basta riconoscere la sostituzione. Il riferimento alla fiaba di Riccioli d'oro sta nell'idea che la dimensione sia né troppo grande né troppo piccola, secondo Hamburg."
+deep_from: idea
 image:
   key: b91bacd9308617eacb3f579c.webp
   w: 800
@@ -33,9 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.svg
   article: en:Elliptic-curve cryptography
   bg: "#ffffff"
-  subject: Crittografia ellittica
-deep: "La struttura del numero segue quella del polinomio: al posto di φ compare 2 alla 224, e così la forma del primo richiama direttamente la proporzione aurea. Non serve risolvere l'equazione per trovarlo, basta riconoscere la sostituzione. Il riferimento alla fiaba di Riccioli d'oro sta nell'idea che la dimensione sia né troppo grande né troppo piccola, secondo Hamburg."
-deep_from: idea
+  subject: Curva ellittica non singolare
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.333Z

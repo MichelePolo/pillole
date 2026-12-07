@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Claude Monet
   - it:Impressionismo
+deep: "Trattare un movimento come blocco unico nasconde le differenze che lo animano. Monet guardava al paesaggio e alle variazioni della luce, mentre Degas e Renoir si concentravano sulla figura in movimento. Ciò che li tiene insieme sono alcuni principi condivisi, non una formula stilistica comune. Lo stesso vale per molte correnti storiche: appiattirle in un gruppo uniforme cancella percorsi personali diversi."
+deep_from: idea
 image:
   key: d33c22b8d60614e9a63c5a88.webp
   w: 800
@@ -34,8 +36,7 @@ image:
     x: 0.51
     y: 0.32
   subject: Claude Monet
-deep: "Trattare un movimento come blocco unico nasconde le differenze che lo animano. Monet guardava al paesaggio e alle variazioni della luce, mentre Degas e Renoir si concentravano sulla figura in movimento. Ciò che li tiene insieme sono alcuni principi condivisi, non una formula stilistica comune. Lo stesso vale per molte correnti storiche: appiattirle in un gruppo uniforme cancella percorsi personali diversi."
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.246Z

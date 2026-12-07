@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Pandemia di COVID-19
   - it:Crisi finanziaria del 2008
+deep: "Durante la pandemia la stessa emergenza ha avuto costi molto diversi: chi lavorava da casa spesso ha guadagnato, mentre commessi, infermieri e autisti esponevano il proprio corpo senza ricompense. Non tutti hanno sofferto allo stesso modo, e la frase siamo tutti sulla stessa barca può nascondere queste differenze. Il richiamo alla crisi del 2008 mostra che lo schema si ripete."
+deep_from: idea
 image:
   key: 2ea1df10e065546f74dd4949.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
   article: it:Pandemia di COVID-19
-  subject: Pandemia di COVID-19
-deep: "Durante la pandemia la stessa emergenza ha avuto costi molto diversi: chi lavorava da casa spesso ha guadagnato, mentre commessi, infermieri e autisti esponevano il proprio corpo senza ricompense. Non tutti hanno sofferto allo stesso modo, e la frase siamo tutti sulla stessa barca può nascondere queste differenze. Il richiamo alla crisi del 2008 mostra che lo schema si ripete."
-deep_from: idea
+  subject: Mappa della pandemia di COVID-19
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

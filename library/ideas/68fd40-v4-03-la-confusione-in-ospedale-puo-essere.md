@@ -22,6 +22,8 @@ image_subjects:
   - en:Delirium
   - it:Delirium
   - en:Hospital
+deep: "Il padre era lucido al momento del ricovero, poi nei giorni successivi ha raccontato feste sul tetto, isole dei mari del Sud e congressi che lo riguardavano. Questo quadro, detto psicosi da ospedale, è frequente tra gli anziani ricoverati. Non indica una demenza permanente: tornato a casa, nel suo ambiente, l'uomo ha ripreso il modo di essere abituale. Sapere che l'episodio può passare aiuta i familiari a non leggerlo come una perdita definitiva delle capacità mentali."
+deep_from: idea
 image:
   key: fcf8c1e5c4e4d1584baef86d.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg
   article: en:Hospital
-  subject: Ospedale
-deep: "Il padre era lucido al momento del ricovero, poi nei giorni successivi ha raccontato feste sul tetto, isole dei mari del Sud e congressi che lo riguardavano. Questo quadro, detto psicosi da ospedale, è frequente tra gli anziani ricoverati. Non indica una demenza permanente: tornato a casa, nel suo ambiente, l'uomo ha ripreso il modo di essere abituale. Sapere che l'episodio può passare aiuta i familiari a non leggerlo come una perdita definitiva delle capacità mentali."
-deep_from: idea
+  subject: Ospedale di Bellvitge
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.344Z

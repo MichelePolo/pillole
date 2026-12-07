@@ -24,6 +24,8 @@ image_subjects:
   - en:Electroconvulsive therapy
   - en:Radio wave
   - it:Onde radio
+deep: Le immagini cambiano con l'epoca, mentre la struttura del delirio resta invariata. Se l'elettricità e le onde radio diventano il modo di dire una sensazione di intrusione nel proprio corpo, la tecnologia del tempo fornisce il materiale con cui il dolore si racconta. Dopo una guerra, la perdita del controllo su di sé trova così strumenti nuovi a disposizione, presi dal mondo che circonda chi soffre.
+deep_from: idea
 image:
   key: 51aa96dd9f12b53c99c0cfb2.webp
   w: 800
@@ -32,9 +34,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:MECTA_spECTrum_ECT.jpg
   article: en:Electroconvulsive therapy
-  subject: Terapia elettroconvulsivante
-deep: Le immagini cambiano con l'epoca, mentre la struttura del delirio resta invariata. Se l'elettricità e le onde radio diventano il modo di dire una sensazione di intrusione nel proprio corpo, la tecnologia del tempo fornisce il materiale con cui il dolore si racconta. Dopo una guerra, la perdita del controllo su di sé trova così strumenti nuovi a disposizione, presi dal mondo che circonda chi soffre.
-deep_from: idea
+  subject: Macchinario per elettroshock MECTA spECTrum
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.573Z

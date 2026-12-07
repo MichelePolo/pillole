@@ -23,6 +23,8 @@ image_subjects:
   - en:A Boy Was Born
   - en:Benjamin Britten
   - en:Choir
+deep: Chi scrive per essere cantato deve prima capire come le parole si muovono, perché il ritmo e la struttura del testo decidono la forma musicale. In A Boy Was Born un motivo di quattro note si sviluppa seguendo la disposizione dei poemi e il loro dramma, così la musica non si limita ad accompagnarli. Il principio vale per ogni scrittura che un altro dovrà eseguire, perché chi la esegue è il destinatario concreto del lavoro.
+deep_from: idea
 image:
   key: c0918980dc46ed3504351f32.webp
   w: 800
@@ -34,9 +36,8 @@ image:
   focus:
     x: 0.49
     y: 0.35
-  subject: A Boy Was Born
-deep: Chi scrive per essere cantato deve prima capire come le parole si muovono, perché il ritmo e la struttura del testo decidono la forma musicale. In A Boy Was Born un motivo di quattro note si sviluppa seguendo la disposizione dei poemi e il loro dramma, così la musica non si limita ad accompagnarli. Il principio vale per ogni scrittura che un altro dovrà eseguire, perché chi la esegue è il destinatario concreto del lavoro.
-deep_from: idea
+  subject: Benjamin Britten
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.220Z

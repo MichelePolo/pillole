@@ -22,6 +22,8 @@ image_subjects:
   - en:Mars 2020
   - en:Moon landing
   - en:Autonomous robot
+deep: Un veicolo che scende su un corpo celeste non può contare sull'aiuto della Terra negli ultimi istanti, perché i segnali arriverebbero troppo tardi. Il sistema deve quindi leggere il terreno con sensori e mappe, scartare le zone pericolose e ricalcolare la traiettoria da solo. La decisione finale resta quindi a bordo, perché il tempo di reazione è troppo breve per attendere comandi.
+deep_from: idea
 image:
   key: 99a015e2896b024fec428edf.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif
   article: en:Mars 2020
-  subject: Mars 2020
-deep: Un veicolo che scende su un corpo celeste non può contare sull'aiuto della Terra negli ultimi istanti, perché i segnali arriverebbero troppo tardi. Il sistema deve quindi leggere il terreno con sensori e mappe, scartare le zone pericolose e ricalcolare la traiettoria da solo. La decisione finale resta quindi a bordo, perché il tempo di reazione è troppo breve per attendere comandi.
-deep_from: idea
+  subject: Autoscatto di Perseverance e Ingenuity
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.523Z

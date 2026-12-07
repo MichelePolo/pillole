@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Argomentazione
   - en:Argument
+deep: Usare la stessa parola per l'atto e per il risultato porta a discutere di cose diverse senza accorgersene. Chi critica un ragionamento può riferirsi allo svolgersi del confronto oppure alla struttura finale delle premesse e della conclusione, e le due critiche richiedono risposte differenti. Separare i due piani rende più precisa ogni obiezione.
+deep_from: idea
 image:
   key: 6839222dc49024dd15592a78.webp
   w: 800
@@ -29,9 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png
   article: en:Argument
-  subject: Argomento (filosofia)
-deep: Usare la stessa parola per l'atto e per il risultato porta a discutere di cose diverse senza accorgersene. Chi critica un ragionamento può riferirsi allo svolgersi del confronto oppure alla struttura finale delle premesse e della conclusione, e le due critiche richiedono risposte differenti. Separare i due piani rende più precisa ogni obiezione.
-deep_from: idea
+  subject: Schema di un argomento con obiezioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.046Z

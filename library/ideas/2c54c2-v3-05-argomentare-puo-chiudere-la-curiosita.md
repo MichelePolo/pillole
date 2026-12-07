@@ -22,6 +22,8 @@ image_subjects:
   - it:Argomentazione
   - en:Argumentation
   - it:Libro
+deep: Quando si sostiene una tesi, la domanda sembra avere già una risposta, e la curiosità si ferma lì. Lasciare che siano le lettere e le parole del padre a suggerire le conclusioni cambia il ruolo del lettore, che diventa chi ragiona e non chi riceve un verdetto. Ne deriva che il libro può arrivare a esiti diversi da quelli sperati dall'autrice.
+deep_from: idea
 image:
   key: 6839222dc49024dd15592a78.webp
   w: 800
@@ -30,9 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png
   article: en:Argument
-  subject: Argomento (filosofia)
-deep: Quando si sostiene una tesi, la domanda sembra avere già una risposta, e la curiosità si ferma lì. Lasciare che siano le lettere e le parole del padre a suggerire le conclusioni cambia il ruolo del lettore, che diventa chi ragiona e non chi riceve un verdetto. Ne deriva che il libro può arrivare a esiti diversi da quelli sperati dall'autrice.
-deep_from: idea
+  subject: Schema di un argomento con obiezioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.211Z

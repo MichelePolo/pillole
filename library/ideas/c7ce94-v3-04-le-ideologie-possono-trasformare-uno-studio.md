@@ -24,6 +24,8 @@ image_subjects:
   - en:Kokugaku
   - en:Meiji Restoration
   - en:Nihonjinron
+deep: "Il kokugaku non cambiò natura quando lo Stato lo adottò: cambiò il ruolo che gli veniva assegnato. Dopo il 1945 la parte imperiale fu tolta, ma l'idea di un'unicità giapponese restò disponibile e riapparve in forme più leggere. Uno studio può presentarsi come neutro e portare con sé le premesse del potere che lo ha usato."
+deep_from: idea
 image:
   key: 2eda9717cb6559add2cc9e24.webp
   w: 800
@@ -35,9 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.17
-  subject: Rinnovamento Meiji
-deep: "Il kokugaku non cambiò natura quando lo Stato lo adottò: cambiò il ruolo che gli veniva assegnato. Dopo il 1945 la parte imperiale fu tolta, ma l'idea di un'unicità giapponese restò disponibile e riapparve in forme più leggere. Uno studio può presentarsi come neutro e portare con sé le premesse del potere che lo ha usato."
-deep_from: idea
+  subject: Imperatore Meiji
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.271Z

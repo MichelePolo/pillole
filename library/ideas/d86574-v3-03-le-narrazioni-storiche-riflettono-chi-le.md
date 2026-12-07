@@ -23,6 +23,8 @@ image_subjects:
   - en:Varner–Hogg Plantation State Historic Site
   - it:Piantagione
   - it:Schiavitù negli Stati Uniti d'America
+deep: "Una casa restaurata è anche una scelta su quali vite meritano spazio nel racconto. Quando la storia della schiavitù viene omessa, chi visita riceve un'immagine della piantagione priva di chi vi lavorava, anche se chi restaura aveva domande su quel tema. Lo storico Lonn Taylor indica la convinzione sbagliata alla base della scelta: l'idea che quella storia non riguardasse gli afroamericani. Il restauro diventa così una lente selettiva."
+deep_from: idea
 image:
   key: 254e9faaf74659439445ed87.webp
   w: 800
@@ -31,9 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:VarnerHoggHouse_(1_of_1).jpg
   article: en:Varner–Hogg Plantation State Historic Site
-  subject: Varner–Hogg Plantation State Historic Site
-deep: "Una casa restaurata è anche una scelta su quali vite meritano spazio nel racconto. Quando la storia della schiavitù viene omessa, chi visita riceve un'immagine della piantagione priva di chi vi lavorava, anche se chi restaura aveva domande su quel tema. Lo storico Lonn Taylor indica la convinzione sbagliata alla base della scelta: l'idea che quella storia non riguardasse gli afroamericani. Il restauro diventa così una lente selettiva."
-deep_from: idea
+  subject: Casa della piantagione Varner-Hogg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

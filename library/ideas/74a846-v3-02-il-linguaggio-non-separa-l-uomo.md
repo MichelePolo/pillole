@@ -24,6 +24,8 @@ image_subjects:
   - it:L'uomo macchina
   - en:Julien Offray de La Mettrie
   - it:René Descartes
+deep: La questione riguarda il criterio con cui si traccia il confine tra umano e animale. Se il linguaggio dipende da organi come la bocca e la lingua, la differenza sarebbe di grado e non di natura, e una capacità comunicativa potrebbe comparire anche in altre specie. Una conseguenza di questo è che la parola smette di bastare a separare due mondi, perché il problema si sposta dalla sostanza dell'anima alla meccanica del corpo e all'addestramento.
+deep_from: idea
 image:
   key: 72a06f61e5f14b80df2efc21.webp
   w: 565
@@ -36,8 +38,7 @@ image:
     x: 0.43
     y: 0.42
   subject: Julien Offray de La Mettrie
-deep: La questione riguarda il criterio con cui si traccia il confine tra umano e animale. Se il linguaggio dipende da organi come la bocca e la lingua, la differenza sarebbe di grado e non di natura, e una capacità comunicativa potrebbe comparire anche in altre specie. Una conseguenza di questo è che la parola smette di bastare a separare due mondi, perché il problema si sposta dalla sostanza dell'anima alla meccanica del corpo e all'addestramento.
-deep_from: idea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.052Z
