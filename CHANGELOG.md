@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.8](https://github.com/MichelePolo/pillole/compare/v0.2.7...v0.2.8) (2026-12-07)
+
+
+### Features
+
+* **pipeline:** «In profondità» per ogni idea (prompt v6 e npm run deep) ([#113](https://github.com/MichelePolo/pillole/issues/113)) ([7a333d6](https://github.com/MichelePolo/pillole/commit/7a333d6e96309605e18f66ffeac895f40798cb68))
+
 ## [0.2.7](https://github.com/MichelePolo/pillole/compare/v0.2.6...v0.2.7) (2026-12-07)
 
 
