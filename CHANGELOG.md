@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6](https://github.com/MichelePolo/pillole/compare/v0.2.5...v0.2.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **immagini:** «Autore sconosciuto» senza parole incollate né ripetizioni ([#107](https://github.com/MichelePolo/pillole/issues/107)) ([017cc0f](https://github.com/MichelePolo/pillole/commit/017cc0ff336a629d4c4d5e174b8de4f79e40796c))
+
 ## [0.2.5](https://github.com/MichelePolo/pillole/compare/v0.2.4...v0.2.5) (2026-12-06)
 
 
