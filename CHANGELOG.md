@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/MichelePolo/pillole/compare/v0.2.6...v0.2.7) (2026-12-07)
+
+
+### Features
+
+* **immagini:** il soggetto di ogni immagine, dal titolo della voce di Wikipedia ([#111](https://github.com/MichelePolo/pillole/issues/111)) ([a69c579](https://github.com/MichelePolo/pillole/commit/a69c579dfe2b95e3f52705d16916d75c2a2e48b2))
+
 ## [0.2.6](https://github.com/MichelePolo/pillole/compare/v0.2.5...v0.2.6) (2026-12-07)
 
 
