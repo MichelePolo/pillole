@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aveu_Ren%C3%A9_3.jpg
   article: it:Filologia
+  subject: Filologia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

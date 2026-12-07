@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.47
     y: 0.39
+  subject: Charlie Chaplin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kirchhofer_Wahrheit_und_Dichtung_019.jpg
   article: en:Marginalia
+  subject: Marginalia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.130Z

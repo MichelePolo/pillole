@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.36
     y: 0.23
+  subject: Carrie (romanzo)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.963Z

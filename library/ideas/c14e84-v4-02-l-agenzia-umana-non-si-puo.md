@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.46
     y: 0.52
+  subject: Simon Willison
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.267Z

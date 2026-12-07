@@ -31,6 +31,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Puerto_Narinno-Amazonas-Colombia.jpg
   article: en:Puerto Nariño
+  subject: Puerto Nariño
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.321Z

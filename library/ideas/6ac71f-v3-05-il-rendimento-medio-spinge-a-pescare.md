@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Average_and_marginal_product_curves_small.png
   article: en:Marginal product
+  subject: Produttività marginale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.700Z

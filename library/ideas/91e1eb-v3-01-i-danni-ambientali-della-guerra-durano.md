@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Verdun_and_Vincinity_-_Map.jpg
   article: it:Battaglia di Verdun
+  subject: Battaglia di Verdun
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.195Z

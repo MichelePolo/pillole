@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG
   article: it:Filosofia dello sport
+  subject: Filosofia dello sport
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.212Z

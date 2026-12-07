@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
   article: en:Automation
+  subject: Automazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.660Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.45
     y: 0.45
+  subject: Alois Hába
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

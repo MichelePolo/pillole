@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Phaedrus_Fabulist_1745_engraving.jpg
   article: it:Fedro
+  subject: Fedro
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z

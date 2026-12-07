@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin,_Hunterian_Museum,_Glasgow.jpg
   article: en:Piezoelectricity
+  subject: Piezoelettricità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.243Z

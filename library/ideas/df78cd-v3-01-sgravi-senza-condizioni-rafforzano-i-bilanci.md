@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Banca_d%27Italia_-_panoramio_(2).jpg
   article: it:Banca d'Italia
+  subject: Banca d'Italia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.165Z

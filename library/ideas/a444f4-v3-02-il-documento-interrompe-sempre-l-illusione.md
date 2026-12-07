@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.43
     y: 0.33
+  subject: Sandra Hüller
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.384Z

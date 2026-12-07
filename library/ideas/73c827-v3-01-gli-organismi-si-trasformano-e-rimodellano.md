@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.53
     y: 0.39
+  subject: Jean-Baptiste de Lamarck
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.541Z

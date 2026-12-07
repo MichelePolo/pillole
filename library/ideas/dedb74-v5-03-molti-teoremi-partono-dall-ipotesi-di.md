@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PrimeDuality.svg
   article: it:Ipotesi di Riemann
   bg: "#ffffff"
+  subject: Ipotesi di Riemann
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.435Z

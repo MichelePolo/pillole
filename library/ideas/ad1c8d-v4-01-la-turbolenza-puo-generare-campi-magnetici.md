@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lightning3.jpg
   article: en:Plasma (physics)
+  subject: Plasma (fisica)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

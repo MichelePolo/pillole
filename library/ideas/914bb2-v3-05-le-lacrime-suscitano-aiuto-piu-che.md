@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.56
     y: 0.29
+  subject: Empatia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.909Z

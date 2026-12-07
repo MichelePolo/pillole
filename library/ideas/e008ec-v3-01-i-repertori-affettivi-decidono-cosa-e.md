@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.51
     y: 0.47
+  subject: Emozione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

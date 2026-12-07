@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.4
     y: 0.21
+  subject: Bell hooks
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.295Z

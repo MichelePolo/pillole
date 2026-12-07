@@ -31,6 +31,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Carbon_intensity_electricity,_World,_2024_(cropped).svg
   article: en:Emission intensity
+  subject: Fattore di emissione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.799Z

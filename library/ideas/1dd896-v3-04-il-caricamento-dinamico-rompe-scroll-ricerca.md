@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg
   article: en:Infinite scrolling
   bg: "#000000"
+  subject: Infinite scrolling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.476Z

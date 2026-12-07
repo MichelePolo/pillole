@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Single-vs-multi-site.png
   article: it:Single-page application
+  subject: Single-page application
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.475Z

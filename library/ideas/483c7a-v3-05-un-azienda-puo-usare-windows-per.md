@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Microsoft_Windows_7_(5127).jpg
   article: it:Microsoft Windows
+  subject: Microsoft Windows
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.374Z

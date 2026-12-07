@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:3SAT_reduced_too_VC.svg
   article: en:Reduction (complexity)
+  subject: Reduction (complexity)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.645Z

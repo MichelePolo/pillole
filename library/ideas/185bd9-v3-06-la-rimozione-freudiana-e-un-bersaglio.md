@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.59
     y: 0.42
+  subject: Elizabeth Loftus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.155Z

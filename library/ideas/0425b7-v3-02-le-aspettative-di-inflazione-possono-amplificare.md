@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tasso_di_crescita_annuo_dell%27inflazione.png
   article: it:Inflazione
+  subject: Inflazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.043Z

@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Marrakech,_Morocco_(5421595453)_(5).jpg
   article: en:Marrakesh
+  subject: Marrakech
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.602Z

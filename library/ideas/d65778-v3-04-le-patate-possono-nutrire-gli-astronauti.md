@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Mannheim.jpg
   article: it:Solanum tuberosum
+  subject: Solanum tuberosum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.116Z

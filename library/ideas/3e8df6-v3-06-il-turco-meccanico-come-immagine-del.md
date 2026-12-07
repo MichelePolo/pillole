@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg
   article: it:Amazon Mechanical Turk
+  subject: Amazon Mechanical Turk
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.102Z

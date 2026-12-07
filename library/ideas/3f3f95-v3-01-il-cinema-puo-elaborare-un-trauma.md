@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_089-CHILI.jpeg
   article: en:List of Chilean coups d'état
+  subject: List of Chilean coups d'état
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.881Z

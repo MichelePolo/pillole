@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_4_novembre_2001_(Venice).JPG
   article: it:Turismo
+  subject: Turismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.569Z

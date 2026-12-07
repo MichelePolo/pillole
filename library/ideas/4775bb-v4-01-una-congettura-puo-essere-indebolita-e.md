@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis
+  subject: Ipotesi di Riemann
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

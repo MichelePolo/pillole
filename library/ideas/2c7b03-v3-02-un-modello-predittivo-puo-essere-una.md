@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Photograph-by-mikeCaiChen.jpg
   article: en:Brain–computer interface
+  subject: Interfaccia neurale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.353Z

@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Deccan,_India.png
   article: en:Deccan Plateau
+  subject: Altopiano del Deccan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

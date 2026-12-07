@@ -28,6 +28,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_11.JPG
   article: it:Stonehenge
+  subject: Stonehenge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.473Z

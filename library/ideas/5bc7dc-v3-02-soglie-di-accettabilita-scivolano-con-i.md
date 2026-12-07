@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Shifting_baseline_syndrome_chart_example.png
   article: en:Shifting baseline
+  subject: Shifting baseline
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.671Z

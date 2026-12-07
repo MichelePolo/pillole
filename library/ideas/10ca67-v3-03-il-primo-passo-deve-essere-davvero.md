@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg
   article: en:Procrastination
   bg: "#a3673c"
+  subject: Procrastinazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.846Z

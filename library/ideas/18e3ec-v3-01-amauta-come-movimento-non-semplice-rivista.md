@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.65
     y: 0.4
+  subject: José Carlos Mariátegui
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.220Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:BrennendeOelquellenKuwait1991.jpg
   article: en:Environmental impact of war
+  subject: Impatto ambientale della guerra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.258Z

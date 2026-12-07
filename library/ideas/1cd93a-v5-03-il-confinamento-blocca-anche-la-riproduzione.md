@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Ferndell_griffith_park.jpg
   article: en:Griffith Park
+  subject: Griffith Park
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.414Z

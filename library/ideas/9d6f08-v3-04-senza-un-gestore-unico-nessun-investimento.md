@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Comparing_the_natural_and_urban_water_cycle_and_streetscapes_in_conventional_and_Blue-Green_Cities.png
   article: en:Integrated urban water management
+  subject: Servizio idrico integrato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.359Z

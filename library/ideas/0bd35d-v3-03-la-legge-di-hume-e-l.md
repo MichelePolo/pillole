@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.5
     y: 0.31
+  subject: Legge di Hume
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.921Z

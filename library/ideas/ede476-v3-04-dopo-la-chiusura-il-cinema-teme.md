@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.6
     y: 0.36
+  subject: Ronald Reagan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.851Z

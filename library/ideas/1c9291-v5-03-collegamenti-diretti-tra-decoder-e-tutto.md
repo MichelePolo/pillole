@@ -35,6 +35,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
+  subject: Attention (machine learning)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.422Z

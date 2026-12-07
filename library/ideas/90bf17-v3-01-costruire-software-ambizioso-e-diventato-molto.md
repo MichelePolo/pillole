@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Rust_programming_language_black_logo.svg
   article: en:Rust (programming language)
+  subject: Rust (linguaggio di programmazione)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.613Z

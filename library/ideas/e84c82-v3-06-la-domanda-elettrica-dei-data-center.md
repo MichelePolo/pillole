@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centrale_Eolica_Frigento.jpg
   article: it:Energia eolica
+  subject: Energia eolica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.418Z

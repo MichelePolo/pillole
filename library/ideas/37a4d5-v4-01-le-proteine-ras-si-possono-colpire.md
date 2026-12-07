@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Illu_pancrease-IT.png
   article: it:Tumore del pancreas
   bg: "#ffffff"
+  subject: Tumore del pancreas
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.320Z

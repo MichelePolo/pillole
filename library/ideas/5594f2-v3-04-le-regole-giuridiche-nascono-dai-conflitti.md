@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_SS_American_Star_on_the_shore_of_Fuerteventura.jpg
   article: en:Shipwreck
+  subject: Relitto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.032Z

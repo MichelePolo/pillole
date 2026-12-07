@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Flushing_Meadows_May_2024_64.jpg
   article: en:Queens
+  subject: Queens
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.251Z

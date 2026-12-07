@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.56
     y: 0.35
+  subject: James Joyce
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.579Z

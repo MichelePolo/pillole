@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:4chan_logo.svg
   article: en:4chan
+  subject: 4chan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.946Z

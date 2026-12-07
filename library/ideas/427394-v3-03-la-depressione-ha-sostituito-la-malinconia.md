@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:At_Eternity%27s_Gate_-_Vincent_Van_Gogh.jpg
   article: it:Disturbo depressivo
+  subject: Disturbo depressivo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.990Z

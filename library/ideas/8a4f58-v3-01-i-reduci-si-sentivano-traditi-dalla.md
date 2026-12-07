@@ -29,6 +29,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:CivilWarUSAColl.png
   article: it:Guerra civile americana
+  subject: Guerra civile americana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.000Z

@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Bubblesort-edited-color.svg
   article: en:Bubble sort
+  subject: Bubble sort
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.397Z

@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg
   article: en:Phobos (moon)
   bg: "#000000"
+  subject: Fobos (astronomia)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.199Z

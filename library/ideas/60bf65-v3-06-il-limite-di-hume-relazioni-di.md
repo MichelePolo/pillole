@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.49
     y: 0.33
+  subject: David Hume
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.371Z

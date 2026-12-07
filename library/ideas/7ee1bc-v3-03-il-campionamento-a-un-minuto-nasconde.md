@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
   article: en:Cache (computing)
+  subject: Cache
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.262Z

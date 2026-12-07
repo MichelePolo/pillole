@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Mayamap.png
   article: en:Maya civilization
+  subject: Maya
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.752Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg
   article: it:Piazza San Marco
+  subject: Piazza San Marco
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

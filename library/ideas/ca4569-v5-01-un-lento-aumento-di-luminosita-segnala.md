@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:V838_Mon_HST.jpg
   article: en:Luminous red nova
   bg: "#121113"
+  subject: Nova rossa luminosa
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.588Z

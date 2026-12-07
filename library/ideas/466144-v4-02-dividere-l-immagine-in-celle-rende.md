@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg
   article: en:You Only Look Once
+  subject: You Only Look Once
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.970Z

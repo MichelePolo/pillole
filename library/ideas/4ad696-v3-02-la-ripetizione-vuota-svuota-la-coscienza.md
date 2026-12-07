@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.49
     y: 0.41
+  subject: Walter Benjamin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.201Z

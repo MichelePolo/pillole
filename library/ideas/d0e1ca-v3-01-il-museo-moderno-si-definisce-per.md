@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Uffizi_Gallery,_Florence.jpg
   article: it:Museo
+  subject: Museo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.434Z

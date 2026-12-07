@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.65
     y: 0.09
+  subject: Partito Operaio Belga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.081Z

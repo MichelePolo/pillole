@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Social_networking_services.jpg
   article: en:Social networking service
+  subject: Social network
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.954Z

@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.39
     y: 0.35
+  subject: Edward Hopper
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.944Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NSA_DIANA_one_time_pad.tiff
   article: en:One-time pad
+  subject: Cifrario di Vernam
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.227Z

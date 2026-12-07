@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.58
     y: 0.5
+  subject: Luna
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.117Z

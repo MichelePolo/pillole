@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dehesa_cabaneros.jpg
   article: en:Cabañeros National Park
+  subject: Parco nazionale di Cabañeros
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.430Z

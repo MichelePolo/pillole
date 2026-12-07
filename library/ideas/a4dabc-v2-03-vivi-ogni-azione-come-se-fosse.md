@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.52
     y: 0.22
+  subject: Marco Aurelio
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

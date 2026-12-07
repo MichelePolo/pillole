@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gray726-Brodman-prefrontal.svg
   article: en:Prefrontal cortex
   bg: "#ffffff"
+  subject: Corteccia prefrontale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.704Z

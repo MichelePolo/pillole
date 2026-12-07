@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comet_Diagram_text_stripped.png
   article: it:Cometa
   bg: "#000000"
+  subject: Cometa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.090Z

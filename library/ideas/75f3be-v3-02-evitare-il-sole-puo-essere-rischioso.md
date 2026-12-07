@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg
   article: en:Sunlight
+  subject: Sunlight
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.894Z

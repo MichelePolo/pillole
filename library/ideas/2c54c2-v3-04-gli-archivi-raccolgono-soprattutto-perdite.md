@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Fondos_archivo.jpg
   article: it:Archivio
+  subject: Archivio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.210Z

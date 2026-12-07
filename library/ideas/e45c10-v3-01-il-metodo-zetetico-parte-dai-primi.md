@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flat_earth.png
   article: en:Modern flat Earth beliefs
+  subject: Modern flat Earth beliefs
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

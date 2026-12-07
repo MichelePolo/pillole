@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:X-ray_of_hand,_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg
   article: en:Artificial intelligence in healthcare
+  subject: Intelligenza artificiale nel settore sanitario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

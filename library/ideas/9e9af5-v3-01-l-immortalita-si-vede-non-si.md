@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.19
+  subject: Foglie d'erba
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

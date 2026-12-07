@@ -34,6 +34,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Anna_Magdalena_Bach.jpg
   article: it:Anna Magdalena Bach
+  subject: Anna Magdalena Bach
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.578Z

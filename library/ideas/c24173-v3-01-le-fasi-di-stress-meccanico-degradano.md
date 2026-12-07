@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Perovskite_solar_cell.jpg
   article: en:Perovskite solar cell
+  subject: Cella fotovoltaica perovskitica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.290Z

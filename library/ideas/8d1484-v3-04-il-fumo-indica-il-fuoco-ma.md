@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Ognisko_ubt_0126.jpeg
   article: en:Smoke
+  subject: Fumo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.960Z

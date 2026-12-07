@@ -32,6 +32,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg
   article: it:Macchina di Anticitera
+  subject: Macchina di Anticitera
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.828Z

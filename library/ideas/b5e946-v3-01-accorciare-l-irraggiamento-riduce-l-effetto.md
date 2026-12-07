@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Orsay_proton_therapy_dsc04460.jpg
   article: it:Terapia adronica
+  subject: Terapia adronica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.450Z

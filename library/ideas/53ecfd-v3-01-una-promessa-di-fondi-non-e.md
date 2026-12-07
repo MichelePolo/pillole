@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:ParisAgreement.svg
   article: en:Paris Agreement
+  subject: Accordo di Parigi (2015)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.449Z

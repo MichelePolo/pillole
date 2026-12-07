@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.34
     y: 0.27
+  subject: Matematica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.531Z

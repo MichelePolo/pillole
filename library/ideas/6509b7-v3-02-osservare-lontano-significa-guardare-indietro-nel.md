@@ -29,6 +29,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg
   article: en:Quasar
+  subject: Quasar
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.340Z

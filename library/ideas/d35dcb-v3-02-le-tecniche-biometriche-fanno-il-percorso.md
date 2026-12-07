@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Fingerprint_detail_on_male_finger_in_T%C5%99eb%C3%AD%C4%8D,_T%C5%99eb%C3%AD%C4%8D_District.jpg
   article: it:Impronta digitale
+  subject: Impronta digitale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.578Z

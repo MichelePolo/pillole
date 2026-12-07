@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wallpaper_group-p2-3.jpg
   article: en:Invariant (mathematics)
+  subject: Invarianza (matematica)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.251Z

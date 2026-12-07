@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.52
     y: 0.21
+  subject: Constance Jones
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.162Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature.svg
   article: it:Riscaldamento globale
+  subject: Riscaldamento globale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.442Z

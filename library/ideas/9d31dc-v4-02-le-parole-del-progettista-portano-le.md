@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:ADI_Design_Museum.jpg
   article: en:ADI Design Museum
+  subject: ADI Design Museum
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.945Z

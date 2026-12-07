@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.29
     y: 0.18
+  subject: Gioco
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg
   article: en:Donkey
+  subject: Equus africanus asinus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.708Z

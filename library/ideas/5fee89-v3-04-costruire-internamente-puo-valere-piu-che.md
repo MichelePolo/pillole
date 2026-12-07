@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Outsourcing.png
   article: en:Outsourcing
   bg: "#ffffff"
+  subject: Esternalizzazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.438Z

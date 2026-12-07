@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:ReLU_and_GELU.svg
   article: en:Rectified linear unit
+  subject: Rettificatore (reti neurali)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.812Z

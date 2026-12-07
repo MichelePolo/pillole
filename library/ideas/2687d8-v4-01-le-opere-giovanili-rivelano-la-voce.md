@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Beethoven_opus_101_manuscript.jpg
   article: en:Piano sonata
+  subject: Sonata per pianoforte
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.202Z

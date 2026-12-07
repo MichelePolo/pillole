@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg
   article: en:Athens
+  subject: Atene
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.047Z

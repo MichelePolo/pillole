@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:PhasesOfLifeCycleAnalysis.png
   article: en:Life-cycle assessment
+  subject: Analisi del ciclo di vita
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.318Z

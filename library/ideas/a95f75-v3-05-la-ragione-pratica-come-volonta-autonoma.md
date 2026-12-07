@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.46
     y: 0.3
+  subject: Immanuel Kant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.588Z

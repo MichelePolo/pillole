@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_of_simple_undirected_graph_3.svg
   article: en:Graph theory
   bg: "#ffffff"
+  subject: Teoria dei grafi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

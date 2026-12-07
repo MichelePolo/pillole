@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Anableps_anableps_D%C3%A9grad_des_Cannes_French_Guiana_2013.jpg
   article: en:Four-eyed fish
   bg: "#a79170"
+  subject: Four-eyed fish
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.329Z

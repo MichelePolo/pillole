@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Grand_Army_of_the_Republic_medal.svg
   article: en:Grand Army of the Republic
+  subject: Grand Army of the Republic
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.005Z

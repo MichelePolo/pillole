@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Infinite_regress_of_homunculus.svg
   article: en:Infinite regress
+  subject: Regressus in infinitum
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.256Z

@@ -34,6 +34,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Singapore_Yellow_Pages_2.jpg
   article: en:Telephone directory
+  subject: Elenco telefonico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.668Z

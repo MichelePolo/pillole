@@ -29,6 +29,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:De_Greeff_Hospice_House.jpg
   article: en:Hospice
+  subject: Hospice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

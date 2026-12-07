@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.45
     y: 0.54
+  subject: Terre rare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.945Z

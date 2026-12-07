@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Final_stem_cell_differentiation_(1).svg
   article: en:Cellular differentiation
   bg: "#ffffff"
+  subject: Differenziazione cellulare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.106Z

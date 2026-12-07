@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ripa_-_Iconologie_-_1643_-_p._107-_memoire.jpg
   article: it:Memoria
+  subject: Memoria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.393Z

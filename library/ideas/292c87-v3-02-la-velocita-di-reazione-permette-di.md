@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:SN2018gv.gif
   article: en:Time-domain astronomy
+  subject: Time-domain astronomy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.606Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:High_Speed_Railroad_Map_of_Europe.svg
   article: it:Alta velocità ferroviaria
+  subject: Alta velocità ferroviaria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.105Z

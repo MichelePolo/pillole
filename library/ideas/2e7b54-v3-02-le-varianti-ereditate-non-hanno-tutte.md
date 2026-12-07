@@ -31,6 +31,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Human_genome_to_genes-it.png
   article: it:Genoma umano
+  subject: Genoma umano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

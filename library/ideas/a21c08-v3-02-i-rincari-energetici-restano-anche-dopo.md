@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:World_inflation_rate.png
   article: en:Inflation
   bg: "#ffffff"
+  subject: Inflazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
   article: en:Gold
+  subject: Oro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.998Z

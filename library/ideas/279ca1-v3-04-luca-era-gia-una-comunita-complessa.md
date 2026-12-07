@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Phylogenetic_Tree_of_Life.png
   article: en:Last universal common ancestor
+  subject: Ultimo antenato comune universale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

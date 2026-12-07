@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Danionella_priapus_(cropped).jpg
   article: en:Danionella
   bg: "#000000"
+  subject: Danionella
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.431Z

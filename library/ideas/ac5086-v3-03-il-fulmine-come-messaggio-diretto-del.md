@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:004_2018_05_14_Extremes_Wetter.jpg
   article: it:Fulmine
+  subject: Fulmine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.519Z

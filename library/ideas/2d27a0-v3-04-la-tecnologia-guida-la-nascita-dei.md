@@ -36,6 +36,7 @@ image:
   focus:
     x: 0.61
     y: 0.28
+  subject: Jimi Hendrix
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.036Z

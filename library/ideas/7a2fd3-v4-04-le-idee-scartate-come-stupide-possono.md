@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg
   article: en:Brainstorming
+  subject: Brainstorming
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.134Z

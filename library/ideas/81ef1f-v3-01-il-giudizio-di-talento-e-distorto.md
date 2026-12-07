@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.72
     y: 0.22
+  subject: Talent scout
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.640Z

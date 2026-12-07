@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:4QYZ.png
   article: en:CRISPR
   bg: "#ffffff"
+  subject: CRISPR
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.238Z

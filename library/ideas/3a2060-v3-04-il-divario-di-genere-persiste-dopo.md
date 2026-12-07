@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Autism-stacking-cans_2nd_edit.jpg
   article: en:Autism
+  subject: Autismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.381Z

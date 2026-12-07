@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ESO_Centaurus_A_LABOCA.jpg
   article: it:Getto relativistico
   bg: "#080809"
+  subject: Getto relativistico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.647Z

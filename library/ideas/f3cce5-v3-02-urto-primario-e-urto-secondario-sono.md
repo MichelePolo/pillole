@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Vehicle_crash_test_at_the_General_Motors_Vehicle_Safety_and_crash_Worthiness_Laboratory.jpg
   article: it:Crash test
+  subject: Crash test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.389Z

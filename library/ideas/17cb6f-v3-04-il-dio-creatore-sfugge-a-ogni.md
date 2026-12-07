@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Aristotle_Categoriae_page_1.png
   article: it:Categorie (Aristotele)
   bg: "#ffffff"
+  subject: Categorie (Aristotele)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.991Z

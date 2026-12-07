@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg
   article: en:Noise pollution
+  subject: Inquinamento acustico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.639Z

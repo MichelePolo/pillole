@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:USN16mmSoundtrack.jpg
   article: it:Colonna sonora
+  subject: Colonna sonora
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.581Z

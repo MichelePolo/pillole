@@ -29,6 +29,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Clinton_Monument_Brookwood_2016.jpg
   article: en:Brookwood Cemetery
+  subject: Brookwood Cemetery
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

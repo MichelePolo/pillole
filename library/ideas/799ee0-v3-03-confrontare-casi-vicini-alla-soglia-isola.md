@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:McCrary_(2008)_Density_Test_on_Data_from_Lee,_Moretti,_and_Butler_(2004).png
   article: it:Disegni con regressione discontinua
   bg: "#ffffff"
+  subject: Disegni con regressione discontinua
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

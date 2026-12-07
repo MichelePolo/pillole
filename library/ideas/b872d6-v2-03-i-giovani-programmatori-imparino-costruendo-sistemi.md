@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
   article: it:Programmazione (informatica)
+  subject: Programmazione (informatica)
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.116Z

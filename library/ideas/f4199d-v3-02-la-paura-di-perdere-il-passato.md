@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Soc_Antiq_2010.JPG
   article: en:Society of Antiquaries of London
+  subject: Society of Antiquaries of London
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

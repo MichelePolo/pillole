@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Lute_(by_Princess_Ruto,_2013-02-11).jpg
   article: en:Lute
+  subject: Liuto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.383Z

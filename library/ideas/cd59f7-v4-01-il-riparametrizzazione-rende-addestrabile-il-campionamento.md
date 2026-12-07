@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:VAE_Basic.png
   article: en:Variational autoencoder
   bg: "#ffffff"
+  subject: Variational autoencoder
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.276Z

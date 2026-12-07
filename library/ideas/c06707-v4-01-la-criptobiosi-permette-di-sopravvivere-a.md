@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png
   article: it:Tardigrada
   bg: "#ffffff"
+  subject: Tardigrada
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.244Z

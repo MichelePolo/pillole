@@ -29,6 +29,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Electricity_pylons,_Ukraine_62.jpg
   article: en:Electric power distribution
+  subject: Distribuzione di energia elettrica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

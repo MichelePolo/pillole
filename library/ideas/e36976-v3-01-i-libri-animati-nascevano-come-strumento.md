@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.79
     y: 0.17
+  subject: Libro animato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.807Z

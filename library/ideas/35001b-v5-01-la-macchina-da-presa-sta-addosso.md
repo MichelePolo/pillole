@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.36
     y: 0.12
+  subject: Steadicam
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.274Z

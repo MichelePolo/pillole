@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
   article: it:Rete elettrica
+  subject: Rete elettrica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.799Z

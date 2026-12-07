@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 1.0
   page: https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Tierra_del_Fuego.jpg
   article: it:Costruzione di nicchia
+  subject: Costruzione di nicchia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.542Z

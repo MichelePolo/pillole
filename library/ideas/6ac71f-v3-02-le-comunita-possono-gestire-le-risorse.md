@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.5
     y: 0.39
+  subject: Elinor Ostrom
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.698Z

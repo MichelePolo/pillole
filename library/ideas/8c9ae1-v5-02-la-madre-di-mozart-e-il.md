@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.48
     y: 0.34
+  subject: Anna Maria Pertl
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.578Z

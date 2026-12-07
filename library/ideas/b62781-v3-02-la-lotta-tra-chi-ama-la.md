@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.45
     y: 0.44
+  subject: Bertrando Spaventa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

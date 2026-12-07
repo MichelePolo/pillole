@@ -31,6 +31,7 @@ image:
   focus:
     x: 0.71
     y: 0.53
+  subject: Metodo del consenso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.477Z

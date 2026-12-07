@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Church_Theotokos_Gorgoepikoos_and_Agios_Eleytherios_Athens,_Greece.jpg
   article: en:Little Metropolis
+  subject: Panagía Gorgoepíkoös
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.048Z

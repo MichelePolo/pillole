@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.69
     y: 0.57
+  subject: Wayang Kulit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

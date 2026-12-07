@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Formative_vs_Summative_Assessments.png
   article: en:Formative assessment
   bg: "#e7e7e7"
+  subject: Formative assessment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.546Z

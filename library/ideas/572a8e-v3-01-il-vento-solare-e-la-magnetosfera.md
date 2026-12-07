@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cusp-animation.gif
   article: en:Magnetosphere
+  subject: Magnetosfera
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.078Z

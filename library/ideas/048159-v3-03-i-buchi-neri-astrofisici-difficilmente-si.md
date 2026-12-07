@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ergosphere_and_event_horizon_of_a_rotating_black_hole_(no_animation).gif
   article: en:Kerr metric
+  subject: Metrica di Kerr
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.460Z

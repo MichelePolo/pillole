@@ -29,6 +29,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg
   article: en:Sponge (tool)
   bg: "#ffffff"
+  subject: Spugna (oggetto)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.080Z

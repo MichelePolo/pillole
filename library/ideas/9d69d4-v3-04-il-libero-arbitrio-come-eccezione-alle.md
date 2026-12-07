@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Critique_of_Practical_Reason_(German_edition).jpg
   article: it:Critica della ragion pratica
+  subject: Critica della ragion pratica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.132Z

@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lights_of_Old_Broadway_(1925)_Handschiegl_color.jpg
   article: en:Film colorization
+  subject: Colorizzazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.172Z

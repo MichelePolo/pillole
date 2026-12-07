@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Coral_Reef_in_the_Red_Sea.JPG
   article: it:Barriera corallina
+  subject: Barriera corallina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.576Z

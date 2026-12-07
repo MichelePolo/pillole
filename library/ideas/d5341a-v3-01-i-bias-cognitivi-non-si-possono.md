@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Relation_between_Bias,_habit_and_convention.png
   article: it:Bias cognitivo
   bg: "#ffffff"
+  subject: Bias cognitivo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.664Z

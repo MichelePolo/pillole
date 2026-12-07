@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Paul_Signac_Femmes_au_puits_1892.jpg
   article: it:Pozzo
+  subject: Pozzo
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.149Z

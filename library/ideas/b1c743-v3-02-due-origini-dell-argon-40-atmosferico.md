@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Mysterious_Case_of_the_Disappearing_Dust.jpg
   article: en:Formation and evolution of the Solar System
+  subject: Formazione ed evoluzione del sistema solare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.213Z

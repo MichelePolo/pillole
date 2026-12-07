@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Milgram_experiment_v2.svg
   article: en:Milgram experiment
+  subject: Esperimento di Milgram
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

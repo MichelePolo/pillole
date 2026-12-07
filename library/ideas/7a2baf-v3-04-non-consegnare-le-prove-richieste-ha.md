@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg
   article: en:Court
+  subject: Organo giurisdizionale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.736Z

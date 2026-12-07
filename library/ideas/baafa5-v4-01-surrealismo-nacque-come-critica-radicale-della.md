@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:%22BrainChain%22_Willem_den_Broeder_2001_.png
   article: it:Surrealismo
+  subject: Surrealismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.194Z

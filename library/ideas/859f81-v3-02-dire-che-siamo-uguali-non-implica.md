@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Agora_and_Acropolis_(%CE%91%CE%B3%CF%8C%CF%81%CE%B1_%CE%BA%CE%B1%CE%B9_%CE%91%CE%BA%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7).jpg
   article: it:Democrazia ateniese
+  subject: Democrazia ateniese
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.392Z

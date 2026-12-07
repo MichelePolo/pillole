@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:HarrisCoJuvenileDetentionCenter.JPG
   article: en:Youth detention center
+  subject: Carcere minorile
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.464Z

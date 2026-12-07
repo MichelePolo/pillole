@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.5
     y: 0.27
+  subject: Terry Riley
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.176Z

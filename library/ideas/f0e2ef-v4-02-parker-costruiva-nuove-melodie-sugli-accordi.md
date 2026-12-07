@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.5
     y: 0.33
+  subject: Charlie Parker
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.959Z

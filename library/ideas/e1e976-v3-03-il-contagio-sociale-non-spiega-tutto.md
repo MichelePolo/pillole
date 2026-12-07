@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg
   article: en:Transgender
+  subject: Transgender
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

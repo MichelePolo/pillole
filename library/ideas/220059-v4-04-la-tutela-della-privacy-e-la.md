@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg
   article: it:Privacy
+  subject: Privacy
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

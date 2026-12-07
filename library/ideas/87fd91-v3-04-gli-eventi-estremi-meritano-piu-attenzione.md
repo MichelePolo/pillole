@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.44
     y: 0.32
+  subject: Martin Weitzman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.885Z

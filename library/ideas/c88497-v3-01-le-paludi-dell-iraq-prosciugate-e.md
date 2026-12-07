@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Chibaish_Marches,_Iraq_-_An_Nasiriyah.jpg
   article: en:Mesopotamian Marshes
+  subject: Palude salata alluvionale del Tigri e dell'Eufrate
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.952Z

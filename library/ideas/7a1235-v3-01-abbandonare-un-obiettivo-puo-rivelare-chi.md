@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Failure_is_not_a_crime._Sign_on_Leh-Nubra_road.2010.jpg
   article: en:Failure
+  subject: Failure
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.855Z

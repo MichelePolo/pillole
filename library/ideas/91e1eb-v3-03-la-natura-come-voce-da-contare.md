@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg
   article: it:Ecocidio
+  subject: Ecocidio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.197Z

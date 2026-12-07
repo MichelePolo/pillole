@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sortieusinelumiere.jpg
   article: it:Cortometraggio
+  subject: Cortometraggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.927Z

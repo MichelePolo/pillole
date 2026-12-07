@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg
   article: it:Amore
+  subject: Amore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.707Z

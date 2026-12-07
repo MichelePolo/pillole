@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
   article: en:Messier 87
   bg: "#0d0e0e"
+  subject: Galassia Virgo A
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.408Z

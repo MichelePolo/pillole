@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg
   article: en:Multi-armed bandit
+  subject: Multi-armed bandit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.927Z

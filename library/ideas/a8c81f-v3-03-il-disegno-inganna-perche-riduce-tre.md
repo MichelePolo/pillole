@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WaterScrewPerpetualMotion.png
   article: en:Perpetual motion
+  subject: Moto perpetuo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.868Z

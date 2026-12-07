@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Rocky_Flats_Site_in_July_1995_Prior_to_Final_Cleanup.jpg
   article: en:Rocky Flats Plant
+  subject: Rocky Flats Plant
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.331Z

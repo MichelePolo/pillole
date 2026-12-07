@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
   article: en:Kessler syndrome
   bg: "#000000"
+  subject: Sindrome di Kessler
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.670Z

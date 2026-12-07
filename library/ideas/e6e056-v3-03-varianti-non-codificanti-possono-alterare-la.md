@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Regulation_of_gene_expression_by_steroid_hormone_receptor.svg
   article: en:Regulation of gene expression
+  subject: Regolazione genica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.310Z

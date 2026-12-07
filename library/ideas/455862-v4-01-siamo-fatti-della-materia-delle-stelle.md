@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Nuclear_energy_generation.svg
   article: en:Stellar nucleosynthesis
   bg: "#ffffff"
+  subject: Nucleosintesi stellare
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.399Z

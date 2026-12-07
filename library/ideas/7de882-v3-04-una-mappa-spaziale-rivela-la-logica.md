@@ -31,6 +31,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:NFDI4BIOIMAGE_Calendar_Cover_2025.png
   article: en:Spatial transcriptomics
+  subject: Trascrittomica spaziale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.049Z

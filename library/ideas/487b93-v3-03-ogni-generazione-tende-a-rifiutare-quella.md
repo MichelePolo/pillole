@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cahiers_du_Cin%C3%A9ma_logo.svg
   article: it:Cahiers du cinéma
+  subject: Cahiers du cinéma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

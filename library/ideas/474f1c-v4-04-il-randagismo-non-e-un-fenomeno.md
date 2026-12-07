@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:1saved_by_Ravi_Gill.jpg
   article: en:Free-ranging dog
+  subject: Free-ranging dog
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

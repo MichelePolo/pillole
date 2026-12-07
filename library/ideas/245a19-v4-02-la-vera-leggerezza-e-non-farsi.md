@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.46
     y: 0.49
+  subject: Pier Paolo Pasolini
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.347Z

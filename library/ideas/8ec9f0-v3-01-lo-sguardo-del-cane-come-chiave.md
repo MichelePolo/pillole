@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.44
     y: 0.27
+  subject: Paolo Veronese
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.697Z

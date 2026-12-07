@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Comparison_of_graphical_projections.svg
   article: en:Perspective (graphical)
+  subject: Prospettiva
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.374Z

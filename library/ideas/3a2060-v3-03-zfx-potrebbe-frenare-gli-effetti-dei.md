@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Protein_ZFX_PDB_5znf.png
   article: en:ZFX
   bg: "#ffffff"
+  subject: ZFX
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.380Z

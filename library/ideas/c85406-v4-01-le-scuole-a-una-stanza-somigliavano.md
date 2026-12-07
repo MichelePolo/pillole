@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._The_general_attitude_in_this_community_about_education_is_that_every_child_shou_._._._-_NARA_-_522410.jpg
   article: en:One-room school
+  subject: One-room school
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.269Z

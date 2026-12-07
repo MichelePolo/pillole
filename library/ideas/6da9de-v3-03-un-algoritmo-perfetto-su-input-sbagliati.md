@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Illustration_of_the_Vehicle_Routing_Problem.svg
   article: en:Vehicle routing problem
+  subject: Vehicle routing problem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.676Z

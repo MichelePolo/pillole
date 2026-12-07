@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg
   article: it:Canto di Natale
+  subject: Canto di Natale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.190Z

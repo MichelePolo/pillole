@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.6
     y: 0.33
+  subject: Éliane Radigue
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.401Z

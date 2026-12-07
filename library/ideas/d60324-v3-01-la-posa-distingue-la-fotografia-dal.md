@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Camera_Lucida_in_use_drawing_small_figurine.jpg
   article: en:Camera lucida
+  subject: Camera lucida
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.133Z

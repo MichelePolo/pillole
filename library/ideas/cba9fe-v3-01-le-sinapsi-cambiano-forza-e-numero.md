@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Synaptic_Plasticity_Rule.png
   article: en:Synaptic plasticity
   bg: "#ffffff"
+  subject: Plasticità sinaptica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:42.391Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Colecovision_(2788990269)_(2).jpg
   article: it:Videogioco
+  subject: Videogioco
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

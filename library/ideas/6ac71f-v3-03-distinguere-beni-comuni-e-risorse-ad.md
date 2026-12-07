@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Vissersboot_op_de_Waddenzee_2021_4.jpg
   article: en:Common-pool resource
+  subject: Common-pool resource
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.699Z

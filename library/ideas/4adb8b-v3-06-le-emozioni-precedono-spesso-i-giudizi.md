@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Ventromedial_prefrontal_cortex.png
   article: en:Ventromedial prefrontal cortex
+  subject: Corteccia prefrontale ventromediale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.382Z

@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.5
     y: 0.51
+  subject: Apprendimento
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.335Z

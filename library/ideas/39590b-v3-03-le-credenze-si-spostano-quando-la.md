@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_Henrique_Alvim_Corr%C3%AAa,_original_graphic_15.jpg
   article: en:Mars in fiction
+  subject: Marte nella fantascienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.113Z

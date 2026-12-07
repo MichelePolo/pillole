@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europeabove.jpg
   article: en:Memorial to the Murdered Jews of Europe
+  subject: Memoriale per gli ebrei assassinati d'Europa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

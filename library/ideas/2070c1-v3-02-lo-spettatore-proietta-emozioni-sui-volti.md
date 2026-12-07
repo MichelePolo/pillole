@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.49
     y: 0.54
+  subject: Mimica facciale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:30.331Z

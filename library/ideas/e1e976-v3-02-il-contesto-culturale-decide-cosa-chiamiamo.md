@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dance_at_Molenbeek.jpg
   article: en:Mass psychogenic illness
+  subject: Mass psychogenic illness
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.633Z

@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Cloth_embroidered_by_a_schizophrenia_sufferer.jpg
   article: it:Schizofrenia
+  subject: Schizofrenia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.856Z

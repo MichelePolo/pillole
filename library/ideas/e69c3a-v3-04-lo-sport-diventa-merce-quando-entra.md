@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centre_Court.jpg
   article: it:Tennis
+  subject: Tennis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Misophonie_Abgrenzung.svg
   article: it:Misofonia
   bg: "#ffffff"
+  subject: Misofonia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.462Z

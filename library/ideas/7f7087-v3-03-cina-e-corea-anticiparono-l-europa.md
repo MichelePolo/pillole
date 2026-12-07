@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Beijing.Musee_imprimerie.caracteres_mobiles.Bisheng.jpg
   article: en:Bi Sheng
+  subject: Bi Sheng
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

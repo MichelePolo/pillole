@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.39
     y: 0.56
+  subject: Autodeterminazione dei popoli
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.159Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg
   article: en:Self-driving car
+  subject: Autovettura autonoma
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.947Z

@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.51
     y: 0.46
+  subject: Walt Disney
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

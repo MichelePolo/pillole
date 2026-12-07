@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SOFIA_2.5M_Primary_Mirror.jpg
   article: en:Reflecting telescope
+  subject: Telescopio riflettore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.130Z

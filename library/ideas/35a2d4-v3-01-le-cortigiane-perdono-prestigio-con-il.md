@@ -32,6 +32,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg
   article: it:Shanghai
+  subject: Shanghai
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.436Z

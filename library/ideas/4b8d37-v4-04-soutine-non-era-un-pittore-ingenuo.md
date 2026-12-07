@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg
   article: it:Espressionismo
+  subject: Espressionismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.363Z

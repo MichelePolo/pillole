@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
   article: it:Utopia
+  subject: Utopia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

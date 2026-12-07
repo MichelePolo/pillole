@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.83
     y: 0.19
+  subject: Satellite artificiale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.140Z

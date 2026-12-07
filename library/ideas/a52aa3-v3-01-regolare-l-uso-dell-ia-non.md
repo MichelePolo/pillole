@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
   article: it:Unione europea
   bg: "#00339b"
+  subject: Unione europea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.503Z

@@ -8,7 +8,7 @@ import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { costUsd, IDEAS_DIR, MODEL } from './config.js';
 import { analyzeImage, type ImageHints } from './images-focus.js';
-import { cleanCredit, resolveImage, UA, type ImageMeta } from './images.js';
+import { cleanCredit, italianTitles, parseSubject, resolveImage, subjectOf, UA, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
 import { IMAGES_CACHE, imageUrl, uploadImages } from './images-upload.js';
 import { loadIdeas, setFrontKeys, type IdeaFile } from './markdown.js';
@@ -30,6 +30,7 @@ const { values } = parseArgs({
     reject: { type: 'string' }, // id separati da virgole: immagini tolte in revisione
     hints: { type: 'boolean', default: false }, // calcola focus e bg per le immagini che non li hanno
     credits: { type: 'boolean', default: false }, // ripulisce i crediti già salvati con le regole attuali di cleanCredit
+    titles: { type: 'boolean', default: false }, // aggiunge il soggetto (subjectOf) alle immagini che non l'hanno
     reason: { type: 'string', default: 'tolta in revisione' },
   },
 });
@@ -65,6 +66,28 @@ if (values.credits) {
     }
   }
   console.log(`${changed} crediti ripuliti${values['dry-run'] ? ' (prova a secco)' : ''}`);
+  process.exit(0);
+}
+// Con --titles: il soggetto (subjectOf) per le immagini scelte prima che esistesse. Per le voci
+// italiane basta il titolo già salvato; per quelle inglesi si chiede a Wikipedia la voce italiana
+// (50 alla volta). Si può ripetere: le immagini che hanno già il soggetto si saltano.
+if (values.titles) {
+  const list = (await loadIdeas()).filter((i) => i.meta.image && !i.meta.image.subject && parseSubject(i.meta.image.article));
+  const en = [...new Set(list.map((i) => parseSubject(i.meta.image!.article)!).filter((a) => a.lang === 'en').map((a) => a.title))];
+  const it = await italianTitles(en);
+  let italian = 0;
+  for (const idea of list) {
+    const img = idea.meta.image!;
+    const a = parseSubject(img.article)!;
+    const subject = subjectOf(img.article, a.lang === 'en' ? it.get(a.title) : undefined);
+    if (a.lang === 'it' || it.has(a.title)) italian++;
+    if (values['dry-run']) console.log(`${img.article} → ${subject}`);
+    else {
+      const file = path.join(IDEAS_DIR, idea.path);
+      await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image: { ...img, subject } }));
+    }
+  }
+  console.log(`${list.length} soggetti · ${italian} in italiano · ${list.length - italian} solo in inglese${values['dry-run'] ? ' (prova a secco)' : ''}`);
   process.exit(0);
 }
 const dryHints = values['dry-run'];

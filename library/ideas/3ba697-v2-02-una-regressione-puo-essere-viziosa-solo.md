@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.4
     y: 0.3
+  subject: Francis Herbert Bradley
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:14.253Z

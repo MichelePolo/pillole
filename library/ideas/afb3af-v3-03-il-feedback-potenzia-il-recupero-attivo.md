@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg
   article: en:Feedback
+  subject: Retroazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.065Z

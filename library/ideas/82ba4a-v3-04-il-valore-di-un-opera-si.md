@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.57
     y: 0.37
+  subject: Giovanni Verga
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.199Z

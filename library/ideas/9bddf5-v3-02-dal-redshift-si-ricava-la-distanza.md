@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Redshift_blueshift.svg
   article: it:Spostamento verso il rosso
   bg: "#ffffff"
+  subject: Spostamento verso il rosso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

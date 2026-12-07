@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg
   article: en:Amazon (company)
+  subject: Amazon
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.353Z

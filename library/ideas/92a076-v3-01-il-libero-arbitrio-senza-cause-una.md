@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.52
     y: 0.31
+  subject: Libero arbitrio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.973Z

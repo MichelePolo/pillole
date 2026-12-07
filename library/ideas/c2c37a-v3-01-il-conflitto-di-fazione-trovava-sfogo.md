@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Rialto_Bridge_at_night2.jpg
   article: it:Ponte di Rialto
+  subject: Ponte di Rialto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.985Z

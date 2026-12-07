@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Z3_Deutsches_Museum.JPG
   article: en:Floating-point arithmetic
+  subject: Numero in virgola mobile
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

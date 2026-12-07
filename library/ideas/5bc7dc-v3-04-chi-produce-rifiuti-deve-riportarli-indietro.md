@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite_(cropped).jpg
   article: en:Space debris
+  subject: Detrito spaziale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.673Z

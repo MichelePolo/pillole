@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Guide_for_the_Perplexed_by_Maimonides.jpg
   article: en:Saadia Gaon
+  subject: Sa'Adyah ben Yōsēf al-Fayyūmī
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

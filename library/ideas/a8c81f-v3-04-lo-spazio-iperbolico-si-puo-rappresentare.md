@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hyperbolic.svg
   article: en:Hyperbolic geometry
   bg: "#ffffff"
+  subject: Geometria iperbolica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.869Z

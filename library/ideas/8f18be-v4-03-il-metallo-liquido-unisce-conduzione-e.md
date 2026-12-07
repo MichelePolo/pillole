@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Liquid_gallium_pouring.png
   article: en:Liquid metal
+  subject: Liquid metal
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.435Z

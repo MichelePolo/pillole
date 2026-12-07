@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.48
     y: 0.31
+  subject: Comunicazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.733Z

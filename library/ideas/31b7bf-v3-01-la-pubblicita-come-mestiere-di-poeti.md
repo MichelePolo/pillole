@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.49
     y: 0.37
+  subject: Pubblicità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.952Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wakefield_Training_Prison_and_Camp-_Everyday_Life_in_a_British_Prison,_Wakefield,_Yorkshire,_England,_1944_D19200.jpg
   article: it:Lavoro carcerario
+  subject: Lavoro carcerario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.072Z

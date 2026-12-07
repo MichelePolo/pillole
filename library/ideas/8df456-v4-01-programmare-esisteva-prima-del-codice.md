@@ -31,6 +31,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp
   article: en:ENIAC
+  subject: ENIAC
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.340Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg
   article: en:Jevons paradox
+  subject: Paradosso di Jevons
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

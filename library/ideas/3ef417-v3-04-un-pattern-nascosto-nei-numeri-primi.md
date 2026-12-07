@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Lamprotornis_hildebrandti_-Tanzania-8-2c.jpg
   article: en:Starling
+  subject: Sturnidae
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.113Z

@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Histoires_prodigieuses;_Histoire_d%27un_prestre..._WMS_136_Wellcome_L0025557.jpg
   article: en:Pierre Boaistuau
+  subject: Pierre Boaistuau
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.404Z

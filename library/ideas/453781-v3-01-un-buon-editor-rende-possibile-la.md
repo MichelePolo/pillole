@@ -28,6 +28,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Example_of_copyedited_manuscript.jpg
   article: en:Copy editing
+  subject: Copy editing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.676Z

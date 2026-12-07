@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Table-cloth_2008-1.jpg
   article: en:Crochet
+  subject: Crochet
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.989Z

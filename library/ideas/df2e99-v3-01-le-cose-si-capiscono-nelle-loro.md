@@ -29,6 +29,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg
   article: en:Network science
+  subject: Network science
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.063Z

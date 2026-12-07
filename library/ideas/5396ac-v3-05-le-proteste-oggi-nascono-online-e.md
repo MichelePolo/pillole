@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bot%C3%B3n_Me_gusta.svg
   article: en:Slacktivism
+  subject: Wikipedia:Proposte di trasferimento/Wikizionario/Slacktivism
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.010Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.54
     y: 0.47
+  subject: Nathan Fielder
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.184Z

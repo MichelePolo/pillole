@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eclipse20260812Leon.jpg
   article: it:Eclissi solare
   bg: "#090908"
+  subject: Eclissi solare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

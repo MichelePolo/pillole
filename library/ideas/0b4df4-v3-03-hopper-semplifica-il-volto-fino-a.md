@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.46
     y: 0.45
+  subject: Morning Sun (painting)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.181Z

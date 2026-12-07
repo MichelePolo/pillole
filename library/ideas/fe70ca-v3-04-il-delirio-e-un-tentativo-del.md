@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brainstem.png
   article: it:Encefalo
   bg: "#ffffff"
+  subject: Encefalo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

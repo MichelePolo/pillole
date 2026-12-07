@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.39
     y: 0.53
+  subject: Natale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

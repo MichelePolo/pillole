@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:African_culture.jpg
   article: it:Arte africana
+  subject: Arte africana
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

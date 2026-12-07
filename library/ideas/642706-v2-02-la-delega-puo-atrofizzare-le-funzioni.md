@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg
   article: en:Executive functions
   bg: "#ffffff"
+  subject: Funzioni esecutive
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.334Z

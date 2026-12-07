@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Vacca_Podolica_con_vitello_a_Cancellara.jpg
   article: en:Podolica
+  subject: Podolica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.021Z

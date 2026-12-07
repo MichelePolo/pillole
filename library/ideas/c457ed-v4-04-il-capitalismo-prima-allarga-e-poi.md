@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg
   article: en:Tourism
+  subject: Turismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.172Z

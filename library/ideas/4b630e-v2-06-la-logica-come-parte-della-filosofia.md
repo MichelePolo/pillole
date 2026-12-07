@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Library_of_Alexandria_(detail).jpg
   article: it:Filosofia ellenistica
+  subject: Filosofia ellenistica
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.731Z

@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg
   article: en:Advertising
+  subject: Pubblicità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.225Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Amazing_stories_192809.jpg
   article: it:Fantascienza
+  subject: Fantascienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.717Z

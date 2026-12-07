@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sekka_zusetsu.jpg
   article: en:Sekka Zusetsu
+  subject: Sekka Zusetsu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

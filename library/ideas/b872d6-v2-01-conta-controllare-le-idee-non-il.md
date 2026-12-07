@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.47
     y: 0.27
+  subject: Salvatore Sanfilippo (programmatore)
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.115Z

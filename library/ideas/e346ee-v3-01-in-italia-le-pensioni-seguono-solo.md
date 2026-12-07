@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Consumer_price_index_2024_relative_to_2010.svg
   article: en:Consumer price index
+  subject: Indice dei prezzi al consumo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.595Z

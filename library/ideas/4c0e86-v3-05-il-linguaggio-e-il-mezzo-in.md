@@ -34,6 +34,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg
   article: it:Linguaggio
+  subject: Linguaggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.926Z

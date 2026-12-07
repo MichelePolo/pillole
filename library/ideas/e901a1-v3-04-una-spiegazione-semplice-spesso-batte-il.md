@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.51
     y: 0.28
+  subject: Hans Sloane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.285Z

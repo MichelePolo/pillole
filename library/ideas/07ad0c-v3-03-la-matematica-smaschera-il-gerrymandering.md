@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Schema_di_Gerrymandering.svg
   article: it:Gerrymandering
+  subject: Gerrymandering
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.944Z

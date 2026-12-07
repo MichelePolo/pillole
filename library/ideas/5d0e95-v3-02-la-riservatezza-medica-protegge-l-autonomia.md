@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.49
     y: 0.25
+  subject: Rapporto medico-paziente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.326Z

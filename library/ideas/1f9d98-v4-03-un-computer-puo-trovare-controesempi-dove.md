@@ -37,6 +37,7 @@ image:
   focus:
     x: 0.46
     y: 0.32
+  subject: Kurt Mehlhorn
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.254Z

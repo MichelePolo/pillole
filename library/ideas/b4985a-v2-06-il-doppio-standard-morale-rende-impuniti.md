@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.53
     y: 0.46
+  subject: Donald Trump
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:23:00.948Z

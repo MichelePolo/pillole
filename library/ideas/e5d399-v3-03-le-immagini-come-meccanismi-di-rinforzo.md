@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Vote_Leave_poster,_Omagh.jpg
   article: en:Misinformation
+  subject: Misinformazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.976Z

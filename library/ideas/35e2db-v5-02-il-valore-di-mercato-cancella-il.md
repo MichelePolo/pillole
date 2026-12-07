@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.56
     y: 0.8
+  subject: Mercato dell'arte
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.179Z

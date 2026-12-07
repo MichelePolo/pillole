@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Othello_Spielbrett.jpg
   article: en:Reversi
+  subject: Othello (gioco)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.317Z

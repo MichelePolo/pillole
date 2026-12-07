@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Sahara_tunisino.jpg
   article: it:Duna
+  subject: Duna
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.940Z

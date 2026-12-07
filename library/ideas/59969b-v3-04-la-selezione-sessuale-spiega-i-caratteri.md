@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Pavo_cristatus_in_Barbados_Wildlife_Reserve_12.jpg
   article: it:Selezione sessuale
+  subject: Selezione sessuale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg
   article: en:Surya
+  subject: Sūrya
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

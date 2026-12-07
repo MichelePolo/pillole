@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.56
     y: 0.27
+  subject: Documentario
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

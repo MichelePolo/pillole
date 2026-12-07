@@ -36,6 +36,7 @@ image:
   focus:
     x: 0.49
     y: 0.41
+  subject: Linus Torvalds
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.569Z

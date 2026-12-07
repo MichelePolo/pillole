@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.48
     y: 0.29
+  subject: Teresa d'Avila
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.804Z

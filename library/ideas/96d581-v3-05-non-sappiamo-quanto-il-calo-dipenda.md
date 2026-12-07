@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Epidemiology.png
   article: en:Epidemiology
   bg: "#ffffff"
+  subject: Epidemiologia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.654Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:A_Treatise_of_Human_Nature_by_David_Hume.jpg
   article: en:A Treatise of Human Nature
+  subject: Trattato sulla natura umana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.599Z

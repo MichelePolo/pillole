@@ -29,6 +29,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Agrotis_infusa.jpg
   article: en:Bogong moth
+  subject: Bogong moth
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.462Z

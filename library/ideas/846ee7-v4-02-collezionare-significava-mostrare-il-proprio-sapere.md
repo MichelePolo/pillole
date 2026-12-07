@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Museum_Wormiani_Historia_1655_Wellcome_L0000128.jpg
   article: en:Cabinet of curiosities
+  subject: Wunderkammer
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.251Z

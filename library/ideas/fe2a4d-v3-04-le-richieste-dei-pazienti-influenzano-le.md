@@ -28,6 +28,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg
   article: en:Medical prescription
+  subject: Ricetta (medicina)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.956Z

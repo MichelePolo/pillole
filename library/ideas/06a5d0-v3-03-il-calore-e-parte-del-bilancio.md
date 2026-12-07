@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png
   article: en:Voyager 1
   bg: "#ffffff"
+  subject: Voyager 1
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

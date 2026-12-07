@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Architect.png
   article: it:Architetto
+  subject: Architetto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.348Z

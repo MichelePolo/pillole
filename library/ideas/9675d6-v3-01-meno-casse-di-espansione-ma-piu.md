@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dry_pond.jpg
   article: it:Bacino di espansione
+  subject: Bacino di espansione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.48
     y: 0.34
+  subject: Hilma af Klint
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.131Z

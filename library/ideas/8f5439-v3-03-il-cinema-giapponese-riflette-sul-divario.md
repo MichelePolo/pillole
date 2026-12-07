@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.45
     y: 0.42
+  subject: Viaggio a Tokyo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.936Z

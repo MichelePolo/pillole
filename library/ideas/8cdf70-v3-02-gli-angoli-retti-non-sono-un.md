@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.67
     y: 0.3
+  subject: Geometria euclidea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

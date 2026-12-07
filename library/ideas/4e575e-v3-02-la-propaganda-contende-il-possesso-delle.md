@@ -37,6 +37,7 @@ image:
   focus:
     x: 0.67
     y: 0.84
+  subject: Guerra fredda
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

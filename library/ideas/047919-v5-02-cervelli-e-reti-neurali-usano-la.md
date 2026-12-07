@@ -35,6 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Grid_Cells.png
   article: en:Grid cell
   bg: "#ffffff"
+  subject: Cellula griglia
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.322Z

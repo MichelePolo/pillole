@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.75
     y: 0.11
+  subject: Medicina greca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.417Z

@@ -28,6 +28,7 @@ image:
   license: CC-BY-SA-3.0
   page: https://it.wikipedia.org/wiki/File:Stadio_Meazza_2022.jpg
   article: it:Stadio Giuseppe Meazza
+  subject: Stadio Giuseppe Meazza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.489Z

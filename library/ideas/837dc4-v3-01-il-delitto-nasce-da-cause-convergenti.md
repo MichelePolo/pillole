@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.48
     y: 0.27
+  subject: Walter Siti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.339Z

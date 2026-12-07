@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg
   article: en:Drosophila melanogaster
+  subject: Drosophila melanogaster
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

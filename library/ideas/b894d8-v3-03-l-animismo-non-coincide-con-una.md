@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Totem_Africa.JPG
   article: it:Animismo
+  subject: Animismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.967Z

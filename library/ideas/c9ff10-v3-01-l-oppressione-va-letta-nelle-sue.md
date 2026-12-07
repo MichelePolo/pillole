@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.41
     y: 0.36
+  subject: Kimberlé Crenshaw
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.294Z

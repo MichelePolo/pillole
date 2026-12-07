@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:201904_RNA.svg
   article: it:RNA
   bg: "#ffffff"
+  subject: RNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.643Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Algonquin_Cache_Lake_Lookout.JPG
   article: en:Algonquin Provincial Park
+  subject: Parco provinciale di Algonquin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.149Z

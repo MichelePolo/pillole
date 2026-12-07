@@ -29,6 +29,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:2015_Climate_Conference,_Paris_(only_text).jpg
   article: it:XXI Conferenza delle Parti dell'UNFCCC
   bg: "#ffffff"
+  subject: XXI Conferenza delle Parti dell'UNFCCC
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.960Z

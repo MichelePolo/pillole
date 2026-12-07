@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.53
     y: 0.24
+  subject: Jared Diamond
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.247Z

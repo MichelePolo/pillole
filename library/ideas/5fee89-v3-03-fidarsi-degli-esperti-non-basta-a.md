@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg
   article: en:Air conditioning
+  subject: Air conditioning
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.435Z

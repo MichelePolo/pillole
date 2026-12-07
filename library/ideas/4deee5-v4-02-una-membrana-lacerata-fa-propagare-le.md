@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Basque_Hen_(Euskal_Oiloa)_chick_1.jpg
   article: it:Pulcino
+  subject: Pulcino
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

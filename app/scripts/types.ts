@@ -13,7 +13,7 @@ export interface StoredIdea {
   quiz: { q: string; a: string };
   // L'immagine (dicembre 2026), da Wikimedia Commons: il file è https://nous.worksonmy.com/img/<key>.
   // credit e license vanno mostrati (le licenze CC BY e CC BY-SA chiedono l'attribuzione).
-  image?: { key: string; w: number; h: number; credit: string; license: string; page: string; focus?: { x: number; y: number }; bg?: string };
+  image?: { key: string; w: number; h: number; credit: string; license: string; page: string; subject?: string; focus?: { x: number; y: number }; bg?: string };
   created?: string; // ISO, dalla libreria: l'API numera le idee in ordine di pubblicazione
   vec?: string; // embedding centrato e normalizzato, 384 interi a 8 bit in base64
 }

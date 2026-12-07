@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
   article: en:Milky Way
+  subject: Via Lattea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.453Z

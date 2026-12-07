@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
   article: en:Residual neural network
   bg: "#ffffff"
+  subject: Rete neurale residuale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.258Z

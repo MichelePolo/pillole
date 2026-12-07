@@ -31,6 +31,7 @@ image:
   focus:
     x: 0.52
     y: 0.47
+  subject: Walt Whitman
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

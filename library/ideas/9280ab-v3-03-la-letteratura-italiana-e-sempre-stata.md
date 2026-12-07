@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.5
     y: 0.53
+  subject: Andrea Camilleri
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.888Z

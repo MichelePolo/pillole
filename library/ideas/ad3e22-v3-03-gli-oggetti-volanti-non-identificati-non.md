@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:All-domain_Anomaly_Resolution_Office_AARO_Logo.png
   article: en:All-domain Anomaly Resolution Office
+  subject: All-domain Anomaly Resolution Office
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.099Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png
   article: it:Stampa a caratteri mobili
+  subject: Stampa a caratteri mobili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.126Z

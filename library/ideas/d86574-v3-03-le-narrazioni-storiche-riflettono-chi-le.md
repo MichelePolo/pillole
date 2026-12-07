@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:VarnerHoggHouse_(1_of_1).jpg
   article: en:Varner–Hogg Plantation State Historic Site
+  subject: Varner–Hogg Plantation State Historic Site
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

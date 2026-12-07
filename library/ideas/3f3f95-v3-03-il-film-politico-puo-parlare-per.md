@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.46
     y: 0.31
+  subject: Salvador Allende
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.888Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:EETA79001_S80-37631.jpg
   article: it:Meteorite marziano
+  subject: Meteorite marziano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.811Z

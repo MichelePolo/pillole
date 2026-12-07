@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cake_cutting_division.png
   article: en:Fair division
   bg: "#ffffff"
+  subject: Fair division
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.253Z

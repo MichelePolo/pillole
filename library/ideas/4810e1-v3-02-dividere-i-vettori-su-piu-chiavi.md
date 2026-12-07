@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hash_table_4_1_1_0_0_1_0_LL.svg
   article: en:Hash function
   bg: "#ffffff"
+  subject: Funzione di hash
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.318Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:StepFunctionExample.png
   article: en:Step function
+  subject: Funzione gradino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.763Z

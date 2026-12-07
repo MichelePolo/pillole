@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.51
     y: 0.3
+  subject: Carl Friedrich Gauss
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.729Z

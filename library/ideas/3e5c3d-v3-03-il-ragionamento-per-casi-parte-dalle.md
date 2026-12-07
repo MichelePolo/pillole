@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Le_grand_docteur_sophiste,_maistre_Thubal_Holoferne.jpg
   article: en:Casuistry
   bg: "#e8e8e8"
+  subject: Casistica (teologia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.934Z

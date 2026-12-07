@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0 at
   page: https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg
   article: en:Spectroscopy
+  subject: Spettroscopia
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.187Z

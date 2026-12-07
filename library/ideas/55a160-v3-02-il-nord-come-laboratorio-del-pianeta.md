@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
   article: en:Anthropocene
+  subject: Antropocene
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.55
     y: 0.41
+  subject: Algorave
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.176Z

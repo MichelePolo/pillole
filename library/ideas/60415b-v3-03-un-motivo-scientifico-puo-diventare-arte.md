@@ -31,6 +31,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg
   article: en:Snowflake
+  subject: Fiocco di neve
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.027Z

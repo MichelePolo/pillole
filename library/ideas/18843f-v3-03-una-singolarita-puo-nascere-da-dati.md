@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg
   article: en:Navier–Stokes existence and smoothness
+  subject: Esistenza e regolarità delle soluzioni delle equazioni di Navier-Stokes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.342Z

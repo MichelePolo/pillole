@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Religious_calendar,_Camp_5,_Guantanamo.jpg
   article: it:Calendario islamico
+  subject: Calendario islamico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.272Z

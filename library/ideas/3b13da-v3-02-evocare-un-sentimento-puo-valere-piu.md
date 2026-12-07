@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.45
     y: 0.37
+  subject: Rembrandt
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.002Z

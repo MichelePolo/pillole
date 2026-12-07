@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Clay_Mathematics_Institute_CMI_Logo.svg
   article: en:Clay Mathematics Institute
+  subject: Istituto matematico Clay
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Planet_nine_artistic_plain.png
   article: en:Planet Nine
+  subject: Pianeta Nove
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.241Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Venn0110.svg
   article: en:Exclusive or
+  subject: Disgiunzione esclusiva
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.610Z

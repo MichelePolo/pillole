@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Mid-Brain_Different_Parts.jpg
   article: en:Ventral tegmental area
+  subject: Area tegmentale ventrale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.337Z

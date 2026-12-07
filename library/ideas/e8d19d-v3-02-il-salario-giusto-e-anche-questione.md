@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Cost_of_Basic_but_Decent_Living.jpg
   article: en:Living wage
+  subject: Salario di sussistenza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.762Z

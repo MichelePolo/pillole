@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.44
     y: 0.24
+  subject: Desire
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

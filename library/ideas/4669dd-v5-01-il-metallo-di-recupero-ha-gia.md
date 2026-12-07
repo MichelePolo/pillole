@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Allegheny_Ludlum_Steel_Corp_Scrap_Piles.jpg
   article: en:Scrap
+  subject: Scrap
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.278Z

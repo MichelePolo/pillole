@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.69
     y: 0.32
+  subject: Romanzo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

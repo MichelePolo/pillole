@@ -35,6 +35,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg
   article: en:Salmon
   bg: "#ffffff"
+  subject: Salmone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.301Z

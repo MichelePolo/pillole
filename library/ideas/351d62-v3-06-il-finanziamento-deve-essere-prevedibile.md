@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg
   article: en:Conservation finance
+  subject: Conservation finance
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.370Z

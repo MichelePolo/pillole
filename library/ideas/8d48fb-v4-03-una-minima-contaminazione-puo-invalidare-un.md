@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Apollo_15_Genesis_Rock.jpg
   article: en:Sample-return mission
+  subject: Missione di ritorno del campione
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

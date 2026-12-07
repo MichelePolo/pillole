@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lumbar_patent_dieselengine.jpg
   article: it:Motore Diesel
+  subject: Motore Diesel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.376Z

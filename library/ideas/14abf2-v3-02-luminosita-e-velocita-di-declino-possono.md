@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Extragalactic_Recurrent_Nova_(noirlab2509a).jpg
   article: en:Nova
+  subject: Nova
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.235Z

@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Protein_GHR_PDB_1a22.png
   article: en:Growth hormone receptor
   bg: "#ffffff"
+  subject: Growth hormone receptor
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.119Z

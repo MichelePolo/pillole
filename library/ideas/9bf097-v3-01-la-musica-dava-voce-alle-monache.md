@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.45
     y: 0.56
+  subject: Rosalía (cantante)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.801Z

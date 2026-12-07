@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png
   article: en:Plasmodium falciparum
+  subject: Plasmodium falciparum
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.198Z

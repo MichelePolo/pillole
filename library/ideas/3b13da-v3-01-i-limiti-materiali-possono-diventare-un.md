@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.55
     y: 0.34
+  subject: Edgar Allan Poe
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.001Z

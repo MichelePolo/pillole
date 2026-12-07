@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Logit.svg
   article: en:Logit
+  subject: Logit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.497Z

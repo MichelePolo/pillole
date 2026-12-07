@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.42
     y: 0.32
+  subject: Mantica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.935Z

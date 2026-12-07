@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:CTA_Telescopes_in_Southern_Hemisphere.jpg
   article: it:Cherenkov Telescope Array
+  subject: Cherenkov Telescope Array
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.067Z

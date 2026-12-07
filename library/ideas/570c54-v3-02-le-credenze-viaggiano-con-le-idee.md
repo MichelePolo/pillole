@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Munqidh_min_al-dalal_(last_page).jpg
   article: it:Sufismo
   bg: "#ffffff"
+  subject: Sufismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

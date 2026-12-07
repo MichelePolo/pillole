@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
   article: it:Venezia
+  subject: Venezia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.992Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Palestine.svg
   article: it:Stato di Palestina
+  subject: Stato di Palestina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.397Z

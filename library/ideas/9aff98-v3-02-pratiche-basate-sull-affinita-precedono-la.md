@@ -30,6 +30,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Voodoo_doll_Louvre_E27145a.jpg
   article: it:Magia simpatica
+  subject: Magia simpatica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.874Z

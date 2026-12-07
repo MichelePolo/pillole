@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Le_quattro_cause_aristoteliche_di_un_tavolo.png
   article: it:Causa (filosofia)
   bg: "#ffffff"
+  subject: Causa (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.842Z

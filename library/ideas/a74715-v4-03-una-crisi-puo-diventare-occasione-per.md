@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Titelblatt_Sch%C3%BCtz_Geistliche_Chormusik.jpg
   article: en:Geistliche Chor-Music
+  subject: Geistliche Chor-Music
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.255Z

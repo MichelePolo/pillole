@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.48
     y: 0.36
+  subject: Euripide
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.264Z

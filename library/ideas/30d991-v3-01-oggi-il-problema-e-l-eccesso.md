@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.86
     y: 0.44
+  subject: Sovraccarico cognitivo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.938Z

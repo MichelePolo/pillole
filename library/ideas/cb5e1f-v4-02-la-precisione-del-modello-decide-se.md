@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hr8799_orbit_hd.gif
   article: en:Exoplanet
   bg: "#000050"
+  subject: Pianeta extrasolare
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.882Z

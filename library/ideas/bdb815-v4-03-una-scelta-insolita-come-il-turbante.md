@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.45
     y: 0.28
+  subject: Elisabetta Sirani
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.887Z

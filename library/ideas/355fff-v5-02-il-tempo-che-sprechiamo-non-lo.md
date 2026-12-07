@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
   article: it:Cubo di Rubik
   bg: "#ffffff"
+  subject: Cubo di Rubik
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.509Z

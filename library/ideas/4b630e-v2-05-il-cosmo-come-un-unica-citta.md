@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FougeretCosmopolitan.jpg
   article: it:Cosmopolitismo
+  subject: Cosmopolitismo
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.730Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
   article: en:Movable type
+  subject: Stampa a caratteri mobili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.127Z

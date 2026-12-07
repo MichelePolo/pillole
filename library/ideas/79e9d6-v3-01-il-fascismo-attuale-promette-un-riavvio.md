@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.46
     y: 0.59
+  subject: Naomi Klein
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.119Z

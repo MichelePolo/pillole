@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:PBHs-formation.png
   article: en:Primordial black hole
+  subject: Buco nero primordiale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.245Z

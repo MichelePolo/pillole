@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Placito-capua.jpg
   article: it:Placiti cassinesi
+  subject: Placiti cassinesi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.242Z

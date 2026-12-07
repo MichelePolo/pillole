@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Finite_element_solution.svg
   article: en:Discretization
   bg: "#ffffff"
+  subject: Discretization
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.165Z

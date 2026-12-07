@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.17
     y: 0.17
+  subject: Canis lupus familiaris
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.911Z

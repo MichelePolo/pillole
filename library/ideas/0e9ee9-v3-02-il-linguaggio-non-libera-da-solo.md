@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.35
     y: 0.19
+  subject: Scuola di Francoforte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.104Z

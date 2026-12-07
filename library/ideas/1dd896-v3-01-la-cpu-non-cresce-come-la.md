@@ -34,6 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg
   article: en:Central processing unit
   bg: "#e2e3e3"
+  subject: CPU
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.473Z

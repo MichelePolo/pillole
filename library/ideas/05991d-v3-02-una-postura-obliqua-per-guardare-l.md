@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.26
     y: 0.31
+  subject: Collage
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.648Z

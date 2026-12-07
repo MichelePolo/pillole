@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Parentesi.svg
   article: it:Parentesi
   bg: "#ffffff"
+  subject: Parentesi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.824Z

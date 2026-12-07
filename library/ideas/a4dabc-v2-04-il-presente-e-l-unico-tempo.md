@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.49
     y: 0.39
+  subject: Orologio
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.359Z

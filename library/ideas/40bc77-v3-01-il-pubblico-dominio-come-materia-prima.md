@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:PD-icon.svg
   article: it:Pubblico dominio
+  subject: Pubblico dominio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.511Z

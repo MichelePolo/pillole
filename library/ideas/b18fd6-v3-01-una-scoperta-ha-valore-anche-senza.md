@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cold-fusion-calorimeter-nhe-diagram.svg
   article: en:Cold fusion
   bg: "#ffffff"
+  subject: Fusione nucleare fredda
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

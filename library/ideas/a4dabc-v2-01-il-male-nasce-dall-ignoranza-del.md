@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg
   article: en:Meditations
   bg: "#ffffff"
+  subject: Colloqui con sé stesso
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.356Z

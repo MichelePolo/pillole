@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Pentonvilleiso19.jpg
   article: en:Retributive justice
   bg: "#ffffff"
+  subject: Retributive justice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.978Z

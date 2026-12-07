@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
   article: it:Teoria del complotto
+  subject: Teoria del complotto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

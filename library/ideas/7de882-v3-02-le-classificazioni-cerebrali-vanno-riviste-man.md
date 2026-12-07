@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Neuron_Hand-tuned2.svg
   article: it:Neurone
   bg: "#ffffff"
+  subject: Neurone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

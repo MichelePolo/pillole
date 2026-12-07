@@ -31,6 +31,7 @@ image:
   focus:
     x: 0.47
     y: 0.17
+  subject: Jefferson Davis
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.002Z

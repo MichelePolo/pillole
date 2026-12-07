@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:IntelligentAgent-SimpleReflex.png
   article: en:Multi-agent system
+  subject: Sistema multiagente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.026Z

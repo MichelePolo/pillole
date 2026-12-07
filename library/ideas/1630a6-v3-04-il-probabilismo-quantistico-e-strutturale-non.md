@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.54
     y: 0.45
+  subject: Interpretazione di Copenaghen
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

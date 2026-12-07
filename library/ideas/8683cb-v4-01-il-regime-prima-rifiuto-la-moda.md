@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg
   article: it:Unione Sovietica
   bg: "#cc0000"
+  subject: Unione Sovietica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.379Z

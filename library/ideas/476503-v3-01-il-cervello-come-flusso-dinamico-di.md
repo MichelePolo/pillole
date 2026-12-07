@@ -32,6 +32,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
   article: it:Cervello (anatomia umana)
+  subject: Cervello (anatomia umana)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.489Z

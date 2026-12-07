@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Retail_and_wholesale_market_interactions.png
   article: en:Electricity market
+  subject: Mercato elettrico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.274Z

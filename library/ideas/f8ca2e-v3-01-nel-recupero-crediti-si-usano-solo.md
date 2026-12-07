@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Assicurazioni_Generali_in_Rom.jpg
   article: it:Garante per la protezione dei dati personali
+  subject: Garante per la protezione dei dati personali
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.332Z

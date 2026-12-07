@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ariano_Irpino_-_Rione_Sambuco.jpg
   article: it:Borgo
+  subject: Borgo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.682Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg
   article: en:Neural network (machine learning)
+  subject: Rete neurale artificiale
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:04.774Z

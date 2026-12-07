@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.55
+  subject: Jean-Luc Godard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

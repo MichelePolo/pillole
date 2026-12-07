@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:WW_logo.svg
   article: it:Wiener Werkstätte
   bg: "#ffffff"
+  subject: Wiener Werkstätte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.621Z

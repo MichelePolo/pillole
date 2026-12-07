@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.51
     y: 0.39
+  subject: Jean Cocteau
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.157Z

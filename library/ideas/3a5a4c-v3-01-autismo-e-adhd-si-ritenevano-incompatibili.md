@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:DSM-5-TR_Manuale_Brossura_e_Cartonato-S.jpg
   article: it:Manuale diagnostico e statistico dei disturbi mentali
   bg: "#008ab4"
+  subject: Manuale diagnostico e statistico dei disturbi mentali
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.666Z

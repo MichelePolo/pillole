@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_Control_Chart_-_DSE_Si_Etch.jpg
   article: en:Statistical process control
   bg: "#ffffff"
+  subject: Statistical process control
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.406Z

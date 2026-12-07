@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.5
     y: 0.32
+  subject: Modello Beveridge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.703Z

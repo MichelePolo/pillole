@@ -32,6 +32,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png
   article: en:Internet
+  subject: Internet
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.767Z

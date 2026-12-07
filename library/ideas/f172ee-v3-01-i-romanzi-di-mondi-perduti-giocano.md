@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.56
     y: 0.22
+  subject: Arthur Conan Doyle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.388Z

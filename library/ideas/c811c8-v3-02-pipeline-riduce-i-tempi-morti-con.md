@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg
   article: en:Parallel computing
+  subject: Calcolo parallelo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.095Z

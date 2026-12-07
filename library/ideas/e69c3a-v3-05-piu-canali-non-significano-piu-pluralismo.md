@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:Tele.JPG
   article: it:Televisione
+  subject: Televisione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.095Z

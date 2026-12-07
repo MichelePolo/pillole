@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.5
     y: 0.29
+  subject: Jacques Brel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

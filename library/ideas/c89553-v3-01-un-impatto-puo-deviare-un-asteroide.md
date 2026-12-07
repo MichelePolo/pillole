@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dart-poster3.jpg
   article: en:Double Asteroid Redirection Test
+  subject: Double Asteroid Redirection Test
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.982Z

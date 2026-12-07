@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Idlescan.png
   article: en:Idle scan
   bg: "#ffffff"
+  subject: Idle scan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.961Z

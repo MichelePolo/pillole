@@ -35,6 +35,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg
   article: en:Turing machine
+  subject: Macchina di Turing
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.424Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Graverat_titelblad_-_Skoklosters_slott_-_93500.tif
   article: it:Prospettiva
+  subject: Prospettiva
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.373Z

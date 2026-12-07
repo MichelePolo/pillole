@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Unit_distance_16_40.svg
   article: en:Unit distance graph
   bg: "#ffffff"
+  subject: Unit distance graph
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.341Z

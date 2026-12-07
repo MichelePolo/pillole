@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.26
+  subject: Hieronymus Bosch
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.168Z

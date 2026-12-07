@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
   article: en:Overfitting
   bg: "#ffffff"
+  subject: Overfitting
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.785Z

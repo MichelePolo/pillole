@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:White_Matter_Connections_Obtained_with_MRI_Tractography.png
   article: en:Connectome
   bg: "#ffffff"
+  subject: Connettoma
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.386Z

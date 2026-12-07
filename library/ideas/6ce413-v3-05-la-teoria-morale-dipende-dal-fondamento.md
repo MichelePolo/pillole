@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.58
     y: 0.21
+  subject: Divine command theory
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.593Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Black_tea.jpg
   article: it:Tè
+  subject: Tè
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.780Z

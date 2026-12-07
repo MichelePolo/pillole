@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
   article: it:Controllo versione
   bg: "#ffffff"
+  subject: Controllo versione
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.338Z
