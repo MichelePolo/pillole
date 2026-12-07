@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.5
     y: 0.36
+  subject: Arnold Schönberg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:53.928Z

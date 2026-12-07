@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Panmunjeom_DMZ.png
   article: it:Confine
+  subject: Confine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.347Z

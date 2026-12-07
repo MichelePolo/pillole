@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Robert_moses_secondary_efflorescence_2.jpg
   article: en:Efflorescence
+  subject: Efflorescenza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

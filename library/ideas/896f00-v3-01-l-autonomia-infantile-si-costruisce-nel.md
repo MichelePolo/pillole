@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
   article: en:Smartphone
+  subject: Smartphone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.942Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Art_of_Cookery_frontispiece.jpg
   article: en:The Art of Cookery Made Plain and Easy
+  subject: The Art of Cookery Made Plain and Easy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.215Z

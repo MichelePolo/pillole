@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bundschuhfahne_Holzschnitt_1539_Petrarcas_Trostspiegel.jpg
   article: it:Battaglia di Frankenhausen
+  subject: Battaglia di Frankenhausen
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.477Z

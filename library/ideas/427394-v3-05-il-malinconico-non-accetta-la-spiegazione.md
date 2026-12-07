@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.08
     y: 0.55
+  subject: Illuminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.992Z

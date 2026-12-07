@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Canon_EOS-1_with_Canon_EF_USM_Super_Telephoto_L_lens_as_observation_deck_-_Hong_Kong_-_12_April_2013-cut.jpg
   article: it:Teleobiettivo
+  subject: Teleobiettivo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.258Z

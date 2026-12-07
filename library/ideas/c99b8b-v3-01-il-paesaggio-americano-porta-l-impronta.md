@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Kanawauke.jpg
   article: en:Palisades Interstate Park Commission
+  subject: Palisades Interstate Park Commission
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.688Z

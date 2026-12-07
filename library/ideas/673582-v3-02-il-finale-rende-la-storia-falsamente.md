@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg
   article: en:Hourglass
+  subject: Clessidra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.885Z

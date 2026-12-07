@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.51
     y: 0.36
+  subject: Melanie Klein
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.208Z

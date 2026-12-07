@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Reverse_transcriptase_3KLF_labels.png
   article: en:Reverse transcriptase
   bg: "#ffffff"
+  subject: DNA polimerasi (RNA-dipendente)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.170Z

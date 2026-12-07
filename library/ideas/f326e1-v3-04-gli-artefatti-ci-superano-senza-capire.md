@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff
   article: it:Tostapane
+  subject: Tostapane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.970Z

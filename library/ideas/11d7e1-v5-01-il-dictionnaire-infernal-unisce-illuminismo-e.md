@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dictionnaireinfernal.jpg
   article: en:Dictionnaire Infernal
+  subject: Dizionario infernale
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.260Z

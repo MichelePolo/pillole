@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg
   article: en:Guggenheim Museum Bilbao
+  subject: Guggenheim Museum Bilbao
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.435Z

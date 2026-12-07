@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ice_Nucleation_Mechanisms.png
   article: en:Ice nucleus
+  subject: Germe cristallino
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.340Z

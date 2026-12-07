@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Energiaberriztagarriak.jpg
   article: it:Fonti di energia rinnovabili
+  subject: Fonti di energia rinnovabili
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.800Z

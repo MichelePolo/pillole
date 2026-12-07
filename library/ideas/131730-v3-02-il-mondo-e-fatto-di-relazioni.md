@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Occultistic-derivative-of-shield-of-the-Trinity-diagram.svg
   article: it:Relazione (filosofia)
+  subject: Relazione (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.459Z

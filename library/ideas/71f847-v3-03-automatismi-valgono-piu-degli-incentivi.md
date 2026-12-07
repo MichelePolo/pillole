@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Nudge_Toilet_1.jpg
   article: it:Teoria dei nudge
+  subject: Teoria dei nudge
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.807Z

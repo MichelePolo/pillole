@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.24
     y: 0.39
+  subject: Io (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.364Z

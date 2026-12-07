@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.52
     y: 0.3
+  subject: Assistenza clienti
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

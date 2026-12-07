@@ -31,6 +31,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Git-logo.svg
   article: en:Git
+  subject: Git (software)
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:29.813Z

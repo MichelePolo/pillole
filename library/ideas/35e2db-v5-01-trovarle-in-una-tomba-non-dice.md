@@ -33,6 +33,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Cycladic_idol_02.JPG
   article: en:Cycladic art
+  subject: Arte cicladica
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.178Z

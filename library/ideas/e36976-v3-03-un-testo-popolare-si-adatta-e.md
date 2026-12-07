@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0 de
   page: https://commons.wikimedia.org/wiki/File:PopupCinderella.gif
   article: en:Pop-up book
+  subject: Libro animato
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.809Z

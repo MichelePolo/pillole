@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Pkwy.svg
   article: en:Palisades Interstate Parkway
+  subject: Palisades Interstate Parkway
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.690Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:20140909-0248_Costa_Mesa_Mitsuwa.JPG
   article: en:Loanword
+  subject: Prestito linguistico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.237Z

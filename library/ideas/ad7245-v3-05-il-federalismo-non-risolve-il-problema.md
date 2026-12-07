@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fediverse_logo_proposal.svg
   article: en:Fediverse
   bg: "#ffffff"
+  subject: Fediverso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.947Z

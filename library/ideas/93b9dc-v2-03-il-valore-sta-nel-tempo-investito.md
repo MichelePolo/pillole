@@ -34,6 +34,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Microphone_to_chat_with_the_chat_bot.jpg
   article: en:Vibe coding
+  subject: Vibe coding
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.337Z

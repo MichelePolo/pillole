@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.51
     y: 0.31
+  subject: Gusto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.910Z

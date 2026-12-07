@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Time,_3-22_p.m,_December_2,_1942._Place,_Racquets_Court_under_West_Stands_of_Stagg_Field,_University_of_Chicago...._-_NARA_-_542144.tif
   article: en:Manhattan Project
+  subject: Progetto Manhattan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.331Z

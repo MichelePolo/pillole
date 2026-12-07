@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Triple-star_sunset.jpg
   article: it:Pianeta extrasolare
+  subject: Pianeta extrasolare
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.881Z

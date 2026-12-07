@@ -33,6 +33,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
   article: en:Heat death of the universe
+  subject: Morte termica dell'universo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.135Z

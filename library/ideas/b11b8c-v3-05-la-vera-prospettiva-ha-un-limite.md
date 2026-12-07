@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:FOV_both_eyes.svg
   article: en:Field of view
+  subject: Field of view
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:10.376Z

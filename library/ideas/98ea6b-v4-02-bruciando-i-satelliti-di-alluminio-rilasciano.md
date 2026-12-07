@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Corundum-unit-cell-3D-balls.png
   article: it:Ossido di alluminio
   bg: "#ffffff"
+  subject: Ossido di alluminio
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.141Z

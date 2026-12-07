@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.52
     y: 0.65
+  subject: Ombre (film 1959)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.154Z

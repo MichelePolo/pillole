@@ -29,6 +29,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Horsemen,_probably_c._1496-1498,_NGA_57123.jpg
   article: en:Woodcut
+  subject: Xilografia
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.261Z

@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.44
     y: 0.23
+  subject: Paolo Conte
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.059Z

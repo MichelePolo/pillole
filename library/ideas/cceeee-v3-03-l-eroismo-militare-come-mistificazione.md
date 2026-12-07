@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Urs_Graf_Basler_Narr_und_Fiedlerin_1523.jpg
   article: en:Urs Graf
+  subject: Urs Graf
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.104Z

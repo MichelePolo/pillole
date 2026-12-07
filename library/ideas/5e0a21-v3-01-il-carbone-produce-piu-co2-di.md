@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:DBM_Deutsches_Bergbau-Museum_Bochum,_Glanzkohle.JPG
   article: it:Carbone
+  subject: Carbone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.461Z

@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.33
+  subject: Stefano Mancuso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.306Z

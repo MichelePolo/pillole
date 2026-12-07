@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Horkheimer_Theodor_W._Adorno_Dialektik_der_Aufkl%C3%A4rung_1947_Titel.jpg
   article: it:Dialettica dell'illuminismo
+  subject: Dialettica dell'illuminismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.025Z

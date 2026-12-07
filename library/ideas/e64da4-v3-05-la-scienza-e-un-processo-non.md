@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Amp%C3%A8re_-_Essai_sur_la_philosophie_des_sciences,_1838_-_3912601_323893_1_00011.tif
   article: it:Filosofia della scienza
+  subject: Filosofia della scienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.620Z

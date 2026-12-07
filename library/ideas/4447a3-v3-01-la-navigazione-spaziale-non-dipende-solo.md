@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png
   article: en:Hippocampus
   bg: "#ffffff"
+  subject: Ippocampo (anatomia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.792Z

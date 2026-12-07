@@ -37,6 +37,7 @@ image:
   focus:
     x: 0.48
     y: 0.39
+  subject: Meccanica quantistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

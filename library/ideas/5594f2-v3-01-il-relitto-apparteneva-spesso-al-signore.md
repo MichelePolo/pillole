@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Collision_of_Costa_Concordia_35.jpg
   article: it:Naufragio
+  subject: Naufragio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.030Z

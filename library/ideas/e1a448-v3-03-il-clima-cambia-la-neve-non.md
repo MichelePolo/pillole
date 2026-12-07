@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg
   article: en:Snow
+  subject: Neve
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.114Z

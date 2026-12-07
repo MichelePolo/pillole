@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
   article: en:Anxiety
+  subject: Ansia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

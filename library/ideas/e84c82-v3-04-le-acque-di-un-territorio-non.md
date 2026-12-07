@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Mappa_siccit%C3%A0_gennaio_2024.jpg
   article: it:Siccità
+  subject: Siccità
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

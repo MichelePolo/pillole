@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg
   article: it:Associazione Calcio Milan
+  subject: Associazione Calcio Milan
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.491Z

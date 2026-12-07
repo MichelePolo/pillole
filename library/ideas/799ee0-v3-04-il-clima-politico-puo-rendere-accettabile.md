@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.54
     y: 0.37
+  subject: Pregiudizio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.902Z

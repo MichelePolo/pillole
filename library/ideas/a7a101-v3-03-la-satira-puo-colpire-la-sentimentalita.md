@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:GreetingCards3.jpg
   article: en:Greeting card
+  subject: Biglietto di auguri
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.623Z

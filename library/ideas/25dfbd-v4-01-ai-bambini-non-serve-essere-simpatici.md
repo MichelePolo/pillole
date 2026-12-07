@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.52
     y: 0.54
+  subject: Shirley Jackson
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.310Z

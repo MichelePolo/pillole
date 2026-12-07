@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Releases_%27Red,_White,_and_Blue%27_Universe_for_US_250th_(Cassiopeia_A_composite).jpg
   article: en:Cassiopeia A
+  subject: Cassiopeia A
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.916Z

@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.49
     y: 0.5
+  subject: Lee Friedlander
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.946Z

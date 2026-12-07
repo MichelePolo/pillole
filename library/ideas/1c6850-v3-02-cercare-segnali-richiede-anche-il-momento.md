@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.39
     y: 0.57
+  subject: SETI
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.525Z

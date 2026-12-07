@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:British_fleet_sinking_in_the_sea_during_the_Great_Storm_in_1703_(cropped).jpg
   article: en:Great storm of 1703
+  subject: Grande tempesta del 1703
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.528Z

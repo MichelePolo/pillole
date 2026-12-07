@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg
   article: en:Python (programming language)
+  subject: Python
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.875Z

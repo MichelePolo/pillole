@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Anne-Louis_Girodet-Trioson_001.jpg
   article: it:Allegoria
+  subject: Allegoria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

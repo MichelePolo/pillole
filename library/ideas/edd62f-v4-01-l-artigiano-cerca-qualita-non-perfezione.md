@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Iranian_handicraft.jpg
   article: it:Artigianato
+  subject: Artigianato
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.133Z

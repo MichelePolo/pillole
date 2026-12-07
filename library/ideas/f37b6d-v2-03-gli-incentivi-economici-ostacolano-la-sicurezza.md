@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg
   article: en:OpenAI
+  subject: OpenAI
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.114Z

@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:1401_Flower_Street.jpg
   article: en:Walt Disney Imagineering
+  subject: Walt Disney Imagineering
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

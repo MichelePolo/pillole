@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Beam-splitter.svg
   article: en:Beam splitter
   bg: "#ffffff"
+  subject: Beam splitter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.961Z

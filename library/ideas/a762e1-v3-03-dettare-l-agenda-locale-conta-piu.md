@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Moms_for_Liberty_logo.svg
   article: en:Moms for Liberty
   bg: "#142d52"
+  subject: Moms for Liberty
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.663Z

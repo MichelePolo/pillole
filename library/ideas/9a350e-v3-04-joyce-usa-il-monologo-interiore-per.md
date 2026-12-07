@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Joyce_-_Dubliners,_1914_-_3690390_F.jpg
   article: it:Gente di Dublino
+  subject: Gente di Dublino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.957Z

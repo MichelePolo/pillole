@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.47
     y: 0.35
+  subject: Lucio Anneo Seneca
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.808Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Agricultural_machinery.jpg
   article: en:Agricultural subsidy
+  subject: Agricultural subsidy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.006Z

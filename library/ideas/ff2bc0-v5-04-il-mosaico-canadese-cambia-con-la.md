@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:%22Multiculturalism%22_by_Francesco_Pirelli_(1985),_Union_Station,_Toronto,_Ontario,_2025-08-25.jpg
   article: en:Multiculturalism in Canada
+  subject: Multiculturalism in Canada
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.140Z

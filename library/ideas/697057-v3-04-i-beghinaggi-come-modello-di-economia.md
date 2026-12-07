@@ -34,6 +34,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Begijnhof.jpg
   article: it:Beghinaggio
+  subject: Beghinaggio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.978Z

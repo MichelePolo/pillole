@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Social_media_platter.svg
   article: en:Social media
+  subject: Social media
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.904Z

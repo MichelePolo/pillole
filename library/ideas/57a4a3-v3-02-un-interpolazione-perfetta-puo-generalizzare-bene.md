@@ -30,6 +30,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png
   article: en:Double descent
+  subject: Double descent
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.257Z

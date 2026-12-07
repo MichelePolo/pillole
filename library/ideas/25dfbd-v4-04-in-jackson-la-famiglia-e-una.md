@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:We_Have_Always_Lived_in_the_Castle_first_edition_cover.jpg
   article: en:We Have Always Lived in the Castle
+  subject: Abbiamo sempre vissuto nel castello
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.313Z

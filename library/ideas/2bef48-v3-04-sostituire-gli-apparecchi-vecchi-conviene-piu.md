@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Stufa.jpg
   article: it:Stufa
+  subject: Stufa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.377Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Untitled_(point_de_vue),_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_(cropped).jpg
   article: en:View from the Window at Le Gras
+  subject: Vista dalla finestra a Le Gras
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.238Z

@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Word,_object,_and_thought.svg
   article: en:Semantics
   bg: "#ffffff"
+  subject: Semantica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

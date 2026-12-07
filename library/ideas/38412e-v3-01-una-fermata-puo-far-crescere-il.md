@@ -30,6 +30,7 @@ image:
   license: CC-BY-SA-2.0
   page: https://en.wikipedia.org/wiki/File:Stazione_Mediopadana_alta_velocit%C3%A0_Reggio_Emilia_(15918560268).jpg
   article: en:Reggio Emilia AV Mediopadana railway station
+  subject: Stazione di Reggio Emilia AV Mediopadana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.104Z

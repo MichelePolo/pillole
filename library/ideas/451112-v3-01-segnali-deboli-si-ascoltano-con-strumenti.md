@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voyager_probe.jpg
   article: it:Voyager 1
   bg: "#000000"
+  subject: Voyager 1
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.981Z

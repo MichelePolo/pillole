@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NIH_logo.svg
   article: it:National Institutes of Health
+  subject: National Institutes of Health
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.568Z

@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Browser_e_motore_di_ricerca_Brave.png
   article: it:Motore di ricerca
+  subject: Motore di ricerca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.436Z

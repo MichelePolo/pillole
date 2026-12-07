@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg
   article: en:Reinforcement learning
   bg: "#ffffff"
+  subject: Apprendimento per rinforzo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.399Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg
   article: it:Lavoro
+  subject: Lavoro
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.393Z

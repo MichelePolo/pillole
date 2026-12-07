@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Monte_Giano_DVX.JPG
   article: it:Monte Giano
+  subject: Monte Giano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.579Z

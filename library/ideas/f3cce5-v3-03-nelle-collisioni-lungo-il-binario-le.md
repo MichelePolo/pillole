@@ -33,6 +33,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Frecciarossa_di_Trenitalia.jpg
   article: it:Treno
+  subject: Treno
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.390Z

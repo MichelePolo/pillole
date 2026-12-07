@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gdp-worldbank.svg
   article: en:Gross domestic product
   bg: "#ffffff"
+  subject: Prodotto interno lordo
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.327Z

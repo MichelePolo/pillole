@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Role_of_pleasure_in_hedonism.svg
   article: en:Hedonism
+  subject: Edonismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

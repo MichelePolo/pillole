@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gutenberg_press.png
   article: en:Printing press
   bg: "#ffffff"
+  subject: Torchio tipografico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.128Z

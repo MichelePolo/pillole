@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
   article: it:Impressione, levar del sole
+  subject: Impressione, levar del sole
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.240Z

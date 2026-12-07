@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%88%D1%8C_2.jpg
   article: it:Mus musculus
   bg: "#ffffff"
+  subject: Mus musculus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.048Z

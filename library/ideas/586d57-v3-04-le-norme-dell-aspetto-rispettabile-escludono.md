@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Boulons_anti-sdf_sur_un_perron_(Marseille,_France).jpg
   article: en:Hostile architecture
+  subject: Architettura ostile
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

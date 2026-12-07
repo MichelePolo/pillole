@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg
   article: en:Los Angeles
+  subject: Los Angeles
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.413Z

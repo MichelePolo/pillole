@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg
   article: en:Human enhancement
+  subject: Potenziamento umano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.296Z

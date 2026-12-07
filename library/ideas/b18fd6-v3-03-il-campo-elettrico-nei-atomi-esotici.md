@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Feynman_Diagram_Gluon_Radiation.svg
   article: en:Quantum electrodynamics
+  subject: Elettrodinamica quantistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.479Z

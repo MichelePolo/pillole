@@ -32,6 +32,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg
   article: en:Typesetting
+  subject: Composizione tipografica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.833Z

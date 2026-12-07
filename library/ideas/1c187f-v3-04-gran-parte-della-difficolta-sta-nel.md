@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.25
     y: 0.39
+  subject: Mathematics education
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

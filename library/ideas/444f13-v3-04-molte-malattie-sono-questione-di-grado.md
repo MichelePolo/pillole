@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:CM-3410-3420.jpg
   article: it:Ipertensione arteriosa
   bg: "#ffffff"
+  subject: Ipertensione arteriosa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.438Z

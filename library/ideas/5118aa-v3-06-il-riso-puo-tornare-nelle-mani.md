@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.34
     y: 0.17
+  subject: Tersite
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.353Z

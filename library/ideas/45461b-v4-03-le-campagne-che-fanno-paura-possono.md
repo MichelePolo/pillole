@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.78
     y: 0.44
+  subject: HIV
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.386Z

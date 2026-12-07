@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Used_car_dealers_on_the_Industrial_Estate_-_geograph.org.uk_-_766208.jpg
   article: en:The Market for Lemons
+  subject: Il mercato dei limoni
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.432Z

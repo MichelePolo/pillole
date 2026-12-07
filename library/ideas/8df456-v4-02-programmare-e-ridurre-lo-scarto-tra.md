@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.33
     y: 0.11
+  subject: Debugging
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.341Z

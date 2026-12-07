@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.51
     y: 0.44
+  subject: Ospedale pediatrico
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.901Z

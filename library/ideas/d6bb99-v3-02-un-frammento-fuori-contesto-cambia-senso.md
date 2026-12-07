@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg
   article: en:Found object
+  subject: Ready-made
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.934Z

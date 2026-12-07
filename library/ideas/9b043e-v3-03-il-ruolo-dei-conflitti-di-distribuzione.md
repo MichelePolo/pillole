@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Agbogbloshie.JPG
   article: it:Giustizia ambientale
+  subject: Giustizia ambientale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.372Z

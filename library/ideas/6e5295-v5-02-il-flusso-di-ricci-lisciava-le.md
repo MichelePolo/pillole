@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ricci_flow.png
   article: en:Ricci flow
+  subject: Ricci flow
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.216Z

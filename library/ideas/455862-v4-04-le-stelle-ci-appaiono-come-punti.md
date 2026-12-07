@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Atmospheric_refraction_-_sunset_and_sunrise.png
   article: en:Atmospheric refraction
+  subject: Rifrazione atmosferica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.400Z

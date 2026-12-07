@@ -34,6 +34,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Braunfaeule_Holz_FI20070208.jpg
   article: en:Wood-decay fungus
+  subject: Carie del legno
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.630Z

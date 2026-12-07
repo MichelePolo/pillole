@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Traiettoria_freccia_da_arco.png
   article: it:Teoria dell'impeto
   bg: "#ffffff"
+  subject: Teoria dell'impeto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.618Z

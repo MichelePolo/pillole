@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Games_%26_Puzzles_(6038332050).jpg
   article: it:Gioco da tavolo
+  subject: Gioco da tavolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.509Z

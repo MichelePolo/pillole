@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0 at
   page: https://commons.wikimedia.org/wiki/File:20190621_Thei%C3%9F_2834.jpg
   article: it:Centrale a gas
+  subject: Centrale a gas
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.417Z

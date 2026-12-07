@@ -30,6 +30,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:LASER.jpg
   article: it:Fotone
+  subject: Fotone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.962Z

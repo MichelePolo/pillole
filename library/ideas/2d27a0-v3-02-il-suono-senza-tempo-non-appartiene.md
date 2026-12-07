@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.5
     y: 0.43
+  subject: Jean-Michel Jarre
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.033Z

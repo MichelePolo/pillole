@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: it:Fisica delle particelle
+  subject: Fisica delle particelle
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.030Z

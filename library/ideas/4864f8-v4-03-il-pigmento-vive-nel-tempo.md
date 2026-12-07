@@ -31,6 +31,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg
   article: it:Pigmento
+  subject: Pigmento
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.939Z

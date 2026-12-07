@@ -32,6 +32,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Acropolis_and_agora_of_Athens.jpg
   article: it:Sofistica
+  subject: Sofistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.352Z

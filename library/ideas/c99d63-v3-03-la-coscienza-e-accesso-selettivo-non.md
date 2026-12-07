@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.43
     y: 0.51
+  subject: Coscienza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.030Z

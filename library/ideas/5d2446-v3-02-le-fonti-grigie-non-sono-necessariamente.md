@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Gender_studies_grey_literature.jpg
   article: en:Grey literature
+  subject: Letteratura grigia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.931Z

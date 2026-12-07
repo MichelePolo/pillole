@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.36
     y: 0.14
+  subject: Revisione paritaria
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

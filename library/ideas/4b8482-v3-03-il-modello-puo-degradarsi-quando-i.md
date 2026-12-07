@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Klassierung.svg
   article: it:Classificazione statistica
   bg: "#ffffff"
+  subject: Classificazione statistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.305Z

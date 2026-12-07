@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Statueofliberty.JPG
   article: en:American Dream
+  subject: Sogno americano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.188Z

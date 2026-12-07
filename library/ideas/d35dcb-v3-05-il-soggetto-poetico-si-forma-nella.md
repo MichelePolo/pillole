@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lyric-poetry-Walker-Highsmith.jpeg
   article: en:Lyric poetry
+  subject: Poesia lirica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.580Z

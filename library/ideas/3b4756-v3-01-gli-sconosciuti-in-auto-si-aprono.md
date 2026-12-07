@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%22Pool_It%22_Sign_North_of_Vancouver,_Washington,_Was_a_Reminder_That_the_Gasoline_Shortage_Was_Not_over_in_March,_1974_and_Sharing_Rides_Was_a_Good_Idea_03-1974.jpg
   article: en:Carpool
+  subject: Car pooling
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.711Z

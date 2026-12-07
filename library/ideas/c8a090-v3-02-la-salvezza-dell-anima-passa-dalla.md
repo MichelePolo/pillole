@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.44
     y: 0.17
+  subject: Giamblico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

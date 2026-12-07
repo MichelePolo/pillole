@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
   article: en:Supermassive black hole
   bg: "#0a0603"
+  subject: Buco nero supermassiccio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.190Z

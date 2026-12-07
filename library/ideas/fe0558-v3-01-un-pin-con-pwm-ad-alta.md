@@ -33,6 +33,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_5,_Pi_400,_Pico_and_Zero_2_(cropped).jpg
   article: en:Raspberry Pi
+  subject: Raspberry Pi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.084Z

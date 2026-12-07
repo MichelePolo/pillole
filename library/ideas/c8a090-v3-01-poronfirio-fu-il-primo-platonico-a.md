@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.49
     y: 0.23
+  subject: Porfirio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.567Z

@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Beyaz%C4%B1tTower01.JPG
   article: en:Fire lookout tower
+  subject: Torre antincendio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.400Z

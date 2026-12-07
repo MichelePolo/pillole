@@ -31,6 +31,7 @@ image:
   focus:
     x: 0.81
     y: 0.38
+  subject: United Nations Climate Change Conference
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.475Z

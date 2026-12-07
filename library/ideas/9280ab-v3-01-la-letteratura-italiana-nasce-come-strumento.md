@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Divina_Comedia,_Dante_Alighier,_Veneza,_1529.jpg
   article: it:Storia della letteratura italiana
+  subject: Storia della letteratura italiana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.886Z

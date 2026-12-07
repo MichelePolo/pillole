@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.6
     y: 0.24
+  subject: Gaetano Donizetti
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.201Z

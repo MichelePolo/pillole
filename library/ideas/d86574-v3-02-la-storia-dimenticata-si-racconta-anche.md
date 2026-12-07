@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_4_293.jpg
   article: it:Archeologia
+  subject: Archeologia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.071Z

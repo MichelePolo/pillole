@@ -36,6 +36,7 @@ image:
   focus:
     x: 0.47
     y: 0.29
+  subject: Kurt Gödel
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.319Z

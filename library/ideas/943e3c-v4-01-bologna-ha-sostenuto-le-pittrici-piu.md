@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bologna_Panorama.jpg
   article: it:Bologna
+  subject: Bologna
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.843Z

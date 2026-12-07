@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell.svg
   article: en:Solid oxide fuel cell
   bg: "#ffffff"
+  subject: Pila ad ossido solido
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.318Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Animation_of_Voyager_1_trajectory.gif
   article: en:Gravity assist
+  subject: Fionda gravitazionale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.247Z

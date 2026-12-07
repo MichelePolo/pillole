@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Agente_intelligente.png
   article: it:Agente intelligente
+  subject: Agente intelligente
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.332Z

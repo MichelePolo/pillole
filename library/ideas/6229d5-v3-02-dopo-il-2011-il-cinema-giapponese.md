@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Noto_Peninsula_Ishikawa_Japan_SRTM.jpg
   article: en:Noto Peninsula
+  subject: Penisola di Noto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.480Z

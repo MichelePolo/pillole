@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Aristotelis_De_anima.jpg
   article: it:Sull'anima (Aristotele)
+  subject: Sull'anima (Aristotele)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.536Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.5
     y: 0.26
+  subject: Simon Schama
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.323Z

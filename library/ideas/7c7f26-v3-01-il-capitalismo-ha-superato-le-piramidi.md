@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Communist-manifesto.png
   article: it:Manifesto del Partito Comunista
+  subject: Manifesto del Partito Comunista
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.080Z

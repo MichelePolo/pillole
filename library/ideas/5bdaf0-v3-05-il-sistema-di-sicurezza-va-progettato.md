@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
   article: en:Chatbot
   bg: "#23272a"
+  subject: Chat bot
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.377Z

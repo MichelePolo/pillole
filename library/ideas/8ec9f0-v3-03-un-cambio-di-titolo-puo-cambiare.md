@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg
   article: en:The Feast in the House of Levi
+  subject: Convito in casa di Levi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.699Z

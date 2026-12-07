@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg
   article: en:Peter and Paul Fortress
+  subject: Fortezza di Pietro e Paolo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.212Z

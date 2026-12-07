@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.51
     y: 0.36
+  subject: Konrad Lorenz
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.422Z

@@ -31,6 +31,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Maldives_Surgeonfish,_Acanthurus_leucosternon.jpg
   article: en:Shoaling and schooling
+  subject: Banco (pesci)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.895Z

@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Standard_Model_From_Fermi_Lab.jpg
   article: it:Modello standard
   bg: "#000000"
+  subject: Modello standard
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.232Z

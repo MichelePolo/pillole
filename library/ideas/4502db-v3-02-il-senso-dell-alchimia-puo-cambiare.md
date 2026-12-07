@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.85
     y: 0.09
+  subject: Alchimia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

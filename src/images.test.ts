@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { cleanCredit, licenseOk, parseSubject, unsafeCategory } from './images.js';
+import { cleanCredit, licenseOk, parseSubject, subjectOf, unsafeCategory } from './images.js';
 import { setFrontKeys } from './markdown.js';
 
 test('licenze: CC BY, CC BY-SA, CC0 e dominio pubblico non solo statunitense', () => {
@@ -110,4 +110,12 @@ test('setFrontKeys sostituisce e toglie chiavi esistenti', () => {
   const twice = setFrontKeys(once, { image_subjects: ['it:B', 'en:C'], image_miss: undefined });
   assert.equal(twice, IDEA.replace('prompt_version: v4', 'image_subjects:\n  - it:B\n  - en:C\nprompt_version: v4'));
   assert.match(twice, /# Titolo\n\nCorpo\.\n$/);
+});
+
+test('soggetto: il titolo della voce, in italiano quando c’è', () => {
+  assert.equal(subjectOf('en:Terry Riley'), 'Terry Riley');
+  assert.equal(subjectOf('en:Wood-decay fungus', 'Carie del legno'), 'Carie del legno');
+  assert.equal(subjectOf('it:Rivoluzione americana', 'American Revolution'), 'Rivoluzione americana');
+  assert.equal(subjectOf('en:Metropolis_(Dix)'), 'Metropolis (Dix)');
+  assert.equal(subjectOf('niente'), '');
 });

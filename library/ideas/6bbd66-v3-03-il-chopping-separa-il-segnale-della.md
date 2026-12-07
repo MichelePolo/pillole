@@ -33,6 +33,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centro_Galattico_visibile_infrarosso_comparato.jpg
   article: it:Astronomia dell'infrarosso
+  subject: Astronomia dell'infrarosso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.49
     y: 0.34
+  subject: Charles Villiers Stanford
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.378Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Student_matching_cloze_terms_on_smartboard.jpg
   article: en:Cloze test
+  subject: Cloze test
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.149Z

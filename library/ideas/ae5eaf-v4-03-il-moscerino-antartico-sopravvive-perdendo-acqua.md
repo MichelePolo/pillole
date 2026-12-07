@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Belgica_antarctica_mating.jpg
   article: en:Belgica antarctica
+  subject: Belgica antarctica
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.341Z

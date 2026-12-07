@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mort_du_fossoyeur.jpg
   article: it:Simbolismo
+  subject: Simbolismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.182Z

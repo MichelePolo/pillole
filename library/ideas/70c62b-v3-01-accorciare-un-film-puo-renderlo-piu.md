@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.38
+  subject: Sylvester Stallone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.182Z

@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ATP-3D-vdW.png
   article: it:Metabolismo
   bg: "#ffffff"
+  subject: Metabolismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.086Z

@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Qanoon-e-Islam.png
   article: en:Qanoon-e-Islam
+  subject: Qanoon-e-Islam
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

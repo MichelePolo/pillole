@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Red_wolf_(4531335218).jpg
   article: en:Red wolf
+  subject: Canis lupus rufus
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.150Z

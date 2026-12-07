@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NIST_AML_building.jpg
   article: it:National Institute of Standards and Technology
+  subject: National Institute of Standards and Technology
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.500Z

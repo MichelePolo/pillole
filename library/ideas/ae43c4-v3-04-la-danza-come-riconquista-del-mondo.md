@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.57
     y: 0.27
+  subject: Sinfonia n. 5 (Mahler)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.659Z

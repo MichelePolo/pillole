@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Hortus_Deliciarum,_Die_Philosophie_mit_den_sieben_freien_K%C3%BCnsten.JPG
   article: it:Cultura
+  subject: Cultura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.111Z

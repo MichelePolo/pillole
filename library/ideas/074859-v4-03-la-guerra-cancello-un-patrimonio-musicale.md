@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.49
     y: 0.36
+  subject: Johann Adolf Hasse
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

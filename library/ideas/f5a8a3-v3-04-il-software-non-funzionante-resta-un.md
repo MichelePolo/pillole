@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg
   article: it:Bug
+  subject: Bug
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

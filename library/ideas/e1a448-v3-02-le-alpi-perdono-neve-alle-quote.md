@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg
   article: it:Alpi
+  subject: Alpi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.114Z

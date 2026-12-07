@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_logo.svg
   article: it:Bundestag
+  subject: Bundestag
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.244Z

@@ -34,6 +34,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fermi_Gamma-ray_Space_Telescope_spacecraft_model.png
   article: en:Fermi Gamma-ray Space Telescope
+  subject: Fermi Gamma-ray Space Telescope
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.243Z

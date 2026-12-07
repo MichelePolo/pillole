@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyclic_group.svg
   article: en:Group theory
   bg: "#ffffff"
+  subject: Teoria dei gruppi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

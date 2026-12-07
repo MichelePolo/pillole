@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg
   article: en:Eiffel Tower
+  subject: Torre Eiffel
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.354Z

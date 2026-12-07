@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Woman_working_at_ongoing_construction_of_St._Paul%27s_Hospital_Cardiac_center,_Ethiopia_18.jpg
   article: en:Working class
+  subject: Classe lavoratrice
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

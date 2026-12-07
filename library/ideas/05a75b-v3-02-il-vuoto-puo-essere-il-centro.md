@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Alessandro_Allori,_santissima_trinit%C3%A0,_1567-1571_circa,_ritratto_dei_maestri,_pontormo.jpg
   article: it:Pontormo
+  subject: Pontormo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.243Z

@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.55
     y: 0.56
+  subject: Arthur Danto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.845Z

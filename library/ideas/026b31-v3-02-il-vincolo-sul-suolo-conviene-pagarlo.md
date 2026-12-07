@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Oil_palm_forest_fragment_Costa_Rica.JPG
   article: en:Land consumption
+  subject: Consumo di suolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.573Z

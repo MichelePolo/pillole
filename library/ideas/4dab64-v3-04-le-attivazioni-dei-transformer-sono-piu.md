@@ -35,6 +35,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Quantization_error.png
   article: en:Quantization (signal processing)
+  subject: Quantizzazione (elettronica)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.321Z

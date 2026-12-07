@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:1997_El_Nino_TOPEX.jpg
   article: it:El Niño
+  subject: El Niño
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.185Z

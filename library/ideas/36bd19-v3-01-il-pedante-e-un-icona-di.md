@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Pedant_by_Thomas_Rowlandson.jpg
   article: en:Pedantry
+  subject: Pedantry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.589Z

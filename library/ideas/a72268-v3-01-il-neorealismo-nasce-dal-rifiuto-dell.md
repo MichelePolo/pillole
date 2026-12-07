@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.37
     y: 0.22
+  subject: Neorealismo (cinema)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.238Z

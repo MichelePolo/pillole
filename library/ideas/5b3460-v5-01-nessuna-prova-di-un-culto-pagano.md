@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.53
     y: 0.26
+  subject: Ronald Hutton
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.584Z

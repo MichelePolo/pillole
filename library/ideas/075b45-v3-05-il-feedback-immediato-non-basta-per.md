@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg
   article: en:Reinforcement learning from human feedback
   bg: "#ffffff"
+  subject: Reinforcement learning from human feedback
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.840Z

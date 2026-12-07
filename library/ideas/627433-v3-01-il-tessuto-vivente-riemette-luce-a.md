@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Mexican-hairy-porcupine-1.jpg
   article: en:Mexican hairy dwarf porcupine
+  subject: Mexican hairy dwarf porcupine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.130Z

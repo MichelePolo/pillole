@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.53
     y: 0.47
+  subject: David Hilbert
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

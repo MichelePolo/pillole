@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Vetro_di_murano,_vaso_biansato,_vetro_trasparente_blu,_fine_xvi-inizio_xvii_sec.jpg
   article: it:Vetro di Murano
+  subject: Vetro di Murano
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.574Z

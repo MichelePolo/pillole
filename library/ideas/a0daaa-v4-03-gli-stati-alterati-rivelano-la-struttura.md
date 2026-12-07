@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.44
     y: 0.41
+  subject: Thomas Metzinger
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

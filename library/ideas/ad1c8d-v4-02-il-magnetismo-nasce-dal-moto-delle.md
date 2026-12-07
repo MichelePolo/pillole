@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Electromagnet-with-9V-battery.jpg
   article: en:Electromagnet
   bg: "#f5f4f2"
+  subject: Elettromagnete
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

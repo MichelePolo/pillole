@@ -31,6 +31,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
   article: it:Buco nero
+  subject: Buco nero
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

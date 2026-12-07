@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.45
     y: 0.49
+  subject: Giuseppe Verdi
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

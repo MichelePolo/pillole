@@ -34,6 +34,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg
   article: en:Advanced driver-assistance system
+  subject: Advanced driver-assistance system
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.432Z

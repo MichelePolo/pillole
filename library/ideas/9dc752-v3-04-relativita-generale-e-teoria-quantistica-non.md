@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cube_of_theoretical_physics.svg
   article: en:Quantum gravity
   bg: "#ffffff"
+  subject: Gravità quantistica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.099Z

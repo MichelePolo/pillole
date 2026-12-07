@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Io-it-logo-blue.svg
   article: it:IO (software)
+  subject: IO (software)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.222Z

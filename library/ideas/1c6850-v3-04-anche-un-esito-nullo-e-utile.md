@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg
   article: en:Radio telescope
+  subject: Radiotelescopio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.527Z

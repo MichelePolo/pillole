@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:American_Flag_and_Cross_in_Normandy_American_Cemetery_and_Memorial.jpg
   article: it:Gratitudine
+  subject: Gratitudine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.081Z

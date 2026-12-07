@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg
   article: en:General Data Protection Regulation
   bg: "#00339b"
+  subject: Regolamento generale sulla protezione dei dati
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.334Z

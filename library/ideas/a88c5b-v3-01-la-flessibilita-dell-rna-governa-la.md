@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Full_length_hammerhead_ribozyme.png
   article: en:Ribozyme
   bg: "#ffffff"
+  subject: Ribozima
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.642Z

@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.54
     y: 0.3
+  subject: Banca
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.332Z

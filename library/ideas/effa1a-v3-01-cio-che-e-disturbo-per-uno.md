@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
   article: en:Cosmic microwave background
+  subject: Radiazione cosmica di fondo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.467Z

@@ -36,6 +36,7 @@ image:
   focus:
     x: 0.54
     y: 0.31
+  subject: Principio di indeterminazione di Heisenberg
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.125Z

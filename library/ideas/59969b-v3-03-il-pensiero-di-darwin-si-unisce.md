@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.52
     y: 0.48
+  subject: Charles Darwin
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

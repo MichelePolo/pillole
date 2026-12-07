@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.35
     y: 0.26
+  subject: Ferde Grofé
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.597Z

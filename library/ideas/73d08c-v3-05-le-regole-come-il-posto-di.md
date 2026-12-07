@@ -37,6 +37,7 @@ image:
   focus:
     x: 0.77
     y: 0.27
+  subject: Etilometro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.337Z

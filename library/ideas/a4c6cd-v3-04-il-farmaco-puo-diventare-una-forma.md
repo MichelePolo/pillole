@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Medipam10mg.JPG
   article: en:Sedative
+  subject: Sedative
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.465Z

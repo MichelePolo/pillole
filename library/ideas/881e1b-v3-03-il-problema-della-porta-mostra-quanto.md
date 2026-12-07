@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Paradosso_di_Monty_Hall.gif
   article: it:Problema di Monty Hall
+  subject: Problema di Monty Hall
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.203Z

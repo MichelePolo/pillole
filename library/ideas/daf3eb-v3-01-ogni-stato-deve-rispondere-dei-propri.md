@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 2.5
   page: https://commons.wikimedia.org/wiki/File:Map_of_unitary_and_federal_states.svg
   article: en:Federalism
+  subject: Federalismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.669Z

@@ -28,6 +28,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg
   article: en:Cultured meat
+  subject: Carne coltivata
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.929Z

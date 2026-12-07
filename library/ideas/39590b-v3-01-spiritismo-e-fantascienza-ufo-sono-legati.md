@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tables_Tournantes_-_L%27Illustration,_Paris,_14_May_1853_(page_1_crop).jpg
   article: it:Spiritismo
+  subject: Spiritismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z

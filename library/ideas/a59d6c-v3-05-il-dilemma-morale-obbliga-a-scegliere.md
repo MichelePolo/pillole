@@ -34,6 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg
   article: en:Ethical dilemma
   bg: "#ffffff"
+  subject: Dilemma morale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.965Z

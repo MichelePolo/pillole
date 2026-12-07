@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Acetyl-CoA-2D_colored.svg
   article: en:Acetyl-CoA
+  subject: Acetil-coenzima A
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG
   article: en:Compost
+  subject: Compost
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.115Z

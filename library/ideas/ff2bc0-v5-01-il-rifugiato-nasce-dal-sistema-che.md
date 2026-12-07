@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Refugee_Convention_Signatories.svg
   article: en:Convention Relating to the Status of Refugees
+  subject: Convenzione relativa allo statuto dei rifugiati
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.132Z

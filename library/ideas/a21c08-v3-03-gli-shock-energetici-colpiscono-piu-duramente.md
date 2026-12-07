@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Income_inequality_-_share_of_income_earned_by_top_1%25_1975_to_2015.png
   article: en:Income distribution
+  subject: Distribuzione del reddito
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.612Z

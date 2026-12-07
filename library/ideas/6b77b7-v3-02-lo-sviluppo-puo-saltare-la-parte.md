@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.56
     y: 0.27
+  subject: Giuseppe Lupo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.328Z

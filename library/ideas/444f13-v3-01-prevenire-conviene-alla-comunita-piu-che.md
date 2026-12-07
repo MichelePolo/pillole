@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.48
     y: 0.2
+  subject: Cintura di sicurezza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.436Z

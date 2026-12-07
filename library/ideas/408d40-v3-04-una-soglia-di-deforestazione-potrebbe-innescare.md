@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg
   article: en:Amazon rainforest
+  subject: Amazon rainforest
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.323Z

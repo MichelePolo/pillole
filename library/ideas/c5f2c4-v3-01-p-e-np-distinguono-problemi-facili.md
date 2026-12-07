@@ -34,6 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Complexity_classes.svg
   article: it:Classi di complessità P e NP
   bg: "#ffffff"
+  subject: Classi di complessità P e NP
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.644Z

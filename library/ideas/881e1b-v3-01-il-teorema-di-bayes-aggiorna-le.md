@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bayes%27_Theorem_MMB_01.jpg
   article: it:Teorema di Bayes
+  subject: Teorema di Bayes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.201Z

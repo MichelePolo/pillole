@@ -32,6 +32,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Walt_Disney_World_Epcot_Spaceship_Earth_(50099802977).jpg
   article: it:Walt Disney World Resort
+  subject: Walt Disney World Resort
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.318Z

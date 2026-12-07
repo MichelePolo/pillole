@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.82
     y: 0.62
+  subject: Dan Sperber
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.075Z

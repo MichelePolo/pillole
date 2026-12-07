@@ -29,6 +29,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Moving_heart_of_the_Crab_Nebula.jpg
   article: en:Neutron star
+  subject: Stella di neutroni
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.234Z

@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_7_Oct_1906.jpg
   article: it:Linciaggio
   bg: "#e1c7a8"
+  subject: Linciaggio
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.304Z

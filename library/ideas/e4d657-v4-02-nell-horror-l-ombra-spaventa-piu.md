@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_(1922).jpg
   article: en:Horror film
+  subject: Cinema dell'orrore
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.223Z

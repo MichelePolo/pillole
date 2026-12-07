@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Frivolous_Fables_fox_and_raven.gif
   article: en:Sycophancy
+  subject: Sycophancy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.657Z

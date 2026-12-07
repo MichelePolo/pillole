@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Stellafane_Observatory.JPG
   article: en:Stellafane
+  subject: Stellafane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.131Z

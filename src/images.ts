@@ -22,6 +22,7 @@ export interface ImageMeta {
   license: string; // "CC BY-SA 4.0", "Pubblico dominio"…
   page: string; // la pagina del file su Commons (o su Wikipedia)
   article: string; // la voce da cui viene, "en:Metropolis (Dix)"
+  subject?: string; // il soggetto, da mostrare sopra l'immagine intera: il titolo della voce in italiano, se c'è (subjectOf)
   focus?: { x: number; y: number }; // il centro dei volti, da tenere nel ritaglio (images-focus.ts)
   bg?: string; // il colore del bordo uniforme (schemi, formule): l'app la mostra intera su di esso
 }
@@ -37,6 +38,34 @@ export type Miss = { miss: string }; // perché non c'è immagine, per il regist
 export function parseSubject(s: string | undefined): { lang: 'it' | 'en'; title: string } | null {
   const m = /^(it|en):(.+)$/.exec((s ?? '').trim());
   return m ? { lang: m[1] as 'it' | 'en', title: m[2].trim() } : null;
+}
+
+// Il soggetto di un'immagine (dicembre 2026, richiesta di Michele): nell'app, aprendo l'immagine
+// intera, sta sopra i crediti come un titolo («Terry Riley»), così non si legge solo l'autore della
+// foto. È il titolo della voce da cui viene l'immagine, in italiano quando la voce inglese ha la
+// sua versione italiana. Non la descrizione del file su Commons: spesso è in un'altra lingua, lunga
+// o con le istruzioni di chi l'ha caricato («Please credit…»).
+export function subjectOf(article: string, itTitle?: string): string {
+  const a = parseSubject(article);
+  if (!a) return '';
+  return (a.lang === 'it' ? a.title : itTitle?.trim() || a.title).replace(/_/g, ' ');
+}
+
+// I titoli italiani di voci inglesi, dai collegamenti interlinguistici (50 voci per richiesta).
+// Le chiavi sono i titoli come sono stati chiesti, anche se Wikipedia li normalizza o li reindirizza.
+export async function italianTitles(enTitles: readonly string[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  for (let k = 0; k < enTitles.length; k += 50) {
+    const batch = enTitles.slice(k, k + 50);
+    const q = await api('en.wikipedia.org', { titles: batch.join('|'), redirects: '1', prop: 'langlinks', lllang: 'it', lllimit: 'max' });
+    const to = new Map<string, string>(batch.map((t) => [t, t]));
+    for (const step of [...(q.query?.normalized ?? []), ...(q.query?.redirects ?? [])] as { from: string; to: string }[])
+      for (const [asked, now] of to) if (now === step.from) to.set(asked, step.to);
+    const it = new Map<string, string>();
+    for (const page of q.query?.pages ?? []) if (page.langlinks?.[0]?.title) it.set(page.title, page.langlinks[0].title);
+    for (const [asked, now] of to) if (it.has(now)) out.set(asked, it.get(now)!);
+  }
+  return out;
 }
 
 // Le licenze ammesse: dominio pubblico (non solo statunitense), CC0, CC BY e CC BY-SA.
@@ -221,6 +250,7 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
       license: code === 'pd' ? 'Pubblico dominio' : (md.LicenseShortName?.value ?? code),
       page: info.descriptionurl,
       article: `${s.lang}:${page.title}`,
+      subject: subjectOf(`${s.lang}:${page.title}`, s.lang === 'en' ? page.langlinks?.[0]?.title : undefined),
       ...hints,
     },
     bytes,

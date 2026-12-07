@@ -32,6 +32,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Gl%C3%A6delig_Jul,_ca_1906.jpg
   article: en:Christmas card
+  subject: Cartolina natalizia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.403Z

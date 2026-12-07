@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.62
     y: 0.33
+  subject: Ursula K. Le Guin
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.312Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Himalayas_and_allied_ranges_NASA_Landsat_showing_the_eight_thousanders,_annotated_with_major_rivers.jpg
   article: en:Himalayas
+  subject: Himalaya
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.532Z

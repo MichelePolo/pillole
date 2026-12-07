@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Triangledissection.svg
   article: en:Wallace–Bolyai–Gerwien theorem
   bg: "#ffffff"
+  subject: Teorema di Bolyai-Gerwien
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.250Z

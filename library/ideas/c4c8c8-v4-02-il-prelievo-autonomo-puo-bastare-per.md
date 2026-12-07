@@ -29,6 +29,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:2r5k.jpg
   article: en:Human papillomavirus infection
   bg: "#fffaf9"
+  subject: Virus del papilloma umano
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.329Z

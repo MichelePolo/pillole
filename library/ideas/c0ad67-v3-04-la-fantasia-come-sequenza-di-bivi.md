@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ludovico_Ariosto_1532.jpg
   article: it:Ludovico Ariosto
+  subject: Ludovico Ariosto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.507Z

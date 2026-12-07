@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Fotothek_df_n-04_0000019.jpg
   article: en:Quality control
+  subject: Controllo della qualità
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.392Z

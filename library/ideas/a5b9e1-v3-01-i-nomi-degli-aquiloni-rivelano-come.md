@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cerf_volant_rouge1.JPG
   article: it:Aquilone
+  subject: Aquilone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.335Z

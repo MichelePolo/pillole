@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:1992_Summer_Olympics_logo.svg
   article: en:1992 Summer Olympics
+  subject: Giochi della XXV Olimpiade
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.431Z

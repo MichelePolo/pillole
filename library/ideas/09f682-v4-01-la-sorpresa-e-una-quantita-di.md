@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.48
     y: 0.41
+  subject: Claude Shannon
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.164Z

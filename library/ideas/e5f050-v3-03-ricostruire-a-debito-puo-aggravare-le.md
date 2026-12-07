@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FrontLines-EGAT_2011_Environment_Photo_Contest_Top_Entry_(5842818280).jpg
   article: en:Climate change adaptation
+  subject: Climate change adaptation
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.427Z

@@ -31,6 +31,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Harris%27s_Hawk_(Parabuteo_unicinctus)_3_of_4_in_set.jpg
   article: en:Harris's hawk
+  subject: Parabuteo unicinctus
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.122Z

@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Comet_Encke.jpg
   article: it:Cometa Encke
+  subject: Cometa Encke
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

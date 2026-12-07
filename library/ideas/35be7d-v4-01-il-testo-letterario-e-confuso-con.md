@@ -30,6 +30,7 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Printing3_Walk_of_Ideas_Berlin.JPG
   article: it:Letteratura
+  subject: Letteratura
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.868Z

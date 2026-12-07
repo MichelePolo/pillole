@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg
   article: it:Dromaius novaehollandiae
+  subject: Dromaius novaehollandiae
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.260Z

@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.47
     y: 0.3
+  subject: Whitelaw Reid
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.846Z

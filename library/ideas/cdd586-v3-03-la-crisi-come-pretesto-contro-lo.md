@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.49
     y: 0.31
+  subject: Lewis Franklin Powell, Jr.
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

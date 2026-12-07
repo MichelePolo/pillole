@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Indigenous_Americans_by_county.png
   article: en:Native Americans in the United States
+  subject: Nativi americani degli Stati Uniti d'America
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.139Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif
   article: it:Camera anecoica
+  subject: Camera anecoica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.986Z

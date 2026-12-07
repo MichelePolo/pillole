@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Physicians_attending_at_the_death_of_Albert,_Prince_Consort._Wellcome_V0006743.jpg
   article: it:Medicina generale
+  subject: Medicina generale
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.148Z

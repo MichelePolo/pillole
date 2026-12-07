@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Domestic_Pigeon_Flock.jpg
   article: en:Bird flight
   bg: "#4e6c9b"
+  subject: Bird flight
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.121Z

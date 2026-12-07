@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.47
     y: 0.5
+  subject: Wangari Maathai
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.218Z

@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Digesting_Duck.jpg
   article: en:Reductionism
   bg: "#ffffff"
+  subject: Riduzionismo (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.499Z

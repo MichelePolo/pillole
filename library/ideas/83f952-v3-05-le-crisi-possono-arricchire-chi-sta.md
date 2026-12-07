@@ -29,6 +29,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
   article: it:Pandemia di COVID-19
+  subject: Pandemia di COVID-19
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.663Z

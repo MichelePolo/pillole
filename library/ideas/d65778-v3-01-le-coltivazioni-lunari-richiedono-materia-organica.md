@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877.jpg
   article: en:Lunar regolith
+  subject: Superficie della Luna
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.114Z

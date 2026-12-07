@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Body_snatchers_at_work,_Old_Crown_Inn,_Penicuik.JPG
   article: en:Body snatching
+  subject: Furto di cadaveri
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.391Z

@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png
   article: en:Autoencoder
   bg: "#ffffff"
+  subject: Autocodificatore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.331Z

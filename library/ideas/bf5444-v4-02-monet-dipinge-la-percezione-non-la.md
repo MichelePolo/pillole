@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg
   article: en:The Magpie (Monet)
+  subject: La gazza
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.270Z

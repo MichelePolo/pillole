@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Legal_Systems_-_Global.svg
   article: en:Common law
+  subject: Common law
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.605Z

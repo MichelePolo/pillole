@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg
   article: it:Processo decisionale di Markov
   bg: "#ffffff"
+  subject: Processo decisionale di Markov
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.165Z

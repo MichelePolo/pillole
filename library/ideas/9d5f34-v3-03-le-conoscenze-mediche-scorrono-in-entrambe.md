@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.49
     y: 0.31
+  subject: Caspar Schamberger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.862Z

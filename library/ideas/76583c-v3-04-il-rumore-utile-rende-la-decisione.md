@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Linear_Decision_Boundary.png
   article: en:Decision boundary
+  subject: Decision boundary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.186Z

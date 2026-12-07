@@ -34,6 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyklometr.jpg
   article: en:Cryptanalysis
   bg: "#ffffff"
+  subject: Crittoanalisi
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.574Z

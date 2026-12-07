@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Withrow_tower_nice_500_pix.jpg
   article: en:Withrow High School
+  subject: Withrow High School
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.271Z

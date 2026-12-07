@@ -32,6 +32,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Arctic_(orthographic_projection_with_highlights).svg
   article: en:Arctic
+  subject: Artide
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.463Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0 pl
   page: https://commons.wikimedia.org/wiki/File:Gentryfikacja_ulica_Okrzei_r%C3%B3g_Wrzesi%C5%84skiej_w_Warszawie.jpg
   article: it:Gentrificazione
+  subject: Gentrificazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.265Z

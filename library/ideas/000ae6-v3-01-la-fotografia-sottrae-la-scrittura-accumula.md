@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.5
     y: 0.49
+  subject: Gerhard Richter
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.122Z

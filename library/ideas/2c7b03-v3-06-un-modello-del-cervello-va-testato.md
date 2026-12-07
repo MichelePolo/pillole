@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Green_iris.jpg
   article: it:Pupilla
   bg: "#000000"
+  subject: Pupilla
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.355Z

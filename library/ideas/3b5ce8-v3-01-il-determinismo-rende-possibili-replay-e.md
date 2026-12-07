@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.59
     y: 0.43
+  subject: Multigiocatore
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

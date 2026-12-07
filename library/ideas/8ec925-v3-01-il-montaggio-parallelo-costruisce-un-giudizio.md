@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.49
     y: 0.37
+  subject: David Wark Griffith
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.136Z

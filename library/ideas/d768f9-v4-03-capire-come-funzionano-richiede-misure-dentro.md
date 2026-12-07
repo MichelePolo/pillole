@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Anatase_(titania,_TiO2)_photocatalyst_producing_hydrogen.jpg
   article: en:Photocatalysis
+  subject: Fotocatalisi
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.377Z

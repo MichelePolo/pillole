@@ -34,6 +34,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg
   article: en:Pulsar
+  subject: Pulsar
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.243Z

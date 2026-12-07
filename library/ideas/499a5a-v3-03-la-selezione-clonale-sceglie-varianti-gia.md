@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Clonal_selection.svg
   article: en:Clonal selection
   bg: "#ffffff"
+  subject: Clonal selection
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.365Z

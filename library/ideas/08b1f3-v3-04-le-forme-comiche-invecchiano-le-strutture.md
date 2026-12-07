@@ -37,6 +37,7 @@ image:
   focus:
     x: 0.53
     y: 0.26
+  subject: Raymond Williams
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

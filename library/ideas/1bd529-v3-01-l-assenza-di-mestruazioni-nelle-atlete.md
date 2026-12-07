@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:RED-S_EN.svg
   article: en:Relative energy deficiency in sport
   bg: "#ffffff"
+  subject: Triade dell'atleta femmina
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.382Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Roland_RE-101_Space_Echo_-_looped_tape.jpg
   article: it:Tape loop
+  subject: Tape loop
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.770Z

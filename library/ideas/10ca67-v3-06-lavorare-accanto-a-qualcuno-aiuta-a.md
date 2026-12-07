@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.28
     y: 0.46
+  subject: Coworking
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.847Z

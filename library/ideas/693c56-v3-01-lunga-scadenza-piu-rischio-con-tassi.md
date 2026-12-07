@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance_2,_Santa_Clara,_California.jpg
   article: en:Silicon Valley Bank
+  subject: Silicon Valley Bank
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.642Z

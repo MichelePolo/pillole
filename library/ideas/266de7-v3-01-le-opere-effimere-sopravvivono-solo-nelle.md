@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Sand_art_of_Ratha_Yatra_by_Sudarsan_Pattnaik.jpg
   article: en:Sand art and play
+  subject: Sculture di sabbia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.731Z

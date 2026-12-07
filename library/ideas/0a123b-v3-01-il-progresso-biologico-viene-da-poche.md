@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png
   article: en:CRISPR gene editing
   bg: "#ffffff"
+  subject: Tecnica CRISPR
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.169Z

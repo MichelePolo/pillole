@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:NPT_parties.svg
   article: en:Treaty on the Non-Proliferation of Nuclear Weapons
+  subject: Trattato di non proliferazione nucleare
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.227Z

@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg
   article: en:Zoroastrianism
+  subject: Zoroastrismo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.458Z

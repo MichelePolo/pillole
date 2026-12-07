@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_entr%C3%A9e_principale_01.jpg
   article: it:Cimitero di Père-Lachaise
+  subject: Cimitero di Père-Lachaise
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

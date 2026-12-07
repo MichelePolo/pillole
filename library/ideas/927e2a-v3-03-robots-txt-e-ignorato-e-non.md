@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Robots_txt.svg
   article: en:Robots.txt
   bg: "#ffffff"
+  subject: Protocollo di esclusione robot
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

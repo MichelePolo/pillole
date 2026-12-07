@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.46
     y: 0.35
+  subject: Derek Parfit
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.824Z

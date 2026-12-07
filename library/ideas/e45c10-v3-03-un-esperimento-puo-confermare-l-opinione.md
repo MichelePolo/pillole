@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Old_Bedford_River_at_Welney_-_geograph.org.uk_-_688607.jpg
   article: en:Bedford Level experiment
+  subject: Bedford Level experiment
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.456Z

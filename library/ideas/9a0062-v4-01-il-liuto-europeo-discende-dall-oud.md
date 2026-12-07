@@ -31,6 +31,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Renaissance_laute,_Lautenbau_(by_blackbiird,_2006-08-08).jpg
   article: it:Liuto
+  subject: Liuto
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

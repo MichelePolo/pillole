@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Quits_in_United_States_(2015_to_2025).svg
   article: en:Great Resignation
   bg: "#ffffff"
+  subject: Grandi dimissioni
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.850Z

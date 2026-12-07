@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg
   article: en:Glueball
   bg: "#ffffff"
+  subject: Glueball
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.905Z

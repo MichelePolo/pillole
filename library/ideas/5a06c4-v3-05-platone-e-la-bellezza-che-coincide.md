@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.48
     y: 0.48
+  subject: Platone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.442Z

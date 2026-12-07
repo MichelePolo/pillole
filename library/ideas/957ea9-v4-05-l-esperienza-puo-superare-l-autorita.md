@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.42
     y: 0.23
+  subject: William Tecumseh Sherman
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.393Z

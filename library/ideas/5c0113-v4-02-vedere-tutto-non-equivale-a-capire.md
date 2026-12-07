@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.54
     y: 0.33
+  subject: Paweł Pawlikowski
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.159Z

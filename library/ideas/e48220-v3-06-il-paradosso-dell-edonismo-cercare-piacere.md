@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.47
     y: 0.42
+  subject: Henry Sidgwick
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.032Z

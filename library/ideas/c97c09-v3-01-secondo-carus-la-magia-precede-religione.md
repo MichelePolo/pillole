@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Historia_Mundi_Naturalis,_Plinii_Secundi.jpg
   article: it:Magia
+  subject: Magia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.767Z

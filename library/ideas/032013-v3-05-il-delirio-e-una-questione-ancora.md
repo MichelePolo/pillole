@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Phrenology1.jpg
   article: it:Filosofia della mente
+  subject: Filosofia della mente
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.060Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Easter_chocolate_in_suburban_food_store_in_Brisbane,_Australia_in_2018.jpg
   article: it:Mercificazione
+  subject: Mercificazione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

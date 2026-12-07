@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.svg
   article: en:Elliptic-curve cryptography
   bg: "#ffffff"
+  subject: Crittografia ellittica
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.333Z

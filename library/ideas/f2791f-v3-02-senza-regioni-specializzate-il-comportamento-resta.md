@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Platyhelminthes_diversity.jpg
   article: en:Flatworm
+  subject: Platyhelminthes
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.169Z

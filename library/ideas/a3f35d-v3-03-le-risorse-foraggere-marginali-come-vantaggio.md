@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Toscana_Schafe.jpg
   article: it:Pascolo
+  subject: Pascolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.033Z

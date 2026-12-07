@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Haskell-Logo.svg
   article: it:Haskell (linguaggio di programmazione)
+  subject: Haskell (linguaggio di programmazione)
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

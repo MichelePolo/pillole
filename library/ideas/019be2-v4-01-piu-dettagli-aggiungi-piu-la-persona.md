@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://en.wikipedia.org/wiki/File:Hammersmith_Ghost.PNG
   article: en:Ghost
+  subject: Fantasma
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.437Z

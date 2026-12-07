@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ariosto_-_Orlando_Furioso,_1551_-_5918999_FERE001606_00005.tif
   article: it:Orlando furioso
+  subject: Orlando furioso
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.506Z

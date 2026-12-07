@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Friction_Animation_2_Blocks.gif
   article: en:Friction
+  subject: Attrito
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.771Z

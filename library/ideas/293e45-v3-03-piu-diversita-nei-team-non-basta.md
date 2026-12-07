@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Codebeispiel_-_Syntax_error.png
   article: en:Software bug
   bg: "#000000"
+  subject: Bug
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.661Z

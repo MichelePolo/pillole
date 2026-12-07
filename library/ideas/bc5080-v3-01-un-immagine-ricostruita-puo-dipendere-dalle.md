@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
   article: it:Event Horizon Telescope
   bg: "#0a0603"
+  subject: Event Horizon Telescope
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.267Z

@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Schop_welt_2ed.jpg
   article: it:Il mondo come volontà e rappresentazione
   bg: "#ffffff"
+  subject: Il mondo come volontà e rappresentazione
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.862Z

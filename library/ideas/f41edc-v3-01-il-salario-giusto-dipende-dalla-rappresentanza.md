@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Waiting_for_a_Living_Wage_Poster_Catherine_Courtauld_1913.jpg
   article: it:Salario minimo
+  subject: Salario minimo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.177Z

@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Monumento_a_Lorenzo_Calogero.jpg
   article: it:Lorenzo Calogero
+  subject: Lorenzo Calogero
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.459Z

@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:The_Southern_Milky_Way_Above_ALMA.jpg
   article: en:Very-long-baseline interferometry
+  subject: Interferometria a lunghissima base
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

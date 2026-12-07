@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.24
     y: 0.47
+  subject: Crimine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

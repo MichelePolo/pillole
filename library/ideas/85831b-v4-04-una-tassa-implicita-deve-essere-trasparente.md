@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.43
     y: 0.31
+  subject: Imposta
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

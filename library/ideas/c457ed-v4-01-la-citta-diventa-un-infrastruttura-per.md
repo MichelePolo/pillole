@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
   article: en:Overtourism
+  subject: Iperturismo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.170Z

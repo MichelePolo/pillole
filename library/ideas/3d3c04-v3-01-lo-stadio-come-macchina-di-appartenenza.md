@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Cremonese,_26_December_2023_01.jpg
   article: it:Stadio Renzo Barbera
+  subject: Stadio Renzo Barbera
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.110Z

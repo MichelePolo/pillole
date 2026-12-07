@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Henry_III_funeral_head.jpg
   article: it:Enrico III d'Inghilterra
+  subject: Enrico III d'Inghilterra
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.031Z

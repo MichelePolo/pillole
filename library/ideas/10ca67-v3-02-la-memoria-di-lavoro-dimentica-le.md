@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:BaddeleysWorkingMemory.svg
   article: it:Memoria di lavoro
+  subject: Memoria di lavoro
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.845Z

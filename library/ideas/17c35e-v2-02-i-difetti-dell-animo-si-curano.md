@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Seneca_the_Younger,_Letters,_Florence,_Plut._45.33.jpg
   article: it:Epistulae morales ad Lucilium
+  subject: Epistulae morales ad Lucilium
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.809Z

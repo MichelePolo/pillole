@@ -28,6 +28,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mercury_Magnetic_Field_NASA.jpg
   article: en:Mercury's magnetic field
+  subject: Magnetosfera di Mercurio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.997Z

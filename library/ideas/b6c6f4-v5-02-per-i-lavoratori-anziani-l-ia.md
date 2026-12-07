@@ -31,6 +31,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_004.jpg
   article: en:OECD
+  subject: Organizzazione per la cooperazione e lo sviluppo economico
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.327Z

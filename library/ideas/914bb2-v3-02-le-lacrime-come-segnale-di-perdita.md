@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Dolorosa,_de_Pedro_de_Mena_-_Real_Monasterio_de_San_Joaqu%C3%ADn_y_Santa_Ana_-_Valladolid_(10).jpg
   article: it:Pianto
+  subject: Pianto
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.908Z

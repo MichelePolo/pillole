@@ -30,6 +30,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg
   article: en:Clinical trial
+  subject: Studio clinico
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.374Z

@@ -36,6 +36,7 @@ image:
   focus:
     x: 0.38
     y: 0.29
+  subject: Johann Joachim Quantz
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

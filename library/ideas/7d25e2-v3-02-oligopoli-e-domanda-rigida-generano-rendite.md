@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Supply-and-demand.svg
   article: it:Domanda e offerta
   bg: "#ffffff"
+  subject: Domanda e offerta
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.423Z

@@ -30,6 +30,7 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Transcription_Factors.svg
   article: en:Transcription factor
+  subject: Fattore di trascrizione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.105Z

@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg
   article: it:Chiesa di San Carlo alle Quattro Fontane
+  subject: Chiesa di San Carlo alle Quattro Fontane
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.033Z

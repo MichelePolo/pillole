@@ -31,6 +31,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:%27Caroline%27_(44779589635).jpg
   article: it:Scoiattolo
+  subject: Scoiattolo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

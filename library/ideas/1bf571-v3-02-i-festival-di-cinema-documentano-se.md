@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Karlovy_Vary_International_Film_Festival_2024.jpg
   article: en:Karlovy Vary International Film Festival
+  subject: Festival internazionale del cinema di Karlovy Vary
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.438Z

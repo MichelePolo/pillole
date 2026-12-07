@@ -28,6 +28,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Mastermind.jpg
   article: en:Abductive reasoning
+  subject: Abduzione
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.017Z

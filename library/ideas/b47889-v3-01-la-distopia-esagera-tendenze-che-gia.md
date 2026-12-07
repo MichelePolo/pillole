@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg
   article: en:Dystopia
+  subject: Distopia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.953Z

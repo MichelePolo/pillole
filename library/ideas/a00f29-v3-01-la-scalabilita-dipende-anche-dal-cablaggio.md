@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.61
     y: 0.23
+  subject: Superconducting quantum computing
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.574Z

@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:AIG_Headquarters.jpg
   article: en:Too big to fail
+  subject: Too big to fail
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.670Z

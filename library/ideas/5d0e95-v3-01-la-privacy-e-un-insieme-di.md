@@ -33,6 +33,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg
   article: en:Privacy
+  subject: Privacy
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.311Z

@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg
   article: en:Copyright
   bg: "#ffffff"
+  subject: Copyright
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.700Z

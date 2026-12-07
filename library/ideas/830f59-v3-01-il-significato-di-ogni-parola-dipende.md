@@ -34,6 +34,7 @@ image:
   focus:
     x: 0.38
     y: 0.57
+  subject: Willard Van Orman Quine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.732Z

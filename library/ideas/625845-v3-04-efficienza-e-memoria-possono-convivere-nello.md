@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg
   article: en:San Siro
+  subject: Stadio Giuseppe Meazza
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.492Z

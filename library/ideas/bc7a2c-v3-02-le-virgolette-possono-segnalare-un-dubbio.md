@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Tipi_di_virgolette.svg
   article: it:Virgolette
+  subject: Virgolette
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.602Z

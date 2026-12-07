@@ -31,6 +31,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:South_Africa_2001_Zulu_speakers_proportion_map.svg
   article: it:Lingua zulu
+  subject: Lingua zulu
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.913Z

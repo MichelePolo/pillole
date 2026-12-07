@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
   article: it:Scacchi
+  subject: Scacchi
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.941Z

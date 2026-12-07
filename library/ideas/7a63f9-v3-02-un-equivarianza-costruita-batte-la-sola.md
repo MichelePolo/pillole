@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Brillouin_Zone_(1st,_FCC).svg
   article: en:Symmetry (physics)
   bg: "#ffffff"
+  subject: Simmetria (fisica)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.386Z

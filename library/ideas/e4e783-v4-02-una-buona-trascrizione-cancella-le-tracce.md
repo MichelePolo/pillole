@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Autograph_score_of_part_of_Act2_(Wolf%27s_Glen)_of_%27Der_Freisch%C3%BCtz%27_-_NGO4p1116.jpg
   article: en:Orchestration
+  subject: Orchestrazione
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

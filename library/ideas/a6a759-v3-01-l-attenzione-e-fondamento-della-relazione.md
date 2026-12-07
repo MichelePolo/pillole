@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Medical_Students_Writing_@_Lewis_Katz_School_of_Medicine.jpg
   article: en:Narrative medicine
+  subject: Narrative medicine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.938Z

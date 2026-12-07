@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Casio_fx-85WA_20050529.jpg
   article: it:Calcolatrice
   bg: "#ffffff"
+  subject: Calcolatrice
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.719Z

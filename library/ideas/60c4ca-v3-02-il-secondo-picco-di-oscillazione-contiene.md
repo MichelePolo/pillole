@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg
   article: en:Neutrino oscillation
+  subject: Oscillazione del neutrino
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.433Z

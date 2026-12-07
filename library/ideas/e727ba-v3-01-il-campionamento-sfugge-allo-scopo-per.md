@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Roland_TR-808_drum_machine.jpg
   article: it:Drum machine
   bg: "#fdfdfd"
+  subject: Drum machine
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.768Z

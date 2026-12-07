@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SN1994D.jpg
   article: en:Supernova
+  subject: Supernova
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.917Z

@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PPTMooresLawai.jpg
   article: en:Futures studies
   bg: "#474747"
+  subject: Futurologia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.042Z

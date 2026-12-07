@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Brahan_Seer_Stone_in_Craig_Wood_(geograph_5898096).jpg
   article: en:Brahan Seer
+  subject: Brahan Seer
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

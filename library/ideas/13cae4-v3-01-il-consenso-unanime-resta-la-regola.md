@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.81
     y: 0.44
+  subject: Convenzione quadro delle Nazioni Unite sui cambiamenti climatici
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.616Z

@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world
+  subject: Ipotesi del mondo a RNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.644Z

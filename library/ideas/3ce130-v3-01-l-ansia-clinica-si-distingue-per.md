@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.67
     y: 0.74
+  subject: Disturbo d'ansia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.739Z

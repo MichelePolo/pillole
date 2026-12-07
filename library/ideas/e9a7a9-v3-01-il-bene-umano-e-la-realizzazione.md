@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.46
     y: 0.27
+  subject: Thomas Hill Green
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.827Z

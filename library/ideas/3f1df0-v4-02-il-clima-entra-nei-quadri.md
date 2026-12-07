@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thomas_Wyke-_Thames_frost_fair.JPG
   article: it:Piccola era glaciale
+  subject: Piccola era glaciale
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.324Z

@@ -32,6 +32,7 @@ image:
   focus:
     x: 0.5
     y: 0.16
+  subject: Teoria del grande uomo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.207Z

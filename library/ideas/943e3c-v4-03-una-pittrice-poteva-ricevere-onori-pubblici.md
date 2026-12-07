@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Piazza_Rossini_(Bologna)_01.jpg
   article: it:Basilica di San Giacomo Maggiore
+  subject: Basilica di San Giacomo Maggiore
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.844Z

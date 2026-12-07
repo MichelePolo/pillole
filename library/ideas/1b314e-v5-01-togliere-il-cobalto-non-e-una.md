@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell_protonic.svg
   article: en:Protonic ceramic fuel cell
   bg: "#ffffff"
+  subject: Pila a combustibile a ceramica protonica
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.317Z

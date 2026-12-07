@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Casa_gialla_in_Sicilia_-_2010.jpg
   article: it:Casa
+  subject: Casa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.988Z

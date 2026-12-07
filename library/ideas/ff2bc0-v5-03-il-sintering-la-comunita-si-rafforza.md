@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Anishinaabe-Anishinini_Distribution_Map.svg
   article: en:Anishinaabe
+  subject: Anishinaabeg
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.139Z

@@ -32,6 +32,7 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:School_Strike_4_Climate_Brisbane_099_(48769651073).jpg
   article: en:Eco-anxiety
+  subject: Ecoansia
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.889Z

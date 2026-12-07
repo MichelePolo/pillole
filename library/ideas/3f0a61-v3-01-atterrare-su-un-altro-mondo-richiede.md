@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif
   article: en:Mars 2020
+  subject: Mars 2020
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.523Z

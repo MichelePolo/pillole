@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
   article: en:Transformer (deep learning)
   bg: "#ffffff"
+  subject: Trasformatore (informatica)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

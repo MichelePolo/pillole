@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:DNA_tetrahedron_white.png
   article: en:DNA nanotechnology
   bg: "#ffffff"
+  subject: Nanotecnologia del DNA
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.355Z

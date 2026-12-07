@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Population_curve.svg
   article: en:Doomsday argument
+  subject: Doomsday argument
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.421Z

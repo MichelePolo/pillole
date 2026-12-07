@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:2022_Russian_invasion_of_Ukraine.svg
   article: it:Invasione russa dell'Ucraina del 2022
+  subject: Invasione russa dell'Ucraina del 2022
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.978Z

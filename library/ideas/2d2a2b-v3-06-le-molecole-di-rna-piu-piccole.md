@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.62
     y: 0.51
+  subject: Philipp Holliger
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.585Z

@@ -34,6 +34,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Binary_logarithm_plot_with_ticks.svg
   article: it:Logaritmo
   bg: "#ffffff"
+  subject: Logaritmo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.961Z

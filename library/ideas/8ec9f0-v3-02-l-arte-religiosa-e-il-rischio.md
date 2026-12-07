@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg
   article: en:Council of Trent
+  subject: Concilio di Trento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.698Z

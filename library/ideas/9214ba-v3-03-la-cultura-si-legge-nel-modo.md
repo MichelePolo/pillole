@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg
   article: en:House
+  subject: Casa
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.989Z

@@ -31,6 +31,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Magnetic_Dip.svg
   article: en:Magnetic dip
+  subject: Inclinazione magnetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.463Z

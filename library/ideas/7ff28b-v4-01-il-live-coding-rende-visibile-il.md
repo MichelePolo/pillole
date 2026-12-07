@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Live_Coding_performance_at_Miscellania.jpg
   article: en:Live coding
+  subject: Live coding
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.171Z

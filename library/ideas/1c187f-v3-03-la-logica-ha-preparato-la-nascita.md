@@ -32,6 +32,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Lowenheim-skolem.svg
   article: it:Teorema di Löwenheim-Skolem
+  subject: Teorema di Löwenheim-Skolem
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

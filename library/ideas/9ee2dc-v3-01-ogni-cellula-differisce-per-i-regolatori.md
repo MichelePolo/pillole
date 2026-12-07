@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:MIT_HST.951J_-_6.873J_Medical_Decision_Support,_Fall_2005_-_Gene_Expression_-_4815083151.jpg
   article: en:Gene expression
+  subject: Espressione genica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.459Z

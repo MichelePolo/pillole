@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Path_of_least_resistance.jpg
   article: en:Principle of least effort
+  subject: Principle of least effort
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:13:58.113Z

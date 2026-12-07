@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Patch_of_the_New_York_City_Police_Department.svg
   article: en:New York City Police Department
+  subject: New York City Police Department
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

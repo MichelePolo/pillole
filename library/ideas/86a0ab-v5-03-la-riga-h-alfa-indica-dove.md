@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Bohr_atom_model.svg
   article: en:Hydrogen-alpha
   bg: "#ffffff"
+  subject: H-alfa
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.189Z

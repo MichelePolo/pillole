@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.43
     y: 0.36
+  subject: Neuroetica
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.338Z

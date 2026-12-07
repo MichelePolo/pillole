@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:G%C3%B6tz_von_Berlichingen.jpeg
   article: it:Xilografia
+  subject: Xilografia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.352Z

@@ -29,6 +29,7 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg
   article: en:Electric vehicle
+  subject: Veicolo elettrico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.800Z

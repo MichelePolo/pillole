@@ -33,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Syntax_tree.svg
   article: en:Colorless green ideas sleep furiously
   bg: "#ffffff"
+  subject: Colorless green ideas sleep furiously
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.321Z

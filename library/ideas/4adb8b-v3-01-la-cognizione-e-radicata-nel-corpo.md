@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.46
     y: 0.11
+  subject: Filosofia del corpo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.371Z

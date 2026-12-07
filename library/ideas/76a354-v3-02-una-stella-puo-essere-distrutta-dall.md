@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:BlackHoleMovementsmoother.gif
   article: en:Accretion disk
   bg: "#000000"
+  subject: Disco di accrescimento
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.246Z

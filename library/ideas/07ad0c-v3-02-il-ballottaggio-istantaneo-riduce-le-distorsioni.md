@@ -29,6 +29,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Scheda-di-voto-alternativo.svg
   article: it:Voto alternativo
   bg: "#ffffff"
+  subject: Voto alternativo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.943Z

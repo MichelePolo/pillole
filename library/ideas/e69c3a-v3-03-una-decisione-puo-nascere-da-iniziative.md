@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.51
     y: 0.16
+  subject: Augusto Pinochet
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

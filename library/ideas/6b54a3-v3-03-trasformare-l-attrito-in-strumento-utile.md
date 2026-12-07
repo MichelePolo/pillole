@@ -32,6 +32,7 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Skoda_03_T_roof.jpg
   article: it:Freno rigenerativo
+  subject: Freno rigenerativo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.772Z

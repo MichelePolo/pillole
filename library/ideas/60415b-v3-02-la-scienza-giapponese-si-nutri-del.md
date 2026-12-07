@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.69
     y: 0.37
+  subject: Rangaku
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

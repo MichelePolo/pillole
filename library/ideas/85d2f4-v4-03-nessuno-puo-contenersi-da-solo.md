@@ -31,6 +31,7 @@ image:
   focus:
     x: 0.48
     y: 0.41
+  subject: Ugo Morelli
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.185Z

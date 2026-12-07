@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wetland_restoration_in_Australia.jpg
   article: it:Ripristino ecologico
+  subject: Ripristino ecologico
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

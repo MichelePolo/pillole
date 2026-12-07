@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.55
     y: 0.25
+  subject: Lettura
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

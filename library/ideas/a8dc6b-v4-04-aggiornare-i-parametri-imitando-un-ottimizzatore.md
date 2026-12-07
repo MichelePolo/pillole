@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NN_LSTM-Cell_v2.svg
   article: en:Long short-term memory
   bg: "#ffffff"
+  subject: Memoria a lungo e breve termine
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.333Z

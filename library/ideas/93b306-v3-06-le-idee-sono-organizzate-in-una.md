@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Michelangelo,_schiavo_detto_atlante_(dettaglio).jpg
   article: it:Forma (filosofia)
+  subject: Forma (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.624Z

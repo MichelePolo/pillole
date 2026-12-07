@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png
   article: en:Neuron
   bg: "#ffffff"
+  subject: Neurone
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.104Z

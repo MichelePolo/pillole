@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg
   article: en:Word embedding
   bg: "#ffffff"
+  subject: Word embedding
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.644Z

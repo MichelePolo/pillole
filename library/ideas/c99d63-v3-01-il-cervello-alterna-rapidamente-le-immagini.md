@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Binocular_rivalry.jpg
   article: en:Binocular rivalry
   bg: "#000000"
+  subject: Binocular rivalry
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.028Z

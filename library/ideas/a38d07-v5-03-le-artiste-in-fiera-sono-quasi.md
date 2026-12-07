@@ -35,6 +35,7 @@ image:
   focus:
     x: 0.46
     y: 0.23
+  subject: Fotografia
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.240Z

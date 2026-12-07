@@ -32,6 +32,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg
   article: en:Spotify
+  subject: Spotify
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.179Z

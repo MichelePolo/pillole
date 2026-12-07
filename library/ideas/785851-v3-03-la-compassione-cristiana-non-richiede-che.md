@@ -32,6 +32,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg
   article: en:The Return of the Prodigal Son (Rembrandt)
+  subject: Ritorno del figliol prodigo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.337Z

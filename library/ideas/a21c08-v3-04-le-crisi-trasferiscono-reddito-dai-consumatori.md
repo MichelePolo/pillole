@@ -30,6 +30,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Petroleum_sample.jpg
   article: it:Petrolio
+  subject: Petrolio
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.613Z

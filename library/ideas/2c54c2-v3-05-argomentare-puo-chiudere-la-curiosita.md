@@ -30,6 +30,7 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png
   article: en:Argument
+  subject: Argomento (filosofia)
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.211Z

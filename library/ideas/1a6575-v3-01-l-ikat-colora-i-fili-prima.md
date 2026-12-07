@@ -29,6 +29,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%27Kain_endek%27_(ceremonial_ikat_hanging)_from_Buleleng,_Bali,_Indonesia.jpg
   article: it:Ikat
+  subject: Ikat
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.627Z

@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Brazil_(1968%E2%80%931992).svg
   article: en:Military dictatorship in Brazil
   bg: "#009440"
+  subject: Dittatura militare brasiliana
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

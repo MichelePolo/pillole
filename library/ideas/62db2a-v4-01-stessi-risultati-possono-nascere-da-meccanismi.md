@@ -32,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Estradiol.svg
   article: it:Estradiolo
   bg: "#ffffff"
+  subject: Estradiolo
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.878Z

@@ -31,6 +31,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Domain_coloring_of_the_Riemann_zeta_function.png
   article: en:Riemann zeta function
   bg: "#ffffff"
+  subject: Funzione zeta di Riemann
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.445Z

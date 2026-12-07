@@ -31,6 +31,7 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Lichtintensit%C3%A4t_hinter_Doppelspalt.png
   article: it:Dualismo onda-particella
+  subject: Dualismo onda-particella
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.127Z

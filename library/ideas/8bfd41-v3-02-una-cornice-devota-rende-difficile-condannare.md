@@ -33,6 +33,7 @@ image:
   focus:
     x: 0.48
     y: 0.15
+  subject: Angelo
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

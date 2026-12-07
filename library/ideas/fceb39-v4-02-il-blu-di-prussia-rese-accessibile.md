@@ -29,6 +29,7 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Pigment_Berliner_Blau.JPG
   article: en:Prussian blue
+  subject: Blu di Prussia
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.087Z

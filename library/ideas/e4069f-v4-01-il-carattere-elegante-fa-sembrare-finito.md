@@ -30,6 +30,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg
   article: it:Macchina per scrivere
   bg: "#eae7e6"
+  subject: Macchina per scrivere
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.437Z

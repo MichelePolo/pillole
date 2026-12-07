@@ -30,6 +30,7 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fourier_Series.svg
   article: it:Analisi di Fourier
+  subject: Analisi di Fourier
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.628Z
