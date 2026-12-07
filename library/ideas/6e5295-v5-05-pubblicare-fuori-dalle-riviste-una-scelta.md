@@ -24,14 +24,7 @@ quiz:
 image_subjects:
   - en:ArXiv
   - en:Grigori Perelman
-image:
-  key: 77f97d780896e001f1982bf0.webp
-  w: 800
-  h: 386
-  credit: ThatOneEli
-  license: CC0
-  page: https://commons.wikimedia.org/wiki/File:ArXiv_home_page_screenshot.png
-  article: en:ArXiv
+image_miss: "qualità: schermata fitta di testo illeggibile in una card (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.219Z

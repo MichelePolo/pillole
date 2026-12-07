@@ -11,7 +11,7 @@ source:
   id: e626e5749b1c
   lang: en
   title: Goldilocks and Elliptic Curve Cryptography
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/06/ed448/
 anchor: Implementation flaws are a far greater security risk than mathematical weaknesses
@@ -30,4 +30,4 @@ created: 2026-12-07T11:10:12.334Z
 
 # Gli errori di implementazione pesano più della matematica
 
-Secondo l'autore, nella crittografia con curve ellittiche il rischio maggiore non è che la matematica si rompa, ma che il codice venga scritto male. RSA, con le dimensioni di chiave raccomandate, è rimasto inviolato per via matematica, eppure è stato compromesso molte volte a causa di implementazioni deboli. Un algoritmo può quindi essere solido sulla carta e vulnerabile nella pratica. Chi sceglie una curva dovrebbe valutare anche quanto sia difficile implementarla in modo sicuro, non solo quanti bit di sicurezza dichiari.
+Secondo John D. Cook, nella crittografia con curve ellittiche il rischio maggiore non è che la matematica si rompa, ma che il codice venga scritto male. RSA, con le dimensioni di chiave raccomandate, è rimasto inviolato per via matematica, eppure è stato compromesso molte volte a causa di implementazioni deboli. Un algoritmo può quindi essere solido sulla carta e vulnerabile nella pratica. Chi sceglie una curva dovrebbe valutare anche quanto sia difficile implementarla in modo sicuro, non solo quanti bit di sicurezza dichiari.

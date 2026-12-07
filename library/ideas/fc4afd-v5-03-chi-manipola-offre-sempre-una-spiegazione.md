@@ -2,7 +2,7 @@
 id: fc4afd-v5-03-chi-manipola-offre-sempre-una-spiegazione
 lang: it
 kind: concetto
-context: Willis Klein, la spiegazione che ci dà sempre torto
+context: Willis Klein, la spiegazione che squalifica
 topics:
   - psicologia
   - filosofia
@@ -26,14 +26,7 @@ warnings:
 image_subjects:
   - en:Gaslighting
   - en:Epistemic injustice
-image:
-  key: 38ef5f55db85c5bc8a84b09a.webp
-  w: 800
-  h: 601
-  credit: Temerarius
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Shadowofjustice.jpg
-  article: en:Epistemic injustice
+image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.195Z

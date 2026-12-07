@@ -40,4 +40,4 @@ created: 2026-12-07T11:10:12.329Z
 
 # Il pesce quattrocchi vede dentro e fuori dall'acqua
 
-Quando i primi vertebrati uscirono dall'acqua, il cambio dell'indice di rifrazione tra acqua e aria li rese fortemente miopi, di circa 40 diottrie. Il pesce quattrocchi risolve il problema con due pupille e una lente ellissoidale a diversa focale, ==così vede contemporaneamente sopra e sotto la superficie==. È l'unico animale noto capace di questa doppia visione, e mostra come un vincolo fisico possa essere aggirato con una soluzione biologica precisa.
+Quando i primi vertebrati uscirono dall'acqua, il cambio dell'indice di rifrazione tra acqua e aria li rese fortemente miopi, di circa 40 diottrie. Il pesce quattrocchi risolve il problema con due pupille e una lente ellissoidale a diversa focale, ==così vede contemporaneamente sopra e sotto la superficie==. È uno dei pochissimi animali capaci di questa doppia visione, e mostra come un vincolo fisico possa essere aggirato con una soluzione biologica precisa.

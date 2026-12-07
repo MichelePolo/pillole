@@ -36,4 +36,4 @@ created: 2026-12-07T11:10:12.260Z
 
 # Il Dictionnaire infernal unisce Illuminismo e occulto
 
-Il Dictionnaire infernal di Jacques Collin de Plancy, pubblicato per la prima volta nel 1818, è un immenso repertorio di tutto ciò che riguarda il diabolico. Il successo cresce con l'edizione finale del 1863, riccamente illustrata, che lo consacra come opera di riferimento per lo studio e la rappresentazione dei demoni. Secondo Ed Simon, al cuore del libro c'è una sintesi improbabile ma pertinente: ==il rigore dei Lumi unito alla materia occulta==. Un catalogo del soprannaturale costruito con lo spirito razionale del Settecento.
+Il Dictionnaire infernal di Jacques Collin de Plancy, pubblicato per la prima volta nel 1818, è un immenso repertorio di tutto ciò che riguarda il diabolico. Ebbe successo da subito, ma è l'edizione finale del 1863, riccamente illustrata, a consacrarlo come opera di riferimento per lo studio e la rappresentazione dei demoni. Secondo Ed Simon, al cuore del libro c'è una sintesi improbabile ma pertinente: ==il rigore dei Lumi unito alla materia occulta==. Un catalogo del soprannaturale costruito con lo spirito razionale del Settecento.

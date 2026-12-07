@@ -17,7 +17,7 @@ source:
 anchor: spending time with trusted others who respond empathically, validate someone’s emotions and don’t cast unwarranted doubt on their beliefs ought to help re-establish
 anchor_check: exact
 quiz:
-  q: Nel modello di Willis Klein, che cosa può ristabilire il senso di agency epistemica eroso dal gaslighting?
+  q: Nel modello di Willis Klein, che cosa può ristabilire la fiducia nella propria capacità di conoscere erosa dal gaslighting?
   a: Il tempo passato con persone fidate che rispondono con empatia, convalidano le emozioni e non mettono in dubbio senza motivo le nostre convinzioni.
 image_subjects:
   - en:Empathy
@@ -39,4 +39,4 @@ created: 2026-12-07T11:10:12.196Z
 
 # L'empatia affettiva come antidoto al gaslighting
 
-Willis Klein sostiene che, come il gaslighting si impara dalle relazioni di fiducia, così può essere contrastato dall'apprendimento sociale. Chi ci circonda con empatia, convalida le nostre emozioni e non mette in dubbio senza motivo le nostre convinzioni aiuta a ricostruire il senso di agency epistemica che il gaslighting erode. L'ipotesi è che lo stesso meccanismo che ci fa dubitare possa anche riportarci fiducia nelle nostre capacità.
+Willis Klein sostiene che, come il gaslighting si impara dalle relazioni di fiducia, così può essere contrastato dall'apprendimento sociale. Chi ci circonda con empatia, convalida le nostre emozioni e non mette in dubbio senza motivo le nostre convinzioni aiuta a ricostruire la fiducia nella propria capacità di conoscere che il gaslighting erode. L'ipotesi è che lo stesso meccanismo che ci fa dubitare possa anche riportarci fiducia nelle nostre capacità.

@@ -25,15 +25,7 @@ image_subjects:
   - it:Parlamento inglese
   - it:Monarchia costituzionale
   - it:Jared Diamond
-image:
-  key: f152f90c621406a4a256c035.webp
-  w: 800
-  h: 800
-  credit: Sodacan
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_England_(1558-1603).svg
-  article: it:Parlamento d'Inghilterra
-  bg: "#ffffff"
+image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.249Z

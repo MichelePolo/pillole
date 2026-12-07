@@ -38,4 +38,4 @@ created: 2026-12-07T11:10:12.331Z
 
 # Campo visivo largo o visione tridimensionale
 
-Gli animali possono distribuire gli occhi in due modi diversi. I gufi sovrappongono ampiamente i campi visivi, e così ottengono la stereopsi, cioè la percezione della profondità, e compensano con una rotazione del collo quasi a 360 gradi. Gli erbivori spostano gli occhi lateralmente, ==per vedere quasi tutto intorno a sé a scapito della visione tridimensionale==. Ogni configurazione è un compromesso tra sguardo panoramico e percezione della profondità.
+Gli animali possono distribuire gli occhi in due modi diversi. I gufi sovrappongono ampiamente i campi visivi, e così ottengono la stereopsi, cioè la percezione della profondità, e compensano con una rotazione del collo fino a circa 270 gradi. Gli erbivori spostano gli occhi lateralmente, ==per vedere quasi tutto intorno a sé a scapito della visione tridimensionale==. Ogni configurazione è un compromesso tra sguardo panoramico e percezione della profondità.

@@ -2,7 +2,7 @@
 id: 2d83c2-v5-04-tre-garanzie-elettorali-non-possono-coesistere
 lang: it
 kind: dato
-context: Klausen e Holdum, i sistemi elettorali a due livelli
+context: Klausen e Holdum, voto a due livelli
 topics:
   - economia
   - matematica

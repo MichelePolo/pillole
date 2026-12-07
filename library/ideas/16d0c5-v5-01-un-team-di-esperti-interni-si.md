@@ -13,6 +13,7 @@ source:
   id: 16d0c5c13aab
   lang: en
   title: The value of in-house expertise
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/in-house/
 anchor: that would pay for the team in perpetuity
@@ -38,4 +39,4 @@ created: 2026-12-07T11:10:12.199Z
 
 # Un team di esperti interni si ripaga da solo
 
-Dan Luu sostiene che competenze profonde e interne, come un team dedicato al kernel Linux, costano meno di quanto rendono. Un singolo ottimizzatore che riduce di appena lo 0,5% il costo totale di gestione dell'infrastruttura copre lo stipendio del team per sempre. Nelle grandi aziende anche guadagni percentuali minuscoli valgono cifre enormi in termini assoluti, quindi il valore di queste figure non si misura sui singoli incidenti ma sull'accumulo di piccoli miglioramenti.
+Dan Luu sostiene che competenze profonde e interne, come un team dedicato al kernel Linux, costano meno di quanto rendono. Un singolo ottimizzatore che riduce di appena lo 0,5% il costo totale di gestione dell'infrastruttura copre lo stipendio del team per sempre. Nelle grandi aziende anche guadagni percentuali minuscoli valgono cifre enormi in termini assoluti, quindi queste figure, oltre ad aiutare negli incidenti, si ripagano con i piccoli miglioramenti che trovano.

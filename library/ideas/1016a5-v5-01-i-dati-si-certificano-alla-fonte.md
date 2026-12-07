@@ -18,7 +18,7 @@ anchor: "Il comune non si limita a rilasciare un certificato cartaceo su richies
 anchor_check: exact
 quiz:
   q: Nel sistema IT-Wallet dei comuni, da che cosa deriva la fiducia in un attestato anagrafico presentato dal telefono?
-  a: "Dalla sua provenienza: il dato arriva direttamente dall'ANPR del comune, è firmato digitalmente e ha un timestamp che ne certifica l'aggiornamento."
+  a: "Dalla sua provenienza: il dato arriva dalla fonte autentica, cioè il comune attraverso l'ANPR, ed è firmato digitalmente."
 image_subjects:
   - it:IT-Wallet
   - it:Carta d'identità elettronica

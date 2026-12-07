@@ -2,7 +2,7 @@
 id: 93e3dc-v5-04-separare-la-scelta-dell-azione-dalla
 lang: it
 kind: concetto
-context: Hasselt, il Double Q-learning
+context: Van Hasselt, il double Q-learning
 topics:
   - ai
   - matematica
@@ -33,4 +33,4 @@ created: 2026-12-07T11:10:12.167Z
 
 # Separare la scelta dell'azione dalla sua valutazione
 
-Usare la stessa rete sia per scegliere la migliore azione successiva sia per stimarne il valore porta a sovrastimare i valori, con instabilità nell'addestramento. Il double Q-learning di Hasselt risolve il problema usando due reti: una sceglie l'azione e l'altra ne valuta il valore. Nella DQN, la modifica minima è far scegliere l'azione alla rete principale e valutarla alla rete target.
+Usare la stessa rete sia per scegliere la migliore azione successiva sia per stimarne il valore porta a sovrastimare i valori, con instabilità nell'addestramento. Il double Q-learning di van Hasselt risolve il problema usando due reti: una sceglie l'azione e l'altra ne valuta il valore. Nella DQN, la modifica minima è far scegliere l'azione alla rete principale e valutarla alla rete target.

@@ -2,7 +2,7 @@
 id: 047919-v5-03-vedere-e-riconoscere-i-bordi-con
 lang: it
 kind: dato
-context: Hubel e Wiesel, i rilevatori di bordi
+context: Rilevatori di bordi in cervelli e reti
 topics:
   - biologia
   - ai
@@ -19,7 +19,7 @@ source:
 anchor: they trace a Klein bottle, a well-known mathematical object that has a specific equation
 anchor_check: exact
 quiz:
-  q: Quale forma matematica emerge quando si dispongono i rilevatori di bordi secondo angolo e pattern chiaro-scuro?
+  q: Quale forma matematica emerge quando si dispongono i rilevatori di bordi della corteccia visiva e delle reti neurali secondo angolo e pattern chiaro-scuro?
   a: Una bottiglia di Klein, un oggetto matematico con un'equazione precisa, sia nella corteccia sia in una rete neurale.
 image_subjects:
   - en:David H. Hubel
@@ -43,4 +43,4 @@ created: 2026-12-07T11:10:12.322Z
 
 # Vedere e riconoscere i bordi con la stessa geometria
 
-Nel cervello dei mammiferi, alcuni neuroni della corteccia visiva rispondono ai bordi con un'inclinazione precisa. Nelle prime strati di una rete neurale addestrata a riconoscere oggetti si trovano rilevatori simili, e disponendoli per angolo e per pattern chiaro-scuro si ottiene una superficie matematica chiamata bottiglia di Klein. Secondo Nina Miolane, questa regolarità non è casuale: se le risposte dei neuroni seguono un'equazione, anche la visione dovrebbe averne una.
+Nel cervello dei mammiferi, alcuni neuroni della corteccia visiva rispondono ai bordi con un'inclinazione precisa. Nei primi strati di una rete neurale addestrata a riconoscere oggetti si trovano rilevatori simili, e disponendoli per angolo e per pattern chiaro-scuro si ottiene una superficie matematica chiamata bottiglia di Klein. Secondo Nina Miolane, questa regolarità non è casuale: se le risposte dei neuroni seguono un'equazione, anche la visione dovrebbe averne una.

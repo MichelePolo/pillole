@@ -17,25 +17,18 @@ source:
 anchor: le strutture che noi umani creiamo a partire dagli assiomi sono inerentemente umane
 anchor_check: exact
 quiz:
-  q: Perché, secondo Codogno, le strutture matematiche costruite a partire dagli assiomi restano umane anche quando le sviluppa un'IA?
+  q: Perché, secondo Codogno, le strutture matematiche costruite a partire dagli assiomi restano umane, a differenza di quanto accade negli scacchi e nel go?
   a: Perché gli assiomi lasciano molta più libertà delle regole di scacchi e go, quindi le strutture che ne derivano riflettono le nostre scelte.
 image_subjects:
   - en:Go (game)
   - it:Assioma
   - it:Matematica
-image:
-  key: 70005010a6bb547e3edacdff.webp
-  w: 800
-  h: 775
-  credit: Goban1
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:FloorGoban.JPG
-  article: en:Go (game)
+image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.227Z
 ---
 
-# Le strutture matematiche restano inerentemente umane
+# Le strutture matematiche restano intrinsecamente umane
 
 Negli scacchi e nel go le regole formano un ambiente chiuso, e le macchine le sfruttano ormai meglio di noi. In matematica il punto di partenza sono gli assiomi, che lasciano molta più libertà: le strutture che ne derivano riflettono quindi le scelte di chi le costruisce. Secondo Maurizio Codogno, anche se un'IA costruisse per noi strutture del tutto aliene, starebbe giocando un altro gioco, che non ci toccherebbe direttamente.

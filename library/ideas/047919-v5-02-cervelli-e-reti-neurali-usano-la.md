@@ -2,7 +2,7 @@
 id: 047919-v5-02-cervelli-e-reti-neurali-usano-la
 lang: it
 kind: dato
-context: Nina Miolane, sulla geometria dei cervelli e delle macchine
+context: Nina Miolane, i neuroni griglia
 topics:
   - biologia
   - ai
@@ -42,4 +42,4 @@ created: 2026-12-07T11:10:12.322Z
 
 # Cervelli e reti neurali usano la stessa geometria
 
-Secondo Nina Miolane, i neuroni che guidano la navigazione nel cervello formano, quando registrati, una forma a ciambella (un toro) in uno spazio a 100 dimensioni. Anche una rete neurale artificiale addestrata a orientarsi produce neuroni griglia e la stessa forma. Una computazione che è al tempo stesso matematicamente precisa e universale suggerisce che dietro di essa ci siano leggi scientifiche ancora da scrivere.
+Secondo Nina Miolane, l'attività registrata dei neuroni griglia, che guidano la navigazione nel cervello, traccia una forma a ciambella (un toro) in uno spazio a 100 dimensioni. Anche una rete neurale artificiale addestrata a orientarsi produce neuroni griglia e la stessa forma. Una computazione che è al tempo stesso matematicamente precisa e universale suggerisce che dietro di essa ci siano leggi scientifiche ancora da scrivere.

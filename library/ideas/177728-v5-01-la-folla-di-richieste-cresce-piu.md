@@ -11,6 +11,7 @@ source:
   id: "1777280e2487"
   lang: en
   title: The struggles of an open source maintainer
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/129
 anchor: the amount of very qualified people that can look at such inputs from the community grows very slowly
@@ -31,4 +32,4 @@ created: 2026-12-07T11:10:12.338Z
 
 # La folla di richieste cresce più in fretta dei revisori
 
-Quando un progetto open source diventa popolare, il numero di messaggi, segnalazioni e richieste di modifica cresce in modo esponenziale, mentre le persone davvero qualificate per esaminarli crescono molto lentamente. Ne nasce una congestione. Secondo l'autore, la risposta pragmatica di chiudere le segnalazioni vecchie o poco chiare non risolve il problema: per gestire bene il feedback della comunità serve tempo vero, e chi lo nega finge soltanto che il progetto abbia poche questioni aperte.
+Quando un progetto open source diventa popolare, il numero di messaggi, segnalazioni e richieste di modifica cresce in modo esponenziale, mentre le persone davvero qualificate per esaminarli crescono molto lentamente. Ne nasce una congestione. Secondo Antirez, la risposta pragmatica di chiudere le segnalazioni vecchie o poco chiare non risolve il problema: per gestire bene il feedback della comunità serve tempo vero, e chi lo nega finge soltanto che il progetto abbia poche questioni aperte.

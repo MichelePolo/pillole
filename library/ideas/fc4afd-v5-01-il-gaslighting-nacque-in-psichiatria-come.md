@@ -25,15 +25,7 @@ image_subjects:
   - en:Gaslight (play)
   - en:Gaslighting
   - en:The Lancet
-image:
-  key: b00bae2b4cfa46b6c6e11f3c.webp
-  w: 800
-  h: 600
-  credit: RCraig09
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:20241116_%22Gaslighting%22_(topic)_on_Google_Trends.svg
-  article: en:Gaslighting
-  bg: "#f8f8f8"
+image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.194Z

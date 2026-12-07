@@ -2,7 +2,7 @@
 id: 58bf85-v5-01-chi-pratica-la-musica-dovrebbe-parlarne
 lang: it
 kind: concetto
-context: Frank J. Oteri, sulla critica dei musicisti
+context: Frank J. Oteri e NewMusicBox
 topics:
   - musica
 subtopics:
@@ -30,4 +30,4 @@ created: 2026-12-07T11:10:12.269Z
 
 # Chi pratica la musica dovrebbe parlarne
 
-Frank J. Oteri sostiene che a parlare e a scrivere della musica contemporanea debbano essere soprattutto i musicisti che la praticano. Sono loro a conoscerla dall'interno, con più intimità e passione di chiunque altro, e hanno bisogno di un proprio canale per diffonderla. Per questo NewMusicBox, la rivista che Oteri ha curato per quasi un quarto di secolo, è nata come progetto collaborativo di compositori e autori, e non come voce di un singolo critico. Il punto non è escludere gli altri, ma dare a chi fa musica uno spazio dove raccontarla.
+Frank J. Oteri sostiene che a parlare e a scrivere della musica contemporanea debbano essere soprattutto i musicisti che la praticano. Sono loro a conoscerla dall'interno, con più intimità e passione di chiunque altro, e hanno bisogno di un proprio canale per diffonderla. Oteri, che ha curato la rivista NewMusicBox per quasi un quarto di secolo, ne attribuisce la forza al fatto di essere stata pensata come un progetto collaborativo, portato avanti da una piccola squadra senza gerarchie e non da un singolo critico. Il punto non è escludere gli altri, ma dare a chi fa musica uno spazio dove raccontarla.

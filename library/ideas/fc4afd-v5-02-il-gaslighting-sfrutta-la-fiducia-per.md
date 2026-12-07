@@ -2,7 +2,7 @@
 id: fc4afd-v5-02-il-gaslighting-sfrutta-la-fiducia-per
 lang: it
 kind: concetto
-context: Bartz, Klein e Wood, il gaslighting come previsione errata
+context: Klein, Bartz e Wood sul gaslighting
 topics:
   - psicologia
   - filosofia

@@ -22,15 +22,7 @@ quiz:
 image_subjects:
   - it:Gilles Deleuze
   - en:Rhizome (philosophy)
-image:
-  key: 39205e06c477cfad3e906205.webp
-  w: 800
-  h: 389
-  credit: Gilles Deleuze
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Gilles_Deleuze_signature.svg
-  article: it:Gilles Deleuze
-  bg: "#ffffff"
+image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.208Z

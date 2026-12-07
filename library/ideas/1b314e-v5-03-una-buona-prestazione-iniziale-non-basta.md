@@ -17,7 +17,7 @@ source:
 anchor: Excellent initial performance is insufficient if an electrode progressively degrades
 anchor_check: exact
 quiz:
-  q: Nei positrodi senza cobalto, perché una prestazione iniziale eccellente può non bastare?
+  q: Negli elettrodi senza cobalto delle celle ceramiche protoniche, perché una prestazione iniziale eccellente può non bastare?
   a: Perché l'elettrodo può degradarsi nel tempo per segregazione superficiale, reazioni chimiche, instabilità delle interfacce o danni meccanici.
 image_subjects:
   - en:Solid oxide fuel cell

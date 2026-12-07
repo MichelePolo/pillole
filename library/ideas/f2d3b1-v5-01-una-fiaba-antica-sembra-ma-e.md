@@ -20,7 +20,7 @@ anchor: seem drawn from timeless folklore
 anchor_check: exact
 quiz:
   q: Nella fiaba della lepre e del riccio, che cosa sorprende sulla sua origine rispetto al suo aspetto antico?
-  a: Pur sembrando antichissima, la fiaba fu raccolta solo pochi decenni prima del ballo del 1862, quindi era relativamente recente.
+  a: Pur sembrando antichissima, la fiaba fu raccolta meno di vent'anni prima del ballo del 1862, quindi era relativamente recente.
 image_subjects:
   - en:Brothers Grimm
   - en:Hare

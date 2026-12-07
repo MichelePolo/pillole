@@ -2,7 +2,7 @@
 id: ac24ab-v5-03-la-filosofia-non-insegna-competenze-e
 lang: it
 kind: concetto
-context: Mariano Croce, sulla inutilità della filosofia
+context: Mariano Croce, l'inutilità della filosofia
 topics:
   - filosofia
 subtopics:
@@ -17,7 +17,7 @@ source:
 anchor: A differenza dell’ingegneria, dell’architettura o della medicina, la filosofia non trasmette alcuna competenza
 anchor_check: exact
 quiz:
-  q: Nella difesa di Mariano Croce, perché la filosofia rinuncia a trasmettere competenze come l'ingegneria?
+  q: Secondo Mariano Croce, perché il fatto che la filosofia non trasmetta competenze, come l'ingegneria o la medicina, è un pregio?
   a: Perché la sua inutilità programmatica la tiene lontana dai beni materiali e le permette di pensare senza doversi giustificare.
 image_subjects:
   - en:Plato
@@ -40,4 +40,4 @@ created: 2026-12-07T11:10:12.210Z
 
 # La filosofia non insegna competenze: è un pregio
 
-Secondo Mariano Croce, la filosofia non trasmette competenze come l'ingegneria, l'architettura o la medicina, e in questo sta il suo valore. Le università sono spinte a dimostrare un'utilità verso il pubblico e verso il Ministero; la filosofia, invece, resta fedele alla sua inutilità dichiarata, che la tiene lontana dai beni materiali. ==Proprio questa distanza le permette di pensare senza doversi giustificare==, come mostrano Platone, Kant e Arendt. Pretendere che una filosofia dimostri la propria utilità pratica, osserva Croce, è una richiesta che non si rivolge a nessuna filosofia.
+Secondo Mariano Croce, la filosofia non trasmette competenze come l'ingegneria, l'architettura o la medicina, e in questo sta il suo valore. Le università sono spinte a dimostrare un'utilità verso il pubblico e verso il Ministero; la filosofia, invece, resta fedele alla sua inutilità dichiarata, che la tiene lontana dai beni materiali. ==Proprio questa distanza le permette di pensare senza doversi giustificare==, come mostrano Platone, Kant e Arendt. Pretendere da Deleuze un'utilità pratica comprovata, osserva Croce, significa chiedergli ciò che non si chiede a nessuna filosofia.

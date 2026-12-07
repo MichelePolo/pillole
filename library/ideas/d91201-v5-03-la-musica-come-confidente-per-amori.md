@@ -17,7 +17,7 @@ source:
 anchor: whose compositions could therefore become a refuge beyond words
 anchor_check: exact
 quiz:
-  q: Nella raccolta Le Ruban Dénoué di Reynaldo Hahn, che cosa dichiara di aver cercato di fare con le emozioni?
+  q: Nella prefazione a Le Ruban Dénoué, che cosa dichiara Reynaldo Hahn di aver cercato di fare con le emozioni?
   a: Nasconderle dentro la musica e fissarle in momenti importanti della sua vita.
 image_subjects:
   - en:Reynaldo Hahn
@@ -41,4 +41,4 @@ created: 2026-12-07T11:10:12.158Z
 
 # La musica come confidente per amori nascosti
 
-Reynaldo Hahn, nato a Caracas e cresciuto a Parigi, aveva una relazione con Marcel Proust che non era un segreto. Secondo Kadouch, la sua musica ne porta il segno, e la malinconia è il tono dominante di molte pagine. Nella prefazione alla raccolta Le Ruban Dénoué, dodici valzer e una melodia, Hahn scrive di aver cercato di nascondere emozioni dentro la musica e di fissare momenti importanti della sua vita. Per chi non può vivere apertamente i propri affetti, la composizione diventa un rifugio dove ==dire ciò che le parole non possono==.
+Reynaldo Hahn, nato a Caracas e cresciuto a Parigi, aveva una relazione con Marcel Proust che non era un segreto. Secondo il pianista David Kadouch, le opere di entrambi ne portano un segno duraturo; quella relazione, osserva Georg Predota, si espresse soprattutto attraverso la malinconia. Nella prefazione alla raccolta Le Ruban Dénoué, dodici valzer e una melodia, Hahn scrive di aver cercato di nascondere emozioni dentro la musica e di fissare momenti importanti della sua vita. Per chi non può vivere apertamente i propri affetti, la composizione diventa un rifugio dove ==dire ciò che le parole non possono==.

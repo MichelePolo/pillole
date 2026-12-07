@@ -2,7 +2,7 @@
 id: 93e3dc-v5-01-q-learning-aggiorna-il-valore-con
 lang: it
 kind: concetto
-context: Lilian Weng, la Q-learning con tabella
+context: Lilian Weng, il Q-learning tabellare
 topics:
   - ai
 subtopics:

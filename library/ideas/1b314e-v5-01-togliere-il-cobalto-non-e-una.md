@@ -2,7 +2,7 @@
 id: 1b314e-v5-01-togliere-il-cobalto-non-e-una
 lang: it
 kind: concetto
-context: Vargas-Mena, positrodi senza cobalto
+context: Vargas-Mena, elettrodi senza cobalto
 topics:
   - tecnologia
 subtopics:

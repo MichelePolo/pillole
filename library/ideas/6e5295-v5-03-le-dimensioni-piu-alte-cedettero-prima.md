@@ -2,7 +2,7 @@
 id: 6e5295-v5-03-le-dimensioni-piu-alte-cedettero-prima
 lang: it
 kind: storia
-context: La congettura di Poincaré, dalla sfera al tridimensionale
+context: La congettura di Poincaré
 topics:
   - matematica
   - storia
@@ -42,4 +42,4 @@ created: 2026-12-07T11:10:12.217Z
 
 # Le dimensioni più alte cedettero prima
 
-Poincaré si chiese nel 1904 se una superficie in cui ogni anello si può stringere in un punto sia necessariamente una sfera, e la domanda valeva anche in tre dimensioni. Il problema fu risolto per le dimensioni più alte prima che per la tre, perché in quelle dimensioni gli strumenti trovano abbastanza spazio per sciogliere ogni intreccio. La dimensione tre, quella dello spazio che percepiamo, restò invece inespugnabile per decenni.
+Poincaré si chiese nel 1904 se uno spazio tridimensionale chiuso e finito, in cui ogni anello si può stringere in un punto, sia necessariamente una sfera a tre dimensioni; la stessa domanda si può porre in ogni dimensione. Il problema fu risolto per le dimensioni più alte prima che per la tre, perché la dimensione tre è troppo stretta per gli strumenti che in quelle dimensioni sciolgono ogni intreccio, e troppo ricca per i metodi che funzionano sulle superfici. La dimensione tre, quella dello spazio che percepiamo, restò invece inespugnabile per decenni.

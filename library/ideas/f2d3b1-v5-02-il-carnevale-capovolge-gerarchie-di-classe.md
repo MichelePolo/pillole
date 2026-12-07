@@ -40,4 +40,4 @@ created: 2026-12-07T11:10:12.205Z
 
 # Il carnevale capovolge gerarchie di classe e genere
 
-Secondo Thea Applebaum Licht, il carnevale tedesco è il momento in cui le gerarchie si capovolgono: in maschera, persone di classi e generi diversi possono scambiarsi i ruoli abituali. ==Il rovesciamento è ciò che la festa richiede==, e non un semplice incidente. Al ballo di Monaco del 1862 la corte e l'élite artistica sfilavano così come animali parlanti e gatti con gli stivali. La maschera offre per una sera un'identità diversa dalla propria, e proprio per questo il gioco resta utile anche fuori dalla festa.
+Secondo Thea Applebaum Licht, il carnevale tedesco è il momento in cui le gerarchie si capovolgono: in maschera, persone di classi e generi diversi possono scambiarsi i ruoli abituali. ==Il rovesciamento è ciò che la festa richiede==, e non un semplice incidente. Al ballo di Monaco del 1862 la corte e l'élite artistica sfilavano così come animali parlanti e gatti con gli stivali. La maschera offre per una sera un'identità diversa dalla propria.

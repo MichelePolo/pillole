@@ -13,14 +13,14 @@ source:
   id: e626e5749b1c
   lang: en
   title: Goldilocks and Elliptic Curve Cryptography
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/06/ed448/
 anchor: because its form defines the golden ratio
 anchor_check: exact
 quiz:
   q: Nel primo Goldilocks usato dalla curva Ed448, che cosa lega la forma del numero al rapporto aureo?
-  a: Il primo vale 2 alla 448 meno 2 alla 224 meno 1, e 2 alla 224 coincide con φ, il rapporto aureo.
+  a: Il primo vale 2 alla 448 meno 2 alla 224 meno 1, cioè il polinomio φ² − φ − 1 del rapporto aureo con 2 alla 224 al posto di φ.
 image_subjects:
   - en:Curve448
   - en:Elliptic-curve cryptography
@@ -40,4 +40,4 @@ created: 2026-12-07T11:10:12.333Z
 
 # Un primo scelto per la sua forma aurea
 
-Mike Hamburg, il progettista di Ed448, ha chiamato questo numero primo Goldilocks perché la sua forma contiene il rapporto aureo. Il primo è 2 alla 448 meno 2 alla 224 meno 1, e 2 alla 224 prende il posto di φ, la soluzione positiva di φ² − φ − 1. Invece di risolvere l'equazione, basta sostituire φ con 2 alla 224: la struttura del numero riflette quella del polinomio. Il nome è anche un gioco sulla fiaba, perché Hamburg sostiene che Ed448 ha una dimensione né troppo grande né troppo piccola.
+Mike Hamburg, il progettista di Ed448, ha chiamato questo numero primo Goldilocks perché la sua forma contiene il rapporto aureo. Il primo è 2 alla 448 meno 2 alla 224 meno 1, e 2 alla 224 prende il posto di φ, la soluzione positiva di φ² − φ − 1 = 0. Invece di risolvere l'equazione, basta sostituire φ con 2 alla 224: la struttura del numero riflette quella del polinomio. Il nome è anche un gioco sulla fiaba, perché Hamburg sostiene che Ed448 ha una dimensione né troppo grande né troppo piccola.

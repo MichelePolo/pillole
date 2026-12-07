@@ -28,4 +28,4 @@ created: 2026-12-07T11:10:12.215Z
 
 # Il rifiuto come principio sul merito scientifico
 
-Perel´man rifiutò la Medaglia Fields e il milione del Clay Institute non per disprezzo del denaro, ma per una questione di principio: riteneva che il suo contributo non fosse superiore a quello di Richard Hamilton, e che il merito di un risultato vada diviso lungo la catena di chi lo ha reso possibile. Il rifiuto diventa così una critica al modo in cui i premi isolano un nome dal lavoro collettivo che lo ha reso possibile. ==Il premio isola un nome dalla catena che lo ha reso possibile.==
+Perel´man rifiutò la Medaglia Fields e, nel 2010, il milione del Clay Institute; questo secondo rifiuto non nasceva da disprezzo del denaro, ma da una questione di principio: riteneva che il suo contributo non fosse superiore a quello di Richard Hamilton, e che il merito di un risultato vada diviso lungo la catena di chi lo ha reso possibile. Il rifiuto diventa così una critica ai premi, che ==isolano un nome dal lavoro collettivo da cui nasce==.

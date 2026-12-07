@@ -18,7 +18,7 @@ anchor: It uses the return estimated from a full on-policy trajectory and update
 anchor_check: exact
 quiz:
   q: Nel REINFORCE, da che cosa dipende l'aggiornamento della politica?
-  a: Dal ritorno scontato stimato su un intero episodio on-policy.
+  a: Dal ritorno scontato calcolato sull'intero episodio, seguendo la politica stessa.
 warnings:
   - corpo di 56 parole (60-120)
 image_subjects:

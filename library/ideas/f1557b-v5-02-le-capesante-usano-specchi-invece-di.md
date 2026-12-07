@@ -19,8 +19,8 @@ source:
 anchor: le capesante schierano lungo il margine fino a circa 100–200 occhi dotati di specchi interni
 anchor_check: exact
 quiz:
-  q: Perché le capesante mettono a fuoco la luce con specchi interni invece che con una lente?
-  a: Perché gli specchi curvi raccolgono e focalizzano la luce, una soluzione ottica affine a quella dei telescopi riflettori.
+  q: Come mettono a fuoco la luce gli occhi delle capesante, e a quale strumento umano somigliano?
+  a: Con specchi interni che raccolgono e focalizzano la luce riflettendola, come i telescopi riflettori.
 image_subjects:
   - en:Scallop
   - en:Reflecting telescope
@@ -39,4 +39,4 @@ created: 2026-12-07T11:10:12.330Z
 
 # Le capesante usano specchi invece di lenti
 
-Lungo il margine del mantello le capesante possiedono fino a circa 100-200 occhi che non mettono a fuoco con una lente, ma con specchi interni. ==La luce viene raccolta e focalizzata riflettendosi==, esattamente come fanno i telescopi riflettori. Il confronto mostra che le due strade non si copiano a vicenda: i problemi fisici sono gli stessi e la natura e la strumentazione umana arrivano a soluzioni affini.
+Lungo il margine del mantello le capesante possiedono da 100 a 200 occhi circa che non mettono a fuoco con una lente, ma con specchi interni. ==La luce viene raccolta e focalizzata riflettendosi==, esattamente come fanno i telescopi riflettori. Il confronto mostra che le due strade non si copiano a vicenda: i problemi fisici sono gli stessi e la natura e la strumentazione umana arrivano a soluzioni affini.

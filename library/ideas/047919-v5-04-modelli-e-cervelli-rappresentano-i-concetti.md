@@ -2,7 +2,7 @@
 id: 047919-v5-04-modelli-e-cervelli-rappresentano-i-concetti
 lang: it
 kind: concetto
-context: Il linguaggio nei modelli linguistici e nel cervello
+context: Concetti ciclici in modelli e cervelli
 topics:
   - ai
   - matematica
