@@ -23,19 +23,7 @@ image_subjects:
   - en:Seijun Suzuki
 deep: Giudicare una filmografia lunga con il solo metro dell'autore significa pretendere da ogni film una trasformazione che non tutti i soggetti permettono. Un regista che lavora dentro un genere può essere preciso e affidabile senza lasciare un segno personale in ogni titolo. Separare questi due registri permette di valutare il lavoro per quello che è, senza scambiare la competenza per mancanza di ambizione né l'ambizione per un risultato garantito.
 deep_from: idea
-image:
-  key: 69b52bd47b3cc0bff8dfc7b5.webp
-  w: 800
-  h: 1174
-  credit: キネマ旬報社
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1962-April-early-5.jpg
-  article: en:Seijun Suzuki
-  focus:
-    x: 0.45
-    y: 0.48
-  subject: Seijun Suzuki
-  subject_by: model
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.807Z
