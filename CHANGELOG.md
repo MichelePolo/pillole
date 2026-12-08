@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/MichelePolo/pillole/compare/v0.2.10...v0.2.11) (2026-12-08)
+
+
+### Bug Fixes
+
+* **immagini:** crediti senza il prefisso della Wikipedia né la pagina utente ([#123](https://github.com/MichelePolo/pillole/issues/123)) ([bf4a27f](https://github.com/MichelePolo/pillole/commit/bf4a27f6fe6044a79b380d8c0c5ab64a8dea6ae2))
+
 ## [0.2.10](https://github.com/MichelePolo/pillole/compare/v0.2.9...v0.2.10) (2026-12-08)
 
 
