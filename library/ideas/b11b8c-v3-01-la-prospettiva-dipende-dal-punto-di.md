@@ -30,7 +30,7 @@ image:
   key: 64e3cfa67ad414e2a7d01cee.webp
   w: 800
   h: 1086
-  credit: "autore: Vignola, Giacomo Borozzi da,"
+  credit: "autore: Vignola, Giacomo Borozzi da"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Graverat_titelblad_-_Skoklosters_slott_-_93500.tif
   article: it:Prospettiva

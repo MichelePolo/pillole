@@ -27,7 +27,7 @@ image:
   key: 94d3e7bc50d875fbf5410717.webp
   w: 712
   h: 540
-  credit: Confucius and his disciples,
+  credit: Confucius and his disciples
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Rongo_Analects_02.jpg
   article: en:Analects

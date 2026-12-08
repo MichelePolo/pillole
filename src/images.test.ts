@@ -16,6 +16,40 @@ test('licenze: CC BY, CC BY-SA, CC0 e dominio pubblico non solo statunitense', (
   assert.ok(licenseOk('pd', ['Category:PD-USGov-NASA']));
 });
 
+test('licenze: il dominio pubblico solo statunitense non basta, anche dentro PD-Art', () => {
+  // PD-Art e PD-scan valgono quanto il loro parametro.
+  assert.ok(!licenseOk('pd', ['Category:PD-Art (PD-US-expired)', 'Category:PD US expired']));
+  assert.ok(!licenseOk('pd', ['Category:PD-Art|PD-US-expired']));
+  assert.ok(!licenseOk('pd', ['Category:PD-scan (PD-US-no notice)']));
+  assert.ok(!licenseOk('pd', ['Category:PD-Art'])); // senza parametro non dice la licenza dell'opera
+  assert.ok(!licenseOk('pd', ['Category:PD-Art (Yorck Project)']));
+  assert.ok(licenseOk('pd', ['Category:PD-Art (PD-old-100)']));
+  assert.ok(licenseOk('pd', ['Category:PD-Art|PD-old-100']));
+  assert.ok(licenseOk('pd', ['Category:PD-Art (PD-old-auto-expired)', 'Category:PD-old-100-expired']));
+  assert.ok(licenseOk('pd', ['Category:PD-scan (PD-old-70)']));
+  // Le varianti con lo spazio, come le scrive Commons.
+  assert.ok(!licenseOk('pd', ['Category:PD US no notice']));
+  assert.ok(!licenseOk('pd', ['Category:PD US expired', 'Category:CC-PD-Mark'])); // il marchio non dice dove
+  assert.ok(!licenseOk('pd', ['Category:PD US']));
+  assert.ok(!licenseOk('pd', ['Category:PD-1996']));
+  assert.ok(licenseOk('pd', ['Category:PD Old', 'Category:PD US expired']));
+  // Ci vuole una categoria che valga anche in Italia: senza nessuna, no.
+  assert.ok(!licenseOk('pd', []));
+  assert.ok(!licenseOk('pd', ['Category:Hubble images of supernovas']));
+  assert.ok(!licenseOk('pd', ['Category:PD-old missing SDC copyright status'])); // categoria di servizio
+  assert.ok(!licenseOk('pd', ['Category:PD Canada', 'Category:PD US expired'])); // un altro paese
+  // PD-old: almeno 70 anni dalla morte dell'autore.
+  assert.ok(!licenseOk('pd', ['Category:PD-Art (PD-old-auto-1964)', 'Category:PD-old-50-1964']));
+  assert.ok(!licenseOk('pd', ['Category:PD-old-60']));
+  assert.ok(licenseOk('pd', ['Category:PD-old-80-expired']));
+  assert.ok(licenseOk('pd', ['Category:Author died more than 100 years ago public domain images']));
+  assert.ok(!licenseOk('pd', ['Category:Author died more than 50 years ago public domain images']));
+  // Gli altri casi validi ovunque (o in Italia).
+  for (const k of ['PD-self', 'PD-user', 'PD-author', 'PD textlogo', 'PD ineligible', 'PD-anon-70-EU', 'PD Italy (20 years after creation)', 'PD NASA', 'PD US Government', 'PD US Army'])
+    assert.ok(licenseOk('pd', [`Category:${k}`]), k);
+  assert.ok(licenseOk('pd', ['Categoria:PD Italia']));
+});
+
 test('PEGI: le categorie di Commons su nudi e violenza scartano l’immagine', () => {
   assert.ok(unsafeCategory(['Category:Beach nudity in Germany']));
   assert.ok(unsafeCategory(['Category:Nude standing men']));
@@ -80,6 +114,31 @@ test('crediti: niente indirizzi email, e riapplicare la pulizia non cambia nulla
     assert.equal(cleanCredit(t), t, t);
 });
 
+test('crediti: gli indirizzi email scritti per intero spariscono, con i separatori rimasti', () => {
+  const cases: [string, string][] = [
+    ["Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se)…", "Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons)…"],
+    ['Mario Rossi (<a href="mailto:mario.rossi@example.org">mario.rossi@example.org</a>)', 'Mario Rossi'],
+    ['Mario Rossi, mario+foto@example.co.uk', 'Mario Rossi'],
+    ['Mario Rossi &lt;mario@example.org&gt;', 'Mario Rossi'],
+    ['Mario Rossi (mario@example.org; Wikipedia)', 'Mario Rossi (Wikipedia)'],
+    ['Raysonho @ Open Grid Scheduler / Grid Engine', 'Raysonho @ Open Grid Scheduler / Grid Engine'], // non è un indirizzo
+  ];
+  for (const [raw, want] of cases) assert.equal(cleanCredit(raw), want, raw);
+});
+
+test('crediti: le entità HTML, numeriche e per nome', () => {
+  const cases: [string, string][] = [
+    ['Jean&#160;Dupont', 'Jean Dupont'],
+    ['Jean&#xA0;Dupont&#x27;s', "Jean Dupont's"],
+    ['Fran&#231;ois &amp; Co.', 'François & Co.'],
+    ['&copy; 2010 Mario&nbsp;Rossi &ndash; Roma', '© 2010 Mario Rossi – Roma'],
+    ['L&#039;autore', "L'autore"],
+    ['a &amp;lt;b&amp;gt; c', 'a &lt;b&gt; c'], // una sola passata
+    ['Foto &bogus; Rossi', 'Foto &bogus; Rossi'],
+  ];
+  for (const [raw, want] of cases) assert.equal(cleanCredit(raw), want, raw);
+});
+
 test('soggetti', () => {
   assert.deepEqual(parseSubject('it:Otto Dix'), { lang: 'it', title: 'Otto Dix' });
   assert.deepEqual(parseSubject(' en:Metropolis (Dix) '), { lang: 'en', title: 'Metropolis (Dix)' });
@@ -139,4 +198,8 @@ test('tetto di peso: un\'immagine pesante si ricodifica fino a starci, o al tent
   assert.ok(out.step > 0);
   if (out.bytes.length > TARGET_BYTES) assert.equal(out.step, ENCODE_STEPS.length - 1);
   assert.ok(out.width <= 800);
+});
+
+test('crediti: le entità decodificate non diventano markup', () => {
+  assert.equal(cleanCredit('Foto di &lt;script&gt;alert(1)&lt;/script&gt; Mario Rossi'), 'Foto di scriptalert(1)/script Mario Rossi');
 });
