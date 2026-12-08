@@ -23,16 +23,16 @@ quiz:
   a: Perché nasce dall'iniziativa di una minoranza che, dopo una rivoluzione o una guerra civile, decide per il futuro, e la costituzione stabilisce i limiti entro cui il popolo può esercitare la sovranità.
 image_subjects:
   - it:Statuto albertino
+deep: "Una costituzione, anche quando è concessa dall'alto, porta il segno di una rottura avvenuta o temuta. Chi scrive le regole è una minoranza che, dopo lo scontro, riesce a decidere per il futuro, e il testo finisce per limitare proprio la sovranità che ha generato. Per Ronchi, la costituzione non è neutra: fissa limiti al potere del popolo, e per questo resta un bersaglio ricorrente dei fascisti."
+deep_from: idea
 image:
   key: 1501be70e031209361041b7b.webp
   w: 800
   h: 1137
-  credit: it:Carlo Alberto di Savoia
+  credit: Carlo Alberto di Savoia
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Statuto_albertino.jpeg
   article: it:Statuto Albertino
-deep: "Una costituzione, anche quando è concessa dall'alto, porta il segno di una rottura avvenuta o temuta. Chi scrive le regole è una minoranza che, dopo lo scontro, riesce a decidere per il futuro, e il testo finisce per limitare proprio la sovranità che ha generato. Per Ronchi, la costituzione non è neutra: fissa limiti al potere del popolo, e per questo resta un bersaglio ricorrente dei fascisti."
-deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.114Z

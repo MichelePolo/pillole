@@ -28,7 +28,7 @@ image:
   key: b02d46096f8c9246c56c110d.webp
   w: 800
   h: 353
-  credit: Eric Gaba (Sting - fr:Sting)
+  credit: Eric Gaba (Sting)
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
   article: en:Entropy

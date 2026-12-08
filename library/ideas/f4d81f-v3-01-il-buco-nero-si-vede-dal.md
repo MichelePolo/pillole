@@ -28,7 +28,7 @@ image:
   key: 85af21769715625812cf62f7.webp
   w: 800
   h: 800
-  credit: en:NASA, en:STScI, en:WikiSky
+  credit: NASA, STScI, WikiSky
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
   article: en:Messier 87

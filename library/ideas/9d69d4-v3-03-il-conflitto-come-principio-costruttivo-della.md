@@ -28,7 +28,7 @@ image:
   key: 1dccd73bda1f7d2c62d51376.webp
   w: 800
   h: 1338
-  credit: "From English Wikipedia: en:Image:Kant-KdrV-1781.png"
+  credit: "From English Wikipedia: Image:Kant-KdrV-1781.png"
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kant-KdrV-1781.png
   article: it:Critica della ragion pura
