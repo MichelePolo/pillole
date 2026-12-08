@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { cleanCredit, licenseOk, parseSubject, subjectOf, unsafeCategory } from './images.js';
+import sharp from 'sharp';
+import { cleanCredit, ENCODE_STEPS, encodeWebp, licenseOk, parseSubject, subjectOf, TARGET_BYTES, unsafeCategory } from './images.js';
 import { setFrontKeys } from './markdown.js';
 
 test('licenze: CC BY, CC BY-SA, CC0 e dominio pubblico non solo statunitense', () => {
@@ -118,4 +119,24 @@ test('soggetto: il titolo della voce, in italiano quando c’è', () => {
   assert.equal(subjectOf('it:Rivoluzione americana', 'American Revolution'), 'Rivoluzione americana');
   assert.equal(subjectOf('en:Metropolis_(Dix)'), 'Metropolis (Dix)');
   assert.equal(subjectOf('niente'), '');
+});
+
+test('tetto di peso: un\'immagine leggera resta alla prima codifica', async () => {
+  const flat = await sharp({ create: { width: 1200, height: 800, channels: 3, background: '#2f6676' } }).png().toBuffer();
+  const out = await encodeWebp(new Uint8Array(flat));
+  assert.equal(out.step, 0);
+  assert.equal(out.width, 800);
+  assert.ok(out.bytes.length <= TARGET_BYTES);
+});
+
+test('tetto di peso: un\'immagine pesante si ricodifica fino a starci, o al tentativo più leggero', async () => {
+  // Rumore casuale: il caso peggiore per la compressione.
+  const w = 1200, h = 900;
+  const raw = Buffer.alloc(w * h * 3);
+  for (let i = 0; i < raw.length; i++) raw[i] = (i * 2654435761) >>> 24;
+  const noisy = await sharp(raw, { raw: { width: w, height: h, channels: 3 } }).png().toBuffer();
+  const out = await encodeWebp(new Uint8Array(noisy));
+  assert.ok(out.step > 0);
+  if (out.bytes.length > TARGET_BYTES) assert.equal(out.step, ENCODE_STEPS.length - 1);
+  assert.ok(out.width <= 800);
 });
