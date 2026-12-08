@@ -4143,3 +4143,67 @@
 {"id":"ff2bc0-v5-02-la-terra-e-responsabilita-morale-non","prompt_version":"v5","verdict":"keep","at":"2026-12-07T11:30:58.193Z"}
 {"id":"ff2bc0-v5-03-il-sintering-la-comunita-si-rafforza","prompt_version":"v5","verdict":"keep","at":"2026-12-07T11:30:58.193Z"}
 {"id":"ff2bc0-v5-04-il-mosaico-canadese-cambia-con-la","prompt_version":"v5","verdict":"keep","at":"2026-12-07T11:30:58.193Z"}
+{"id": "081210-v5-01-nastri-sottilissimi-di-fosfuro-di-niobio", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "081210-v5-02-nei-semimetalli-topologici-gli-elettroni-non", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0a4c41-v5-01-un-esperienza-personale-non-prova-una", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0a4c41-v5-02-una-cura-per-tutto-va-guardata", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0b5f1a-v5-01-le-stelle-medie-finiscono-come-nebulose", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: evoluzione stellare da manuale (gigante rossa, nebulosa, nana bianca), già scartata come banale in «Le nane bianche sono i resti delle stelle simili al Sole» (d6a38d-v3-01).", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0bdee7-v5-01-la-filosofia-non-da-indicazioni-per", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0bdee7-v5-02-il-68-pensiero-cancellava-le-individualita", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "0bdee7-v5-03-una-filosofia-elitaria-diventa-consolazione-di", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "1d84c0-v5-01-lo-spazio-sterminato-rende-il-paesaggio", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "1d84c0-v5-02-in-america-spostarsi-e-una-norma", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "1d84c0-v5-03-i-servizi-seguono-i-pendolari-sulle", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "77cad6-v5-01-farsi-strega-per-avere-una-vita", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "77cad6-v5-02-warner-conosceva-le-streghe-perche-lo", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "8c71b6-v5-01-un-arpa-con-due-serie-di", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "8c71b6-v5-02-le-danses-di-debussy-spiazzarono-il", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "9924d6-v5-01-la-pioggia-dipende-dalla-mano-dello", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "9924d6-v5-02-linee-fitte-al-posto-dei-punti", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "9924d6-v5-03-shin-hanga-rinnova-l-ukiyo-e", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a4bd43-v5-01-democrazia-e-fascismo-non-sono-alternativi", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a4bd43-v5-02-il-fascismo-risolve-la-sovranita-popolare", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a4bd43-v5-03-le-costituzioni-nascono-da-una-rottura", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a4bd43-v5-04-la-resistenza-e-sempre-opera-di", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a4bd43-v5-05-la-democrazia-vive-del-conflitto-non", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a888e3-v5-01-un-immaginario-condiviso-piu-che-un", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a888e3-v5-02-le-idee-si-leggono-nelle-carte", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a888e3-v5-03-uno-sceneggiatore-non-riducibile-a-fellini", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-01-l-influenza-dei-maestri-dura-piu", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-02-le-capitali-musicali-stimolano-e-logorano", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-03-la-tristezza-puo-alimentare-la-creativita", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-04-le-difficolta-economiche-riducono-la-produzione", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-05-le-guerre-difensive-non-fermano-la", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "a95997-v5-06-alle-compositrici-il-maestro-prestigioso-giova", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ae1644-v5-01-i-casi-estremi-rivelano-processi-fisici", "prompt_version": "v5", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: principio metodologico generico; i «due fenomeni» di Toi-1518 b non sono nemmeno nominati, e il quiz rimanda a «il testo».", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ae1644-v5-02-modellare-insieme-i-dati-evita-di", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "b7ee00-v5-01-il-colore-guida-lo-sguardo-prima", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «il colore non è solo decorazione, guida lo sguardo e il tono emotivo» è un truismo; il titolo («prima del pensiero») va oltre la fonte.", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "b7ee00-v5-02-i-colori-si-influenzano-a-vicenda", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "b7ee00-v5-03-tonalita-saturazione-e-luminosita-definiscono-ogni", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "b7ee00-v5-04-luce-e-pigmento-si-mescolano-in", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "b7ee00-v5-05-mescolare-i-colori-nell-occhio-non", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "c9e6a6-v5-01-il-suono-diventa-visibile-con-la", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "c9e6a6-v5-02-nell-ottocento-la-scienza-era-anche", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "c9e6a6-v5-03-bellezza-e-conoscenza-scientifica-vanno-insieme", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "c9e6a6-v5-04-il-suono-come-via-verso-il", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e2baf3-v5-01-la-profezia-accade-non-appartiene-alla", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e2baf3-v5-02-la-profezia-nasce-dentro-la-comunita", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e2baf3-v5-03-essere-contemporanei-vuol-dire-guardare-l", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e3334a-v5-01-i-test-indipendenti-scoprono-difetti-che", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e3334a-v5-02-senza-misure-pubbliche-i-prodotti-restano", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "e3334a-v5-03-fidarsi-dei-produttori-non-e-una", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-01-il-policy-gradient-ottimizza-la-politica", "prompt_version": "v5", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: il punto, imparare direttamente la politica invece dei valori delle azioni, è già in «Policy gradient con ritorni dell'episodio completo»; l'aggiunta sulle azioni continue non basta col criterio stretto per l'AI.", "duplicate_of": "93e3dc-v5-06-policy-gradient-con-ritorni-dell-episodio", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-02-il-gradiente-si-calcola-senza-derivare", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-03-il-baseline-riduce-la-varianza-senza", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-04-piu-agenti-in-parallelo-aggiornano-lo", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-05-il-rumore-aggiunto-all-azione-garantisce", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che una politica deterministica vada resa rumorosa per esplorare è quasi tautologico dopo «L'esplorazione va bilanciata con lo sfruttamento», e il corpo mescola gli aggiornamenti della rete target e chiude ripetendo la tesi.", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ebc737-v5-06-premiare-l-entropia-spinge-l-agente", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ee5cc0-v5-01-gli-stream-redis-sono-una-struttura", "prompt_version": "v5", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: dice solo che gli stream sono una struttura dati generale senza mostrare come; il contenuto concreto è già in «Lo stream è un file CSV migliorato in memoria» e «Uno stream può sostituire oggetti e indici».", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ee5cc0-v5-02-lo-stream-e-un-file-csv", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ee5cc0-v5-03-ogni-voce-ha-un-id-legato", "prompt_version": "v5", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: dettaglio sul formato degli ID; che gli identificatori del server permettano le query per intervallo è già detto in «Lo stream è un file CSV migliorato in memoria».", "duplicate_of": "ee5cc0-v5-02-lo-stream-e-un-file-csv", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ee5cc0-v5-04-uno-stream-puo-sostituire-oggetti-e", "prompt_version": "v5", "verdict": "keep", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "ee5cc0-v5-05-stream-occupa-molto-meno-memoria", "prompt_version": "v5", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: cifre di memoria di un test; il risparmio rispetto a sorted set più hash è già detto in «Uno stream può sostituire oggetti e indici».", "duplicate_of": "ee5cc0-v5-04-uno-stream-puo-sostituire-oggetti-e", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "f1fff0-v5-01-un-espressione-bloccata-non-esiste-altrove", "prompt_version": "v5", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: la citazione di Martha Graham serve solo da incoraggiamento a chi compone («la voce personale è insostituibile»), è un consiglio motivazionale più che un'idea.", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "f1fff0-v5-02-l-originalita-nasce-dal-lavoro-ostinato", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «l'originalità nasce dal lavoro ostinato, non da un dono» è un luogo comune, e il romanzo di Maugham è usato solo come esempio motivazionale.", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "f1fff0-v5-03-il-rischio-di-fallire-e-necessario", "prompt_version": "v5", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: invito a non temere di sbagliare e a fidarsi del proprio orecchio, consiglio di auto-aiuto senza una tesi concreta.", "at": "2026-12-08T09:09:21.000Z"}
+{"id": "f1fff0-v5-04-scrivere-con-orario-fisso-anche-senza", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: stessa tesi dell'idea già scartata 5d7cd2-v4-02 «La scrittura richiede costanza quotidiana» (banale).", "at": "2026-12-08T09:09:21.000Z"}
