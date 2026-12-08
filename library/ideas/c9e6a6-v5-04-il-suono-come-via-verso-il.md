@@ -25,6 +25,8 @@ image_subjects:
   - en:Thought-Forms
   - en:Annie Besant
   - en:Charles Webster Leadbeater
+deep: Se il suono è un fenomeno fisico misurabile, perché gli stessi autori gli attribuiscono un valore spirituale? La risposta sta nel fatto che rendere visibile l'invisibile sembrava aprire una porta. Quando la fiamma o la sabbia mostrano un'onda, il passo verso altre forze nascoste appariva breve, e lo spiritualismo e la teosofia offrivano quella cornice.
+deep_from: idea
 image:
   key: 2ad59cdc238809583170609d.webp
   w: 384
@@ -33,8 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Thought-forms_0007.jpg
   article: en:Thought-Forms
-deep: Se il suono è un fenomeno fisico misurabile, perché gli stessi autori gli attribuiscono un valore spirituale? La risposta sta nel fatto che rendere visibile l'invisibile sembrava aprire una porta. Quando la fiamma o la sabbia mostrano un'onda, il passo verso altre forze nascoste appariva breve, e lo spiritualismo e la teosofia offrivano quella cornice.
-deep_from: idea
+  subject: Frontespizio di Thought-Forms
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.038Z

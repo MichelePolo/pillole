@@ -25,6 +25,8 @@ warnings:
   - corpo di 59 parole (60-120)
 image_subjects:
   - it:Georges Bataille
+deep: "La sovranità del popolo, dice Bataille, resta un concetto astratto finché passa per il voto e per i rappresentanti. Il fascismo la rende sentimento: un capo in cui riconoscersi, una passione condivisa da molti. Ciò che Bataille individua è una distanza tra la regola e il coinvolgimento emotivo, che il fascismo colma con la figura del capo."
+deep_from: idea
 image:
   key: 9fc6c806f4cbb81681451ba2.webp
   w: 800
@@ -36,8 +38,8 @@ image:
   focus:
     x: 0.51
     y: 0.41
-deep: "La sovranità del popolo, dice Bataille, resta un concetto astratto finché passa per il voto e per i rappresentanti. Il fascismo la rende sentimento: un capo in cui riconoscersi, una passione condivisa da molti. Ciò che Bataille individua è una distanza tra la regola e il coinvolgimento emotivo, che il fascismo colma con la figura del capo."
-deep_from: idea
+  subject: Georges Bataille
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.114Z

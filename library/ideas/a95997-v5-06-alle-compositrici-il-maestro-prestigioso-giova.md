@@ -26,6 +26,8 @@ warnings:
 image_subjects:
   - it:Clara Schumann
   - it:Fanny Mendelssohn
+deep: Se il prestigio del maestro pesa solo sulla carriera degli uomini, avere grandi insegnanti non basta a garantire il risultato. Un'allieva con meno lavoro disponibile e più impegni domestici trae meno profitto dalla stessa lezione. Anche ciò che accade dopo la formazione conta, perché il vantaggio di uno studio prestigioso si realizza solo se trova occasioni concrete.
+deep_from: idea
 image:
   key: 5df59e6a74ea7bbbfa3cfe60.webp
   w: 360
@@ -37,8 +39,8 @@ image:
   focus:
     x: 0.46
     y: 0.37
-deep: Se il prestigio del maestro pesa solo sulla carriera degli uomini, avere grandi insegnanti non basta a garantire il risultato. Un'allieva con meno lavoro disponibile e più impegni domestici trae meno profitto dalla stessa lezione. Anche ciò che accade dopo la formazione conta, perché il vantaggio di uno studio prestigioso si realizza solo se trova occasioni concrete.
-deep_from: idea
+  subject: Clara Schumann
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.096Z

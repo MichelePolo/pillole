@@ -21,6 +21,8 @@ quiz:
   a: Perché permette di seguire la genesi, l'elaborazione e le trasformazioni delle idee, anche quando non sono diventate film.
 image_subjects:
   - it:Centro Sperimentale di Cinematografia
+deep: Le carte di lavoro mostrano il mestiere dello sceneggiatore prima che quel mestiere diventi film, e il fallimento di un progetto è istruttivo quanto il successo di un altro. Un soggetto abbandonato rivela le scelte scartate, le incertezze, il punto esatto in cui un'idea smette di convincere chi la sta scrivendo. Per capire come un'opera prende forma, questi materiali dicono spesso più della versione finale.
+deep_from: idea
 image:
   key: d504d7ae0de41bedfed6a8f3.webp
   w: 800
@@ -29,8 +31,8 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:Centrosperimentale.jpg
   article: it:Centro sperimentale di cinematografia
-deep: Le carte di lavoro mostrano il mestiere dello sceneggiatore prima che quel mestiere diventi film, e il fallimento di un progetto è istruttivo quanto il successo di un altro. Un soggetto abbandonato rivela le scelte scartate, le incertezze, il punto esatto in cui un'idea smette di convincere chi la sta scrivendo. Per capire come un'opera prende forma, questi materiali dicono spesso più della versione finale.
-deep_from: idea
+  subject: Centro sperimentale di cinematografia
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.125Z

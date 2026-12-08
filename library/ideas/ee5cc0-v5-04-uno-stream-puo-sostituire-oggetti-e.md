@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - en:Redis
   - en:Radix tree
+deep: Qui il vantaggio sta nel numero di strutture da tenere allineate. Con sorted set e hash separati bisogna gestire due oggetti per ogni partita, mentre con lo stream basta una voce, che fa anche da identificatore. Secondo antirez, per un milione di partite si passa da 220 MB a 16,8 MB, circa tredici volte meno memoria.
+deep_from: idea
 image:
   key: 2bdc443432e7a121c1660525.webp
   w: 800
@@ -33,8 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Radix_tree.svg
   article: en:Radix tree
   bg: "#ffffff"
-deep: Qui il vantaggio sta nel numero di strutture da tenere allineate. Con sorted set e hash separati bisogna gestire due oggetti per ogni partita, mentre con lo stream basta una voce, che fa anche da identificatore. Secondo antirez, per un milione di partite si passa da 220 MB a 16,8 MB, circa tredici volte meno memoria.
-deep_from: idea
+  subject: Esempio di radix tree
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.059Z

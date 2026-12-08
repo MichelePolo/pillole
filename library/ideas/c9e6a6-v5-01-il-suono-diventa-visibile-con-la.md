@@ -25,6 +25,8 @@ image_subjects:
   - en:Ernst Chladni
   - en:Chladni figures
   - it:Ernst Florens Friedrich Chladni
+deep: "La sabbia rende visibile la differenza tra i modi di vibrare: le figure cambiano con il modo in cui la lamina viene sfregata, quindi ogni figura è la traccia di un suono preciso. Il risultato conta anche per la sua semplicità, perché nessuno strumento sofisticato serve a ripeterlo. Così la fisica del suono può essere condivisa anche da chi non ha un laboratorio."
+deep_from: idea
 image:
   key: aff25dc1ca8fc66ddb875390.webp
   w: 800
@@ -36,8 +38,8 @@ image:
   focus:
     x: 0.52
     y: 0.34
-deep: "La sabbia rende visibile la differenza tra i modi di vibrare: le figure cambiano con il modo in cui la lamina viene sfregata, quindi ogni figura è la traccia di un suono preciso. Il risultato conta anche per la sua semplicità, perché nessuno strumento sofisticato serve a ripeterlo. Così la fisica del suono può essere condivisa anche da chi non ha un laboratorio."
-deep_from: idea
+  subject: Ernst Chladni
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.031Z

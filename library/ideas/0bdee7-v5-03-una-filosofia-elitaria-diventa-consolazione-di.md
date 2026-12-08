@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Dioniso
   - it:Gilles Deleuze
+deep: Una filosofia nata per chi poteva studiare e divertirsi senza pensare al lavoro cambia senso quando viene offerta a tutti. Per chi non ha mezzi, l'idea di desideri senza limiti diventa un sollievo immaginario, cioè qualcosa che consola senza cambiare la condizione reale. Lo stesso contenuto può essere fecondo in un ambiente e illusorio in un altro, perché il pubblico che lo riceve ne determina il valore più del testo stesso.
+deep_from: idea
 image:
   key: b022579fc97cab7f943513f4.webp
   w: 800
@@ -33,8 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.13
-deep: Una filosofia nata per chi poteva studiare e divertirsi senza pensare al lavoro cambia senso quando viene offerta a tutti. Per chi non ha mezzi, l'idea di desideri senza limiti diventa un sollievo immaginario, cioè qualcosa che consola senza cambiare la condizione reale. Lo stesso contenuto può essere fecondo in un ambiente e illusorio in un altro, perché il pubblico che lo riceve ne determina il valore più del testo stesso.
-deep_from: idea
+  subject: Statua bronzea di Dioniso
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.067Z
