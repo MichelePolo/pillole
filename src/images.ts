@@ -176,8 +176,11 @@ const decodeEntities = (s: string) =>
     const cp = dec ? Number(dec) : parseInt(hex!, 16);
     return cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : all;
   });
+// Dopo la decodifica niente < e >: un «&lt;script&gt;» nel testo di Commons non diventa markup
+// (chi mostra i crediti li escapa comunque: pagina /i/ del Worker, Text nell'app).
 const plain = (html: string) =>
   decodeEntities(html.replace(/<[^>]+>/g, ' '))
+    .replace(/[<>]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
 

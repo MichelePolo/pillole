@@ -199,3 +199,7 @@ test('tetto di peso: un\'immagine pesante si ricodifica fino a starci, o al tent
   if (out.bytes.length > TARGET_BYTES) assert.equal(out.step, ENCODE_STEPS.length - 1);
   assert.ok(out.width <= 800);
 });
+
+test('crediti: le entità decodificate non diventano markup', () => {
+  assert.equal(cleanCredit('Foto di &lt;script&gt;alert(1)&lt;/script&gt; Mario Rossi'), 'Foto di scriptalert(1)/script Mario Rossi');
+});
