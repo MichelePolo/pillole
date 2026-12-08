@@ -12,7 +12,38 @@ const WIDTH = 800; // larghezza massima pubblicata
 const THUMB_WIDTH = 960; // Wikimedia arrotonda le miniature a misure standard: si chiede la prima sopra WIDTH
 const MIN_WIDTH = 320; // sotto, di solito sono loghi e icone
 const MAX_SOURCE_BYTES = 8_000_000; // le miniature PNG di dipinti e foto arrivano a qualche MB
-const MAX_BYTES = 400_000; // dopo la conversione in WebP
+const MAX_BYTES = 400_000; // dopo la conversione in WebP: oltre, l'immagine non si usa
+// Il peso a cui si punta (8 dicembre 2026, per il traffico dell'app): un'immagine che alla prima
+// codifica lo supera si ricodifica con qualità più bassa e poi più stretta, finché ci sta. Vale solo
+// per le immagini nuove: quelle già pubblicate restano come sono (scelta di Michele).
+export const TARGET_BYTES = 150_000;
+// I tentativi, dal migliore: prima si cala la qualità a piena larghezza, poi si stringe.
+export const ENCODE_STEPS: readonly { width: number; quality: number }[] = [
+  { width: WIDTH, quality: 78 },
+  { width: WIDTH, quality: 70 },
+  { width: WIDTH, quality: 62 },
+  { width: 720, quality: 62 },
+  { width: 640, quality: 62 },
+];
+
+// Un solo formato in uscita: WebP, al massimo WIDTH px, senza metadati (EXIF, GPS…). Il primo
+// tentativo di ENCODE_STEPS che sta sotto TARGET_BYTES; se nessuno ci sta, il più leggero (il
+// controllo di MAX_BYTES lo fa chi chiama).
+export async function encodeWebp(source: Uint8Array): Promise<{ bytes: Uint8Array; width: number; height: number; step: number }> {
+  let best: { bytes: Uint8Array; width: number; height: number; step: number } | null = null;
+  for (const [step, { width, quality }] of ENCODE_STEPS.entries()) {
+    const { data, info } = await sharp(source, { animated: false })
+      .rotate() // applica l'orientamento EXIF prima di toglierlo
+      .resize({ width, withoutEnlargement: true })
+      .flatten({ background: '#ffffff' }) // le trasparenze dei PNG su sfondo bianco, come le mostra Wikipedia
+      .webp({ quality, effort: 5 })
+      .toBuffer({ resolveWithObject: true });
+    const got = { bytes: new Uint8Array(data), width: info.width, height: info.height, step };
+    if (!best || got.bytes.length < best.bytes.length) best = got;
+    if (got.bytes.length <= TARGET_BYTES) return got;
+  }
+  return best!;
+}
 
 export interface ImageMeta {
   key: string; // nome del file nell'archivio: hash del contenuto + estensione
@@ -234,14 +265,7 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
   const source = new Uint8Array(await res.arrayBuffer());
   if (source.length > MAX_SOURCE_BYTES) return { miss: `immagine troppo pesante (${source.length} byte): ${src}` };
 
-  // Un solo formato in uscita: WebP, al massimo WIDTH px, senza metadati (EXIF, GPS…).
-  const { data, info: out } = await sharp(source, { animated: false })
-    .rotate() // applica l'orientamento EXIF prima di toglierlo
-    .resize({ width: WIDTH, withoutEnlargement: true })
-    .flatten({ background: '#ffffff' }) // le trasparenze dei PNG su sfondo bianco, come le mostra Wikipedia
-    .webp({ quality: 78, effort: 5 })
-    .toBuffer({ resolveWithObject: true });
-  const bytes = new Uint8Array(data);
+  const { bytes, width: outWidth, height: outHeight } = await encodeWebp(source);
   if (bytes.length > MAX_BYTES) return { miss: `immagine troppo pesante anche in WebP (${bytes.length} byte): ${src}` };
 
   // Dove tagliarla nelle card: senza indicazioni l'app usa la sua regola, quindi un errore qui
@@ -254,8 +278,8 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
   return {
     meta: {
       key: `${createHash('sha256').update(bytes).digest('hex').slice(0, 24)}.webp`,
-      w: out.width,
-      h: out.height,
+      w: outWidth,
+      h: outHeight,
       credit: (credit || 'Autore sconosciuto').slice(0, 160),
       license: code === 'pd' ? 'Pubblico dominio' : (md.LicenseShortName?.value ?? code),
       page: info.descriptionurl,
