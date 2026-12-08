@@ -23,17 +23,9 @@ image_subjects:
   - en:James Graham (quack)
   - en:Earth bathing
   - en:Hunter Dukes
-image:
-  key: eae513da15ae47e15ed94210.webp
-  w: 396
-  h: 258
-  credit: Eric Jameson
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:James_Graham_Quack.png
-  article: en:Earth-bathing
-  focus:
-    x: 0.61
-    y: 0.44
+image_miss: "voce inesistente: en:James Graham (quack) · licenza non ammessa (Public domain): James_Graham_Quack.png · voce inesistente: en:Hunter Dukes"
+deep: Un'esperienza vissuta in prima persona sembra una prova perché chi la racconta è certo di ciò che ha sentito, ma la certezza riguarda la sensazione e non la causa. Chiunque abbia notato di stare meglio dopo una settimana di riposo, senza aver fatto nulla di specifico, sa quanto il tempo possa sembrare una cura. Per separare il rimedio dal resto servono persone che non ricevono il trattamento e vengono confrontate con chi lo riceve.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.052Z

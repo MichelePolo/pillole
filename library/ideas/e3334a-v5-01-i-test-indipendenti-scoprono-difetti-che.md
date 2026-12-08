@@ -22,17 +22,9 @@ quiz:
 image_subjects:
   - en:Kyle Kingsbury
   - en:Redis
-image:
-  key: fbc81825fc22f45f837e7b47.webp
-  w: 500
-  h: 460
-  credit: John Pilge
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Kyle_Kingsbury,_2008.jpg
-  article: en:Kyle Kingsbury
-  focus:
-    x: 0.59
-    y: 0.23
+deep: Finché la correttezza di un sistema distribuito resta una dichiarazione del produttore, un bug può essere liquidato come irriproducibile o irrilevante. Una verifica esterna toglie questa scappatoia e costringe ad ammettere la perdita di dati. Per questo la misura indipendente ha cambiato le pratiche dell'intero settore, non solo quelle di chi è stato messo alla prova.
+deep_from: idea
+image_miss: immagine non pertinente (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.119Z

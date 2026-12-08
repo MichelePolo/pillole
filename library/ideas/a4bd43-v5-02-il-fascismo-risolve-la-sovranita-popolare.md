@@ -36,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.41
+deep: "La sovranità del popolo, dice Bataille, resta un concetto astratto finché passa per il voto e per i rappresentanti. Il fascismo la rende sentimento: un capo in cui riconoscersi, una passione condivisa da molti. Ciò che Bataille individua è una distanza tra la regola e il coinvolgimento emotivo, che il fascismo colma con la figura del capo."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.114Z

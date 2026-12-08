@@ -33,6 +33,8 @@ image:
   focus:
     x: 0.46
     y: 0.33
+deep: "Riconoscere un immaginario comune cambia il modo di leggere una filmografia: le somiglianze non si spiegano con la mano di un regista, ma con una scrittura che attraversa set diversi. Chi cerca un autore unico in questi film troverà soltanto variazioni di stile. Chi guarda ai temi e alle atmosfere, invece, vede una linea continua che collega opere molto distanti tra loro."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.124Z

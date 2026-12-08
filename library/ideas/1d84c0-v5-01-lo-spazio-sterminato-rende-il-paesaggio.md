@@ -22,14 +22,9 @@ quiz:
 image_subjects:
   - en:Interstate Highway System
   - it:Raffaele La Capria
-image:
-  key: b8f25f250778548f1fd094ed.webp
-  w: 800
-  h: 800
-  credit: Ltljltlj
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:I-80.svg
-  article: en:Interstate Highway System
+image_miss: "licenza non ammessa (Public domain): I-80.svg · it:Raffaele La Capria: immagine già usata da un'idea della stessa fonte"
+deep: Chi ha fatto un lungo viaggio in auto su strade dritte conosce la sensazione che il paesaggio smetta di cambiare e il tempo si allunghi. La Capria applica questa impressione anche alle città, che appaiono simili tra loro perché sono nate di recente e costruite in fretta. La noia dipende quindi dalla scala del territorio, che rende ogni tratto simile al precedente, più che dalla natura, che da uno stato all'altro resta diversa.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.062Z

@@ -25,15 +25,9 @@ image_subjects:
   - en:Lucas Thompson
   - it:Divulgazione scientifica
   - en:Popular science
-image:
-  key: 4c9e4b0400d0f19ae67e3dfd.webp
-  w: 427
-  h: 750
-  credit: Mary Somerville
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Mary_Somerville_On_the_Connexion_of_the_Physical_Sciences.jpg
-  article: en:Popular science
-  bg: "#c4c3c2"
+deep: "Il dettaglio che sorprende è che il gioco non era considerato un ripiego: pendoli, fischietti e fiammelle erano istruzione a pieno titolo. Chi immagina la scienza ottocentesca come materia chiusa nei laboratori trova invece esperimenti fatti in casa, con tutta la famiglia. Questo legame anticipa l'approccio educativo del primo Novecento, quello di Maria Montessori, e mostra una continuità meno ovvia di quanto sembri."
+deep_from: idea
+image_miss: immagine poco leggibile o generica (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.036Z

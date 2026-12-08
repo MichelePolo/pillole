@@ -23,6 +23,8 @@ quiz:
   a: Le guerre offensive la riducono, mentre le guerre difensive la mantengono o la aumentano rispetto ai periodi di pace.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "La distinzione che conta non è tra guerra civile e guerra tra stati, ma tra guerra che difende e guerra che attacca. Chi pensa che ogni conflitto armato soffochi la musica deve correggere l'ipotesi: nelle guerre difensive la produzione tiene e a volte cresce. Il patriottismo e il bisogno di musica che esprima un'identità nazionale potrebbero essere la ragione, ma restano un'ipotesi."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.093Z

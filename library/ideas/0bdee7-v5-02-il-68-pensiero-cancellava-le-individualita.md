@@ -31,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:11-12.06.68_Mai_68._Nuit_d%27%C3%A9meutes._Manif._Barricades.D%C3%A9g%C3%A2ts_(1968)_-_53Fi1037.jpg
   article: it:Maggio francese
+deep: "Se il soggetto si scioglie in un flusso di desideri e linee di fuga, a sparire sono anche i problemi che ciascuno porta con sé, dalle angosce personali alle difficoltà private. Benvenuto vede in questo una perdita concreta: ciò di cui si occupa la psicoanalisi non trova più posto nel discorso. Il rischio è che la liberazione collettiva assorba la singola persona e che i suoi guai restino senza un linguaggio in cui essere detti."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.067Z

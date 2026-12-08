@@ -21,6 +21,8 @@ quiz:
   a: Perché il produttore può inviare esemplari scelti o configurati in modo diverso da quelli venduti, quindi il test non rappresenta ciò che il consumatore riceverà.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Un test fatto su un esemplare fornito dal produttore misura quell'esemplare, non quello che il cliente riceverà a casa. Il dubbio cresce se il pezzo può essere stato scelto con cura o configurato a parte. Dan Luu ricorda la massima degli SRE, la speranza non è una strategia: applicata alle recensioni, significa che la buona fede del venditore non sostituisce l'acquisto indipendente."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.120Z

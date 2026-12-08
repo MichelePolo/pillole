@@ -34,6 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.48
+deep: "Quando la famiglia chiama pazza una donna che lascia i suoi doveri, il romanzo rovescia il giudizio: la follia diventa il nome della libertà. Per Laura la stregoneria serve a decidere le proprie giornate, cosa che il ruolo di zia le toglieva. Il romanzo estende lo stesso desiderio alle mogli e alle contadine, che vivono confinate nei ruoli domestici."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.126Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Earth bathing
   - en:Panacea (medicine)
 image_miss: "voce inesistente: en:James Graham (quack) · en:Earth bathing: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Panacea (medicine)"
+deep: Un rimedio presentato come valido contro spasmi, lebbra, reumatismi e tisi insieme trascura la differenza tra malattie molto diverse tra loro. Una spiegazione credibile collega l'effetto a un meccanismo preciso, che va verificato per ciascuna condizione. Quando lo stesso trattamento dovrebbe guarire tutto, la promessa stessa indica il punto in cui fermarsi a controllare.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.052Z

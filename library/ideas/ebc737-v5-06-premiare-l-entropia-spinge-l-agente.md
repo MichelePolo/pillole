@@ -27,6 +27,8 @@ image_subjects:
   - en:Soft actor-critic
   - en:Reinforcement learning
 image_miss: "voce inesistente: en:Soft actor-critic · en:Reinforcement learning: immagine già usata da 3 idee"
+deep: Un termine di entropia nel rendimento significa che la casualità non è un difetto da eliminare, ma una parte dell'obiettivo. Ne deriva che l'agente può mantenere in parallelo più strategie quasi ottimali, invece di convergere presto su una sola. Il parametro di temperatura decide quanto pesa questo termine rispetto al rendimento, e quindi quanto l'agente resta esplorativo.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.078Z

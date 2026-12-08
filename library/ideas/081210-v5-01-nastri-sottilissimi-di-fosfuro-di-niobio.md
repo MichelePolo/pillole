@@ -25,14 +25,9 @@ image_subjects:
   - en:Niobium phosphide
   - en:Stanford University
   - en:Nature (journal)
-image:
-  key: 5523d49cfa336a306580882c.webp
-  w: 800
-  h: 800
-  credit: Arthur Bridgeman Clark
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Seal_of_Leland_Stanford_Junior_University.svg
-  article: en:Stanford University
+deep: "Il punto debole sta nel modo in cui il materiale viene prodotto: se il fosfuro di niobio cresce direttamente sullo zaffiro la resistenza non cala, quindi il vantaggio dei nastri dipende dalla preparazione e non dalla sola forma. Un risultato di laboratorio va letto insieme alle condizioni di fabbricazione, perché un dato ottenuto in un solo modo non dice ancora che cosa accadrebbe in un dispositivo prodotto su scala industriale."
+deep_from: idea
+image_miss: immagine poco leggibile o generica (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.042Z

@@ -31,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shibai_Ukie_by_Masanobu_Okumura.jpg
   article: en:Ukiyo-e
+deep: Il punto bianco era un codice che bastava a dire neve; le linee fitte dicono qualcosa di più, cioè quanto la neve cade e con quale violenza. Il cambiamento non nasce dal capriccio ma dall'osservazione diretta del soggetto. Un segno può restare valido a lungo e poi perdere forza quando si chiede al disegno una precisione nuova.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.055Z

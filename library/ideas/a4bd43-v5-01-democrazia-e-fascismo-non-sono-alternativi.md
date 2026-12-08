@@ -25,17 +25,9 @@ warnings:
   - corpo di 58 parole (60-120)
 image_subjects:
   - it:Fascismo
-image:
-  key: d7f900cdce3841f92fa32903.webp
-  w: 800
-  h: 785
-  credit: Unidentified photographer
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Mussolini_and_Hitler_1940_(retouched)_(cropped_b).jpg
-  article: it:Fascismo
-  focus:
-    x: 0.49
-    y: 0.21
+deep: Se il fascismo è il doppio inquietante della democrazia, la sua minaccia non arriva da fuori. Chi lo cerca come corpo estraneo rischia di non vedere ciò che il sistema contiene già. Per Ronchi il doppio torna nei momenti di crisi, e ciò spiega perché il fascismo non sia un ritorno da evitare ma una possibilità presente.
+deep_from: idea
+image_miss: immagine non adatta a tutti (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.113Z

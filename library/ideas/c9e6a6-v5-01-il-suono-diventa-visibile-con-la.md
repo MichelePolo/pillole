@@ -36,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.34
+deep: "La sabbia rende visibile la differenza tra i modi di vibrare: le figure cambiano con il modo in cui la lamina viene sfregata, quindi ogni figura è la traccia di un suono preciso. Il risultato conta anche per la sua semplicità, perché nessuno strumento sofisticato serve a ripeterlo. Così la fisica del suono può essere condivisa anche da chi non ha un laboratorio."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.031Z

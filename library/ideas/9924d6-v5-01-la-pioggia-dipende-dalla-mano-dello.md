@@ -31,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg
   article: en:Woodblock printing in Japan
+deep: "Il segno della pioggia dipende così da un gesto che nessun disegno può fissare del tutto. Per chi guarda una stampa di Kawase, la differenza tra un esemplare e l'altro non è un difetto ma parte dell'opera. Il lavoro dell'artista non si chiude sulla matrice: la resa finale passa per le mani di chi stampa, e questo cambia il senso di che cosa sia un'opera unica."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.055Z

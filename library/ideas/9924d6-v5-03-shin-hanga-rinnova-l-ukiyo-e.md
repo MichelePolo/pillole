@@ -31,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Goy%C5%8D_Hashiguchi_(1915)_Yokugo_no_onna_(cropped_and_compressed)_01.jpg
   article: en:Shin-hanga
+deep: "Il rinnovamento non è una rottura con il passato: la tecnica dell'incisione su legno resta quella, e cambia soltanto ciò che vi entra dentro. Prospettiva e luce arrivano nell'ukiyo-e senza sostituirne il mestiere. Per questo il termine nuove stampe non indica una frattura netta, ma un linguaggio che si aggiorna mantenendo la sua base."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.056Z

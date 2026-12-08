@@ -24,14 +24,9 @@ quiz:
 image_subjects:
   - it:Vienna
   - it:Parigi
-image:
-  key: f29a4cbec468b48f3813f22a.webp
-  w: 800
-  h: 533
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Flag_of_Salzburg,_Vienna,_Vorarlberg.svg
-  article: it:Vienna
+deep: "Il dato che colpisce non è solo il guadagno di produttività, ma il fatto che il prezzo si paga in salute. Concorrenza e confronto continuo non sono effetti collaterali marginali: formano l'altra faccia della stessa città. Il fatto che l'effetto sulla durata della vita resti anche tenendo conto delle dimensioni urbane e delle infrastrutture sanitarie rende più difficile attribuirlo a questi fattori."
+deep_from: idea
+image_miss: immagine poco leggibile o generica (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.080Z

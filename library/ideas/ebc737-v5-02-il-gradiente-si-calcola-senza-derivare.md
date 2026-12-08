@@ -37,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.47
+deep: Senza il teorema, per calcolare il gradiente bisognerebbe modellare come il cambiamento della politica altera gli stati visitati, cosa spesso impossibile con un ambiente ignoto. Con il risultato, il gradiente diventa una media pesata di Q per il gradiente del logaritmo della politica. Ne segue che il problema, da intrattabile, diventa stimabile, ed è questo a rendere praticabili quasi tutti gli algoritmi successivi.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.076Z

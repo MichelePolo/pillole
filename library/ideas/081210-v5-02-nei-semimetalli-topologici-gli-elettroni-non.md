@@ -31,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Topological_insulator_band_structure.svg
   article: en:Topological insulator
+deep: "Chi sa che un filo di rame più sottile conduce peggio ha già in mente il problema: più il conduttore si riduce, più le superfici e i bordi dei grani pesano sul percorso degli elettroni. Nei semimetalli topologici la struttura stessa del moto scoraggia il ritorno indietro, quindi la dispersione non cresce allo stesso modo con la riduzione delle dimensioni. Da qui l'interesse per materiali che non peggiorano quando si assottigliano."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.042Z

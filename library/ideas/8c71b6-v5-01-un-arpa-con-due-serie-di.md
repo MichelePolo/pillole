@@ -31,6 +31,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Lavinia_Meijer_playing_the_harp,_2011.jpg
   article: it:Arpa
+deep: "Di solito l'arpa ricorre ai pedali per le alterazioni; qui ogni diesis ha una corda propria, e la mano non deve interrompere il passaggio per spostarli. Con 78 corde, appena dieci in meno di un pianoforte, lo strumento si avvicina alla tastiera anche per numero. Ciò che sembra una stranezza tecnica nasce così da una domanda precisa: come far suonare la scala cromatica a due mani senza pedali."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.107Z

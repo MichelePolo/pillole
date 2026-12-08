@@ -25,14 +25,9 @@ image_subjects:
   - en:TOI-1518 b
   - en:Transit photometry
   - en:Exoplanet
-image:
-  key: 9a079192ce013360267005af.webp
-  w: 800
-  h: 533
-  credit: Betseg
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Confirmed_exoplanets_by_methods_EPE.svg
-  article: en:Methods of detecting exoplanets
+deep: Quando una stella ruota veloce, il pianeta che passa davanti non oscura una zona uniforme, e questo altera il segnale dell'atmosfera che si vorrebbe leggere. Trattare separatamente curve di luce, velocità radiali e spettro porterebbe a confondere i due segnali. Un modello che tiene insieme tutti i dati permette di distinguere i due effetti e ricavare orbita e massa senza attribuire all'atmosfera ciò che è dovuto alla rotazione.
+deep_from: idea
+image_miss: immagine poco leggibile o generica (revisione)
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.128Z

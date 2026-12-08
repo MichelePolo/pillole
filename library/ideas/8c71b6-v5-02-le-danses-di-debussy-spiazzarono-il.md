@@ -33,6 +33,8 @@ image:
   focus:
     x: 0.53
     y: 0.34
+deep: Il dubbio di Lalo, che si chiese se l'opera fosse davvero di Debussy, mostra quanto un registro diverso possa togliere a un autore la sua riconoscibilità agli occhi di chi ascolta. Il giudizio immediato dipende dalle attese che il pubblico porta con sé. Londra nel 1909 e il New York Times nel 1919 leggono lo stesso lavoro in modi opposti, e questo conta più di una singola prima.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.107Z

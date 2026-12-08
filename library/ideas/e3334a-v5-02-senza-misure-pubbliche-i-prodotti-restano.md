@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Consumer Reports
 image_miss: "voce senza immagine libera: en:Consumer Reports, e voce senza immagine libera: it:Consumer Reports"
+deep: "Un prodotto non misurato pubblicamente non subisce la pressione che spinge a migliorarlo. Il caso dei fari mostra la dinamica: quando Consumer Reports li testò, gli ingegneri poterono imporre l'efficacia contro le forme più belle dei designer. Con dati pubblici il confronto cambia natura, perché il risultato non dipende più dalle preferenze di chi decide."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.120Z

@@ -22,6 +22,8 @@ quiz:
   a: Dalla quantità di conflitto che essa è in grado di sopportare.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Immaginare la democrazia come una conciliazione finale porta a giudicarla dal silenzio, cioè dall'assenza di tensioni. Se invece il conflitto è il suo modo di funzionare, un ordine privo di scontro non è la prova di buona salute, ma un segno che qualcuno non riesce più a farsi sentire. La domanda utile non è quanto una democrazia sia pacifica, bensì quanto tolleri le voci che la contestano.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.115Z

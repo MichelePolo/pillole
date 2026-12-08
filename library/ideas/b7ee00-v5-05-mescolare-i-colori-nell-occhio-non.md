@@ -35,6 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Seurat-La_Parade_detail.jpg
   article: en:Pointillism
+deep: "Stendere punti di colore puro sulla tela sposta il lavoro di mescolanza dalla tavolozza all'occhio di chi guarda. La differenza non è solo tecnica: una miscela fatta sulla tavolozza produce meno luminosità, mentre l'accostamento di punti lascia che la luminosità si formi nello spettatore. Seurat lo applicò con precisione quasi scientifica, come si vede in Una domenica pomeriggio alla Grande Jatte."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.050Z

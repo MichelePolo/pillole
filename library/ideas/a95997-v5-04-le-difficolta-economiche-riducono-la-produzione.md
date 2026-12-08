@@ -35,6 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.32
+deep: Il legame tra denaro e originalità riguarda il tempo e la scelta, più che il talento. Quando il reddito è basso, la giornata si riempie di lavori pagati, e il rischio artistico diventa un lusso che non ci si può permettere. Il calo di attenzione per le opere di quegli anni mostra che la perdita non riguarda solo chi le scrisse, ma tutti quelli che avrebbero potuto ascoltarle.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.091Z

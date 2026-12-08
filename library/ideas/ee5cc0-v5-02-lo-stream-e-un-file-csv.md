@@ -24,6 +24,8 @@ image_subjects:
   - en:Comma-separated values
   - en:Log file
 image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · voce senza immagine libera: en:Comma-separated values, e voce senza immagine libera: it:Comma-separated values · voce senza immagine libera: en:Logging (computing), e voce senza immagine libera: it:Log"
+deep: "Chi vede il log come un semplice file di testo ne apprezza la scrittura, ma poi scopre i limiti: niente ricerche per intervallo efficienti, nessun identificatore stabile, e ogni cancellazione costringe a riscrivere il file. Lo stream conserva campi variabili e aggiunta in coda, e risolve quei punti con id generati dal server e rimozioni gestite in memoria. Così chi conosce il CSV ottiene query e cancellazioni senza cambiare modello mentale."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.059Z

@@ -23,14 +23,20 @@ image_subjects:
   - it:Gilles Deleuze
   - it:Umberto Eco
 image:
-  key: 39205e06c477cfad3e906205.webp
+  key: 7e1b3aad71b4c8a1644f37e6.webp
   w: 800
-  h: 389
-  credit: Gilles Deleuze
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Gilles_Deleuze_signature.svg
-  article: it:Gilles Deleuze
-  bg: "#ffffff"
+  h: 1022
+  credit: Università Reggio Calabria
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Umberto_Eco_04.jpg
+  article: it:Umberto Eco
+  subject: Umberto Eco
+  focus:
+    x: 0.5
+    y: 0.33
+  subject_by: model
+deep: Una filosofia che elogia il flusso e il rizoma descrive bene la rottura dei vincoli, ma non dice che cosa fare quando un vincolo resta lì, come un affitto da pagare ogni mese. Benvenuto riporta la battuta di un'amica che, di fronte all'invito a farsi rizoma, rispose proprio con quella domanda. La critica di Eco tocca il punto in cui il pensiero della liberazione totale lascia senza strumenti chi vive dentro limiti concreti e quotidiani.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.066Z

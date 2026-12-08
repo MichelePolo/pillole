@@ -21,17 +21,9 @@ quiz:
   a: Significa che la profezia avviene quando una parola entra in risonanza con una crisi ancora senza nome, e non è una qualità stabile del linguaggio poetico.
 image_subjects:
   - it:T. S. Eliot
-image:
-  key: d982de0d1573a1e0b29ba881.webp
-  w: 800
-  h: 1067
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%96%AF%E7%89%B9%E6%81%A9%E6%96%AF%C2%B7%E8%89%BE%E7%95%A5%E7%89%B9.jpg
-  article: it:T. S. Eliot
-  focus:
-    x: 0.43
-    y: 0.38
+image_miss: "licenza non ammessa (Public domain): 托马斯·斯特恩斯·艾略特.jpg"
+deep: Se la profezia dipende dall'ascolto, un testo non si può giudicare profetico guardando solo le sue qualità interne. Una stessa poesia civile può restare muta in un'epoca e diventare decisiva in un'altra, perché cambia la crisi che la illumina. Il criterio sposta quindi l'attenzione dal poeta a chi riceve la parola e al momento in cui la riconosce.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.122Z

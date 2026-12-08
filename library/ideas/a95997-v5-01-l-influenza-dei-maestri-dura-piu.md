@@ -37,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.36
+deep: "Un compositore di oggi porta con sé, senza saperlo, tracce di insegnanti che non ha mai incontrato. La trasmissione dello stile non si ferma al maestro diretto: si allunga per generazioni, ma perde forza a ogni passaggio. Questo significa che la storia musicale ha una memoria più lunga di quella delle singole persone, e che i gusti cambiati nel frattempo non cancellano del tutto ciò che è stato insegnato."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.080Z

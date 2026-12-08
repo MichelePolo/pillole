@@ -38,6 +38,8 @@ image:
   focus:
     x: 0.4
     y: 0.25
+deep: "Il contrasto simultaneo cambia dunque una cosa che sembrava fissa: il colore percepito. Una tinta accanto a un'altra non è più la stessa tinta che appare isolata, perché l'occhio la legge in relazione al vicino. Per un pittore questo significa che la scelta di ogni colore dipende da quelli che lo circondano, non soltanto dalla materia che lo compone."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.048Z

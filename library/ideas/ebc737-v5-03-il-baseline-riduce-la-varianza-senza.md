@@ -25,6 +25,8 @@ image_subjects:
   - en:Policy gradient method
   - en:Reinforcement learning
 image_miss: "voce senza immagine libera: en:Policy gradient method · en:Reinforcement learning: immagine già usata da 3 idee"
+deep: "Un rendimento misurato su un solo episodio oscilla molto, e l'aggiornamento seguirebbe quel rumore. Sottrarre un valore di riferimento come il valore dello stato smorza le oscillazioni, ma non sposta la direzione media dell'aggiornamento. Il vantaggio è di stabilità, non di correzione: la stima resta centrata sulla stessa direzione, cambia solo la sua dispersione."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.077Z
