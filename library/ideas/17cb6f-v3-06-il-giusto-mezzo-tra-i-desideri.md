@@ -23,6 +23,8 @@ image_subjects:
   - en:Saadia Gaon
   - en:The Book of Beliefs and Opinions
 image_miss: "en:Saadia Gaon: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:The Book of Beliefs and Opinions"
+deep: "Mettere tredici obiettivi sullo stesso piano e osservare che ciascuno diventa dannoso quando è l'unico scopo porta a una conseguenza pratica: il problema non è il desiderio in sé ma la sua assolutizzazione. Il criterio di bilanciamento affida alla ragione il compito di fissare i limiti. Il riferimento finale al mondo futuro mostra che questo equilibrio ha senso solo se la vita terrena è vista come un passaggio, non come il fine ultimo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.992Z

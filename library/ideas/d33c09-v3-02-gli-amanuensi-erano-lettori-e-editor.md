@@ -24,6 +24,8 @@ image_subjects:
   - en:Amanuensis
   - en:Typewriter
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "Battere un testo poteva voler dire entrare nel suo farsi, perché chi trascriveva leggeva, discuteva e sosteneva il lavoro. Il legame tra scrittore e collaboratrice non si esauriva nella trascrizione: il lavoro materiale lasciava all'autore il tempo di costruire la pagina. Così la divisione tra chi scrive e chi copia appare meno netta di quanto sembri, e il contributo di chi batte il testo entra nella sua forma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.145Z

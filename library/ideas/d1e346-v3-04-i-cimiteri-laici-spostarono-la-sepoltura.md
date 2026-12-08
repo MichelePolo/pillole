@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Brookwood Cemetery
   - en:Tower of Silence
+deep: La sepoltura fuori dal controllo della Chiesa cambia chi decide come si muore e come si viene ricordati. Un cimitero privato che accoglie persone di ogni fede rende visibile una scelta che prima era impensabile. La sezione per gli zoroastriani a Brookwood è un dettaglio concreto di questa apertura. Secondo l'autore, il progetto minava l'autorità ecclesiastica anche senza dichiararlo, e la morte passava a un'impresa privata.
+deep_from: idea
 image:
   key: e8fda7b69d63ac5be802bed0.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Clinton_Monument_Brookwood_2016.jpg
   article: en:Brookwood Cemetery
+  subject: Monumento ai Pelham-Clinton
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.724Z

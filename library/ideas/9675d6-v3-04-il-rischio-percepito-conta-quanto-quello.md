@@ -20,6 +20,8 @@ quiz:
   a: Il rischio percepito è quello che le persone sentono, mentre il rischio misurato è quello calcolato dai tecnici.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se le persone sentono un pericolo diverso da quello calcolato, le loro scelte quotidiane tendono a seguire la percezione, non la misura. Una comunicazione che si limita a presentare i numeri lascia questa distanza intatta. Per questo la diffusione del sapere tecnico richiede di far capire la gravità reale, non solo di pubblicare dati. Senza questo passaggio, la prevenzione resta un discorso di pochi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.666Z

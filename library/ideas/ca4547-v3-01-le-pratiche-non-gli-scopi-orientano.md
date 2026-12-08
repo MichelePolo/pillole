@@ -21,6 +21,8 @@ quiz:
   a: Perché si allinea alla pratica, cioè a una rete di azioni, criteri e risorse che si promuovono da sole, invece di mirare a un fine esterno.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Pensare l'azione come mezzo per un fine esterno è un modo diffuso di descrivere la razionalità, ma la matematica o l'amicizia non si lasciano ridurre così. Chi studia un teorema o gioca a scacchi lo fa per la pratica stessa, e il valore sta nel partecipare bene a un percorso che resta aperto. Secondo la tesi qui presentata, questa è un'alternativa al modello consequenzialista, da discutere e non da dare per acquisita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.679Z

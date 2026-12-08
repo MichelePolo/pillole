@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Self-knowledge (philosophy)
   - it:Introspezione
+deep: Tra uno stato percettivo e ciò che percepisce c'è uno scarto causale, che apre spazi per l'errore. Nell'introspezione diretta di una sensazione quelle fonti di errore non ci sono, e per questo ci fidiamo più di ciò che proviamo che di ciò che vediamo. Secondo la visione più diffusa, il dubbio tende a cadere sul mondo esterno, non sul proprio stato interno, pur senza che la conoscenza di sé diventi assolutamente certa.
+deep_from: idea
 image:
   key: 0997fb912efd7a3dadce9b78.webp
   w: 491
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.24
     y: 0.39
+  subject: Svetlana di Karl Brjullov
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.364Z

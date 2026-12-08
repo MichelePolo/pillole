@@ -22,6 +22,8 @@ image_subjects:
   - it:Giustizia retributiva
   - en:Retributive justice
 image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
+deep: "Nella retribuzione la gravità del torto fissa insieme il diritto alla pena e la sua misura, quindi la proporzione è costruita nella teoria stessa. Le teorie utilitaristiche, al contrario, potrebbero giustificare una pena pesante per un reato lieve se questo rendesse la deterrenza più efficace, un esito che appare sproporzionato. La difficoltà emerge quando si prova a misurare il merito: bisogna stimare quanto si sa della colpa e tradurla in sanzioni concrete."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.981Z

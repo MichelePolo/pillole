@@ -26,6 +26,8 @@ image_subjects:
   - it:Karl Marx
   - en:Karl Marx
   - en:Bourgeoisie
+deep: Marx vedeva la borghesia nascere dentro la società feudale e crescere fino a rovesciarla. Applicata alle macchine intelligenti, la stessa logica suggerisce che una civiltà artificiale possa svilupparsi dentro quella umana e prenderne il posto. Il libro presenta questa possibilità come un'ipotesi, senza darla per scontata. Il valore dell'argomento sta nel legare la fine di un'epoca alla sua stessa crescita interna.
+deep_from: idea
 image:
   key: 085071064b6e98a7bd9920b4.webp
   w: 800
@@ -37,6 +39,8 @@ image:
   focus:
     x: 0.58
     y: 0.3
+  subject: Karl Marx
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.424Z

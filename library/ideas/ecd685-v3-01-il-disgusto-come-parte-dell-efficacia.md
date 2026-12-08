@@ -24,6 +24,8 @@ image_subjects:
   - en:Ancient Greek medicine
   - it:Medicina nell'antica Grecia
   - it:Ippocrate
+deep: Per i medici antichi il disgusto non era un effetto collaterale ma un indizio. Una sostanza ripugnante sembrava più potente, e lo shock che provocava veniva considerato parte della cura, come la prova che il rimedio stava lavorando sul corpo. Escrementi, urina e insetti schiacciati rientravano in una logica in cui rompere una norma aveva un valore terapeutico.
+deep_from: idea
 image:
   key: ce09ccf010998ff24ab15f53.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.75
     y: 0.11
+  subject: Medico che cura un paziente su anfora attica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.417Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Proibizionismo
   - en:Prohibition in the United States
   - en:Near beer
+deep: "Il Proibizionismo colpì in modo diseguale: i birrifici piccoli non avevano risorse per riconvertirsi, mentre le grandi fabbriche passarono a bevande analcoliche. Quando la vendita tornò legale, il mercato era già stato ridisegnato dalla politica più che dalla qualità. Ne deriva che alcune imprese scomparvero per ragioni estranee al prodotto, e che la produzione locale impiegò decenni a riprendersi."
+deep_from: idea
 image:
   key: fef1b13b0aec07250d26e8f5.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Womans-Holy-War.jpg
   article: it:Proibizionismo
+  subject: La guerra santa delle donne
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.408Z

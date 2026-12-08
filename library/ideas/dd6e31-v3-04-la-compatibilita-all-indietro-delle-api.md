@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Application programming interface
   - en:Backward compatibility
+deep: Chi cambia un'interfaccia pubblica senza riguardo per le versioni precedenti scarica il costo del cambiamento su chi l'ha già adottata. Un vantaggio interno a chi modifica diventa così una serie di riscritture per tutti gli altri. Se l'interfaccia è un contratto, ogni rottura non necessaria svuota la possibilità di pianificare, e la fiducia si perde prima del codice.
+deep_from: idea
 image:
   key: a03f9cf68dfc211d8db7c55c.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:20261024_API.svg
   article: en:API
   bg: "#fffffb"
+  subject: Schema di un'interfaccia di programmazione applicativa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.956Z

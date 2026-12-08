@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Monte Giano
   - it:Antrodoco
+deep: "Una scritta enorme si legge meglio a distanza: chi vive ai piedi della montagna non riesce a coglierne la forma intera. Lo stesso succede con i simboli quando ci si avvicina per descriverli. Entrando nel dettaglio della vita quotidiana, il segno svanisce e restano il paesaggio concreto e i problemi di ogni giorno. Il simbolo resta quindi sullo sfondo proprio perché è troppo vicino per essere letto."
+deep_from: idea
 image:
   key: 79ddc75e0ac44ef5f4e42f4c.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Monte_Giano_DVX.JPG
   article: it:Monte Giano
+  subject: Monte Giano con la scritta DVX
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.579Z

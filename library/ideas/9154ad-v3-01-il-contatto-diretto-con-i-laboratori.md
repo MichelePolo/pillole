@@ -24,6 +24,8 @@ image_subjects:
   - it:Sperimentazione animale
   - en:Animal testing
   - it:Laboratorio
+deep: Entrare in un laboratorio, vedere le strutture e assistere agli esperimenti rende concreto un tema che altrimenti resta lontano e astratto. Chi arriva diffidente e riceve risposte dai ricercatori tende a cambiare idea, e questo accade anche tra chi convive con la malattia. Va però ricordato che i gruppi erano piccoli e formati da persone che si sono offerte, quindi la prova resta limitata.
+deep_from: idea
 image:
   key: ea9f3b43c84df29fa0d9d68a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Knockout_Mice5006-300.jpg
   article: it:Sperimentazione animale
+  subject: Topo knockout accanto a un topo normale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.690Z

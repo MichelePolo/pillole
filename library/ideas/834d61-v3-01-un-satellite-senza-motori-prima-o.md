@@ -21,6 +21,8 @@ image_subjects:
   - it:Swift (telescopio spaziale)
   - it:Rientro atmosferico
   - it:Satellite artificiale
+deep: Senza motori che compensino la discesa, la quota di un satellite diminuisce a poco a poco e lo avvicina alla Terra. Per questo una missione pensata per un tempo limitato, una volta estesa, ha davanti un finale già scritto. Quando il tentativo di correggere l'orbita fallisce, il rientro negli strati più densi dell'atmosfera diventa inevitabile, e il satellite si distrugge.
+deep_from: idea
 image:
   key: 62d6efbb05781fd2287f17f6.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Entry.jpg
   article: it:Rientro atmosferico
+  subject: Rientro atmosferico del rover Mars Exploration
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.861Z

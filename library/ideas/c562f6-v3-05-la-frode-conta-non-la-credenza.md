@@ -23,6 +23,8 @@ image_subjects:
   - en:Psychic
   - it:Truffa
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "La legge non misura quanto una persona crede, ma quanto un'altra viene danneggiata da chi dichiara di avere poteri. Questo spostamento rende il reato verificabile: si guarda dove finiscono i soldi affidati e se la promessa era falsa, senza dover decidere se una facoltà esista. Separare le due questioni evita che i tribunali debbano pronunciarsi su ciò che sfugge a qualunque prova."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.936Z

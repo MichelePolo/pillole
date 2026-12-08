@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Graphics processing unit
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il calcolo che un tempo teneva lontani i modelli dettagliati non è più il collo di bottiglia principale, e questo sposta l'attenzione su altro. Sapere come sfruttare le informazioni ottenute e individuare gli errori residui, anche quando il modello è già ottimo, diventa il lavoro vero. Un costo calato non elimina il problema, lo rende solo più visibile.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.883Z

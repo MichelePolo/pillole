@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Siege of Dresden (1760)
   - en:Johann Adolf Hasse
+deep: "Un archivio musicale vive spesso in un unico luogo, e basta un incendio per cancellarlo. Nel 1760 il bombardamento prussiano distrusse la casa di Hasse e la maggior parte dei suoi manoscritti, raccolti in una vita. Non si tratta di una perdita graduale: decenni di composizioni svaniscono in pochi giorni, e ciò che resta della sua produzione dipende da quanto è sopravvissuto altrove."
+deep_from: idea
 image:
   key: 82859f5c8cf7d15940e23d43.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.49
     y: 0.36
+  subject: Johann Adolf Hasse
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

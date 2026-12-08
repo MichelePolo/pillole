@@ -24,6 +24,8 @@ image_subjects:
   - en:Deductive reasoning
   - en:Logic
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se la conclusione è già racchiusa nelle premesse, un ragionamento deduttivo non può insegnare nulla che non fosse già implicito in ciò che si accettava. Chi cerca nuove conoscenze deve quindi appoggiarsi ad altri tipi di passaggio, con il rischio che la certezza svanisca. Il problema, chiamato scandalo della deduzione, mostra che forza logica e novità tirano in direzioni opposte.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.061Z

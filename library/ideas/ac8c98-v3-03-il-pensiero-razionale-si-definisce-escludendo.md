@@ -23,6 +23,8 @@ image_subjects:
   - it:Cartesio
   - it:Michel Foucault
   - en:Madness and Civilization
+deep: "La linea tra ragione e follia non è un dato naturale ma il risultato di una scelta: quando Cartesio esclude il folle dal pensiero valido, la ragione definisce il proprio confine. Derrida sposta il problema, sostenendo che il sogno e la follia sono già dentro il dubbio stesso. Il dibattito su che cosa sia pensiero valido diventa così anche un dibattito su chi resta fuori dal campo della ragione."
+deep_from: idea
 image:
   key: 415ec8397a63bcd132af3c29.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.3
+  subject: Ritratto di René Descartes di Frans Hals
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.573Z

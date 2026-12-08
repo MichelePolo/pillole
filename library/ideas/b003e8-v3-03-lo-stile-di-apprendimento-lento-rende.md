@@ -24,6 +24,8 @@ image_subjects:
   - en:Meta reinforcement learning
   - en:Recurrent neural network
   - en:Learning to learn
+deep: "Se aggiornare i pesi è lento, la conseguenza utile è che il modello non deve ripetere quell'apprendimento lento a ogni compito: l'algoritmo di apprendimento vive nella dinamica dell'attività interna, quindi il compito nuovo si risolve senza nuovi aggiornamenti dei pesi. Lo stesso schema compare nell'esperienza umana, dove una pratica graduale finisce per produrre risposte che sembrano immediate. La rapidità non è assenza di apprendimento, ma apprendimento già depositato altrove."
+deep_from: idea
 image:
   key: 9abb958c66fb1ce306a8f42e.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.81
     y: 0.22
+  subject: Schema di una rete neurale ricorrente
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.225Z

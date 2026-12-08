@@ -24,6 +24,8 @@ image_subjects:
   - en:Friedrich Hayek
   - en:The Road to Serfdom
   - en:Liberalism
+deep: Nella tradizione che va da Hayek a Popper e Aron, la libertà si difende allontanando il potere politico, visto come sovraccarico di richieste collettive o come anticamera del totalitarismo. Il testo riconosce che queste preoccupazioni hanno una loro legittimità. Il problema, secondo il testo, è che il disimpegno è stato presentato come virtù e la moderazione antipolitica come responsabilità, trasformando un avvertimento in un modello.
+deep_from: idea
 image:
   key: 1c210b7ce53c3273352fe747.webp
   w: 576
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.39
+  subject: Friedrich von Hayek
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.719Z

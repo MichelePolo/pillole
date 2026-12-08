@@ -24,6 +24,8 @@ image_subjects:
   - en:Bureaucracy
   - en:Max Weber
   - en:Sovereignty
+deep: "La burocrazia è l'apparato amministrativo, e presuppone un potere che lo abbia già costituito. Il sovrano comanda per dominio, il funzionario esegue perché è stato scelto da qualcuno: due rapporti diversi, che non si possono confondere. Lo Stato nasce dunque come relazione di sovranità, e l'amministrazione viene dopo. Per questo cercare le origini dello Stato solo nei segni di amministrazione porta fuori strada."
+deep_from: idea
 image:
   key: 9e7378a556ff38be900bf781.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:IRS,_Phila,_Pa.jpg
   article: en:Bureaucracy
+  subject: Ufficio dell'IRS a Filadelfia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.402Z

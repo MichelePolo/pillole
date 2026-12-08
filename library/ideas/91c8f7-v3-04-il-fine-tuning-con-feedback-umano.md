@@ -23,6 +23,8 @@ image_subjects:
   - en:Reinforcement learning from human feedback
   - en:Reward modeling
   - en:ChatGPT
+deep: Metriche come BLEU e ROUGE contano le parole in comune con un testo di riferimento, e quindi misurano poco ciò che piace a chi legge. Addestrare un modello di ricompensa sui giudizi umani sposta il criterio verso le preferenze delle persone. La penalità che trattiene il modello dal discostarsi troppo dal comportamento iniziale serve a impedirgli di allontanarsi dal punto di partenza mentre inseguie la ricompensa.
+deep_from: idea
 image:
   key: baff511bc14ce8b225be3e5d.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
   article: en:ChatGPT
+  subject: Logo di OpenAI
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

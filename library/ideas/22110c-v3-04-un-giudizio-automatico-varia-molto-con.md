@@ -25,6 +25,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - en:Automated essay scoring
 image_miss: "en:Large language model: immagine già usata da 40 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 40 idee · voce senza immagine libera: en:Automated essay scoring"
+deep: "Un giudizio prodotto da un modello linguistico non è stabile come una misurazione fisica: ripetendo la valutazione, o cambiando modello, l'esito può spostarsi. Secondo l'autore, in una valutazione del codice il risultato cambiava in circa uno su cinque anche con lo stesso modello e la stessa configurazione. Ne discende che un punteggio automatico di qualità va trattato come una stima con un margine di errore, non come un dato. Quando manca un criterio numerico sensato, la conclusione più onesta è non assegnare alcun numero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.763Z

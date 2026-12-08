@@ -22,6 +22,8 @@ image_subjects:
   - en:Search for extraterrestrial intelligence
   - en:SETI
   - en:Radio telescope
+deep: Chi pensa che una ricerca senza risultati non serva a nulla trascura il fatto che ogni campagna lascia una mappa precisa di ciò che ha potuto vedere. Sapere quali trasmissioni sarebbero state rilevate, e quali no, significa conoscere le zone del cielo già esaminate e quelle ancora scoperte. Un dato negativo ben misurato toglie ipotesi dal tavolo, e le indagini successive possono partire da lì invece che da zero.
+deep_from: idea
 image:
   key: 3b363fe042eddba7fc590065.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg
   article: en:Radio telescope
+  subject: Radiotelescopio di Parkes con la Luna
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.527Z

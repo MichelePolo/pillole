@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Infrared astronomy
   - it:Telescopio
+deep: "Il problema affrontato è che l'atmosfera stessa emette radiazione infrarossa, quindi il cielo di notte non appare buio a questi strumenti. Lo specchio che oscilla fa da interruttore: due immagini ravvicinate nel tempo hanno quasi lo stesso sfondo, e la differenza tra loro isola il bersaglio. È un'operazione semplice nella logica, ma mostra che un osservatorio a terra lavora sempre dentro un segnale che deve prima essere separato dal proprio ambiente."
+deep_from: idea
 image:
   key: 56e94ce40d36e8a1287f8ab3.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centro_Galattico_visibile_infrarosso_comparato.jpg
   article: it:Astronomia dell'infrarosso
+  subject: Centro galattico nel visibile e nell'infrarosso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.091Z

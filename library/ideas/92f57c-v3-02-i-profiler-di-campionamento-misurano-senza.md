@@ -22,6 +22,8 @@ image_subjects:
   - it:Profilazione (informatica)
   - it:Python (linguaggio di programmazione)
   - it:Stack (informatica)
+deep: "Il metodo osserva il programma dall'esterno e a intervalli, quindi non richiede di inserire misurazioni nel codice. Ne deriva che si può analizzare un sistema già in funzione senza modificarlo prima. La stima è statistica: più campioni si raccolgono, più il quadro di dove il tempo viene speso diventa affidabile. Che oggi sia nella libreria standard significa che l'analisi non dipende più da strumenti da installare separatamente."
+deep_from: idea
 image:
   key: 00191ae21407efa8141c4063.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Data_stack.svg
   article: it:Pila (informatica)
+  subject: Schema di una pila
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.392Z

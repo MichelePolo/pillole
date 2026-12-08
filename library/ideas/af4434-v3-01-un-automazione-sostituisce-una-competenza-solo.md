@@ -23,6 +23,8 @@ image_subjects:
   - en:Compiler
   - en:Machine code
   - en:Artificial intelligence
+deep: La competenza che conta non è scrivere a mano, ma poter giudicare il risultato. Finché un errore si vede, ci si può fidare dello strumento senza ricostruirne il funzionamento. Con i sistemi di IA un risultato sbagliato può arrivare con la stessa sicurezza di uno giusto. Per accorgersene bisogna capire il metodo di analisi, quindi chi lo abbandona perde proprio ciò che serve a controllare la macchina.
+deep_from: idea
 image:
   key: 98c41db2fa262ef7c6727f24.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Compiler-it.svg
   article: it:Compilatore
+  subject: Schema di un compilatore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.217Z

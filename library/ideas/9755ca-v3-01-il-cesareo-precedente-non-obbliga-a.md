@@ -24,6 +24,8 @@ image_subjects:
   - en:Cesarean section
   - it:Parto
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Il motto nato nel 1916 descriveva un rischio reale, perché le cicatrici di allora potevano cedere durante un travaglio. Confrontarlo con la resistenza attuale della cicatrice mostra che la regola ha perso il fondamento che la giustificava. Ne discende che il secondo cesareo non dovrebbe essere prescritto per abitudine, ma valutato caso per caso insieme alla paziente, perché il parto vaginale resta un'opzione concreta per molte donne.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.852Z

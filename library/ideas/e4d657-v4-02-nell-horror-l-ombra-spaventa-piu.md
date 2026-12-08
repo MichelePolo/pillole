@@ -22,6 +22,8 @@ image_subjects:
   - en:Horror film
   - en:Atmospheric horror
   - en:Chiaroscuro
+deep: Lo spavento costruito con ombre e allusioni può restare più a lungo di un'immagine esplicita, perché chi guarda completa la scena con la propria immaginazione. Quando le figure inquietanti sono troppe, però, l'effetto rischia di diluirsi. Il valore di questa scelta sta nel lasciare lo spazio dell'orrore allo spettatore, anziché riempirlo con quello che il film mostra.
+deep_from: idea
 image:
   key: 42151fb343af5cbeeebe9c1d.webp
   w: 705
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_(1922).jpg
   article: en:Horror film
+  subject: Max Schreck nel ruolo del conte Orlok
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.223Z

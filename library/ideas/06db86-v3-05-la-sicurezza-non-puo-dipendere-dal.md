@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Diabete
   - en:Artificial intelligence in healthcare
+deep: Se i pazienti non distinguono il consiglio del medico da quello di una macchina e accettano anche indicazioni sbagliate, la responsabilità non può ricadere su di loro. Il giudizio di chi riceve il consiglio è una risorsa fragile, non una barriera di sicurezza. Ne discende che controlli, trasparenza su chi risponde e valutazione preventiva del sistema devono stare a monte, prima che il consiglio raggiunga la persona.
+deep_from: idea
 image:
   key: 892e5ebf41d2f6f918ea6d5b.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:X-ray_of_hand,_where_bone_age_is_automatically_found_by_BoneXpert_software.jpg
   article: en:Artificial intelligence in healthcare
+  subject: Radiografia di una mano con età ossea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.027Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Brazilian military dictatorship
   - en:Super 8 film
   - en:Censorship in Brazil
+deep: Un regime che ritiene irrilevante ciò che non controlla lascia spazi che non sorveglia. Nel caso del Super 8 la scarsa attenzione dei militari brasiliani permise a studenti e anarchici di sperimentare e di dissentire, mentre la censura si concentrava sui film più visibili. La conseguenza è che il controllo si applica dove appare il rischio, e il resto resta fuori portata proprio perché sembra innocuo.
+deep_from: idea
 image:
   key: f14db3ae7037ef8ef5a84861.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_Brazil_(1968%E2%80%931992).svg
   article: en:Military dictatorship in Brazil
   bg: "#009440"
+  subject: Bandiera del Brasile (1968-1992)
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:A Defense of Abortion
   - en:Judith Jarvis Thomson
   - en:Thought experiment
+deep: "Secondo DeGrazia, le argomentazioni morali più convincenti non hanno bisogno di una teoria completa. Partono da una norma condivisa, come un'analogia o un principio plausibile, e ne ricavano conclusioni significative. Il caso del violinista di Judith Jarvis Thomson mostra come funziona: un giudizio sicuro su una situazione viene esteso a una situazione simile, e la conclusione che ne esce è difficile da respingere."
+deep_from: idea
 image:
   key: 30d6f5e21488fc87e81114c9.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg
   article: en:Thought experiment
+  subject: Schema dell'esperimento del gatto di Schrödinger
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.935Z

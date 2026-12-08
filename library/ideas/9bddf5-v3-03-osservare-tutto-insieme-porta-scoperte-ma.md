@@ -24,6 +24,8 @@ image_subjects:
   - en:Euclid (spacecraft)
   - it:Telescopio spaziale James Webb
   - it:Spettroscopia
+deep: Selezionare in anticipo gli oggetti da osservare dà dati più puliti, ma lascia fuori ciò che non ci si aspettava di trovare. Disperdere la luce di tutte le sorgenti del campo, al contrario, rende possibile l'imprevisto, ma obbliga a ricostruire spettri che si sovrappongono. La scelta è quindi un compromesso tra precisione su ciò che si cerca e apertura verso ciò che non si cerca.
+deep_from: idea
 image:
   key: 3d115f56a8219aad4950e5a9.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:JWST_decal.svg
   article: it:Telescopio spaziale James Webb
+  subject: Adesivo del telescopio spaziale James Webb
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.377Z

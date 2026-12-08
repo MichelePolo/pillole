@@ -24,6 +24,8 @@ image_subjects:
   - en:AI alignment
   - en:Three Laws of Robotics
 image_miss: "voce senza immagine libera: en:AI alignment · voce senza immagine libera: en:Three Laws of Robotics, e voce senza immagine libera: it:Tre leggi della robotica"
+deep: "Una dichiarazione di principio può essere scritta in un testo, ma un vincolo strutturale agisce sul comportamento anche quando nessuno lo formula. Questo spiega perché un sistema capace di descrivere il bene non è per questo incapace di deviare. Per chi progetta regole ne deriva una domanda pratica: che cosa rende un'azione difficile o impossibile da compiere, al di là di ciò che il sistema dichiara di volere?"
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.366Z

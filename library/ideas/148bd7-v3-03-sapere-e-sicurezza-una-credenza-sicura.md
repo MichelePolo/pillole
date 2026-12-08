@@ -24,6 +24,8 @@ image_subjects:
   - en:Epistemic modal logic
   - en:Safety (epistemology)
 image_miss: "voce senza immagine libera: en:Epistemic modal logic, e voce senza immagine libera: it:Logica modale epistemica · voce inesistente: en:Safety (epistemology)"
+deep: "Una credenza è sicura quando, nei casi vicini in cui la si forma, resta vera. Così la sicurezza tiene in molti casi anche la chiusura, perché una conclusione derivata da una premessa sicura tende a essere sicura anch'essa. Restano però risultati poco intuitivi: una credenza come quella dell'oroscopo potrebbe risultare sicura senza alcun fondamento. Riferire la sicurezza alla base della credenza tiene la teoria più vicina al nostro giudizio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.746Z

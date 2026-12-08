@@ -25,6 +25,8 @@ image_subjects:
   - en:Joseph Butler
   - en:David Hume
 image_miss: "en:Psychological hedonism: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (302 px): Joseph_Butler,_Bp_of_Bristol.jpg · en:David Hume: immagine già usata da 4 idee"
+deep: "Se desideriamo stima, conoscenza o il bene di un'altra persona per se stessi, e non come mezzi per provare piacere, allora la tesi edonista descrive male la nostra vita motivazionale. La mossa di ripiego, che salva la teoria dicendo che questi desideri derivano dall'attesa di piacere, ha un prezzo: se ogni desiderio può essere ricondotto al piacere in questo modo, è difficile dire quali osservazioni potrebbero contraddirla davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.031Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Esperimento di Milgram
   - en:Milgram experiment
   - it:Stanley Milgram
+deep: Leggere Milgram come prova che l'autorità cancella la volontà significa trascurare chi accettava di proseguire e il motivo per cui lo faceva. Se la disponibilità a collaborare dipende da tratti come la diligenza, la stessa situazione produce reazioni diverse in persone diverse. Il partecipante appare allora come un collaboratore che si fida dello sperimentatore, non come un esecutore senza scelta. Il problema si sposta così dalla forza dell'autorità alle differenze individuali.
+deep_from: idea
 image:
   key: 08af2a7ad2c370932522468c.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Milgram_experiment_v2.svg
   article: en:Milgram experiment
+  subject: Schema dell'esperimento di Milgram
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.420Z

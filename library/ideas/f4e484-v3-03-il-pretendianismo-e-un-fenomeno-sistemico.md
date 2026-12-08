@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Native Americans in the United States
   - en:Indian boarding school
+deep: "Se le false identità fossero solo una questione di psicologia individuale, ogni caso andrebbe trattato da sé. Il quadro cambia guardando alla politica verso i nativi: dispersione, scuole residenziali, assegnazione delle terre e spinta verso l'economia monetaria hanno creato le condizioni in cui dichiararsi nativi rende economicamente. Un meccanismo così radicato sopravvive anche quando i singoli casi vengono smascherati, perché il vantaggio resta disponibile per il prossimo."
+deep_from: idea
 image:
   key: c560442ed195b689fa915853.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Indigenous_Americans_by_county.png
   article: en:Native Americans in the United States
+  subject: Mappa dei nativi americani per contea
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.139Z

@@ -26,6 +26,8 @@ image_subjects:
   - it:Yoshua Bengio
   - en:Reinforcement learning
 image_miss: "voce senza immagine libera: en:Curriculum learning · immagine troppo piccola (278 px): Yoshua_Bengio_2019_(cropped).jpg · en:Reinforcement learning: immagine già usata da un'idea della stessa fonte"
+deep: "L'ipotesi di Bengio sposta l'attenzione dalla quantità di esempi alla loro difficoltà relativa: un compito banale non aggiunge conoscenza, e uno impossibile non offre appigli a cui agganciarla. Nei metodi automatici più recenti la stessa intuizione si traduce in misure del progresso, che premiano i compiti su cui il modello sta migliorando adesso. Resta però un'intuizione che va verificata caso per caso, perché il confine tra interessante, facile e impossibile dipende dal modello."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.470Z

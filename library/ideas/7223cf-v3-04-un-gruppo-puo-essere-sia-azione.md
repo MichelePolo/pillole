@@ -21,6 +21,8 @@ image_subjects:
   - en:Group action
   - en:Group (mathematics)
   - it:Teoria dei gruppi
+deep: "Vedere un gruppo come insieme di trasformazioni che agiscono su qualcosa significa tenere insieme due nozioni che poi si separano. Quando la nozione diventa un oggetto definito solo dalla sua operazione, il gruppo può essere studiato senza riferimento a nessun supporto. Il cammino inverso resta possibile: un gruppo astratto può tornare a muovere un oggetto concreto, e in quel caso la struttura algebrica prende forma geometrica."
+deep_from: idea
 image:
   key: 18ed77831a7e9dc410235d77.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
   article: en:Group (mathematics)
   bg: "#ffffff"
+  subject: Cubo di Rubik
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

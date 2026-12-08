@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Ethology
   - en:Bonobo
+deep: Pensare che la sessualità serva solo a riprodursi porta a non vedere funzioni come la riconciliazione dopo un conflitto o la costruzione di alleanze. Anche le spiegazioni più ovvie, come la scarsità di partner dell'altro sesso, lasciano scoperto il caso osservato. Ne segue che ogni categoria va verificata sui comportamenti, prima di essere data per scontata.
+deep_from: idea
 image:
   key: fa60cc699879aae8d2c0603e.webp
   w: 645
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png
   article: en:Ethology
+  subject: Danza a otto dell'ape mellifera
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.709Z

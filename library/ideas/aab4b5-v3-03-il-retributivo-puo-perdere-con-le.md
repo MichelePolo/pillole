@@ -22,6 +22,8 @@ image_subjects:
   - it:Pensione
   - it:Sistema previdenziale italiano
 image_miss: "pagina di disambiguazione: it:Pensione · voce senza immagine libera: it:Sistema pensionistico italiano"
+deep: Il risultato dipende da come è costruita la formula, non da una regola generale che favorisca un sistema. Con un rendimento del 2 per cento fino al tetto e percentuali più basse oltre, la retribuzione alta riceve un tasso medio che scende, e il calcolo contributivo, che non ha questa soglia, può finire sopra. Il confronto cambia quindi a seconda del livello di reddito, e la parte alta della scala è dove il vantaggio si inverte.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.112Z

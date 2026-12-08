@@ -25,6 +25,8 @@ image_subjects:
   - en:Semi-supervised learning
   - en:Self-supervised learning
 image_miss: "en:Transfer learning: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Weak supervision, e voce senza immagine libera: it:Apprendimento debolmente supervisionato · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato"
+deep: Il pre-training aiuta soprattutto quando gli esempi etichettati sono pochi, mentre con dati abbondanti il suo contributo diventa nullo o perfino negativo. Il self-training, invece, può funzionare anche quando il pre-training non serve, e i due effetti possono sommarsi. Usarli insieme significa coprire situazioni diverse con strumenti che non si escludono a vicenda.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.187Z

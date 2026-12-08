@@ -20,6 +20,8 @@ quiz:
   a: Perché la sente più giusta per il suo modo di lavorare e la lega al ritmo naturale del mondo.
 image_subjects:
   - en:Cinematography
+deep: "Girare con la luce naturale vuol dire accettare che la scena cambi ogni dieci minuti, senza poterla fermare. Il set non impone i propri tempi ma si adatta a quelli del cielo, e ciò rende il lavoro più lento. Allo stesso tempo la semplificazione è reale: gran parte del compito diventa attendere ciò che arriva, senza dover costruire artificialmente ogni condizione."
+deep_from: idea
 image:
   key: 18fbfff1d0c8f87f43998d25.webp
   w: 800
@@ -28,6 +30,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg
   article: en:Cinematography
+  subject: Cinepresa Arri Alexa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.378Z

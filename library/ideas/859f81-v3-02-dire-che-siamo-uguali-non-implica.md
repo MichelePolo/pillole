@@ -24,6 +24,8 @@ image_subjects:
   - it:Democrazia ateniese
   - en:Athenian democracy
   - it:Diritto romano
+deep: "Riconoscere che tutti sono uguali davanti a qualcosa non obbliga a trattarli allo stesso modo nella vita pubblica. Un'uguaglianza può valere solo per uno scopo preciso: davanti alla legge, davanti a Dio o nel sorteggio di una carica, le differenze sociali restano in piedi. Chi difende il principio egualitario non è quindi automaticamente sulla strada della parità sociale, e questa distinzione spiega come società gerarchiche abbiano potuto dichiararsi fondate sull'uguaglianza."
+deep_from: idea
 image:
   key: 6685ded1c8ab18b91adf88f0.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Agora_and_Acropolis_(%CE%91%CE%B3%CF%8C%CF%81%CE%B1_%CE%BA%CE%B1%CE%B9_%CE%91%CE%BA%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7).jpg
   article: it:Democrazia ateniese
+  subject: Agorà e Acropoli di Atene
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.392Z

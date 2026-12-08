@@ -22,6 +22,8 @@ image_subjects:
   - it:Adroterapia
   - en:Hadron therapy
   - en:Radiation therapy
+deep: "Se il bersaglio si sposta, ogni secondo di erogazione è un secondo in cui la dose può finire nel punto sbagliato. Accorciare il tempo di irraggiamento riduce quindi le occasioni in cui il movimento può incidere, come accade quando il paziente trattiene il respiro per pochi istanti. Il vantaggio è diretto: non occorre prevedere il movimento, basta limitare il tempo in cui può agire sulla dose."
+deep_from: idea
 image:
   key: e3aae8f3955b59c348141ee0.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Orsay_proton_therapy_dsc04460.jpg
   article: it:Terapia adronica
+  subject: Pannello del sincrociclotrone di Orsay
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.450Z

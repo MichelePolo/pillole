@@ -22,6 +22,8 @@ image_subjects:
   - en:One-time pad
   - en:Advanced Encryption Standard
   - en:USB flash drive
+deep: "Il piano consiste nel preparare le chiavi simmetriche in anticipo, consegnandole di persona su due chiavette con lo stesso elenco di chiavi AES. Una volta condivise, i messaggi restano protetti anche se la crittografia a chiave pubblica venisse meno, perché la loro sicurezza non passa più da quel meccanismo. Il mezzo di trasporto dei messaggi conta poco, dalla posta elettronica ai piccioni viaggiatori. Il costo è pratico: serve organizzare lo scambio e custodire le chiavette."
+deep_from: idea
 image:
   key: 7e8e0e7993eef72a761fe754.webp
   w: 500
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:NSA_DIANA_one_time_pad.tiff
   article: en:One-time pad
+  subject: Cifrario monouso DIANA della NSA
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.227Z

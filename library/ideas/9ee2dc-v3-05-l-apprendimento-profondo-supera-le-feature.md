@@ -20,6 +20,8 @@ quiz:
   a: Il deep learning apprende da solo le caratteristiche rilevanti, mentre il machine learning tradizionale richiede un feature engineering progettato da esperti.
 image_subjects:
   - en:Deep learning
+deep: Il vantaggio non sta solo nella precisione, ma nel tipo di lavoro che si risparmia. Quando un esperto deve scegliere a mano le variabili, il risultato dipende dalla sua intuizione e dalle ipotesi di partenza. Nei dati single-cell, dove rumore e sparsità rendono fragili le scelte manuali, lasciare che il modello trovi da solo le caratteristiche sposta il lavoro dalla progettazione alla verifica dei risultati.
+deep_from: idea
 image:
   key: 339d68629ae323793bc25c7a.webp
   w: 800
@@ -28,6 +30,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg
   article: en:Deep learning
+  subject: Schema dell'apprendimento profondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

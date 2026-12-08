@@ -22,6 +22,8 @@ image_subjects:
   - en:Data augmentation
   - en:Image rotation
 image_miss: "voce senza immagine libera: en:Data augmentation, e voce senza immagine libera: it:Data augmentation · voce inesistente: en:Image rotation"
+deep: "Il criterio che decide se una trasformazione è valida non è quanto l'esempio cambia, ma se l'etichetta resta la stessa. Questo sposta l'attenzione dalla forma al compito: una modifica può essere grande in superficie e innocua, oppure minuscola e dannosa se tocca ciò che il modello deve riconoscere. Un esempio alterato in modo da cambiare la risposta corretta non arricchisce l'insieme di addestramento, lo inquina con un'informazione sbagliata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.690Z

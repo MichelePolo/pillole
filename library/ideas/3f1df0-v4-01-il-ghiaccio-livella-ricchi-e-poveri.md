@@ -24,6 +24,8 @@ image_subjects:
   - en:Hendrick Avercamp
   - en:Simon Schama
   - en:Dutch Golden Age painting
+deep: Glover chiama il ghiaccio un «grande livellatore» perché vi convivono ricchi e poveri con lo stesso diritto allo spazio pubblico. La scena rispecchia una società in cui la terra era stata strappata all'acqua e cresceva una classe media con potere d'acquisto. Schama la giudica un idillio, ma non lontano dal vero, cioè un'immagine che ha un fondamento nella realtà sociale.
+deep_from: idea
 image:
   key: cbf1192fbf0881650ae71500.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.26
+  subject: Simon Schama
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.323Z

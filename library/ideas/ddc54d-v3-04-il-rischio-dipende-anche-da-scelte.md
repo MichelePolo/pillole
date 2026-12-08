@@ -24,6 +24,8 @@ image_subjects:
   - en:AI alignment
   - en:Artificial intelligence
 image_miss: "voce senza immagine libera: en:AI alignment · en:Artificial intelligence: immagine già usata da 9 idee"
+deep: Il pericolo non si misura solo sulla potenza delle macchine ma sulle porte che apriamo. Affidare a un algoritmo una politica, una strategia d'impresa o l'accesso a una risorsa critica significa spostare fuori dalle persone la responsabilità del risultato. Il rischio nasce dal momento in cui si abdica alla responsabilità, più che da un salto tecnico. Anche le scelte su chi decide pesano quanto quelle tecniche.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.576Z

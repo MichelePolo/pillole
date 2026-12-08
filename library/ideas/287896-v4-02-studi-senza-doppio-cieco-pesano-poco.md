@@ -22,6 +22,8 @@ image_subjects:
   - it:Doppio cieco
   - it:Tumore del pancreas
 image_miss: "voce senza immagine libera: it:Esperimento in cieco, e voce senza immagine libera: en:Blinded experiment · it:Tumore del pancreas: immagine già usata da un'idea della stessa fonte"
+deep: La cecità protegge soprattutto le valutazioni soggettive, perché chi sa quale cura viene somministrata può leggere in modo diverso sintomi e riscontri. Un decesso, invece, non dipende dal giudizio di chi osserva, quindi la sua registrazione resta affidabile anche in uno studio aperto. La qualità di vita riferita dal paziente passa attraverso una valutazione personale e può quindi risentire delle aspettative.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.265Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Theory of mind
   - en:Simulation theory (philosophy of mind)
 image_miss: "voce senza immagine libera: en:Theory of mind, e voce senza immagine libera: it:Teoria della mente · voce inesistente: en:Simulation theory (philosophy of mind)"
+deep: "La teoria della teoria presuppone una conoscenza implicita di leggi psicologiche, come il sillogismo pratico. Per l'autore la simulazione è più economica: riusa meccanismi che possediamo comunque. Molti studiosi, però, preferiscono modelli ibridi, in cui la simulazione copre i processi razionali e la teoria quelli privi di contenuto intelligibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.238Z

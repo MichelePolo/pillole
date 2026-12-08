@@ -24,6 +24,8 @@ image_subjects:
   - en:Information retrieval
   - it:Motore di ricerca
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Separare la ricerca dalla lettura permette di sostituire una parte senza rifare l'altra: si può migliorare il motore di ricerca o il modulo che legge il testo trovato. Il paragone con l'esame a libro aperto rende chiaro che lo studente non deve sapere tutto a memoria, ma saper trovare e interpretare la fonte giusta. Molti sistemi odierni ereditano questa struttura."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.902Z

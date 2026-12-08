@@ -24,6 +24,8 @@ image_subjects:
   - en:Eddington limit
   - it:Getto relativistico
 image_miss: "it:Buco nero: immagine già usata da 3 idee · voce senza immagine libera: en:Eddington luminosity, e voce senza immagine libera: it:Limite di Eddington · it:Getto relativistico: immagine già usata da un'idea della stessa fonte"
+deep: Il limite di Eddington è il punto in cui la spinta della radiazione verso l'esterno eguaglia l'attrazione gravitazionale. In due sistemi su quattro, però, il getto si forma con una portata di gas inferiore a quella soglia. Un modello che richiede portate elevate può quindi fallire proprio dove dovrebbe funzionare, e il momento dell'emissione dipende da altro oltre alla quantità di materia in arrivo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.648Z

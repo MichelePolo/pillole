@@ -22,6 +22,8 @@ image_subjects:
   - en:Sonatas and Interludes
   - en:Anahid Ajemian
   - en:John Cage
+deep: Far ascoltare un'opera ignorata cambia il modo in cui il pubblico la giudica, perché la presenza in una sala importante pesa quanto la partitura. Nel caso di Cage e Hovhaness, le prime esecuzioni resero accettabili autori che le istituzioni non sostenevano. Anche un pianoforte preparato, dal suono insolito, fu accolto bene dalla critica. La reputazione di un lavoro dipende quindi da chi lo porta davanti agli ascoltatori.
+deep_from: idea
 image:
   key: 0c0b4f4efc82e8837b7eeab0.webp
   w: 799
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.54
     y: 0.56
+  subject: Anahid Ajemian
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.177Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Black hole
   - en:Supernova
+deep: Il collasso diretto in buco nero è difficile da cogliere perché manca il segnale che di solito accompagna la morte di una stella, cioè la luminosità improvvisa dell'esplosione. Gli astronomi devono quindi cercare tracce indirette, come l'assenza di un evento atteso o effetti sul materiale circostante. È un caso in cui l'osservazione non può confermare l'ipotesi con un'immagine, e la prova deve venire da ragionamenti più sottili.
+deep_from: idea
 image:
   key: bcb1eeb1f5c7b18897c20316.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.4
+  subject: Buco nero supermassiccio M87
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.068Z

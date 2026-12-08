@@ -22,6 +22,8 @@ image_subjects:
   - it:Neorealismo (cinema)
   - it:Ladri di biciclette
   - it:Roberto Rossellini
+deep: Il rifiuto dell'abbellimento non è solo uno stile, ma una scelta su cosa valga la pena guardare. Se anche i gesti più ordinari della vita comune contengono senso, il cinema non ha bisogno di storie straordinarie né di ambientazioni lussuose. Mettendo al centro le classi popolari e lavoratrici, il neorealismo si distingue da una produzione commerciale che, con i telefoni bianchi, guardava altrove.
+deep_from: idea
 image:
   key: 8a0cac506031803077774077.webp
   w: 400
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.37
     y: 0.22
+  subject: Scena di Ossessione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.238Z

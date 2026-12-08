@@ -27,6 +27,8 @@ image_subjects:
   - it:Qualità del software
   - en:Software testing
 image_miss: "voce senza immagine libera: en:Software quality, e voce senza immagine libera: it:Qualità del software · voce senza immagine libera: it:Qualità del software, e voce senza immagine libera: en:Software quality · en:Software testing: immagine già usata da un'idea della stessa fonte"
+deep: "La forza di questa ipotesi sta nel legame tra due velocità diverse: scrivere codice si accelera molto, verificarlo no, a meno che la verifica non venga automatizzata alla stessa scala. Se i controlli diventano più completi, il codice scritto in fretta passa un filtro più severo prima di arrivare agli utenti. Resta però una previsione basata sull'esperienza di chi la propone, da verificare nei progetti reali."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.339Z

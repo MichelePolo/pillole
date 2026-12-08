@@ -23,6 +23,8 @@ image_subjects:
   - it:Pay-per-view
   - it:Sylvester Stallone
 image_miss: "licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: it:Pay-per-view, e licenza non ammessa (Public domain): Foreman_tira_golpe_a_clay.jpg · it:Sylvester Stallone: immagine già usata da un'idea della stessa fonte"
+deep: Un film può cambiare linguaggio nel corso della sua durata senza che il passaggio appaia un errore. La prima parte affida il tono a un realismo intimo, poi il combattimento adotta la grammatica della trasmissione televisiva a pagamento, con immagini che imitano la diretta. Il contrasto produce una tensione tra raccoglimento e spettacolo di massa. Secondo l'autore, questo passaggio lascia uno spazio di giudizio sulla spettacolarizzazione, senza pronunciare una condanna esplicita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.182Z

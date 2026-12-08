@@ -24,6 +24,8 @@ image_subjects:
   - it:Reclutamento universitario
   - en:Academic tenure
 image_miss: "voce inesistente: it:Reclutamento universitario · voce senza immagine libera: en:Academic tenure"
+deep: "Se la riforma misura il singolo reclutato, il giudizio cade sulla persona e lascia fuori chi ha deciso di assumerla. Guardare invece alle scelte dell'ateneo significa esaminare come è stata usata la discrezionalità: che cosa dicono i verbali, se il profilo bandito coincide con la programmazione, quanti vincitori vengono dall'interno. Secondo gli autori, senza responsabilità pubblica l'autonomia produce cooptazione, cioè reclutamento tra persone già note."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.625Z

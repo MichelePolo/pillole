@@ -22,6 +22,8 @@ image_subjects:
   - it:Max Horkheimer
   - it:Teoria critica
   - it:Scuola di Francoforte
+deep: "Partire dalla sofferenza significa non dover dimostrare prima che il bene esista: il dolore è un dato che chiunque può riconoscere. Di conseguenza la felicità si definisce anzitutto come assenza di dolore, e la compassione diventa il movente che porta a volere il bene altrui. Una teoria sociale che parte da un ideale astratto rischia di perdere proprio ciò che la muove, cioè le persone che soffrono."
+deep_from: idea
 image:
   key: 1ac990de42283be733c221cd.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.35
     y: 0.19
+  subject: Adorno, Horkheimer e Habermas
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.020Z

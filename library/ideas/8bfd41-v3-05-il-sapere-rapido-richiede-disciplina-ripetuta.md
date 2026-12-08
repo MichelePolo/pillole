@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Ars notoria
 image_miss: "voce inesistente: en:Ars notoria"
+deep: "La contraddizione è il punto: il testo vendeva una conoscenza immediata, ma il suo stesso metodo chiedeva tempo. Le pratiche andavano ripetute in otto giorni di un mese lunare, a partire dal quarto, e le immagini delle arti andavano osservate più volte con recitazioni precise. Il sapere rapido era quindi un lavoro lento e ritualizzato, difficile da accelerare senza cambiarne la forma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.701Z

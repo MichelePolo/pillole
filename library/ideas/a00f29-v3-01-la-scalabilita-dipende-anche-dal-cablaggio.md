@@ -24,6 +24,8 @@ image_subjects:
   - en:Superconducting quantum computing
   - it:Computer quantistico
   - en:Dilution refrigerator
+deep: Un computer quantistico non cresce solo con il numero di qubit sul chip, perché ciascuno richiede linee di controllo che attraversano diversi livelli di temperatura. Se spazio, calore e componenti aumentano quasi alla stessa velocità dei qubit, costruire macchine più grandi diventa progressivamente più difficile. Il vincolo reale sta spesso in ciò che collega il processore al mondo esterno, cioè nel cablaggio e nell'elettronica che lo controllano.
+deep_from: idea
 image:
   key: c011f4aba33afc5c0143fd5c.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.61
     y: 0.23
+  subject: Parte criogenica di un computer quantistico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.574Z

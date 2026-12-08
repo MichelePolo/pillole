@@ -23,6 +23,8 @@ image_subjects:
   - it:Rete neurale artificiale
   - en:Lazy learning
 image_miss: "voce senza immagine libera: en:Neural tangent kernel · it:Rete neurale artificiale: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Lazy learning"
+deep: "Quando i parametri restano quasi fermi, l'uscita della rete si comporta come una funzione quasi lineare vicina a quella iniziale. Il dato decisivo è il rapporto di variazione dei pesi: nel lavoro citato tende a zero quando cresce il numero di neuroni nascosti, e allora la teoria lineare diventa un'approssimazione credibile. La perdita che scende a zero può dunque nascondere un addestramento quasi immobile nello spazio dei parametri."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.364Z

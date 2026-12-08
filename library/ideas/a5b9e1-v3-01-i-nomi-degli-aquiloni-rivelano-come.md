@@ -22,6 +22,8 @@ image_subjects:
   - it:Aquilone
   - en:Kite
   - it:Cina
+deep: Il nome di un oggetto dice spesso come chi lo usa lo immagina. Per i greci l'aquilone è un'aquila di carta, per i tedeschi un drago, per gli spagnoli una cometa. In cinese richiama invece uno strumento musicale che suona con il vento, quindi un'immagine di suono più che di animale. Ogni lingua, così, racconta un'idea diversa dello stesso oggetto in volo.
+deep_from: idea
 image:
   key: 9931e29fa68befe73a8b4cef.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cerf_volant_rouge1.JPG
   article: it:Aquilone
+  subject: Aquilone rosso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.335Z

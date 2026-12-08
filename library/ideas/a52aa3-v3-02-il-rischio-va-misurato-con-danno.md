@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Asteroide
   - it:Inquinamento atmosferico
+deep: "Definire il rischio come danno atteso impedisce di valutare un pericolo solo per la sua gravità o solo per la sua frequenza. Un evento terribile ma remoto può occupare più spazio nell'immaginazione di uno meno spettacolare ma probabile, e la definizione serve proprio a correggere questa sproporzione. Il testo applica la stessa logica all'IA: previsioni vaghe su scenari generali rischiano di sottrarre attenzione a problemi già concreti."
+deep_from: idea
 image:
   key: 44fd350e2807f70801d15c2c.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:243_ida.jpg
   article: it:Asteroide
   bg: "#000000"
+  subject: Asteroide 243 Ida
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.503Z

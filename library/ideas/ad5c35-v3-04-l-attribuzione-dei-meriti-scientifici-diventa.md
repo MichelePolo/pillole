@@ -24,6 +24,8 @@ image_subjects:
   - en:Nobel Prize in Physics
   - it:Premio Nobel
   - en:Nello Cristianini
+deep: Un premio pensato per pochi nomi si scontra con una scienza in cui un risultato nasce dal lavoro di decine di persone. Aggiungere strumenti di IA rende ancora più sfumato il confine del contributo, perché non è facile dire dove finisce il ricercatore e comincia lo strumento. Il problema non si risolve con una regola semplice e tornerà a ogni premio che riconosce scoperte ottenute con questi mezzi.
+deep_from: idea
 image:
   key: 9e37371338b75847b9f27c8e.webp
   w: 539
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.38
     y: 0.39
+  subject: Alfred Nobel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

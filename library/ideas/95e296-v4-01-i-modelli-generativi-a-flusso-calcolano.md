@@ -22,6 +22,8 @@ image_subjects:
   - en:Flow-based generative model
   - en:Generative model
 image_miss: "voce senza immagine libera: en:Flow-based generative model · voce senza immagine libera: en:Generative model"
+deep: "Molti modelli generativi lavorano senza poter dire quanto sia probabile un dato specifico, mentre i modelli a flusso lo calcolano direttamente. Questo cambia il modo in cui si usa lo stesso sistema: la stessa struttura può generare nuovi esempi, stimare quanto sono plausibili e risalire alle variabili nascoste. Il vincolo di trasformazioni invertibili è il prezzo da pagare per questa precisione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.155Z

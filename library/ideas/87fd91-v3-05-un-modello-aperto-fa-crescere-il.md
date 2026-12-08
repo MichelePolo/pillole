@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:William Nordhaus
   - en:Open-source software
+deep: "Mettere a disposizione codice e documentazione permette ad altri di modificare un'ipotesi alla volta e vedere che cosa cambia. In questo modo il modello diventa un terreno comune: molte delle critiche più rilevanti sono nate proprio all'interno di quello schema condiviso. Il dibattito serve così a correggere le stime, invece di restare il giudizio di un solo autore."
+deep_from: idea
 image:
   key: 8a7bc02621eb21101c7ee706.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.42
+  subject: William Nordhaus
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.886Z

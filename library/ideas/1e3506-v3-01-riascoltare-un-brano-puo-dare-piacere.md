@@ -25,6 +25,8 @@ image_subjects:
   - en:Music psychology
   - en:Spotify
 image_miss: "voce senza immagine libera: en:Mere-exposure effect, e voce senza immagine libera: it:Effetto di mera esposizione · en:Music psychology: immagine già usata da 5 idee · en:Spotify: immagine già usata da un'idea della stessa fonte"
+deep: "Chi pensa che la ripetizione spenga per forza il gusto di un brano ragiona come se l'ascolto fosse un consumo che si esaurisce. Il dato è diverso: il piacere può crescere man mano che il brano torna, anche quando lo si ascolta distrattamente, come accade con il sottofondo delle piattaforme di streaming. Ne segue che la noia non è l'unico esito possibile dell'ascolto ripetuto, e che la familiarità può diventare un valore a sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.177Z

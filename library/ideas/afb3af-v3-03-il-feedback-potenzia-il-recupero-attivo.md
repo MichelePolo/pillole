@@ -22,6 +22,8 @@ image_subjects:
   - en:Testing effect
   - en:Feedback
   - en:Educational assessment
+deep: Un test diventa uno strumento di insegnamento quando indica non solo se la risposta è sbagliata, ma quale fosse quella giusta. Secondo la fonte, la combinazione di prova e riscontro batte sia lo studio semplice sia la verifica senza correzione, perché l'errore resta visibile e può essere corretto subito. In questo modo la valutazione smette di essere un giudizio finale e torna a far parte dell'apprendimento, che procede per tentativi e correzioni.
+deep_from: idea
 image:
   key: b8135a9f934da0cfa3caaee0.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg
   article: en:Feedback
+  subject: Schema di un anello di retroazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.065Z

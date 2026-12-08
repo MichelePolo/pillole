@@ -22,6 +22,8 @@ image_subjects:
   - it:Walter Crane
   - en:Walter Crane
 image_miss: "it:Walter Crane: immagine già usata da un'idea della stessa fonte · en:Walter Crane: immagine già usata da un'idea della stessa fonte"
+deep: Mettere più accuse in una sola figura obbliga a vedere i nessi tra poteri diversi. Un'immagine che collega ipocrisia religiosa, economia e partiti non ha bisogno di spiegazioni per dire che quei poteri lavorano insieme. Chi guarda la scena capisce il bersaglio in un istante, e la satira guadagna forza proprio dalla sintesi visiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.114Z

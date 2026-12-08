@@ -24,6 +24,8 @@ image_subjects:
   - en:Doomsday argument
   - en:Heinz von Foerster
   - en:World population
+deep: Il modello dei tre autori descrive una crescita così rapida da raggiungere l'infinito in una data futura, il giorno del giudizio. Nella loro formula il prodotto tra popolazione e tempo che manca a quella data resta quasi costante, intorno ai 180 miliardi, e in questo senso la curva si lascia riassumere con un solo valore. Il risultato resta provocatorio, e le ipotesi alla base sono oggetto di discussione tra i demografi.
+deep_from: idea
 image:
   key: 228edc87ad933fd7ef78fdac.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Population_curve.svg
   article: en:Doomsday argument
+  subject: Curva della popolazione mondiale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.421Z

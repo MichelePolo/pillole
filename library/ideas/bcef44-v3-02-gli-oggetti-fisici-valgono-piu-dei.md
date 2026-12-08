@@ -24,17 +24,9 @@ image_subjects:
   - it:Cinema
   - it:Streaming
   - it:Musica digitale
-image:
-  key: 6e2ad4c3ea9ffdf895c7dbdd.webp
-  w: 800
-  h: 1082
-  credit: First National
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid.jpg
-  article: it:Cinema
-  focus:
-    x: 0.51
-    y: 0.35
+deep: "Gli esperimenti mostrano che si è disposti a pagare meno per un bene digitale che per il suo equivalente materiale, perché la materia rafforza il senso di proprietà. La sala cinematografica aggiunge qualcosa che lo streaming non offre: la risata condivisa con sconosciuti e una serata passata con gli amici. La scelta non è tra digitale e fisico, ma tra comodità, esperienza e socialità, ciascuna con un costo."
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.376Z

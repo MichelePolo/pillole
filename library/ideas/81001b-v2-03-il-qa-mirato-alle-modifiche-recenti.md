@@ -24,6 +24,8 @@ image_subjects:
   - en:Regression testing
   - it:Test di regressione
   - en:Version control
+deep: Esaminare i commit nuovi rispetto all'ultima versione rilasciata significa partire da dove il codice è cambiato, cioè dove è più probabile una regressione. Una prova generica spende tempo su parti rimaste invariate, mentre una verifica guidata dalle modifiche indica subito quali funzioni controllare e in che ordine. Il vantaggio pratico è una lista di sospetti più corta, che rende più facile trovare la causa quando un guasto compare.
+deep_from: idea
 image:
   key: c60cb969f7f7f4dcd84953fb.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Revision_controlled_project_visualization-2010-24-02.svg
   article: it:Controllo versione
   bg: "#ffffff"
+  subject: Albero delle revisioni di un progetto
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.338Z

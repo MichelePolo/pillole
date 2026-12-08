@@ -21,6 +21,8 @@ quiz:
   a: Perché usano risorse diverse, quindi la competizione diminuisce quando i tratti sono sufficientemente distanti.
 image_subjects:
   - en:Sympatric speciation
+deep: "Quando i vicini competono più dei lontani, la popolazione tende a separarsi al suo interno, come se i tratti estremi trovassero spazi diversi. La competizione stretta fa da motore: gli individui simili si ostacolano a vicenda, e questo spinge verso i due poli. Il fatto che la divisione avvenga senza barriere geografiche significa che l'isolamento non è l'unica strada possibile verso la differenziazione."
+deep_from: idea
 image:
   key: 49a659548cac7d87cbe2e3f8.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sympatric_Speciation_Schematic.svg
   article: en:Sympatric speciation
   bg: "#ffffff"
+  subject: Schema della speciazione simpatrica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.274Z

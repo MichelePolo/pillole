@@ -22,6 +22,8 @@ image_subjects:
   - en:Louisville Orchestra
   - en:Louisville, Kentucky
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Creator Corps porta ogni anno a Louisville tre compositori statunitensi, che vi vivono per dodici mesi. Le loro opere entrano nella stagione principale e sono gli autori a parlare al pubblico prima dell'esecuzione, rendendo il concerto più informale. Il pubblico si fida di chi cura il percorso. Quando chi crea la musica entra nella comunità, cambia il modo in cui una città si riconosce nella propria orchestra.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.228Z

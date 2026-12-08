@@ -21,6 +21,8 @@ quiz:
   a: Perché le femmine reagiscono all'abbattimento dei maschi dominanti con cicli riproduttivi anticipati e più figliate.
 image_subjects:
   - it:Cinghiale
+deep: Il prelievo di cinghiali può capovolgere l'obiettivo che si propone. Se si eliminano i maschi dominanti, le femmine si accoppiano con più maschi, anticipano i cicli riproduttivi e figliano di più. Un abbattimento intenso può quindi far crescere la popolazione che dovrebbe ridurre. Ne discende che una stessa misura può produrre effetti opposti a seconda del contesto, e che una ricetta unica di gestione è difficile da sostenere ovunque.
+deep_from: idea
 image:
   key: f426e8e7a010d53e0c6fdb3a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.77
     y: 0.12
+  subject: Cinghiale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.428Z

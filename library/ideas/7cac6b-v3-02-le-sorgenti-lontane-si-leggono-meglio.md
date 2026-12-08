@@ -25,6 +25,8 @@ image_subjects:
   - it:Cherenkov Telescope Array
   - it:Astronomia dei raggi gamma
 image_miss: "immagine troppo piccola (250 px): Γ_Decay.png · it:Cherenkov Telescope Array: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Astronomia dei raggi gamma"
+deep: "Il ragionamento ribalta un'abitudine: di solito si pensa che più energia significhi vedere più lontano, mentre qui accade il contrario. Se i raggi gamma ad alta energia si perdono lungo il cammino, il limite della distanza osservabile si sposta verso le energie basse. Questo collega la scelta di uno strumento alla profondità temporale dello sguardo, cioè alla possibilità di risalire a epoche più antiche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.068Z

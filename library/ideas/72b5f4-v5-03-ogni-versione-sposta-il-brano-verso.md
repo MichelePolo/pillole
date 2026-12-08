@@ -24,6 +24,8 @@ image_subjects:
   - en:Rhapsody in Blue
   - en:Ferde Grofé
   - en:Béla Fleck
+deep: Il genere di un brano non è un dato fisso ma il risultato di una serie di scelte di orchestrazione. Ogni nuova versione sposta il baricentro verso il jazz o verso la sinfonia, così la stessa pagina musicale può appartenere a mondi diversi a seconda della strumentazione che la sostiene. Le letture successive, dal pianoforte jazz al bluegrass, mostrano quanto il confine resti mobile.
+deep_from: idea
 image:
   key: 9187e7aa5122cb6290748e45.webp
   w: 431
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.35
     y: 0.26
+  subject: Ferde Grofé
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.597Z

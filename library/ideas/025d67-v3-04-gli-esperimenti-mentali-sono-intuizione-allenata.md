@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Esperimento mentale
   - it:Dilemma del carrello
+deep: Il dilemma del carrello e il caso delle false stalle sembrano lontani dalla vita, ma sono costruiti per isolare una singola relazione tra concetti. La loro utilità deriva dalle intuizioni chiare che producono, non dallo scenario bizzarro. Usiamo la stessa capacità quando immaginiamo come dire una verità scomoda a una persona cara. L'esperimento mentale è quindi un'intuizione allenata su un caso pulito.
+deep_from: idea
 image:
   key: 30d6f5e21488fc87e81114c9.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg
   article: en:Thought experiment
+  subject: Schema dell'esperimento del gatto di Schrödinger
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.898Z

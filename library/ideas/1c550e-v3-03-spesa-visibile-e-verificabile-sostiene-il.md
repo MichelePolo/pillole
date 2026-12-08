@@ -22,6 +22,8 @@ image_subjects:
   - en:Tax compliance
   - it:Evasione fiscale
   - en:Taxation
+deep: "Se il contribuente può vedere a cosa servono i soldi che versa, il rapporto con il fisco cambia: la tassa appare meno come un prelievo e più come un servizio riconoscibile. Gli autori presentano questa come un'ipotesi da mettere alla prova, confrontando comunicazioni diverse a parità di imposte e spesa. Resta da misurare quanto durano poi gli effetti sui pagamenti."
+deep_from: idea
 image:
   key: 4120a06d8a1774c69aa54915.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.43
     y: 0.31
+  subject: Il pagamento delle tasse di Pieter Brueghel il Giovane
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.811Z

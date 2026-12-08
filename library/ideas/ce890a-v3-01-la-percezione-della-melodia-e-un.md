@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Carl Stumpf
   - en:Melody
+deep: "Se la melodia fosse la somma delle sue note, ascoltarla sarebbe un lavoro di addizione. Stumpf sostiene invece che il tutto si coglie in una volta, come una forma, e questo cambia la domanda: non serve ricostruire i suoni uno a uno per capire che cosa si sta sentendo. Il legame con l'esperienza comune è immediato, perché riconosciamo un motivo prima di poterne elencare le note."
+deep_from: idea
 image:
   key: 9bdd8e2e4303c1c0318c5924.webp
   w: 533
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.35
+  subject: Carl Stumpf
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.208Z

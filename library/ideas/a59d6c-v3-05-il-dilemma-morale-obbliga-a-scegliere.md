@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Dilemma del carrello
   - it:Dilemma morale
+deep: Trasformare una questione pubblica in due opzioni concrete, ciascuna con il proprio costo, toglie spazio alle formule vaghe. Chi sceglie deve dire quale priorità mette prima, su temi come debito o pensioni, e accettarne le conseguenze. Il metodo non indica la risposta giusta, ma porta alla luce i compromessi che altrimenti resterebbero nascosti.
+deep_from: idea
 image:
   key: ae00d2ccd58c2d48bd3b9724.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg
   article: en:Ethical dilemma
   bg: "#ffffff"
+  subject: Schema del problema del carrello ferroviario
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.965Z

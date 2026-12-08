@@ -25,6 +25,8 @@ image_subjects:
   - en:Hype cycle
   - en:Artificial intelligence
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una parte dei commenti su questa ricerca, secondo l'autore, va ridimensionata. Un esperto con carta e matita e molto impegno potrebbe giungere alle stesse conclusioni che il modello trae dai pesi, quindi la capacità mostrata non rende superato il codice sorgente. Non dimostra nemmeno che le macchine si modifichino in modi incomprensibili. La lezione riguarda il modo di leggere i titoli sulle nuove capacità dei modelli: con cautela, distinguendo il risultato dalla sua enfasi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.713Z

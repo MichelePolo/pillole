@@ -22,6 +22,8 @@ image_subjects:
   - en:Biomolecular condensate
   - en:Liquid–liquid phase separation
   - en:Spider silk
+deep: Pensare alle strutture cellulari solo come blocchi rigidi lascia fuori una parte del lavoro biologico. Un materiale che si raccoglie e si riorganizza senza solidificarsi può cambiare forma quando serve, mentre un solido non lo farebbe. Per una cellula questo significa poter gestire DNA, geni e proteine in spazi che si formano e si disfano secondo le necessità.
+deep_from: idea
 image:
   key: c3ac4e332ca106df91dc84b4.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_Cornacchiaia_1.jpg
   article: en:Spider silk
+  subject: Argiope bruennichi avvolge la preda nella seta
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.737Z

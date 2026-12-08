@@ -23,6 +23,8 @@ image_subjects:
   - it:Politica
   - it:Giudizio
 image_miss: "it:Isaiah Berlin: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Attribution): Camera_dei_deputati_Aula_Palazzo_Montecitorio_Roma.jpg · pagina di disambiguazione: it:Giudizio"
+deep: "Se il giudizio politico è un senso e non un regolamento, la stessa capacità può servire tanto un governante giusto quanto uno cattivo: saper leggere un ambiente sociale non dice quali fini si perseguano. Ne segue che, nell'azione pubblica, la competenza pesa più delle norme scritte. Il rischio sarebbe concludere che la ragione non serva a nulla, un errore che la tesi esclude con chiarezza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.723Z

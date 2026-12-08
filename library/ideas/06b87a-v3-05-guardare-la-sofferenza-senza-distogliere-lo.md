@@ -22,6 +22,8 @@ image_subjects:
   - en:Zen Peacemakers
   - en:Joan Halifax
 image_miss: "voce senza immagine libera: en:Zen Peacemakers · en:Joan Halifax: immagine già usata da un'idea della stessa fonte"
+deep: "Guardare senza distogliere lo sguardo ha una conseguenza pratica: chi si ferma davanti al dolore non è tenuto a risolverlo subito. La pratica del campo di sepoltura, come la chiamava Glassman, chiede soltanto di restare presenti abbastanza da capire, e questo separa l'osservazione attenta dalla fuga o dall'eccesso di protezione. Chi lavora accanto ai malati conosce bene la tentazione di voltarsi, e per questo il metodo appare meno astratto di quanto sembri."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

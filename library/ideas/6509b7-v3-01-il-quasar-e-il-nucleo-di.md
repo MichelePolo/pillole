@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - it:Quasar
   - en:Quasar
+deep: "Il quasar cambia l'idea comune di galassia brillante: la luce del centro non viene dalle stelle, ma dal gas che cade nel buco nero supermassiccio. Chi immagina una galassia come somma di stelle non riesce a spiegare un nucleo più luminoso dell'intero sistema che lo ospita. Essendo legato all'afflusso di materia, il quasar va letto come una fase della vita della galassia, non come una sua caratteristica permanente."
+deep_from: idea
 image:
   key: cada4e5a9a7f48b5ca2dc8d9.webp
   w: 700
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:QuasarStarburst.jpg
   article: it:Quasar
+  subject: Quasar e formazione stellare intensa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.340Z

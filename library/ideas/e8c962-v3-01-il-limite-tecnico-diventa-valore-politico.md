@@ -24,6 +24,8 @@ image_subjects:
   - en:Super 8 film
   - en:Brazilian military dictatorship
   - en:Cinema of Brazil
+deep: Ciò che per il cinema ufficiale era un difetto da correggere, copie uniche, pellicola che si consuma, sonoro sfasato, può diventare in un regime autoritario una scelta di campo. Il Super 8 brasiliano mostra come lo sporco e l'imperfetto rifiutino il modello del buon cinema senza dichiararlo. La precarietà materiale, anche quando non è voluta, finisce per dire qualcosa sul potere che la circonda.
+deep_from: idea
 image:
   key: d624c4c4b0443f15d485941f.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:8mm_and_super8.png
   article: en:Super 8 film
   bg: "#ffffff"
+  subject: Pellicole Super 8 e 8 mm
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.419Z

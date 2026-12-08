@@ -22,6 +22,8 @@ image_subjects:
   - it:Politico (dialogo)
   - it:Platone
   - it:Dialettica
+deep: "Un esempio concreto, come la definizione di un politico, serve a fare pratica con un metodo che poi si applica ad altri temi, e la pratica conta più del risultato. Il paragone con la sillabazione rende l'idea: chi impara a dividere le parole in sillabe lo fa per leggere qualunque testo, non solo quella parola. Ne discende che il valore del dialogo sta nell'abitudine al ragionamento ordinato, più che nella tesi finale sul politico."
+deep_from: idea
 image:
   key: c5142609415ce3e9895ea7c2.webp
   w: 638
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.78
     y: 0.3
+  subject: Platone e Aristotele di Luca della Robbia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.551Z

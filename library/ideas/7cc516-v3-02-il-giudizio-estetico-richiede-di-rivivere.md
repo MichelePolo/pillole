@@ -25,6 +25,8 @@ image_subjects:
   - it:Critica letteraria
   - it:Gusto estetico
 image_miss: "it:Benedetto Croce: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Critica letteraria, e voce senza immagine libera: en:Literary criticism · voce inesistente: it:Gusto estetico"
+deep: "Criticare, in questa prospettiva, non significa applicare una griglia di regole a un testo ma rifare dentro di sé il movimento che ha prodotto l'opera. Ne segue che il buon giudizio dipende dallo stesso dono che serve a creare: chi sa riconoscere la bellezza è in qualche modo capace di produrla. Gli sbagli nascono quando la fretta, la vanità o i pregiudizi teorici prendono il posto di quel rivivere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.254Z

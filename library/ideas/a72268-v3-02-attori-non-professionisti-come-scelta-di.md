@@ -22,6 +22,8 @@ image_subjects:
   - it:La terra trema
   - it:Luchino Visconti
   - it:Aci Trezza
+deep: Affidare i ruoli principali a non professionisti cambia il rapporto tra film e realtà. Chi recita la propria vita, parlando la propria lingua, porta nella scena fatiche e speranze che un attore di mestiere dovrebbe imparare a costruire. Nel caso di Aci Trezza, il siciliano dei protagonisti non era un dettaglio di colore ma parte della credibilità del racconto.
+deep_from: idea
 image:
   key: 6f3aabdbc9b1961287b8e382.webp
   w: 752
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.82
     y: 0.18
+  subject: Fotogramma da La terra trema
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:38.239Z

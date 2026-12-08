@@ -24,6 +24,8 @@ image_subjects:
   - it:Lynn Margulis
   - en:Lynn Margulis
   - it:Teoria endosimbiotica
+deep: La lettura della natura come lotta continua ha spesso offerto un appiglio a chi voleva trasformare le differenze biologiche in gerarchie tra persone. Accorgersi che la cooperazione tra organismi può essere un motore evolutivo tanto quanto la competizione significa togliere a quel ragionamento il suo presunto fondamento naturale, senza dover negare che la competizione esista.
+deep_from: idea
 image:
   key: 7912543964b4572a93b9a2be.webp
   w: 600
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.46
+  subject: Lynn Margulis
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.662Z

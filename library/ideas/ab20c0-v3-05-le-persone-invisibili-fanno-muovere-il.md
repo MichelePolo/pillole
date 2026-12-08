@@ -23,6 +23,8 @@ image_subjects:
   - it:Richard Avedon
   - it:Fotografia
 image_miss: "en:In the American West: immagine già usata da un'idea della stessa fonte · it:Richard Avedon: immagine già usata da un'idea della stessa fonte · it:Fotografia: immagine già usata da un'idea della stessa fonte"
+deep: Restituire sguardo a chi di solito sta ai margini delle immagini pubbliche significa cambiare chi occupa il primo piano. In questa serie, operai, minatori, camerieri e disoccupati diventano il centro della composizione. Il ritratto diventa così una forma di riconoscimento. La conseguenza è che chi è sconfitto ha lo stesso diritto alla visibilità di chi ha vinto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.743Z

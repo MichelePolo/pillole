@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Cambiamento climatico
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Senza valutazione, una politica può sembrare efficace per coincidenza, e chi la finanzia non sa se i tagli dipendano davvero da lei. Misurare l'effetto fisico sulle emissioni separa il dato economico dal risultato ambientale. Una correlazione tra riduzioni e politiche resta un indizio, mentre le valutazioni che confermano un nesso causale permettono di scegliere quali strumenti ripetere e quali abbandonare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.443Z

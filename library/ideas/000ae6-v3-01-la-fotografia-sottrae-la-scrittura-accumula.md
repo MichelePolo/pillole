@@ -24,6 +24,8 @@ image_subjects:
   - it:Gerhard Richter
   - en:Lake Garda
   - it:Ernst Haeckel
+deep: "Il paesaggio fotografato non assolve nulla: la sua quiete resta estranea al tumulto umano, e lo sguardo non vi trova consolazione. Lo scarto tra le due arti pesa più di ciascuna presa da sola, perché la pagina accumula e lo scatto sottrae. Se la foto illustrasse il testo, la lettura si chiuderebbe in una sola direzione, mentre l'opposizione obbliga a tenere insieme orrore e silenzio."
+deep_from: idea
 image:
   key: 12f33350f88660229cddfd38.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.49
+  subject: Gerhard Richter
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.122Z

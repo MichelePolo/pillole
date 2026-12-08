@@ -22,6 +22,8 @@ image_subjects:
   - it:William Nordhaus
   - en:Social cost of carbon
   - it:Esternalità
+deep: Quando chi emette CO₂ non paga il danno che causa, il costo ricade sugli altri e il prezzo di mercato non lo mostra. Il prezzo ombra stima quanto vale per la società una tonnellata in più di emissioni, anche dove nessuno la paga. Così l'inquinamento diventa una grandezza misurabile, che si può confrontare con i costi di una politica.
+deep_from: idea
 image:
   key: 87edc8319870ce79ce0f0919.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.47
     y: 0.5
+  subject: William Nordhaus
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.882Z

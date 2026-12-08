@@ -25,6 +25,8 @@ image_subjects:
   - en:Large language model
   - it:Intelligenza artificiale
 image_miss: "voce inesistente: en:Reflexion (artificial intelligence) · en:Large language model: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 13 idee"
+deep: Un agente che ripete la stessa mossa senza che l'ambiente cambi ha già un segnale di inefficienza, e Reflexion lo usa per attivare una riflessione. Le riflessioni generate restano nella memoria di lavoro e orientano le richieste successive, così il tentativo seguente parte da ciò che è andato storto. Secondo l'autore il rendimento dipende da questa capacità di imparare dal fallimento, come accade agli esseri umani per tentativi ed errori.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.717Z

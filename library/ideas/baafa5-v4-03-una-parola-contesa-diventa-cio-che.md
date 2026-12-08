@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Yvan Goll
   - en:André Breton
+deep: "Quando due gruppi si contendono il nome di un movimento, la questione non è solo filologica: chi vince il dibattito pubblico fissa anche il significato che resterà. Qui la definizione di Breton ha prevalso su quella di Goll, benché quest'ultimo difendesse l'eredità di Apollinaire. Ne deriva che ricostruire un concetto richiede di chiedersi non solo che cosa significa, ma chi lo ha reso dominante."
+deep_from: idea
 image:
   key: 94e5c4ebfe35f7ee69ad1dca.webp
   w: 475
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.59
     y: 0.46
+  subject: Yvan Goll
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.195Z

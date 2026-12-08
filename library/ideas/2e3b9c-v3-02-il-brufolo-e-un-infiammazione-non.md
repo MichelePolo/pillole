@@ -22,6 +22,8 @@ image_subjects:
   - it:Acne
   - en:Acne
   - it:Follicolo pilifero
+deep: Trattare il brufolo come semplice sporco porta a usare detergenti sempre più forti, ma se il problema è un'infiammazione del follicolo, la pulizia superficiale interviene solo sul sintomo visibile. Ne discende che rossore e gonfiore non indicano pelle sporca, bensì una reazione del corpo. Capirlo spiega perché un prodotto che asciuga la superficie non risolva la lesione sottostante.
+deep_from: idea
 image:
   key: c58bcf03055a93aafe2cc3c4.webp
   w: 666
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.49
+  subject: Ragazzo con acne
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.638Z

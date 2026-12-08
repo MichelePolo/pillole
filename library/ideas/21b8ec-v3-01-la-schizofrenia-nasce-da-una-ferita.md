@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Luigi Cancrini
   - it:Schizofrenia
+deep: "Chi pensa la schizofrenia come un guasto interamente biologico trova in questa lettura un'alternativa precisa: il problema si collocherebbe nei primi rapporti di vita, non solo nel cervello. Se così fosse, trattare soltanto il delirio lascerebbe intatta la radice, perché le condizioni familiari e storiche che l'hanno prodotta continuerebbero a operare. La tesi si appoggia alla psicoanalisi e alla tradizione sistemico-relazionale."
+deep_from: idea
 image:
   key: 05b159239f11fc7f342b39f4.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Cloth_embroidered_by_a_schizophrenia_sufferer.jpg
   article: it:Schizofrenia
+  subject: Stoffa ricamata da un paziente schizofrenico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.856Z

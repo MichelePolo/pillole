@@ -24,6 +24,8 @@ image_subjects:
   - en:Kirby Puckett
   - en:Joe Morgan
   - en:Mel Ott
+deep: "Il successo che sembra meritato può dipendere da un incontro casuale, come un club nuovo con bisogno di giocatori o un amico ben collocato. Chi guarda solo i protagonisti vede le eccezioni fortunate e dimentica quelli che non sono mai entrati nel gioco. Questo rende il sistema di selezione più costoso di quanto appaia: scarta talenti senza lasciare traccia, quindi nessuno ha modo di accorgersi dell'errore."
+deep_from: idea
 image:
   key: 9f2a0bb61359a720d7ecfd4e.webp
   w: 564
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.48
+  subject: Joe Morgan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.641Z

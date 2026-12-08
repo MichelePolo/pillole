@@ -22,6 +22,8 @@ image_subjects:
   - it:Energia oscura
   - it:Supernova
   - it:Espansione dell'universo
+deep: "Il caso mostra che il cosmo si può studiare anche senza toccarlo: si misura la luminosità di esplosioni stellari a grande distanza e da lì si deduce come sta cambiando l'espansione. Una variazione di luce diventa così la traccia di una forza invisibile. Il punto più fragile sta nella distanza stessa, perché ogni stima sbagliata di quella distanza si riflette sul risultato finale."
+deep_from: idea
 image:
   key: 871ac3765aa544faa3fd3fa5.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:DMPie_2013.svg
   article: it:Energia oscura
   bg: "#ffffff"
+  subject: Distribuzione dell'energia nell'universo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.382Z

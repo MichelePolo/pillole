@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Lobate scarp
   - en:Mercury (planet)
+deep: Un corpo che si raffredda e si restringe comprime la propria superficie, come una mela che avvizzisce. Le creste di Mercurio mostrano questo effetto, e le fratture più giovani suggeriscono che il pianeta non sia immobile come si pensava. Quanto il nucleo si sia ritirato resta dibattuto, quindi conviene distinguere ciò che si osserva dalla stima della sua entità.
+deep_from: idea
 image:
   key: badbc290b3ea72b639f26140.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:5_Terrestrial_planets_size_comparison.png
   article: en:Geology of solar terrestrial planets
   bg: "#000000"
+  subject: Confronto delle dimensioni dei pianeti terrestri
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.998Z

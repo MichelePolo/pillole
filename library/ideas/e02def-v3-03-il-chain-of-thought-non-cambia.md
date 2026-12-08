@@ -23,6 +23,8 @@ image_subjects:
   - en:Chain-of-thought prompting
   - en:Large language model
 image_miss: "en:Transformer (deep learning architecture): immagine già usata da 8 idee · voce senza immagine libera: en:Prompt engineering, e voce senza immagine libera: it:Prompt engineering · en:Large language model: immagine già usata da 25 idee"
+deep: "Distinguere ciò che cambia nel modo di usare il modello da ciò che cambia nel modello serve a capire i limiti attuali. Se la generazione resta token dopo token, le proprietà di base restano: il modello non diventa un'altra cosa, ma sfrutta meglio ciò che già scrive nel proprio contesto. Chi attribuisce al ragionamento a catena una natura nuova rischia di sopravvalutare un cambiamento di impiego."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.417Z

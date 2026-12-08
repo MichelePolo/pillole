@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Zipper
   - en:Saul Kripke
+deep: "Si può fissare «Julius» come nome rigido per l'inventore della cerniera lampo e sapere così, senza guardare il mondo, che Julius l'ha inventata. Non è però una verità necessaria: Julius avrebbe potuto fare il venditore invece dell'inventore, e in quel caso il nome sarebbe ancora riferito alla stessa persona. La sorpresa iniziale per questa divergenza si attenua quando si nota che i due concetti hanno funzioni diverse."
+deep_from: idea
 image:
   key: 6808d606c9d5f46e7eefcce9.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg
   article: en:Zipper
+  subject: Cerniere lampo in plastica e metallo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.998Z

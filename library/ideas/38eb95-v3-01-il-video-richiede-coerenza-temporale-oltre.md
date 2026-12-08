@@ -23,6 +23,8 @@ image_subjects:
   - en:Diffusion model
   - en:Text-to-video model
 image_miss: "voce inesistente: en:Stable Video Diffusion · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione · formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm"
+deep: "Un video è una sequenza di immagini che devono accordarsi tra un fotogramma e il successivo, e questo obbliga il modello a sapere come le cose cambiano nel tempo. Anche i dati pesano: raccogliere filmati di buona qualità, e soprattutto coppie testo-video, è molto più difficile che con testi o immagini. Un'immagine è un video di un solo fotogramma, quindi il problema dei video contiene quello delle immagini."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.471Z

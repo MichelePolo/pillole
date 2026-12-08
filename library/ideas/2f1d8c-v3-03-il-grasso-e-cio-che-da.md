@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Cultured meat
   - en:Meat analogue
+deep: Chi si aspetta che un sostituto della carne abbia lo stesso sapore scopre che le proteine vegetali, da sole, non bastano. Il grasso porta gran parte del gusto, e senza di esso il piatto resta incompleto anche quando la consistenza sembra giusta. Da qui l'idea di far crescere grasso animale a partire da cellule staminali e di unirlo alle proteine vegetali. Il prodotto non richiede di allevare e uccidere animali, ma non è vegano, perché il grasso resta di origine animale.
+deep_from: idea
 image:
   key: df6ab692b5905b2332994c0b.webp
   w: 800
@@ -28,6 +30,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg
   article: en:Cultured meat
+  subject: Hamburger di carne coltivata
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.929Z

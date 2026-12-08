@@ -24,6 +24,8 @@ image_subjects:
   - en:Moral Machine
   - it:Automobile a guida autonoma
 image_miss: "voce senza immagine libera: en:Moral Machine · voce inesistente: it:Automobile a guida autonoma"
+deep: La stessa auto appare giusta o sgradita a seconda che la si guardi dal marciapiede o dal sedile del guidatore. Un veicolo che sacrifica il passeggero per salvare più persone sembra ragionevole a chi cammina, ma chi siede al volante esiterebbe a comprarlo. Così la domanda di mercato spinge verso modelli che proteggono chi li possiede, e il costo finisce sui pedoni.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.964Z

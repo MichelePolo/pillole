@@ -23,6 +23,8 @@ image_subjects:
   - en:Vision transformer
   - en:Transformer (deep learning architecture)
   - en:Multimodal learning
+deep: Spezzare l'immagine in patch e trattare ciascuna come un token fa entrare la visione nello stesso flusso in cui il modello legge le parole. Così i legami tra ciò che si vede e le parole non passano da un rilevatore di oggetti separato, ma vengono appresi durante l'addestramento su testo e immagini insieme. Il modello costruisce da sé questa corrispondenza.
+deep_from: idea
 image:
   key: 6c7a52d64d892d36263d0138.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Vision_Transformer.png
   article: en:Vision transformer
+  subject: Schema del vision transformer
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.724Z

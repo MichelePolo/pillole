@@ -22,6 +22,8 @@ image_subjects:
   - en:Crowds and Power
   - en:Elias Canetti
   - en:Fire
+deep: Una mobilitazione che non lascia sedi, regole o persone incaricate di proseguirla torna invisibile appena si spegne la spinta del momento. Il paragone con il fuoco chiarisce perché la folla possa essere potentissima nel breve periodo e tuttavia debole quando si tratta di governare il dopo, cioè di scegliere e mantenere una direzione nel tempo.
+deep_from: idea
 image:
   key: dcec6907d9369edbf801a4ff.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.44
+  subject: Elias Canetti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.904Z

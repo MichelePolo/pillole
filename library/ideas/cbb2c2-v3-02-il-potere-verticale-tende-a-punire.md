@@ -22,6 +22,8 @@ image_subjects:
   - it:Fjord (film)
   - it:Cristian Mungiu
 image_miss: "licenza non ammessa (Copyrighted): Fjord_(film).scene.jpg · it:Cristian Mungiu: immagine già usata da un'idea della stessa fonte"
+deep: "Punire prima di capire è un modo di esercitare il potere che si ripete sia nello Stato sia nel dogmatismo religioso. Quando la spiegazione arriva come assioma, chi la riceve non può discuterla, e la famiglia del racconto diventa un piccolo modello di questo ordine. La conseguenza è che cambiare i contenuti, lasciando intatta la gerarchia, non basta a evitare lo stesso esito: il problema sta nella forma del potere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.115Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Active listening
   - it:Attenzione
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Chi ascolta crede spesso di aver già capito dove va una storia dopo le prime frasi, e in quel momento smette di sentire. Guardare lentamente insegna a trattenere il giudizio anche con l'orecchio. Lasciare spazio al silenzio e non interrompere non sono gesti di cortesia soltanto: permettono di rivedere la prima impressione quando l'altro arriva al punto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.940Z

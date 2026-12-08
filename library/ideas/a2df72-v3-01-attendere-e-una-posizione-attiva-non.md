@@ -24,6 +24,8 @@ image_subjects:
   - en:Waiting
   - it:Attesa
   - en:Hope
+deep: "Dire che si aspetta qualcosa suggerisce un tempo vuoto in cui si è spettatori. Distinguere l'attesa dall'aspettare cambia la posizione di chi la vive: non più chi subisce lo scorrere del tempo, ma chi si protende verso qualcosa che lo supera. La speranza, più spesso legata al rassegnarsi, rischia di apparire un atteggiamento di adattamento, mentre l'attesa resta orientata verso ciò che ancora non ha forma."
+deep_from: idea
 image:
   key: c108ce1ac2613004e49098ee.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.41
+  subject: Bambina siriana rifugiata a Istanbul
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.734Z

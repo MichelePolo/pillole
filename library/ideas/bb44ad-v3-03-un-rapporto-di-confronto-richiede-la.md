@@ -20,6 +20,8 @@ quiz:
   a: Perché nasconde l'elevata varianza tra esecuzioni e compiti, e piccoli cambiamenti nei compiti possono invertire la classifica.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un numero unico sembra dare un ordine netto, ma se la differenza tra due modelli è più piccola della variazione tra un'esecuzione e l'altra, la classifica non dice nulla di affidabile. Guardare la dispersione dei risultati significa chiedersi quanto una cifra resti stabile al cambiare dei compiti. Accanto a una tabella di benchmark, l'incertezza pesa spesso più dei decimali riportati.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.807Z

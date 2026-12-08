@@ -24,6 +24,8 @@ image_subjects:
   - en:Ethnographic film
   - it:Etnografia
   - en:Colonialism
+deep: Mettere in sequenza le culture lungo una scala di progresso trasforma la semplice differenza in ritardo, e la camera diventa lo strumento che registra questo ritardo come dato oggettivo. Anche la motivazione di salvataggio, cioè documentare prima che tutto sparisca, presuppone che le pratiche osservate siano destinate a estinguersi e che chi filma stia fuori da quella traiettoria.
+deep_from: idea
 image:
   key: 8adc08826176e8d0d42af018.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2)_(cropped).jpg
   article: en:Colonialism
+  subject: Lo sbarco di Colombo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.300Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Miranda Fricker
   - en:Epistemic injustice
+deep: "Quando il linguaggio manca, un'esperienza di perdita può restare senza nome anche per chi la vive. Il problema, quindi, sta nella cultura che non offre parole adatte, più che in chi soffre. La filosofa Miranda Fricker chiama questa condizione ingiustizia ermeneutica: l'impossibilità di rendere intelligibile la propria esperienza, a sé stessi e agli altri. Un dolore senza vocabolario tende a riaffiorare come sintomo o come cinismo."
+deep_from: idea
 image:
   key: 38ef5f55db85c5bc8a84b09a.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Shadowofjustice.jpg
   article: en:Epistemic injustice
+  subject: Bilancia della giustizia e la sua ombra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.603Z

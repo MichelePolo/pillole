@@ -23,6 +23,8 @@ image_subjects:
   - en:Paris Agreement
   - it:Accordo di Parigi
 image_miss: "en:Paris Agreement: immagine già usata da 3 idee · pagina di disambiguazione: it:Accordo di Parigi"
+deep: La validità giuridica di un accordo non dipende dall'esito della singola riunione. Gli obblighi restano in vigore finché le parti non li cambiano, e la trasparenza e la revisione periodica degli impegni continuano a funzionare come strumenti. Il nodo sta nella decisione politica su come attuare quanto già firmato. Un fallimento di negoziato non equivale quindi a un fallimento della regola.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.619Z

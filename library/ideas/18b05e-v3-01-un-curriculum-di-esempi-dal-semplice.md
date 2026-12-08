@@ -23,6 +23,8 @@ image_subjects:
   - it:Jeffrey Elman
   - en:Recurrent neural network
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Ordinare gli esempi cambia il punto di partenza: una rete che incontra subito dati troppo complessi può non imparare affatto, mentre la stessa rete riesce se la complessità cresce gradualmente. Non è però garanzia di un modello migliore, perché una sequenza mal costruita può ostacolare l'apprendimento invece di aiutarlo. Trovare un ordine efficace è quindi un problema a sé, non un dettaglio di presentazione dei dati."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.466Z

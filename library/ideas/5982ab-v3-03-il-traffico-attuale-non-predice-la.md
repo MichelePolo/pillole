@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Yelp
   - en:Google Search
+deep: Un mercato letto come una fotografia tende a sottostimare i rivali che perdono quote piccole ma costanti. Se un canale di distribuzione sposta utenti verso un servizio proprio, la perdita si accumula nel tempo e non appare nel dato di partenza. Per capire la concorrenza serve dunque osservare la traiettoria, cioè la direzione in cui gli utenti si muovono, più che la posizione di oggi.
+deep_from: idea
 image:
   key: 489c7494edc88c9b4d5df6d7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Yelp_Logo.svg
   article: en:Yelp
   bg: "#ffffff"
+  subject: Logo di Yelp
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.546Z

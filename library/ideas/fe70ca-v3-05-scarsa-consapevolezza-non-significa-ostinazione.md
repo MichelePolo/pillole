@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Anosognosia
 image_miss: "voce senza immagine libera: it:Anosognosia, e voce senza immagine libera: en:Anosognosia"
+deep: "Quando una persona non riesce a vedere che la propria convinzione può essere sbagliata, il motivo può essere un cambiamento nel modo in cui il cervello elabora le esperienze, non una volontà di negare. Per chi le sta accanto questa differenza cambia la reazione: meno rabbia verso un rifiuto che non è una scelta, e più consapevolezza del motivo per cui spiegazioni e correzioni non bastano. Quando la consapevolezza migliora, accompagna di solito il sostegno e le cure."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.144Z

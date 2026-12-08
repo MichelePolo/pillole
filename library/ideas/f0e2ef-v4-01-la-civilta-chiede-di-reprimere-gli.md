@@ -22,6 +22,8 @@ image_subjects:
   - it:Sigmund Freud
   - en:Civilization and Its Discontents
   - it:Il disagio della civiltà
+deep: Spesso si pensa che il disagio nasca da società ingiuste e che basti cambiarle per eliminarlo. Secondo Freud il conflitto tra istinti e vita collettiva resta anche nella società migliore, perché le regole che proteggono gli altri chiedono qualche rinuncia a chi le rispetta. Il malessere diventa così una condizione da gestire, più che un errore da correggere.
+deep_from: idea
 image:
   key: d94bd2beb6195598396ab8ef.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Freud_Unbehagen_Kultur_1930.jpg
   article: en:Civilization and Its Discontents
+  subject: Frontespizio de Il disagio della civiltà
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.959Z

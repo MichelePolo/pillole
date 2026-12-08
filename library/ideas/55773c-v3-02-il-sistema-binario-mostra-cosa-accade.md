@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Dimorphos
   - en:Double Asteroid Redirection Test
+deep: "Un cratere visibile trasforma un dato indiretto in un'osservazione diretta. Fino a quel momento la risposta dell'asteroide si ricavava dai cambiamenti dell'orbita, mentre la superficie mostrava poco di come il materiale cede. Un corpo poco coeso, come appare Dimorphos, reagisce in modo diverso da uno compatto anche a parità di spinta, e questo cambia il modo di interpretare le future deviazioni: la struttura interna pesa quanto la velocità con cui arriva l'impatto."
+deep_from: idea
 image:
   key: 9e3399b940d3b3a44615396e.webp
   w: 560
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_0401929889_03770_crop.png
   article: it:65803 Didymos
   bg: "#000000"
+  subject: Didymos e Dimorphos
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.311Z

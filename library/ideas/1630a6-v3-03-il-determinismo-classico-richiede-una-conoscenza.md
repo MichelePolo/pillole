@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Laplace's demon
   - en:Determinism
+deep: "Il legame con la meccanica classica è diretto: la prevedibilità del futuro dipendeva da un presente conosciuto senza errore. Togliere quella condizione incrina l'intera catena, perché una traiettoria calcolata da dati approssimati resta approssimata. Secondo l'idea, la critica di Heisenberg colpisce la premessa del principio di causalità e non la sua conclusione, cioè il modo stesso di formulare la regola."
+deep_from: idea
 image:
   key: ddd1184fa7355b2bc8ec6865.webp
   w: 661
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.45
     y: 0.29
+  subject: Pierre-Simon de Laplace
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:41:51.126Z

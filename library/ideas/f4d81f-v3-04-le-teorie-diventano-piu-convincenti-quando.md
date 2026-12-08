@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Event Horizon Telescope
 image_miss: "en:Event Horizon Telescope: immagine già usata da un'idea della stessa fonte"
+deep: Per l'autrice, vedere un oggetto ne rafforza la realtà in un modo che la sola teoria non offre. Nel caso dei buchi neri, la relatività generale prevedeva l'anello di luce da più di un secolo, e misurarne le dimensioni permette di mettere alla prova quella previsione. Ogni verifica riuscita aggiunge peso alla teoria, perché ne controlla un punto preciso invece di restare sul piano delle sole formule.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.409Z

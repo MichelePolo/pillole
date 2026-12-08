@@ -24,6 +24,8 @@ image_subjects:
   - en:Selkie
   - it:Selkie
 image_miss: "immagine troppo piccola (226 px): Faroese_stamp_585_the_seal_woman.jpg · immagine troppo piccola (227 px): Faroese_stamp_579_the_seal_woman.jpg"
+deep: "Il saggio legge la leggenda della donna-foca come il racconto di un legame familiare guasto, nato da un furto e segnato dalla perdita. Secondo questa lettura, si può voler bene a chi ci ferisce, e talvolta la scelta più sana è interrompere la relazione. Il racconto non offre consolazione: mostra come convivere con un'assenza che non si ripara, lasciando che il dolore e l'affetto stiano insieme."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.966Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Plasma (physics)
   - en:Magnetic field
   - en:Turbulence
+deep: "Il risultato contraddice l'idea comune che un campo magnetico nasca solo da un altro campo. Se il disordine del moto fornisce l'energia, il caos non è un ostacolo all'ordine ma la sua condizione di partenza. La conseguenza è concreta: un plasma inizialmente privo di campo può sviluppare strutture magnetiche per effetto del solo rimescolamento, senza bisogno di un innesco esterno."
+deep_from: idea
 image:
   key: 05078900a46e1dd9d08272f0.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lightning3.jpg
   article: en:Plasma (physics)
+  subject: Fulmine sopra Las Cruces
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

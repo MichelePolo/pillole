@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - en:Software developer
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
+deep: "La tesi è che rifiutare per principio questi strumenti non tutela né il programmatore né la sua carriera, anche quando le convinzioni sulla società sono forti e motivate. Il metodo proposto è la pazienza: usarli per settimane, non in test di pochi minuti che confermano ciò che si pensava già. Chi non ci riesce al primo tentativo può riprovare ogni pochi mesi, perché il modo più concreto per moltiplicare le proprie capacità è imparare a usarli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.735Z

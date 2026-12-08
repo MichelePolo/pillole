@@ -22,6 +22,8 @@ image_subjects:
   - it:Bellissima (film)
   - it:Neorealismo
 image_miss: "voce inesistente: it:Bellissima (film) · pagina di disambiguazione: it:Neorealismo"
+deep: Il neorealismo promette una verità che si raggiunge togliendo l'artificio, ma il cinema è fatto di artificio per definizione. Il malinteso sta nel credere che una cinepresa, posata sulla strada, restituisca il reale senza filtri. Nel film la folla che assedia Cinecittà diventa materia di una commedia amara, e proprio la messa in scena rende visibile il desiderio di apparire. La verità, in questa lettura, non sta nell'assenza di regia ma nel modo in cui la regia costruisce lo sguardo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.856Z

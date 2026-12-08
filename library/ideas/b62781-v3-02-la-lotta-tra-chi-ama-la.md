@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Bertrando Spaventa
   - en:Bertrando Spaventa
+deep: "La distinzione decisiva è tra la persona e il filosofo: l'amicizia può reggere il disaccordo sul piano umano, ma sul terreno teorico chi giudica indegna una forma di verità deve opporsi a essa. Lo scontro, in questa prospettiva, non interrompe l'amore per il vero, ma ne è il modo di esistere. Un conflitto tra posizioni filosofiche va letto quindi come una forma del legame con la verità, non come una sua rottura."
+deep_from: idea
 image:
   key: ec4528390e003fd1f09dd5b6.webp
   w: 438
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.45
     y: 0.44
+  subject: Bertrando Spaventa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

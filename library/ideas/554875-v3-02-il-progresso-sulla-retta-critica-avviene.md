@@ -21,6 +21,8 @@ image_subjects:
   - it:Ipotesi di Riemann
   - en:Riemann hypothesis
   - en:G. H. Hardy
+deep: "La differenza decisiva è tra due affermazioni: avere infiniti zeri sulla retta non significa averli tutti lì. Ogni quota dimostrata misura quanto del problema è già coperto e quanto resta fuori, quindi il progresso si legge come un restringimento dell'area dubbia. Il passaggio da un terzo a oltre due quinti mostra che il lavoro si accumula per parti, e che ogni parte chiude una porzione di incertezza senza offrire la prova generale."
+deep_from: idea
 image:
   key: edf451d5d54d030ff41ed557.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png
   article: en:Riemann hypothesis
+  subject: Valore assoluto della funzione zeta di Riemann
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.472Z

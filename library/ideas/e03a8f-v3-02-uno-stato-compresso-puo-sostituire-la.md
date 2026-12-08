@@ -26,6 +26,8 @@ image_subjects:
   - en:State-space model
   - en:Mamba (deep learning architecture)
   - en:Recurrent neural network
+deep: "Un riassunto di dimensione fissa rende il costo stabile, perché la memoria non si allarga con la lunghezza del testo. La contropartita è strutturale: ciò che non è entrato nello stato non si recupera più. Il progetto del modello diventa quindi una questione di selezione, cioè di stabilire in anticipo quali dettagli meritano lo spazio disponibile e quali no."
+deep_from: idea
 image:
   key: 9abb958c66fb1ce306a8f42e.webp
   w: 800
@@ -37,6 +39,8 @@ image:
   focus:
     x: 0.81
     y: 0.22
+  subject: Schema di una rete neurale ricorrente
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.916Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Congedo di paternità
   - it:Congedo parentale
 image_miss: "voce inesistente: it:Congedo di paternità · it:Congedo parentale: immagine già usata da un'idea della stessa fonte"
+deep: "Senza un divieto di mansione a carico del datore, il congedo di dieci giorni resta una possibilità e non un obbligo vero. La conseguenza è che il diritto, pur esistendo sulla carta, dipende da condizioni concrete: stabilità del lavoro, tipo di impiego ed età. Chi teme per il posto o per la carriera rinuncia, e il diritto non viene esercitato. Si misura così il valore reale della norma."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.183Z

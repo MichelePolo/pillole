@@ -25,6 +25,8 @@ image_subjects:
   - it:Eradicazione della dracunculosi
   - it:Organizzazione Mondiale della Sanità
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Un intervento può dare frutti che nessun foglio di calcolo prevede, perché dipende da chi lo realizza e da come decide sul momento. Il valore sta spesso in decisioni migliori prese sul campo, che non si lasciano tradurre in una cifra prima di essere fatte. Chi chiede una giustificazione numerica anticipata rischia di scartare gli interventi che dipendono dal giudizio delle persone coinvolte.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.927Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Risponditore automatico
   - en:Interactive voice response
 image_miss: "voce inesistente: it:Risponditore automatico · voce senza immagine libera: en:Interactive voice response, e voce senza immagine libera: it:Interactive Voice Response"
+deep: Il prezzo più basso può contare più della qualità, e un risponditore automatico economico diventa la scelta razionale per chi deve gestire molte chiamate. Il confronto non è tra un servizio buono e uno cattivo, ma tra il costo di ciascuno. Così molte tecnologie imperfette restano in uso perché il rapporto tra prezzo e prestazioni le rende convenienti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.402Z

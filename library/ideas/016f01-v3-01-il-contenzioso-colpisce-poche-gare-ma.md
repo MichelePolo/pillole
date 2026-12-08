@@ -22,6 +22,8 @@ image_subjects:
   - it:Appalto
   - it:Contratto pubblico
 image_miss: "voce senza immagine libera: it:Appalto · voce inesistente: it:Contratto pubblico"
+deep: "Le cifre mostrano una sproporzione: pochi ricorsi toccano somme molto grandi. Dove il valore è alto, più imprese hanno un motivo per impugnare l'esito, perché la posta in gioco giustifica il costo di contestare. Nelle gare piccole il fenomeno resta quasi assente, e questo suggerisce che il problema non si misura contando le procedure, ma guardando dove si concentra il denaro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

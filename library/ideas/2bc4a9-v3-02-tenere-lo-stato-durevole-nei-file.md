@@ -24,6 +24,8 @@ image_subjects:
   - it:File
   - it:Memoria di massa
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Se un agente porta con sé tutto il registro del lavoro, prima o poi la finestra di contesto non basta più e le informazioni più vecchie si perdono. Scrivere stato, esiti degli esperimenti, differenze tra versioni e tracce degli errori in file cambia il problema: l'agente può rileggerli, cercarci dentro e riprendere da dove si era fermato dopo un'interruzione. Ciò che colpisce è che questa soluzione usa una capacità che i modelli già possiedono, quindi migliora insieme a loro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.590Z

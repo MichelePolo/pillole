@@ -24,6 +24,8 @@ image_subjects:
   - en:Interregnum
   - it:Antonio Gramsci
 image_miss: "voce senza immagine libera: en:Interregnum · licenza non ammessa (Public domain): Gramsci_(9_×_11).png"
+deep: "Un ordine che si indebolisce non lascia dietro di sé un ordine nuovo già pronto: nel frattempo resta uno spazio vuoto, dove la crisi può prolungarsi. Ne segue che l'attesa del futuro non basta a risolvere nulla, e che le soluzioni autoritarie, anziché chiudere la fase, rischiano di bloccarla in una forma stabile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

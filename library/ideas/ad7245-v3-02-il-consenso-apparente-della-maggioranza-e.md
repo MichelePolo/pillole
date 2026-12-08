@@ -24,6 +24,8 @@ image_subjects:
   - en:Opinion poll
   - it:Sondaggio d'opinione
   - en:Dan Luu
+deep: Una risposta può essere la più scelta senza che la maggioranza vi si riconosca davvero. Quando la preferita raccoglie una quota minima dei consensi e la maggior parte dei partecipanti non la condivide in qualche punto, il numero più alto nasconde un accordo molto debole. Chiedersi quanto una risposta sembri chiara a chi la dà non basta. Conta invece verificare se persone diverse, davanti alla stessa domanda, arrivano allo stesso esito.
+deep_from: idea
 image:
   key: 85ec1d321e041ad6ac74b92d.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Voter_poll.jpg
   article: en:Opinion poll
+  subject: Scheda di sondaggio elettorale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.945Z

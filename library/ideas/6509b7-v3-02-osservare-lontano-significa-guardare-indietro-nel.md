@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Euclid (spacecraft)
   - en:Quasar
+deep: Ogni oggetto lontano si vede come era quando la sua luce è partita, quindi la distanza diventa una misura del tempo. Osservando quasar più lontani si risale a epoche più vicine all'origine del cosmo, e si ricostruisce la formazione dei primi buchi neri. Lo stesso metodo permette di studiare il periodo in cui nascevano le prime stelle e galassie, meno di un miliardo di anni dopo il Big Bang.
+deep_from: idea
 image:
   key: b22e35a0e7c12ce619eb05e7.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg
   article: en:Quasar
+  subject: Rappresentazione artistica del quasar ULAS J1120+0641
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.340Z

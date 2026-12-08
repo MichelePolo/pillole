@@ -26,6 +26,8 @@ image_subjects:
   - en:Samuel Rowbotham
   - en:Flat Earth
   - en:Debate
+deep: Parallax convinceva più con una presentazione sicura che con prove solide, e i suoi sfidanti nei dibattiti perdevano spesso la presa. Eloquenza, calma e capacità di replicare possono pesare più della correttezza di una tesi agli occhi di chi ascolta. Chi valuta un'affermazione dovrebbe separare la forza retorica di chi parla dalla solidità dei dati che porta.
+deep_from: idea
 image:
   key: f0397d620fe807beef35241c.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Orlando-Ferguson-flat-earth-map_edit.jpg
   article: en:Flat Earth
+  subject: Mappa della Terra piatta di Orlando Ferguson
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.455Z

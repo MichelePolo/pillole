@@ -23,6 +23,8 @@ image_subjects:
   - en:Robin Wall Kimmerer
   - en:Braiding Sweetgrass
   - en:Potawatomi
+deep: "Per Kimmerer la terra è una parente, e il legame con lei si misura nella cura reciproca invece che nel titolo di proprietà. Così la domanda cambia: non chi possiede, ma che cosa si deve a ciò che ci sostiene. La conseguenza è un'appartenenza che nasce dal dovere, non dal permesso concesso da uno Stato. Non risolve i confini, ma mette in crisi l'idea che il controllo del territorio sia l'unico fondamento dell'appartenenza."
+deep_from: idea
 image:
   key: 27378f27e327f40f01ab85d6.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.44
     y: 0.38
+  subject: Robin Wall Kimmerer
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.137Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Georges Simenon
   - it:Premio Nobel per la letteratura
+deep: Un premio cercato con insistenza può diventare un obiettivo che prende il posto del motivo originario. Nel caso di Simenon, la rincorsa del Nobel e il bisogno di essere riconosciuto come scrittore serio finirono, secondo la lettura proposta, per spegnere il piacere di scrivere, fino all'abbandono dei romanzi nel 1972. La conseguenza è che chi punta a un riconoscimento rischia di perdere proprio ciò che lo spingeva a fare quel lavoro.
+deep_from: idea
 image:
   key: d0d7b2f8f3859a46005423f8.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.41
+  subject: Georges Simenon
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.190Z

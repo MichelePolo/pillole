@@ -22,6 +22,8 @@ image_subjects:
   - en:Fermat's Last Theorem
   - en:Andrew Wiles
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il lavoro più difficile sta spesso prima della prova: scegliere la domanda giusta e trovare la definizione adatta richiedono più sforzo che completare il ragionamento. Il percorso tortuoso di assunti, giri e ritorni indietro dà valore al risultato: altrimenti tutti saprebbero dimostrare tutto. Anche di fronte alle macchine che dimostrano teoremi, la parte difficile resta scegliere la domanda giusta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Voyager 1
   - en:Spacecraft thermal control
   - en:Voyager program
+deep: "Spegnere un riscaldatore per risparmiare corrente può sembrare un gesto neutro, ma il calore che quel componente produceva non sparisce: si sposta altrove. Se la sonda perde un punto caldo, alcune zone scendono di temperatura mentre altre restano invariate, con effetti sul funzionamento. Per questo la scelta più sensata è spegnere più apparecchi insieme, in modo che il sistema conservi un equilibrio termico complessivo."
+deep_from: idea
 image:
   key: 7ec4ac85aaf331e61f57e465.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png
   article: en:Voyager 1
   bg: "#ffffff"
+  subject: Sonda spaziale Voyager 1
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.393Z

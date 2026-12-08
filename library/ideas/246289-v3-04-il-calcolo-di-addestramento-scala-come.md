@@ -24,6 +24,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - en:Large language model
   - en:Floating-point arithmetic
+deep: "La formula collega tre grandezze che di solito si conoscono prima di iniziare: parametri, token e calcolo. Il fattore sei nasce dalla somma di due passaggi: quello in avanti costa circa due operazioni per parametro, quello all'indietro circa il doppio. Il calcolo complessivo cresce quindi in proporzione diretta al prodotto tra modello e quantità di dati. Chi pianifica un addestramento può stimarne il costo in anticipo, con un conto semplice e prima di lanciare il run."
+deep_from: idea
 image:
   key: 1bf9d23565a430e01fd69d2e.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png
   article: en:Transformer (deep learning)
   bg: "#ffffff"
+  subject: Architettura del trasformatore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

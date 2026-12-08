@@ -24,6 +24,8 @@ image_subjects:
   - en:RNA world
   - en:Ribozyme
   - it:Origine della vita
+deep: Se l'RNA poteva accelerare reazioni chimiche prima che esistessero le proteine, la sua chimica diventa un elemento centrale del modello sull'origine della vita. Una modifica semplice può cambiare ciò che una molecola di RNA riesce a fare, quindi piccole variazioni chimiche bastano a spostare le sue capacità catalitiche. Il lavoro su MTR1 suggerisce questo meccanismo, ma non dice ancora quanto fosse diffuso nei primi sistemi.
+deep_from: idea
 image:
   key: 1086af1e5777da39d066503b.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA-EN.svg
   article: en:RNA world
+  subject: Differenza tra DNA e RNA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.644Z

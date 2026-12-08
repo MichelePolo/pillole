@@ -22,6 +22,8 @@ image_subjects:
   - it:Immanuel Kant
   - en:Transcendental argument
 image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Transcendental argument"
+deep: "Il difetto è strutturale: l'argomento potrebbe mostrare che un tratto del mondo esterno esiste, ma la premessa sull'esperienza è soddisfatta anche solo da una credenza. Per rendere la conclusione necessaria servirebbe un verificazionismo o un idealismo molto controversi. Per questo la critica di Stroud resta il riferimento da cui partono le discussioni successive sul tema."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

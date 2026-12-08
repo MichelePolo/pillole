@@ -22,6 +22,8 @@ image_subjects:
   - en:Debugging
   - it:Debugging
   - en:Computer programming
+deep: "Alla base c'è una distanza: tra ciò che si intende e ciò che la macchina esegue. Il linguaggio è il mezzo per accorciarla, e cambia nel tempo. Il debugging mostra bene questo, perché ogni errore corretto è un tratto di distanza eliminato. Da qui si capisce che la sintassi può invecchiare senza che il compito perda senso."
+deep_from: idea
 image:
   key: 256f3684368e7c2d45eeb9c8.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.33
     y: 0.11
+  subject: Programmatore davanti a due schermi
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.341Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:David Hilbert
   - en:Paul Erdős
   - en:Gian-Carlo Rota
+deep: Se i grandi matematici tornano sempre agli stessi strumenti, chi studia ne ricava che la padronanza profonda di pochi metodi vale più di una conoscenza superficiale di molti. Lo stesso accade nel judo, dove pochi colpi eseguiti molto bene reggono il livello più alto. Pensare che il progresso passi dall'accumulo di tecniche diverse porta spesso a disperdere il tempo; più spesso il salto arriva migliorando quelle che già si usano davvero.
+deep_from: idea
 image:
   key: 664ff8eefcdb818bb39e2476.webp
   w: 437
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.47
+  subject: David Hilbert
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

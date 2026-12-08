@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Grief
   - it:Lutto
+deep: Un dolore nominato può essere accolto da altri, mentre un dolore taciuto resta chiuso dentro chi lo prova. Ciò che si racconta può essere condiviso e tenuto insieme. Dove il lutto era un fatto collettivo, la comunità sosteneva la sofferenza. Quando invece viene svalutato come debolezza, ognuno crede che il proprio dolore sia solo suo.
+deep_from: idea
 image:
   key: 19bd0c28d39164e209f1fcde.webp
   w: 600
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.39
     y: 0.5
+  subject: Donna anziana nel dolore
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.603Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Copernican principle
   - it:Niccolò Copernico
+deep: Se si giudicasse l'astronomia solo dalle leggi fisiche che scopre, le sue ricerche sarebbero valide soltanto quando producono risultati di quel tipo. Riconoscerla anche come risposta alla domanda su dove si collochi la vita umana significa attribuirle un valore di conoscenza diverso, che non dipende dalla fisica di base. Chi vede la scienza come semplice accumulo di teorie trascura questa funzione.
+deep_from: idea
 image:
   key: d77cd9155c9940e3251ae771.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
   article: en:Copernican principle
+  subject: Mappa della radiazione cosmica di fondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

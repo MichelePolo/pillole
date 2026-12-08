@@ -24,6 +24,8 @@ image_subjects:
   - it:Centro elaborazione dati
   - it:Batteria elettrochimica
   - it:Energia elettrica
+deep: Pensare in termini annuali confonde due domande diverse. Un impianto che lavora senza interruzioni ha bisogno che la potenza arrivi ogni ora, quindi un pareggio su dodici mesi non garantisce nulla per una singola notte o un singolo pomeriggio. La pianificazione dell'approvvigionamento va misurata su scale temporali fini, dove i surplus di un momento non compensano i deficit di un altro.
+deep_from: idea
 image:
   key: 43d8d0026ccffa1bf6b1eaa1.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati
+  subject: Rack di computer in un centro dati
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.798Z

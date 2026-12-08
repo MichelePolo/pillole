@@ -23,6 +23,8 @@ image_subjects:
   - en:Siamese neural network
   - en:Embedding
 image_miss: "en:Few-shot learning: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Siamese neural network · voce senza immagine libera: en:Embedding, e voce senza immagine libera: it:Immersione (matematica)"
+deep: "In questi modelli la classificazione avviene per vicinanza: il nuovo caso pesa le etichette dei pochi esempi noti in base alla distanza. Reti siamesi e prototipali usano questa logica, e il loro esito dipende dal modo in cui i dati vengono rappresentati come numeri. Un buon confronto richiede quindi una rappresentazione che separi bene le categorie, prima ancora della funzione di similarità."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.333Z

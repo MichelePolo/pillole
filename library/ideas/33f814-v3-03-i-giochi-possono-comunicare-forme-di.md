@@ -25,6 +25,8 @@ image_subjects:
   - it:Gioco
   - en:C. Thi Nguyen
 image_miss: "voce senza immagine libera: en:Ludic fallacy · it:Gioco: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:C. Thi Nguyen"
+deep: "Un gioco non si limita a raccontare un'azione: ci fa agire dentro le sue regole. Passare dalla propria agency a quella progettata da altri significa assumere per un tempo un modo di decidere che non è il nostro. Così il gioco diventa un luogo dove si può imparare la forma di un'azione prima di incontrarla nella vita ordinaria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.080Z

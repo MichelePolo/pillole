@@ -24,6 +24,8 @@ image_subjects:
   - it:Vitalismo
   - en:Vitalism
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi pensa che la vita sia separata dalla materia inerte tende a leggere ogni organismo come un'eccezione da spiegare con principi propri. Togliere questa distinzione significa trattare il vivente con gli stessi strumenti usati per il resto del mondo naturale. Così la domanda non è più perché la vita sia speciale, ma quali proprietà la rendano diversa da altre cose, e se questa differenza sia davvero netta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.458Z

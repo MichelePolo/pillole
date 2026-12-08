@@ -22,6 +22,8 @@ image_subjects:
   - it:Recupero crediti
   - it:Telemarketing
   - it:Privacy
+deep: Il contenuto di un sollecito può essere riservato anche quando non contiene nulla di esplicito. Dire a un familiare o a un vicino che esiste un debito equivale a rivelare un'informazione che la persona considera particolarmente sua. Lo stesso vale per un messaggio vocale lasciato in segreteria o per una busta che porta la scritta recupero crediti. Basta una formula generica, come cercare il debitore per pratiche amministrative, per non esporlo.
+deep_from: idea
 image:
   key: 59ec3d537efe50f9ad31fd8b.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.39
     y: 0.24
+  subject: Donna che parla al telefono
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.339Z

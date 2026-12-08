@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Non-homologous end joining
   - en:Homologous recombination
+deep: Riparare in fretta e riparare con precisione richiedono condizioni diverse, e la cellula non può ottenere entrambe le cose insieme. Unire le estremità spezzate è semplice, ma lascia spesso piccole perdite di informazione. Copiare dalla copia gemella del cromosoma è accurato, però serve che la cellula si stia dividendo e che quella copia sia presente. La scelta tra le due vie è un compromesso tra velocità e fedeltà.
+deep_from: idea
 image:
   key: 0a746611533505ddc750a7ba.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Non-Homologous_End_Joining_(NHEJ).png
   article: en:Non-homologous end joining
   bg: "#ffffff"
+  subject: Schema della giunzione non omologa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.237Z

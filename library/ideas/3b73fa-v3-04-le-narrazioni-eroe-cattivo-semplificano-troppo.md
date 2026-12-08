@@ -22,6 +22,8 @@ quiz:
   a: Perché tende a eliminare cause reali e sfumature, semplificando una situazione complessa in una storia morale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Ridurre una vicenda a buoni e cattivi toglie di mezzo il lavoro delle circostanze, dei vincoli di mercato e delle scelte di molti attori meno visibili. Chi ha visto da vicino come decide un'organizzazione sa che le cause di un esito raramente coincidono con una persona sola. Quando una storia è troppo pulita, la sua pulizia è già un indizio che qualcosa è stato tagliato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.519Z

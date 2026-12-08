@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Out-of-distribution generalization
   - it:Gioco da tavolo
+deep: "Quando un problema somiglia poco a ciò su cui un sistema è stato addestrato, la risposta può suonare convincente pur essendo sbagliata, e chi conosce la materia se ne accorge subito. Ne segue che la fiducia nell'output non va lasciata al sistema: bisogna riconoscere il momento in cui il caso esce dal perimetro noto. Chi ragiona con attenzione, anche senza esperienza diretta, tende invece a fermarsi e a verificare."
+deep_from: idea
 image:
   key: 38e74745f19f2419d1d83701.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Games_%26_Puzzles_(6038332050).jpg
   article: it:Gioco da tavolo
+  subject: Negozio di giochi Spilavinir
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.509Z

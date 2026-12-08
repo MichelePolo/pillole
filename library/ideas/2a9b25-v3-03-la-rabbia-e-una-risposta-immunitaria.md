@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Rabbia
   - it:Amigdala
+deep: "Il paragone con il sistema immunitario chiarisce che la rabbia non è di per sé un male: il problema nasce quando attacca ciò che dovrebbe proteggere. Canalizzarla significa orientarla verso azioni concrete, come la cura di ciò che conta, invece che verso la distruzione. Le piattaforme che premiano l'indignazione tendono a fermarsi al sentimento, scambiando la reazione per partecipazione e lasciando il lavoro vero incompiuto."
+deep_from: idea
 image:
   key: fa6604d98af7d50be1154607.webp
   w: 600
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.49
+  subject: Amigdala nel cervello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.328Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Paint tube
   - it:Impressionismo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il tubetto spostò la pittura fuori dallo studio, e con essa cambiò il modo in cui la luce entra nel quadro. Dipingere dal vero diventa una pratica quotidiana quando il colore non va più preparato ogni volta in laboratorio. La fonte lega questo mutamento alle scoperte sul colore, senza farne l'unica causa. Un oggetto pratico, dunque, incide sull'estetica più di quanto si pensi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.244Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Alta velocità ferroviaria
   - en:High-speed rail
 image_miss: "it:Stazione di Reggio Emilia Mediopadana: immagine già usata da un'idea della stessa fonte · it:Alta velocità ferroviaria: immagine già usata da un'idea della stessa fonte · en:High-speed rail: immagine già usata da un'idea della stessa fonte"
+deep: Le persone che viaggiano per lavoro portano con sé conoscenze che non passano per le merci o per i prezzi. Un treno veloce diventa così un canale di scambio tra luoghi distanti, dove gli incontri con clienti, fornitori e ricercatori diventano più facili. Collegare due territori significa quindi collegare anche le reti di persone che li abitano, e questo conta più della distanza in chilometri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.106Z

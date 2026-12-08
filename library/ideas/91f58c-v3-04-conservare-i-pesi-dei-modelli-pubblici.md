@@ -25,6 +25,8 @@ image_subjects:
   - it:Internet Archive
   - en:Open-source artificial intelligence
 image_miss: "en:Large language model: immagine già usata da 16 idee · it:Internet Archive: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Open-source artificial intelligence"
+deep: "Conservare i pesi dei modelli rilasciati pubblicamente significa trattarli come oggetti da custodire, non come prodotti usa e getta. La proposta di includere archivi web come Internet Archive nel pre-addestramento collega due depositi di memoria: il modello assorbe ciò che l'archivio conserva, e così la sua conoscenza diventa a sua volta qualcosa da proteggere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.413Z

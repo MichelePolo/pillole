@@ -27,6 +27,8 @@ image_subjects:
   - en:Text-to-video model
   - en:Diffusion model
 image_miss: "voce inesistente: en:Stable Video Diffusion · formato non gestito (video/webm): OpenAI_-_This_is_Sora_2.webm · voce senza immagine libera: en:Diffusion model, e voce senza immagine libera: it:Modello di diffusione"
+deep: Un dataset piccolo ma pulito cambia il modello più di quanto farebbe un dataset grande e disordinato. Chi lavora su questi sistemi deve quindi considerare il filtraggio come parte del progetto, non come una fase di pulizia accessoria. Scartare clip statiche o piene di scritte è una scelta che pesa sul risultato finale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.474Z

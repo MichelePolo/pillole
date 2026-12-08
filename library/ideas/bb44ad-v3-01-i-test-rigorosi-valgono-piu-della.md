@@ -20,6 +20,8 @@ quiz:
   a: Perché i test solidi già catturano la maggior parte dei bug, quindi la revisione aggiunge poco.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se i test sono estesi e continui, la revisione del codice perde parte del suo peso, perché la sicurezza nasce dal sistema di verifica più che dallo sguardo di una persona. Il dato concreto è che un'azienda, senza revisione abituale, rilasciava meno di un bug significativo all'anno. Quando un agente scrive più codice di quanto qualcuno possa leggere, affidarsi a test solidi diventa la strada più realistica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.806Z

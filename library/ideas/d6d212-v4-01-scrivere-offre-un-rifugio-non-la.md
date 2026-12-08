@@ -24,6 +24,8 @@ image_subjects:
   - en:Yiyun Li
   - it:Lutto
   - it:Scrittura
+deep: Scrivere non riporta indietro chi ha perso qualcuno, ma offre un riparo che vale finché dura. La scrittura avvicina alla salvezza per approssimazione, senza coincidere con essa. Accettare questo limite rende la pagina uno strumento di conoscenza e di ordine, più che una cura. Secondo Yiyun Li, le parole proteggono e insieme isolano, come un'armatura o il muro di una prigione.
+deep_from: idea
 image:
   key: 31de238424e924c8275ed389.webp
   w: 508
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.51
+  subject: Yiyun Li
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.402Z

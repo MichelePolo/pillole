@@ -24,6 +24,8 @@ image_subjects:
   - it:Jean-Baptiste de Lamarck
   - it:Lamarckismo
   - it:Evoluzione biologica
+deep: "Riconoscere che il vivente modifica l'ambiente sposta la domanda: non basta capire come l'ambiente seleziona, bisogna capire anche come gli organismi partecipano a costruire il contesto in cui vengono selezionati. Secondo l'autrice, questa prospettiva è rimasta ai margini perché la biologia dominante trattava gli organismi come oggetti passivi. Considerarli agenti cambia il modo di leggere i loro cambiamenti."
+deep_from: idea
 image:
   key: d05554217b27f590801150cd.webp
   w: 668
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.53
     y: 0.39
+  subject: Jean-Baptiste de Lamarck
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.541Z

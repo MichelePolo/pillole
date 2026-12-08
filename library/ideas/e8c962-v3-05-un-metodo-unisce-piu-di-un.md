@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Cinema of Brazil
   - en:Brazilian military dictatorship
+deep: "Nei gruppi artistici di solito si cerca il filo comune nello stile, ma nel Super 8 brasiliano i registi erano molto diversi tra loro. Li univa un metodo costruito sulla contraddizione e una posizione ai margini dei processi culturali dominanti. Questo sposta il criterio di appartenenza: non conta la forma delle opere, conta l'atteggiamento verso ciò che le circonda. Una corrente può quindi esistere senza una poetica condivisa."
+deep_from: idea
 image:
   key: 42f2f7da9744c0e417892f44.webp
   w: 500
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.92
     y: 0.56
+  subject: Palácio dos Festivais
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.421Z

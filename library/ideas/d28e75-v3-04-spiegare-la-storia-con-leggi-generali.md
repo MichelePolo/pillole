@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Carl Gustav Hempel
   - en:Deductive-nomological model
+deep: Il nodo è che una legge generale, per spiegare un caso singolo, deve essere abbastanza ampia da valere anche altrove e abbastanza precisa da dire qualcosa del caso. Se si allarga, non spiega nulla di specifico; se si restringe, diventa una coincidenza presentata come regola. La domanda di uno storico riguarda spesso un evento preciso, e su questo punto il modello non offre strumenti utili.
+deep_from: idea
 image:
   key: a8e4f290fc4a88180e19083a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.52
     y: 0.54
+  subject: Positivisti logici
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.838Z

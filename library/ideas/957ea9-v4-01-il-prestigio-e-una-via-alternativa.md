@@ -20,6 +20,8 @@ quiz:
   a: La dominanza, fondata su coercizione e intimidazione, e il prestigio, fondato su competenze apprezzate e comportamento prosociale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Nel modello di Henrich e Gil-White il prestigio non è una forma debole di potere, ma un meccanismo diverso: chi ottiene rispetto perché è bravo in qualcosa viene imitato volontariamente. La dominanza, al contrario, richiede di tenere gli altri sotto controllo. Distinguere le due strade aiuta a capire perché in molti gruppi l'autorità più duratura non sia quella imposta con la forza."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.391Z

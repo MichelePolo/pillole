@@ -24,6 +24,8 @@ image_subjects:
   - en:State-space model
   - en:Selective attention
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Rendere la scelta dipendente dall'input cambia il momento in cui si decide cosa tenere: il filtro agisce mentre il testo viene letto, non dopo, quando tutto è già stato conservato. Questo evita di riempire lo stato di dettagli irrilevanti e lascia più spazio alle informazioni utili. La stessa scelta, però, richiede che il modello riconosca la rilevanza mentre legge, e questo è il punto da verificare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.917Z

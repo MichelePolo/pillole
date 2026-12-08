@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Imagineering
   - en:Fantasia (1940 film)
+deep: Imagineering nasce come slogan industriale e diventa poi un modo di organizzare il lavoro. Legato a Disney, indica progettare spazi che coinvolgano il visitatore a fondo, cioè trattare l'emozione come un obiettivo di progetto. Fantasia, secondo Mark Clague, è un primo esempio di questo approccio perché tiene insieme scienza e immaginazione. Il concetto descrive quindi una mentalità più che un luogo.
+deep_from: idea
 image:
   key: ddf1587ec1ce7060ae2521fd.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:1401_Flower_Street.jpg
   article: en:Walt Disney Imagineering
+  subject: Sede della Walt Disney Imagineering
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.786Z

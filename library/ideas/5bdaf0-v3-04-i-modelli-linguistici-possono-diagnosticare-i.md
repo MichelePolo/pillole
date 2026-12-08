@@ -23,6 +23,8 @@ image_subjects:
   - en:Language model
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Language model · en:Large language model: immagine già usata da 18 idee"
+deep: "Il trucco sta nel formulare la domanda: il modello valuta quanto è probabile una risposta affermativa rispetto a una negativa, senza dati etichettati. Ciò significa che il controllo può partire subito, con il solo modello già addestrato. Dato che secondo gli autori l'efficacia cresce con le dimensioni del modello, il metodo funziona meglio proprio sui sistemi più grandi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.377Z

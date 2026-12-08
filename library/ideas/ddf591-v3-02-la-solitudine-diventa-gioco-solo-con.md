@@ -22,6 +22,8 @@ image_subjects:
   - it:Donald Winnicott
   - en:Donald Winnicott
 image_miss: "voce senza immagine libera: it:Donald Winnicott, e voce senza immagine libera: en:Donald Winnicott · voce senza immagine libera: en:Donald Winnicott, e voce senza immagine libera: it:Donald Winnicott"
+deep: "Winnicott colloca la capacità di stare soli dentro un'esperienza di presenza sicura, non nella solitudine in sé. Il bambino che si perde nel gioco con una persona fidata vicina porta poi quella certezza anche da solo. Il rimpianto della noia, come lo esprime Haidt, perde il suo carattere generale: un pomeriggio vuoto apre a esplorazione per chi è già sicuro e a semplice ansia per chi non lo è."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.157Z

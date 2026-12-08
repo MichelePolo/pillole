@@ -22,6 +22,8 @@ image_subjects:
   - en:Silicon Valley Bank
   - en:Government bond
   - en:Bond duration
+deep: "Il prezzo di un titolo a lunga scadenza scende quando i tassi salgono, perché i titoli nuovi pagano di più. La distanza dalla scadenza amplifica l'effetto: più il titolo è lontano, più il valore oscilla. Il rischio diventa un problema reale quando una banca deve vendere in perdita per restituire i depositi, come accadde a Silicon Valley Bank nel 2022."
+deep_from: idea
 image:
   key: 3e8ee175ecd786da273addd3.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance_2,_Santa_Clara,_California.jpg
   article: en:Silicon Valley Bank
+  subject: Sede della Silicon Valley Bank
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.642Z

@@ -26,6 +26,8 @@ image_subjects:
   - en:Policy gradient method
   - en:Ronald J. Williams
 image_miss: "voce senza immagine libera: en:Policy gradient method · voce senza immagine libera: en:Policy gradient method · voce senza immagine libera: en:Ronald J. Williams"
+deep: "Quando si valuta un'azione con il ritorno di un intero episodio, il segnale dipende da tutti gli eventi successivi, anche da quelli che l'azione non ha causato. Da qui deriva la varianza alta: due esecuzioni identiche possono produrre gradienti molto diversi. Il metodo resta semplice perché non richiede una funzione di valore da stimare."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.169Z

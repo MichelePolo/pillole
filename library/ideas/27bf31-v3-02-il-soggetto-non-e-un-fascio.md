@@ -23,6 +23,8 @@ image_subjects:
   - it:Immanuel Kant
   - it:David Hume
 image_miss: "it:Immanuel Kant: immagine già usata da un'idea della stessa fonte · it:David Hume: immagine già usata da 4 idee"
+deep: "Distinguere l'io da una somma di stati mentali pesa sul modo di spiegare la conoscenza. Se il soggetto fosse solo un fascio di percezioni legate dall'associazione, non ci sarebbe un punto fisso a cui attribuire ciascuna rappresentazione. Per questo la critica a Hume tocca la base dell'associazionismo: senza un io identico in ogni atto di autoattribuzione, il legame tra le idee non avrebbe nessuno a cui appartenere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.432Z

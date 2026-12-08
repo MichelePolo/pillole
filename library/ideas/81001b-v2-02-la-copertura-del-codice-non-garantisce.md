@@ -25,6 +25,8 @@ image_subjects:
   - it:Copertura del codice
   - en:Software testing
 image_miss: "voce senza immagine libera: en:Code coverage · voce inesistente: it:Copertura del codice · en:Software testing: immagine già usata da un'idea della stessa fonte"
+deep: Coprire ogni riga non equivale a coprire ogni situazione in cui il programma può trovarsi, perché il numero di stati cresce più in fretta delle righe. Ne segue che un report di copertura alto può convivere con errori che emergono solo in certe combinazioni o tempistiche. Per questo restano utili controlli che non si limitino a far girare il codice, ma giudichino anche esiti difficili da automatizzare.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:35.337Z

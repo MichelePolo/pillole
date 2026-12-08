@@ -22,6 +22,8 @@ image_subjects:
   - en:Antifreeze protein
   - it:Proteina antigelo
   - en:Antarctic notothenioid
+deep: La somiglianza tra molecole di gruppi lontani suggerisce che la stessa condizione, restare liquidi sotto zero, ha spinto la natura a trovare soluzioni simili più volte e in modo indipendente. Il fatto che la convergenza riguardi proteine così diverse per storia evolutiva fa pesare la pressione ambientale più della parentela. Nei pesci il meccanismo è l'aggancio ai cristalli, che ne blocca la crescita.
+deep_from: idea
 image:
   key: f13db78e87a02b7d4266b251.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PDB_1l1i_EBI.jpg
   article: en:Antifreeze protein
   bg: "#ffffff"
+  subject: Struttura di una proteina antigelo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.341Z

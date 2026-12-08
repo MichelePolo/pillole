@@ -23,6 +23,8 @@ image_subjects:
   - it:Libero arbitrio
   - it:Determinismo
   - it:Caso (filosofia)
+deep: "Il problema della fortuna mostra una conseguenza scomoda: se la decisione poteva andare diversamente, la differenza tra i due esiti non ha radici nel passato. Il caso sembra quindi decidere al posto dell'agente, e la responsabilità si indebolisce. Molti teorici replicano che le ragioni dell'agente possano spiegare perché ha scelto proprio questa opzione invece di un'altra, senza ridursi a un semplice sorteggio."
+deep_from: idea
 image:
   key: ec8bdaea9b9a524ee105ac10.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Descartes_magnetic_field.jpg
   article: it:Determinismo
+  subject: Campo magnetico di Cartesio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.975Z

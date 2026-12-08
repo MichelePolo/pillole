@@ -22,6 +22,8 @@ image_subjects:
   - en:Abiogenesis
   - it:Origine della vita
   - en:RNA world
+deep: "Mettere la copia dell'informazione prima del metabolismo cambia il criterio con cui cercare la prima vita: non serve un sistema che si mantenga in piedi, basta un sistema che si ricopi con una certa affidabilità. Questo restringe il campo di chimica da esaminare e fa pensare che le molecole più antiche fossero soprattutto portatrici di istruzioni, come il DNA oggi. Il problema diventa così quello di spiegare come una molecola abbia potuto perpetuarsi."
+deep_from: idea
 image:
   key: 33aaebdee393c3c5e198bc4f.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Origin_of_life_stages.svg
   article: en:Abiogenesis
   bg: "#ffffff"
+  subject: Fasi dell'abiogenesi sulla Terra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.582Z

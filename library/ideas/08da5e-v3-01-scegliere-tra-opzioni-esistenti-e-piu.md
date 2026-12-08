@@ -25,6 +25,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - en:AlphaGo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Questo chiarisce perché un sistema può sembrare abile finché gli si chiede di scegliere fra due strade già tracciate e poi mostrare limiti evidenti quando deve costruirne una. Il giudizio sul singolo passo può essere corretto e l'esito complessivo comunque deludente, perché un passo ragionevole può portare in un vicolo cieco. La difficoltà si sposta quindi dalla valutazione alla capacità di guardare dove conduce tutta la sequenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.474Z

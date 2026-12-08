@@ -38,6 +38,8 @@ image:
   focus:
     x: 0.48
     y: 0.24
+  subject: Galileo Galilei
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.235Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Rendimento marginale
   - en:Marginal product
   - it:Pesca
+deep: Nel modello di Gordon, il proprietario di una risorsa privata guarda al rendimento marginale, cioè al guadagno dell'ultimo battello. Con una risorsa comune, invece, ogni nuovo pescatore guarda al rendimento medio, più alto, e quindi entra in acqua di più. Il prelievo risulta così superiore. Il calo di produttività dell'ultimo arrivato ricade però su tutti, non solo su di lui.
+deep_from: idea
 image:
   key: fe69a8a9827a8e0ae4157983.webp
   w: 376
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Average_and_marginal_product_curves_small.png
   article: en:Marginal product
+  subject: Curve del prodotto medio e marginale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.700Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Large language model
   - en:Software development
 image_miss: "en:Large language model: immagine già usata da 5 idee · voce senza immagine libera: en:Software development, e voce senza immagine libera: it:Sviluppo software"
+deep: Una funzione spettacolare conta meno del momento in cui la risposta predefinita regge nella maggior parte dei casi. Prima di quella soglia chi lavora passa più tempo a controllare che a produrre, e il bilancio resta in perdita. Oltre la soglia lo strumento batte il lavoro manuale e le abitudini cambiano di conseguenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.892Z

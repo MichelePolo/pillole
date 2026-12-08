@@ -23,6 +23,8 @@ image_subjects:
   - it:Hospice
   - it:Cure palliative
 image_miss: "voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care · voce senza immagine libera: it:Cure palliative, e voce senza immagine libera: en:Palliative care"
+deep: Se la morte viene letta come una sconfitta, il sistema di cure tende a restare fermo sull'obiettivo di tenere in vita il paziente a ogni costo. Cambiare rotta richiede di accorgersi che la cura può spostarsi verso il sollievo dai sintomi e la qualità dei giorni rimasti. Senza questo passaggio, i trattamenti finiscono per misurare soprattutto valori clinici, mentre la persona scompare dal calcolo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.902Z

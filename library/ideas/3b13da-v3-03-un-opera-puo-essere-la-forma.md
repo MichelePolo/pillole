@@ -25,6 +25,8 @@ image_subjects:
   - en:Edgar Allan Poe
   - it:Edgar Allan Poe
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Quando il soggetto è una sensazione, raccontarla per fatti non basta: il film deve costruire la stessa sospensione che il racconto di Poe produce nel lettore. Ne deriva che ogni scelta di ripresa e di ritmo va verificata sull'effetto che provoca, e non sulla fedeltà alla trama. Un adattamento eredita dalla sua fonte un metodo più che una storia, cioè il modo in cui lo spettatore deve sentire ciò che accade."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.002Z

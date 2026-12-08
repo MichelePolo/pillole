@@ -25,6 +25,8 @@ image_subjects:
   - en:Convention on the Prevention and Punishment of the Crime of Genocide
   - en:Raphael Lemkin
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "La definizione del 1948 ha il vantaggio di essere precisa, ma la precisione ha un prezzo: restano fuori i gruppi politici e il genocidio culturale. Pesa anche l'intento specifico di distruggere il gruppo, un elemento che può essere difficile da dimostrare in un processo. Chi usa la parola nel linguaggio comune può quindi avere in mente un concetto più ampio di quello che il diritto internazionale riconosce, e la differenza tra i due significati non è irrilevante."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.089Z

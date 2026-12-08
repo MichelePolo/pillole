@@ -24,6 +24,8 @@ image_subjects:
   - en:Internet
   - it:Internet
   - en:Privacy
+deep: "Il rischio viene spostato dal futuro al presente: per preoccuparsi non serve immaginare una macchina che si ribella. Il punto da guardare è la dipendenza da sistemi basati sui dati che sono già integrati nella rete. Chi usa ogni giorno questi servizi vive già dentro le conseguenze per privacy e autonomia. La questione è concreta e meno spettacolare, ma proprio per questo richiede una valutazione quotidiana e non rinviata."
+deep_from: idea
 image:
   key: 345d6897f3c9da85b2d7c3ea.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png
   article: en:Internet
+  subject: Mappa parziale di Internet
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.767Z

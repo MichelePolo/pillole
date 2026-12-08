@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Vehicle routing problem
   - en:Shortest path problem
+deep: Un algoritmo dimostrato corretto garantisce soltanto che l'operazione sia eseguita bene sull'input che riceve. Se la traduzione dal mondo reale ai dati di ingresso scarta qualcosa, l'errore non compare nella dimostrazione né nel codice, ma nel passaggio precedente. Chi valuta un sistema di instradamento dovrebbe guardare prima come il traffico viene descritto e solo dopo la velocità del calcolo.
+deep_from: idea
 image:
   key: 8dc3afc5685bc23a4677ab72.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Illustration_of_the_Vehicle_Routing_Problem.svg
   article: en:Vehicle routing problem
+  subject: Schema del problema di instradamento dei veicoli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.676Z

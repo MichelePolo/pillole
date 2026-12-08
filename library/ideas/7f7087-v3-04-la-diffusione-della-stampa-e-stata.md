@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Printing press
   - en:Incunabula
+deep: Una tecnica si afferma in fretta quando è nettamente migliore di quelle che sostituisce, e la stampa lo mostra bene. Già nel 1480 erano presenti circa 110 macchine nel continente, 50 delle quali in Italia. In appena cinquant'anni furono stampati circa 30 000 titoli. La rapidità indica un bisogno di libri più economici e numerosi già esistente.
+deep_from: idea
 image:
   key: 62faf4415a2948a42332a3a5.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gutenberg_press.png
   article: en:Printing press
   bg: "#ffffff"
+  subject: Replica del torchio di Gutenberg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.128Z

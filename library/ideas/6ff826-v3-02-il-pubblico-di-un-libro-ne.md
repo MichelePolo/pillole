@@ -25,6 +25,8 @@ image_subjects:
   - it:Charles d'Angoulême
   - en:Robert Testard
 image_miss: "voce inesistente: it:Les secretz de l'histoire naturelle · voce inesistente: it:Charles d'Angoulême · voce inesistente: en:Robert Testard"
+deep: "Quando un manoscritto cambia le sue immagini, il cambiamento non riguarda solo lo stile: segnala un mutamento di destinatari. Figure femminili aggiunte e abbigliamenti curati con attenzione suggeriscono che il libro fosse pensato anche per le dame di una corte, oltre che per il committente. Davanti a un codice miniato, chiedersi chi compare nelle figure cambia la lettura dell'intero volume."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.898Z

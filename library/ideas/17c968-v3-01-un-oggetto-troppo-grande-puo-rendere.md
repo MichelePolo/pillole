@@ -24,6 +24,8 @@ image_subjects:
   - en:Pushball
   - en:Moses Crane
   - en:American football
+deep: "La dimensione di un oggetto conta per chi guarda, non solo per chi gioca. Una palla piccola e scura su un campo altrettanto buio toglie al pubblico la possibilità di seguire l'azione, e il divertimento si perde prima ancora che la partita finisca. Il criterio di Crane è dunque la leggibilità: ciò che si vede bene si segue volentieri. La forma del materiale decide quanto lo spettacolo sia comprensibile."
+deep_from: idea
 image:
   key: 7f31777241e6d093f74d4551.webp
   w: 669
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Pushball.jpg
   article: en:Pushball
+  subject: Partita di pushball
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.877Z

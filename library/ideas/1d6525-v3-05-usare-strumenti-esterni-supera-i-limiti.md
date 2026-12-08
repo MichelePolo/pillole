@@ -24,6 +24,8 @@ image_subjects:
   - en:Tool use by language models
   - en:Large language model
 image_miss: "voce inesistente: en:Tool use by language models · en:Large language model: immagine già usata da 35 idee"
+deep: "Il rimando agli strumenti esterni porta con sé una conseguenza precisa: il modello non deve più essere bravo in tutto, ma deve sapere quando delegare e come formulare la richiesta. La qualità del risultato dipende quindi dalla capacità di scrivere codice o richieste adeguate, un'abilità che diventa il vero punto debole del sistema. Ragionamento e calcolo restano così separati, e ciascuno può essere affidato allo strumento più adatto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.822Z

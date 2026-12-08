@@ -22,6 +22,8 @@ image_subjects:
   - it:Motore diesel
   - en:Quantum dot
   - it:Fotocatalisi
+deep: "Senza osservare cosa accade nel cilindro, ogni spiegazione resta un'ipotesi costruita su ciò che esce dal tubo di scarico. Il tempo conta: una reazione che avviene in frazioni di secondo si può studiare solo mentre si svolge. Misurare la combustione in corso significa collegare la chimica dell'additivo al comportamento reale del motore, e non a condizioni di laboratorio diverse."
+deep_from: idea
 image:
   key: cea1a25668fcd04e7d925ffd.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Anatase_(titania,_TiO2)_photocatalyst_producing_hydrogen.jpg
   article: en:Photocatalysis
+  subject: Disco di titania che produce idrogeno
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.377Z

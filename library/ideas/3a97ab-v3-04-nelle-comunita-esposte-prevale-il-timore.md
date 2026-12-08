@@ -24,6 +24,8 @@ image_subjects:
   - en:Epidemiology
   - it:Epidemiologia
 image_miss: "en:Epidemiology: immagine già usata da un'idea della stessa fonte · it:Epidemiologia: immagine già usata da un'idea della stessa fonte"
+deep: La scienza tende a evitare soprattutto i falsi positivi, cioè dichiarare un rischio che non esiste. Chi vive accanto a una fonte di inquinamento teme invece i falsi negativi, cioè non vedere un danno che c'è. Secondo Bianchi, le due preoccupazioni derivano da priorità diverse, e non da una differenza di competenza. Così molte richieste delle comunità, che possono sembrare eccessive, risultano una prudenza di segno contrario.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.898Z

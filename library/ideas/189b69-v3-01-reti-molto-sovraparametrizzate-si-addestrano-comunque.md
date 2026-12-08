@@ -22,6 +22,8 @@ image_subjects:
   - en:Neural tangent kernel
   - it:Rete neurale artificiale
   - en:Overparameterization
+deep: Una rete con più parametri che dati potrebbe, in teoria, memorizzare il rumore, e invece generalizza. Il dato utile è che l'ottimizzazione, partendo da pesi casuali, tende a dare soluzioni simili tra loro. La teoria del kernel tangente descrive come la discesa del gradiente faccia evolvere la funzione in modo prevedibile, e così rende meno misterioso un comportamento che la semplice intuizione sul numero di parametri non spiega.
+deep_from: idea
 image:
   key: 436e4886dd0257328fe7d292.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Neural_network_example_it.svg
   article: it:Rete neurale artificiale
   bg: "#ffffff"
+  subject: Schema di una rete neurale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.362Z

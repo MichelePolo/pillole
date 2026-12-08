@@ -24,6 +24,8 @@ image_subjects:
   - en:Herland
   - en:Charlotte Perkins Gilman
   - it:Eugenetica
+deep: Anche un'utopia progressista può ospitare le idee più nocive del suo tempo. In Herland i fondatori selezionano la popolazione, eliminando con l'allevamento i tipi giudicati inferiori, e il testo mostra un interesse per l'eugenetica, con commenti razzisti su 'selvaggi' e ariani. Per questo la lettura richiede distanza critica, perché la parte luminosa non assolve quella oscura.
+deep_from: idea
 image:
   key: 151a2800c43b5bd8e8ce61ba.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Eugenics_Society_Exhibit_(1930s)._Image_from_Wellcome_Library.jpg
   article: it:Eugenetica
+  subject: Mostra della Eugenics Society
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.142Z

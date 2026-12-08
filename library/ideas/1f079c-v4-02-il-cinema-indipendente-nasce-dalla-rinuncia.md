@@ -23,17 +23,9 @@ image_subjects:
   - en:Shadows (1959 film)
   - en:John Cassavetes
   - en:Independent film
-image:
-  key: c5f063fd8d4e8e8232a32491.webp
-  w: 800
-  h: 1218
-  credit: Lion International Films
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:John_Cassavetes%27_Shadows_-_Now_at_Embassy_Theater_Broadway.jpg
-  article: en:Shadows (1958 film)
-  focus:
-    x: 0.52
-    y: 0.65
+deep: "La struttura classica distribuisce la tensione in punti alti e bassi, e il cinema indipendente spesso ne toglie i vertici. Ne deriva un racconto più piano, dove la crisi non trova sempre sfogo né una risoluzione netta. Un film come Ombre mostra questo passaggio: l'esplosione resta senza riconciliazione, e lega il cinema alternativo degli anni Cinquanta e Sessanta alla stagione indipendente successiva."
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.154Z

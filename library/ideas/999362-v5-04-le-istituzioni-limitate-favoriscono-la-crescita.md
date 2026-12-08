@@ -26,6 +26,8 @@ image_subjects:
   - it:Monarchia costituzionale
   - it:Jared Diamond
 image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
+deep: "Se la crescita dipende più dalle istituzioni che dal sovrano, le sorti di un paese si giocano nelle regole e non nelle qualità di chi governa. La divisione dei poteri e il parlamento distribuiscono le decisioni, riducendo il rischio che un errore personale diventi politica nazionale. Un dato di lungo periodo va letto con cautela, ma indica una direzione: le regole durano più degli uomini che le applicano."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.249Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Invasione russa dell'Ucraina
   - en:Russian invasion of Ukraine
 image_miss: "it:Invasione russa dell'Ucraina: immagine già usata da un'idea della stessa fonte · en:Russian invasion of Ukraine: immagine già usata da un'idea della stessa fonte"
+deep: "Il confronto tra il periodo prima e quello dopo l'invasione permette di separare la guerra dalla pandemia, che nel frattempo pesava sull'economia. Se prima del 2022 la vicinanza non spiegava nulla, il legame comparso dopo diventa difficile da ricondurre ad altro. Il controllo temporale funziona come un termine di paragone: quando due cause arrivano insieme, il prima mostra ciò che il dopo da solo non rivela."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.978Z

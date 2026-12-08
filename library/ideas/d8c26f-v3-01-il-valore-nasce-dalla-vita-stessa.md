@@ -22,6 +22,8 @@ image_subjects:
   - it:Ayn Rand
   - it:Vita
   - en:Objectivism (Ayn Rand)
+deep: "Rand collega il valore alla necessità biologica: un essere vivente deve agire per restare in vita, e da questa esigenza nasce ciò che per lui è buono o cattivo. Se il valore dipende dalla vita, ogni criterio morale deve partire dalle condizioni di chi vive. Nel caso umano questo significa che la ragione e la scelta non sono accessori, ma strumenti necessari alla sopravvivenza."
+deep_from: idea
 image:
   key: 2e4d1cc03377b71c0564fa96.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.49
     y: 0.4
+  subject: Ayn Rand
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.494Z

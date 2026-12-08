@@ -22,6 +22,8 @@ image_subjects:
   - it:Ripristino ecologico
   - en:Ecological restoration
   - it:Ecologia
+deep: Un piano di ripristino si giudica da ciò che produce per gli ecosistemi, non dal numero di azioni inserite. Contare interventi dice poco sull'ambizione se non si sa quale degrado si vuole recuperare, dove e con quali mezzi. Il nesso tra bisogno ecologico, azione e risultato atteso è il criterio che decide, e quando manca il piano somiglia a un catalogo di buone intenzioni.
+deep_from: idea
 image:
   key: ea80d32ceb78373cf31e4098.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Wetland_restoration_in_Australia.jpg
   article: it:Ripristino ecologico
+  subject: Ripristino di una zona umida
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.225Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Making Marie Antoinette
   - it:Marie Antoinette (film 2006)
   - it:Sofia Coppola
+deep: "Il documentario affianca al set appunti intimi e riflessioni, come fa uno Zibaldone fatto di osservazioni sparse. Il materiale avanza insieme al film in lavorazione, senza una cronologia che ordini i fatti in fila. La frammentarietà del diario diventa qui il modo stesso di raccontare la creazione: la realizzazione di un film appare come un processo fatto di scarti, dubbi e ritorni, non come una successione di tappe."
+deep_from: idea
 image:
   key: 09ebc22d97d10759d2f3ecbb.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.51
     y: 0.43
+  subject: Sofia Coppola
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.299Z

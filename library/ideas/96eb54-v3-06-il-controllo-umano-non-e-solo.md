@@ -25,6 +25,8 @@ image_subjects:
   - en:Human-in-the-loop
   - it:Intelligenza artificiale
 image_miss: "voce inesistente: it:Supervisione · voce senza immagine libera: en:Human-in-the-loop · it:Intelligenza artificiale: immagine già usata da 11 idee"
+deep: Quando chi approva centinaia di output al giorno non dispone delle evidenze e non può davvero contestare il sistema, la sua firma diventa un passaggio di routine più che una verifica. Conviene quindi trattare la qualità della supervisione, i limiti ai permessi, la reversibilità e la possibilità di interrompere l'azione come indicatori di governance, alla pari di accuratezza e produttività. Sono grandezze che si possono misurare e confrontare nel tempo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.783Z

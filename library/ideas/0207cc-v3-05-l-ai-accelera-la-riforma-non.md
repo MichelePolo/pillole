@@ -22,6 +22,8 @@ image_subjects:
   - it:Pubblica amministrazione
   - it:Intelligenza artificiale generativa
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una tecnologia non corregge un'organizzazione confusa: ne amplifica il funzionamento, nel bene e nel male. Se le responsabilità sono sparse e i processi non omogenei, ogni nuovo strato software eredita le stesse fratture. Ne segue che l'intervento sul modello operativo viene prima delle applicazioni. Uno strumento aggiunto sopra sistemi frammentati produce solo ulteriore complessità da governare, mentre la coerenza interna rende poi più efficace ogni innovazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.516Z

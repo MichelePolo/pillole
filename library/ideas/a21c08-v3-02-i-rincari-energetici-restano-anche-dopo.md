@@ -22,6 +22,8 @@ image_subjects:
   - en:Inflation
   - it:Petrolio
   - en:Natural gas
+deep: Un rincaro dell'energia si distribuisce lungo una catena lunga, dalla produzione di fertilizzanti fino ai materiali da costruzione, e il prezzo finale arriva con ritardo rispetto alla crisi che lo ha generato. Se i prezzi non scendono quando scendono le quotazioni, la crisi lascia un livello più alto stabile, e il consumatore paga anche dopo che l'evento è finito.
+deep_from: idea
 image:
   key: c5a36e4a0eae49aad5b8b28a.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:World_inflation_rate.png
   article: en:Inflation
   bg: "#ffffff"
+  subject: Mappa mondiale del tasso di inflazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.611Z

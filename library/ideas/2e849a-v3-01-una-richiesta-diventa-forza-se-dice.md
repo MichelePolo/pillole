@@ -22,6 +22,8 @@ image_subjects:
   - it:Sindacato
   - en:Trade union
 image_miss: "voce senza immagine libera: it:Sindacato, e voce senza immagine libera: en:Trade union · voce senza immagine libera: en:Trade union, e voce senza immagine libera: it:Sindacato"
+deep: "Un aumento salariale può essere giusto e tuttavia restare un episodio isolato, se non dice che tipo di lavoro e di convivenza si vuole. Il passaggio che l'autore chiama soggettivazione politica sposta la domanda: il gruppo non chiede soltanto qualcosa, ma si presenta come portatore di un'idea di uguaglianza e dignità. Così la rivendicazione esce dalla singola richiesta e assume la forma di una visione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.894Z

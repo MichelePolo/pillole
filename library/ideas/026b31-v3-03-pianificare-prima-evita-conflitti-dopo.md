@@ -23,6 +23,8 @@ image_subjects:
   - it:Giorgio Pirina
   - it:Lombardia
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Se la partecipazione arriva solo dopo che il progetto è deciso, il confronto si riduce a difendere o contestare un risultato già fissato. Coinvolgere i Consigli Comunali e aprire osservazioni pubbliche nelle varianti urbanistiche sposta la discussione a una fase in cui modificare un progetto costa ancora poco. Valutare in anticipo gli impatti cumulativi, come nel caso dei data center, riduce la probabilità che l'opposizione emerga quando le opere sono già avviate.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.573Z

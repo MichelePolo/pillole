@@ -44,7 +44,10 @@ async function model(): Promise<ort.InferenceSession> {
     await mkdir(path.dirname(MODEL_FILE), { recursive: true });
     await writeFile(MODEL_FILE, bytes);
     return ort.InferenceSession.create(bytes, { logSeverityLevel: 3 }); // 3: solo errori (il modello del 2019 dà avvisi innocui)
-  })();
+  })().catch((err: unknown) => {
+    session = null; // un errore (rete, sha256) non resta in memoria: l'immagine dopo riprova
+    throw err;
+  });
   return session;
 }
 

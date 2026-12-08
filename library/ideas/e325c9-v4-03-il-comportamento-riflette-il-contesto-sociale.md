@@ -24,6 +24,8 @@ image_subjects:
   - en:Naked mole-rat
   - en:Dominance hierarchy
   - en:Machine learning
+deep: "Un modello del rango costruito su una colonia perde gran parte della capacità predittiva su un'altra. Ne segue che i segnali di dominanza non hanno un significato fisso: lo stesso gesto può voler dire cose diverse a seconda del gruppo. Per chi studia il comportamento animale questo pesa sul metodo, perché un modello generale non può essere trasferito tra gruppi senza essere adattato. La generalizzazione richiede di conoscere il contesto in cui i dati sono stati raccolti."
+deep_from: idea
 image:
   key: 949aeecc969dff290f74b22a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Mandrillus_sphinx_(alpha_male).jpg
   article: en:Dominance hierarchy
+  subject: Mandrillo maschio alfa
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.167Z

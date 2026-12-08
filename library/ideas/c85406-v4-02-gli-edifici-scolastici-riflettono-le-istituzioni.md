@@ -24,6 +24,8 @@ image_subjects:
   - en:Cincinnati
   - en:Factory
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando cambia l'istituzione che guida la vita del paese, cambia anche la forma della scuola: prima la chiesa, poi la fabbrica, poi l'ufficio. Un edificio ben progettato, secondo questa convinzione, può formare cittadini pronti a servire proprio ciò che imita. Le fotografie e i disegni di Cincinnati, dagli anni Sessanta dell'Ottocento agli anni Sessanta del Novecento, mostrano che la convinzione è durata oltre un secolo."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.270Z

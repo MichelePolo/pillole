@@ -23,6 +23,8 @@ image_subjects:
   - en:Multiculturalism in Canada
   - it:Canada
   - en:Immigration to Canada
+deep: L'immagine del mosaico presenta il Canada come un paese accogliente, ma i suoi confini cambiano con le politiche sull'immigrazione. Chi viene ammesso o escluso dipende da come può inserirsi nelle strutture politiche ed economiche, e questo porta con sé le discriminazioni su cui lo Stato si è formato. La differenza tra ucraini, accolti senza limiti numerici, e afghani o palestinesi, con quote ridotte, mostra quanto l'appartenenza sia negoziata.
+deep_from: idea
 image:
   key: 0c9e64a62bfa58548134dd3b.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:%22Multiculturalism%22_by_Francesco_Pirelli_(1985),_Union_Station,_Toronto,_Ontario,_2025-08-25.jpg
   article: en:Multiculturalism in Canada
+  subject: Multiculturalism di Francesco Pirelli
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.140Z

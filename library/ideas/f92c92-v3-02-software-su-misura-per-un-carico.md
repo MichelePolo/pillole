@@ -24,6 +24,8 @@ image_subjects:
   - en:Overfitting
   - it:Ottimizzazione del software
   - en:Software optimization
+deep: Chi ottimizza un programma sui propri dati finisce per misurarne la qualità solo su quei dati, e la prova di un miglioramento diventa circolare. Separare un insieme di controllo, mai usato nella messa a punto, serve a capire se il guadagno regge quando il lavoro cambia forma. Senza questa separazione, un sistema che sembra migliore può rivelarsi fragile proprio con dati nuovi.
+deep_from: idea
 image:
   key: aacc4ec89db228f5e59b59fe.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
   article: en:Overfitting
   bg: "#ffffff"
+  subject: Schema di overfitting
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.778Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Notes and Queries
   - en:Oxford English Dictionary
+deep: "Notes & Queries funzionava raccogliendo piccoli frammenti di sapere da molti appassionati, ognuno con un contributo limitato. Secondo Patrick Leary, questo modo di lavorare indicò la strada ai grandi progetti a più autori, come l'Oxford English Dictionary e l'Oxford Dictionary of National Biography. Il valore stava nell'insieme costruito nel tempo, non nel singolo contributo: un risultato che nessuno avrebbe ottenuto da solo."
+deep_from: idea
 image:
   key: 350d063e47745e5fda9a8c3c.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg
   article: en:Oxford English Dictionary
+  subject: Volumi dell'Oxford English Dictionary
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

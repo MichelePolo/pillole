@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:False balance
   - en:Scientific consensus on climate change
+deep: La conseguenza è che il pubblico può credere che la comunità scientifica sia divisa, quando il consenso sul riscaldamento globale è quasi unanime. Dare lo stesso spazio a posizioni diverse, senza tenere conto della solidità delle prove, produce una percezione falsata. Il problema sta nel modo in cui i media costruiscono il quadro complessivo, più che in una singola notizia sbagliata.
+deep_from: idea
 image:
   key: 2b705d300ab2784a21a37786.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:False_balance_in_climate_science.png
   article: en:False balance
   bg: "#ffffff"
+  subject: Grafico a torta sullo scetticismo climatico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

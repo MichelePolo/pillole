@@ -24,6 +24,8 @@ image_subjects:
   - en:Mass-market paperback
   - en:Pulp magazine
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Un testo che parla di bellezza, costume e celebrità può raggiungere lettrici che un manifesto non raggiungerebbe mai, perché viene scelto per distrazione e non per militanza. Il formato tascabile e a basso prezzo amplia il pubblico e abbassa la guardia dei lettori. Il contenuto politico arriva quindi insieme a interessi di consumo, e proprio questo accostamento rende le sue idee più facili da assorbire.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.451Z

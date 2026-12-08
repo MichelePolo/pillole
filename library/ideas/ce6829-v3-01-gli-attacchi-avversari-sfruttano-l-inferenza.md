@@ -22,6 +22,8 @@ image_subjects:
   - en:Adversarial machine learning
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: "Un attacco che agisce solo al momento dell'uso non tocca i pesi del modello, e questo cambia chi può pensarlo come minaccia. Chi usa un modello solo tramite un'interfaccia non deve controllare l'addestramento per essere esposto: basta che il sistema risponda a un input costruito ad arte. Il rischio si sposta dal laboratorio che costruisce il modello al punto in cui il modello viene messo a disposizione di altri."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.877Z

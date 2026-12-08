@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Stonehenge
   - en:Altar Stone
+deep: "Il principio vale anche fuori dalla geologia: un indizio coincidente può essere un caso, e la somiglianza di un solo tratto non autorizza a concludere che due cose abbiano la stessa origine. Nel caso delle arenarie scozzesi, l'età degli zirconi avrebbe potuto portare a una conclusione sbagliata se non fossero stati confrontati altri minerali e le argille. Anche i frammenti conservati nei musei hanno un ruolo, perché un'attribuzione basata su una parte sola resta fragile."
+deep_from: idea
 image:
   key: 02acc72ae269b1f7720b802e.webp
   w: 800
@@ -28,6 +30,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_11.JPG
   article: it:Stonehenge
+  subject: Stonehenge
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.473Z

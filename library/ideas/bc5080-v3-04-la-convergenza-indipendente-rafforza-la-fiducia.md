@@ -24,6 +24,8 @@ image_subjects:
   - it:Messier 87*
   - en:Messier 87
   - it:Event Horizon Telescope
+deep: "Quando due percorsi indipendenti portano allo stesso esito, l'errore dovuto alle ipotesi di partenza diventa meno probabile, perché ciascun metodo avrebbe potuto sbagliare in modo diverso. Nel caso di M87 la stessa struttura ad anello emerge senza che le due ricostruzioni si appoggino l'una sull'altra. Questo conta anche per chi osserva da fuori: una conclusione sostenuta da strade diverse regge meglio di una sola verifica ripetuta."
+deep_from: idea
 image:
   key: 85af21769715625812cf62f7.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
   article: en:Messier 87
   bg: "#0d0e0e"
+  subject: Il nucleo della galassia M87
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.269Z

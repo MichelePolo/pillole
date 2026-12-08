@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Francesco Guccini
   - it:Jacques Brel
+deep: Quando il verso sfora la misura e le parole si accavallano, il testo diventa difficile da seguire, e anche i passaggi migliori perdono peso. La voce, che non concede pause, toglie allo spazio vuoto la funzione di far respirare l'ascoltatore. Una canzone più lenta, cantata con silenzi, lascerebbe alle parole il tempo di arrivare, come accadrebbe in un brano alla Jacques Brel.
+deep_from: idea
 image:
   key: 96fb1027868979332af02543.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.5
     y: 0.29
+  subject: Jacques Brel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.270Z

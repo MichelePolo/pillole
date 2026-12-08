@@ -23,6 +23,8 @@ image_subjects:
   - it:Buco nero
   - en:Gravitational wave
   - it:Onde gravitazionali
+deep: "Le onde gravitazionali permettono di leggere la storia dei buchi neri anche senza vederli, perché le fusioni trasmettono informazioni su massa e rotazione. La rotazione, in particolare, dipende da come il sistema binario si è formato: un'origine diversa può lasciare un'impronta diversa. Analizzando molte fusioni, si passa da singoli eventi a una statistica, ed è lì che emergono i tratti comuni a una stessa via di formazione."
+deep_from: idea
 image:
   key: c1b35d05f35f247a4fe02a33.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif
   article: it:Buco nero
+  subject: Primo ritratto di Sagittarius A
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

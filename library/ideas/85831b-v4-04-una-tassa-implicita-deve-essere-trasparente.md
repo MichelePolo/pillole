@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Imposta
   - it:Tito Boeri
+deep: Una tassa esplicita non è per questo equa. Se il prelievo sulle pensioni si nasconde in un meccanismo tecnico, il contribuente non sa quanto paga. L'equità orizzontale chiede che redditi uguali paghino uguale, la progressività che il prelievo cresca in modo regolare. Una tassa opaca viola entrambi, perché rende impossibile verificare se la regola è rispettata.
+deep_from: idea
 image:
   key: 4120a06d8a1774c69aa54915.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.43
     y: 0.31
+  subject: Il pagamento delle tasse di Pieter Brueghel il Giovane
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.440Z

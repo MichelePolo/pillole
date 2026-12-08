@@ -24,6 +24,8 @@ image_subjects:
   - it:Ponte di Rialto
   - it:Venezia
 image_miss: "it:Ponte di Rialto: immagine già usata da un'idea della stessa fonte · it:Venezia: immagine già usata da un'idea della stessa fonte"
+deep: Il governo della Repubblica non puntava a eliminare le risse tra artigiani, ma a stabilire quali forme di violenza fossero accettabili. Vietare armi come coltelli e pietre significava escludere le conseguenze più gravi, mentre il pugno restava uno sfogo previsto. Un ordine che tollera una rissa controllata evita di trovarsi davanti a una sommossa, e in questo senso la regola contava più del divieto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.991Z

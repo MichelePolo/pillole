@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Telescopio riflettore
   - en:Reflecting telescope
+deep: Il dettaglio che conta è la differenza tra errore casuale e errore ripetuto. Una mano che non segue uno schema disperde i propri sbagli, mentre una procedura automatica ripete la stessa imperfezione in ogni passaggio, e così può accumularla senza che nessuno la veda. Non è un'obiezione alle macchine di precisione, ma una ragione per cui il controllo umano resta utile dove il rischio è un errore sistematico.
+deep_from: idea
 image:
   key: da72777b392df48e83bf1cd7.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SOFIA_2.5M_Primary_Mirror.jpg
   article: en:Reflecting telescope
+  subject: Specchio primario del telescopio SOFIA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.130Z

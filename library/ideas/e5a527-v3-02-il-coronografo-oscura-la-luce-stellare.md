@@ -22,6 +22,8 @@ image_subjects:
   - en:Coronagraph
   - en:Roman Space Telescope
   - en:Exoplanet
+deep: Il problema non è la debolezza del pianeta ma l'abbagliamento della stella, che copre tutto ciò che le sta vicino. Un coronografo non serve a guardare più forte, ma a togliere la luce che acceca, come si fa con una mano davanti al sole. Il fatto che la luce si comporti come un'onda spiega perché le maschere possano deviare quella dispersa senza cancellare il resto del segnale.
+deep_from: idea
 image:
   key: a0606970b199671df9fb064b.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cp22liberationdaytransient.png
   article: en:Coronagraph
   bg: "#1f1f1f"
+  subject: Transitorio coronale ripreso dal coronografo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.468Z

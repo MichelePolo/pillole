@@ -23,6 +23,8 @@ image_subjects:
   - en:Deontic logic
   - en:Prima facie
 image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: en:Prima facie"
+deep: Un obbligo prima facie è una ragione che pesa, ma che può essere superata da altre. Quello tutto considerato è ciò che resta quando si sono valutate tutte le circostanze del caso. Il contrasto tra incontrare un amico e portare al pronto soccorso il figlio che soffoca mostra come un dovere possa cedere a un altro senza essere cancellato. Distinguere i due livelli serve a descrivere con precisione conflitti e sconfitte degli obblighi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.220Z

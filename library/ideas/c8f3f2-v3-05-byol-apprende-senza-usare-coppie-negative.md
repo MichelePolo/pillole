@@ -23,6 +23,8 @@ image_subjects:
   - en:Self-supervised learning
   - it:Apprendimento automatico
 image_miss: "voce inesistente: en:Bootstrap your own latent · voce senza immagine libera: en:Self-supervised learning, e voce senza immagine libera: it:Apprendimento auto-supervisionato · it:Apprendimento automatico: immagine già usata da 5 idee"
+deep: "Il risultato di BYOL sembra paradossale: senza coppie negative il modello rischierebbe di collassare su una rappresentazione uguale per tutti gli input. Secondo alcune osservazioni, la normalizzazione per batch introduce però in modo implicito una forma di confronto tra esempi, che aiuta a evitare il collasso. L'assenza di negativi espliciti, quindi, non coincide necessariamente con l'assenza di contrasto nel funzionamento del metodo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.149Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Ricerca scientifica
   - en:Research funding
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se ogni euro aggiunto rende meno del precedente, la concentrazione dei finanziamenti sposta risorse dove il guadagno è già basso. Una distribuzione più larga porterebbe quindi un ritorno maggiore per ogni euro, con una produzione complessiva più alta e linee di ricerca più varie. Questo criterio serve a leggere le scelte di bilancio, ma l'effetto va misurato caso per caso, perché la regola generale non garantisce che in un contesto preciso valga allo stesso modo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.880Z

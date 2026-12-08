@@ -22,6 +22,8 @@ quiz:
   a: Non mostrano una tendenza alla crescita della polarizzazione, nonostante la percezione comune suggerisca il contrario.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Un indice che oscilla senza direzione distingue il dato dal racconto: la distanza tra i partiti non si allarga in modo costante. Chi parla di scontro via via più netto descrive una sensazione, e la misura non la conferma. Questa differenza tra vissuto e valore osservato è utile anche quando si valutano altri temi di confronto pubblico."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.347Z

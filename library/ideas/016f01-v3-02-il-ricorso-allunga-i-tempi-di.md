@@ -22,6 +22,8 @@ image_subjects:
   - it:Appalto
   - it:Pubblica amministrazione
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Una gara contestata prima dell'aggiudicazione resta ferma molto più a lungo di una gara simile senza ricorso: in media 165 giorni in più, con un aumento superiore a un terzo. Nei lavori pubblici l'attesa supera i 170 giorni. Il divario compare già nei primi sei mesi e persiste dopo due anni, quindi il ricorso pesa sugli investimenti in modo misurabile, come tempo che non produce opere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.099Z

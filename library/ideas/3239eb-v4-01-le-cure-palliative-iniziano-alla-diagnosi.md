@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Cure palliative
   - it:Ospedale pediatrico
+deep: "Le cure palliative non riguardano soltanto il fine vita: possono iniziare alla diagnosi e continuare insieme alle terapie dirette contro la malattia. Il criterio è la qualità della vita e la dignità, non la vicinanza della fine. Per questo un percorso può durare mesi o anni e comprendere anche il sostegno alla crescita di un bambino."
+deep_from: idea
 image:
   key: 410e5d71bb34f68e40e71e39.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.51
     y: 0.44
+  subject: Bambina ferita nel Blitz di Londra
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.901Z

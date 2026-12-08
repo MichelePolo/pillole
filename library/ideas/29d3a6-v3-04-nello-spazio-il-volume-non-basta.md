@@ -23,6 +23,8 @@ image_subjects:
   - en:Dehn invariant
   - en:Scissors congruence
   - en:Cube
+deep: "Il volume, misura familiare, non basta nello spazio: due solidi di pari volume possono non essere trasformabili l'uno nell'altro. Serve un secondo numero, quello di Dehn, che separa per esempio il cubo dal tetraedro regolare. Sydler ha mostrato che la coppia formata da volume e invariante di Dehn chiude la questione per i solidi. Passare da due a tre dimensioni richiede quindi un'informazione in più, non solo un calcolo più complicato."
+deep_from: idea
 image:
   key: f49bc41de5b1b55bf50612e3.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Cube-h.svg
   article: en:Cube
+  subject: Cubo in prospettiva
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.252Z

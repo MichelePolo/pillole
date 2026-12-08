@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Gianni Rodari
   - it:Ludovico Ariosto
+deep: Chiamare il gioco una cosa seria significa attribuirgli un ruolo nella formazione della mente, non solo nel riempire il tempo libero. Un gioco che obbliga a cercare porte e finestre, e a guardare le cose da un punto più alto, allena lo sguardo critico. Per questo la fantasia diventa un modo di capire il mondo, e il divertimento smette di essere l'opposto del pensiero.
+deep_from: idea
 image:
   key: c86e5bdb16e6897bd395c3bd.webp
   w: 600
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.55
     y: 0.23
+  subject: Gianni Rodari
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.505Z

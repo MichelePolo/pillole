@@ -24,6 +24,8 @@ image_subjects:
   - it:Bottiglia di Klein
   - it:Piano proiettivo
   - en:Non-orientable surface
+deep: "Trasformare i cicli di voto in una superficie geometrica porta un'idea precisa: il paradosso non è un errore di calcolo ma una struttura con una forma definita. Una superficie non orientabile non ha un interno e un esterno ben separati, e questo corrisponde all'impossibilità di distinguere una direzione coerente nella somma delle preferenze. La stessa rappresentazione, secondo gli autori, può essere applicata anche al teorema di Arrow, offrendo un linguaggio comune ai due risultati."
+deep_from: idea
 image:
   key: a911b253fe16ec1913f22963.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Finite_projective_planes.svg
   article: en:Projective plane
+  subject: Grafi dei piani proiettivi finiti
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.243Z

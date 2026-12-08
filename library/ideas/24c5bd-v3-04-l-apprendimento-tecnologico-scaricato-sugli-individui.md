@@ -22,6 +22,8 @@ quiz:
   a: Delle organizzazioni sanitarie, che invece la scaricano sull'iniziativa individuale dei professionisti.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando la formazione manca, il lavoro di adattamento non scompare: cambia di mano. I professionisti senior chiedono aiuto ai colleghi o ai familiari, e l'organizzazione risparmia proprio ciò che dovrebbe garantire. Il sistema regge nel breve periodo, ma la competenza resta concentrata in relazioni personali. Senza un accompagnamento strutturato, ogni nuovo strumento diventa una questione privata, risolta con la disponibilità di chi decide di darla."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.465Z

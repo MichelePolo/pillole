@@ -24,6 +24,8 @@ image_subjects:
   - en:GPT-3
   - en:Stock market
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "La differenza tra linguaggio e mercato non sta nei volumi: un anno di dati finanziari, secondo il testo, eguaglia quelli usati per addestrare GPT-3. Il linguaggio contiene regolarità grammaticali che un modello può catturare, mentre i prezzi cambiano di continuo e portano molto rumore. Ne deriva che un modello non diventa adatto alla finanza soltanto aumentando i dati disponibili."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.746Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Rumore gaussiano
   - en:Gaussian noise
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Ogni passo aggiunge poco rumore, così la distribuzione dei dati si trasforma gradualmente in una gaussiana isotropa. Il modello non ha bisogno di descrivere direttamente la distribuzione dei dati: gli basta imparare come invertire un passo alla volta, partendo dal rumore puro. Il compito diventa quindi una sequenza di piccoli passi, invece di una sola trasformazione complessa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.327Z

@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Samizdat
   - it:Internet
+deep: Il samizdat circolava di mano in mano perché non esistevano canali ufficiali per la stampa indipendente, e la rete ha ereditato la stessa necessità. Quando la copia non dipende più da un unico canale, un testo vietato può moltiplicarsi più in fretta di quanto un apparato riesca a ritirarlo. Il paragone mostra che il controllo dell'informazione dipende dalla sua distribuzione, non soltanto dal divieto che la colpisce.
+deep_from: idea
 image:
   key: ac8485b9013a8a2528871aad.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Samizdat_Pavel_Litvinov_Trial_of_The_Four_Cover.jpg
   article: it:Samizdat
+  subject: Il processo dei Quattro di Pavel Litvinov
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.590Z

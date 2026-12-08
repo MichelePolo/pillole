@@ -22,6 +22,8 @@ image_subjects:
   - en:Thomas Hill Green
   - it:Liberalismo
   - en:Positive liberty
+deep: "Togliere gli ostacoli non equivale ancora a rendere qualcuno libero. Green riconosce il valore della libertà giuridica, ma osserva che una persona può non essere ostacolata e restare prigioniera dei propri impulsi. Da qui una conseguenza precisa per lo Stato: non basta che si astenga dall'interferire, perché deve creare condizioni in cui le persone sviluppino la capacità di agire per ragioni."
+deep_from: idea
 image:
   key: 94f8d82cce0d2b74d02f0861.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_-_01.jpg
   article: it:Liberalismo
+  subject: Statua della Libertà
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.831Z

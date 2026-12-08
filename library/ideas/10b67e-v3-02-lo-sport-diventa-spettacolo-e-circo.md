@@ -23,6 +23,8 @@ image_subjects:
   - en:Rocky III
   - it:Rocky (film)
 image_miss: "licenza non ammessa (Copyrighted): Rocky3.JPG · voce senza immagine libera: en:Rocky III, e licenza non ammessa (Copyrighted): Rocky3.JPG · voce inesistente: it:Rocky (film)"
+deep: Quando una disciplina si riempie di pubblico, telecamere e giornalisti, la competizione inizia a dipendere dalla sua messa in scena. Il wrestling, nella lettura dell'autore, mostra questo passaggio nel modo più evidente, perché la fatica fisica e la teatralità procedono insieme. Negli anni Ottanta la notorietà pesava quanto il risultato, e uno sport che diventa spettacolo rischia di dover aggiungere gesti sempre più vistosi per non perdere sostanza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.122Z

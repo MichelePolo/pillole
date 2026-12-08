@@ -25,6 +25,8 @@ image_subjects:
   - en:Inter-rater reliability
   - it:Opinione pubblica
 image_miss: "voce inesistente: it:Disaccordo · voce senza immagine libera: en:Inter-rater reliability · voce senza immagine libera: it:Opinione pubblica, e voce senza immagine libera: en:Public opinion"
+deep: "Trattare ogni disaccordo come rumore da eliminare significa buttare via segnali che descrivono la realtà stessa: se una domanda ammette più letture legittime, le etichette uniche finiscono per cancellare una parte del quadro. Distinguere il disaccordo da istruzioni confuse da quello dovuto a sensibilità diverse diventa quindi il passo decisivo per decidere cosa correggere e cosa lasciare com'è."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.785Z

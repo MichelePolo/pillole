@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Peer review
   - en:Peer review
+deep: Chiedere di indicare pochi lavori e di raccontarne il contesto costringe a distinguere ciò che una persona ha fatto da ciò che compare nel suo elenco. Un candidato deve dire quale problema affrontava e che cosa ha aggiunto. Gli indicatori restano utili come punto di partenza, ma non decidono da soli, e la decisione finale spetta a esperti indipendenti che rendano pubbliche le ragioni.
+deep_from: idea
 image:
   key: 670b333d2bd87cc0495237a8.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.36
     y: 0.14
+  subject: Revisore che valuta una domanda di finanziamento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Agente intelligente
   - en:Intelligent agent
 image_miss: "it:Agente intelligente: immagine già usata da un'idea della stessa fonte · en:Intelligent agent: immagine già usata da 3 idee"
+deep: Quando un agente accede a calendari, registri e comunicazioni e compie azioni anziché limitarsi a produrre testi, un errore cambia natura. Una risposta sbagliata si corregge con facilità, mentre l'invio di una comunicazione o la segnalazione di uno studente possono avere conseguenze difficili da annullare. Di qui la necessità di autorizzazioni definite con precisione, registrazione delle attività, possibilità di interrompere l'esecuzione e spiegazioni su che cosa il sistema ha fatto, perché e per conto di chi.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.336Z

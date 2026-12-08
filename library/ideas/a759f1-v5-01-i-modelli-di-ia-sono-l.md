@@ -26,6 +26,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - it:Centro di elaborazione dati
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: Internet nasce come rete senza centro unico, capace di reggere la perdita di qualunque segmento, perché non dipende da un punto solo. I modelli di IA, al contrario, richiedono quantità enormi di dati e calcolo, e questo spinge verso pochi grandi centri con terminali periferici poco autonomi. Secondo l'autore, la concentrazione non è un incidente di percorso ma una conseguenza della struttura stessa, e senza regole tenderà ad aumentare.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.439Z

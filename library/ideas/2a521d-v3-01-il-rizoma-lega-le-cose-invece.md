@@ -22,6 +22,8 @@ image_subjects:
   - en:Rhizome (philosophy)
   - en:A Thousand Plateaus
   - en:Gilles Deleuze
+deep: Pensare alle cose come a un albero porta a cercarne la radice, cioè un punto di partenza che comanda il resto. Il rizoma propone un'altra immagine, in cui ogni elemento si collega a più altri senza un centro che li governi. La congiunzione «e» diventa così uno strumento di pensiero, che sposta l'attenzione dai rapporti di dipendenza alle relazioni tra parti diverse, anche nella poesia.
+deep_from: idea
 image:
   key: 5c22e56941463866859be477.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg
   article: it:Rizoma (filosofia)
+  subject: Rizoma di zenzero
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.446Z

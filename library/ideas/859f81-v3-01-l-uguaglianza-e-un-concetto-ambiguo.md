@@ -22,6 +22,8 @@ quiz:
   a: Perché la parola ha accumulato nel tempo molti significati diversi, spesso in tensione tra loro, e chi discute può usarli senza accorgersene.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Parlare di uguaglianza significa spesso usare una parola che porta con sé più significati insieme. Equilibrio, assenza di differenze, indifferenza verso le differenze e parità di posizione non coincidono: chi ne sceglie uno senza dichiararlo può sembrare d'accordo con l'interlocutore solo a parole. Una discussione sull'uguaglianza richiede quindi di fissare prima quale senso si intende, altrimenti il disaccordo resta nascosto dietro un vocabolario comune."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.391Z

@@ -21,6 +21,8 @@ quiz:
   a: Perché la forma tipica delle spiegazioni, con connettivi e tono sicuro, dà un'impressione di ragionamento anche quando il contenuto è errato.
 image_subjects:
   - en:Chinese room
+deep: "Una risposta sembra fondata quando possiede i segni del ragionamento: connettivi causali, passaggi in fila, un tono fermo. Quando l'interfaccia la presenta come un ragionamento, quei segni pesano ancora di più. Chi legge finisce per fidarsi della forma più che del contenuto, e la sicurezza del tono prende il posto della verifica. Una spiegazione ben costruita può quindi essere sbagliata senza che nulla, in superficie, lo riveli."
+deep_from: idea
 image:
   key: 6edc508bc33459abe5d19249.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.44
     y: 0.27
+  subject: John Searle
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.018Z

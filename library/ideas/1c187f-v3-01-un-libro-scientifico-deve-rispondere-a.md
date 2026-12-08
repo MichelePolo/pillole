@@ -22,6 +22,8 @@ image_subjects:
   - en:Alex Bellos
   - it:Libro
   - en:Popular science
+deep: Prima di mettersi a scrivere, conviene verificare se il libro ha una ragione precisa, perché il mercato è pieno di titoli sullo stesso tema. Alex Bellos trovò la sua risposta nel mestiere del corrispondente estero, che racconta una cultura straniera a chi vive lontano. Applicato alla matematica, quel punto di vista permette di parlarne a chi non la ama, e nasce dal modo di guardarlo.
+deep_from: idea
 image:
   key: 6f3425b6f830612c793572a0.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.57
     y: 0.34
+  subject: Alex Bellos
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.035Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Hayao Miyazaki
   - it:Studio Ghibli
 image_miss: "licenza non ammessa (Public domain): Osamu_Tezuka_1951_Scan10008-2.JPG · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
+deep: Il pubblico popolare non va trattato come qualcuno da proteggere dalla realtà. Per Miyazaki le premesse di una storia vanno seguite fino in fondo, senza effetti che addolciscano l'esito per compiacere chi guarda. Il suo esempio è Tezuka, criticato per aver reso guerra e fascismo più leggeri del dovuto. Un racconto resta onesto solo se accetta di disturbare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.152Z

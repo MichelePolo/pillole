@@ -23,6 +23,8 @@ image_subjects:
   - it:Luigi Cancrini
   - it:Schizofrenia
 image_miss: "voce senza immagine libera: it:Paranoia, e voce senza immagine libera: en:Paranoia · immagine troppo piccola (165 px): Luigi_Cancrini.jpg · it:Schizofrenia: immagine già usata da un'idea della stessa fonte"
+deep: "Riconoscere l'altro come collegato a sé significa accorgersi che le proprie azioni lo toccano, e questo richiede un contenimento che non tutti i bambini ricevono. Dove manca, può formarsi una diffidenza di fondo, il timore che l'altro risponda con ritorsioni. Il legame è utile anche a leggere le crisi: secondo Cancrini, il distacco dalla relazione e l'ingresso in ambienti nuovi, vissuti come minacciosi, possono accompagnare l'esordio delle crisi psicotiche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.857Z

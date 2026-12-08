@@ -21,6 +21,8 @@ quiz:
   a: Serve da punto di partenza per individuare fenomeni che non si adattano ai modelli esistenti e per guidare la ricerca verso nuove scoperte.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una teoria che prevede un oggetto probabilmente inesistente può comunque rendere visibile ciò che altrimenti passerebbe inosservato. Un'anomalia notata grazie a una previsione precisa diventa un dato da confrontare, anche quando la previsione originale viene scartata. Così una tesi speculativa lavora come strumento di misura: serve a costruire il confronto con le osservazioni, più che a descrivere il mondo così com'è."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.729Z

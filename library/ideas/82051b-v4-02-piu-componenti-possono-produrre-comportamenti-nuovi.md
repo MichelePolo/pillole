@@ -22,6 +22,8 @@ image_subjects:
   - en:More is different
   - it:Philip Warren Anderson
   - it:Termodinamica
+deep: Anderson sostiene che, al crescere del numero dei componenti, il sistema non si limita a ingrandire ciò che già c'era. Ciò che emerge richiede concetti che al livello inferiore non esistono. La conseguenza è che conoscere le leggi di ogni elemento non basta a descrivere il tutto. Il rapporto tra meccanica e termodinamica è un caso concreto di questo salto.
+deep_from: idea
 image:
   key: b02d46096f8c9246c56c110d.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg
   article: en:Thermodynamics
   bg: "#ffffff"
+  subject: Motore termico di Carnot
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.261Z

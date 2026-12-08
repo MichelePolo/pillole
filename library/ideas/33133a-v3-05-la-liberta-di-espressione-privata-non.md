@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Libertà accademica
   - it:Libertà di espressione
+deep: Le opinioni politiche espresse come cittadino meritano protezione in gran parte perché non toccano il lavoro scientifico, e un docente non dovrebbe subire conseguenze per quelle idee. Il nodo si crea quando uno studioso parla in pubblico come se la sua competenza valesse anche su argomenti lontani dal proprio campo. Il confine resta aperto e pesa soprattutto dove partecipare al dibattito fa parte del mestiere accademico stesso.
+deep_from: idea
 image:
   key: 29882597ab5242ae607ae37c.webp
   w: 800
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.23
     y: 0.26
+  subject: Eleanor Roosevelt con la Dichiarazione universale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.864Z

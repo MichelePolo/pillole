@@ -24,6 +24,8 @@ image_subjects:
   - en:Sufficiency (sustainability)
   - en:Data center
   - en:Energy efficiency in computing
+deep: "La domanda sul perché viene prima di quella sul come: un'operazione va giudicata per la sua utilità sociale, non solo per il suo costo in risorse. Senza questo passaggio, l'efficienza può rendere perfettamente ottimizzato un apparato che serve a poco. Il criterio, quindi, non è ridurre il rapporto tra input e output, ma chiedersi quali finalità meritino di essere perseguite con quei mezzi."
+deep_from: idea
 image:
   key: 9841f0dc94675e7cb1058e4f.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg
   article: en:Data center
+  subject: Utah Data Center
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.448Z

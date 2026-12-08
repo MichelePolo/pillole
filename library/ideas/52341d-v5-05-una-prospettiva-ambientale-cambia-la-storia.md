@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Environmental history
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: Guardare la storia americana con una prospettiva ambientale spiega perché le case e le città prendessero una forma precisa. Dove il legno era abbondante, le costruzioni erano di legno e prendevano fuoco facilmente. Gli europei stupivano per lo spreco di legno nelle staccionate, mentre in Gran Bretagna si usavano siepi, fossati o muri. Le risorse disponibili plasmano l'abitare e anche i disastri che ne derivano.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.519Z

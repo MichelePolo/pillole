@@ -24,6 +24,8 @@ image_subjects:
   - en:Redis
   - en:Salvatore Sanfilippo
   - en:Large language model
+deep: Se il software si giudica dalle sue idee, rileggere ogni riga perde peso rispetto al progetto. I modelli scrivono codice corretto nel dettaglio ma fanno fatica con le architetture ampie, e il programmatore può verificare il risultato chiedendo come funziona una parte. Migliaia di righe al giorno non si possono rivedere senza sottrarre tempo a decisioni sulla direzione, su nuove ottimizzazioni e sui test.
+deep_from: idea
 image:
   key: ac27161d7f45812347d2992c.webp
   w: 544
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.27
+  subject: Salvatore Sanfilippo
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.115Z

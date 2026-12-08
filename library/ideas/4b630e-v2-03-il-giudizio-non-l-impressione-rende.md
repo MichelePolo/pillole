@@ -24,6 +24,8 @@ image_subjects:
   - en:Stoicism
   - en:Chrysippus
   - en:Determinism
+deep: "La responsabilità si colloca nel punto esatto in cui un'impressione diventa una decisione. Non scegliamo ciò che ci appare, ma decidiamo se darvi credito, ed è lì che il carattere entra in gioco. Anche un cilindro spinto rotola secondo la propria natura: la spinta lo fa muovere, ma la direzione dipende da com'è fatto. Il determinismo non cancella quindi il merito di chi giudica bene."
+deep_from: idea
 image:
   key: c26b231c4fddd93ea1d5d42d.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.42
+  subject: Crisippo di Soli
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.729Z

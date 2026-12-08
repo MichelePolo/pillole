@@ -22,14 +22,9 @@ image_subjects:
   - it:2+5 Missione Hydra
   - it:Fantascienza
   - it:Pietro Francisci
-image:
-  key: e5d57a5ef05bc2e38314d4a1.webp
-  w: 400
-  h: 548
-  credit: Frank R. Paul
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Amazing_stories_192809.jpg
-  article: it:Fantascienza
+deep: Un genere che non trova spazio nelle abitudini produttive resta legato a poche opere isolate, difficili da collegare tra loro. Quando il mercato premia altri filoni, chi cerca storie di astronavi trova pochi precedenti da seguire e poche occasioni per ripetere il modello. Per questo un film come 2+5 missione Hydra appare oggi come un'eccezione da recuperare, più che come l'anello di una catena.
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.717Z

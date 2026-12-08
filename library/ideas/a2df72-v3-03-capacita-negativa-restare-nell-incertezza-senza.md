@@ -22,6 +22,8 @@ image_subjects:
   - en:Negative capability
   - en:Wilfred Bion
   - en:John Keats
+deep: "Il termine di Bion nasce da un'espressione di Keats e indica una capacità poco intuitiva: tollerare il dubbio senza chiuderlo subito in una spiegazione. Si pensa spesso che pensare significhi decidere in fretta che cosa un'esperienza vuol dire. Qui invece il senso è presentato come qualcosa che matura dopo una sosta, e che una traduzione affrettata può bloccare. Vale per chi analizza come per chi crea, perché immagini e parole nuove hanno bisogno di tempo per emergere."
+deep_from: idea
 image:
   key: 672c7e8a0a732810823a38d5.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.56
     y: 0.38
+  subject: John Keats
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.746Z

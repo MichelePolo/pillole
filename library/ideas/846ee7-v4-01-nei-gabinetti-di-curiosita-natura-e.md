@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Wunderkammer
   - en:Cabinet of curiosities
+deep: Oggi separiamo natura, arte e scienza come campi distinti, ma in quelle collezioni questa divisione non esisteva. Il sapere era un unico insieme, e la varietà degli oggetti era il senso della raccolta. Accostare cose lontane serviva a colpire lo sguardo, senza che ogni pezzo dovesse rispondere a una disciplina. Per leggere questi ambienti bisogna togliere la cornice dei saperi moderni e guardarla con il criterio dell'epoca.
+deep_from: idea
 image:
   key: c7c44b6ca462a94d67acb591.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Manfredo_Settala_Wunderkammer_in_Milan.jpg
   article: it:Wunderkammer
+  subject: Wunderkammer di Manfredo Settala
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.250Z

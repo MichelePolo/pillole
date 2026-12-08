@@ -22,6 +22,8 @@ image_subjects:
   - en:Tax evasion
   - it:Evasione fiscale
   - en:Tax avoidance
+deep: Se la stessa somma risparmiata viene destinata a persone povere, la decisione di eludere cambia significato per chi la prende, anche senza variare il guadagno personale. Il dato suggerisce che il costo morale dell'elusione dipenda da chi ne paga le conseguenze. Per questo la questione non si esaurisce nelle aliquote o nel calcolo della convenienza.
+deep_from: idea
 image:
   key: 2ed13d7ae3232fe3c8b27736.webp
   w: 640
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Paiement_euros.jpg
   article: it:Evasione fiscale
+  subject: Alcune monete di euro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.810Z

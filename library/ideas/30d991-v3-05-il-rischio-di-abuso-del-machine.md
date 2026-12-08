@@ -25,6 +25,8 @@ image_subjects:
   - en:Nineteen Eighty-Four
   - it:Totalitarismo
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: "Se modificare un modello è possibile, la questione diventa chi decide quali informazioni togliere. Chi controlla il processo potrebbe eliminare contenuti legittimi e desiderabili, e la correzione si trasformerebbe in censura, propaganda o manipolazione. Il nodo non è tecnico ma politico: occorre stabilire che cosa sia indesiderabile e a chi spetti giudicarlo. Il rischio richiama la cancellazione totale della memoria che Orwell immagina in 1984."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.941Z

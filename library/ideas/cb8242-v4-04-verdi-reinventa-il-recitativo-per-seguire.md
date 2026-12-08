@@ -24,6 +24,8 @@ image_subjects:
   - it:Desdemona
   - it:Giuseppe Verdi
 image_miss: "pagina di disambiguazione: it:Otello (opera) · pagina di disambiguazione: it:Desdemona · it:Giuseppe Verdi: immagine già usata da un'idea della stessa fonte"
+deep: "Se il recitativo si avvicina alla declamazione e arriva al grido, la voce segue il pensiero più che la forma musicale. Lo spettatore non ascolta una successione di numeri chiusi, ma assiste a un crollo che avviene dentro il personaggio. Desdemona, con un linguaggio vocale ricco di interiorità, non fa da spalla: il suo peso drammatico cresce nel terzo e nel quarto atto."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.290Z

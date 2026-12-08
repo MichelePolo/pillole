@@ -22,6 +22,8 @@ image_subjects:
   - it:Igbo (popolo)
   - it:Primogenitura
   - it:Famiglia
+deep: "Il ruolo dell'ada somiglia a un compito che nessuno ha mai formalmente assegnato: accudire, guidare, fare da riferimento. Il rispetto che ne deriva ha un costo, perché lascia poco spazio ai bisogni personali. Il peso comincia presto e si fa sentire nella possibilità di avere una vita propria. Nelle opere di amanze, la protagonista trova invece un abbraccio che la sostiene, e mostra che la cura può includere anche un momento di riposo."
+deep_from: idea
 image:
   key: f108c29d283c57c04bb1e429.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.32
+  subject: Famiglia igbo in abiti tradizionali
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

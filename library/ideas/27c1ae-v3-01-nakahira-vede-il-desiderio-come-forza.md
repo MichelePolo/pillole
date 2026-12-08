@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Kō Nakahira
   - en:Kō Nakahira
+deep: Leggere Nakahira attraverso il desiderio spiega perché film così diversi sembrino appartenere allo stesso mondo. Nel Giappone postbellico, in piena trasformazione, la passione non trova un argine e trascina i personaggi verso la rovina. Questo filo collega gli esordi degli anni Cinquanta alle sperimentazioni degli anni Sessanta, e fa dell'eros la chiave per interpretare l'intera opera più che un tema tra gli altri.
+deep_from: idea
 image:
   key: 13b9f96f85675407cec0f1cf.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.56
     y: 0.5
+  subject: Kō Nakahira
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.806Z

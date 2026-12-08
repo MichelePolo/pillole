@@ -26,6 +26,8 @@ image_subjects:
   - it:Rivoluzione russa
   - en:Ikat
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Quando i laboratori diventano fabbriche con quote e macchine, il lavoro cambia natura anche se il nome resta. I motivi si semplificano e le fibre sintetiche prendono il posto di quelle naturali, ma il passaggio decisivo è un altro: la stampa sostituisce la tintura dei fili. Il prodotto può ancora chiamarsi ikat, pur non avendo più il processo che lo definiva. La parola sopravvive alla tecnica che la rendeva vera."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.629Z

@@ -25,6 +25,8 @@ image_subjects:
   - it:Macchina da scrivere
   - en:Typewriter
 image_miss: "voce inesistente: en:Typing for Love or Money · it:Macchina da scrivere: immagine già usata da un'idea della stessa fonte · en:Typewriter: immagine già usata da un'idea della stessa fonte"
+deep: "Dietro molte pagine celebri c'è un lavoro che le fonti hanno registrato poco. Mogli, madri e figlie battevano i testi senza compenso, incastrando la scrittura tra le faccende e la cura dei figli. La conseguenza è difficile da misurare: quando il lavoro e gli affetti si intrecciano, non è facile stabilire quanto un'opera debba a chi l'ha battuta, e l'omissione si ripete nei documenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.146Z

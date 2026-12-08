@@ -22,6 +22,8 @@ image_subjects:
   - en:Mentorship
   - en:Team
   - en:Management
+deep: Le conoscenze difficili da mettere per iscritto si trasmettono soprattutto a voce e sul lavoro, quindi la compagnia di chi le possiede conta più del materiale studiato. Luu collega la capacità di un manager di attrarre e trattenere persone molto brave alla ricchezza di esperti del gruppo. Un progetto molto stimolante in un ambiente instabile, dove le persone cambiano spesso, può insegnare meno di un team meno affascinante ma pieno di persone da cui imparare.
+deep_from: idea
 image:
   key: 6f76fcd272583fc2adca08ec.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.38
     y: 0.55
+  subject: Sottufficiale dell'esercito americano che insegna il riconoscimento del terreno
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.418Z

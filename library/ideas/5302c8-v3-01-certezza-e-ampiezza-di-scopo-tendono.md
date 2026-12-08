@@ -23,6 +23,8 @@ image_subjects:
   - en:Formal verification
   - en:Symbolic artificial intelligence
 image_miss: "voce senza immagine libera: en:Formal verification, e voce senza immagine libera: it:Verifica formale · voce senza immagine libera: en:Symbolic artificial intelligence, e voce senza immagine libera: it:Intelligenza artificiale simbolica"
+deep: "Floridi avanza una congettura, non una dimostrazione: un sistema con garanzie di correttezza molto forti sarebbe utilizzabile solo su un dominio ristretto e ben formalizzato. Appena l'ambito si allarga a dati non strutturati e reali, la garanzia di assenza di errori perde forza. Il legame è di struttura, e per l'autore non si supera semplicemente con più addestramento o con più ingegneria."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.946Z

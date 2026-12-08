@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Søren Kierkegaard
   - it:Friedrich Nietzsche
+deep: "Kierkegaard descrive l'estetico che lascia un interesse prima che si irrigidisca in obbligo, e la chiama rotazione delle colture. Il dilettante somiglia a questo gesto, ma ne cambia il senso: non cambia interesse per disperazione, né per curare un disagio, bensì per una spinta verso la vitalità. Non fa di un solo interesse il progetto della vita, perché la continua esplorazione è la sua scelta."
+deep_from: idea
 image:
   key: 7502d690d082e254b60a7dfb.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.46
     y: 0.27
+  subject: Friedrich Nietzsche
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.549Z

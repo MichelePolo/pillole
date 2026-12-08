@@ -23,6 +23,8 @@ image_subjects:
   - it:Il Saggiatore
   - it:Galileo Galilei
 image_miss: "pagina di disambiguazione: it:Il Saggiatore · it:Galileo Galilei: immagine già usata da un'idea della stessa fonte"
+deep: "Rinunciare a chiedere che cosa una cosa sia significa cambiare domanda: non più la definizione ultima, ma il modo in cui la cosa funziona. Questo sposta l'attenzione dalla sostanza alle relazioni tra i fenomeni, che si possono osservare e descrivere. Una conoscenza costruita sulle funzioni può essere messa alla prova con l'esperimento, mentre l'essenza, ritenuta irraggiungibile, sfugge a ogni verifica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.904Z

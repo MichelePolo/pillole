@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - it:Ondata di calore
 image_miss: "voce senza immagine libera: it:Ondata di calore, e voce senza immagine libera: en:Dead of Summer (film)"
+deep: Due cifre sulla stessa ondata di calore possono sembrare in contrasto solo perché misurano cose diverse. Un eccesso di decessi registra quanto la mortalità si discosta dalla media recente, senza attribuirne la causa. Una stima attribuibile, invece, costruisce uno scenario con temperature diverse e conta le morti che in quello scenario non ci sarebbero state. Mettere le due quantità una accanto all'altra significa confrontare grandezze che non coincidono.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.652Z

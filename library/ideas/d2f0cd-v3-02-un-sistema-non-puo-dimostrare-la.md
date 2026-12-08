@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:David Hilbert
   - en:Gödel's incompleteness theorems
+deep: Se l'aritmetica non può garantire la propria coerenza, la coerenza di sistemi più forti non può essere dimostrata al loro interno, per la stessa ragione. Il programma di Hilbert puntava a fondare tutta la matematica su una base verificabile dall'interno, e questo risultato ne mostra il limite. La conseguenza è che la garanzia di coerenza richiede un punto di appoggio esterno al sistema che si vuole controllare, e la scelta di tale punto resta aperta.
+deep_from: idea
 image:
   key: 664ff8eefcdb818bb39e2476.webp
   w: 437
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.53
     y: 0.47
+  subject: David Hilbert
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.320Z

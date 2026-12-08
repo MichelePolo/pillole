@@ -22,6 +22,8 @@ image_subjects:
   - en:Quantum dot
   - it:Motore diesel
   - it:Particolato
+deep: "Il dato più concreto è anche il più scomodo: abbattere il particolato a costo di alzare gli ossidi di azoto sposta il problema da una parte all'altra dello scarico. Un additivo che migliora un indicatore e peggiora l'altro non si può valutare con un solo numero. Per questo la questione passa dalla chimica dei punti quantici stessi, più che dalla quantità aggiunta al carburante."
+deep_from: idea
 image:
   key: 184a340d9324e28758b17484.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lumbar_patent_dieselengine.jpg
   article: it:Motore Diesel
+  subject: Brevetto originale del motore Diesel
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.376Z

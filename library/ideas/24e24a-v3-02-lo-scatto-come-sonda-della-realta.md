@@ -24,6 +24,8 @@ image_subjects:
   - it:Ugo Mulas
   - it:Henri Bergson
   - en:The Decisive Moment
+deep: Se lo scatto è un colpo di sonda, la fotografia non insegue l'istante perfetto ma verifica cosa c'è sotto la superficie del mondo. Questa differenza cambia il ruolo del fotografo, che diventa esploratore più che cacciatore. Il legame con Bergson, come lo propone Quintavalle, sposta la questione dalla tecnica alla visione del tempo e della vita, cioè a un impulso che il gesto fotografico lascia emergere.
+deep_from: idea
 image:
   key: 98005d048541c58d0ddd8e21.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.35
+  subject: Henri Bergson
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.945Z

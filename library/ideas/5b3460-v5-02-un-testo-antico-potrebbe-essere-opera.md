@@ -23,6 +23,8 @@ image_subjects:
   - en:Charles Godfrey Leland
   - "en:Aradia: Gospel of the Witches"
   - en:Witchcraft
+deep: Un testo che si presenta come tradizione orale, con un manoscritto ormai perduto alle spalle, è difficile da verificare. Quando gli studiosi scettici pensano che sia stato scritto da Leland, o da lui con Maddalena, il problema non è solo la data ma la fonte stessa. Hutton ipotizza che Maddalena presentasse come storico un lavoro proprio, mentre Leland la pagava per raccogliere folklore. Un compenso per la raccolta rende il materiale dipendente da chi lo raccoglie.
+deep_from: idea
 image:
   key: f91dbc333e10e995b2afdbfd.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.35
+  subject: Charles Godfrey Leland
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.585Z

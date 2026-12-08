@@ -24,6 +24,8 @@ image_subjects:
   - it:Gengis Khan
   - it:Dendrocronologia
   - en:Genghis Khan
+deep: "Il clima entra nella storia come condizione di partenza, non come spiegazione completa. La catena è esplicita: pioggia, erba, animali, cibo, uomini disponibili. Il caso mostra che la fortuna può moltiplicare il talento, ma non dice quanto. Per valutare un condottiero bisogna quindi chiedersi se, con le stesse capacità e un clima diverso, il risultato sarebbe stato altrettanto grande."
+deep_from: idea
 image:
   key: fb37966ad118ca575b93bf2d.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.48
+  subject: Gengis Khan
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.249Z

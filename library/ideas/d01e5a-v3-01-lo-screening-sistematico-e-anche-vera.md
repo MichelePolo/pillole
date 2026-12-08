@@ -22,6 +22,8 @@ image_subjects:
   - it:Artemisinina
   - en:Penicillin
   - it:Prontosil
+deep: "La scoperta viene spesso raccontata come un'intuizione improvvisa, ma molte scoperte nascono dal controllo paziente di una lunga serie di possibilità. L'artemisinina contro la malaria e il prontosil, un antibiotico, mostrano come questo lavoro abbia portato a premi Nobel. Se lo screening fa parte della ricerca, affidarlo a un'AI non sottrae la scienza ai suoi autori: sposta su uno strumento una fase che era già scientifica, e il contributo di quello strumento va valutato come tale."
+deep_from: idea
 image:
   key: 01244fbae1677c98f1416ea7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Artemisinin_skeletal.svg
   article: it:Artemisinina
   bg: "#ffffff"
+  subject: Formula di struttura dell'artemisinina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.642Z

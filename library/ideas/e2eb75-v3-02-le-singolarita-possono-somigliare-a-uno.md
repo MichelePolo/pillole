@@ -23,6 +23,8 @@ image_subjects:
   - en:Jean Leray
   - en:Self-similar solution
 image_miss: "en:Navier–Stokes existence and smoothness: immagine già usata da un'idea della stessa fonte · immagine troppo piccola (279 px): Jean_Leray.jpeg · voce senza immagine libera: en:Self-similar solution"
+deep: "L'autosimilarità offre un'immagine intuitiva della singolarità: il flusso si addensa in un punto restando uguale a sé stesso a ogni scala. Questa intuizione, proposta da Leray nel 1934 per le equazioni di Navier–Stokes, ha guidato molte ricerche. Il risultato degli anni Novanta, che esclude le soluzioni autosimili nella forma semplice, ha chiuso una strada importante. Restano però versioni più deboli, che si ripetono solo a intervalli regolari di scala e tengono aperta la questione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.077Z

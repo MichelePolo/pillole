@@ -20,6 +20,8 @@ quiz:
 image_subjects:
   - en:Benchmark (computing)
 image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png"
+deep: Un benchmark che dichiara insieme ampiezza di competenze e accuratezza quasi perfetta merita diffidenza, perché o il test copre meno di quanto sembri o l'accuratezza non è provata nei casi più difficili. Il suggerimento è valutare il sistema con due misure, per esempio copertura e confidenza, anziché con un solo punteggio. Così il compromesso tra quanto il sistema copre e quanto è affidabile diventa visibile nei numeri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.948Z

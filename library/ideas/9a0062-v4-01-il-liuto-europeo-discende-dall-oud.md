@@ -23,6 +23,8 @@ image_subjects:
   - it:Liuto
   - it:Oud
   - en:Oud
+deep: "Il nome stesso del liuto porta la traccia dell'oud, e la forma dello strumento europeo ne è il discendente diretto. Il legame conta perché sposta l'origine della tradizione: non un'invenzione isolata, ma un passaggio di strumenti e pratiche tra culture. Chi pensa alla musica europea antica come a un percorso chiuso trova qui un'eccezione concreta. La trasformazione avvenuta nel tempo mostra come una forma possa cambiare viaggiando."
+deep_from: idea
 image:
   key: 3f218d2b3603de41a8afa8cc.webp
   w: 336
@@ -31,6 +33,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Renaissance_laute,_Lautenbau_(by_blackbiird,_2006-08-08).jpg
   article: it:Liuto
+  subject: Liuto rinascimentale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.382Z

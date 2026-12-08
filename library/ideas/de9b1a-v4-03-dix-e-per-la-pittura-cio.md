@@ -26,6 +26,8 @@ image_subjects:
   - it:Otto Dix
   - it:Erich Maria Remarque
   - en:Erich Maria Remarque
+deep: Il paragone regge perché entrambi tolgono alla guerra ogni alone eroico e la mostrano nei particolari concreti. Lo sguardo quasi fotografico non cerca di commuovere, e proprio per questo non invecchia come un messaggio datato. Il valore sta nella fedeltà a ciò che la guerra produce negli uomini, non nella qualità estetica delle immagini o delle pagine.
+deep_from: idea
 image:
   key: 1db1683017b3b540530ea3fa.webp
   w: 406
@@ -37,6 +39,8 @@ image:
   focus:
     x: 0.53
     y: 0.18
+  subject: Erich Maria Remarque
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.145Z

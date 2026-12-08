@@ -20,6 +20,8 @@ quiz:
   a: Perché ogni omissione contribuisce al momento storico in cui si vive, e quindi ha conseguenze politiche.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Secondo l'autrice, ciò che una persona fa, omette o tace contribuisce al momento storico in cui vive. Il punto di partenza sono i soldati, spesso collocati in ruoli decisi da altri, ma la stessa logica coinvolge anche chi non combatte. Questa è una tesi dell'autrice e va letta come tale: collega la responsabilità individuale a una critica collettiva della guerra, sostenendo che essere consapevoli del proprio posto nella storia sia già una forma di impegno."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

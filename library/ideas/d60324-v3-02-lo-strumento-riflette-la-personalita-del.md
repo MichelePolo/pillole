@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Walker Evans
   - en:Dorothea Lange
+deep: "Quando una macchina viene usata a lungo, il suo modo di funzionare diventa un modo di guardare. La fotocamera non registra il mondo in modo neutro: porta con sé le scelte di inquadratura e di distanza di chi la impugna. Considerare lo strumento parte del linguaggio fotografico significa riconoscere che ogni immagine dice qualcosa anche di chi l'ha fatta, e che l'attrezzatura non è soltanto un mezzo tecnico."
+deep_from: idea
 image:
   key: 999dd35ad85acc28e740c951.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.34
+  subject: Walker Evans
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.134Z

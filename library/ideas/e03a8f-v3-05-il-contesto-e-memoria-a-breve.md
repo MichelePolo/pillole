@@ -27,6 +27,8 @@ image_subjects:
   - en:Recurrent neural network
   - en:Working memory
 image_miss: "en:Transformer (deep learning architecture): immagine già usata da un'idea della stessa fonte · en:Recurrent neural network: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Working memory"
+deep: La distinzione conta perché cambia ciò che un modello può ritrovare con precisione. Se il contesto resta integro, le parole recenti si possono rileggere quasi come sono state scritte; se finiscono in uno stato compresso, qualche dettaglio si perde per strada e non torna indietro. Chi lavora con questi sistemi deve quindi chiedersi non solo quanto ricordano, ma quale parte di ciò che hanno letto sopravvive davvero nella memoria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.918Z

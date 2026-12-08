@@ -24,6 +24,8 @@ image_subjects:
   - it:Antigone (Sofocle)
   - it:Sofocle
   - it:Autonomia
+deep: "Chi pensa che autonomia voglia dire fare ciò che si vuole trova nel greco una correzione precisa: la legge non è eliminata, è scelta da chi la segue. Il nomos resta, cambia solo chi lo pone. Da qui discende che la fedeltà a una norma propria può costare caro, perché non si può scaricarne il peso su un'autorità esterna quando le cose vanno male."
+deep_from: idea
 image:
   key: f28adcd234ebc335fe042518.webp
   w: 779
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.38
+  subject: Busto di Sofocle
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.358Z

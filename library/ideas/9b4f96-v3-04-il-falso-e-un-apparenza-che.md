@@ -22,6 +22,8 @@ image_subjects:
   - it:Sofista (dialogo)
   - it:Platone
 image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
+deep: "Un'affermazione falsa non parla di nulla: parla del soggetto e gli attribuisce un'attività che non sta svolgendo. Quando Teeteto è seduto, dire che vola sbaglia il predicato, non l'oggetto. Questo sposta l'errore dal rapporto con il vuoto al rapporto tra parole e fatti, e rende il falso qualcosa di ordinario, che si può controllare confrontando ciò che si dice con ciò che accade."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.557Z

@@ -22,6 +22,8 @@ warnings:
   - corpo di 59 parole (60-120)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Le scelte fatte nel primo nucleo finiscono per pesare su tutto ciò che viene dopo, anche quando quel nucleo occupa una frazione minima del sistema finale. Trattarlo come unica occasione significa accettare di buttare via versioni intere prima di fissare le fondamenta, perché correggere un'architettura sbagliata dopo che altri moduli dipendono da essa costa molto più che rifarla adesso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.174Z

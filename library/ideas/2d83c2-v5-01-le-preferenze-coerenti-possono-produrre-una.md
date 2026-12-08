@@ -26,6 +26,8 @@ image_subjects:
   - it:Marie Jean Antoine Nicolas de Caritat, marchese di Condorcet
   - en:Condorcet's paradox
 image_miss: "voce senza immagine libera: it:Paradosso di Condorcet, e voce senza immagine libera: en:Condorcet paradox · voce inesistente: it:Marie Jean Antoine Nicolas de Caritat, marchese di Condorcet · voce senza immagine libera: en:Condorcet paradox, e voce senza immagine libera: it:Paradosso di Condorcet"
+deep: Il ciclo A batte B, B batte C, C batte A mostra che la maggioranza non è una scelta nel senso in cui lo è un singolo voto. Quando si sommano preferenze ordinate, il risultato può non avere un vincitore stabile, anche se ogni elettore ha ragione a ordinare le sue. Chi sostiene che basti far contare i voti per ottenere una volontà collettiva chiara deve fare i conti con questo fatto, che l'aritmetica dei voti non produce sempre un ordine.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.241Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Still Face experiment
   - en:Edward Tronick
 image_miss: "voce inesistente: en:Still Face experiment · voce senza immagine libera: en:Edward Tronick"
+deep: Quando il volto si spegne, il neonato non ha altri modi per chiedere che tornare a essere guardato. Nei bambini più grandi il segnale è meno visibile, ma il bisogno resta lo stesso. Scambiarlo per indipendenza significa non vedere che la sintonia continua a contare anche quando nessuno la nomina.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.158Z

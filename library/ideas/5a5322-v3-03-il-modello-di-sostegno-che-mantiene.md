@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Salvatore Sanfilippo
   - en:Open-source software
+deep: Un'azienda finanzia lo sviluppatore, ma il suo lavoro resta rivolto alla comunità degli utenti e non agli obiettivi commerciali dell'azienda che paga. Il paragone con Robin Hood indica proprio questo trasferimento di risorse verso un bene comune. Secondo l'autore, separare il finanziamento dagli interessi immediati è preferibile a fondare una propria azienda, perché le scelte restano orientate a chi usa il software.
+deep_from: idea
 image:
   key: ac27161d7f45812347d2992c.webp
   w: 544
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.47
     y: 0.27
+  subject: Salvatore Sanfilippo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.145Z

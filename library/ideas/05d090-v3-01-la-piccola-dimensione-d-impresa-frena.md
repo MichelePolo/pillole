@@ -23,6 +23,8 @@ image_subjects:
   - en:Small and medium-sized enterprises
   - it:Produttività
 image_miss: "voce senza immagine libera: it:Piccole e medie imprese, e voce senza immagine libera: en:Small and medium enterprises · voce senza immagine libera: en:Small and medium enterprises, e voce senza immagine libera: it:Piccole e medie imprese · voce senza immagine libera: it:Produttività, e voce senza immagine libera: en:Productivity"
+deep: Il problema italiano non è il numero di imprese, che in rapporto agli abitanti è alto, ma la loro dimensione. Se le imprese con almeno 250 addetti producono il 38,5 per cento del valore aggiunto contro il 47,5 dell'Unione europea, la differenza pesa sulla produttività di tutto il sistema, perché lavoro e capitale restano poco concentrati nelle organizzazioni capaci di scalare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.334Z

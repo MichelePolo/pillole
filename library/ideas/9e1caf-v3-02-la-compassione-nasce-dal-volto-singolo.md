@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Compassione
   - it:Antonio Prete
+deep: Per l'autrice, che riprende Antonio Prete, la compassione non nasce dalla cifra delle vittime ma dal volto di una persona in cui riconoscersi. Il dolore altrui diventa comprensibile quando ritroviamo in esso la radice del nostro. Un singolo volto muove più della statistica. Ne segue che l'arte, lavorando su forma e vicinanza, può raggiungere ciò che la cronaca non tocca.
+deep_from: idea
 image:
   key: 8d7e9cee90f46f3615c8b89b.webp
   w: 400
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.45
+  subject: Antonio Prete
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.957Z

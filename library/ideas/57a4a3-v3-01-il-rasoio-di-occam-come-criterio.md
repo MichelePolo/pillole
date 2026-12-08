@@ -25,6 +25,8 @@ image_subjects:
   - en:Minimum description length
   - en:Overfitting
 image_miss: "immagine troppo piccola (271 px): William_of_Ockham.png · voce senza immagine libera: en:Minimum description length, e voce senza immagine libera: it:Minima lunghezza di descrizione · en:Overfitting: immagine già usata da 3 idee"
+deep: "Nel rasoio di Occam l'apprendimento diventa compressione: il modello che descrive i dati nel modo più breve è quello che tende a funzionare anche su casi nuovi. Ne segue che memorizzare il training set alla perfezione non basta, perché anche la descrizione del modello entra nel conto. Un modello sbagliato può restare utile, come mostrano le distribuzioni a priori bayesiane."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.256Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Indicatore della situazione economica equivalente
   - it:Imposta sul reddito delle persone fisiche
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Due famiglie con lo stesso reddito imponibile possono ritrovarsi con un Isee diverso, perché la deduzione cambia con la fonte di reddito e il numero di percettori. Il problema nasce dalla sovrapposizione: l'Irpef ha già corretto parte di queste differenze, quindi il secondo intervento le conta di nuovo. Ne risulta che la famiglia con più risorse nette può apparire la più povera. Secondo gli autori, il sistema così non corregge le differenze tra contribuenti, le distorce."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.003Z

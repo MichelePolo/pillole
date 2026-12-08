@@ -22,6 +22,8 @@ quiz:
   a: Misurarne la capacità predittiva nell'implementazione reale, perché le condizioni nascoste e i cambiamenti nel tempo possono renderla falsa.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una causa individuata in un esperimento porta con sé le condizioni in cui è stata osservata, e spesso quelle condizioni restano invisibili. Il mondo poi cambia: i concorrenti si muovono, l'economia varia, le abitudini delle persone si spostano, e una regola vera ieri può smettere di funzionare. La conseguenza pratica è che la scoperta iniziale è un'ipotesi da mettere alla prova nell'uso concreto, non un punto d'arrivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.874Z

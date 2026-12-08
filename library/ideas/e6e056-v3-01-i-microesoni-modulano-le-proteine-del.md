@@ -23,6 +23,8 @@ image_subjects:
   - it:Splicing del RNA
   - it:DNA
   - it:Cervello umano
+deep: Un frammento di DNA di poche basi può essere incluso o escluso dal messaggio finale di un gene, e cambiare così la proteina prodotta. Il dettaglio conta perché la differenza sta in una porzione minuscola del processo, non in un gene intero. Nel cervello questo meccanismo sembra pesare più che altrove, e alterazioni già osservate in alcune persone autistiche suggeriscono che abbia conseguenze reali.
+deep_from: idea
 image:
   key: 8ae0497ffc3279a2637ffbb4.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Skull_and_brain_normal_human.svg
   article: it:Cervello (anatomia umana)
+  subject: Cranio e cervello umani
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.307Z

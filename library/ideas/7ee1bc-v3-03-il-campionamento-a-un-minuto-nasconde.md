@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Cache (computing)
   - en:Data center
+deep: "Una media su un minuto distribuisce un evento di pochi secondi su tutta la finestra, e il picco scompare. Nel caso descritto, il segnale che indicava la causa, cioè i server marcati come morti dopo troppi errori, era visibile solo a risoluzione più fine. Il dettaglio cambia la diagnosi: a minuti l'effetto resta senza origine, mentre con dati fini il meccanismo diventa leggibile. Un incidente breve può quindi restare invisibile proprio dove si guarda di più."
+deep_from: idea
 image:
   key: abcabe1b88059bfebf7c37db.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Cache,basic.svg
   article: en:Cache (computing)
+  subject: Schema del funzionamento di una cache
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.262Z

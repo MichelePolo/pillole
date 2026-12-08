@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Rangaku
   - en:Dejima
+deep: Un sapere arrivato da fuori può diventare materia da cui partire, non un modello da copiare. Il rangaku mostra che dipendere da fonti straniere non impedisce di produrre ricerca propria, perché ciò che si studia viene poi rielaborato. Per questo il contatto ristretto con l'Occidente, attraverso un solo porto, non coincide con un ritardo intellettuale.
+deep_from: idea
 image:
   key: 84e9830b9d5607a0dee24746.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.69
     y: 0.37
+  subject: "Shiba Kokan: Giappone, Cina e Occidente"
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.026Z

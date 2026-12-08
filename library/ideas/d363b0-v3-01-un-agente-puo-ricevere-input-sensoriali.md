@@ -25,6 +25,8 @@ image_subjects:
   - it:Microfono
   - en:Microphone
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Un modello che non riceve audio in ingresso può comunque lavorare sul suono, purché gli arrivino numeri da elaborare. Il mondo fisico gli entra così come serie di valori, e il significato di ciò che sente dipende dal codice che scrive per leggerli. La percezione diventa quindi una questione di programmazione: cambiare il codice significa cambiare ciò che l'agente riesce a distinguere attorno a sé."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.486Z

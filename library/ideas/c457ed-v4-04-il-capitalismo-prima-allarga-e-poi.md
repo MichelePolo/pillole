@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Mass tourism
   - it:Resort
+deep: "La dinamica descritta da Granata procede per fasi: prima il mercato si espande e rende accessibile ciò che era riservato, poi si frammenta in segmenti, infine si sposta verso l'alto. Applicata al turismo, produce tre esiti: il sovraffollamento che concentra i visitatori, la dispersione che li spande sul territorio e un turismo esclusivo che rende raro ciò che tutti vogliono. Il resort, in questo quadro, sostituisce il luogo perché non accetta di conviverci."
+deep_from: idea
 image:
   key: b1f639a97b8074d758ff642e.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg
   article: en:Tourism
+  subject: Times Square a New York
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.172Z

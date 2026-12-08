@@ -22,6 +22,8 @@ image_subjects:
   - it:La tragedia dei beni comuni
   - en:Tragedy of the commons
   - it:Garrett Hardin
+deep: Quando una risorsa è aperta a tutti senza regole né diritti chiari, ciascuno ha un vantaggio a sfruttarla di più, mentre il danno si distribuisce su tutti. Per Hardin ne può derivare un eccesso di prelievo che esaurisce la risorsa, anche se ognuno agisce in modo razionale per il proprio interesse. Il problema sta nella struttura della situazione, non nella cattiva volontà.
+deep_from: idea
 image:
   key: 963f5b834c0315960ffe1fd2.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:DARK_CLOUDS_OF_FACTORY_SMOKE_OBSCURE_CLARK_AVENUE_BRIDGE_-_NARA_-_550179.jpg
   article: en:Tragedy of the commons
+  subject: Fumo industriale sopra Clark Avenue
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.697Z

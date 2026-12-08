@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Blu di Prussia
   - en:Prussian blue
+deep: "Il colore non si diffuse grazie a una scoperta artistica, ma per un cambio di costo: quando un pigmento sintetico costa molto meno di quello ricavato dal lapislazzuli, cambia chi può permettersi il blu intenso. Questo significa che la storia dell'arte dipende anche dall'economia dei materiali, non solo dalla tecnica dei pittori. Hokusai e Hiroshige mostrano l'effetto più visibile di questo cambiamento, perché usarono il nuovo pigmento per mari, laghi e cieli."
+deep_from: idea
 image:
   key: 2a6c1c2016726cd9486f897d.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Pigment_Berliner_Blau.JPG
   article: en:Prussian blue
+  subject: Pigmento blu di Prussia
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.087Z

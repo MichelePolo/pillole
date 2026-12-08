@@ -22,6 +22,8 @@ image_subjects:
   - it:Longitudine
   - it:Cronometro marino
   - en:Longitude
+deep: Il problema della longitudine non si risolve con più occhi sul cielo ma con un orologio affidabile, perché misurare dove si è in senso est-ovest equivale a confrontare l'ora locale con l'ora di un luogo noto. Ogni minuto di errore nell'orologio si traduce in una distanza sbagliata, e dopo qualche giorno di navigazione la nave può trovarsi molto lontana dalla rotta stimata. Per questo la precisione del tempo diventa la misura diretta della precisione della posizione.
+deep_from: idea
 image:
   key: f1c89939c5c6c64adadeea24.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Longitude_(PSF).png
   article: it:Longitudine
+  subject: Longitudini terrestri
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.875Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Tardigrado
   - it:Marte (pianeta)
 image_miss: "it:Tardigrado: immagine già usata da un'idea della stessa fonte · licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg"
+deep: Con pochissimo ossigeno il rischio di ossidazione per le strutture cellulari si riduce, e il pericolo si sposta altrove. La dose di radiazione assorbita è ciò che separa gli animali che tornano attivi da quelli che non ce la fanno. Confrontare i fattori significa quindi guardare a ciò che produce danni irreversibili, non a ciò che sembra più ovvio. Per la sopravvivenza su Marte, la radiazione pesa più della scarsità di ossigeno.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.245Z

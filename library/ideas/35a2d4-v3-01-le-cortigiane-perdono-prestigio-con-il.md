@@ -24,6 +24,8 @@ image_subjects:
   - it:Shanghai
   - en:Courtesans in China
   - en:Shanghai
+deep: "Il prestigio di una figura dipende dal sistema di valori che la sostiene. Quando il denaro diventa il criterio principale, la relazione fondata su doni e status perde senso, e con essa il fascino di chi la incarnava. Il caso di Shanghai mostra come un cambiamento economico possa svalutare un ruolo sociale senza cancellarlo: la domanda cresce, ma la figura che prima dava lustro viene sostituita da un'offerta più accessibile."
+deep_from: idea
 image:
   key: f7ece6560d2ba34060c691cd.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg
   article: it:Shanghai
+  subject: Veduta di Lujiazui
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.436Z

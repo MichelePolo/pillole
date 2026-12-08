@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Ludwig Wittgenstein
   - en:Language game (philosophy)
+deep: Un gioco che funziona come un meccanismo ha bisogno di gioco tra le parti, e il gioco linguistico della poesia ne ha bisogno allo stesso modo. Senza regole il linguaggio si sfalda in puro suono; senza margine non si muove. Il significato resta quindi dentro il gioco, come una condizione del suo funzionamento e non come un ostacolo da eliminare.
+deep_from: idea
 image:
   key: 06ac0377a79290e1406e48be.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.54
     y: 0.34
+  subject: Ludwig Wittgenstein
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.890Z

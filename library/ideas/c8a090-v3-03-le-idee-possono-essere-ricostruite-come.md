@@ -23,6 +23,8 @@ image_subjects:
   - en:Plotinus
   - it:Porfirio
   - en:Porphyry (philosopher)
+deep: Pensare la realtà come una successione di potenze cambia il modo di leggere la discesa. Se ogni livello conserva una potenza interna e ne genera una esterna, il passaggio verso il basso non appare come una rottura netta, ma come una graduale perdita di forza. Allo stesso modo il ritorno si presenta come un movimento di raccolta, in cui la sovrabbondanza di potenza riporta le cose verso l'unità.
+deep_from: idea
 image:
   key: 56d2c0b0f5853053b7122203.webp
   w: 569
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.49
     y: 0.49
+  subject: Plotino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.569Z

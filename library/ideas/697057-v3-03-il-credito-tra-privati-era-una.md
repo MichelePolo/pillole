@@ -24,6 +24,8 @@ image_subjects:
   - en:Microcredit
   - it:Notaio
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Se si guarda solo a mercanti e banchieri, il medioevo sembra un'economia lontana dalla vita quotidiana. I registri dei notai e dei tribunali mostrano che la gente comune si prestava denaro anche per somme minime, e che il credito era un modo di tenere insieme i rapporti tra vicini. Leggere quei documenti sposta lo sguardo dalle grandi case commerciali alla rete di debiti che attraversava le città.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.977Z

@@ -20,6 +20,8 @@ quiz:
   a: Offre uno spazio mentale condiviso, nella supervisione e nel confronto tra colleghi, in cui vedere ciò che da solo non si vedrebbe.
 image_subjects:
   - it:Ugo Morelli
+deep: Chi sostiene il lavoro degli altri, come lo psicoterapeuta, non può reggere da solo il peso delle proprie ansie, e la supervisione offre una seconda visuale su ciò che sfugge. Il concetto di terzo analitico descrive proprio questo spazio condiviso. Senza un confronto con i colleghi, il professionista resta chiuso nei propri punti ciechi, e nessuno gli segnala che sta girando in tondo.
+deep_from: idea
 image:
   key: ad8b597afd8810e1153b550d.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   focus:
     x: 0.48
     y: 0.41
+  subject: Ugo Morelli
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.185Z

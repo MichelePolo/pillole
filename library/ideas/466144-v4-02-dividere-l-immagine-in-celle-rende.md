@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:You Only Look Once
   - en:Object detection
+deep: "Ogni cella della griglia prevede posizione, confidenza e classi degli oggetti il cui centro cade al suo interno, e non serve una fase separata di proposta: tutto esce da un'unica passata della rete. Questo rende la rilevazione abbastanza veloce per il tempo reale, ma i riquadri proposti sono pochi, e così forme irregolari o gruppi di oggetti piccoli diventano più difficili da individuare."
+deep_from: idea
 image:
   key: 574d7abc567431d0abe0bca0.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg
   article: en:You Only Look Once
+  subject: Oggetti rilevati su una scrivania
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.970Z

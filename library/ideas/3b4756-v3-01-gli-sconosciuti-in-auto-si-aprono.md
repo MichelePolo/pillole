@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Carpool
   - en:Taxi
+deep: "Il meccanismo cambia il valore della confidenza: chi non rivedrà l'altra persona può dire ciò che con un amico terrebbe per sé, perché non c'è una relazione da proteggere né da mantenere. Ne segue che il monologo non è solo un artificio narrativo, ma un'eco di questa dinamica, con pensieri che escono senza che qualcuno debba riceverli. Ciò che l'autore presenta come tesi resta sua, ma il meccanismo è riconoscibile da chi ha viaggiato accanto a uno sconosciuto."
+deep_from: idea
 image:
   key: f5326e27554c98fe3933bf02.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%22Pool_It%22_Sign_North_of_Vancouver,_Washington,_Was_a_Reminder_That_the_Gasoline_Shortage_Was_Not_over_in_March,_1974_and_Sharing_Rides_Was_a_Good_Idea_03-1974.jpg
   article: en:Carpool
+  subject: Cartello Pool It vicino a Vancouver
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.711Z

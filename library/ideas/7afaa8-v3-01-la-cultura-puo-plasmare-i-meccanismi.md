@@ -24,6 +24,8 @@ image_subjects:
   - en:Anorexia nervosa
   - en:Culture
   - en:Neuroplasticity
+deep: Se la cultura agisse solo sul modo di esprimere un disturbo, le differenze tra società riguarderebbero la superficie dei sintomi. La tesi del deep shaping sostiene invece che il cambiamento arrivi ai meccanismi neurali e informazionali, con effetti graduali e variabili da caso a caso. Poiché il cervello resta plastico e vive in un contesto sociale ricco, un disturbo come l'anoressia potrebbe essere una condizione diversa in culture diverse.
+deep_from: idea
 image:
   key: b50cb09e8875f23e910f1a05.webp
   w: 582
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.44
     y: 0.43
+  subject: Miss A, prima e dopo il trattamento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.270Z

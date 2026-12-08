@@ -24,6 +24,8 @@ image_subjects:
   - en:Palisades Interstate Parkway
   - it:Palisades Interstate Park
   - it:Sistema autostradale
+deep: Un'opera nata per un certo modo di viaggiare può sopravvivere al modo stesso. La strada panoramica pensata negli anni Venti per le sole auto fu costruita dal 1947 e completata nel 1962, e al suo completamento era già fuori tempo rispetto al sistema autostradale nazionale. Le scelte di un'epoca restano nel territorio anche quando le ragioni che le sostenevano sono cadute.
+deep_from: idea
 image:
   key: da692faa35c8973d08d9c434.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Palisades_Interstate_Pkwy.svg
   article: en:Palisades Interstate Parkway
+  subject: Segnale del Palisades Interstate Parkway
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.690Z

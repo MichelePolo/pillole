@@ -22,6 +22,8 @@ image_subjects:
   - en:Dynamo theory
   - en:Magnetohydrodynamics
   - en:Magnetic field
+deep: Ogni stiramento che ripiega le linee del campo non le dissipa, anzi le carica di energia, così il campo cresce proprio grazie a un moto disordinato. Il risultato contraddice l'idea che la turbolenza debba smorzare ciò che tocca. Il campo parte da scale piccole e arriva a occupare l'intero volume, mentre la sua energia si avvicina a quella dei vortici che lo hanno prodotto.
+deep_from: idea
 image:
   key: 489e2a6139ed64559e290656.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Dynamo_Theory_-_Outer_core_convection_and_magnetic_field_generation.svg
   article: en:Dynamo theory
   bg: "#ffffff"
+  subject: Schema della teoria della dinamo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.443Z

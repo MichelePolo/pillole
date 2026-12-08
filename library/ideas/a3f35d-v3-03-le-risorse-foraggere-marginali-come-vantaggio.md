@@ -22,6 +22,8 @@ image_subjects:
   - it:Bovino podolico
   - it:Pascolo
   - en:Podolica
+deep: "Il valore di una razza non dipende sempre dal rendimento per capo. Chi alleva la podolica deve misurarla su ciò che il territorio offre senza costi: dove i pascoli sono magri, la razza riesce a utilizzare risorse che altri sistemi lascerebbero inutilizzate. Ne discende che la convenienza va valutata sul rapporto tra animale e ambiente, e non sulla quantità prodotta da ogni singolo capo. Questo cambia il modo di giudicare un allevamento nei territori marginali."
+deep_from: idea
 image:
   key: f51c391cbfd7f593129222f4.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Toscana_Schafe.jpg
   article: it:Pascolo
+  subject: Pecore in Toscana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.033Z

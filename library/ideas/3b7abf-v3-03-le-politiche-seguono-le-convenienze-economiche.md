@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Electric vehicle
   - en:Paris Agreement
+deep: Una politica che segue il costo di produzione e la domanda di mercato lascia i piani scritti come una cornice formale, più che come causa dei risultati. Se le auto elettriche si diffondono perché diventano più convenienti da comprare e da guidare, un nuovo piano quinquennale aggiunge poco alla curva. Il dato utile diventa allora il costo di produzione, più che il testo del documento ufficiale.
+deep_from: idea
 image:
   key: f1d5bf72665fb943b62fd41a.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg
   article: en:Electric vehicle
+  subject: Tesla Model S in ricarica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.800Z

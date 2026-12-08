@@ -22,6 +22,8 @@ image_subjects:
   - en:65803 Didymos
   - en:Dimorphos
   - en:Asteroid
+deep: Secondo gli esperti citati, la forma a trottola di Didymos e la sua rotazione di circa 2,2 ore spiegherebbero la cresta equatoriale. Le simulazioni mostrano che una rotazione così veloce fa scorrere il materiale dalle latitudini alte verso l'equatore. Nel lungo periodo, questo processo potrebbe staccare parti della superficie e formare piccole lune come Dimorphos, ma resta un'ipotesi che dipende dalla rotazione.
+deep_from: idea
 image:
   key: 3b180c4aea62781cae9e0b17.webp
   w: 725
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Didymos_Hera_1.png
   article: en:65803 Didymos
   bg: "#000000"
+  subject: Asteroide Didymos
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.983Z

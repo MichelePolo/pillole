@@ -23,6 +23,8 @@ image_subjects:
   - en:Concept drift
   - en:Machine learning
   - en:Statistical classification
+deep: "Un modello non invecchia da solo: resta uguale mentre il mondo che misura cambia, come la chiarezza dell'acqua o la composizione delle migrazioni. Dove le soglie sono fissate per legge, uno scarto piccolo nelle prestazioni può produrre effetti concreti. Per questo il controllo non si esaurisce con la consegna del sistema, ma accompagna ogni fase del suo uso."
+deep_from: idea
 image:
   key: 4b8c67fa76dbc2341d0e9713.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Klassierung.svg
   article: it:Classificazione statistica
   bg: "#ffffff"
+  subject: Schema di classificazione statistica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.305Z

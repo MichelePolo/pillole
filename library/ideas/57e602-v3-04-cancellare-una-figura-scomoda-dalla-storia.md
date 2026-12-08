@@ -23,6 +23,8 @@ image_subjects:
   - en:Collective memory
   - en:Memory politics
 image_miss: "it:Ivan Ramljak: immagine già usata da un'idea della stessa fonte · en:Collective memory: immagine già usata da 6 idee · voce senza immagine libera: en:Politics of memory"
+deep: "Quando una figura non trova posto nei libri, nelle strade o nelle statue, il suo ricordo si spegne senza bisogno di una cancellazione esplicita. Il regista chiama questa assenza una seconda uccisione, compiuta dallo Stato attraverso le sue scelte sulla memoria. Il legame con l'identità collettiva è diretto: una comunità si riconosce anche in ciò che decide di ricordare, e il clima politico del momento pesa su quella scelta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

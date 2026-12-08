@@ -24,6 +24,8 @@ image_subjects:
   - en:Regularization (mathematics)
   - en:Dropout (neural networks)
   - en:Deep learning
+deep: Se data augmentation, weight decay e dropout aiutano poco e nessuno è critico da solo, il loro ruolo nella generalizzazione delle reti profonde è ridimensionato. Secondo gli studi citati non sono né necessari né sufficienti. Chi attribuisce la buona generalizzazione a un regolarizzatore esplicito deve fare i conti con questo risultato, e la spiegazione resta da trovare.
+deep_from: idea
 image:
   key: 93ae35d44ccba594ba6e9483.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Regularization.svg
   article: en:Regularization (mathematics)
   bg: "#ffffff"
+  subject: Schema della regolarizzazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.257Z

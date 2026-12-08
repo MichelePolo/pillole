@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Clement Lindley Wragge
   - en:Auckland War Memorial Museum
+deep: "Per Wragge guardare il cielo non era soltanto un'attività scientifica: lo studio degli astri poteva portare la mente oltre ciò che è finito. Scienza e spiritualità non erano due campi separati, e osservare le stelle equivaleva ad avvicinarsi al divino. Lo mostrano anche le sue conferenze, dove immagini e meditazioni convivevano."
+deep_from: idea
 image:
   key: 306bceff8b308928f05844e4.webp
   w: 664
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.55
     y: 0.3
+  subject: Clement Lindley Wragge
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.229Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Core-collapse supernova
   - en:Neutrino
   - en:Supernova
+deep: "Il collasso di una stella massiccia non porta automaticamente all'esplosione: l'onda d'urto deve riprendere vigore, e il rimescolamento negli strati interni potrebbe fornire la spinta che manca. Collegare due fenomeni così vicini nel tempo, il caos prima del collasso e la fase finale dell'esplosione, obbliga a verificarli con lo stesso modello. Finché non succede, il nesso resta una supposizione coerente e non un risultato."
+deep_from: idea
 image:
   key: e39df953548adee55c7d2875.webp
   w: 652
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SN1994D.jpg
   article: en:Supernova
+  subject: Supernova SN 1994D in NGC 4526
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.917Z

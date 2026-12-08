@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Ippocampo
   - en:Hippocampus
+deep: "Se topi privi di ippocampo e quasi senza neocorteccia imparano un labirinto complesso, la memoria dello spazio non dipende da una sola struttura. Resta da capire se i topi normali seguano la stessa strada o se il cervello in sviluppo abbia compensato l'assenza. In entrambi i casi, l'idea che la localizzazione sia distribuita in tutto l'encefalo cambia la domanda: non più dove si trova la mappa, ma come più regioni contribuiscono a costruirla."
+deep_from: idea
 image:
   key: e6f46718675d74da2a850eea.webp
   w: 500
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png
   article: en:Hippocampus
   bg: "#ffffff"
+  subject: Ippocampo nel ventricolo laterale sinistro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.792Z

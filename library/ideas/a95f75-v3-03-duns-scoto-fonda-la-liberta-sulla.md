@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:John Duns Scotus
   - en:Free will in theology
+deep: Secondo l'autore, per Duns Scoto la volontà deve poter andare contro ciò che l'intelletto dichiara giusto, altrimenti non resterebbe base per giudicare un'azione. Solo la volontà si autodetermina, mentre l'intelletto aderisce a ciò che riconosce come vero. Ne segue che chi agisce solo per deduzione merita lode per la sua abilità, non per la sua bontà. Il merito morale nasce quindi dalla libertà della volontà.
+deep_from: idea
 image:
   key: c5cbeb41ee8643c97735f83e.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.21
+  subject: Duns Scoto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.586Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Human immunodeficiency virus 1
   - it:AIDS
   - en:HIV/AIDS
+deep: Se il problema non è tecnico, il ritardo nella lotta all'HIV si misura nelle scelte dei governi e nelle priorità sociali. Secondo Montesarchio, limitarsi a contenere la malattia equivale a rinunciare a sconfiggerla, anche quando la ricerca ha superato le attese. Il tema sposta la responsabilità dai laboratori alle decisioni collettive, e separa ciò che la scienza può fare da ciò che si decide di fare.
+deep_from: idea
 image:
   key: a3b6f3a8c731a42893890a65.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:HIV-SIV-phylogenetic-tree_straight.svg
   article: en:Subtypes of HIV
+  subject: Albero filogenetico di HIV e SIV
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.385Z

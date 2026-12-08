@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Artificial neural network
 image_miss: "en:Artificial neural network: immagine già usata da 4 idee"
+deep: "Per dire quale rotazione sia stata applicata, la rete non può affidarsi a schemi locali semplici: deve collocare teste, nasi e occhi l'uno rispetto all'altro. Il compito non richiede etichette e costa poco da costruire, eppure spinge a formare concetti sugli oggetti. Ne deriva un'idea precisa dell'apprendimento senza supervisione: la struttura della scena diventa il segnale da cui imparare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.171Z

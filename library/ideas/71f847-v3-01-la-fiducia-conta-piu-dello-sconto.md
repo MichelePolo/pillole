@@ -23,6 +23,8 @@ image_subjects:
   - en:Savings account
   - it:Buoni del Tesoro Poliennali
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Chi tiene il denaro fermo sul conto spesso teme il rischio e diffida di banche e mercati, ostacoli che uno sgravio non rimuove. Un incentivo può aprire un conto, ma non convince chi non investe. Il successo dipende da come è costruito il prodotto, con semplicità e canali familiari. I Btp per i piccoli risparmiatori mostrano lo stesso principio: si sono diffusi grazie a un prodotto unico e comprensibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.803Z

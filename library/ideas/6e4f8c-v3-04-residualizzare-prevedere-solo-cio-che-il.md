@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Residual neural network
   - en:Transformer (deep learning architecture)
+deep: "Togliere la componente comune di mercato lascia nei rendimenti individuali solo ciò che il mercato non spiega, e così le previsioni diventano più precise e i dati meno correlati tra loro. Anche i transformer usano una logica affine nelle connessioni residuali: è più semplice apprendere lo scarto rispetto all'identità che l'intera trasformazione. Il filo comune è partire da ciò che è già noto e modellare solo la differenza."
+deep_from: idea
 image:
   key: 65682375d898be3e0054ed38.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
   article: en:Residual neural network
   bg: "#ffffff"
+  subject: Schema di un blocco residuale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.748Z

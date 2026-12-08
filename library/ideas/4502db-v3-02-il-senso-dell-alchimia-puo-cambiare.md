@@ -24,6 +24,8 @@ image_subjects:
   - en:Mutus Liber
   - it:Carl Gustav Jung
   - it:Alchimia
+deep: "Leggere l'alchimia come pratica interiore sposta la domanda: non più che cosa si ottiene dai metalli, ma che cosa accade a chi studia. Jung la trattava come una sorta di yoga per l'uomo occidentale, un modo di conoscere meglio la propria coscienza. Il Mutus Liber, privo di parole, offre spazio a letture opposte, e questo spiega come un testo oscuro possa servire a fini materiali, spirituali o psicologici."
+deep_from: idea
 image:
   key: c114215872214fe0e77f06a3.webp
   w: 330
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.85
     y: 0.09
+  subject: Alchimia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

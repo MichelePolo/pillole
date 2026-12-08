@@ -25,6 +25,8 @@ image_subjects:
   - it:José Carlos Mariátegui
   - en:Indigenismo
 image_miss: "voce inesistente: it:Amauta (rivista) · it:José Carlos Mariátegui: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Indigenismo, e voce senza immagine libera: it:Indigenismo"
+deep: "La critica non riguarda le intenzioni di Sabogal, ma il modo in cui le immagini collocano i popoli indigeni: come soggetti pittoreschi, distanti dalle oppressioni concrete. Un'opera può dichiarare solidarietà e lasciare intatto il quadro sociale che dice di voler cambiare. Quando la rappresentazione diventa un fine in sé, la domanda decisiva diventa se le condizioni di vita di quel gruppo siano migliorate davvero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.222Z

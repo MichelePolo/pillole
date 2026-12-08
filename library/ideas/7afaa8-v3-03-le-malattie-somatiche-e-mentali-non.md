@@ -25,6 +25,8 @@ image_subjects:
   - en:Psychiatry
   - en:Medical psychiatry
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: In medicina somatica il vissuto del paziente e la patologia restano separati, e questa separazione sembra ovvia. Nei disturbi mentali, però, i sintomi sono fatti della stessa sostanza dei pensieri e dei comportamenti, quindi la cultura può plasmarli direttamente. Mancando una patofisiologia definita, il confine tra ciò che è biologico e ciò che è vissuto resta difficile da tracciare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.273Z

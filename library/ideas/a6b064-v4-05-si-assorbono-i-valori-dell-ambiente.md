@@ -22,6 +22,8 @@ image_subjects:
   - it:Ambiente di lavoro
   - en:Workplace
   - it:Lavoro
+deep: Il valore di un ambiente di lavoro non sta solo in quello che produce ma nelle abitudini che lascia. Chi entra in un'organizzazione con una cultura forte tende a cambiare il proprio modo di giudicare le cose, anche quando partiva da posizioni diverse. Lo stesso accade con il primo impiego a tempo pieno, le cui routine restano a lungo anche quando si cambia settore.
+deep_from: idea
 image:
   key: 83f1f05f337d8ff4c2b23f19.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg
   article: it:Lavoro
+  subject: Meccanico di centrale elettrica
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.393Z

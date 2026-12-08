@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Lev Semënovič Vygotskij
   - it:Linguaggio interiore
+deep: "Il pensiero silenzioso non è un'attività solo individuale: la voce che sentiamo dentro ripete parole imparate in un dialogo. Il bambino in età prescolare che si dà istruzioni ad alta voce anticipa ciò che poi diventerà interno, e l'adulto conserva questa origine. Anche quando siamo soli, quindi, il modo in cui ragioniamo porta con sé le relazioni da cui abbiamo imparato a parlare."
+deep_from: idea
 image:
   key: 81e07dd3be0a8f7d86cba8c3.webp
   w: 735
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.45
     y: 0.37
+  subject: Lev Semënovič Vygotskij
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.429Z

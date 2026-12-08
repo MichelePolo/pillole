@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Facial recognition system
   - en:Algorithmic bias
+deep: "Le medie generali nascondono le situazioni peggiori. Se si guarda solo al genere, si perde la differenza tra chi cumula più condizioni di svantaggio e chi ne ha una sola, e l'errore massimo può restare invisibile. Per questo la valutazione va costruita sulle intersezioni, incrociando più caratteristiche insieme: un sistema che sembra equo nel complesso può fallire proprio nei sottogruppi più esposti."
+deep_from: idea
 image:
   key: dd51bfbd0c2e8d4b604afa69.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.6
     y: 0.39
+  subject: Riconoscimento facciale in aeroporto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.645Z

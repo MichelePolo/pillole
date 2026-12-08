@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Ermeneutica
   - en:Hermeneutics
+deep: "Chi studia la vita di una figura del passato non cerca un dato isolato da confermare, e lo stesso vale per chi riflette su una situazione morale intricata. Insistere che ogni ricerca sia una domanda con una risposta finale porta a trattare la comprensione come un sottoprodotto. Riconoscere un altro scopo cambia ciò che conta come risultato: non la chiusura del quesito, ma un quadro più ricco e più fedele ai casi concreti."
+deep_from: idea
 image:
   key: 2d629769dc96e2fdd1eb8d61.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.13
+  subject: Statua di Ermes
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.923Z

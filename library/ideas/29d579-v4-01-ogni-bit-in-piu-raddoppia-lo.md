@@ -22,6 +22,8 @@ image_subjects:
   - en:Key size
   - en:Advanced Encryption Standard
   - en:Brute-force attack
+deep: Se ogni bit raddoppia la fatica, la differenza tra 128 e 256 bit non è il doppio ma un fattore pari a 2 elevato alla centoventottesima potenza. Da qui deriva perché una chiave lunga qualche bit in più cambi davvero la sicurezza, mentre le piccole differenze numeriche nascondono distanze enormi. La scala logaritmica è il modo naturale di misurare la resistenza di un sistema, perché solo così i valori vicini restano confrontabili.
+deep_from: idea
 image:
   key: 3a4ed30db90b4cc89cbe9ef3.webp
   w: 640
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:AES_(Rijndael)_Round_Function.png
   article: en:Advanced Encryption Standard
   bg: "#ffffff"
+  subject: Schema di un round di AES
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.323Z

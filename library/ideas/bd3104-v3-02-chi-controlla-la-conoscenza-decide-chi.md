@@ -22,6 +22,8 @@ quiz:
   a: Perché un sapere nato da un contributo diffuso finisce nelle mani di pochi, trasformandosi in potere economico e tecnologico.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se la conoscenza nasce dal contributo di molti ma i modelli più potenti sono costruiti da pochi soggetti, la proprietà del sapere non coincide con il suo uso. Le domande decisive riguardano chi possiede i dati, chi fissa gli obiettivi e chi paga i costi, non soltanto quanti fondi ci sono. La tesi è che questa concentrazione trasformi un bene diffuso in potere economico, con effetti che vanno oltre la ricerca stessa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.941Z

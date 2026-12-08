@@ -23,6 +23,8 @@ quiz:
   a: Chi prende sul serio le regole, non chi le viola.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Quando l'appartenenza pesa più del merito, la correttezza diventa un costo: chi rispetta le regole può restare ai margini di occasioni e riconoscimenti senza che nessuno lo dichiari apertamente. Per questo la vicenda di Perelman non si esaurisce in una scelta personale. Un ambiente che tollera slealtà e intrighi rende difficile restare dentro la ricerca con le stesse condizioni di partenza."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.218Z

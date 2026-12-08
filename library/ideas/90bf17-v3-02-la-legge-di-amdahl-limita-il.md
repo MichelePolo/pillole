@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Amdahl's law
   - it:Legge di Amdahl
+deep: Rifare il lavoro di sempre con l'IA dà un'accelerazione modesta, perché la parte non accelerata domina il tempo complessivo. È il limite che la legge di Amdahl descrive. Conviene allora scegliere cosa accelerare, puntando su lavori che prima erano troppo costosi da affrontare. Il guadagno dipende interamente da quale parte del lavoro si decide di trasformare, e le cifre generiche di produttività dicono poco.
+deep_from: idea
 image:
   key: 9eb263bdc79dfe733a3c83b5.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:AmdahlsLaw.svg
   article: en:Amdahl's law
   bg: "#ffffff"
+  subject: Grafico della legge di Amdahl
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.615Z

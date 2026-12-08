@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Intuizione (filosofia)
   - it:Percezione
+deep: "Chi riconosce uno sconosciuto come inquietante non sta indovinando: l'impressione arriva già formata, così come vediamo un albero senza costruirlo mentalmente. Da questo parallelo discende che l'intuizione ha un peso razionale e non è un'emozione arbitraria. Lo stesso meccanismo sta dietro al riconoscere una situazione pericolosa o una frode, cioè prima che si formi una spiegazione esplicita."
+deep_from: idea
 image:
   key: 901571e0815f9bc57d2e3794.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.74
     y: 0.49
+  subject: Balestriglia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.896Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Treaty on the Non-Proliferation of Nuclear Weapons
   - it:Trattato di non proliferazione nucleare
+deep: "Trattare le riserve di combustibili fossili come armi di distruzione di massa sposta il problema dal mercato alla diplomazia. Il dilemma del prigioniero spiega perché nessun paese rinuncia da solo: teme che gli altri non lo facciano. Il precedente degli accordi nucleari suggerisce che la fiducia reciproca si può costruire, e che limitare l'offerta alla fonte è più diretto dei meccanismi di mercato del carbonio."
+deep_from: idea
 image:
   key: 71b85276ba6f42adb35d0c2d.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:NPT_parties.svg
   article: en:Treaty on the Non-Proliferation of Nuclear Weapons
+  subject: Adesioni al Trattato di non proliferazione nucleare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.227Z

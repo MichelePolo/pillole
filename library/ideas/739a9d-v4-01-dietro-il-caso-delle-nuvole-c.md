@@ -22,6 +22,8 @@ image_subjects:
   - it:Luke Howard
   - it:Nube
   - en:Cloud atlas
+deep: Howard mostra che il caso apparente nasconde regolarità, purché l'osservazione sia paziente e ripetuta. Le forme principali delle nuvole si distinguono l'una dall'altra come un albero da una collina o da un lago, e questo rende possibile una classificazione. Prima di lui si riteneva impossibile ricavare tipi chiari da un cielo in mutamento.
+deep_from: idea
 image:
   key: fbd805257d28672f3de70bcc.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Nuvola503.jpg
   article: it:Nuvola
+  subject: Nuvola
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.181Z

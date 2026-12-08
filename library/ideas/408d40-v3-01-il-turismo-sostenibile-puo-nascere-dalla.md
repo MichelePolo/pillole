@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Puerto Nariño
   - it:Colombia
+deep: Puerto Nariño mostra che il vantaggio economico può diventare una ragione per conservare la foresta invece di consumarla. La gestione passa dal municipio insieme alle comunità indigene del resguardo Ticoya, e molte guide, piroghe e attività dipendono da famiglie e organizzazioni locali. Per l'autore il modello regge perché la scala resta piccola e distribuita in molti servizi, lontana dai grandi lodge di lusso.
+deep_from: idea
 image:
   key: f263e7c92f6b916f6026f358.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Puerto_Narinno-Amazonas-Colombia.jpg
   article: en:Puerto Nariño
+  subject: Puerto Nariño
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.321Z

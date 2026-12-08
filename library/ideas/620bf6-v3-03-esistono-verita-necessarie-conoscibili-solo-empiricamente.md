@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Gold
   - it:Saul Kripke
+deep: "L'enunciato «l'oro ha numero atomico 79» esprime, secondo questa tesi, una verità necessaria: una sostanza con un altro numero atomico non sarebbe oro. Eppure la si scopre solo con indagini empiriche, quindi nessuna riflessione slegata dall'osservazione basterebbe a trovarla. La necessità legata all'essenza delle cose non coincide così con l'apriorità, cioè con ciò che si sa senza esperienza. Necessità e conoscenza a priori possono separarsi."
+deep_from: idea
 image:
   key: 0c00bea9206353660d6d9d66.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0 de
   page: https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg
   article: en:Gold
+  subject: Cristalli sintetici di oro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.998Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Theodor W. Adorno
   - it:Industria culturale
   - en:Culture industry
+deep: Se si decide che il pubblico è un bambino di undici anni, il risultato non è solo un prodotto più semplice ma un adulto trattato come tale. Adorno riporta le parole di produttori che dicono proprio questo, e il rovesciamento consiste nel fatto che chi semplifica finisce per abbassare chi ascolta. Per l'autore, l'unica risposta possibile è un pensiero critico che resti attivo in modo continuo.
+deep_from: idea
 image:
   key: 1ac990de42283be733c221cd.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.35
     y: 0.19
+  subject: Adorno, Horkheimer e Habermas
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.938Z

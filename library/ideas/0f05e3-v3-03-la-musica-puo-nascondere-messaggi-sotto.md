@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Lully, Lulla, Thou Little Tiny Child
   - it:William Byrd
+deep: "Il meccanismo è quello di un doppio livello: chi ascolta senza contesto sente una ninna nanna, chi conosce la situazione politica coglie un'altra lettura. La dolcezza della melodia lascia emergere una tristezza che il testo non dichiara. Il valore critico dipende dunque dal contesto condiviso tra chi canta e chi ascolta, e non da un'esplicita denuncia."
+deep_from: idea
 image:
   key: 5c834ab9defa56a46777bde0.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.16
     y: 0.58
+  subject: Strage degli innocenti di Cornelis van Haarlem
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

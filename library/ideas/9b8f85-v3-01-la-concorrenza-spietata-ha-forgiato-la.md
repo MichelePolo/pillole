@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Beer
   - it:Birra
+deep: "La guerra dei prezzi tra birrai funzionava come una selezione: chi vendeva sotto costo consumava capitale, e chi resisteva più a lungo restava sul mercato. Il profitto passava in secondo piano rispetto alla possibilità di durare. Secondo Neihart, da questo scontro uscirono i pochi grandi produttori che poi dominarono il settore. Un mercato con poche regole tende a concentrarsi, e la concentrazione è il risultato di una lotta, non di una scelta iniziale."
+deep_from: idea
 image:
   key: e6d50d9b6e3afbeb279258e0.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Jeju_beer_09_(cropped).jpg
   article: en:Beer
+  subject: Spillatura di birra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.407Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Drosophila melanogaster
   - en:Larva
   - en:Neuroscience
+deep: Se uno stimolo si diffonde in molti circuiti, la percezione non può essere assegnata a un'area fissa. Ne segue che una lesione in un punto potrebbe alterare una funzione lontana, perché il percorso passa per le connessioni. Nelle larve, una minaccia simulata come l'attacco di una vespa attiva neuroni in regioni dell'olfatto e dell'apprendimento di ordine superiore.
+deep_from: idea
 image:
   key: 4924598f498a1eecf3c5cb4e.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Eurosta_solidaginis_larva.jpg
   article: en:Larva
+  subject: Larva di Eurosta solidaginis
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

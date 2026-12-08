@@ -24,6 +24,8 @@ image_subjects:
   - en:Dengue fever
   - it:Influenza
 image_miss: "immagine troppo piccola (247 px): Denguerash.JPG · immagine troppo piccola (247 px): Denguerash.JPG · pagina di disambiguazione: it:Influenza"
+deep: Se una parte dei contagi non lascia tracce, le statistiche misurano solo i casi che arrivano a una diagnosi, e un dato ufficiale è quindi una stima incompleta. Anche la febbre e i dolori muscolari, quando compaiono, somigliano a sintomi di altre malattie, e l'errore si somma al silenzio. Per questo i ricercatori ricorrono a metodi statistici, non per inventare numeri, ma per stimare quanti casi sfuggono al conteggio.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.384Z

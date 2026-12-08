@@ -22,6 +22,8 @@ image_subjects:
   - it:Lupo
   - en:Gray wolf
   - it:Cane
+deep: "Il disaccordo sulle tecniche non riguarda il giudizio di fondo: l'ibridazione è considerata dannosa, eppure catture e rimozioni restano difficili da confrontare. Senza misure comparabili di quanto ciascuna riduca davvero gli ibridi, ogni scelta si basa su impressioni. Anche il nodo lessicale conta: se non è chiaro chi sia un ibrido di lupo, ogni programma parte su basi incerte e rende più difficile valutare i risultati nel tempo."
+deep_from: idea
 image:
   key: 881a80b34b7a2acf8591e696.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg
   article: en:Wolf
+  subject: Lupo eurasiatico
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.150Z

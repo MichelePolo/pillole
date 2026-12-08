@@ -24,6 +24,8 @@ image_subjects:
   - it:Ospedale psichiatrico
   - en:Deinstitutionalization
   - it:Antipsicotico
+deep: "La chiusura degli ospedali psichiatrici non ebbe una sola causa. Accanto ai motivi economici, legati ai farmaci meno costosi e al risparmio, pesò la consapevolezza del prezzo pagato dai pazienti: ricoveri forzati, abusi, cure poco efficaci. Il ragionamento mostra che la critica sociale a un'istituzione può nascere dall'esperienza di chi ci è passato, non soltanto da una spinta di bilancio."
+deep_from: idea
 image:
   key: 4c2699fc82f0f18447d6b79a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sant%27Artemio3.jpg
   article: it:Ospedale psichiatrico
+  subject: Viale dell'ospedale psichiatrico
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.849Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Epifania (letteratura)
   - it:James Joyce
   - en:Epiphany (feeling)
+deep: "Nella tradizione l'epifania concentra il senso in un istante, un'immagine che si stacca dal flusso dell'esperienza. La serialità ribalta questo schema e distribuisce l'apparizione nel tempo: il senso si deposita e si sposta attraverso una serie di insistenze. Da questo deriva un effetto preciso: il singolo testo può sembrare povero, perché rinuncia alla sovranità del frammento e alla chiusa che colpisce."
+deep_from: idea
 image:
   key: ff1c15406731c329573211f0.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.56
     y: 0.35
+  subject: James Joyce
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.579Z

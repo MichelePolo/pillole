@@ -27,6 +27,8 @@ image_subjects:
   - en:Video game design
   - it:Videogioco
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Creare un ciclo di gioco nuovo e con una curva di apprendimento ben tarata era un compito da specialisti, e ora la parte tecnica pesa molto meno. Se costruire un gioco funzionante è diventato facile, la scarsità si sposta sulle idee: concetti originali e davvero piacevoli sono ciò che distingue un prodotto dagli altri. Il lavoro più difficile diventa quindi pensare il gioco, più che montarlo."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:27.334Z

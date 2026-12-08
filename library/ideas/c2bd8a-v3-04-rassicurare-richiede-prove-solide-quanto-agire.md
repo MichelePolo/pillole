@@ -21,6 +21,8 @@ quiz:
   a: Solo quando ha potenza statistica adeguata, buona ricostruzione delle esposizioni e dati sanitari di qualità, altrimenti le basi per rassicurare sono deboli.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Chi dice che un rischio è sotto controllo fa un'affermazione tanto impegnativa quanto chi dice che esiste. Una ricerca con poca potenza statistica non rileva eccessi perché fatica a rilevare qualsiasi cosa, e un'esposizione ricostruita male può nascondere proprio il legame che si cerca. Per questo la tranquillità va guadagnata con gli stessi standard di una segnalazione d'allarme, e un risultato negativo solido va detto apertamente anche quando non è quello che la comunità si aspettava.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.159Z

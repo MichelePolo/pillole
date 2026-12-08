@@ -24,6 +24,8 @@ image_subjects:
   - it:Verità
   - it:Significato (linguistica)
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se tutte le credenze di un parlante fissano il significato dei suoi termini, sembrerebbe che tutte debbano essere vere e che alcune inferenze diventino analitiche. La distinzione tra significato ristretto e contenuto largo serve a separare ciò che sta nella testa da ciò che tocca il mondo. Il costo di questa mossa, però, si sposta altrove, e nessuna via è priva di difficoltà.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.734Z

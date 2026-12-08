@@ -23,6 +23,8 @@ image_subjects:
   - it:Causalità
   - en:Mental event
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se i poteri causali di una cosa dipendono dalle sue proprietà intrinseche, due gemelli identici hanno gli stessi poteri e quindi, nella lettura più stretta, anche lo stesso contenuto mentale. Ne segue che un contenuto legato all'ambiente, da solo, non può spiegare il modo in cui un soggetto agisce. Chi difende l'esternismo ribatte che la località causale è compatibile con un'individuazione larga, e quindi l'argomento poggia su una premessa ancora discussa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.696Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Meditazioni (Marco Aurelio)
   - it:Marco Aurelio
   - en:Meditations
+deep: "Il gesto non cambia: cambia la misura con cui lo si compie. Chi rimanda una decisione o liquida una conversazione con fretta tratta quel momento come uno dei tanti, e così ne perde la cura. Pensare all'ultimo atto significa dare peso a ciò che si ha davanti, senza aspettare un tempo migliore che potrebbe non arrivare. Il criterio riguarda la qualità dell'azione, non la sua durata."
+deep_from: idea
 image:
   key: 90c1f5dfb2c064d640e98415.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.22
+  subject: Marco Aurelio
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

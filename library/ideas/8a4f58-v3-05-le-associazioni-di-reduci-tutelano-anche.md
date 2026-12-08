@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Grand Army of the Republic
   - it:Guerra di secessione americana
+deep: "Un'associazione di reduci può essere assistenza e politica insieme: la Grand Army of the Republic, fondata nel 1866, chiedeva sussidi per reduci, vedove e orfani, ma non si fermava lì. Opporsi alla nomina di ex ribelli a incarichi pubblici significava contendere il significato della vittoria e chi dovesse esercitare il potere dopo il conflitto. La sua azione mostra che il welfare per i veterani era anche una questione di rappresentanza politica."
+deep_from: idea
 image:
   key: 54ad677a67c2bdfb7b58d00d.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Grand_Army_of_the_Republic_medal.svg
   article: en:Grand Army of the Republic
+  subject: Medaglia del Grand Army of the Republic
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.005Z

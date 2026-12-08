@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Henri Matisse
   - it:Arte africana
+deep: Una lettura che si ferma alla contaminazione lascia fuori chi ha prodotto le forme e il rapporto di forza in cui sono arrivate in Europa. Se la selezione e la trasformazione restano l'unico tema, il prestito appare come un gesto neutro, mentre va letto alla luce delle gerarchie coloniali. Tenere insieme artista e contesto di potere evita di ridurre le altre tradizioni a materia per l'Occidente.
+deep_from: idea
 image:
   key: 1df88fa36ea63ea838b5f2d5.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:African_culture.jpg
   article: it:Arte africana
+  subject: Oggetti della cultura africana
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.259Z

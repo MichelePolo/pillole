@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Wangari Maathai
   - en:Wangari Maathai
+deep: Secondo Laura Guidi, quando le ragioni di una donna vengono contestate, l'attacco si sposta sulla sua reputazione prima che sul merito. Nel caso di Wangari Maathai a Nairobi, prima fu messa in dubbio la sua onestà, poi la sua vita privata, come se il divorzio bastasse a rendere non credibile la sua parola. Così il progetto contestato resta fuori dalla discussione, e la questione di fondo non viene affrontata.
+deep_from: idea
 image:
   key: f500fd8834b906719c7f5cee.webp
   w: 466
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.47
     y: 0.5
+  subject: Wangari Maathai
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.218Z

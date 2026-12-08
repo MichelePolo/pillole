@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - en:Visual question answering
 image_miss: "voce senza immagine libera: en:Multimodal learning · en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Question answering, e voce senza immagine libera: it:Question answering"
+deep: Aggiungere la visione non richiede di riaddestrare tutto il modello. Un modulo traduce le immagini in un formato leggibile dal linguaggio, mentre i parametri del modello linguistico restano fermi. Così la competenza linguistica e la conoscenza enciclopedica acquisita non vengono sovrascritte, e il sistema può rispondere a domande che richiedono conoscenze generali anche su immagini.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.725Z

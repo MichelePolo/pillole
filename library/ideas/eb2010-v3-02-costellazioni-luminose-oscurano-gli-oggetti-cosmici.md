@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Starlink
   - en:Satellite constellation
+deep: "Il problema non sta nella singola scia, ma nel loro numero: anche satelliti poco luminosi diventano un ostacolo quando sono migliaia. Ne deriva che gli oggetti più deboli, come galassie lontane o asteroidi potenzialmente pericolosi, sono quelli che si perdono per primi. Un'analisi sottoposta a revisione paritaria ha stimato questo effetto, e la sovrapposizione delle scie ai segnali che gli astronomi cercano è il meccanismo concreto del danno."
+deep_from: idea
 image:
   key: 66af9310ab2fc4843e0bc57b.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Starlink_Logo_2024.svg
   article: en:Starlink
+  subject: Logo di Starlink
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.172Z

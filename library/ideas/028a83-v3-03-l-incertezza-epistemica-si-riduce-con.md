@@ -26,6 +26,8 @@ image_subjects:
   - it:Apprendimento automatico
   - it:Dato
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Separare il rumore dei dati dall'ignoranza del modello cambia il modo di spendere le etichette. Il rumore resta anche con più esempi, quindi annotare altri casi rumorosi serve a poco. L'incertezza sui parametri, invece, si riduce man mano che arrivano dati informativi. Un criterio di selezione dovrebbe privilegiare gli esempi che abbassano questa seconda componente, non quelli in cui il modello è in difficoltà per colpa del rumore.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.409Z

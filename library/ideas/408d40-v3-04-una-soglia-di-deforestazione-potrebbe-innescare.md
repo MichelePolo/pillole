@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Amazon rainforest
   - it:Deforestazione
+deep: Una soglia intorno al 20-25% di deforestazione, sommata al riscaldamento globale e agli incendi, può far passare vaste aree dell'Amazzonia a un punto di non ritorno. Non è un interruttore preciso e la questione resta aperta. Oltre certi livelli la foresta potrebbe perdere la capacità di sostenere il proprio ciclo delle piogge e trasformarsi in ecosistemi più secchi. Una stima del 2022 calcolava perso il 13,2% della foresta originaria.
+deep_from: idea
 image:
   key: efabb83e96d8b520b57ab442.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg
   article: en:Amazon rainforest
+  subject: Foresta amazzonica vista dall'alto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.323Z

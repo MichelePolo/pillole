@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Charles Sanders Peirce
   - en:Charles Sanders Peirce
+deep: Per Peirce l'indagine nasce dal disagio del dubbio e finisce quando si raggiunge una credenza stabile. Da qui deriva la sua tesi che la credenza sia l'unico scopo dell'indagine, perché una volta fissata il dubbio cessa. Collegare la fine della ricerca a uno stato di quiete mentale rende chiaro il punto di partenza. Molte teorie successive la discutono, accettandola o respingendola, e il dibattito sullo scopo dell'indagine nasce proprio da qui.
+deep_from: idea
 image:
   key: 6ccc6ac057cd0dadab61a6ce.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.54
     y: 0.35
+  subject: Charles Sanders Peirce
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.921Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Nina Miolane
   - en:Geometric deep learning
 image_miss: "voce inesistente: en:Nina Miolane · voce inesistente: en:Geometric deep learning"
+deep: La differenza tra prevedere e sorvegliare cambia il modo in cui si costruisce la sicurezza. Un sistema osservato solo dopo ogni guasto obbliga a correre dietro agli effetti, mentre una legge permette di anticipare il comportamento, come il calcolo di un ponte prima che venga costruito. Se l'intelligenza obbedisse a regole di questo tipo, la fiducia nelle macchine poggerebbe su una conoscenza verificabile e non sul controllo a posteriori.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.321Z

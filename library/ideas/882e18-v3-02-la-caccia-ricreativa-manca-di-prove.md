@@ -20,6 +20,8 @@ quiz:
   a: Perché la letteratura scientifica disponibile è scarsa e i risultati sono contrastanti, con effetti positivi o negativi a seconda delle situazioni.
 image_subjects:
   - it:Caccia
+deep: "Se la ricerca non ha ancora prove conclusive, il beneficio della caccia per la biodiversità non può essere dato per acquisito. Le review più ampie non indicano un effetto univoco: il segno dipende dalle circostanze. Ne deriva che l'argomento a favore della caccia come strumento di tutela poggia su un'ipotesi plausibile più che su dati solidi. È una tesi dell'autore, da valutare sui risultati disponibili."
+deep_from: idea
 image:
   key: 687c24dd5fa8c3c1d7698e1f.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   focus:
     x: 0.57
     y: 0.32
+  subject: Roy Lupton
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.425Z

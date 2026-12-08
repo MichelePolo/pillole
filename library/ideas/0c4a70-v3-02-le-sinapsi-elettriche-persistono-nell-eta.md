@@ -22,6 +22,8 @@ image_subjects:
   - en:Electrical synapse
   - en:Thalamus
 image_miss: "en:Electrical synapse: immagine già usata da un'idea della stessa fonte · licenza con attribuzione ma senza autore: Brain_chrischan_thalamus.jpg"
+deep: Se le sinapsi elettriche restano negli adulti, la loro presenza non va letta come un residuo dello sviluppo ma come una parte del funzionamento del cervello maturo. Il cambiamento riguarda dunque il modo di interpretare un'osservazione già nota, più che la scoperta di una struttura nuova. Diventa quindi necessario chiedersi quali compiti svolgano queste connessioni in un tessuto che ha completato la sua maturazione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.481Z

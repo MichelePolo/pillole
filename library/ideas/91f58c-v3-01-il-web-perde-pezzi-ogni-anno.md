@@ -24,6 +24,8 @@ image_subjects:
   - it:Internet Archive
   - en:Internet Archive
   - en:Link rot
+deep: La scomparsa delle pagine non lascia un vuoto evidente, perché nessuno vede ciò che manca. Blog, articoli, arte digitale e dati climatici possono sparire quando un sito chiude, e con loro si perde un pezzo di memoria personale e collettiva. Il danno è lento, quindi tende a restare fuori dall'attenzione finché diventa definitivo. Conservare va pensato come un gesto da compiere prima della chiusura, non dopo.
+deep_from: idea
 image:
   key: 87d0fcb554d48894df00d0c3.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Internet_Archive_logo_and_wordmark.svg
   article: it:Internet Archive
+  subject: Logo di Internet Archive
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.411Z

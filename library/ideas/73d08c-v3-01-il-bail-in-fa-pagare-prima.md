@@ -22,6 +22,8 @@ image_subjects:
   - it:Bail-in
   - it:Banca
   - it:Obbligazione (finanza)
+deep: "Ordinare le perdite in questo modo sposta il rischio da chi paga le tasse a chi ha scelto di esporsi. Gli azionisti vengono colpiti per primi, poi i creditori, mentre i depositi fino a centomila euro restano protetti. Il legame con la responsabilità è diretto: chi ha investito nella banca ne sopporta anche il costo, mentre nei salvataggi pubblici quel costo finiva sulla collettività."
+deep_from: idea
 image:
   key: 3d6492d5882009137ee4363c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.54
     y: 0.3
+  subject: Cassiere di banca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.332Z

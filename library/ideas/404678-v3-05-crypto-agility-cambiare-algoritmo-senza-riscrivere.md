@@ -22,6 +22,8 @@ warnings:
   - corpo di 53 parole (60-120)
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un algoritmo che sembra sicuro oggi può dover essere corretto domani, soprattutto quando è recente. Se la sostituzione richiede un progetto di riscrittura, ogni correzione diventa un'emergenza, mentre se è una scelta di configurazione il cambiamento resta ordinario. La differenza si decide in fase di progettazione, quando modificare le scelte costa ancora poco.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.699Z

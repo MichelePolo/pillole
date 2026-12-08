@@ -25,6 +25,8 @@ image_subjects:
   - it:Hayao Miyazaki
   - it:Studio Ghibli
 image_miss: "licenza non ammessa (Copyrighted): Howl's_Moving_Castle_Bluray_snapshot.png · it:Hayao Miyazaki: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Marchio): GhibliLogo.png"
+deep: Il dettaglio quotidiano, il fruscio del vento o il passaggio delle nuvole, dà al disegno una materialità che nessuno spettacolo ottiene da solo. La differenza tra camminare e correre richiede molto lavoro per essere resa vivida nei disegni. Qui il movimento vero nasce dall'osservazione del mondo, e questo conta più dell'effetto che colpisce.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.152Z

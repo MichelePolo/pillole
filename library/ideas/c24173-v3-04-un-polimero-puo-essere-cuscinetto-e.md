@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Perovskite solar cell
 image_miss: "en:Perovskite solar cell: immagine già usata da un'idea della stessa fonte"
+deep: Uno strato intermedio può avere un ruolo attivo oltre a quello di cuscinetto. Nel caso descritto, i gruppi carbossilici, caricati negativamente, respingono gli elettroni e creano una barriera di campo che riduce la ricombinazione all'interfaccia e facilita l'estrazione delle lacune. La superficie chimica del materiale incide sul funzionamento tanto quanto la sua struttura fisica. Il polimero, insomma, può proteggere la cella senza ostacolare il flusso di carica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.295Z

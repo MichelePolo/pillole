@@ -24,6 +24,8 @@ image_subjects:
   - en:Eyal Weizman
   - it:Architettura
   - en:Forensic architecture
+deep: "Se ogni manufatto porta con sé un obiettivo, anche una strada o un muro che sembrano puramente tecnici vanno letti chiedendosi per chi siano stati pensati. Ne discende che la responsabilità non si ferma a chi commissiona: chi disegna risponde anche degli effetti di ciò che produce. Ricondurre le forme urbane a scelte precise rende visibile un potere che altrimenti passa per neutralità tecnica."
+deep_from: idea
 image:
   key: ccbef9811e7e2e8fdcc1c4a3.webp
   w: 700
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.4
     y: 0.4
+  subject: Eyal Weizman
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.672Z

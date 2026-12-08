@@ -23,6 +23,8 @@ image_subjects:
   - en:Dependency hell
   - en:Software bloat
 image_miss: "voce senza immagine libera: en:Dependency hell · voce senza immagine libera: en:Software bloat, e voce senza immagine libera: it:Software bloat"
+deep: "Ogni dipendenza sembra un piccolo acquisto, ma il costo si paga nel tempo, quando qualcosa si rompe in un punto che nessuno ha scelto direttamente. Chi aggiunge una libreria porta con sé il suo codice, con i suoi aggiornamenti e i suoi guasti. La questione riguarda la somma delle scelte, non il singolo pacchetto: il problema non è usare librerie, ma lasciarne crescere il numero senza controllo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.955Z

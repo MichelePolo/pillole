@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Poincaré conjecture
   - en:Henri Poincaré
+deep: La domanda di Poincaré riguarda uno spazio chiuso in cui ogni anello si può stringere in un punto, e chiede se quello spazio sia necessariamente una sfera. Le dimensioni più alte cedettero prima perché, lì, gli strumenti che sciolgono gli intrecci hanno più spazio per agire. La dimensione tre è troppo stretta per quegli strumenti e troppo ricca per i metodi che funzionano sulle superfici.
+deep_from: idea
 image:
   key: b6301b2e4e724e0136ddc928.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.45
     y: 0.36
+  subject: Henri Poincaré
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.217Z

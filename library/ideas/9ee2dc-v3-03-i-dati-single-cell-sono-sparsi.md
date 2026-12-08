@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Single-cell sequencing
 image_miss: "voce senza immagine libera: en:Single-cell sequencing"
+deep: "Nei dati di RNA a singola cellula molti valori risultano zero, e in parte non riflettono l'espressione reale del gene: dipendono da limiti tecnici come la bassa cattura dell'RNA o la profondità di sequenziamento. Secondo l'autrice, i metodi statistici tradizionali di imputazione sono inadeguati perché trattano ogni zero come un dato mancante. Il problema vero è distinguere gli zeri che indicano un'assenza reale da quelli prodotti dalla tecnica."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.462Z

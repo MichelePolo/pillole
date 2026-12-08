@@ -24,6 +24,8 @@ image_subjects:
   - en:Backpropagation
   - en:Geoffrey Hinton
   - it:Geoffrey Hinton
+deep: Senza un metodo per distribuire l'errore sui pesi, le reti neurali profonde restano strutture difficili da addestrare in pratica. La backpropagation, co-inventata da Hinton, risolve proprio questo passaggio. Da essa derivano sistemi molto diversi tra loro, come i modelli linguistici e i programmi che giocano a Go, e il premio riconosce un'idea nata lontano dalla fisica.
+deep_from: idea
 image:
   key: fea0356ac32eb3f0df498abc.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.57
     y: 0.37
+  subject: Geoffrey Hinton
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.466Z

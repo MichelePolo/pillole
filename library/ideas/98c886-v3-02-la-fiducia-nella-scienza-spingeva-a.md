@@ -24,6 +24,8 @@ image_subjects:
   - it:Unione Sovietica
   - it:Natalia Konradova
 image_miss: "it:Unione Sovietica: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Natalia Konradova"
+deep: "Qui la fiducia nel progresso non è una cornice esterna alla ricerca, ma ne è la condizione: fenomeni incerti potevano entrare nei laboratori perché la razionalità tecnica era il terreno comune dello Stato. Un'istituzione che fa della scienza il proprio fondamento tende a non vedere alternative alla ragione tecnica, e quindi a tollerare anche ciò che è dubbio. La questione riguarda il rapporto tra potere e sapere più che la qualità dei singoli esperimenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.587Z

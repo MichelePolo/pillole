@@ -23,6 +23,8 @@ image_subjects:
   - en:Salvatore Sanfilippo
   - it:Open source
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Quando un progetto cresce, le richieste di chi lo usa tendono a occupare lo spazio che prima era dedicato alla sperimentazione. Mantenere diventa più urgente che creare, e la stessa attività cambia significato senza cambiare forma. Il rischio è che la fatica aumenti mentre il gusto originale si indebolisce. Capire se si lavora per il piacere del fare o per le aspettative degli altri è il primo passo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.419Z

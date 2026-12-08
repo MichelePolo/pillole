@@ -24,6 +24,8 @@ image_subjects:
   - it:Fulmine
   - it:Etruschi
   - it:Lucio Anneo Seneca
+deep: "La differenza tra le due spiegazioni non riguarda solo il fenomeno ma il modo di leggerlo: se il fulmine è un segno degli dèi, chi osserva un temporale cerca un significato e non una causa, e la divinazione diventa una pratica di interpretazione. Oggi diamo per scontata la spiegazione fisica, ma per secoli la stessa scarica poteva diventare una domanda rivolta al cielo."
+deep_from: idea
 image:
   key: be24689bd32ebb7ee6cb59cd.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:004_2018_05_14_Extremes_Wetter.jpg
   article: it:Fulmine
+  subject: Fulmine che colpisce un conifero
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.519Z

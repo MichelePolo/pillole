@@ -21,6 +21,8 @@ image_subjects:
   - it:Fobos (luna)
   - en:Phobos (moon)
   - en:Deimos (moon)
+deep: Trovare frammenti di Marte su una luna non dice da solo come quella luna sia nata. Il materiale può essere arrivato molto dopo la formazione, depositato da un asteroide catturato che lo ha accumulato nel tempo. Ne consegue che la superficie registra due storie insieme, quella della costruzione e quella degli arrivi successivi. Per attribuire ogni frammento alla fase giusta serve un confronto con altri indizi, non una sola scoperta.
+deep_from: idea
 image:
   key: fb66e4ceedf462604453a50b.webp
   w: 630
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:NASA-Deimos-MarsMoon-20090221.jpg
   article: en:Deimos (moon)
   bg: "#020201"
+  subject: Deimos, luna di Marte
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.200Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Hot Jupiter
   - en:Planetary migration
   - en:Protoplanetary disk
+deep: "Se i giganti si fossero formati dove sono oggi, il ghiaccio necessario alla loro crescita non sarebbe bastato, e il problema diventa spiegare come abbiano raggiunto la posizione attuale. La migrazione verso l'interno rovescia la domanda: non ci si chiede più dove si sono formati, ma come hanno viaggiato. Le inclinazioni tra le orbite funzionano da discriminante tra i due scenari, perché un percorso tranquillo nel disco lascia i pianeti quasi complanari."
+deep_from: idea
 image:
   key: ec9ffd83f2d8420adae9ee95.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_an_ultra-hot_Jupiter_transiting_its_star.jpg
   article: en:Hot Jupiter
+  subject: Pianeta gioviano caldo davanti alla sua stella
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

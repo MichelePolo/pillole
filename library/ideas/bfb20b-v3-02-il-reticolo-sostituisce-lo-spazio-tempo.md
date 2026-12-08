@@ -26,6 +26,8 @@ image_subjects:
   - en:Lattice QCD
   - en:Lattice gauge theory
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Sostituire lo spazio continuo con una griglia significa trasformare un insieme infinito di punti in un numero finito, cosa che rende possibili i calcoli al computer. Il vantaggio si vede già nello studio dell'interazione forte e nella stima della massa del protone. Il passo successivo, però, non è semplice: ogni nuova particella e ogni nuova interazione richiedono una discretizzazione propria, e i problemi che emergono vanno affrontati uno alla volta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.232Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Algorithmic bias
   - en:Software bug
   - en:ChatGPT
+deep: Negare il bias come se fosse un errore accettabile significa applicare all'IA un metro che nessuno userebbe per un programma di calcolo. Se un foglio di calcolo sommasse in modo sistematicamente sbagliato, nessuno parlerebbe di scelta statistica. L'origine statistica spiega come nasce il difetto, ma non lo rende meno difettoso. Trattarlo come bug significa cercare test, misure e correzioni, come per ogni altro software difettoso.
+deep_from: idea
 image:
   key: baff511bc14ce8b225be3e5d.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
   article: en:ChatGPT
+  subject: Logo di OpenAI
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.653Z

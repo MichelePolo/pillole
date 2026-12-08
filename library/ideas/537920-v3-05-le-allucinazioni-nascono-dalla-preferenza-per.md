@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Hallucination (artificial intelligence)
 image_miss: "formato non gestito (video/webm): Photoreal-train.webm"
+deep: Per il modello, una risposta dal tono sicuro è più probabile di un'ammissione di ignoranza, soprattutto se nei dati di addestramento il «non lo so» compare di rado. Il fenomeno nasce quindi dal modo in cui il modello è costruito, non da un guasto occasionale. Chiamare la confabulazione il prezzo della fluidità significa dire che i due aspetti non si separano facilmente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:48.018Z

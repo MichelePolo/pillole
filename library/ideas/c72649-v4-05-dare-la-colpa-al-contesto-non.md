@@ -23,6 +23,8 @@ warnings:
 image_subjects:
   - en:Riggs v. Palmer
   - en:Ronald Dworkin
+deep: "Nessun regolamento prevede ogni situazione, e davanti a un caso nuovo qualcosa deve guidare la decisione oltre la lettera della norma. Nel diritto questo qualcosa sono i principi, che possono portare a un esito anche in assenza di una regola esplicita. Nello sport accade lo stesso: un arbitro può sanzionare un gesto non vietato se consentirlo snaturerebbe la partita. Le regole scritte non esauriscono ciò che il gioco richiede."
+deep_from: idea
 image:
   key: c25eeddc5d0acf6652b09e7f.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.33
+  subject: Ronald Dworkin
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.228Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Pedant
   - it:Pedanteria
   - en:Pedantry
+deep: "Il pedante resta una figura di fastidio perché mette il sapere in mostra come un titolo da far valere. Col tempo il significato si è ristretto: oggi si pensa soprattutto alla pignoleria grammaticale, mentre un tempo la parola comprendeva anche immoralità e incompetenza. Il tratto che unisce i pedanti di ogni epoca è la presunzione di sapere tutto, che attira su di loro sospetto e derisione."
+deep_from: idea
 image:
   key: 08fe2352ee027fb6d6bcea9c.webp
   w: 512
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_Pedant_by_Thomas_Rowlandson.jpg
   article: en:Pedantry
+  subject: Il pedante di Thomas Rowlandson
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.589Z

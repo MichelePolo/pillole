@@ -22,6 +22,8 @@ image_subjects:
   - en:Meditations
   - en:Marcus Aurelius
   - en:Stoicism
+deep: "Il paragone con le membra regge finché si pensa a un organismo unico: un piede che morde una mano sarebbe un guasto, non una scelta. Da qui la forza dell'argomento, che colloca il conflitto tra persone fuori dall'ordine naturale. Chi sostiene che l'ostilità sia un istinto dovrebbe spiegare perché le parti di un corpo non si fanno la guerra."
+deep_from: idea
 image:
   key: d12a13566b7ae1b5b2d59ea9.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.47
     y: 0.24
+  subject: Busto di Marco Aurelio
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:49.358Z

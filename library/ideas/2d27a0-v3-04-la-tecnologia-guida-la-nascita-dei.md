@@ -25,6 +25,8 @@ image_subjects:
   - it:Jimi Hendrix
   - en:Jimi Hendrix
   - it:Chitarra elettrica
+deep: Collegare il genere musicale a uno strumento sposta la nascita di uno stile dalla testa dell'artista al suo banco di lavoro. Prima di Hendrix, la distorsione della chitarra elettrica non era un suono disponibile; senza quel mezzo, il linguaggio che ne è nato non si poteva neppure formulare. Lo stesso accade con i sintetizzatori e i campionatori, che permettono di costruire brani con strumenti che non esistevano per chi li ha preceduti.
+deep_from: idea
 image:
   key: 322ba44884a0393f063727d1.webp
   w: 800
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.61
     y: 0.28
+  subject: Jimi Hendrix
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.036Z

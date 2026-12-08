@@ -24,6 +24,8 @@ image_subjects:
   - en:Wayne C. Booth
   - it:Flusso di coscienza
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Quando la pagina entra nella testa di un personaggio, il lettore tende a vedere le cose con i suoi occhi. Per Wayne Booth questa vicinanza può erodere la distanza necessaria a giudicare il narratore in modo diverso. Si tratta di una tesi sull'effetto della tecnica, da considerare caso per caso e non come legge valida per ogni testo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.957Z

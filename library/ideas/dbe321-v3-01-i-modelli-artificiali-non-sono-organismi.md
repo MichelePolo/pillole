@@ -22,6 +22,8 @@ quiz:
   a: Perché non condividono la storia evolutiva comune che rende utili gli organismi biologici come modelli per l'uomo.
 image_subjects:
   - en:Model organism
+deep: Una rete neurale usata come modello computazionale resta uno strumento di calcolo, e il suo valore non dipende dalla somiglianza con un animale. Trattarla come organismo modello farebbe credere che il lavoro sugli animali si possa sostituire con un programma informatico, con conseguenze concrete su finanziamenti e scelte di ricerca. Per questo la parola andrebbe riservata ai sistemi biologici.
+deep_from: idea
 image:
   key: 50fd2208706db57410d7756e.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Research_Organism.png
   article: en:Model organism
   bg: "#ffffff"
+  subject: Organismo modello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.938Z

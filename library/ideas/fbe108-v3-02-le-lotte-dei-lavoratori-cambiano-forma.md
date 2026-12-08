@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Barbara Kopple
   - en:Barbara Kopple
+deep: "La distinzione tra le richieste dei lavoratori e i mezzi per ottenerle spiega perché un film sul lavoro di decenni fa possa parlare ancora al presente. Quando i sindacati cambiano strumenti e la repressione passa dalle forze dell'ordine invece che dalle armi private, il conflitto resta riconoscibile nei suoi termini essenziali: sicurezza, rispetto, salario. Così la storia del lavoro appare meno come una successione di rivendicazioni nuove e più come una stessa domanda posta con mezzi diversi."
+deep_from: idea
 image:
   key: 49fa14ff3d15e806db2c55c7.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.48
     y: 0.32
+  subject: Barbara Kopple
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.351Z

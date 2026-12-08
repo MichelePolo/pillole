@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Lavoro di cura
   - en:Care work
+deep: Il lavoro di cura sostiene ogni altra attività, ma resta invisibile ai conti perché non genera vendite. Quando lo si riorganizza secondo la logica del mercato, il rischio è che a sparire sia la qualità della vita, non solo qualche voce di costo. Questo spiega perché l'educazione, l'assistenza a chi è malato o anziano e il lavoro domestico vengano spesso ridotti al minimo nelle scelte di investimento. Ciò che non rende denaro diretto è destinato a essere sacrificato, anche quando tiene in piedi la vita di tutti.
+deep_from: idea
 image:
   key: e83fd60dbe17ef562f503faa.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.37
+  subject: Domestica che tiene in braccio un bambino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.121Z

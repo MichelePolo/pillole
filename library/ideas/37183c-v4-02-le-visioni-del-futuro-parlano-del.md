@@ -22,6 +22,8 @@ image_subjects:
   - en:1999 A.D.
   - it:Utopia
   - en:Futurology
+deep: "Un'utopia rivela soprattutto le ansie di chi la scrive: la casa isolata, che sembra una colonia spaziale, dice più dell'epoca che del futuro. Il rapporto tra lavoro e famiglia, con il padre che lavora pochi giorni e la madre che dipinge, riflette un'idea di benessere del suo tempo. Quando il domani diventa passato, queste immagini formano un archivio di speranze e timori, utile a capire che cosa si desiderava e che cosa si temeva."
+deep_from: idea
 image:
   key: 9f9428718e5980eded433108.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_(Biblioth%C3%A8que_Nationale_de_France).jpg
   article: it:Utopia
+  subject: Mappa dell'isola di Utopia
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Scintillator
   - en:Rare-earth element
   - en:Glass
+deep: "Il compromesso pesa sulla scelta dei materiali: chi cerca solo l'assorbimento rischia di ottenere un corpo che non restituisce abbastanza luce. Vale la pena notare che il vetro, pur con una resa più bassa, mantiene vantaggi pratici come il costo contenuto e la facilità di lavorazione, quindi la resa non decide da sola."
+deep_from: idea
 image:
   key: ffcd2dd4bea8561a9b7975fa.webp
   w: 600
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.45
     y: 0.54
+  subject: Minerale di terre rare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.945Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Razionalismo
   - it:Empirismo
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Dire che la deduzione estende l'intuizione significa che il ragionamento non produce verità nuove dal nulla: dipende da ciò che è già evidente. Il carattere a priori di queste conoscenze spiega perché la loro giustificazione non passi dai sensi. Poiché quasi tutti i razionalisti e gli empiristi accettano questo quadro, la divergenza tra le due scuole va cercata altrove."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.368Z

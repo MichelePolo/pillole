@@ -23,6 +23,8 @@ image_subjects:
   - it:Derealizzazione
   - it:Epistemologia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un'esperienza può essere vivida e tuttavia non sembrare una finestra sul reale. La derealizzazione mostra che la qualità fenomenica non basta a garantire la forza conoscitiva: conta il modo in cui la mente afferra il contenuto. Ne segue che la potenza di un'intuizione non va cercata in una presunta facoltà speciale, ma nell'atteggiamento con cui si ritiene vero ciò che appare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.897Z

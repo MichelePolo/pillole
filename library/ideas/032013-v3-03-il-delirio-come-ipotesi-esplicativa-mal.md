@@ -24,6 +24,8 @@ image_subjects:
   - it:Delirio (psichiatria)
   - it:Lisa Bortolotti
   - it:Percezione
+deep: Il meccanismo descritto ha due passaggi, e il secondo è quello che rende il delirio stabile. Un'esperienza insolita, come non sentire più familiare il volto di una persona cara, chiede una spiegazione. Se la mente sceglie l'ipotesi che tiene insieme i dati, anche a costo di renderla poco credibile, il delirio nasce per una ragione quasi logica. Il problema è che lo stesso difetto impedisce poi di abbandonarlo davanti alle prove contrarie.
+deep_from: idea
 image:
   key: 901571e0815f9bc57d2e3794.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.74
     y: 0.49
+  subject: Balestriglia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.058Z

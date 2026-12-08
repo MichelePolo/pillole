@@ -25,6 +25,8 @@ image_subjects:
   - en:Right to be forgotten
   - en:Data erasure
 image_miss: "voce senza immagine libera: en:Right to be forgotten, e voce senza immagine libera: it:Diritto all'oblio · voce senza immagine libera: en:Data erasure"
+deep: "Un'informazione può sparire in due modi: si cancella il contenuto, oppure lo si rende irraggiungibile lasciandolo dov'è. Il secondo gesto costa meno e si può annullare con poca fatica, quindi resta adatto a rimozioni provvisorie. Cancellare è più oneroso e non si torna indietro. Confondere i due piani porta a credere che una barriera d'accesso equivalga alla scomparsa del dato, mentre le conseguenze tecniche e pratiche sono molto diverse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.939Z

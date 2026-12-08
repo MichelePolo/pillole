@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:The Laughing Record
   - it:Risata
+deep: Non si sa se le risate fossero previste o se un errore le abbia lasciate nel disco, e questa incertezza pesa poco sul successo. Conta piuttosto che la comicità, una volta registrata, non dipende più dalle intenzioni di chi l'ha prodotta. Ciò che conquista il pubblico è la reazione che suscita, e le imitazioni successive mostrano quanto quella reazione potesse essere replicata.
+deep_from: idea
 image:
   key: 05b951165dd0c09fe3c60463.webp
   w: 784
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.67
     y: 0.21
+  subject: Due persone che ridono
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.763Z

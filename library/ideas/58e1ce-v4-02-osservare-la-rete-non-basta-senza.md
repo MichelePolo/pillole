@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Smart grid
   - en:Electricity distribution
+deep: "Rendere la rete più visibile con misure migliori, stime dello stato e previsioni serve, ma da sola non cambia nulla. Il gestore deve avere anche modi concreti per influire sullo stato della rete, perché un'informazione che non si può usare resta un dato inerte. Il controllo non coincide solo con l'intervento in tempo reale: comprende anche la scelta tra flessibilità, automazione e soluzioni di pianificazione alternative. Conoscere la rete e poterla governare sono requisiti distinti."
+deep_from: idea
 image:
   key: 419f94cf0ad4724a117dfdd7.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Electricity_pylons,_Ukraine_62.jpg
   article: en:Electric power distribution
+  subject: Elettrodotti in Ucraina
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

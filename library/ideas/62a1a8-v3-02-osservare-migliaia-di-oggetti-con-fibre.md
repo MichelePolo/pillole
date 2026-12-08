@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:4MOST
   - it:Fibra ottica
+deep: "Far arrivare la luce di molte sorgenti agli spettrografi nello stesso momento cambia il tipo di domanda che si può porre. Con oltre duemila oggetti osservati insieme, il lavoro non procede caso per caso ma per insiemi numerosi. Il vantaggio è quantitativo: un catalogo più ampio nello stesso tempo di osservazione rende possibili le grandi survey, che studiano popolazioni di oggetti invece di singole eccezioni."
+deep_from: idea
 image:
   key: b2ca2dc9f18cb5a439c00098.webp
   w: 350
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg
   article: it:Fibra ottica
+  subject: Fibre ottiche
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.073Z

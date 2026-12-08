@@ -25,6 +25,8 @@ image_subjects:
   - en:Large language model
   - en:GPT-3
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Apprendere pochi parametri continui da aggiungere all'input lascia intatto il modello, che resta congelato, e quindi si allena solo una piccola parte. Con modelli grandi e pochi dati questa strada può reggere il confronto con il riaddestramento completo. La conseguenza pratica è che un unico modello di base può affiancarsi a tanti piccoli moduli, ciascuno dedicato a un compito diverso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.871Z

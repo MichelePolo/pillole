@@ -25,6 +25,8 @@ image_subjects:
   - en:Edward Yang
   - en:Shinji Sōmai
 image_miss: "voce senza immagine libera: en:A Brighter Summer Day, e licenza non ammessa (Copyrighted): A_brighter_summer_day.png · immagine troppo piccola (237 px): 第31屆金馬「最佳原著劇本獎」得主楊德昌.jpg · voce senza immagine libera: en:Shinji Sōmai"
+deep: Il confronto con la morte, in questi film, è affidato ai bambini perché gli adulti non riescono ad affrontarlo. Il fatto che i piccoli debbano cavarsela da soli rende visibile un limite degli adulti senza bisogno di dichiararlo. Il tono resta quotidiano, accanto alla scuola e ai giochi, e questo fa pensare che la perdita dell'innocenza non sia un evento straordinario ma una parte normale della crescita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.834Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Spugna (utensile)
   - en:Sponge (tool)
 image_miss: "voce inesistente: it:Spugna (utensile) · en:Sponge (tool): immagine già usata da un'idea della stessa fonte"
+deep: Il gesto di strizzare la spugna sembra servire a pulirla, ma se è contaminata fa l'effetto opposto. La pressione spinge fuori parte dei microrganismi trattenuti, e basta una forza relativamente lieve perché passino alle superfici a contatto. Da lì possono raggiungere altri punti della cucina e, attraverso gli alimenti, favorire contaminazioni. Un'abitudine ordinaria diventa così un canale di diffusione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.081Z

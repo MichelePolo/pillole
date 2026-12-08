@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Wayang kulit
   - en:Wayang
+deep: Una descrizione scritta di una tradizione orale tende a fissarla, perché chi legge l'enciclopedia impara quale versione è quella giusta. Secondo la tesi dello storico, l'idea di un originale autorevole ha spinto le varianti locali ai margini, fino a farle scomparire in parte. Il sapere che descrive una cultura, quindi, partecipa a decidere che cosa essa diventa.
+deep_from: idea
 image:
   key: 268824fdfe120c45b8f1a871.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.69
     y: 0.57
+  subject: Un dalang bambino in scena
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

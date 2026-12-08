@@ -24,6 +24,8 @@ image_subjects:
   - it:Televisione
   - it:Coppa Davis
   - it:Radiotelevisione italiana
+deep: "Moltiplicare le emittenti non garantisce che il pubblico veda di più: se il controllo resta concentrato, la quantità di canali può nascondere una scelta unica. Nel caso citato, la tv pubblica preferì non trasmettere la finale in diretta per timore di immagini manipolate, e la varietà dell'offerta non compensò quell'assenza. La pluralità formale e la libertà dell'informazione restano questioni distinte."
+deep_from: idea
 image:
   key: efd444718060436c10e57ee8.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://it.wikipedia.org/wiki/File:Tele.JPG
   article: it:Televisione
+  subject: Televisione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.095Z

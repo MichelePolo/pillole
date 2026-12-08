@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Protonic ceramic fuel cell
   - en:Solid oxide fuel cell
+deep: Chi pensa che basti togliere il cobalto e mettere un altro elemento al suo posto trascura come ogni scelta si ripercuote sulle altre. Composizione, microstruttura e interfacce si influenzano a vicenda, quindi un materiale va valutato come insieme. Anche la fabbricazione incide sulle prestazioni reali, e le condizioni di esercizio finiscono per chiudere il quadro.
+deep_from: idea
 image:
   key: 43a96401045f72f47bdc3c99.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Solid_oxide_fuel_cell_protonic.svg
   article: en:Protonic ceramic fuel cell
   bg: "#ffffff"
+  subject: Schema di pila a ceramica protonica
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.317Z

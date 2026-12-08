@@ -25,6 +25,8 @@ image_subjects:
   - en:Preferential attachment
   - en:Scale-free network
   - en:Albert-László Barabási
+deep: "La crescita per aggiunta di nodi spiega perché alcuni nodi accumulano più collegamenti di altri: ogni nuovo arrivo che preferisce i più connessi rafforza chi già sta in vetta. Così una regola locale produce una disuguaglianza globale, con pochi hub e moltissimi nodi poco collegati. Non serve che ogni nodo sia speciale per ottenere questa distribuzione; basta il ripetersi della stessa scelta a ogni passo."
+deep_from: idea
 image:
   key: bf4909a53a41fb3dd199e4df.webp
   w: 600
@@ -34,6 +36,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Graph_with_Preferential_attachment.png
   article: en:Preferential attachment
   bg: "#ffffff"
+  subject: Grafo a collegamento preferenziale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.064Z

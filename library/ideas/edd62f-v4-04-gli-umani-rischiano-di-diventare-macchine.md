@@ -24,6 +24,8 @@ image_subjects:
   - it:Intelligenza artificiale
   - en:Transhumanism
   - it:Nicola Perullo
+deep: "Se il pericolo è che l'uomo imiti l'algoritmo, la questione cambia: non si tratta di difendersi da macchine che sembrano persone, ma di non adottare i loro criteri come misura di sé. Efficienza e prestazione diventano il metro con cui valutare la giornata e la vita. Così si perde la dimensione qualitativa dell'esistenza, che non si misura in risultati e proprio per questo va difesa."
+deep_from: idea
 image:
   key: e16d9e53ef856af74ee97134.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg
   article: en:Transhumanism
+  subject: Scultura di Prometeo a Rockefeller Center
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.135Z

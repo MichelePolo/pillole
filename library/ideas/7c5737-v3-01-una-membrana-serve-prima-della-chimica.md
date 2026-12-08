@@ -23,6 +23,8 @@ image_subjects:
   - it:Protocellula
   - it:Lipidi
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se il confine viene prima, la domanda sull'origine della vita cambia: non si chiede quale reazione chimica sia partita per prima, ma come le molecole siano rimaste abbastanza vicine da reagire. Questo sposta l'attenzione dalla chimica al contenitore, e fa del concentramento un requisito di partenza e non un risultato successivo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.300Z

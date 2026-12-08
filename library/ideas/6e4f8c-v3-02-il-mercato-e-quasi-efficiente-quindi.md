@@ -23,6 +23,8 @@ image_subjects:
   - en:Efficient-market hypothesis
   - en:Stock market
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Quando molti investitori competono per cancellare ogni regolarità sfruttabile, i prezzi diventano difficili da prevedere per costruzione, come nota Lasse Pedersen con l'espressione «efficientemente inefficiente». Nel linguaggio, invece, nessuno lavora contro la prevedibilità di una frase: chi scrive cerca di farsi capire. Un modello addestrato sul testo impara regolarità che gli autori hanno lasciato apposta, e per questo non passa alla finanza senza adattamenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.746Z

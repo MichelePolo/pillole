@@ -23,6 +23,8 @@ image_subjects:
   - it:Orecchio assoluto
   - en:Absolute pitch
 image_miss: "voce senza immagine libera: it:Orecchio assoluto, e voce senza immagine libera: en:Absolute pitch · voce senza immagine libera: en:Absolute pitch, e voce senza immagine libera: it:Orecchio assoluto"
+deep: Se il meccanismo è un'inibizione, la rarità dell'orecchio assoluto dipende meno dall'assenza della capacità e più dal modo in cui il cervello la tiene sotto controllo. Il caso di Freytag mostra che un danno può allentare quel filtro senza creare nulla di nuovo, perché la capacità era già presente. Resta un'ipotesi, ma sposta la domanda da come la capacità si sviluppa a perché di norma viene trattenuta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.918Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Mary Ann Bickerdyke
   - en:William Tecumseh Sherman
+deep: "Un grado militare stabilisce chi comanda sulla carta, ma non chi ottiene ascolto quando si lavora sul campo. Il racconto di Sherman mostra che la competenza dimostrata può pesare più dell'ordine formale, anche per chi sta in alto. Il valore dell'aneddoto sta proprio qui: il riconoscimento nasce dai risultati visti da vicino, non dal titolo."
+deep_from: idea
 image:
   key: db7d5875436b7018773ef619.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.42
     y: 0.23
+  subject: William Tecumseh Sherman
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.393Z

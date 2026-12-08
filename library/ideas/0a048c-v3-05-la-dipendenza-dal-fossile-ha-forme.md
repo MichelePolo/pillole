@@ -23,6 +23,8 @@ image_subjects:
   - it:Combustibile fossile
   - en:Fossil fuel
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: La stessa espressione, dipendenza dal fossile, descrive situazioni opposte a seconda che un paese produca o consumi energia. Per un esportatore il vincolo più stretto può essere il debito, perché i ricavi del petrolio o del gas servono anche a pagarne gli interessi. Per un importatore contano la sicurezza degli approvvigionamenti e margini di bilancio già ridotti. Un piano di uscita uguale per tutti rischia quindi di non funzionare da nessuna parte.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.228Z

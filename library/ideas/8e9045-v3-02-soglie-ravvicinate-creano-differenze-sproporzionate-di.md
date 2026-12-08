@@ -22,6 +22,8 @@ image_subjects:
   - it:Trappola della povertà
   - it:Indicatore della situazione economica equivalente
 image_miss: "voce inesistente: it:Trappola della povertà · voce senza immagine libera: it:Indicatore della situazione economica equivalente"
+deep: "Quando due soglie sono ravvicinate, un aumento modesto del reddito può far perdere in un colpo solo una quota grande del sostegno. Il dato che colpisce è la proporzione: quasi tremila euro persi a fronte di circa 4.500 euro lordi in più. Se l'aliquota effettiva sale fino al cento per cento, l'incentivo a guadagnare di più scompare proprio nella fascia intermedia, dove le famiglie si assomigliano di più."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.005Z

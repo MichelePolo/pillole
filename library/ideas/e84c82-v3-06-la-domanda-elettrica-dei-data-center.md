@@ -24,6 +24,8 @@ image_subjects:
   - it:Data center
   - it:Energia eolica
   - it:Irlanda
+deep: Quando la nuova energia pulita entra in rete e viene assorbita quasi per intero da un solo tipo di consumatore, la quantità di elettricità verde non basta a decarbonizzare il resto del sistema. Trasporti e riscaldamento restano senza la parte di energia pulita che avrebbero dovuto ricevere. Il dato irlandese sull'eolico rende evidente che il problema non è produrre di più, ma decidere a chi va l'energia disponibile.
+deep_from: idea
 image:
   key: cb094d981a7fbc879347246d.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Centrale_Eolica_Frigento.jpg
   article: it:Energia eolica
+  subject: Centrale eolica di Frigento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.418Z

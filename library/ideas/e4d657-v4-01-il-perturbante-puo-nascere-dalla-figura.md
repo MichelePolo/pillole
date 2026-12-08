@@ -24,6 +24,8 @@ image_subjects:
   - en:Uncanny
   - it:Il perturbante
   - en:Sigmund Freud
+deep: "Se la creatura demoniaca coincide con la figura materna, la paura nasce da ciò che dovrebbe essere più rassicurante. Il bambino deve staccarsi dalla madre per diventare autonomo, e quella separazione porta con sé un'angoscia che non scompare. Il terrore cambia così direzione: non è il passato a inseguire i personaggi, ma l'impossibilità di sciogliersi dalle proprie origini, che diventano una condanna."
+deep_from: idea
 image:
   key: bebdf384fc4a2b5d7e93cef2.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.2
+  subject: Repliee Q2
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.222Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Redis
   - en:Vector database
   - en:Hash function
+deep: Distribuire i vettori con una funzione di hash fa sì che ogni chiave veda solo il proprio sottoinsieme, e le scritture non si accumulano più su un unico punto. La conseguenza pratica è che aggiungere chiavi aumenta la capacità di inserimento, purché le interrogazioni vengano ricomposte correttamente. Unire risultati provenienti da fonti diverse richiede che il punteggio, da 1 per vettori identici a 0 per vettori opposti, sia confrontabile tra le fonti.
+deep_from: idea
 image:
   key: 82dbcbbaf5058a120976e46a.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Hash_table_4_1_1_0_0_1_0_LL.svg
   article: en:Hash function
   bg: "#ffffff"
+  subject: Schema di una funzione di hash
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.318Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Dentifricio
   - en:Toothpaste
   - it:Acne
+deep: Il dentifricio è pensato per i denti, e questo spiega perché sulla pelle non fa ciò che si spera. Il suo effetto di asciugare la superficie non raggiunge il follicolo ostruito né l'infiammazione sottostante. Quando un brufolo si riduce da solo dopo il picco, chi ha applicato il dentifricio in quel momento tende ad attribuire al prodotto un miglioramento che sarebbe comunque arrivato.
+deep_from: idea
 image:
   key: d03338f031440f9b8c2c96d7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg
   article: it:Dentifricio
+  subject: Dentifricio sullo spazzolino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.637Z

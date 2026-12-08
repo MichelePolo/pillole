@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - it:Twitter
   - en:Linux kernel
+deep: "Il conto proposto è semplice: una percentuale minima del costo di gestione basta a coprire lo stipendio di un team. Il ragionamento regge perché nelle grandi aziende anche un miglioramento piccolo, in percentuale, pesa molto in cifre assolute. Il valore di queste persone non sta quindi solo negli incidenti da risolvere, ma nelle migliorie che individuano lavorando con continuità sull'infrastruttura."
+deep_from: idea
 image:
   key: b0d0340a74aab7b68fbd5705.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:X_logo_2023.svg
   article: it:X (social network)
+  subject: Logo di X
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.199Z

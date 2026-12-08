@@ -23,6 +23,8 @@ quiz:
   a: Permette di sperimentare più in fretta, provando e scartando idee, e così di individuare il problema giusto.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Trattare la scelta del problema e la velocità di esecuzione come alternative porta a ignorare che l'una alimenta l'altra. Ogni tentativo scartato in fretta restringe il campo e indica dove guardare, quindi una scelta migliore del problema nasce spesso da cicli veloci. Chi rifiuta in blocco la velocità perde proprio il mezzo con cui il giudizio si affina.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.509Z

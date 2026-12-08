@@ -23,6 +23,8 @@ image_subjects:
   - en:Gravitational capture
   - en:Weakly interacting massive particle
 image_miss: "en:Dark matter: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Gravitational capture · formato non gestito (application/pdf): Dark_matter_candidates.pdf"
+deep: La lentezza che rende una particella invisibile ai rivelatori di laboratorio è la stessa che la fa restare legata a un astro. Il paradosso sta nel fatto che il limite della misura e la possibilità di cattura dipendono dalla medesima proprietà, quindi un'ipotesi che sembra debole sulla Terra acquista forza nello spazio. Questo collega due tipi di ricerca che di solito procedono separatamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.933Z

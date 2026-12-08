@@ -26,6 +26,8 @@ image_subjects:
   - en:Zöllner photometer
   - en:Photometry (astronomy)
   - en:Magic lantern
+deep: Il fotometro non tolse di mezzo l'occhio umano, e questo cambia il modo di intendere la misura astronomica. Chi lo usava doveva allenare il proprio giudizio visivo, controllarlo e correggerlo, perché il risultato dipendeva ancora da come si vedeva. Lo strumento riduceva le differenze tra un osservatore e l'altro, senza però annullarle. Il dato nasce quindi da una competenza che si impara, non da una lettura automatica.
+deep_from: idea
 image:
   key: ac920873c2ee3d5a572e1a47.webp
   w: 320
@@ -35,6 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Kepler_Mission_Space_Photometer_smaller.jpg
   article: en:Photometry (astronomy)
   bg: "#ffffff"
+  subject: Sonda spaziale Kepler
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.985Z

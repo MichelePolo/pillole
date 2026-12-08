@@ -22,6 +22,8 @@ image_subjects:
   - it:Responsabilità morale
   - en:Moral responsibility
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Una pena fondata sulla colpa presuppone un autore capace di capire e di controllare ciò che fa. Se qualcuno ha agito per un errore scusabile o sotto minaccia, il legame tra la sua mente e l'atto si indebolisce, e con esso la base della sanzione. Colpevolezza significa aver trascurato in modo moralmente inadeguato le ragioni che contavano, non soltanto aver infranto una regola. La differenza pesa quando si giudica un comportamento che la legge vieta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.980Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Comunicazione
   - it:Empatia
 image_miss: "voce inesistente: it:Relazionismo · it:Comunicazione: immagine già usata da un'idea della stessa fonte · it:Empatia: immagine già usata da 3 idee"
+deep: Se il relazionismo ha ragione, il criterio per giudicare un dialogo riuscito non è la somiglianza interiore ma il coordinamento. Quando rispondo con empatia a un racconto faticoso, nessuno dei due deve entrare nella testa dell'altro, eppure il lavoro comune funziona. Il dibattito resta aperto, quindi conviene trattare questa come una posizione tra le altre, non come una risposta definitiva al problema della comprensione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.398Z

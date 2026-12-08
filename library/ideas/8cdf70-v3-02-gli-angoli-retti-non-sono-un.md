@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Jean Piaget
   - en:Euclidean geometry
+deep: "Piaget descriveva uno sviluppo lento, dalla geometria della vicinanza a quella dell'esperienza e della scuola. Ribaltarlo cambia il ruolo della scuola: non crea le forme, le fa emergere da una capacità già presente nel neonato. Un bambino che mostra intuizioni geometriche prima di parlare mette alla prova la sequenza che la scuola dava per scontata."
+deep_from: idea
 image:
   key: eec243246a87edbdf1e445c3.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.67
     y: 0.3
+  subject: Matematici nella Scuola di Atene
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.653Z

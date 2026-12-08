@@ -24,6 +24,8 @@ image_subjects:
   - it:Francesco De Sanctis
   - it:Storia della letteratura italiana
   - it:Alberto Asor Rosa
+deep: "Una storia della letteratura non nasce mai neutra: chi la scrive sceglie un lettore prima ancora di scegliere gli autori. Nel caso italiano, la scuola e il sentimento nazionale hanno dato a questa disciplina una funzione precisa, che ha resistito anche a chi voleva superarla. Capire per quale pubblico è stata pensata aiuta a spiegare perché il canone appaia ancora come un patrimonio comune."
+deep_from: idea
 image:
   key: 61106d41f5d20318460182f2.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Divina_Comedia,_Dante_Alighier,_Veneza,_1529.jpg
   article: it:Storia della letteratura italiana
+  subject: Frontespizio della Divina Commedia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.886Z

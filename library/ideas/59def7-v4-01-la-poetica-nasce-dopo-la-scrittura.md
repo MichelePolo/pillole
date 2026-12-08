@@ -21,6 +21,8 @@ quiz:
   a: Perché un manifesto scritto prima dell'opera pre-scrive la poesia e ne limita la libertà, mentre le riflessioni successive nascono dal lavoro già compiuto.
 image_subjects:
   - it:Valerio Magrelli
+deep: "Un manifesto scritto in anticipo finisce per dettare alla poesia che cosa deve essere, e questo, per Magrelli, è il rischio da evitare. Meglio il post-scritto, che registra una teoria emersa dal verso già trovato. La poetica diventa così una conseguenza della scrittura, quasi a trazione posteriore: si ricava dal fare, non lo guida. Lo scrittore, in questo quadro, procede senza sapere fino in fondo dove va."
+deep_from: idea
 image:
   key: 85e82d2b95e0c07c59efa385.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.58
     y: 0.4
+  subject: Valerio Magrelli
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.890Z

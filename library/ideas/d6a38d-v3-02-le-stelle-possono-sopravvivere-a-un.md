@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:White dwarf
   - en:Red dwarf
+deep: "Una stella che si gonfia fino a centinaia di volte le proprie dimensioni dovrebbe trascinare con sé ciò che le sta vicino, e qui non è accaduto. Il dato pesa soprattutto sulla teoria: quando una previsione ben fondata fallisce, il modello va rivisto proprio nei passaggi che ha trascurato. Resta aperta la domanda su come l'orbita abbia retto, cioè quale tappa della storia del sistema manchi ancora nei calcoli."
+deep_from: idea
 image:
   key: 3e28cfaf767beef2451729a3.webp
   w: 369
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.editted.PNG
   article: en:White dwarf
+  subject: Sirio A e Sirio B
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.989Z

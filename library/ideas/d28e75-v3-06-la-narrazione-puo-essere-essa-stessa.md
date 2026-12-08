@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Arthur Danto
   - en:Hayden White
+deep: Se una frase come quella sul 1618 può essere formulata solo col senno di poi, il racconto contiene una conoscenza che nessuno aveva nel momento dell'evento. Lo sviluppo si vede dalla fine e non dall'inizio, e questo cambia ciò che il racconto può affermare. Chi nega che basti a spiegare sostiene che la narrazione descrive e che per spiegare servano generalizzazioni. La disputa riguarda quindi cosa conti come spiegazione, più che cosa sia accaduto.
+deep_from: idea
 image:
   key: ce1d55001c209a74b6cf3bd1.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.55
     y: 0.56
+  subject: Arthur Danto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.845Z

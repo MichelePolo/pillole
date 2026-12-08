@@ -22,6 +22,8 @@ image_subjects:
   - it:Epistemologia naturalizzata
   - it:Willard Van Orman Quine
 image_miss: "voce inesistente: it:Epistemologia naturalizzata · it:Willard Van Orman Quine: immagine già usata da un'idea della stessa fonte"
+deep: "Trattare la conoscenza come un fenomeno del mondo cambia il lavoro del filosofo: prima di definire il concetto si osservano i casi che tutti riconosciamo come conoscenza. Questo porta a valutare le credenze in base a quanto siano affidabili nel produrre verità, e a chiedersi a cosa servano nella vita di un organismo. Restano però aperte domande su giustificazione ed evidenza, che nessuna osservazione risolve da sola."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.372Z

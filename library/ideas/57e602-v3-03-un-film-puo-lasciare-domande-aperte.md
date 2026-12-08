@@ -22,6 +22,8 @@ image_subjects:
   - it:Ivan Ramljak
   - en:Documentary film
   - en:Thriller (genre)
+deep: "Un documentario che chiude il caso con una spiegazione finale offre sollievo, ma può nascondere quanto le prove siano parziali. Quando gli indizi vanno in direzioni opposte, il pubblico è costretto a pesare da sé ciò che ha davanti, come farebbe un investigatore. Questa scelta non evita la verità: quando l'evidenza non basta, una domanda dichiarata apertamente descrive la situazione meglio di una soluzione data per certa."
+deep_from: idea
 image:
   key: 563a146b4d37b6e9901596ae.webp
   w: 714
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.56
     y: 0.27
+  subject: Nyla
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.842Z

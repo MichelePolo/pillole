@@ -22,6 +22,8 @@ image_subjects:
   - en:Radial-velocity method
   - en:Doppler spectroscopy
 image_miss: "immagine troppo piccola (200 px): Orbit3.gif · immagine troppo piccola (200 px): Orbit3.gif"
+deep: "Il segnale di una stella che oscilla è così sottile che rivela la presenza di un compagno solo attraverso il suo effetto sul moto. Da qui una conseguenza utile: l'ampiezza dell'oscillazione misura la massa del compagno, non soltanto la sua esistenza. Un'oscillazione troppo ampia per un pianeta obbliga a cercare un oggetto più pesante, come è avvenuto con Welopōʻai."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.990Z

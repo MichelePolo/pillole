@@ -23,6 +23,8 @@ image_subjects:
   - it:Critica letteraria
   - en:Art criticism
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Il vantaggio di tenere separati i due registri sta nei tempi: un giudizio che deve uscire in fretta non può frugare nella logica di un'opera, mentre un saggio può permetterselo. Quando le due forme si mescolano, il rischio è che la recensione diventi pretesto per un discorso proprio, e la mostra resti sullo sfondo. Conviene allora chiedersi quale urgenza muova ogni testo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.647Z

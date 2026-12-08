@@ -22,6 +22,8 @@ image_subjects:
   - en:Drosophila melanogaster
   - en:Larva
   - en:Connectome
+deep: Quando l'indagine non parte da un'ipotesi fissata, il campo di osservazione resta aperto e può rivelare fenomeni che nessuno aveva previsto. Nelle larve di moscerino, osservare l'intero encefalo ha mostrato una rete di risposta alla minaccia più estesa di quanto si pensasse. Il metodo evita di fermarsi alle tracce più facili da seguire.
+deep_from: idea
 image:
   key: f6f15069232292b681839661.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg
   article: en:Drosophila melanogaster
+  subject: Drosophila melanogaster
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.385Z

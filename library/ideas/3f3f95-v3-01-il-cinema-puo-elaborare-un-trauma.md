@@ -24,6 +24,8 @@ image_subjects:
   - it:Palazzo de La Moneda
   - en:Chilean coup d'état
   - it:Salvador Allende
+deep: Un trauma che non trova un'immagine capace di chiuderlo produce una catena di film, ognuno dei quali riapre la ferita invece di archiviarla. La conseguenza è che la memoria di un evento come il golpe del 1973 non si sedimenta in una versione definitiva, ma resta in movimento, e il cinema diventa il luogo dove una comunità torna periodicamente su ciò che non ha ancora elaborato.
+deep_from: idea
 image:
   key: 1df6c71e8563127470634d25.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_089-CHILI.jpeg
   article: en:List of Chilean coups d'état
+  subject: Carta del Cile di Willem Blaeu
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.881Z

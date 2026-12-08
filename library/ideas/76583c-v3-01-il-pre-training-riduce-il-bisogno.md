@@ -22,6 +22,8 @@ image_subjects:
   - en:Transfer learning
   - en:Semi-supervised learning
   - en:Self-supervised learning
+deep: Quando le etichette scarseggiano, il vantaggio non sta nel moltiplicare gli esempi annotati ma nell'usare prima grandi quantità di dati non annotati. Il modello apprende una base generale e poi viene adattato al compito con pochi esempi, il che sposta il lavoro costoso sulla fase di preparazione. Nel linguaggio questa strategia è diffusa da tempo, mentre nella visione è più studiato il semi-supervised learning, che usa insieme i due tipi di dati.
+deep_from: idea
 image:
   key: b885d8ee211b40ea2a794a77.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Transfer_learning.svg
   article: en:Transfer learning
   bg: "#ffffff"
+  subject: Schema dell'apprendimento per trasferimento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.185Z

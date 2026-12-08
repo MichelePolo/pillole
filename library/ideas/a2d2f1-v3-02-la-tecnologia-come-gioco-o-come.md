@@ -23,6 +23,8 @@ image_subjects:
   - it:Rocky IV
   - en:Ivan Drago
 image_miss: "voce senza immagine libera: en:Rocky IV, e licenza non ammessa (Copyrighted): Rocky4.JPG · licenza non ammessa (Copyrighted): Rocky4.JPG · voce senza immagine libera: en:Ivan Drago, e licenza non ammessa (Copyrighted): Ivan_Drago.png"
+deep: La stessa tecnologia cambia significato a seconda del luogo in cui compare. Un robot che serve in casa appare come un giocattolo, mentre nello sport del racconto diventa uno strumento per piegare il corpo a una disciplina imposta dall'alto. Mettere a confronto l'uomo che lavora con la natura e l'uomo che si fonde con la macchina mostra che la questione non è il progresso in sé, ma chi lo governa e per quale fine.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.960Z

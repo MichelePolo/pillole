@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Orlando furioso
   - it:Luca Ronconi
+deep: "Il testo, da solo, non è teatro: diventa tale quando qualcuno lo mette in scena. Il valore di un'opera dipende quindi dalla messa in scena e non dal genere a cui appartiene. Il caso dell'Orlando furioso, poema portato sul palco da Ronconi e Sanguineti, mostra che un testo non teatrale può produrre un'esperienza scenica intensa. Questo sposta l'attenzione dalla scrittura al lavoro di chi la usa."
+deep_from: idea
 image:
   key: a057e994d50fea0a9d6fc239.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ariosto_-_Orlando_Furioso,_1551_-_5918999_FERE001606_00005.tif
   article: it:Orlando furioso
+  subject: Frontespizio dell'Orlando furioso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.516Z

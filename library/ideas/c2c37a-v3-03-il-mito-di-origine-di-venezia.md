@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Laguna di Venezia
   - it:Venezia
+deep: La leggenda di fondazione veneziana distingue due popoli, quelli venuti dalla terraferma e quelli della laguna, e questa distinzione viene proiettata all'indietro sulle origini. Il racconto presenta come antica una frattura che in realtà poteva essere già una lettura successiva. Ricordare che le scaramucce segnate intorno all'800 compaiono in una narrazione stratificata invita a distinguere il dato dalla sua interpretazione.
+deep_from: idea
 image:
   key: 7cb0d1fabddbbf252d00f9b7.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
   article: it:Venezia
+  subject: Veduta aerea di Venezia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:42.992Z

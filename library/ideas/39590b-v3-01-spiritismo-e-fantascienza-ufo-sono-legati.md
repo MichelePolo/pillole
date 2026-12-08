@@ -24,6 +24,8 @@ image_subjects:
   - it:Spiritismo
   - it:Ufologia
   - en:Spiritualism
+deep: Il passaggio dall'aldilà allo spazio può sembrare una frattura netta, ma riguarda la stessa esigenza di ricevere rivelazioni dirette, senza mediazioni religiose. Ciò che cambia è il luogo in cui viene collocato l'invisibile. Anche il ricorrere di figure femminili attorno a entrambi i movimenti suggerisce una continuità più stretta di quanto la distanza temporale lasci credere.
+deep_from: idea
 image:
   key: 396cbacd1a03d7b3bc28b4ea.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tables_Tournantes_-_L%27Illustration,_Paris,_14_May_1853_(page_1_crop).jpg
   article: it:Spiritismo
+  subject: Tavoli rotanti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z

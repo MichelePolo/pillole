@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Ikat
   - it:Tessitura
+deep: Il disegno dell'ikat è pensato su fasci di fili, non su una superficie. Ogni parte legata resta chiara e ogni parte scoperta si colora, quindi il motivo finale è la somma di tanti piccoli gruppi che poi vengono tessuti insieme. Questo rovescia l'ordine a cui siamo abituati, in cui il colore si applica a un tessuto già pronto. Qui la trama è il risultato di una scelta fatta prima ancora che il tessuto esista.
+deep_from: idea
 image:
   key: 7e4f3d3bead4af218ac84d29.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:%27Kain_endek%27_(ceremonial_ikat_hanging)_from_Buleleng,_Bali,_Indonesia.jpg
   article: it:Ikat
+  subject: Tessuto ikat cerimoniale balinese
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.627Z

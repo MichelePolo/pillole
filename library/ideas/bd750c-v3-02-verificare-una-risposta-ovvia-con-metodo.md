@@ -20,6 +20,8 @@ quiz:
   a: Cercando controesempi, cambiando le condizioni del problema o assumendo il contrario per cercare una contraddizione.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una risposta che sembra ovvia non è ancora dimostrata, e il metodo consiste nel metterla alla prova: cercare un controesempio, cambiare le condizioni del problema, oppure supporre il contrario e vedere se ne emerge una contraddizione. La tesi è che questo atteggiamento, una volta acquisito, serva anche nelle decisioni quotidiane. Il rovescio della medaglia è che chi lo pratica può risultare pedante a chi non ragiona così."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.594Z

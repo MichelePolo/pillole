@@ -22,6 +22,8 @@ image_subjects:
   - en:Michael Levin (biologist)
   - en:Platonic realism
   - it:Platonismo
+deep: Nel modello di Levin, forme e comportamenti non sarebbero solo effetto di fisica, evoluzione o addestramento, ma sarebbero già presenti in uno spazio non fisico, e i corpi li rivelerebbero entrando in essi. Se fosse così, l'intelligenza andrebbe cercata anche al di fuori dei meccanismi che conosciamo. La teoria resta difficile da mettere alla prova, perché non è chiaro quale esperimento potrebbe confermarla o smentirla.
+deep_from: idea
 image:
   key: 8d0ae78ad611116507243d49.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.31
+  subject: Michael Levin
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.396Z

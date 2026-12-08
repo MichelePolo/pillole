@@ -23,6 +23,8 @@ image_subjects:
   - en:Nicholas Shackel
   - en:Mark Solms
 image_miss: "voce senza immagine libera: en:Motte-and-bailey fallacy · voce inesistente: en:Nicholas Shackel · immagine troppo piccola (300 px): Mark_Solms_2008.jpg"
+deep: "La difesa segue due mosse che si alternano: nella fase di attacco si sostiene la tesi forte, e davanti alle critiche si passa a una formulazione debole, quasi incontestabile. Il guadagno è doppio, perché il pubblico resta colpito dall'affermazione ambiziosa mentre chi critica si trova a discutere solo quella modesta. Le due tesi però non coincidono: la versione difendibile non giustifica la conclusione che aveva attirato l'attenzione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.153Z

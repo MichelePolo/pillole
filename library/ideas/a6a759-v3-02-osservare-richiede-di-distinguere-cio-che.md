@@ -24,6 +24,8 @@ image_subjects:
   - it:Osservazione
   - en:Observation
   - it:Scienza
+deep: Quando un'osservazione scivola in supposizione, la realtà finisce per confermare ciò che già ci aspettavamo. Separare ciò che si vede da ciò che si presume non elimina l'interpretazione, che serve a dare senso alle cose. Le permette però di restare verificabile, perché si può tornare ai dati e controllare se regge.
+deep_from: idea
 image:
   key: eec243246a87edbdf1e445c3.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.67
     y: 0.3
+  subject: Matematici nella Scuola di Atene
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.939Z

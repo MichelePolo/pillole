@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Cryptanalysis
   - en:Advanced Encryption Standard
+deep: Fuori dal settore, la parola «rotto» evoca un crollo improvviso, come una porta che cede al primo colpo. In crittografia indica invece una perdita di margine, cioè un sistema che resta in piedi ma con una protezione inferiore a quella stimata. Chi legge una notizia del genere dovrebbe quindi chiedersi quante risorse servano davvero per l'attacco, perché è questo costo a decidere quanto il problema sia urgente.
+deep_from: idea
 image:
   key: 778f59523acc8b6552206d4e.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyklometr.jpg
   article: en:Cryptanalysis
   bg: "#ffffff"
+  subject: Ricostruzione del ciclometro
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.324Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Impression, soleil levant
   - it:Impressionismo
 image_miss: "it:Impression, soleil levant: immagine già usata da un'idea della stessa fonte · it:Impressionismo: immagine già usata da un'idea della stessa fonte"
+deep: "Quando la luce diventa il soggetto, anche il colore cambia funzione: non serve più a costruire le forme ma a registrare un istante. Ombre colorate e nessun nero significano che il quadro si lega all'ora e al tempo atmosferico, quindi non può avere la stabilità che l'accademia chiedeva. Chi osserva una tela del genere vede una superficie che si modifica con il variare della giornata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:22.242Z

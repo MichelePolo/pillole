@@ -24,6 +24,8 @@ image_subjects:
   - en:Silicon Valley (TV series)
   - it:Silicon Valley (serie televisiva)
   - en:Satire
+deep: "Lo scarto tra le promesse utopiche delle aziende tecnologiche e ciò che i prodotti fanno davvero è materia comica. Portato all'eccesso, quello scarto fa ridere e mostra le cose come sono, quindi può diventare critica. La stessa battuta, però, può servire a rendere simpatico un oggetto che promette troppo. La forma comica non decide da sola da che parte stare: la decide chi la usa."
+deep_from: idea
 image:
   key: 42e78b95772cca6bd552997f.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Punch_Magazine,_27_April_1872.jpg
   article: en:Satire
+  subject: Copertina di Punch
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.455Z

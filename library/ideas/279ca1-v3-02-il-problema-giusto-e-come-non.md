@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Abiogenesis
   - it:Origine della vita
+deep: Per molto tempo la domanda è stata come produrre i mattoni della vita. Oggi conta di più come selezionare, tra molte molecole possibili, quelle che sopravvivono. Non si tratta di creare tutto, ma di restringere un ampio bacino molecolare fino a ciò che resta.
+deep_from: idea
 image:
   key: 33aaebdee393c3c5e198bc4f.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Origin_of_life_stages.svg
   article: en:Abiogenesis
   bg: "#ffffff"
+  subject: Fasi dell'abiogenesi sulla Terra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.090Z

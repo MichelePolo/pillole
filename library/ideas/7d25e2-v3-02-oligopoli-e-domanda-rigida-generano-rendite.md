@@ -22,6 +22,8 @@ image_subjects:
   - it:Oligopolio
   - it:Domanda (economia)
   - it:Rendita economica
+deep: Quando depositanti o automobilisti restano con il loro fornitore anche di fronte a rincari, il prezzo smette di disciplinare il mercato. Ne segue che un'impresa può alzare i margini senza perdere subito clienti, e questo rende l'extraprofitto un fatto strutturale, non un episodio. Se però i guadagni salgono e scendono con il ciclo, la stessa rendita potrebbe essere passeggera, e questo cambia la giustificazione di qualunque imposta.
+deep_from: idea
 image:
   key: 8ba3bd103eddc41a10e42435.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Supply-and-demand.svg
   article: it:Domanda e offerta
   bg: "#ffffff"
+  subject: Grafico di domanda e offerta
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.423Z

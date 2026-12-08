@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Walter Siti
   - it:Romanzo
+deep: Il romanzo nato tra i ceti colti è stato accusato prima di mentire e poi di dire troppo. Il suo lavoro migliore comincia quando guasta un'abitudine di pensiero, perché un lettore che si sente confermato non ha motivo di cambiare idea. Usarlo per insegnare valori condivisi lo sposta verso il catechismo civile e lo allontana dal compito di esplorare i lati oscuri di persone e comunità.
+deep_from: idea
 image:
   key: 0063a5bcc3a59cb80d522d07.webp
   w: 416
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.27
+  subject: Walter Siti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.605Z

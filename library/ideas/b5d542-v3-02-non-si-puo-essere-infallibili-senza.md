@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - it:Ludwig Wittgenstein
   - en:Ludwig Wittgenstein
+deep: Una critica classica, attribuita a Wittgenstein, dice che dove non si può sbagliare non si può nemmeno avere ragione. Secondo Wright la possibilità di errore è condizione per applicare un concetto, quindi per avere una conoscenza di sé sostanziale. Una conoscenza che non può fallire non distingue il vero dal falso e rischia di restare vuota. La tensione tra sicurezza assoluta e contenuto informativo è così messa a fuoco.
+deep_from: idea
 image:
   key: 06ac0377a79290e1406e48be.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.34
+  subject: Ludwig Wittgenstein
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.365Z

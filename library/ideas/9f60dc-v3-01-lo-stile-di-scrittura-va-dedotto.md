@@ -20,6 +20,8 @@ quiz:
   a: Perché gli obiettivi sono una preferenza personale e lo stile giusto è quello che serve a raggiungerli, non un modello da copiare.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un consiglio di scrittura dice molto più di chi lo pronuncia che di chi lo riceve. Per l'autore, se lo stile discende dagli obiettivi e dalle capacità di ciascuno, copiare un maestro significa adottare le sue preferenze al posto delle proprie. Il tono sicuro di certi consigli può quindi nascondere una scarsa consapevolezza di come funziona la propria scrittura, e questo merita cautela.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.086Z

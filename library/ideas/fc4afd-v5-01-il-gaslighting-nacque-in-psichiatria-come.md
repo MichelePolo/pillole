@@ -26,6 +26,8 @@ image_subjects:
   - en:Gaslighting
   - en:The Lancet
 image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
+deep: Il significato medico originario spiega perché il termine nacque come accusa contro chi cerca di far internare una persona che sta bene. Oggi lo si usa per litigi di coppia o per manipolazioni generiche, e questo allargamento fa perdere la precisione che aveva in origine. Ricordare che il concetto descriveva un abuso legato alla salute mentale aiuta a distinguere l'inganno dal semplice disaccordo.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.194Z

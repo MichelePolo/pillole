@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Sacrifice zone
   - it:Cambiamento climatico
+deep: Chiamare sacrificabile una zona significa ammettere in anticipo che qualcuno pagherà il costo di un'attività altrui. Il termine rende visibile questa scelta anche quando sembra soltanto un effetto collaterale. Gli effetti indiretti, come un evento lontano che scatena siccità e incendi altrove, rendono difficile trovare un responsabile, ma non alleggeriscono il danno subito da chi vive in quei luoghi.
+deep_from: idea
 image:
   key: d0616f9da2ee0621f5f42c84.webp
   w: 640
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Iron_hydroxide_precipitate_in_stream.jpg
   article: en:Sacrifice zone
+  subject: Precipitato di idrossido di ferro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.661Z

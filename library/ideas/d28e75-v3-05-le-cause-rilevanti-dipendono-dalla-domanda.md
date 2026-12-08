@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Counterfactual conditional
   - en:Causality
+deep: Chiedersi cosa sarebbe cambiato se una causa fosse stata diversa separa un fattore che ha fatto la differenza da uno che era presente in ogni caso. Una condizione come l'ossigeno, sempre presente, non può distinguere un caso dall'altro, quindi non risponde alla domanda su cosa sia accaduto. Ne segue che la stessa situazione può ricevere spiegazioni diverse a seconda di ciò che si vuole sapere, e nessuna elenca tutto.
+deep_from: idea
 image:
   key: d9d3a226ec30862c43bfc28d.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Le_quattro_cause_aristoteliche_di_un_tavolo.png
   article: it:Causa (filosofia)
   bg: "#ffffff"
+  subject: Le quattro cause aristoteliche
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.842Z

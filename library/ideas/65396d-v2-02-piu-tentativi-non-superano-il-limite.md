@@ -25,6 +25,8 @@ image_subjects:
   - it:OpenBSD
   - en:Integer overflow
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Campionare lo stesso modello sullo stesso codice molte volte non produce percorsi nuovi all'infinito: il codice ha un numero finito di stati e i percorsi utili si esauriscono. A quel punto il limite lo fissa la capacità del modello, non il numero di prove. Un modello debole può generare testo senza accorgersi che una validazione mancante dell'inizio della finestra, combinata con un overflow di interi, produce il bug."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:03.461Z

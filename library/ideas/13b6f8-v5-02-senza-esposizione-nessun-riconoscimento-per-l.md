@@ -24,6 +24,8 @@ image_subjects:
   - it:Norbert Goeneutte
   - en:Impressionism
 image_miss: "licenza non ammessa (Public domain): Norbert-Goeneutte_photo.jpg · voce inesistente: it:Norbert Goeneutte · en:Impressionism: immagine già usata da un'idea della stessa fonte"
+deep: "Il legame tra esposizione e fama funziona in entrambe le direzioni: chi non viene esposto non accumula riconoscimento, e chi non è riconosciuto difficilmente finisce in un museo. Un giudizio sul valore di un artista produce così effetti sulla sua visibilità, che a loro volta confermano o indeboliscono quel giudizio. Senza un fatto nuovo che rompa questo ciclo, il pittore resta ai margini."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.559Z

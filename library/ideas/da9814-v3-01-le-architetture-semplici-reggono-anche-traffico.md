@@ -20,6 +20,8 @@ quiz:
   a: Perché per la maggior parte delle applicazioni i computer sono abbastanza veloci da servire molto traffico con una struttura semplice, che costa meno da costruire.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un monolite su un database tradizionale regge, per la maggior parte delle applicazioni, un traffico che sembra richiedere una scala enorme. Chi parte con microservizi si accolla subito coordinamento tra servizi, reti che possono guastarsi e rilasci più complicati, anche prima di avere bisogno di quella scala. Scegliere la struttura semplice vuol dire avere meno punti di guasto da controllare, e questo pesa più della pulizia architetturale.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.898Z

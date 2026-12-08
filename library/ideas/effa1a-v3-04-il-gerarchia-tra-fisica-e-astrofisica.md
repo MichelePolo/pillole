@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Particle accelerator
   - en:Cold War
+deep: "Quando i fondi per gli acceleratori terrestri calano, le energie che nessuna macchina raggiunge restano disponibili soltanto nello spazio, e l'astronomia diventa il luogo dove quelle domande possono ancora essere poste. Il vantaggio è stato anche un limite: chi vedeva il cielo come ripiego lo considerava un surrogato dei laboratori, e non un campo con problemi propri. Il rapporto di dipendenza è dunque nato da scelte di finanziamento più che da differenze di metodo."
+deep_from: idea
 image:
   key: 3f7a50e3a19f682a42f7890f.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fermilab.jpg
   article: en:Particle accelerator
+  subject: Fermilab visto dall'alto
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.468Z

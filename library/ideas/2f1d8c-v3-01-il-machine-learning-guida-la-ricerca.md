@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - en:Cell culture
   - en:Bayesian optimization
+deep: "Il numero di combinazioni possibili tra i componenti di un terreno di coltura è troppo alto per esplorarlo a caso, e la conoscenza biologica da sola non prevede come quei componenti interagiscono. Il metodo procede per cicli: si provano alcune miscele, un modello suggerisce dove cercare dopo, e il giro ricomincia con dati nuovi. Unendo questa ottimizzazione bayesiana al giudizio dei biologi, la ricerca restringe il campo più in fretta di quanto farebbe una prova dopo l'altra."
+deep_from: idea
 image:
   key: 90f03869f78c7e5d4eda1518.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Tissue_Culture.png
   article: en:Cell culture
   bg: "#ffffff"
+  subject: Illustrazione di coltura cellulare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.928Z

@@ -21,6 +21,8 @@ quiz:
   a: Perché ritarda il segnale di sovraccarico, così i client scadono, riprovano e peggiorano il problema.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una coda molto lunga può sembrare un cuscinetto utile, ma nasconde il problema: le richieste aspettano senza che nessuno lo dica. Nel frattempo i client scadono, riprovano e aggravano il carico, così la coda profonda trasforma un rallentamento in un blocco. Rifiutare o limitare il lavoro in ingresso, appena il sovraccarico comincia, permette invece al sistema di ritrovare fiato. Ridurre la coda delle connessioni, nel caso descritto, ha fatto arrivare prima quel segnale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.282Z

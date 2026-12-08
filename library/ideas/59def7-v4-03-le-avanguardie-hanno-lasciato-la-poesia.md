@@ -25,6 +25,8 @@ image_subjects:
   - it:Gruppo 63
   - it:Neoavanguardia
 image_miss: "it:Valerio Magrelli: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Gruppo 63 · voce senza immagine libera: it:Neoavanguardia, e voce senza immagine libera: en:Neoavanguardia"
+deep: Dopo le avanguardie, la poesia degli anni Ottanta riprende il soggetto e il lettore. Secondo Magrelli, la stagione precedente aveva eliminato l'io e dimenticato il pubblico. Tornare a una parola intelligibile significa accettare che la poesia parli di una vita quotidiana riconoscibile. Il componimento nasce allora senza un progetto preciso, procede sulla lingua, e lo scrittore può scoprire qualcosa strada facendo.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.891Z

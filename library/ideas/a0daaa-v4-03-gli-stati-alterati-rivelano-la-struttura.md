@@ -24,6 +24,8 @@ image_subjects:
   - en:Thomas Metzinger
   - en:Altered states of consciousness
   - en:Self-model theory of subjectivity
+deep: Se il modello fenomenico del sé ha una struttura a strati, allora gli stati alterati funzionano come una lente che rende visibili livelli normalmente sovrapposti e quindi impossibili da distinguere nella coscienza ordinaria. Trattare questi stati come dati e non come semplici anomalie significa spostare il valore dell'esperienza soggettiva dentro il metodo scientifico, dove prima stava solo come punto di partenza da verificare con strumenti esterni.
+deep_from: idea
 image:
   key: 88d193b4efc9c9f3468078b1.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.44
     y: 0.41
+  subject: Thomas Metzinger
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.398Z

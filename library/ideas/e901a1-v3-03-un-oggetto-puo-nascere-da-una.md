@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Vegetable Lamb of Tartary
   - en:Cotton
+deep: Un fraintendimento iniziale, ripetuto di bocca in bocca, può trasformarsi in una creatura intera. Nel caso dell'agnello vegetale, il dettaglio della lana, forse legato al cotone, si è trasformato in agnelli che crescono sugli alberi. Per questo, quando una voce cambia passando di mano in mano, conviene risalire alla fonte originale prima di accettarla.
+deep_from: idea
 image:
   key: 442a0525b6920d7514417c6f.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Borametz,_or_the_Vegetable_Lamb_of_Tartary_(cropped).jpg
   article: en:Vegetable Lamb of Tartary
   bg: "#f6edd4"
+  subject: Disegno botanico dell'agnello vegetale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.284Z

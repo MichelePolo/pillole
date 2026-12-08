@@ -24,6 +24,8 @@ image_subjects:
   - en:Overfitting
   - it:Apprendimento automatico
   - en:Out-of-distribution generalization
+deep: "Un esempio che il modello impara con fatica e con poca sicurezza può nascondere un'etichetta sbagliata, ma anche un caso raro e ambiguo, che la rete non riesce a incasellare subito. Il criterio della difficoltà non basta quindi da solo a separare il rumore dall'informazione: serve capire se il dato resta isolato o se rientra in una regolarità più ampia che il modello deve imparare."
+deep_from: idea
 image:
   key: aacc4ec89db228f5e59b59fe.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Overfitting.svg
   article: en:Overfitting
   bg: "#ffffff"
+  subject: Schema di overfitting
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.785Z

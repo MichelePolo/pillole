@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Previdenza sociale
 image_miss: "it:Previdenza sociale: immagine già usata da un'idea della stessa fonte"
+deep: "Il risparmio di una misura del genere si ripete ogni anno, ma chi lo paga è una parte precisa della società. Il taglio ricade sui pensionati e non si distribuisce su tutti i cittadini, e può toccare anche assegni non particolarmente elevati. Da qui l'iniquità: il vantaggio per i conti pubblici si ripete ogni anno, mentre il costo resta concentrato su un solo gruppo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.598Z

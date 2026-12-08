@@ -23,6 +23,8 @@ image_subjects:
   - en:Clement Lindley Wragge
   - en:Charleville, Queensland
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Dare la colpa a chi esegue un metodo salva l'idea a costo di spostare la responsabilità. Nel caso dei cannoni contro le nuvole, la pioggia è arrivata appena una volta e poi nulla, con due pezzi esplosi. La spiegazione offerta è che la gente del posto non avesse sparato abbastanza colpi. Il gesto è antico e comune, e il metodo resta fuori dal discorso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.230Z

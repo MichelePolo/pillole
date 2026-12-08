@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Labour court
 image_miss: "voce senza immagine libera: en:Labor court, e voce senza immagine libera: it:Processo del lavoro"
+deep: Se ogni salario viene fissato dal tribunale caso per caso, un'impresa può ricevere il conto di arretrati imprevisti anche quando applica un contratto firmato dai sindacati più rappresentativi. Il lavoratore ottiene il trattamento adeguato solo andando in causa, e a farlo sono soprattutto i meno deboli. La tutela finisce così per dipendere dalla capacità di rivolgersi al giudice, più che da una regola chiara e uguale per tutti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.178Z

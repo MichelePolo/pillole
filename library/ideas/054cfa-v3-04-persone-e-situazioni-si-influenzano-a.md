@@ -23,6 +23,8 @@ image_subjects:
   - it:Interazionismo simbolico
   - en:Nudge theory
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Dire che il comportamento nasce da persona e situazione insieme cambia il modo di valutare un intervento. Una stessa misura può funzionare per chi condivide certe preferenze e fallire per chi non le condivide. Le spinte personalizzate sugli acquisti alimentari ne sono un esempio: il messaggio agisce meglio quando entra in sintonia con ciò che la persona già pensa. Le politiche pubbliche dovrebbero quindi aspettarsi reazioni diverse."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.421Z

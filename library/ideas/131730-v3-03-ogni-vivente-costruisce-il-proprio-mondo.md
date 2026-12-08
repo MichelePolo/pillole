@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Jakob von Uexküll
   - en:Jakob von Uexküll
+deep: "Uexküll mostra che l'ambiente non è un contenitore neutro: ogni specie ritaglia dal mondo solo ciò che le serve. Da qui deriva una conseguenza precisa, cioè che la stessa scena può avere tanti significati quanti sono gli organismi che la abitano. Il limite emerge quando questa prospettiva si chiude sul soggetto, perché il mondo finisce per dipendere da chi lo percepisce."
+deep_from: idea
 image:
   key: 18b2b7a62af5dfad41fc91c7.webp
   w: 469
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.07
+  subject: Jakob Johann von Uexküll
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.460Z

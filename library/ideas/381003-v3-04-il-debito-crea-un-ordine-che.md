@@ -24,6 +24,8 @@ image_subjects:
   - it:Necropolitica
   - en:Necropolitics
   - en:Achille Mbembe
+deep: "Per l'autrice il debito non si limita ad accumulare: ordina le vite e stabilisce chi merita protezione e chi può essere lasciato indietro. Il concetto di necropolitica sposta la discussione dal bilancio alla vita concreta, perché a decidere non sono solo i numeri. Applicarlo alla Corea del Sud dopo il 1997 significa leggere la precarietà come un meccanismo che esclude in modo sistematico alcuni gruppi, invece di un effetto collaterale."
+deep_from: idea
 image:
   key: 3b78bc13a7df987293aa7c81.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.44
     y: 0.56
+  subject: Achille Mbembe
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.964Z

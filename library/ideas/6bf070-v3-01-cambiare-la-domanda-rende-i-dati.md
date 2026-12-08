@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:United States Census Bureau
   - en:Survey methodology
+deep: Una serie storica è un confronto solo se ogni anno ha fatto la stessa domanda. Se la formulazione cambia, il salto nei numeri può venire dalla frase e non dalla realtà, e chi legge il grafico senza guardare come è stata posta la domanda attribuisce al fenomeno una variazione che non c'è.
+deep_from: idea
 image:
   key: 00fdc21f44bbed27c50c5194.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Census_Bureau.svg
   article: en:United States Census Bureau
+  subject: Sigillo dell'Ufficio del censimento degli Stati Uniti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.374Z

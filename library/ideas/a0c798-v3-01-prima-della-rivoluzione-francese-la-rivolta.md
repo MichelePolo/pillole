@@ -22,6 +22,8 @@ image_subjects:
   - it:Guerra dei contadini tedesca
   - it:Thomas Müntzer
   - it:Riforma protestante
+deep: Una rivolta così ampia non poteva avere un'unica origine, e la mescolanza di motivi religiosi, sociali ed economici spiega perché si estese in fretta in territori diversi. Quando la protesta si lega a una predicazione nuova, come quella della Riforma, le richieste materiali trovano un linguaggio condivisibile oltre i confini di un villaggio. Per questo va letta insieme alla Riforma, non come semplice effetto di una crisi agraria.
+deep_from: idea
 image:
   key: 29793f98781aa1bc5a174e31.webp
   w: 536
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.27
+  subject: Thomas Müntzer
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.476Z

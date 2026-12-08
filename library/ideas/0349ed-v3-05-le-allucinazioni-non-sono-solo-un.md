@@ -25,6 +25,8 @@ image_subjects:
   - it:Modello linguistico di grandi dimensioni
   - it:Motore di ricerca
 image_miss: "formato non gestito (video/webm): Photoreal-train.webm · it:Modello linguistico di grandi dimensioni: immagine già usata da 15 idee · it:Motore di ricerca: immagine già usata da un'idea della stessa fonte"
+deep: "Il confronto cambia il peso della critica: se gli errori sicuri di sé compaiono anche nei risultati di ricerca tradizionali, il problema non appartiene solo ai modelli linguistici. Siti inventati e commenti sbagliati ma pubblicati con tono fermo circolano già da prima. Questo non assolve gli errori dell'IA, ma invita a misurarli con lo stesso metro dei sistemi che già usiamo, invece di trattarli come un guasto nuovo e del tutto sconosciuto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.437Z

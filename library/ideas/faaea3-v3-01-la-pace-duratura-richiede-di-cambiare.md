@@ -24,6 +24,8 @@ image_subjects:
   - it:Johan Galtung
   - it:Pace positiva
   - it:Cooperativa
+deep: Fermare la violenza diretta non basta se restano in piedi le relazioni economiche che la producono. Un accordo che si occupa solo di armi e di singoli combattenti lascia intatta la struttura da cui il conflitto nasce, quindi la pace resta fragile. La distinzione tra pace negativa e pace positiva, ripresa da Galtung, serve proprio a separare l'assenza di combattimenti dal cambiamento delle strutture.
+deep_from: idea
 image:
   key: c3fa50f5fe61b00059319936.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.53
     y: 0.26
+  subject: Johan Galtung
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.790Z

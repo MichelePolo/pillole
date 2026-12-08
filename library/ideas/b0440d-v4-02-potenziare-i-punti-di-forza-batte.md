@@ -22,6 +22,8 @@ image_subjects:
   - en:Strength training
   - en:Competitive video game
   - en:Judo
+deep: Correggere una debolezza rende poco perché si parte da un livello in cui ogni passo costa molto e vale poco. Un punto già buono, spinto in avanti, si traduce in un vantaggio visibile. Luu descrive la sua crescita nei videogiochi competitivi come la scelta di smettere di insistere dove era scarso, per puntare su un vantaggio raro tra gli avversari. Nel lavoro, dove nessuno cerca attivamente le tue lacune, la stessa logica diventa una decisione su dove investire l'energia.
+deep_from: idea
 image:
   key: 5f8037bce9bc9e2444618266.webp
   w: 640
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.29
     y: 0.38
+  subject: Sessioni di fitness di gruppo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.417Z

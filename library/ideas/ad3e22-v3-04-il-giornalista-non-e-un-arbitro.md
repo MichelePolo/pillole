@@ -22,6 +22,8 @@ quiz:
   a: Perché il modo di presentare i dati e la scelta degli intervistati possono favorire un pregiudizio pur senza falsificare i fatti.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Scegliere quali fatti riportare e a chi dare la parola orienta chi legge, anche senza aggiungere un commento. Per questo il cronista assomiglia più a chi narra che a un giudice imparziale. Riconoscere questa selezione non toglie valore al mestiere: rende visibile la parte di racconto che ogni cronaca contiene, e con essa la responsabilità di chi scrive."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.099Z

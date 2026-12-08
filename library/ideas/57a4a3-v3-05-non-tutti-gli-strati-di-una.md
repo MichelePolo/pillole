@@ -24,6 +24,8 @@ image_subjects:
   - en:Residual neural network
   - en:Deep learning
   - en:Artificial neural network
+deep: Riportare uno strato al valore iniziale mostra che solo i primi, vicino all'ingresso, sono davvero critici, mentre i superiori contano poco. Ne segue che una rete sovra-capacitata tende a usare pochi strati decisivi. Nelle reti residuali, invece, le connessioni di scorciatoia spalmano questa sensibilità lungo tutta la profondità.
+deep_from: idea
 image:
   key: 65682375d898be3e0054ed38.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg
   article: en:Residual neural network
   bg: "#ffffff"
+  subject: Schema di un blocco residuale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.258Z

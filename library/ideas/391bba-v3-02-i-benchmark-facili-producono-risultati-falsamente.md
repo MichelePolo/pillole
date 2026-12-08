@@ -25,6 +25,8 @@ image_subjects:
   - it:Benchmark (informatica)
   - en:Software testing
 image_miss: "licenza non ammessa (LGPL): OGRE_screenshot_08.png · voce senza immagine libera: it:Benchmark (informatica), e licenza non ammessa (LGPL): OGRE_screenshot_08.png · en:Software testing: immagine già usata da 5 idee"
+deep: Un risultato che piace perché conferma le attese è proprio il caso in cui i controlli si allentano, e servirebbe il contrario. Build ambigue o script di prova sbagliati possono produrre numeri puliti ma falsi, che circolano più facilmente proprio perché sembrano plausibili. Prima di fidarsi di una misura conviene verificare l'ambiente e il test che l'ha prodotta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.839Z

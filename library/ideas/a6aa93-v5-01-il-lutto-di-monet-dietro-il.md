@@ -23,6 +23,8 @@ image_subjects:
   - it:Tramonto sulla Senna a Lavacourt, effetto d'inverno
   - it:Claude Monet
   - it:Lavacourt
+deep: Secondo Singer, dietro le tele di Lavacourt c'è il lutto per la morte di Camille, e la scelta di dipingere diventa un modo di reagire alla depressione. Questa lettura sposta l'attenzione dal soggetto allo stato d'animo di chi dipinge. Il ghiaccio che si scioglie sulla Senna assume così il valore di un desiderio di sollievo, più che di un semplice fenomeno stagionale.
+deep_from: idea
 image:
   key: d33c22b8d60614e9a63c5a88.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.51
     y: 0.32
+  subject: Claude Monet
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.450Z

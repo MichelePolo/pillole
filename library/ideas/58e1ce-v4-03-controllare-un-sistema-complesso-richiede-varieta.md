@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:W. Ross Ashby
   - en:Good regulator
+deep: "La legge della varietà richiesta, formulata da Ashby, dice che un sistema con molti stati possibili può essere governato solo da meccanismi di controllo che ne abbiano altrettanti. Applicata alla rete elettrica, l'idea trasforma una domanda vaga in una più precisa: quante informazioni e quanta capacità di intervento servono davvero per decidere bene. La risposta non è ancora nota, e il principio serve soprattutto a formulare il problema con più rigore."
+deep_from: idea
 image:
   key: 058f881bdb168600553fb369.webp
   w: 760
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.51
     y: 0.37
+  subject: William Ross Ashby
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.932Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Statistical significance
 image_miss: "voce senza immagine libera: en:Statistical significance, e voce senza immagine libera: it:Significatività"
+deep: Un risultato statisticamente significativo può comparire senza avere alcuna causa comune, mentre un risultato non significativo può celare un rischio reale che lo studio non rileva. Secondo l'autore, il test da solo non basta né per confermare né per escludere un'ipotesi di rischio. Gli strumenti statistici sono utili, ma la questione causale richiede altri elementi che il calcolo non fornisce da solo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.157Z

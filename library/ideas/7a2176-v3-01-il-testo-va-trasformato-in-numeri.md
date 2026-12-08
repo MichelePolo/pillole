@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - en:Artificial neural network
 image_miss: "voce senza immagine libera: en:Lexical analysis, e voce senza immagine libera: it:Analisi lessicale · en:Large language model: immagine già usata da 32 idee · en:Artificial neural network: immagine già usata da 8 idee"
+deep: "Una rete neurale elabora soltanto numeri, quindi il testo va convertito prima. Il passaggio spezza l'input in token, che possono essere parole intere, frammenti di parola o singoli caratteri, e a ciascun token corrisponde un numero. Da qui dipende molto: una parola rara o composta può essere scomposta in pezzi diversi, e il modello la gestisce con più o meno successo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.858Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Google Ads
   - it:Meta Platforms
+deep: "Se la piattaforma riceve solo una parte delle conversioni, il modello impara da esempi di clienti selezionati dai dati che riesce a vedere. Ne deriva un'ottimizzazione sulla porzione visibile delle vendite, non su quelle reali. Meno segnali significano un apprendimento più povero: il targeting perde precisione e ogni acquisto costa di più."
+deep_from: idea
 image:
   key: c030f85ec629d1d663bd87c9.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Google_Ads_logo.svg
   article: en:Google Ads
+  subject: Logo di Google Ads
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.153Z

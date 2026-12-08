@@ -20,6 +20,8 @@ quiz:
   a: Perché la memoria accumulata in un secolo vive nelle persone e nei ricordi, e non si trasferisce con gli spazi fisici né si ricostruisce con operazioni di marketing.
 image_subjects:
   - it:Stadio Giuseppe Meazza
+deep: Chi costruisce un nuovo stadio sposta le strutture, ma la memoria resta legata a chi ci è stato. Se seggiolini e rampe vengono replicati altrove, il luogo rimane un'altra cosa, perché la sua storia è fatta di persone che continuano a riconoscerla. Senza questo riconoscimento collettivo, un edificio che ha accolto un secolo di partite perde il suo significato per la città, anche se resta in piedi e funziona meglio di prima.
+deep_from: idea
 image:
   key: 518f696404603789ae1e8014.webp
   w: 800
@@ -28,6 +30,8 @@ image:
   license: CC-BY-SA-3.0
   page: https://it.wikipedia.org/wiki/File:Stadio_Meazza_2022.jpg
   article: it:Stadio Giuseppe Meazza
+  subject: Stadio Giuseppe Meazza
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.489Z

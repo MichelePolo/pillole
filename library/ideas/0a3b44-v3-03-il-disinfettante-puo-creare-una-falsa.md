@@ -21,6 +21,8 @@ image_subjects:
   - it:Disinfettante
   - en:Disinfectant
 image_miss: "licenza con attribuzione ma senza autore: Bio-dekon.jpg · immagine troppo piccola (188 px): Disinfection_with_mop.jpg"
+deep: "Il disinfettante è spesso visto come una garanzia, ma non sempre elimina le colonie che una spugna ospita. L'efficacia cala con l'usura, perché una spugna consumata offre più nascondigli e trattiene meglio i microrganismi. Il rischio secondario riguarda il comportamento: chi si sente protetto tende a maneggiare la spugna con meno cura, e la fiducia nella disinfezione finisce per aumentare l'esposizione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.081Z

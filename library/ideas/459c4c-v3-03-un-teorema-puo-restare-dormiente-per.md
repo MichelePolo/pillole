@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Galois theory
   - en:Fourier transform
+deep: Una teoria può restare inutilizzata per decenni, finché qualcuno non trova per lei un uso in un campo che il suo autore non immaginava. Ne deriva che giudicare un risultato dalla sua utilità immediata rischia di scartare proprio ciò che servirà più tardi. Secondo l'autore, gli sviluppi di un teorema possono durare due o tre secoli, come accade per Fourier, ripreso dalla musica digitale.
+deep_from: idea
 image:
   key: 0e3ce3cf760e0ab5af5bdcd1.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lattice_diagram_of_Q_adjoin_the_positive_square_roots_of_2_and_3,_its_subfields,_and_Galois_groups.svg
   article: en:Galois theory
   bg: "#ffffff"
+  subject: Reticolo di sottogruppi e sottocampi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.544Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:One-room schoolhouse
   - en:Protestant work ethic
+deep: "Il campanile ricordava quello di una chiesa, e l'edificio ospitava il culto la domenica: tra scuola e chiesa il confine era sottile. Chi la costruiva voleva che i bambini imparassero a lavorare duramente, in linea con lo spirito protestante. Quella convinzione si leggeva nella forma prima ancora che nei programmi, perché la ricompensa attesa era insieme terrena e celeste."
+deep_from: idea
 image:
   key: 4ec75b8e1276a1ce97a099cd.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._The_general_attitude_in_this_community_about_education_is_that_every_child_shou_._._._-_NARA_-_522410.jpg
   article: en:One-room school
+  subject: Scuola a una sola aula
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.269Z

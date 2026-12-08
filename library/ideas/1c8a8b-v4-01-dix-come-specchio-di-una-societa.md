@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Otto Dix
   - en:Otto Dix
+deep: Leggere Dix come cronaca più che come provocazione cambia il modo in cui si valuta la sua fama di pittore scandaloso. Se le figure sono osservazioni fedeli di reduci, emarginati e borghesi in cerca di svago, il disagio di chi guarda nasce dal riconoscere un paese reale, non da un'invenzione del pittore. Secondo Gray, il potere percepiva proprio questa fedeltà come una minaccia.
+deep_from: idea
 image:
   key: 1cd53192167651bf0cc18c65.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.46
     y: 0.44
+  subject: Otto Dix
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.162Z

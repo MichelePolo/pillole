@@ -24,6 +24,8 @@ image_subjects:
   - it:Ecocidio
   - en:Ecocide
   - it:Diritto ambientale
+deep: "Riconoscere il danno ambientale come danno autonomo cambia il modo di contare le perdite: se non viene registrato come categoria, resta invisibile nei conteggi e nei processi. Quando un paese include suolo, acqua e animali accanto alle vittime, la definizione del torto subito si allarga e chiede risposte anche per ciò che non ha un nome umano. Il lavoro sugli impatti ambientali dei conflitti sta contribuendo a dare forma a un diritto specifico."
+deep_from: idea
 image:
   key: 78cbea6abf6b4a3070ede174.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg
   article: it:Ecocidio
+  subject: Diboscamento in Europa centrale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.197Z

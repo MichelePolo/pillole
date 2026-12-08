@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Herbert Spencer
   - en:Henry Sidgwick
+deep: "Distinguere tra deduzione da leggi della vita e calcolo dei risultati cambia il compito della morale: la regola non si limita a sommare gli esiti previsti, ma pretende di discendere da principi. È proprio questa pretesa che Sidgwick mise in discussione. Chi vuole correggere le intuizioni con la scienza deve chiedersi se la deduzione regga, o se il sistema si limiti a sistemare in ordine ciò che si pensava."
+deep_from: idea
 image:
   key: d18db13df99dcb80b24c0a4b.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.47
     y: 0.42
+  subject: Henry Sidgwick
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.685Z

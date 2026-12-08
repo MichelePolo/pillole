@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - en:Scaling law
 image_miss: "voce senza immagine libera: en:Chinchilla (language model) · en:Large language model: immagine già usata da 56 idee · voce senza immagine libera: en:Power law, e voce senza immagine libera: it:Legge di potenza"
+deep: "Il risultato corregge un'abitudine diffusa: far crescere il modello più in fretta dei dati. Se due quantità devono crescere insieme a budget fisso, ogni parametro in più va bilanciato con token in più, altrimenti una parte della capacità resta inutilizzata. Il confronto tra il modello da 70 miliardi e quello da 280 rende concreta la tesi. La conseguenza è che la scelta della dimensione diventa una decisione sui dati, non soltanto sull'hardware disponibile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.473Z

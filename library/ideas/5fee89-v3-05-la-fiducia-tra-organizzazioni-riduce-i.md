@@ -22,6 +22,8 @@ quiz:
   a: Perché negoziare contratti che garantiscano un buon servizio e farli rispettare è costoso, quindi tanto vale fare tutto in casa.
 image_subjects:
   - en:Trust (social science)
+deep: Quando tra le organizzazioni manca fiducia, negoziare contratti abbastanza dettagliati da garantire un servizio decente può costare più di quanto valga il risultato, e allora conviene fare tutto in casa. Lo stesso accade dentro un'azienda, dove i team che non si fidano l'uno dell'altro si chiudono nei propri feudi. Secondo l'autore, una leadership che fa rispettare l'onestà può ridurre questi costi, e la fiducia conta più dei contratti.
+deep_from: idea
 image:
   key: fe5b58e39fc7dd370737382a.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Trust_in_others_in_Europe,_OWID.svg
   article: en:Trust (sentiment)
   bg: "#ffffff"
+  subject: Fiducia negli altri in Europa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.445Z

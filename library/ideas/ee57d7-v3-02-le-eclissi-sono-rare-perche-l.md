@@ -22,6 +22,8 @@ image_subjects:
   - it:Eclissi solare
   - en:Solar eclipse
   - it:Luna
+deep: "Un'orbita lunare perfettamente sullo stesso piano di quella terrestre farebbe passare la Luna davanti al Sole a ogni novilunio, e le eclissi sarebbero una cosa mensile. Il fatto che la Luna passi quasi sempre sopra o sotto il disco solare sposta la rarità dal caso astronomico alla geometria: la coincidenza richiede che i due piani si intersechino nello stesso punto nello stesso momento. Il tema dell'inclinazione collega così eclissi, anomalie orbitali e la storia violenta del sistema Terra-Luna."
+deep_from: idea
 image:
   key: 26c64702ce3d06af8dda5014.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Eclipse20260812Leon.jpg
   article: it:Eclissi solare
   bg: "#090908"
+  subject: Eclissi solare totale a León
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.972Z

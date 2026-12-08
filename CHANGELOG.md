@@ -1,5 +1,39 @@
 # Changelog
 
+## [0.2.10](https://github.com/MichelePolo/pillole/compare/v0.2.9...v0.2.10) (2026-12-08)
+
+
+### Features
+
+* **immagini:** tetto di peso di 150 KB per le immagini nuove ([#117](https://github.com/MichelePolo/pillole/issues/117)) ([940b94c](https://github.com/MichelePolo/pillole/commit/940b94ce78cd5fb89d9f17c714b436c9540383c2))
+
+
+### Bug Fixes
+
+* **immagini:** licenze solo USA, email nei crediti, errori e batch senza scadenza ([#119](https://github.com/MichelePolo/pillole/issues/119)) ([c66c065](https://github.com/MichelePolo/pillole/commit/c66c065be7d95f17a566c04adf40883a7a05ac58))
+* **immagini:** tolte 17 immagini non in pubblico dominio in Italia ([#120](https://github.com/MichelePolo/pillole/issues/120)) ([9160aa8](https://github.com/MichelePolo/pillole/commit/9160aa8957a11b1756428e7c86d24ddadad4bf00))
+
+## [0.2.9](https://github.com/MichelePolo/pillole/compare/v0.2.8...v0.2.9) (2026-12-07)
+
+
+### Features
+
+* **immagini:** la didascalia di ogni immagine, scelta dal modello ([#115](https://github.com/MichelePolo/pillole/issues/115)) ([2b19f95](https://github.com/MichelePolo/pillole/commit/2b19f9511b029bc13823d70eb9eac5324ca88bf4))
+
+## [0.2.8](https://github.com/MichelePolo/pillole/compare/v0.2.7...v0.2.8) (2026-12-07)
+
+
+### Features
+
+* **pipeline:** «In profondità» per ogni idea (prompt v6 e npm run deep) ([#113](https://github.com/MichelePolo/pillole/issues/113)) ([7a333d6](https://github.com/MichelePolo/pillole/commit/7a333d6e96309605e18f66ffeac895f40798cb68))
+
+## [0.2.7](https://github.com/MichelePolo/pillole/compare/v0.2.6...v0.2.7) (2026-12-07)
+
+
+### Features
+
+* **immagini:** il soggetto di ogni immagine, dal titolo della voce di Wikipedia ([#111](https://github.com/MichelePolo/pillole/issues/111)) ([a69c579](https://github.com/MichelePolo/pillole/commit/a69c579dfe2b95e3f52705d16916d75c2a2e48b2))
+
 ## [0.2.6](https://github.com/MichelePolo/pillole/compare/v0.2.5...v0.2.6) (2026-12-07)
 
 

@@ -23,6 +23,8 @@ image_subjects:
   - en:Saul Kripke
   - it:Saul Kripke
   - it:Normatività
+deep: "Dire che il significato è normativo vuol dire che tra intenzione e risposta esiste un dovere, non soltanto una regolarità. Ne segue che un errore di calcolo non riscrive ciò che si intendeva: la distanza tra quanto si è fatto e quanto si doveva fare diventa il criterio di valutazione. La questione è centrale perché separa ciò che accade in una mente da ciò che quella mente dovrebbe fare."
+deep_from: idea
 image:
   key: 059a515767b6a8f116d596f7.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.47
     y: 0.48
+  subject: Schema di should, ought, must
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

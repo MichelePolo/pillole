@@ -23,6 +23,8 @@ image_subjects:
   - it:Surgelazione
   - it:Batteri
   - it:Congelamento
+deep: Il congelamento non uccide i microrganismi, ma sottrae loro l'acqua disponibile, ed è per questo che la crescita si arresta. La soglia di -18 gradi indica una temperatura in cui gran parte dell'acqua è ghiacciata, non un confine netto oltre il quale tutto diventa sicuro. Quando la temperatura sale, torna acqua liquida a disposizione dei microrganismi e la crescita può ripartire, con i rischi che ne derivano.
+deep_from: idea
 image:
   key: df2715617667547d46a262a7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Abbattitore_di_temperatura_commerciale.jpg
   article: it:Surgelazione
+  subject: Abbattitore di temperatura commerciale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.439Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Algebraic number field
   - en:Riemann hypothesis
 image_miss: "voce senza immagine libera: en:Dedekind zeta function · voce senza immagine libera: en:Algebraic number field, e voce senza immagine libera: it:Campo di numeri · en:Riemann hypothesis: immagine già usata da un'idea della stessa fonte"
+deep: La congettura estesa di Riemann sostituisce la funzione zeta con la funzione zeta di Dedekind, definita per ogni campo di numeri. Per ciascun campo, tutti gli zeri nella striscia critica stanno sulla retta Re(s)=½. Quando il campo è quello dei razionali, le due funzioni coincidono, quindi la versione estesa contiene quella originale.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.874Z

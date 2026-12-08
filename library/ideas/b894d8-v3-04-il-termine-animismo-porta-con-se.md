@@ -24,6 +24,8 @@ image_subjects:
   - en:Edward Burnett Tylor
   - it:Edward Burnett Tylor
 image_miss: "licenza con attribuzione ma senza autore: Edward_Burnett_Tylor.jpg · licenza con attribuzione ma senza autore: Edward_Burnett_Tylor.jpg"
+deep: Quando Edward Tylor, nel 1871, adottò il termine animismo, lo usò dentro uno schema evolutivo che riservava la categoria ai popoli giudicati primitivi. Con il colonialismo razziale, la parentela tra umani e animali finì per essere attribuita soprattutto a culture nere e non europee, come segno di distanza. Più tardi Nurit Bird-David ne fece un approccio relazionale, non il simbolo di un'epistemologia fallita. Usare la parola significa portarsi dietro questa storia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.967Z

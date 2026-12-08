@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Biomassa
   - it:Legno
+deep: Una fonte che si rigenera descrive il ciclo di produzione del combustibile, non quello che accade nell'aria di una stanza. Chi valuta una politica energetica guardando solo a questo criterio mette tra parentesi la salute delle persone più vicine al fumo. La rinnovabilità diventa così un'etichetta che regge sul piano normativo ma non dice quanto il combustibile pesi sulla qualità dell'aria. Due legni identici possono avere effetti molto diversi a seconda di come e dove bruciano.
+deep_from: idea
 image:
   key: 5eaa294446b09ed29cd526f0.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Bois.JPG
   article: it:Legno
+  subject: Sezione di tronco d'albero
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.376Z

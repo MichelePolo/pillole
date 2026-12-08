@@ -23,6 +23,8 @@ image_subjects:
   - en:Dispositionalism
   - it:Saul Kripke
   - it:Semantica
+deep: "Il disposizionalismo promette di ridurre il significato a qualcosa di osservabile, cioè alle risposte che una persona tende a dare. La conseguenza è che un errore sistematico finirebbe per diventare il significato stesso, come se chi sbaglia sempre intendesse un'altra cosa. Il limite più netto è la normatività: una disposizione dice cosa faremo, mentre il significato dovrebbe dire cosa dovremmo fare."
+deep_from: idea
 image:
   key: 2a94d4596ce5924d69a9e61d.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Word,_object,_and_thought.svg
   article: en:Semantics
   bg: "#ffffff"
+  subject: Schema di parola, oggetto e pensiero
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.024Z

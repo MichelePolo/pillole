@@ -23,6 +23,8 @@ image_subjects:
   - it:Venezia
   - it:Walter Siti
   - it:Esotismo
+deep: "Siti rovescia il modo classico di intendere l'esotico: non è ciò che sta lontano, ma ciò che, pur vicino e familiare, sfugge alla possibilità di essere conosciuto. Venezia diventa così un labirinto d'acqua in cui perdersi senza perdere la propria natura. La distanza geografica conta meno dell'estraneità che si prova davanti a un luogo che non si riesce a decifrare, anche quando è quello in cui si vive."
+deep_from: idea
 image:
   key: 7cb0d1fabddbbf252d00f9b7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg
   article: it:Venezia
+  subject: Veduta aerea di Venezia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.341Z

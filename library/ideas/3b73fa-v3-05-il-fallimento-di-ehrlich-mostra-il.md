@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:The Population Bomb
   - en:Paul R. Ehrlich
+deep: Un'anticipazione sbagliata costa poco finché nessuno la confronta con i fatti successivi, e la memoria tende a conservare solo i casi in cui si è avuto ragione. Senza un elenco completo delle previsioni, anche le convinzioni più fragili sembrano solide. Ammettere un errore permette di capire quale parte del ragionamento va rivista, invece di difendere l'intero impianto.
+deep_from: idea
 image:
   key: 090f7372d7276f75bad1fd71.webp
   w: 509
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.43
     y: 0.39
+  subject: Paul R. Ehrlich
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.520Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Kurt Gödel
   - en:Marvin Minsky
   - en:Gödel's incompleteness theorems
+deep: Il teorema dice che certe verità sfuggono alla dimostrazione formale; passare da qui all'idea che l'intuizione umana le raggiunga è un passo che molti non accettano. La tesi che la mente acceda alla verità in un modo non riducibile al calcolo è attribuita a Gödel, ma non è un risultato dimostrato dal teorema. Minsky obietta che anche l'uomo sbaglia, quindi non offre una prova di superiorità sulla macchina. La questione riguarda il modo di conoscere la verità più che la matematica in sé.
+deep_from: idea
 image:
   key: 75184dc1aac79e456fe88f6e.webp
   w: 770
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.29
+  subject: Marvin Minsky
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:07.322Z

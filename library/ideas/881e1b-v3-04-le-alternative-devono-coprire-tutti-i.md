@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Bayes' theorem
 image_miss: "en:Bayes' theorem: immagine già usata da un'idea della stessa fonte"
+deep: "Una partizione completa significa che le ipotesi non si sovrappongono e non lasciano fuori nessun caso. Se manca anche una sola possibilità, la somma delle probabilità a posteriori non arriva a uno e l'aggiornamento produce numeri che non descrivono più la situazione. Vale anche per l'evento osservato: se la sua probabilità è zero, la formula non ha senso. Quando queste condizioni reggono, il calcolo resta coerente con se stesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:15.204Z

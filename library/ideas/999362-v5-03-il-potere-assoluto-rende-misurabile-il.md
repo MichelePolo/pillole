@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - it:Jared Diamond
   - it:Monarchia
+deep: Un esperimento naturale funziona quando una variabile cambia per ragioni estranee al fenomeno studiato. Qui la consanguineità diventa un indicatore indiretto del sovrano, e la crescita del paese durante il regno si confronta con la sua media storica. Il limite è che guerre ed epidemie interferiscono con il risultato, quindi il metodo produce indicazioni e non prove. Il suo punto di forza è che solo sotto un potere assoluto il singolo sovrano può essere isolato in questo modo.
+deep_from: idea
 image:
   key: 120492826555e39ab5e0dc9a.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.52
     y: 0.35
+  subject: Jared Diamond
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.248Z

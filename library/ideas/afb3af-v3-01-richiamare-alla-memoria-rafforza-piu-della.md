@@ -23,6 +23,8 @@ image_subjects:
   - en:Memory consolidation
   - en:Learning
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Chi chiude il libro e prova a ricordare ciò che ha letto costringe la memoria a ricostruire il contenuto, invece di riconoscerlo. Per questo il ripasso passivo, anche ripetuto, offre meno di quanto sembri. La ricerca su questo effetto risale all'inizio del Novecento e oggi è tra le conclusioni meglio documentate della psicologia cognitiva. Il recupero attivo si inserisce quindi in un sapere consolidato, non in una moda didattica recente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.063Z

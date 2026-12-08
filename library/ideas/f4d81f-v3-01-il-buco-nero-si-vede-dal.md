@@ -22,6 +22,8 @@ image_subjects:
   - en:Messier 87
   - en:Event Horizon Telescope
   - en:Black hole
+deep: "Il buco nero stesso non si vede, perché non emette luce: quello che si osserva è il gas caldo che gli gira intorno. La gravità piega il percorso di quella luce, e intorno alla zona scura si disegna un anello brillante. L'immagine mostra quindi l'ombra del buco nero, cioè il suo contorno, non l'oggetto in sé. Il diametro di quell'anello dipende quasi soltanto dalla massa."
+deep_from: idea
 image:
   key: 85af21769715625812cf62f7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg
   article: en:Messier 87
   bg: "#0d0e0e"
+  subject: Il nucleo della galassia M87
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.408Z

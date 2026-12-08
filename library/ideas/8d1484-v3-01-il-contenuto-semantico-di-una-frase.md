@@ -26,6 +26,8 @@ image_subjects:
   - it:Teoria dell'informazione
   - en:Semantic information
 image_miss: "immagine troppo piccola (284 px): ClaudeShannon_MFO3807.jpg · voce inesistente: en:Semantic information"
+deep: "Misurare il contenuto di una frase in base a quanti mondi possibili esclude sembra intuitivo: più una frase è improbabile, più dice. Il problema emerge con le verità logiche, che non escludono nulla e risultano quindi prive di informazione, mentre le contraddizioni ne ricevono la quantità massima. Il limite è questo: la teoria non separa la verità dal contenuto, e lascia la proposta utile soprattutto come primo tentativo formale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.956Z

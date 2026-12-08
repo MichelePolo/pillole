@@ -22,6 +22,8 @@ image_subjects:
   - it:Anne-Marie Miéville
   - en:Anne-Marie Miéville
 image_miss: "voce inesistente: it:Anne-Marie Miéville · voce senza immagine libera: en:Anne-Marie Miéville"
+deep: Un'inquadratura di un'auto che guida può passare a una persona che arriva in un'altra casa, e un volto nella roccia può condurre a una donna vestita in modo diverso in un altro giorno. Questi salti rompono le regole della continuità, e così il tempo trascorso resta in sospeso. Lo spettatore non sa con esattezza quanto sia passato, e questa incertezza coincide con lo stato emotivo del personaggio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.614Z

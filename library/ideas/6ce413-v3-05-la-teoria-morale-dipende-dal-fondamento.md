@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Divine command theory
   - en:Consequentialism
+deep: "Due teorie possono dare gli stessi giudizi su ciò che è obbligatorio o vietato e restare diverse nel fondamento. L'accordo sui casi concreti non decide da solo quale teoria sia vera: la stessa lista di giudizi si può spiegare con la volontà divina o con il valore dei risultati. Così la scelta tra consequenzialismo e non-consequenzialismo passa dalla spiegazione ritenuta più convincente, non dai giudizi prodotti."
+deep_from: idea
 image:
   key: da044704a939d09e2eebd3d3.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.58
     y: 0.21
+  subject: Sant'Agostino, dipinto di Philippe de Champaigne
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.593Z

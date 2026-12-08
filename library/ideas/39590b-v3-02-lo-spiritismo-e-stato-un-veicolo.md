@@ -27,6 +27,8 @@ image_subjects:
   - en:Spiritualism
   - en:Ann Braude
 image_miss: "it:Spiritismo: immagine già usata da un'idea della stessa fonte · pagina di disambiguazione: en:Spiritualism · voce inesistente: en:Ann Braude"
+deep: Il fatto che lo spiritismo fosse soprattutto un movimento di donne cambia il modo di leggere la sua diffusione. Dichiararsi portatrici di un dono spirituale permetteva a chi non aveva voce nelle chiese di parlare con autorità. Secondo la lettura di Braude, questo canale portò anche le idee sui diritti femminili nell'America di metà Ottocento, dove quella autorità era altrimenti negata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.112Z

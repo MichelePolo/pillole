@@ -24,6 +24,8 @@ image_subjects:
   - it:Forma (filosofia)
   - it:Porfirio
   - it:Universale (filosofia)
+deep: Il percorso descritto parte dai sensi e arriva alle Forme senza saltare nessun gradino. Il concetto formato dall'immaginazione è già un'immagine che coglie i tratti comuni della specie, quindi funziona come universale. Ne deriva che la conoscenza non è un salto improvviso, ma una costruzione graduale. L'astrazione, per quanto utile, resta però solo il primo passo verso le Forme separate.
+deep_from: idea
 image:
   key: 6889459b110d6871e5a1dbcf.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Michelangelo,_schiavo_detto_atlante_(dettaglio).jpg
   article: it:Forma (filosofia)
+  subject: Schiavo detto Atlante di Michelangelo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.570Z

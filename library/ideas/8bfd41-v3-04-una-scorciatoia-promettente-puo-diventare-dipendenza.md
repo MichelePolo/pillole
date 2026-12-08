@@ -21,6 +21,8 @@ image_subjects:
   - en:Ars notoria
   - en:Giovanni di Morigny
 image_miss: "voce inesistente: en:Ars notoria · voce inesistente: en:Giovanni di Morigny"
+deep: L'esperienza di Giovanni di Morigny, che l'autore accosta a una dipendenza, mostra una distanza tra giudizio e comportamento. Non potendo permettersi libri e lezioni, cercava nel testo la via più breve al sapere. Scoprì poi che il libro ingannava e danneggiava l'anima, ma non riusciva a lasciarlo. Solo visioni che minacciavano la vita lo fermarono.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.700Z

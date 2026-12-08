@@ -22,6 +22,8 @@ image_subjects:
   - it:Imputabilità
   - en:Criminal responsibility
   - en:Age of criminal responsibility
+deep: Rispondere penalmente di un'azione significa essere riconosciuti come soggetti socialmente responsabili, non solo maturi. Con l'adolescenza il minore deve rendere conto alla società nel suo insieme, non solo ai genitori o agli insegnanti. Per questo l'imputabilità può dipendere anche da quel riconoscimento. Chi è riconosciuto così deve avere diritti e responsabilità corrispondenti, altrimenti il riconoscimento resta incoerente.
+deep_from: idea
 image:
   key: d5889bb59331005aeb491982.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.24
     y: 0.47
+  subject: Omicidio in casa di Jakub Schikaneder
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.706Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Peer review
   - it:Metodo scientifico
   - it:Rivoluzione scientifica
+deep: Un risultato che chiunque possa controllare non dipende dalla fiducia in chi lo annuncia. Questo spostamento rende il sapere condivisibile, e la verifica diventa il criterio pratico per distinguere la scienza dalle pratiche esoteriche. Le discipline occulte, al contrario, affidavano la conoscenza a una cerchia chiusa, che operava in segreto e non poteva essere esaminata dagli altri.
+deep_from: idea
 image:
   key: 670b333d2bd87cc0495237a8.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.36
     y: 0.14
+  subject: Revisore che valuta una domanda di finanziamento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:10.903Z

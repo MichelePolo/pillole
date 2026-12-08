@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Africa subsahariana
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Se le relazioni tra persone dello stesso sesso esistono da millenni, il vuoto nelle descrizioni antropologiche dell'Africa subsahariana non dipende dalla mancanza di prove. Dipende dalle categorie con cui lo studioso ha letto quelle società, che hanno potuto ignorare o distorcere ciò che c'era. Ne segue una regola di metodo: prima di descrivere una cultura altrui conviene controllare quali lenti si stanno usando, perché possono far sparire ciò che esiste."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.914Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Vendor lock-in
 image_miss: "voce senza immagine libera: en:Vendor lock-in, e voce senza immagine libera: it:Vendor lock-in"
+deep: Chiedersi se un componente sia prodotto in patria porta fuori strada, perché quasi nessuna catena tecnologica è interamente nazionale. Più utile è separare le dipendenze sostituibili da quelle che bloccano il cliente in modo permanente. Il vincolo diventa visibile solo quando si calcolano i costi di migrazione, l'accesso alle configurazioni e le licenze indispensabili, cioè prima di firmare.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.446Z

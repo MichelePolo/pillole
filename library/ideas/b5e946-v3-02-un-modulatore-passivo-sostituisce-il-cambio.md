@@ -22,6 +22,8 @@ image_subjects:
   - en:Bragg peak
   - en:Hadron therapy
   - it:Adroterapia
+deep: "Passare da un'energia all'altra significa rallentare o fermare il fascio a ogni strato, e il tempo si accumula proprio in quei passaggi. Con un modulatore la personalizzazione si sposta a monte: lo spessore viene calibrato per il singolo paziente prima della seduta, mentre durante il trattamento il fascio resta a un'unica energia. Il compito di modellare la dose passa così dalla macchina al materiale interposto."
+deep_from: idea
 image:
   key: 3ea7d1efc39ac8c5859eef80.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Bragg_Curve_for_Alphas_in_Air-PT-en.svg
   article: en:Bragg peak
+  subject: Curva di Bragg per particelle alfa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.451Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Carbon tax
   - en:Cap and trade
+deep: Un prezzo sulle emissioni produce tagli che si possono contare, non solo previsioni di modelli. La media indicata è però un dato di sintesi, quindi il risultato cambia con il modo in cui la misura è costruita e applicata. La stessa tassa o lo stesso sistema di permessi può dare effetti diversi a seconda dei dettagli, e chi valuta questi strumenti deve guardare al disegno concreto più che all'idea generale.
+deep_from: idea
 image:
   key: a6f6316e39df6fd4978d6acb.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Prim_GRES.jpg
   article: en:Carbon tax
+  subject: Centrale elettrica di Luchegorsk
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.444Z

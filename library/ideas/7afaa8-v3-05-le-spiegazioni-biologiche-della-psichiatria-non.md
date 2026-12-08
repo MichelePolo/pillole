@@ -24,6 +24,8 @@ image_subjects:
   - en:Thomas Insel
   - en:National Institute of Mental Health
   - en:Psychiatry
+deep: "Nonostante decenni di neuroscienze e genetica, nella psichiatria le spiegazioni biomediche solide restano rare per quasi tutti i disturbi. Thomas Insel, dopo tredici anni di ricerca e miliardi di dollari, riconobbe che quel lavoro non aveva migliorato la vita dei pazienti. Da questo non discende che la biomedicina sia sbagliata: discende che il modello della medicina somatica non si trasferisce facilmente alla salute mentale."
+deep_from: idea
 image:
   key: 0729cbf23c20380ddd9d42cb.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.52
     y: 0.25
+  subject: Thomas R. Insel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.274Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:William Byrd
   - en:Mass for Four Voices
   - en:William Byrd
+deep: "La sobrietà contrappuntistica, senza virtuosismi, serve a una preghiera raccolta destinata a piccoli gruppi, e l'intensità viene dalla condotta delle voci più che dagli effetti. Anche la stampa senza frontespizio fa parte del messaggio: il segreto entra nella forma stessa del libro, non solo nel contenuto. Così la clandestinità diventa un tratto della scrittura musicale."
+deep_from: idea
 image:
   key: 50dbcc220adfdd6a5b2b81b4.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:William_Byrd_Mass_for_4_Voices_Kyrie_score.png
   article: en:Mass for Four Voices
   bg: "#ffffff"
+  subject: Messa a quattro voci di William Byrd
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.216Z

@@ -27,6 +27,8 @@ image_subjects:
   - it:Colonialismo
   - it:Canada
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "L'orecchio di latta è un filtro che non si vede: chi ne è dotato giudica i suoni di altre culture con criteri occidentali senza accorgersene. Il problema non è solo non capire una musica diversa, ma non accorgersi che il filtro assegna valori in modo gerarchico. Accorgersi del filtro è la premessa per ascoltare in modo diverso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.550Z

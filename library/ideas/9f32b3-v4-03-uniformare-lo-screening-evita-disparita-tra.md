@@ -19,6 +19,8 @@ quiz:
   a: L'esame dovrebbe entrare nelle prestazioni uniformi del Servizio sanitario nazionale.
 image_subjects:
   - it:Servizio sanitario nazionale
+deep: "Quando la sanità dipende dalle Regioni, un diritto che dovrebbe valere per tutti diventa una questione geografica. La conseguenza è concreta: due neonati con la stessa condizione possono ricevere una diagnosi in tempi diversi solo perché sono nati in luoghi differenti. Inserire l'esame tra le prestazioni garantite a livello nazionale cambierebbe la logica, legando il servizio al nuovo nato e non al territorio di residenza."
+deep_from: idea
 image:
   key: ff2104af1fbc8ab3fb79b684.webp
   w: 523
@@ -30,6 +32,8 @@ image:
   focus:
     x: 0.5
     y: 0.32
+  subject: William Beveridge
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.337Z

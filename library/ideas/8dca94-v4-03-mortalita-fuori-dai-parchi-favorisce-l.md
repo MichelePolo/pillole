@@ -22,6 +22,8 @@ image_subjects:
   - it:Parco provinciale Algonquin
   - en:Algonquin Provincial Park
   - en:Eastern wolf
+deep: La protezione di un parco non si ferma ai suoi confini. Se i lupi che escono vengono uccisi, la popolazione resta scarsa, e una popolazione scarsa trova più facilmente partner tra coyote e ibridi, che fuori da Algonquin sono numerosi. Il parco fa comunque la sua parte, perché foreste mature e grandi prede come l'alce tengono bassa la presenza dei coyote. Il problema è quindi uno squilibrio tra ciò che accade dentro e ciò che accade al margine.
+deep_from: idea
 image:
   key: 8c249a4883cb16d1028408f6.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Algonquin_Cache_Lake_Lookout.JPG
   article: en:Algonquin Provincial Park
+  subject: Parco provinciale di Algonquin
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.149Z

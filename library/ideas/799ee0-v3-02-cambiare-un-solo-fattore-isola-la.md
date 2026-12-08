@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Experiment
   - it:Esperimento
+deep: "Far variare un solo elemento e tenere fermo tutto il resto permette di attribuire le differenze nelle risposte a quell'elemento. In una verifica di questo tipo, persone con richieste equivalenti si distinguono soltanto per l'accento, e il confronto diventa leggibile anche quando la discriminazione non si vede direttamente. Il metodo ha limiti precisi: dipende dal numero di casi, dal momento in cui si svolge la prova e dalle condizioni di ogni singola interazione."
+deep_from: idea
 image:
   key: 768059a74ad509c2a4f25af0.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.71
     y: 0.24
+  subject: Feci essiccate in forno
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.901Z

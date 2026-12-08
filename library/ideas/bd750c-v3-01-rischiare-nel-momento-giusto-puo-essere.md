@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Poker
   - en:Poker
+deep: Nei giochi di probabilità, come il poker, ogni mano parte da una puntata obbligatoria presa prima di vedere le carte, quindi evitare il rischio ha un costo reale. Chi si tiene lontano dalla posta vede i gettoni scivolare via poco alla volta e arriva alle mani buone senza fiches per sfruttarle. In certi momenti ha quindi senso puntare l'intera posta su una mano promettente. La tesi è che la prudenza assoluta possa trasformare una perdita lenta in una perdita certa.
+deep_from: idea
 image:
   key: 802334baeec30c768da61fb2.webp
   w: 528
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Cards_royalflushhearts.jpg
   article: it:Poker
+  subject: Scala reale di cuori
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.594Z

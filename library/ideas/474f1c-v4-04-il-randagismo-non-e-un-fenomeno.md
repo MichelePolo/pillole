@@ -22,6 +22,8 @@ image_subjects:
   - en:Feral dog
   - it:Randagismo
   - it:Cane
+deep: Le quattro categorie servono a evitare che una parola sola descriva animali con bisogni e rapporti con le persone molto diversi. Un cane di proprietà che esce di casa e un cane inselvatichito che evita ogni contatto non richiedono le stesse risposte. Poiché i confini sono sfumati e un animale può cambiare categoria nel tempo, la classificazione descrive momenti della vita di un cane più che identità fisse.
+deep_from: idea
 image:
   key: 2aee653a8f44a032ce2bb936.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:1saved_by_Ravi_Gill.jpg
   article: en:Free-ranging dog
+  subject: Cani randagi
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Brahan Seer
   - it:Tradizione orale
   - it:Coinneach Odhar
+deep: Finché una storia circola a voce, ogni racconto può aggiungere, togliere o spostare qualcosa, e nessuna versione prevale. Quando viene scritta, invece, si ferma su un testo, e le varianti scomparse diventano difficili da recuperare. La profezia su Lady Seaforth compare nella versione ufficiale solo dopo molto tempo dagli eventi, eppure appare come l'originale. La distanza dal fatto si nasconde proprio nella pagina che sembra più sicura.
+deep_from: idea
 image:
   key: 5fbcc07269ec21f8db7ed867.webp
   w: 394
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.63
     y: 0.24
+  subject: Cantastorie manaschi del Kirghizistan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.829Z

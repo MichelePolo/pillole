@@ -20,6 +20,8 @@ quiz:
   a: Il saggio esplora domande senza sapere dove andrà a finire, mentre il pezzo promozionale è costruito per portare il lettore ad acquistare un libro.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Per Mesha Maren il saggio nella sua forma più pura nasce da domande aperte, e chi lo scrive non sa dove approderà. Un testo scritto per vendere un libro ha invece già una destinazione. I brevi pezzi promozionali pubblicati online imitano l'aspetto dell'arte senza esserlo, e Maren ammette di averne scritti anche lei. Il problema, secondo lei, non è promuovere un libro, ma usare la forma saggistica come semplice strumento di vendita, che ne svuota lo spirito.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.437Z

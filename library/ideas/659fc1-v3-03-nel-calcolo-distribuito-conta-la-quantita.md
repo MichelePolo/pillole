@@ -23,6 +23,8 @@ image_subjects:
   - en:Distributed computing
   - en:NVLink
 image_miss: "voce inesistente: en:Tensor parallelism · voce senza immagine libera: en:Distributed computing, e voce senza immagine libera: it:Calcolo distribuito · immagine troppo piccola (120 px): NVidia_NVLink_two_lines_of_text.png"
+deep: Dividere un calcolo tra macchine sposta il collo di bottiglia dal processore alla rete. Il parallelismo tensoriale, che dentro una stessa GPU sfrutta collegamenti velocissimi, diventa impraticabile tra due computer collegati via rete per la mole di dati da scambiare. Conviene allora progettare la divisione in modo che passino pochi dati, come le attivazioni tra un layer e l'altro. Lo stesso criterio vale per qualunque calcolo distribuito.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.569Z

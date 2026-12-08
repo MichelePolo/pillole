@@ -25,6 +25,8 @@ image_subjects:
   - it:Shanghai
   - en:Shanghai
 image_miss: "voce senza immagine libera: en:Gail Hershatter · it:Shanghai: immagine già usata da un'idea della stessa fonte · en:Shanghai: immagine già usata da un'idea della stessa fonte"
+deep: Un genere che rimpiange un'età dell'oro dice spesso più del suo tempo che del passato. Gli autori delle guide usavano i modelli classici per lamentare il declino, come gli storici facevano con i sovrani antichi. Chi legge oggi un testo sulla decadenza dovrebbe chiedersi quale idea di bene passato lo muove. Così la fonte diventa documento di un desiderio, oltre che di un fatto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.440Z

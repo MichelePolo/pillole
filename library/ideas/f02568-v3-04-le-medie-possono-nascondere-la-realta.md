@@ -19,6 +19,8 @@ quiz:
   a: Perché può nascondere la distribuzione reale dei dati, facendo sembrare omogenea una situazione molto variabile.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Una media riassume un insieme, ma non dice come i valori sono distribuiti attorno a sé. Basta un valore molto alto per spostarla fino a descrivere male quasi tutti gli elementi del gruppo. Affiancare alla media un indicatore di dispersione, come la variabilità, permette di capire se il dato centrale è davvero rappresentativo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.685Z

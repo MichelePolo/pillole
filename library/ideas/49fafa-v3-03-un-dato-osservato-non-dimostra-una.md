@@ -25,6 +25,8 @@ image_subjects:
   - en:Artificial intelligence
   - it:Mercato del lavoro
 image_miss: "it:Intelligenza artificiale: immagine già usata da 10 idee · en:Artificial intelligence: immagine già usata da 10 idee · it:Mercato del lavoro: immagine già usata da un'idea della stessa fonte"
+deep: Una differenza tra due gruppi osservata in un periodo non indica da sola quale fattore l'abbia prodotta. Nel caso dei giovani nei mestieri esposti, la distanza riguarda soprattutto le nuove assunzioni, e il confronto resta descrittivo. Per attribuirla all'AI servono gruppi di imprese e settori comparabili, e la considerazione del ciclo economico, che potrebbe spiegare parte della differenza. Il dato indica dove guardare, senza chiudere la questione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.925Z

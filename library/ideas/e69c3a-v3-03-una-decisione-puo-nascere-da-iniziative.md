@@ -24,6 +24,8 @@ image_subjects:
   - it:Augusto Pinochet
   - it:Ambasciata d'Italia a Santiago del Cile
   - it:Coppa Davis
+deep: Secondo l'ipotesi ripresa nel libro, un argomento fatto circolare in un contesto riservato può pesare più di una presa di posizione pubblica. Se un boicottaggio avrebbe regalato a un regime uno strumento di propaganda, chi lo fa notare agisce sulla strategia senza comparire nei titoli. La storia di una scelta collettiva si legge così anche nei rapporti personali tra chi decide.
+deep_from: idea
 image:
   key: 4558bbc2ffc27d3b85536557.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.51
     y: 0.16
+  subject: Augusto Pinochet
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.094Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Heat death of the universe
   - it:Entropia
   - en:Second law of thermodynamics
+deep: "Se l'universo è isolato, ogni trasformazione di energia utile in calore riduce le differenze di temperatura che rendono possibile un lavoro. Da qui la conclusione che lo spazio finirebbe per essere ovunque uguale, senza più scambi. Il legame con l'esperienza quotidiana è immediato: una tazza di caffè lasciata sul tavolo si raffredda fino alla temperatura della stanza e non torna da sola."
+deep_from: idea
 image:
   key: d77cd9155c9940e3251ae771.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:WMAP_2012.png
   article: en:Heat death of the universe
+  subject: Mappa della radiazione cosmica di fondo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:00.135Z

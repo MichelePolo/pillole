@@ -25,6 +25,8 @@ image_subjects:
   - en:Working memory
   - en:Large language model
 image_miss: "voce senza immagine libera: it:Memoria a breve termine, e voce senza immagine libera: en:Short-term memory · voce senza immagine libera: en:Working memory · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Ciò che un modello apprende in contesto sparisce appena esce dalla finestra, perché la finestra ha una dimensione finita. Questo rende la memoria a breve termine limitata sia nel tempo sia nella quantità. Per andare oltre serve un archivio esterno di vettori, interrogato quando serve, che svolge il compito della memoria a lungo termine. Il confronto con la memoria di lavoro umana, di circa sette elementi, rende la distinzione più concreta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.718Z

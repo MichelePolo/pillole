@@ -22,6 +22,8 @@ image_subjects:
   - it:Edgar Degas
   - en:The Dance Class (Degas)
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Lavorare in studio sulla memoria sposta il realismo dall'istante alla forma osservata con calma. Quando la luce non detta più il soggetto, restano le posture e gli aspetti meno eleganti della vita urbana, sostenuti dagli schizzi presi per strada. Le inquadrature tagliate, che l'articolo lega alla fotografia e alle stampe giapponesi, si spiegano allora come parte dello stesso metodo, più che come semplice gusto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.181Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Byzantine Revival architecture
   - en:Little Metropolis
   - en:Athens Cathedral
+deep: Se uno stile può dire a quale fede o a quale parte del mondo appartiene un paese, scegliere un edificio diventa una presa di posizione. Il bizantino, a seconda di chi lo guardava, era un segno di continuità religiosa o un residuo da cancellare. Questo spiega perché il dibattito sull'architettura ateniese riguardava l'identità del paese più che la forma dei palazzi, e perché la stessa dinamica torna dove una nazione costruisce la propria storia.
+deep_from: idea
 image:
   key: 2f493187b1c4afcd60c49257.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:AlexanderNevskyCathedral-Sofia-6.jpg
   article: en:Neo-Byzantine architecture
+  subject: Cattedrale di Alessandro Nevskij a Sofia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.048Z

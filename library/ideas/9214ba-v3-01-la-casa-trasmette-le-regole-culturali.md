@@ -24,6 +24,8 @@ image_subjects:
   - it:Casa
   - en:Home
   - it:Cultura
+deep: Le regole apprese in casa sembrano naturali proprio perché nessuno le spiega. Ce ne accorgiamo di solito quando entriamo in un'altra famiglia e vediamo un gesto diverso per lavare, accogliere o sedersi a tavola. Questo spiega perché certe abitudini restino a lungo nel comportamento adulto, anche quando non le scegliamo più consapevolmente. Lo spazio domestico è così un'infrastruttura silenziosa che orienta il modo di mangiare, dormire, giocare e lavorare.
+deep_from: idea
 image:
   key: 787dab0d3a501c8754662569.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Casa_gialla_in_Sicilia_-_2010.jpg
   article: it:Casa
+  subject: Casa gialla in Sicilia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.988Z

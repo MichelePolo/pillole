@@ -24,6 +24,8 @@ image_subjects:
   - en:Charlie Chaplin
   - it:Tempi moderni
   - en:Modern Times
+deep: "La commedia sulle macchine non deve per forza consolare: una satira amara e un lieto fine possono avere lo stesso effetto, cioè rendere pensabile un'ansia che altrimenti resterebbe muta. Ridere di un timore tecnologico significa dargli una forma condivisa. Così il riso diventa un modo di abitare un mondo automatizzato senza fingere che le sue tensioni non ci siano."
+deep_from: idea
 image:
   key: 94d27366d5b0217f0d5ef84f.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.39
+  subject: Charlie Chaplin
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.454Z

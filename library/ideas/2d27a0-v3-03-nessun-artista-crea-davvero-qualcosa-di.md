@@ -24,6 +24,8 @@ image_subjects:
   - it:Federico Fellini
   - en:Federico Fellini
   - it:Jean-Michel Jarre
+deep: "Se ogni artista ripete lo stesso nucleo, la novità smette di essere il criterio per giudicare un'opera e diventa la misura dello scarto rispetto a una tendenza personale. Un regista che rigira sempre la stessa storia non va letto come un autore in stallo, ma come qualcuno che cerca una forma che continua a sfuggirgli. Vale anche per chi scrive, dipinge o compone: la domanda utile non è cosa c'è di nuovo, ma dove si sposta il lavoro rispetto a ciò che già sa fare."
+deep_from: idea
 image:
   key: 7f7ff668127054cb78460d91.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.56
     y: 0.22
+  subject: Federico Fellini
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.035Z

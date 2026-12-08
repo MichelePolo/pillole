@@ -23,6 +23,8 @@ image_subjects:
   - it:Eclissi della ragione
   - it:Scuola di Francoforte
 image_miss: "it:Max Horkheimer: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Eclissi della ragione · it:Scuola di Francoforte: immagine già usata da un'idea della stessa fonte"
+deep: "Una ragione che misura solo l'efficacia dei mezzi resta muta davanti alla domanda su cosa valga la pena ottenere. La conseguenza è che l'autoconservazione, quando diventa l'unico scopo, non trova più criteri per dire che cosa meriti di essere conservato. Il confronto tra i lavori degli anni Trenta e quelli degli anni Quaranta mostra uno spostamento: dalla critica di un sistema sociale irrazionale alla critica della razionalità stessa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.024Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Moms for Liberty
   - en:Brookings Institution
   - en:School board
+deep: Un movimento può perdere le elezioni e cambiare comunque il modo in cui una comunità discute. Quando le parole scelte per descrivere i problemi diventano il lessico comune, chi le ha introdotte ha già ottenuto una parte del risultato. Ne segue che giudicare un gruppo solo dai seggi conquistati porta a sottovalutarne l'effetto, perché il potere di definire i termini precede spesso quello di decidere.
+deep_from: idea
 image:
   key: 32ea36ab66763bd6bd84e9dc.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Moms_for_Liberty_logo.svg
   article: en:Moms for Liberty
   bg: "#142d52"
+  subject: Logo di Moms for Liberty
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.663Z

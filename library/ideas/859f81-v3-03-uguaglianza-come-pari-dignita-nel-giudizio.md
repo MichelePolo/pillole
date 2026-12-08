@@ -24,6 +24,8 @@ image_subjects:
   - en:Levellers
   - it:Giuria
   - en:Jury
+deep: "Il termine «pari» era ambiguo: nel diritto inglese il processo si svolgeva davanti ai propri pari, e i Levellers ne approfittarono per sostenere che i comuni cittadini avessero gli stessi diritti dei nobili. La giuria rendeva questa idea plausibile, perché i giurati, pur diversi per ricchezza e istruzione, mettevano da parte quelle differenze mentre giudicavano insieme. Per l'autrice l'uguaglianza nasce soprattutto da pratiche condivise, più che da un argomento."
+deep_from: idea
 image:
   key: d351ada563a029258576f69e.webp
   w: 787
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.35
+  subject: La giuria di John Morgan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.393Z

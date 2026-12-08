@@ -23,6 +23,8 @@ image_subjects:
   - it:Comunità intenzionale
   - it:Convivenza
   - it:Narcisismo
+deep: La convivenza quotidiana toglie il margine necessario a mantenere un'immagine idealizzata di sé. Chi vive a stretto contatto con altri vede presto i propri limiti, e questo rende difficile conservare le illusioni. Secondo l'autrice, il cambiamento personale passa proprio da questa onestà su chi si è ora. Ma poiché la prossimità è scomoda, molti la evitano, e per questo il confronto reale con gli altri resta raro.
+deep_from: idea
 image:
   key: 2fd6a05d26cc2976799f67d0.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_-_Narcissus_-_WGA04109.jpg
   article: it:Narcisismo
   bg: "#141514"
+  subject: Narciso di Caravaggio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.705Z

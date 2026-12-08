@@ -23,6 +23,8 @@ image_subjects:
   - it:Gilles Deleuze
   - en:Rhizome (philosophy)
 image_miss: "pertinenza: immagine generica o estranea all'idea (revisione della notte del 7 dicembre)"
+deep: "Se l'io nasce dagli incontri, la sua identità cambia con ciò che incontra, e cercarne un fondamento stabile diventa un'impresa poco promettente. Il termine individua(bi)le indica un soggetto che si definisce ogni volta dalle singolarità che lo compongono, senza fissarsi in un sedimento definitivo. Ne deriva un compito più pratico che metafisico: osservare quali combinazioni di relazioni funzionino meglio, come si fa con un esperimento."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.208Z

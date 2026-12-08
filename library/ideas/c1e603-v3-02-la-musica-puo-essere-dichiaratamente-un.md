@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Arthur Honegger
 image_miss: "it:Arthur Honegger: immagine già usata da un'idea della stessa fonte"
+deep: Di solito si pensa alla musica come a un oggetto da godere e basta, mentre qui il compositore attribuisce alle sinfonie un intento etico preciso. Affermare che un'opera vuole incidere sulla società significa farne un atto pubblico, da valutare anche per ciò che dice oltre che per come suona. Il caso della Terza, con la sua contrapposizione tra sventura e felicità, mostra quanto questa intenzione possa essere esplicita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.105Z

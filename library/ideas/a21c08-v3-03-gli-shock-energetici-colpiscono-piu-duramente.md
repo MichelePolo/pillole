@@ -22,6 +22,8 @@ image_subjects:
   - en:Energy poverty
   - it:Povertà energetica
   - en:Income inequality
+deep: Per chi spende gran parte del reddito in cibo, bollette e carburante, un aumento dei prezzi energetici riduce subito ciò che resta per tutto il resto. Chi non ha risorse per isolare la casa o cambiare auto resta esposto più a lungo, quindi la differenza tra ricchi e poveri si misura anche nella capacità di ridurre in futuro il danno, non solo nel conto del momento.
+deep_from: idea
 image:
   key: 5868a6695e83bfe0f4479d11.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Income_inequality_-_share_of_income_earned_by_top_1%25_1975_to_2015.png
   article: en:Income distribution
+  subject: Quota di reddito dell'1% più ricco
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.612Z

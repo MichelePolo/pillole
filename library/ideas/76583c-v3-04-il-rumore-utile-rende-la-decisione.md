@@ -24,6 +24,8 @@ image_subjects:
   - en:Decision boundary
   - en:Dropout (neural networks)
   - en:Semi-supervised learning
+deep: "Il rumore, qui, non è un difetto da eliminare ma un vincolo che costringe lo studente a generalizzare. Se il confine decisionale deve restare stabile anche con dropout e augmentation pesanti, non può appoggiarsi ai dettagli casuali dei singoli esempi. Lo stesso vale per i dati senza etichetta, dove la regolarità conta più della precisione puntuale. Da qui la regola che lo studente sia più grande: deve avere capacità sufficiente per reggere la complicazione imposta."
+deep_from: idea
 image:
   key: 0929e70ae6c2faa7f9dd5292.webp
   w: 565
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Linear_Decision_Boundary.png
   article: en:Decision boundary
+  subject: Confine di decisione lineare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.186Z

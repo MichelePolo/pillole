@@ -23,6 +23,8 @@ image_subjects:
   - it:Otello (opera)
   - it:Arrigo Boito
   - it:Giuseppe Verdi
+deep: "Quando un personaggio tace nel momento decisivo, la scena guadagna peso invece di perderlo. Boito considerava l'attacco dei turchi una frattura nella tensione, e il ripiego di far svenire Otello nel concertato eliminava la voce proprio dove l'azione raggiunge il culmine. Verdi lo riconobbe: un Otello muto risulta più grande e più terribile. Il silenzio diventa così la forma più concentrata del dramma."
+deep_from: idea
 image:
   key: 6d4a1f25ac8c9509f2f22411.webp
   w: 420
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.28
+  subject: Arrigo Boito
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.289Z

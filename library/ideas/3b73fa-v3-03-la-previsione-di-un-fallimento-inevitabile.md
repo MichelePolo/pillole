@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Tautology (logic)
 image_miss: "voce senza immagine libera: en:Tautology (logic), e voce senza immagine libera: it:Tautologia"
+deep: "Una previsione che non può essere smentita dai fatti non misura nulla. Dire che un'azienda pagherà, fallirà o ricapitalizzerà copre tutti i casi possibili, quindi è vera per definizione. La conseguenza pratica riguarda i registri di previsioni: includere affermazioni banalmente vere gonfia il punteggio senza dimostrare alcuna capacità. Per valutare chi prevede conta solo ciò che poteva essere sbagliato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.519Z

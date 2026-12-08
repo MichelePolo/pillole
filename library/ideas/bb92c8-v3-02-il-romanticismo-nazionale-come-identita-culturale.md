@@ -24,6 +24,8 @@ image_subjects:
   - en:Romantic nationalism
   - it:Romanticismo
   - en:Neopaganism
+deep: Scegliere un passato remoto come fondamento significa costruire un'identità che non dipende dal presente politico. Il romanticismo nazionale univa arte colta e tradizione popolare per distinguersi dagli imperi, mentre spingersi più indietro sposta il punto di partenza dalla cultura dei maestri alla preistoria. L'origine diventa così un oggetto da trovare più che un fatto da documentare, e la distanza temporale rende più difficile contestarla.
+deep_from: idea
 image:
   key: 22e06e6cca1bbe9dee258aa5.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.42
     y: 0.35
+  subject: La Libertà che guida il popolo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.724Z

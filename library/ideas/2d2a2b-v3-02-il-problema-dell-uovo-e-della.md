@@ -24,6 +24,8 @@ image_subjects:
   - it:DNA
   - en:DNA
   - it:Proteina
+deep: "Il circolo tra DNA e proteine mostra che non basta trovare un componente chimico plausibile: bisogna spiegare come due sistemi interdipendenti abbiano potuto avviarsi insieme. Ogni proposta sull'origine della vita deve dunque rispondere a una domanda precisa, cioè quale dei due sia venuto per primo o se entrambi possano emergere da un unico precursore. Senza una risposta, la storia resta una successione di passaggi che si richiamano l'un l'altro."
+deep_from: idea
 image:
   key: 8b4d8a82da6c47ace37c9799.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png
   article: en:DNA
+  subject: Struttura del DNA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.584Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Dan Luu
   - en:Dan Luu
   - it:Imitazione
+deep: La differenza tra imitare e capire si vede nei dettagli che non si copiano. Chi ripete un gesto senza conoscerne il motivo riproduce la forma e perde la funzione, come accade in danza o nello sport quando si imita l'istruttore alla lettera. Osservare altri aiuta a partire, soprattutto all'inizio, ma senza comprendere i fondamenti il risultato resta fragile e difficile da adattare a situazioni nuove.
+deep_from: idea
 image:
   key: 0b5f7893c71b91fb0decc91c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.63
     y: 0.47
+  subject: Macaco neonato che imita la lingua
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.090Z

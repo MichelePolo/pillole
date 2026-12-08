@@ -23,6 +23,8 @@ image_subjects:
   - en:Home movie
   - en:Film school
 image_miss: "en:Super 8 film: immagine già usata da un'idea della stessa fonte · formato non gestito (application/ogg): Ny-worldfair1939-noaudio.ogv · voce senza immagine libera: en:Film school"
+deep: "Un mezzo pensato per registrare compleanni e vacanze, se è economico, diventa anche un luogo dove si impara il mestiere. Non serve che la pellicola sia perfetta: conta che ognuno possa sbagliare, riprovare e capire dove sta il problema senza pesare sul bilancio. L'esperienza accumulata così prepara, col tempo, a lavori più ambiziosi e tecnicamente solidi. L'accesso economico conta più della qualità tecnica dell'apparecchio."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.420Z

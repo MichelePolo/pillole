@@ -24,6 +24,8 @@ image_subjects:
   - en:Chatbot
   - en:Large language model
   - en:Computer security
+deep: "La sicurezza di un chatbot non dipende da un solo componente, ma da più livelli che si controllano a vicenda: filtri su ciò che entra e su ciò che esce, risposte predefinite quando il contenuto è pericoloso, dati raccolti da chi prova a farlo sbagliare, e regole per i temi delicati. Ogni livello ha però un costo, perché un classificatore troppo sensibile blocca anche richieste innocue."
+deep_from: idea
 image:
   key: ad1f455c2b81670705861cbb.webp
   w: 751
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
   article: en:Chatbot
   bg: "#23272a"
+  subject: Conversazione con il chatbot ELIZA
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.377Z

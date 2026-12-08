@@ -24,6 +24,8 @@ image_subjects:
   - it:Delirio (psichiatria)
   - it:Lisa Bortolotti
   - it:Filosofia della mente
+deep: "Il dibattito sul delirio non ha ancora una risposta condivisa: per qualcuno è una credenza sbagliata, per altri un'immaginazione presa per vera o uno stato emotivo. La difficoltà sta nel criterio con cui si decide. Se si misura una credenza sulla piena razionalità, molte credenze ordinarie non la superano, e il delirio appare meno eccezionale di quanto sembri. Tenere separati sintomo clinico e irrazionalità quotidiana resta utile, purché si accetti che i due territori si toccano."
+deep_from: idea
 image:
   key: 814c1cbe3217c9d04d3e8aa4.webp
   w: 450
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Phrenology1.jpg
   article: it:Filosofia della mente
+  subject: Frenologia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.060Z

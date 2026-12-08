@@ -22,6 +22,8 @@ image_subjects:
   - it:Regolazione genica
   - it:DNA
   - it:Autismo
+deep: Le ricerche sulle malattie genetiche si concentrano spesso sulle parti che producono proteine, lasciando in ombra il DNA che regola quando e come i geni si esprimono. Una variazione lì può cambiare la quantità di una proteina senza alterarne la forma, quindi l'effetto può sfuggire agli studi che guardano solo il prodotto finale. Il legame con lo splicing indica una strada, ma i meccanismi precisi sui circuiti neuronali restano aperti.
+deep_from: idea
 image:
   key: 800cb7516b377565b1ffc87c.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Regulation_of_gene_expression_by_steroid_hormone_receptor.svg
   article: en:Regulation of gene expression
+  subject: Schema della regolazione genica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.310Z

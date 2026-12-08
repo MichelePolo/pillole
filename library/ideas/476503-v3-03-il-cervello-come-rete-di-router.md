@@ -24,6 +24,8 @@ image_subjects:
   - en:Hippocampus
   - en:Router (computing)
   - en:Connectome
+deep: Un modello con regole di instradamento semplici può produrre flussi che non si leggono direttamente dalla forza delle connessioni. Se un'area come l'ippocampo riceve più traffico del previsto, la sua importanza dipende da come i messaggi vengono instradati, non solo da quanti collegamenti ha. Il modello resta una simulazione, e la sua utilità si misura confrontando le previsioni con dati reali.
+deep_from: idea
 image:
   key: e6f46718675d74da2a850eea.webp
   w: 500
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png
   article: en:Hippocampus
   bg: "#ffffff"
+  subject: Ippocampo nel ventricolo laterale sinistro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.515Z

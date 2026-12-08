@@ -22,6 +22,8 @@ image_subjects:
   - en:Autism
   - en:Attention deficit hyperactivity disorder
 image_miss: "en:Autism: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Attention deficit hyperactivity disorder, e voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività"
+deep: Il conflitto descritto non è una contraddizione da risolvere una volta per tutte, perché il bisogno di routine e quello di novità restano entrambi veri nello stesso periodo. Quando i bisogni cambiano in fretta, anche una scelta semplice può richiedere di mediare tra due richieste opposte. Riconoscere questa tensione come struttura dell'esperienza, e non come un difetto personale, cambia il modo di leggere le difficoltà quotidiane.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.668Z

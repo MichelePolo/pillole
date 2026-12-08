@@ -24,6 +24,8 @@ image_subjects:
   - it:Salvatore Sanfilippo
   - en:Access control list
 image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · pagina di disambiguazione: it:Salvatore Sanfilippo · voce senza immagine libera: en:Access-control list, e voce senza immagine libera: it:Lista di controllo degli accessi"
+deep: Un programma che può eseguire solo alcuni comandi non può distruggere dati per errore, anche quando uno sviluppatore lascia nel codice un'istruzione pericolosa. Il limite protegge quindi dai bug prima ancora di qualunque altro rischio. Applicare il minimo privilegio significa dare a ogni processo solo ciò che gli serve, e così un errore resta confinato invece di arrivare ai dati reali.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.281Z

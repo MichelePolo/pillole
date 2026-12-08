@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Friendship
   - en:Promise
+deep: "Gli obblighi speciali si distinguono dai doveri naturali perché valgono solo verso persone con cui si ha una relazione particolare. Un amico, un collega o chi ha ricevuto una promessa ha una pretesa che gli altri non hanno. Questo spiega perché la questione è centrale nell'etica: se un dovere dipende dalla relazione, bisogna chiarire quali relazioni lo generano e con quale intensità."
+deep_from: idea
 image:
   key: 8f24238619f9c25bad2829d6.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.53
     y: 0.42
+  subject: I migliori amici di Romualdo Locatelli
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.823Z

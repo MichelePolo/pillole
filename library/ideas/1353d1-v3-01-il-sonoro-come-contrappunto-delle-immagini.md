@@ -24,6 +24,8 @@ image_subjects:
   - it:Jean-Marie Straub
   - en:Jean-Marie Straub
 image_miss: "voce senza immagine libera: it:Straub e Huillet, e voce senza immagine libera: en:Straub–Huillet · voce senza immagine libera: en:Straub–Huillet, e voce senza immagine libera: it:Straub e Huillet"
+deep: "Quando immagine e suono seguono linee indipendenti, il senso non si trova in nessuna delle due prese da sola. Lo spettatore deve unire ciò che vede a ciò che ascolta, e questo lavoro sposta il significato fuori dallo schermo, nella sua attenzione. Un'analogia con la musica aiuta: due voci che si rispondono producono un'armonia che nessuna contiene. Il film diventa così qualcosa da completare mentre lo si guarda."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.613Z

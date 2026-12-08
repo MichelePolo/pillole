@@ -24,6 +24,8 @@ image_subjects:
   - en:Object detection
   - en:Cross entropy
 image_miss: "en:Object detection: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Cross-entropy, e voce senza immagine libera: it:Entropia incrociata"
+deep: Il problema non è solo quanti esempi negativi ci sono, ma quanto poco informativi siano la maggior parte di essi. Quando la cross entropy somma il contributo di ogni sfondo facile, il gradiente finisce per essere guidato da una massa di errori piccoli e ripetuti. Riducendo il peso di chi è già classificato correttamente, la perdita lascia spazio ai casi ambigui, come gli oggetti parziali.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.971Z

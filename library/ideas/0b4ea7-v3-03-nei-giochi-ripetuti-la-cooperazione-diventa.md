@@ -24,6 +24,8 @@ image_subjects:
   - en:Folk theorem (game theory)
   - en:Iterated prisoner's dilemma
 image_miss: "voce senza immagine libera: en:Folk theorem (game theory) · voce senza immagine libera: en:Prisoner's dilemma, e voce senza immagine libera: it:Dilemma del prigioniero"
+deep: "Il cambiamento decisivo è che la scelta non è più una sola, e il comportamento passato diventa informazione. Un giocatore che tradisce perde il futuro della collaborazione, quindi la punizione serve a tenere in piedi la cooperazione più che a vendicarsi. Il peso dato al domani è la variabile che decide il risultato: con un futuro abbastanza importante, la reputazione costruita nel tempo diventa un valore concreto che conviene proteggere."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:26.088Z

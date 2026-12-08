@@ -23,6 +23,8 @@ image_subjects:
   - it:Annette Kehnel
   - en:Historiography
 image_miss: "it:Storia medievale: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Annette Kehnel · voce senza immagine libera: en:Historiography, e voce senza immagine libera: it:Storiografia"
+deep: Le pratiche quotidiane del passato, come il riuso, il prestito tra privati o la condivisione, finivano spesso per apparire soltanto come gradini verso l'economia moderna. Così la vita ordinaria della gente comune restava in ombra. Leggere la storia come anticamera del presente toglie una parte della realtà passata e impedisce di trarne modelli diversi dai nostri.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.976Z

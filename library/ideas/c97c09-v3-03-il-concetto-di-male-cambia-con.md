@@ -22,6 +22,8 @@ image_subjects:
   - it:Diavolo
   - it:Riforma protestante
   - it:Paul Carus
+deep: "Se il Diavolo cambia con la cultura, cambia anche il modo in cui una società colloca il male: come forza reale, come principio astratto o come figura comica. La differenza non riguarda solo l'immaginario, perché il mutamento del Diavolo accompagna quello di Dio, visto come ordine armonioso. Il male, in questa prospettiva, dipende da come un'epoca lo interpreta."
+deep_from: idea
 image:
   key: 1b48b8137b455130ea7e2726.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.65
     y: 0.3
+  subject: Lutero affigge le 95 tesi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.768Z

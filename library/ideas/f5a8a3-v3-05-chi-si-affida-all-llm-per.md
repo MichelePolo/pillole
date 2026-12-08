@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - it:Modello linguistico di grandi dimensioni
 image_miss: "en:Large language model: immagine già usata da 55 idee · it:Modello linguistico di grandi dimensioni: immagine già usata da 55 idee"
+deep: Secondo l'autore, presentare come prova di qualità il giudizio positivo di un LLM è un indizio di scarso impegno intellettuale. Il motivo è che le valutazioni dei modelli non sono ancora abbastanza accurate da reggere questioni di qualità. Chi approva il proprio testo con un'approvazione automatica, quindi, rischia di scambiare un'opinione fragile per una verifica. Il controllo va fatto prima, con il proprio giudizio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Little Metropolis
   - en:Athens Cathedral
   - en:Church of Saint Eleftherios
+deep: "Se le accuse opposte si annullano a vicenda, il bersaglio reale non può essere il progetto. Le critiche di essere troppo italiane, russe o turche indicano piuttosto timori di influenza e di rivalità tra committenti. Il fatto che il dialogo le metta in ridicolo suggerisce che il giudizio estetico fosse usato come arma politica. Ne deriva un criterio pratico: per capire un edificio contestato conviene chiedersi chi lo contesta e che cosa teme."
+deep_from: idea
 image:
   key: a79dd37ffe7302bb227ee057.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Church_Theotokos_Gorgoepikoos_and_Agios_Eleytherios_Athens,_Greece.jpg
   article: en:Little Metropolis
+  subject: Piccola Metropoli di Atene
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.048Z

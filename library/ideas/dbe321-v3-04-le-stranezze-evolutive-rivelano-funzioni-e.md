@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Retina
   - en:Blind spot (vision)
+deep: La retina dei vertebrati è disposta al contrario, e questo dettaglio della storia evolutiva spiega perché esistano il punto cieco e alcuni distacchi di retina. Un tratto conservato per accidente diventa così una chiave per capire la funzione e i guasti del sistema. Le reti neurali, ottimizzate in modo diverso, hanno invece vulnerabilità proprie, come la sensibilità a piccole modifiche dei pixel, che non raccontano nulla della visione biologica.
+deep_from: idea
 image:
   key: 0c74946746e3f99f0c942b31.webp
   w: 350
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png
   article: en:Retina
   bg: "#ffffff"
+  subject: Sezione trasversale dell'occhio umano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.940Z

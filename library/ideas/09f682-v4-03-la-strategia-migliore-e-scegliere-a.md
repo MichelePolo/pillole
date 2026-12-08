@@ -22,6 +22,8 @@ image_subjects:
   - it:Equilibrio di Nash
   - it:Teoria dei giochi
 image_miss: "voce senza immagine libera: it:Equilibrio di Nash, e voce senza immagine libera: en:Nash equilibrium · voce senza immagine libera: it:Teoria dei giochi, e voce senza immagine libera: en:Game theory"
+deep: Quando chi organizza sceglie a caso e chi attende accetta quelle probabilità, nessuno dei due ha convenienza a cambiare strategia. Se l'organizzatore dichiara le proprie probabilità, qualunque siano, chi attende riduce la sorpresa fidandosi di esse. Il caso rientra nella teoria dei giochi come equilibrio di Nash, in cui deviare non porta vantaggi a nessuna delle parti.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.166Z

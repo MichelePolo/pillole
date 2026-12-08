@@ -22,6 +22,8 @@ image_subjects:
   - it:Zircone
   - it:Datazione uranio-piombo
   - en:Zircon
+deep: "Il metodo confronta uranio e piombo, che è il prodotto del decadimento: più piombo c'è rispetto all'uranio, più tempo è passato. Usare cristalli minuscoli significa che bastano frammenti piccoli per ottenere un'età, anche quando si lavora su materiale proveniente da un altro pianeta. L'età di un'intera roccia dipende quindi da una misura fatta su una parte piccolissima di essa."
+deep_from: idea
 image:
   key: 4983571223c4d45676b30d9d.webp
   w: 581
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Zircon-dtn1a.jpg
   article: it:Zircone
+  subject: Cristallo di zircone su calcite
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.812Z

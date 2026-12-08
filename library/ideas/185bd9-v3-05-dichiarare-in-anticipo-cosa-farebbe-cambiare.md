@@ -23,6 +23,8 @@ image_subjects:
   - en:Karl Popper
   - en:Imre Lakatos
 image_miss: "licenza con attribuzione ma senza autore: Black_Swans.jpg · licenza non ammessa (No restrictions): Karl_Popper.jpg · licenza non ammessa (No restrictions): Professor_Imre_Lakatos,_c1960s.jpg"
+deep: "Chi propone una teoria seria dovrebbe indicare in anticipo quali risultati la farebbero abbandonare. Senza questa indicazione, ogni osservazione può essere riletta in suo favore e la teoria si sottrae alla verifica. Il criterio non riguarda solo la psicoanalisi: vale per qualunque affermazione che si presenti come scientifica, perché è ciò che la separa da un sistema di credenze impossibile da contraddire."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.155Z

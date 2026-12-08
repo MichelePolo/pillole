@@ -24,6 +24,8 @@ image_subjects:
   - en:Neurasthenia
   - en:Latah
 image_miss: "en:George Miller Beard: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Neurasthenia, e voce senza immagine libera: it:Esaurimento nervoso · voce senza immagine libera: en:Latah, e voce senza immagine libera: it:Latah"
+deep: "Le stesse reazioni nervose cambiano nome e significato a seconda di chi le vive e del luogo in cui le vive. Beard collocava i disturbi nel loro contesto sociale: la neurastenia appariva come malattia americana legata alla vita moderna, mentre i jumpers, rurali e francofoni, ne restavano esclusi. Sindromi legate alla cultura, come il latah in Malesia o l'imu in Giappone, mostrano sintomi simili in luoghi diversi. Una categoria medica può quindi portare con sé i pregiudizi di chi la formula."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.668Z

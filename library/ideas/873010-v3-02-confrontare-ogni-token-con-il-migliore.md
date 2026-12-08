@@ -23,6 +23,8 @@ image_subjects:
   - en:Large language model
   - en:Softmax function
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Softmax function, e voce senza immagine libera: it:Funzione softmax"
+deep: "Il criterio confronta ogni candidato con il token più probabile e misura quanto il suo valore scende rispetto a quello di partenza. Il risultato è una soglia che non dipende dalla forma della distribuzione: il peggior token ammesso ha un confine preciso, fissato dal parametro co. Per questo il parametro risulta comprensibile, perché basta decidere quanto distacco dalla scelta migliore si accetta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.496Z

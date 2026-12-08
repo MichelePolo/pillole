@@ -25,6 +25,8 @@ image_subjects:
   - en:Acoustic levitation
   - it:Fluido
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Una condotta fisica si guasta perché il materiale che la attraversa la logora e vi si deposita sopra. Il percorso creato dagli ultrasuoni non ha pareti solide, quindi non ha nulla che si corroda né superfici su cui il materiale possa intasarsi. Eliminare il contatto elimina alla radice quei due problemi, invece di doverli gestire con manutenzione continua.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.215Z

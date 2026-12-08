@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Funzioni esecutive
   - en:Executive functions
+deep: "Pianificare, stabilire priorità, controllare i progressi e cambiare strategia dopo un errore sono abilità che si consolidano solo esercitandole. Se un sistema le svolge al posto di chi apprende, il risultato può essere un lavoro curato accompagnato da una minore capacità di gestire il processo da soli. La delega comporta così un costo nascosto: la persona continua a ottenere buoni risultati senza allenare la funzione che li rende possibili, e dipende in misura crescente dall'iniziativa altrui."
+deep_from: idea
 image:
   key: bc4f8fb24b8a4792fe9281e9.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg
   article: en:Executive functions
   bg: "#ffffff"
+  subject: Lobi cerebrali visti lateralmente
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:54.334Z

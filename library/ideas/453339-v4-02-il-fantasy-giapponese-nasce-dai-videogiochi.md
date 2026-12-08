@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:The Legend of Zelda
   - en:The Legend of Zelda
+deep: "Se il fantasy giapponese dovesse la sua nascita solo ai romanzi tradotti, il legame con i videogiochi resterebbe invisibile. Qui la tesi è che il genere sia nato anche da un'altra porta, quella interattiva, dove un mondo fantastico si esplora invece di essere letto. Ne deriva un'origine con più media dentro fin dall'inizio: letteratura, giochi e storie locali di spiriti e prodigi."
+deep_from: idea
 image:
   key: 32194b7e64ecf2c2cb7b78e4.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Zelda_2017.svg
   article: en:The Legend of Zelda
+  subject: Logo di The Legend of Zelda
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.186Z

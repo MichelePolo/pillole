@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Magnetic inclination
   - en:Bogong moth
+deep: L'angolo di inclinazione magnetica, cioè quello tra il campo terrestre e il suolo, cambia con la posizione sulla Terra. Nell'emisfero australe, dove vivono queste falene, cresce spostandosi verso sud e diminuisce verso nord. Chi percepisce questa variazione ottiene quindi un'informazione sulla direzione del proprio spostamento, utile a mantenere la rotta su lunghe distanze.
+deep_from: idea
 image:
   key: eaede8d40b0b61422e590ccb.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Magnetic_Dip.svg
   article: en:Magnetic dip
+  subject: Inclinazione magnetica terrestre
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.463Z

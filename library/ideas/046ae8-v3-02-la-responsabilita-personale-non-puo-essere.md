@@ -20,6 +20,8 @@ quiz:
   a: La responsabilità personale riguarda solo se stessi, mentre la responsabilità verso gli altri implica riconoscere che il proprio benessere dipende da quello collettivo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il cambiamento descritto riguarda il modo di intendere la responsabilità, che smette di essere una faccenda privata. L'esperienza in pronto soccorso e durante la pandemia mostra quanto le condizioni di ciascuno dipendano da quelle degli altri. La responsabilità individuale resta necessaria, ma da sola non spiega il benessere di una comunità. Per questo la domanda cambia: non come farcela da soli, ma come costruire condizioni condivise."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.578Z

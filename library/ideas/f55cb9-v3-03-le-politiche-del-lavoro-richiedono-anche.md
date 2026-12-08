@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Affordable housing
   - it:Mercato del lavoro
+deep: Un percorso di formazione che porta a un posto di lavoro lontano dalla propria residenza può fallire proprio sul costo dell'affitto o dell'acquisto. Ne discende che chi progetta politiche per l'occupazione dovrebbe chiedersi, prima ancora di organizzare i corsi, dove le persone potranno abitare con il reddito che quel lavoro garantisce. Il sostegno alla casa diventa così una condizione dell'inserimento lavorativo, non un capitolo separato dell'assistenza sociale.
+deep_from: idea
 image:
   key: 23ffbef561c226aad30df082.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Memphis_Tennessee-2014.jpg
   article: en:Affordable housing
+  subject: Legends Park West a Memphis
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.195Z

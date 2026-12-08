@@ -21,6 +21,8 @@ image_subjects:
   - en:Network science
   - en:Complex network
   - en:Systems biology
+deep: Se il significato sta nelle relazioni, il riduzionismo non viene abbandonato ma diventa incompleto da solo. Spiegare un neurone nei suoi dettagli non dice quale comportamento collettivo emerga quando molti neuroni lavorano insieme, né come una cellula entri in un tessuto. Una mappa delle connessioni risponde a domande che l'analisi dei pezzi lascia aperte, e per questo va affiancata, non sostituita, allo studio dei componenti.
+deep_from: idea
 image:
   key: 040267a8a691e22efbf7d70d.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg
   article: en:Network science
+  subject: Mappa parziale di Internet
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.063Z

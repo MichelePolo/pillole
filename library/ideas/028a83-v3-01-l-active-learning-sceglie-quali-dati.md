@@ -23,6 +23,8 @@ image_subjects:
   - it:Apprendimento automatico
   - it:Intelligenza artificiale
 image_miss: "voce senza immagine libera: en:Active learning (machine learning), e voce senza immagine libera: it:Apprendimento attivo · it:Apprendimento automatico: immagine già usata da un'idea della stessa fonte · it:Intelligenza artificiale: immagine già usata da 7 idee"
+deep: "Chi etichetta dati sa che il costo non è uniforme: alcuni esempi aiutano poco il modello, altri molto. Con un budget fisso, la scelta di quali esempi far annotare diventa la vera leva, più della quantità. Il vantaggio cresce dove l'etichetta richiede competenza specialistica, perché ogni annotazione risparmiata pesa di più, come accade con le immagini mediche."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.408Z

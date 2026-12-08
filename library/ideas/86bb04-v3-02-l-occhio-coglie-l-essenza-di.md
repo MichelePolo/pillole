@@ -23,6 +23,8 @@ image_subjects:
   - en:Antonio Torralba
   - en:Aude Oliva
 image_miss: "voce inesistente: en:Antonio Torralba · voce senza immagine libera: en:Aude Oliva"
+deep: "Quando si entra in una stanza sconosciuta si coglie prima l'atmosfera d'insieme e solo dopo si mettono a fuoco gli oggetti. Il gioco di geolocalizzazione si appoggia proprio su questa successione: il giocatore legge per prima cosa il carattere complessivo della scena, con ampiezza, colori e tipo di contorni, e poi passa ai particolari. Chi conosce questo ordine percettivo capisce perché l'indizio generale pesi più di un dettaglio isolato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.129Z

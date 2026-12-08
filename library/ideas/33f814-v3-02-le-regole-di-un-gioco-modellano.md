@@ -24,6 +24,8 @@ image_subjects:
   - en:Game
   - it:Gioco
   - en:Simulation game
+deep: Quando un gioco decide quali oggetti, azioni o risultati contano, decide anche cosa lasciare fuori dal modello. Un sistema di punti, di turni o di mosse esprime quindi una tesi su come funzioni un certo ambito, anche se nessuno la formula in parole. Analizzare il gioco significa perciò chiedersi quale mondo presuppone e quali aspetti della realtà ha escluso dalla simulazione.
+deep_from: idea
 image:
   key: 6841aceb66eb3c091a777bb2.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.29
     y: 0.18
+  subject: Gioco della mosca cieca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.079Z

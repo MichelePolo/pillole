@@ -24,6 +24,8 @@ image_subjects:
   - en:Nucleus accumbens
   - it:Dopamina
   - en:Basolateral amygdala
+deep: "Nei topi la dopamina non risponde a un solo momento del pasto: nel nucleo accumbens scende in pochi secondi, mentre nell'amigdala resta alta molto più a lungo. Il secondo picco dipende dai nutrienti e non da acqua o dolcificanti, quindi la risposta segue ciò che accade dopo l'ingestione. Il dato mostra che il cervello riceve dall'intestino informazioni che arrivano con ritardo rispetto al gusto."
+deep_from: idea
 image:
   key: b14e7bfc613e9bc2593e8555.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Nucleus_accumbens.svg
   article: en:Nucleus accumbens
+  subject: Nucleo accumbens nel cervello
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.337Z

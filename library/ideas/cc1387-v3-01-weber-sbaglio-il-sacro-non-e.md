@@ -24,6 +24,8 @@ image_subjects:
   - it:Max Weber
   - it:Secolarizzazione
   - it:Disincanto del mondo
+deep: "Se la pratica spirituale non è scomparsa, il calo dell'adesione a una religione non basta a definire la modernità. Il sacro cambia luogo: esce dalla comunità e dalla tradizione e si sposta nello studio privato. Le stesse idee razionali sull'universo invisibile diventano strumenti per esplorarlo da soli. L'errore di Weber sta nel confondere la perdita di un'istituzione con la fine del bisogno spirituale."
+deep_from: idea
 image:
   key: 588ba9ea0d01d597dcf07c10.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.52
     y: 0.33
+  subject: Max Weber
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.069Z

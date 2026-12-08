@@ -22,6 +22,8 @@ quiz:
   a: Perché la ricerca forma il giudizio di chi la svolge, e questa formazione può degradarsi anche quando i risultati migliorano.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Nella tesi degli autori il problema non sta nei risultati scadenti, che si riconoscono subito. Sta in una disciplina che produce buoni risultati seguendo strade che non educano chi li valuta. La ricerca forma il giudizio di chi la pratica nel tempo, e quel giudizio può indebolirsi mentre gli output migliorano. Il rischio riguarda quindi il futuro dei ricercatori capaci di giudicare, più che la qualità immediata dei prodotti.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.983Z

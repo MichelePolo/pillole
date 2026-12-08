@@ -24,6 +24,8 @@ image_subjects:
   - en:Moon (disambiguation)
   - it:Luna
   - it:Meccanica quantistica
+deep: "Qui la posta è concreta: il teorema separa un mondo in cui lo stato quantistico è una proprietà delle cose da uno in cui dipende da ciò che sappiamo o osserviamo. La differenza non riguarda solo i fisici, perché decide che cosa intendiamo per esistere senza testimoni. La fisica, da sola, non chiude il discorso, e lascia spazio all'intuizione di Einstein, che giudicava assurda la dipendenza dall'osservazione."
+deep_from: idea
 image:
   key: 9c498f530b4961332a7db083.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.58
     y: 0.5
+  subject: Luna piena
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.376Z

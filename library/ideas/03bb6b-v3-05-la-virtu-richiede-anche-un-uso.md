@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:John Locke
   - en:John Locke
+deep: "Il punto più netto è che, per Locke, la negligenza intellettuale pesa sul piano morale. Chi non esamina le proprie credenze e lascia che l'opinione corrente decida al posto suo non sbaglia soltanto sul piano conoscitivo: manca a un dovere. Questo cambia il modo di giudicare la pigrizia mentale, che smette di essere una questione di gusto personale e diventa qualcosa di cui rispondere davanti agli altri."
+deep_from: idea
 image:
   key: 978ec6ade5f3883d70a78451.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.29
+  subject: John Locke
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.392Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Vector database
   - en:Hierarchical navigable small world
 image_miss: "voce senza immagine libera: en:Vector database · en:Hierarchical navigable small world: immagine già usata da un'idea della stessa fonte"
+deep: "Quando l'indice resta nascosto, lo sviluppatore può solo accettare le scelte di chi l'ha costruito. Esporre la struttura cambia la conseguenza pratica: con chiavi distinte si partizionano i dati, si interrogano più partizioni nello stesso momento e i risultati si combinano nel client. Il vincolo diventa una leva di progetto, perché conoscere i compromessi permette di scegliere quale usare."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.327Z

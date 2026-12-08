@@ -27,6 +27,8 @@ image_subjects:
   - it:Horror
   - en:The Lamb (film)
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Una paura senza nome è difficile da discutere e da misurare, perché non ha contorni. Un genere che fornisce immagini precise trasforma quel disagio indistinto in qualcosa che si può guardare. Il sollievo non nasce dalla finzione in sé, ma dal passaggio da un timore vago a una forma che può essere affrontata. Resta la tesi dell'intervista citata, che andrebbe letta nel suo contesto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.972Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Claude Shannon
   - en:Claude Shannon
   - en:Information theory
+deep: "Shannon avvertiva che un solo concetto difficilmente basta a coprire le applicazioni della teoria dell'informazione. Ne segue che parlare di informazione senza precisare l'accezione mescola cose diverse: quantità, significato e verità non coincidono. Il pluralismo informazionale prende sul serio questo, ammettendo più nozioni, ciascuna utile in un contesto. La conseguenza pratica è semplice: prima di discutere, va chiarito di quale informazione si parla."
+deep_from: idea
 image:
   key: dbd97d70b42f41d371c930c9.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.41
+  subject: Claude Shannon
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.961Z

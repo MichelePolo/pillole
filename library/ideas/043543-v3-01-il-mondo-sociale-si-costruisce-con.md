@@ -22,6 +22,8 @@ image_subjects:
   - it:Alfred Schutz
   - en:Alfred Schutz
 image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
+deep: "Il concetto collega il senso comune alla vita sociale: nessuno ricostruisce ogni volta il mondo da zero, perché lo si affronta con un repertorio già pronto. Il meccanico che riconosce un dado della ruota non ha bisogno di ripensarlo, e questo sapere è già depositato in chi lo usa. Proprio perché varia con il mestiere, il repertorio spiega perché due gruppi vedano lo stesso mondo in modi diversi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.140Z

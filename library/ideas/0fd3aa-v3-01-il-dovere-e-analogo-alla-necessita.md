@@ -23,6 +23,8 @@ image_subjects:
   - en:Deontic logic
   - it:Logica modale
 image_miss: "voce senza immagine libera: it:Logica deontica, e voce senza immagine libera: en:Deontic logic · voce senza immagine libera: en:Deontic logic, e voce senza immagine libera: it:Logica deontica · voce senza immagine libera: it:Logica modale, e voce senza immagine libera: en:Modal logic"
+deep: "La logica dell'obbligo è costruita a imitazione di quella della necessità e della possibilità: il permesso viene definito come assenza di obbligo del contrario, come la possibilità è assenza di necessità del contrario. Questa corrispondenza spiega perché gli strumenti formali si trasferiscano dal modale al normativo. Ma il parallelo ha un limite: ciò che è necessario è vero, mentre un obbligo può restare non rispettato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.203Z

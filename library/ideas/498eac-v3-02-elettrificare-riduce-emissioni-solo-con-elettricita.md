@@ -21,6 +21,8 @@ image_subjects:
   - en:Electrification
   - it:Centrale elettrica
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Spostare i consumi sull'elettricità cambia la fonte delle emissioni più che la loro quantità. Se la corrente viene ancora da carbone o gas, l'inquinamento passa dall'auto o dalla caldaia alla centrale, con un guadagno modesto. Il beneficio dipende quindi dalla pulizia della rete elettrica. Ha senso leggere la quota di elettricità nei consumi finali insieme alla sua origine, perché l'una senza l'altra dice poco.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.175Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Neorealismo
   - it:Gillo Pontecorvo
 image_miss: "licenza non ammessa (Copyrighted): La_battaglia_di_Algeri.png · pagina di disambiguazione: it:Neorealismo · it:Gillo Pontecorvo: immagine già usata da un'idea della stessa fonte"
+deep: "Un film può usare il linguaggio del documentario senza dichiarare di restituire il vero. Se la sceneggiatura resta precisa, la sensazione di casualità è costruita, e proprio per questo può far emergere aspetti della realtà che un reportage lascerebbe nell'ombra. Il genere diventa instabile: non è né cronaca né fiction pura, e la sua collocazione dipende da ciò che si cerca nel film."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.192Z

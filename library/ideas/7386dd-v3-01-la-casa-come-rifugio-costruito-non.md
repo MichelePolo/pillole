@@ -20,6 +20,8 @@ quiz:
   a: Perché i vincoli concreti della ristrutturazione, della natura e dei rapporti con le persone sgretolano un sogno costruito su desideri non realistici.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il sogno di fuga si rovescia perché nasce da un desiderio che non fa i conti con i vincoli concreti. Le crepe della casa diventano crepe nei rapporti: quando la materia cede, cede anche il progetto collettivo. Il rifugio, insomma, non tiene se la sua base è solo l'immagine di un'altra vita."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.606Z

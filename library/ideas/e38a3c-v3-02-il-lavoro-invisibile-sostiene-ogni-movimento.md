@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Alex Odeh
 image_miss: "voce senza immagine libera: en:Alex Odeh"
+deep: "Una campagna sociale raccontata solo attraverso i discorsi perde la parte che la tiene in piedi: lettere piegate, telefonate, volontari da coordinare. Il regista ricorda Alex Odeh, dirigente di un'associazione per i diritti civili arabo-americani, come un organizzatore presente anche quando nessuno lo fotografava. Da questo deriva un limite preciso: senza una fatica così quotidiana, la partecipazione online resta in superficie e non lascia nulla di stabile."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.742Z

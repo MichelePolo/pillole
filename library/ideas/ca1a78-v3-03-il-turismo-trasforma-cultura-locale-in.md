@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Overtourism
   - it:Puerto Rico
+deep: "Quando le decisioni sullo sviluppo passano agli investitori, la cultura non sparisce ma cambia funzione: diventa qualcosa da esporre e vendere. Il vantaggio economico può restare altrove, mentre chi vive sul posto paga con i prezzi delle case e con il diritto di restare. Per questo il tema non si esaurisce nei soldi: conta chi decide cosa un territorio deve essere per chi ci abita."
+deep_from: idea
 image:
   key: 950660e8e38dd44507c27611.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg
   article: en:Overtourism
+  subject: Folla alla Fontana di Trevi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.638Z

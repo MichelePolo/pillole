@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Centro dati
   - it:Data center
+deep: "Parlare di nuvola nasconde ciò che un data center richiede davvero: edifici di cemento, linee ad alta tensione, sistemi di raffreddamento e generatori diesel. Il digitale diventa così un'industria che occupa suolo, consuma energia e acqua, e incide sul territorio in modo concreto. Secondo la sociologa Simona Re, citando Giorgio Pirina, è proprio questa dimensione industriale a spiegare la nascita dei comitati di cittadini, e va valutata come ogni altra industria pesante."
+deep_from: idea
 image:
   key: 43d8d0026ccffa1bf6b1eaa1.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Datacenter.jpg
   article: it:Centro elaborazione dati
+  subject: Rack di computer in un centro dati
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.572Z

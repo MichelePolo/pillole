@@ -24,6 +24,8 @@ image_subjects:
   - it:Complessità computazionale
   - en:Computational complexity theory
 image_miss: "voce senza immagine libera: it:Teoria della complessità computazionale, e voce senza immagine libera: en:Computational complexity theory · voce senza immagine libera: en:Computational complexity theory, e voce senza immagine libera: it:Teoria della complessità computazionale"
+deep: Un algoritmo polinomiale cresce come una potenza fissa della dimensione dell'input, mentre uno esponenziale cresce come una base maggiore di uno elevata a n. Per n abbastanza grande il polinomiale vince, qualunque siano le costanti in gioco, perché la crescita esponenziale finisce per superarlo. La regola però non dice quanto grande debba essere n perché la differenza si veda. Con dimensioni realistiche questa distinzione può quindi restare solida in teoria e poco utile in pratica.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.261Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:François Delsarte
   - en:Genevieve Stebbins
+deep: Dividere ogni gesto in parti e collocarle in una griglia significa trattare la recitazione come un sistema di movimenti che si può insegnare e ripetere. Gli esercizi su ogni parte del corpo, dalle dita alle palpebre, presuppongono che l'espressione sia scomponibile in elementi distinti. Stebbins presenta questo sistema come una vera sistematizzazione dell'arte dell'attore. Il tentativo è portare rigore in un campo che fino ad allora era considerato affidato all'intuizione.
+deep_from: idea
 image:
   key: bae0879b3956a1f4f818af2b.webp
   w: 370
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.48
     y: 0.19
+  subject: François Delsarte
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.133Z

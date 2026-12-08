@@ -25,6 +25,8 @@ image_subjects:
   - it:Carta
   - en:Bookbinding
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Il tessuto consumato tornava in circolazione come carta, e così la trama di una camicia poteva finire in un volume stampato. Il filo dello stesso materiale teneva insieme le pagine, perché reggeva meglio di altre fibre alla cucitura ripetuta. Ne deriva che la cultura scritta di quel tempo dipendeva da abiti usati e lavorati in casa, prima che la polpa di legno diventasse la base della carta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.211Z

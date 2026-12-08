@@ -24,6 +24,8 @@ image_subjects:
   - en:Microscope slide
   - en:Scientific method
   - en:Ryan McKay
+deep: "Il vetrino ha un vantaggio: tiene fuori il dolore, la speranza, il senso che una cosa ha per chi la vive. Quando lo sguardo scientifico diventa abitudine, perde proprio ciò che serve per capire una credenza o un'identità. La prospettiva del genitore mostra che certe cose si colgono solo stando vicino a chi le porta, e che la distanza analitica, lasciata senza controllo, può somigliare a indifferenza."
+deep_from: idea
 image:
   key: 1da2bfd81ce620d5336ac78b.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:MicroscopeSlides.jpg
   article: en:Microscope slide
+  subject: Vetrini portaoggetti per microscopio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.635Z

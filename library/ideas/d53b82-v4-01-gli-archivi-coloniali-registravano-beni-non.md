@@ -22,6 +22,8 @@ image_subjects:
   - en:Iziko Slave Lodge
   - en:Cape Town
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un documento coloniale racconta soprattutto chi lo redigeva, e il silenzio sulle persone va letto come parte del testo. Leggere criticamente vuol dire domandarsi chi manca e perché. Il Museo Iziko Slave Lodge, come ricostruito da Janette Yarwood, usa proprio questo sguardo per dare presenza a chi era registrato senza avere voce. Un archivio è una fonte, non il verdetto finale su ciò che è accaduto.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.334Z

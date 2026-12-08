@@ -25,6 +25,8 @@ image_subjects:
   - en:Property testing
   - it:Intelligenza artificiale generativa
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un controllo automatico che verifica il risultato cambia il rapporto costi-tempi: il lavoro umano si sposta dal produrre alla progettazione del test, che richiede poco tempo ma vale nel tempo. Il prezzo è in token, non in ore di persona. Dove esiste un criterio di correttezza verificabile, la domanda utile diventa quanto si è disposti a pagare in calcolo per ridurre il tempo che serve a una persona."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.616Z

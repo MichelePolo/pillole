@@ -22,6 +22,8 @@ quiz:
   a: Scrivendo si esplora e si scoprono idee che prima non si avevano, purché si insista.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Se la scrittura serve solo a mettere in ordine ciò che già si pensa, si perde la parte in cui il testo produce pensieri nuovi. Chi scrive una frase e la riprende scopre spesso un'implicazione che non vedeva prima, e così la pagina diventa uno strumento di ricerca. Ne discende che rinunciare a scrivere significa rinunciare anche a certe scoperte, non soltanto a una forma di espressione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.110Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Onda gravitazionale
   - en:Gravitational wave
   - en:LIGO
+deep: Un suono che porta con sé la forma della sua sorgente permette di risalire a ciò che lo ha prodotto, come si riconosce una stanza dal modo in cui risuona. Per le onde gravitazionali questo significa poter stimare massa e rotazione di corpi che non si vedono. L'universo diventa osservabile anche attraverso qualcosa che non è la luce, e questo amplia le domande che si possono porre.
+deep_from: idea
 image:
   key: 7191602dd4f9a44c097f877b.webp
   w: 660
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Spacetime_curvature.png
   article: it:Onda gravitazionale
   bg: "#000000"
+  subject: Curvatura dello spaziotempo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.726Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Sam Altman
   - en:OpenAI
+deep: "La legittimità di una decisione dipende da chi la prende e da chi ne subisce gli effetti, non solo da chi possiede i mezzi per attuarla. Quando i mezzi sono capitali e potenza di calcolo, il criterio che conta diventa il possesso, non la rappresentanza. Anche se la tesi è discutibile, il suo effetto sul dibattito è chiaro: sposta la domanda da come regolare i modelli a chi abbia titolo a decidere per tutti."
+deep_from: idea
 image:
   key: 8188cbf5d14705fe8f88c0f7.webp
   w: 390
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.49
     y: 0.4
+  subject: Sam Altman
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:23.239Z

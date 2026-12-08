@@ -24,6 +24,8 @@ image_subjects:
   - en:Homelessness
   - en:Anti-homeless architecture
   - en:Social exclusion
+deep: Le panchine anti-sonno e i dissuasori sembrano dettagli di arredo, ma il testo li legge come scelte che portano un giudizio estetico dentro le politiche pubbliche. Quando l'aspetto diventa criterio per decidere chi può stare in uno spazio, la selezione non passa più da una norma dichiarata ma da come appare una persona. Per l'autore nessuno dovrebbe perdere l'accesso ai luoghi comuni solo per come si presenta.
+deep_from: idea
 image:
   key: 4bc288ea39eb1305bd7d3700.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Boulons_anti-sdf_sur_un_perron_(Marseille,_France).jpg
   article: en:Hostile architecture
+  subject: Bulloni anti-senzatetto su una scalinata
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.951Z

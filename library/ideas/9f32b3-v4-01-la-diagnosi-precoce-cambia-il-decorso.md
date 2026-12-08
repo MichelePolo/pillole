@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Metachromatic leukodystrophy
   - en:Newborn screening
+deep: Alla nascita il bambino non mostra segni, e questo rende il test neonatale l'unico modo di intercettare la malattia prima che faccia danni. La terapia genica perde efficacia se arriva dopo la comparsa dei sintomi, perché a quel punto il danno neurologico è spesso già avvenuto. Lo screening serve quindi a spostare l'intervento a un momento in cui può ancora cambiare il decorso.
+deep_from: idea
 image:
   key: f6a72a8c5380829bb88f586c.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Phenylketonuria_testing.jpg
   article: en:Newborn screening
+  subject: Prelievo di sangue per lo screening neonatale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.335Z

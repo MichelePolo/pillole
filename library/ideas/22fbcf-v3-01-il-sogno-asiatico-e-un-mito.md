@@ -24,6 +24,8 @@ image_subjects:
   - en:American Dream
   - it:Sogno americano
   - en:Tash Aw
+deep: "Il ragionamento di Tash Aw sposta l'attenzione dalla crescita media alla sua distribuzione: una ricchezza complessiva che aumenta può lasciare fermi o impoveriti molti cittadini. Ne deriva che l'immagine di un miracolo asiatico, come quella del sogno americano, va verificata chiedendo chi ne beneficia. Per l'autore il nodo decisivo è la redistribuzione, un tema che molti paesi asiatici non hanno ancora affrontato."
+deep_from: idea
 image:
   key: 4d22e49933d9abf0d9c30138.webp
   w: 521
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Statueofliberty.JPG
   article: en:American Dream
+  subject: Statua della Libertà
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.188Z

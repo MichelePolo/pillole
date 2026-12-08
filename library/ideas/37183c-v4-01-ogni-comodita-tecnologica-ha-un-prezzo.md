@@ -25,6 +25,8 @@ image_subjects:
   - it:Casa del futuro
   - en:Smart home
 image_miss: "voce inesistente: en:1999 A.D. · voce inesistente: it:Casa del futuro · immagine troppo piccola (200 px): Raumbediengerät.jpg"
+deep: "Il frigorifero che decide cosa si mangia è un'immagine semplice, ma indica un meccanismo preciso: la comodità sposta il potere di scelta da chi usa l'oggetto a chi lo progetta e lo gestisce. Il sistema che registra gusti e salute trasforma la vita domestica in dati, e il padre si ritrova con una dieta che non ha scelto. Il film presentava questo scambio come un pregio, ma la domanda su che cosa si cede in cambio di tempo resta aperta."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.381Z

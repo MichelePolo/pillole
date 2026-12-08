@@ -24,6 +24,8 @@ image_subjects:
   - en:Franz Hessel
   - it:Flâneur
   - it:Berlino
+deep: Chi si dichiara neutrale non esce dalla propria posizione sociale, e il suo sguardo può accogliere senza accorgersene i pregiudizi del proprio ambiente. La questione concreta è che l'assenza di giudizio dichiarata non impedisce di vedere certe cose e non vederne altre. Dire di guardare solo i fatti non basta a rendere innocente ciò che si sceglie di non notare.
+deep_from: idea
 image:
   key: 778d9bad9770965fab393294.webp
   w: 517
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.1
+  subject: Flâneur
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.386Z

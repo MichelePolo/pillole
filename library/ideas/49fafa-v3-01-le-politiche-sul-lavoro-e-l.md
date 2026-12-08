@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Mercato del lavoro
   - it:Istituto nazionale di statistica
+deep: "Incrociare impatto potenziale sulle mansioni, competenze richieste e andamento reale di assunzioni permette di collegare ciò che un'analisi isolata lascerebbe separato. Una formazione uguale per tutti non distingue tra mestieri che cambiano e mestieri stabili, e perciò serve poco. La misurazione diventa quindi una condizione preliminare: senza sapere dove cambia il lavoro, ogni scelta resta una congettura sul territorio."
+deep_from: idea
 image:
   key: 216ed435d413325bb0c92cc2.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Job_Advertisement_Board_in_Shenzhen_-01.jpg
   article: it:Mercato del lavoro
+  subject: Bacheca di annunci di lavoro a Shenzhen
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.924Z

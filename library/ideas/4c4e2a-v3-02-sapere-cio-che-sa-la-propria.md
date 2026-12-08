@@ -24,6 +24,8 @@ image_subjects:
   - it:Seneca
   - it:Schiavitù nell'antica Roma
   - it:Biblioteca
+deep: Chi raccoglie un sapere senza elaborarlo finisce per trattarlo come un oggetto da esibire a tavola. Avere le informazioni a portata di mano dà la sensazione di conoscere, ma la conoscenza vera richiede che le cose passino attraverso chi le possiede. Finché non diventano parte del proprio modo di giudicare, quelle informazioni restano fuori dalla persona, e l'accesso immediato non basta a compiere questo passaggio.
+deep_from: idea
 image:
   key: 0f947153d78986a0dd49438e.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.47
     y: 0.35
+  subject: Erma bifronte di Socrate e Seneca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.880Z

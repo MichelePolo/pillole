@@ -24,6 +24,8 @@ image_subjects:
   - it:Antigone (Sofocle)
   - it:Antigone
   - it:Sofocle
+deep: "Antigone oppone al decreto di Creonte le leggi non scritte degli dèi, e così sposta la questione dal fatto alla norma. Il suo gesto mostra che obbedire a una legge non basta: bisogna chiedersi se sia giusta. La distanza tra legalità, cioè l'obbedienza alla legge in quanto tale, e legittimità, cioè la giustizia condivisa, resta per i giuristi il cuore del dramma."
+deep_from: idea
 image:
   key: 881811262abb31695264c2c0.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.39
     y: 0.27
+  subject: Antigone
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.352Z

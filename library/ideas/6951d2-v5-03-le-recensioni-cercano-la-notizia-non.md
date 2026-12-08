@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Lorenzo Calogero
 image_miss: "it:Lorenzo Calogero: immagine già usata da un'idea della stessa fonte"
+deep: Le prime recensioni di Calogero nascevano per quotidiani e periodici, spesso senza un'occasione precisa, e contava soprattutto la notizia. Così il poeta diventò subito un caso umano e clinico, più che un autore da discutere. Una volta esaurita la notizia, la critica giornalistica non aveva più cosa dire, e il secondo volume delle Opere poetiche, fatto di pura letteratura, restò ai margini, privo di quell'aneddoto che attirava il pubblico.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.461Z

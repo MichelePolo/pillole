@@ -26,6 +26,8 @@ image_subjects:
   - en:Inductive bias
   - en:Nativism (psychology)
 image_miss: "voce senza immagine libera: en:Inductive bias, e voce senza immagine libera: it:Bias induttivo · voce senza immagine libera: en:Psychological nativism"
+deep: Un bias iniziale è la condizione perché l'induzione produca qualcosa, quindi non può essere da solo il segno che una capacità è innata. Confondere i due piani porta a cercare la lingua nelle preferenze innate invece che nelle condizioni in cui si apprende. Quelle preferenze possono appartenere alla vita sociale, alla distribuzione delle parole nell'input o alle procedure di elaborazione, e ciascuna ipotesi va verificata separatamente.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.570Z

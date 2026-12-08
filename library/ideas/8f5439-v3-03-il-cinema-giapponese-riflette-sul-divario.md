@@ -22,17 +22,9 @@ image_subjects:
   - it:Viaggio a Tokyo
   - en:Tokyo Story
   - it:Yasujirō Ozu
-image:
-  key: 9c29ede06496b1f1c4b74b7f.webp
-  w: 551
-  h: 788
-  credit: Shochiku Company, Limited (松竹株式会社, Shōchiku Kabushiki Gaisha) © 1953
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Tokyo_monogatari_poster_2.jpg
-  article: it:Viaggio a Tokyo
-  focus:
-    x: 0.45
-    y: 0.42
+deep: "Il dopoguerra spinse molti verso Tokyo, mentre le campagne restavano quasi immutate: da qui una distanza che il cinema giapponese ha osservato più volte. Il tema, dunque, non è una moda ma una conseguenza di quella trasformazione. Il confronto tra centro e periferia diventa così un modo per leggere un paese che cambia a velocità diverse."
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.936Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Gente di Dublino
   - it:Ulisse (romanzo)
   - it:James Joyce
+deep: Nella raccolta Gente di Dublino il monologo interiore diretto mescola ciò che accade fuori con ciò che il personaggio pensa e sente. Nell'Ulisse la stessa poetica arriva a ridurre quasi del tutto la distanza tra la percezione delle cose e la loro elaborazione mentale. Il risultato è che il mondo del romanzo passa attraverso la mente dei personaggi, filtrato dalle loro associazioni.
+deep_from: idea
 image:
   key: d5289428b34789dd3af19fb9.webp
   w: 522
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Joyce_-_Dubliners,_1914_-_3690390_F.jpg
   article: it:Gente di Dublino
+  subject: Frontespizio di Gente di Dublino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:59.957Z

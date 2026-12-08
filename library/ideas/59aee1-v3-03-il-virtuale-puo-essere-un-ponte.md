@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Donald Winnicott
   - it:Oggetto transizionale
+deep: "Leggere social e videogiochi come oggetti transizionali cambia il giudizio sul loro uso: diventano spazi di prova, dove un adolescente può provare identità diverse prima di portarle nella vita reale. Il punto decisivo è il collegamento. Se il mondo virtuale resta separato dal reale, lo schermo allontana; se i due si parlano, lo stesso strumento può diventare un passaggio verso l'esterno."
+deep_from: idea
 image:
   key: 4436a8117ef225b42987d387.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.45
     y: 0.25
+  subject: Schema dell'oggetto transizionale
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.317Z

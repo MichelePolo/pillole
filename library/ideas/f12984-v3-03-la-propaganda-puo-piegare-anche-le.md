@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Surya
   - en:Wayang kulit
+deep: "Quando un potere chiede a un'arte di dare più spazio a una figura, il racconto non cambia in blocco: cambia l'accento. Un dettaglio, ripetuto a ogni replica, finisce per legarsi all'immagine che il potere vuole far circolare. Il controllo passa così dalla censura alla scelta di che cosa mettere in primo piano."
+deep_from: idea
 image:
   key: 077acb6f38dc3b2e1651270e.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg
   article: en:Surya
+  subject: Il dio Sūrya con gli Āditya
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.343Z

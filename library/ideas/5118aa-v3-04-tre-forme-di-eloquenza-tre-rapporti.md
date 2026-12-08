@@ -24,6 +24,8 @@ image_subjects:
   - it:Sofisti
   - it:Retorica
   - it:Tersite
+deep: Distinguere le tre forme serve a porre domande precise a ogni discorso pubblico. Chi parla rivendica il diritto di farlo per nascita, oppure per una competenza appresa e messa al servizio della città, oppure da una posizione di estraneità che rifiuta le distanze. La retorica plebea, con insulto e parodia, mostra che la parola può essere un'arma anche senza credenziali. Conta quindi da dove viene la voce e a nome di chi parla.
+deep_from: idea
 image:
   key: a394883127b37ed00c67f05e.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Acropolis_and_agora_of_Athens.jpg
   article: it:Sofistica
+  subject: Acropoli e agorà di Atene
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.352Z

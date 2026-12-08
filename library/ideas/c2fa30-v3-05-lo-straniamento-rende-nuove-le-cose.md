@@ -24,6 +24,8 @@ image_subjects:
   - en:Defamiliarization
   - it:Formalismo russo
 image_miss: "voce senza immagine libera: en:Defamiliarization · voce senza immagine libera: it:Formalismo russo, e voce senza immagine libera: en:Russian formalism"
+deep: Lo straniamento proposto dai formalisti russi trasforma un'abitudine percettiva in un oggetto da osservare. Il rallentamento obbliga lo spettatore a notare ciò che di solito scorre senza attenzione, come un gesto ripetuto o un'inquadratura data per scontata. Applicato a una società conservatrice, questo procedimento può mostrare le regole non scritte che la fanno sembrare normale, e la stessa tecnica diventa così uno strumento critico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.525Z

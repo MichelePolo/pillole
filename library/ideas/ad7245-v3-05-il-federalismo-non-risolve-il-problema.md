@@ -23,6 +23,8 @@ image_subjects:
   - en:Fediverse
   - it:Fediverso
   - en:Mastodon (software)
+deep: "La federazione sposta il problema delle regole comuni invece di eliminarlo. Chi cambia server per seguire un profilo può trovarsi davanti a un altro profilo bloccato, perché ogni server decide cosa ammettere. Più server significano più politiche diverse, quindi seguire tutto ciò che interessa diventa più complicato. La decentralizzazione non produce automaticamente un terreno condiviso: ridistribuisce i conflitti tra comunità che restano distinte."
+deep_from: idea
 image:
   key: 5995f93dc663509839a5f759.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Fediverse_logo_proposal.svg
   article: en:Fediverse
   bg: "#ffffff"
+  subject: Logo del Fediverso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.947Z

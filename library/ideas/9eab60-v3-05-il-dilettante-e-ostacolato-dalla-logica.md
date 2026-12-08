@@ -22,6 +22,8 @@ quiz:
   a: Perché presuppone che l'interesse debba produrre autorità e permessi, ignorando che l'amore per una pratica dovrebbe aprirla agli altri.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Pretendere competenza prima di avvicinarsi a una pratica confonde il titolo con l'amore per la cosa. Chi ha investito tempo in un campo tende a leggere l'accesso come un premio, e a chiudere la porta a chi arriva dopo. Per l'autore, invece, l'interesse autentico dovrebbe proprio aprire agli inesperti, e il territorialismo degli ambienti culturali va contro quell'apertura.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.548Z

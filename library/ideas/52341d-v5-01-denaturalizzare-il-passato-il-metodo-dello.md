@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Daniel Immerwahr
 image_miss: "voce senza immagine libera: en:Daniel Immerwahr"
+deep: Dietro un'abitudine che sembra ovvia può esserci una catena di circostanze, e riconoscerla toglie alla cosa il carattere di sfondo. Quando un fatto appare naturale, nessuno si chiede come sia nato, e così resta fuori dalla discussione. Mostrare che le cose potevano andare altrimenti non le rende arbitrarie, ma permette di vedere quali scelte le hanno rese così.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.516Z

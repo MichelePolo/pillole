@@ -22,6 +22,8 @@ image_subjects:
   - en:Bank capital
   - en:Capital requirement
   - en:Bank
+deep: "Il capitale proprio è la quota che una banca mette di tasca propria, e la prima a subire le perdite. Una soglia sottile lascia poco spazio: basta un errore modesto perché l'istituto non regga. Ma alzare la soglia riduce il credito disponibile e gli utili da distribuire, quindi ogni scelta sulla misura comporta un costo. Secondo l'autore, il punto di equilibrio va cercato tra sicurezza del sistema e capacità di prestare."
+deep_from: idea
 image:
   key: 714073d44e9327a4c1545a54.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg
   article: en:Bank
+  subject: Banca d'Inghilterra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.643Z

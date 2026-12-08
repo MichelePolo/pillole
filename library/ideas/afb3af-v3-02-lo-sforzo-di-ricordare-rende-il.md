@@ -26,6 +26,8 @@ image_subjects:
   - en:Desirable difficulties
   - en:Memory consolidation
 image_miss: "licenza non ammessa (GPL): Anki_flashcard_question_and_answer_math.gif · voce senza immagine libera: en:Desirable difficulty · voce senza immagine libera: en:Memory consolidation"
+deep: "Quando un ricordo affiora a fatica, la memoria lo consolida più di quando arriva da solo, a patto che alla fine il recupero riesca. Ciò che conta è distinguere la fatica utile da quella inutile: la difficoltà fa parte del meccanismo, non è un obiettivo in sé. Chi studia non deve cercare il disagio, ma accettare che un tentativo non riuscito al primo colpo può fissare il contenuto meglio di una lettura scorrevole."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:02.064Z

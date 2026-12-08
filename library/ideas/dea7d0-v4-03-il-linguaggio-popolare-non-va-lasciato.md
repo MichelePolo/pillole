@@ -22,6 +22,8 @@ image_subjects:
   - en:Amber A'Lee Frost
   - en:Dirtbag left
   - en:Working class
+deep: Il registro del profano, secondo Frost, serve a colpire chi ha potere e a scuotere una borghesia che il galateo rende immobile. La stessa parola cambia significato a seconda del bersaglio, e lasciarla a chi la usa contro i più deboli la svuota di senso. Usarla con giustizia contro corrotti e potenti è la sua proposta. Riviste e saggi accademici, da soli, non bastano a spostare i rapporti di forza.
+deep_from: idea
 image:
   key: ed8af18213dcd6c1e71866b0.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Woman_working_at_ongoing_construction_of_St._Paul%27s_Hospital_Cardiac_center,_Ethiopia_18.jpg
   article: en:Working class
+  subject: Donna al lavoro in un cantiere
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.431Z

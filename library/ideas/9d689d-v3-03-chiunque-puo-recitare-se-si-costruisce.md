@@ -20,6 +20,8 @@ quiz:
   a: Preparare le regole del gioco e costruire la fiducia, lasciando che le persone si rappresentino da sé.
 image_subjects:
   - it:Konstantin Stanislavskij
+deep: Il regista che lavora con non professionisti sposta il suo compito dal guidare l'interpretazione al preparare le regole del gioco. Rifiutare l'approccio psicologico al personaggio, come quello di Stanislavski e Strasberg, lascia spazio a ciò che ogni persona porta con sé. Le accuse di scarso rispetto verso gli attori, in questa prospettiva, nascono da aspettative che chiedono all'interprete ciò che non può dare.
+deep_from: idea
 image:
   key: cc1ca9cd3d87037517d0ab41.webp
   w: 491
@@ -31,6 +33,8 @@ image:
   focus:
     x: 0.46
     y: 0.35
+  subject: Konstantin Stanislavskij
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.379Z

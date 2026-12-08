@@ -24,6 +24,8 @@ image_subjects:
   - it:William Byrd
   - en:William Byrd
   - it:Cappella Reale
+deep: "La doppia condizione cambia il modo di leggere ogni brano: la musica ufficiale e la pratica segreta non vanno separate come se fossero due vite. Un compositore che serve lo Stato e professa in privato una fede proibita porta nelle note una tensione che il ruolo ufficiale non dichiara. Il rischio di multe e carcere rende concreto il conflitto tra religione e potere, che nella quotidianità non era un tema astratto."
+deep_from: idea
 image:
   key: 05cb2223e169c305c71353eb.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.46
     y: 0.37
+  subject: William Byrd
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.215Z

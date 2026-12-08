@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Arthur Schopenhauer
   - it:Il mondo come volontà e rappresentazione
+deep: "Chi ascolta una musica che lo assorbe per qualche minuto conosce la sensazione di smettere di volere qualcosa. Quel silenzio però dura quanto l'ascolto: appena finisce, il desiderio riprende a chiedere. La consolazione dell'arte va presa per quello che è, un sollievo che passa e non una via d'uscita dalla condizione umana."
+deep_from: idea
 image:
   key: af993eeef5dff87260522d77.webp
   w: 485
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Schop_welt_2ed.jpg
   article: it:Il mondo come volontà e rappresentazione
   bg: "#ffffff"
+  subject: Il mondo come volontà e rappresentazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.372Z

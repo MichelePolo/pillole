@@ -22,6 +22,8 @@ image_subjects:
   - it:Heinrich Schütz
   - en:Heinrich Schütz
   - en:Thirty Years' War
+deep: "Quando mancano uomini e denaro, la musica non smette di esistere: cambia forma e si concentra su ciò che resta. Schütz, con poche voci e un organo, ottiene un'intensità che non dipende dal numero di strumenti. Il testo, che imita il ritmo del parlato, diventa il centro del brano, e questo mostra che la scarsità può orientare un linguaggio verso la sua parte essenziale."
+deep_from: idea
 image:
   key: 08d05d3a232474e0350a6740.webp
   w: 670
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.47
     y: 0.29
+  subject: Heinrich Schütz
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.254Z

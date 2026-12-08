@@ -25,6 +25,8 @@ image_subjects:
   - it:Veneti antichi
   - it:Etruschi
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Su una barretta votiva trovata ad Altino convivono tre nomi che non stanno dentro una sola appartenenza: il padre è detto l'Etrusco, il donatore viene da Padova, in area venetica, e l'iscrizione usa l'alfabeto etrusco, come in tutti i casi veneti. Un'identità poteva essere doppia e ibrida, senza seguire una linea netta tra popoli. L'oggetto mostra il confine come luogo di incroci concreti, più che come separazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.518Z

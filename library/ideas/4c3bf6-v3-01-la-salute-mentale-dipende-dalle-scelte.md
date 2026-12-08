@@ -22,6 +22,8 @@ image_subjects:
   - it:Salute mentale
   - it:Servizio sanitario nazionale
   - it:Psichiatria
+deep: Se la sofferenza psichica dipende da casa, lavoro e relazioni, le scelte di bilancio diventano parte della cura. Un servizio che non finanzia assistenza domiciliare, inserimento lavorativo e abitare supportato decide indirettamente se una persona migliora o si cronicizza. Parlare di politica in questo campo significa quindi riconoscere che l'organizzazione dei servizi incide sugli esiti tanto quanto il trattamento clinico.
+deep_from: idea
 image:
   key: ff2104af1fbc8ab3fb79b684.webp
   w: 523
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.32
+  subject: William Beveridge
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.703Z

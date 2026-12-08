@@ -22,6 +22,8 @@ image_subjects:
   - en:Meet the Composer
   - en:Eve Beglarian
 image_miss: "voce senza immagine libera: en:New Music USA · voce senza immagine libera: en:Eve Beglarian"
+deep: "Pagare un compositore perché assista alla esecuzione del proprio lavoro cambia il suo ruolo: non è più solo chi scrive, ma chi presenta e discute con il pubblico. Secondo Eve Beglarian questa scelta ha modificato il rapporto tra chi compone e chi ascolta, in un periodo in cui la musica nuova era confinata a circoli ristretti. Il valore sta nel riconoscere che il lavoro merita attenzione."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.973Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Property rights
   - it:Esternalità
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Assegnare diritti di proprietà privata è proposto come rimedio, e in alcuni casi, come le riserve sudafricane di fauna selvatica, ha funzionato. Secondo le critiche citate non basta: restano le esternalità, i costi di transazione possono impedire accordi e risorse mobili come il pesce sono difficili da delimitare. I diritti vanno definiti e fatti rispettare, e questo richiede un ruolo dello Stato e cooperazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:37.699Z

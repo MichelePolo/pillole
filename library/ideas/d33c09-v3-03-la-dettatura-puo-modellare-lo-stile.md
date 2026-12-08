@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Henry James
   - en:Typewriter
+deep: La forma di una frase può dipendere dal gesto con cui viene scritta. Se il passaggio di Henry James alla dettatura ha inciso sul suo stile tardo, la voce che scorre senza interruzioni spiegherebbe periodi più lunghi e intrecciati, perché non deve fermarsi a ogni pausa della penna. Resta però un'ipotesi, e lo stile sarebbe cambiato comunque. Il mezzo, dunque, pesa sulla sintassi senza esserne l'unica causa.
+deep_from: idea
 image:
   key: 093b6a731317e3fa1bcf6d22.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.35
+  subject: Henry James
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.146Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:The Lost World (novel)
   - it:Il mondo perduto
   - en:Arthur Conan Doyle
+deep: "Il trucco di questi romanzi non stava nel far credere al falso, ma nel mostrare le proprie costruzioni: note finte e fotografie ritoccate lavoravano come segnali di cornice. Più il racconto imitava un archivio di viaggio, più l'avventura restava leggibile come invenzione. La credibilità nasceva dal dichiarare l'artificio invece di nasconderlo, e questo spiega perché il gioco reggesse senza ingannare davvero."
+deep_from: idea
 image:
   key: 08d8e81fc57a6e28c7ab4ca6.webp
   w: 517
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.56
     y: 0.22
+  subject: Arthur Conan Doyle
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.388Z

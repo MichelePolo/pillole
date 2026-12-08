@@ -22,6 +22,8 @@ image_subjects:
   - it:Poesia visiva
   - it:Lamberto Pignotti
   - en:Found object
+deep: "Togliere un fotogramma dal suo contesto equivale a cambiarne il senso, perché il significato di un'immagine dipende in parte da ciò che la circonda. Con questo spostamento, il materiale preso da pubblicità, giornali e televisione mostra valori che prima restavano nascosti. La conseguenza per chi guarda è pratica: un messaggio isolato va riesaminato prima di essere accolto, invece di essere ricevuto così com'è."
+deep_from: idea
 image:
   key: 11a83dd951c1937e38241988.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg
   article: en:Found object
+  subject: Fontana di Marcel Duchamp
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.934Z

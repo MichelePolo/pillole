@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Georg Wilhelm Friedrich Hegel
   - it:Filosofia della storia
+deep: Chiedersi se la storia abbia una direzione è diverso dal chiedersi come si scrive la storia. La filosofia della storia speculativa assume che i processi abbiano uno schema, un fine o un significato, e cerca di formularlo in leggi o principi. Proprio per questo ha un carattere metafisico. La filosofia della storiografia, invece, prende lo studio storico come oggetto, come la filosofia della scienza fa con biologia o economia.
+deep_from: idea
 image:
   key: 640c4340b51b177d00004d57.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.46
     y: 0.48
+  subject: Georg Wilhelm Friedrich Hegel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.829Z

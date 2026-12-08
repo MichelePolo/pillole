@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Alain Resnais
   - en:Les Tricheurs
+deep: Un oggetto apparentemente leggero, come un paio di scarpe sul pavimento, può richiamare una memoria tragica grazie a un rimando visivo. Chi conosce Notte e nebbia riconosce il simbolo delle vittime dei campi e lo legge in questa scena di festa, dove le scarpe sembrano invece promettere un futuro. Il contrasto tra le due letture mostra che la guerra non sparisce, ma resta sotto la superficie.
+deep_from: idea
 image:
   key: 16f4dfcc5bf4e197a6a12ff1.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.52
+  subject: Alain Resnais
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.434Z

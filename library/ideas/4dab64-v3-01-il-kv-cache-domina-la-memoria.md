@@ -25,6 +25,8 @@ image_subjects:
   - en:Key-value database
   - it:Memoria informatica
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La cache KV occupa memoria durante la generazione, perché deve conservare le informazioni intermedie di ogni token già elaborato. Con batch e contesti grandi può superare le dimensioni del modello stesso, quindi il costo dell'inferenza non dipende solo dal calcolo. Chi cerca di rendere più veloce la generazione deve guardare alla memoria, che è spesso il collo di bottiglia.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.319Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Evidentialism
   - en:Cognitive science of religion
 image_miss: "voce senza immagine libera: en:Evidentialism · voce senza immagine libera: en:Cognitive science of religion"
+deep: "Se il supermercato appare chiuso alle undici di sera, nessuno insiste a credere che sia aperto: la credenza fattuale si piega davanti alle prove, e le ricerche citate mostrano che già i bambini piccoli formano piccole teorie e le verificano. La fede, nel senso classico, si regge invece sulla fiducia in ciò che non si vede. Il dato sorprendente è che le persone si fidano meno di entità religiose invisibili che di entità scientifiche invisibili, eppure le conservano lo stesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.601Z

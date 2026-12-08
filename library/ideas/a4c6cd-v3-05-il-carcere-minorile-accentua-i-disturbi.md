@@ -24,6 +24,8 @@ image_subjects:
   - en:Prison
   - en:Northwestern University
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Secondo il Northwestern Juvenile Project, chi entra nel circuito penale presenta già disturbi della condotta, depressione, ADHD e uso di sostanze in misura molto superiore ai coetanei, e questi tendono a durare fino all'età adulta. Sovraffollamento, violenza e isolamento si aggiungono a questa fragilità invece di ridurla. Anche assistere a una contenzione produce un trauma indiretto. Il problema è quindi un'interazione: il luogo pensato per correggere finisce per aggravare ciò che trova."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.465Z

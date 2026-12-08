@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Placito capuano
   - it:Lingua italiana
+deep: "Non c'è un giorno di nascita dell'italiano, e la prima attestazione scritta indica solo un punto da cui si può partire. Il latino non sparisce con l'affermarsi del volgare: resta vivo per secoli nella chiesa, nel diritto e nell'università. Ancora nel 1673 i principi del diritto civile vengono trattati per la prima volta in italiano: le lingue si sovrappongono, non si sostituiscono di colpo. Le date sono convenzioni."
+deep_from: idea
 image:
   key: 36d92d080a9a2aaaba7b8518.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Placito-capua.jpg
   article: it:Placiti cassinesi
+  subject: Placito capuano
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.242Z

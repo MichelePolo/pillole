@@ -22,6 +22,8 @@ image_subjects:
   - en:Semaglutide
   - en:Incretin
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il corpo produce le incretine dopo aver mangiato, e il loro effetto è farci sentire sazi più a lungo. Semaglutide e tirzepatide imitano o potenziano questa azione, quindi chi li assume prova meno fame senza dover lottare contro l'appetito. Il calo di cibo che ne deriva è una conseguenza diretta di un processo ormonale, non il frutto di una scelta di disciplina.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.786Z

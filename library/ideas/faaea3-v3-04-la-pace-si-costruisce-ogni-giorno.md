@@ -26,6 +26,8 @@ image_subjects:
   - it:Pace
   - it:Autodeterminazione
   - it:Cooperativa
+deep: "Un documento firmato chiude una trattativa, ma non dice come si vive dopo. Qui la pace è intesa come pratica di ogni giorno: decidere del proprio tempo, dei bisogni e delle relazioni, e domandarsi come si vuole stare insieme. Le risposte arrivano dalla deliberazione collettiva, non da un testo fissato una volta per tutte. Lo sguardo passa così dalle intese formali alla vita concreta delle comunità."
+deep_from: idea
 image:
   key: cc3e048cacf3c4ff6ef0ecc0.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Peace_symbol_(fixed_width).svg
   article: it:Pace
   bg: "#ffffff"
+  subject: Simbolo della pace
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.793Z

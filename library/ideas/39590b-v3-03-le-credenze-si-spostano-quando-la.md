@@ -24,6 +24,8 @@ image_subjects:
   - en:Summerland (Spiritualism)
   - it:Spiritismo
   - en:Mars in fiction
+deep: Un'idea che non si può verificare nel luogo in cui era collocata tende a cercarsi altrove. Lo spiritismo non riuscì a dimostrare la vita dopo la morte, e la Summerland restò fuori portata; il fascino per Marte nel tardo Ottocento si spiega anche così, secondo l'autore. La delusione sposta le aspettative verso territori più lontani e meno controllabili, dove la verifica resta rimandata.
+deep_from: idea
 image:
   key: 4db94bb97212ff00d8dbfe74.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_Henrique_Alvim_Corr%C3%AAa,_original_graphic_15.jpg
   article: en:Mars in fiction
+  subject: Macchina da combattimento marziana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.113Z

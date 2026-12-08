@@ -24,6 +24,8 @@ image_subjects:
   - en:RSA (cryptosystem)
   - en:Elliptic-curve cryptography
   - en:Shor's algorithm
+deep: RSA ed ECC reggono perché calcolare la fattorizzazione o il logaritmo discreto è troppo difficile per i computer attuali. Un calcolatore quantistico sufficientemente potente attaccherebbe questi problemi con un metodo diverso, ma la sicurezza potrebbe cadere anche per una scoperta matematica che renda i problemi facili con le macchine comuni. Il pericolo dipende quindi dalla struttura dei problemi stessi, e chi affida loro la riservatezza dei messaggi deve metterlo in conto.
+deep_from: idea
 image:
   key: b91bacd9308617eacb3f579c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.svg
   article: en:Elliptic-curve cryptography
   bg: "#ffffff"
+  subject: Curva ellittica non singolare
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.212Z

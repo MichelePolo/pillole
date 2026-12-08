@@ -22,6 +22,8 @@ image_subjects:
   - en:Academic publishing
   - en:Scientific journal
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il meccanismo economico è semplice: la firma è il prodotto, e il suo valore dipende da dove compare e in quale posizione. Questo rende la frode meno visibile, perché il singolo testo può apparire corretto anche quando la paternità è costruita a tavolino. Chi legge un articolo isolato difficilmente può accorgersi del sistema che lo ha prodotto."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.502Z

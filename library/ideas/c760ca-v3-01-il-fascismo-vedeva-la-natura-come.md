@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Bonifica dell'Agro Pontino
   - it:Bonifica integrale
+deep: "Un regime che esalta il contadino può sembrare un alleato della terra, ma l'idea che la natura vada domata può convivere con quella retorica senza contraddirla. Le bonifiche non erano solo opere agricole: servivano a plasmare il popolo e a costruire un'identità nazionale. Il paesaggio diventava il terreno su cui misurare la volontà dello Stato, e la campagna restava un'immagine da usare più che un mondo da conoscere."
+deep_from: idea
 image:
   key: bab593915bff9c1efc30a22e.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Fogliano3_2007.jpg
   article: it:Agro Pontino
+  subject: Agro Pontino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.578Z

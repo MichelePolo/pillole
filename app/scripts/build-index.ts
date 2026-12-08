@@ -65,6 +65,7 @@ const ideas: Idea[] = all
   .map(({ meta, title, body }) => ({
     id: meta.id,
     ...(meta.context ? { context: meta.context } : {}),
+    ...(meta.deep ? { deep: meta.deep } : {}),
     title,
     body,
     kind: meta.kind,
@@ -73,7 +74,7 @@ const ideas: Idea[] = all
     sourceLang: meta.source.lang ?? meta.lang,
     source: { id: meta.source.id, title: meta.source.title, author: meta.source.author, site: meta.source.site, url: meta.source.url },
     quiz: meta.quiz,
-    ...(meta.image ? { image: { key: meta.image.key, w: meta.image.w, h: meta.image.h, credit: meta.image.credit, license: meta.image.license, page: meta.image.page, ...(meta.image.focus ? { focus: meta.image.focus } : {}), ...(meta.image.bg ? { bg: meta.image.bg } : {}) } } : {}),
+    ...(meta.image ? { image: { key: meta.image.key, w: meta.image.w, h: meta.image.h, credit: meta.image.credit, license: meta.image.license, page: meta.image.page, ...(meta.image.subject ? { subject: meta.image.subject } : {}), ...(meta.image.focus ? { focus: meta.image.focus } : {}), ...(meta.image.bg ? { bg: meta.image.bg } : {}) } } : {}),
     created: meta.created, // l'API di nous-mobile numera le idee in ordine di pubblicazione
   }));
 

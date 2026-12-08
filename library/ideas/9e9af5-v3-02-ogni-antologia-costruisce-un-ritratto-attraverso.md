@@ -20,6 +20,8 @@ quiz:
   a: Un ritratto idealizzato, che nasconde gli aspetti fragili e conflittuali dell'autore.
 image_subjects:
   - it:Walt Whitman
+deep: "Ogni raccolta decide cosa mostrare, e le scelte di esclusione definiscono l'immagine dell'autore quanto i testi inclusi. Tagliare ciò che lega la morte a violenza e paura produce un poeta più pacificato di quanto fosse. Chi legge un'antologia di citazioni ha quindi un'altra domanda da fare: che cosa manca, e per quale motivo?"
+deep_from: idea
 image:
   key: 4713f5270161246fde18a5b1.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   focus:
     x: 0.52
     y: 0.47
+  subject: Walt Whitman
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.480Z

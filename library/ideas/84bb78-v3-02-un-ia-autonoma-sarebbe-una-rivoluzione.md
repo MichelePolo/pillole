@@ -24,6 +24,8 @@ image_subjects:
   - en:Artificial general intelligence
   - en:Technological singularity
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Le ondate tecnologiche precedenti hanno aperto nuove attività economiche, e i mercati sembrano aspettarsi lo stesso dall'IA. Se però un'IA diventasse abbastanza utile e indipendente dalle persone, potrebbe sostituire il lavoro umano invece di affiancarlo. In quel caso lo schema passato non garantirebbe nulla, perché la differenza sta proprio in questa sostituzione. La tesi attribuita all'autore resta un confronto tra precedenti e scenario possibile, non una previsione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.365Z

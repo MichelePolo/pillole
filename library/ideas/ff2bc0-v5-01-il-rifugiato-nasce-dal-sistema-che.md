@@ -23,6 +23,8 @@ image_subjects:
   - en:1951 Refugee Convention
   - it:Rifugiato
   - en:United Nations High Commissioner for Refugees
+deep: La protezione prevista dalla Convenzione del 1951 traccia anche un confine tra spostamenti legittimi e non legittimi, quindi la figura del rifugiato è definita dalle stesse regole che dovrebbero tutelarla. Quando la protezione statale viene meno, la persona dipende dalla disponibilità di un altro Stato a riconoscerla. Il sistema gestisce così la vulnerabilità, senza eliminarla, e i diritti restano legati alle decisioni dei singoli governi.
+deep_from: idea
 image:
   key: 3f083a95a4135df5a6b32b3d.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Refugee_Convention_Signatories.svg
   article: en:Convention Relating to the Status of Refugees
+  subject: Stati firmatari della Convenzione sui rifugiati
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.132Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Thomas Hill Green
   - en:Free will
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Chi suppone che la responsabilità esiga una scelta non determinata si trova a difendere un'idea di libertà che Green non considera necessaria. Secondo lui l'obiezione nasce dal confondere due significati di forza: l'intensità di un desiderio e la sua autorità. Un bambino piccolo o un animale agiscono sul desiderio più intenso, mentre chi riflette può sottoporlo a giudizio e agire secondo ciò che ha valutato."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.830Z

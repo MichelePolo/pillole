@@ -22,6 +22,8 @@ image_subjects:
   - it:Nicolas Flamel
   - en:Nicolas Flamel
   - it:Alchimia
+deep: Quando un testo falso viene accolto, il suo contenuto passa a fare da prova per altri racconti. Nel caso dei Flamel, l'esistenza reale di due persone ha dato credibilità a un'attività che le fonti non confermano. Il successo del falso ha fatto di Nicolas Flamel un riferimento, come se una costruzione ben riuscita bastasse a garantire l'autenticità. Verificare la provenienza di una fonte resta l'unico modo per separare il documento dalla sua fama.
+deep_from: idea
 image:
   key: 260f7aee23c2584d2d94ef1e.webp
   w: 381
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.58
     y: 0.15
+  subject: Nicolas Flamel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.850Z

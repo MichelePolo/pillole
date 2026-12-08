@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Luciano Floridi
   - it:Luciano Floridi
+deep: Secondo Floridi, un dato falso può essere informativo senza essere informazione in senso proprio. Richiedere la verità evita il paradosso di Bar-Hillel e Carnap, che assegnava il massimo di informazione alle contraddizioni, perché una contraddizione è falsa e quindi non rientra. La distinzione tra informatività e informazione vera chiarisce che dire molto non equivale a trasmettere qualcosa di autentico. La tesi resta discussa e non è accettata da tutti.
+deep_from: idea
 image:
   key: 625689332d3616ffe37ca57d.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.41
     y: 0.42
+  subject: Luciano Floridi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.959Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Negativity bias
   - en:Mean world syndrome
+deep: "Il negativo pesa di più, e la conseguenza quotidiana è una distorsione della percezione: un flusso costante di notizie violente può far sembrare il mondo più pericoloso di quanto sia. Ciò che viene chiamato sindrome del mondo cattivo nasce da questo squilibrio di attenzione. Capire che un fatto brutto lascia più traccia di uno neutro aiuta a dosare ciò che si assorbe ogni giorno."
+deep_from: idea
 image:
   key: 12b6470e267a084110a7fc54.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Homicide_in_the_United_States.svg
   article: en:Mean world syndrome
   bg: "#ffffff"
+  subject: Omicidi negli Stati Uniti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:53.668Z

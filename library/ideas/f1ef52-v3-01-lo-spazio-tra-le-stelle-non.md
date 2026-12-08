@@ -22,6 +22,8 @@ image_subjects:
   - it:Mezzo interstellare
   - en:Interstellar medium
   - en:Milky Way
+deep: Pensare lo spazio tra le stelle come vuoto significa trascurare il materiale da cui nascono nuove stelle. Se il gas si riscalda, si raffredda e cambia stato, la regione tra gli astri diventa il luogo dove la materia si rimescola in continuazione, e la formazione stellare dipende da queste trasformazioni. Un fondo immobile sarebbe stata una scorciatoia comoda; le mappe tridimensionali ne mostrano invece un processo continuo, più simile a un ciclo che a una pausa.
+deep_from: idea
 image:
   key: cce0890a771c55b428e9e28e.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
   article: en:Milky Way
+  subject: La Via Lattea sopra il Paranal
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.453Z

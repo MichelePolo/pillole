@@ -23,6 +23,8 @@ image_subjects:
   - en:Skyrmion
   - it:Quasiparticella
 image_miss: "voce senza immagine libera: it:Skyrmione, e voce senza immagine libera: en:Skyrmion · voce senza immagine libera: en:Skyrmion, e voce senza immagine libera: it:Skyrmione · voce senza immagine libera: it:Quasiparticella, e voce senza immagine libera: en:Quasiparticle"
+deep: Uno skyrmione somiglia a una particella perché si sposta e resiste, ma è una forma che il campo assume, non un oggetto separato dal mezzo che lo contiene. La rotazione graduale del vettore, dal centro verso l'esterno, produce una struttura che non si scioglie con perturbazioni piccole, perché eliminarla richiederebbe di cambiare la configurazione nel suo insieme. Per questo i fisici usano il termine quasiparticella, che tiene insieme comportamento particellare e natura collettiva.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.475Z

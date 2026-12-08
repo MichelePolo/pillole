@@ -22,6 +22,8 @@ image_subjects:
   - en:Hirata Atsutane
   - en:Motoori Norinaga
   - en:Yomi
+deep: "Spostando l'attenzione sull'aldilà, Atsutane cambiò il tema della disciplina: dalla filologia alla domanda su che cosa accade ai morti e sul loro legame con i vivi. Una questione che tocca i lutti di chiunque spiega perché il kokugaku sia diventato accessibile a un pubblico più ampio. Lo spostamento è anche un confine, perché una disciplina che parla di anime si allontana dal lavoro sui testi."
+deep_from: idea
 image:
   key: 8485c405277ecf2cf3eeb80c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.49
+  subject: Hirata Atsutane
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.272Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Otto Dix
   - en:Otto Dix
 image_miss: "voce inesistente: en:Metropolis (Otto Dix) · it:Otto Dix: immagine già usata da un'idea della stessa fonte · en:Otto Dix: immagine già usata da un'idea della stessa fonte"
+deep: Nel trittico la festa e la miseria stanno sulla stessa superficie, senza che una parte spieghi l'altra. Il contrasto costringe a vedere il divertimento dei privilegiati accanto alla fatica dei reduci e delle figure lungo il vicolo. Lo spettacolo della città appare così meno innocente, perché il suo brillare lascia fuori proprio chi non può partecipare.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.163Z

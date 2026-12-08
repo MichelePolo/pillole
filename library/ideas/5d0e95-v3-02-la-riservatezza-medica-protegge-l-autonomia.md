@@ -22,6 +22,8 @@ image_subjects:
   - en:Medical confidentiality
   - en:Medical ethics
   - en:Doctor–patient relationship
+deep: "Chi decide di non rivelare un sintomo al medico spesso non lo fa per leggerezza, ma perché teme che l'informazione circoli. Da qui la conseguenza: la riservatezza non è un favore al paziente, ma una condizione perché la cura funzioni. Le due famiglie di argomenti arrivano a questo punto da strade diverse, una guardando agli effetti, l'altra al ruolo del medico."
+deep_from: idea
 image:
   key: f924d7fc7311d8c8b600ee67.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.49
     y: 0.25
+  subject: Medico spiega una radiografia al paziente
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.326Z

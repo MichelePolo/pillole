@@ -27,6 +27,8 @@ image_subjects:
   - en:Large language model
   - en:Foundation model
 image_miss: "voce senza immagine libera: en:Multimodal learning · en:Large language model: immagine già usata da 23 idee · voce senza immagine libera: en:Foundation model"
+deep: "Di solito pensiamo che far lavorare insieme sistemi diversi richieda un nuovo addestramento comune, con dati e tempi propri. Qui invece il collegamento passa dalle parole: il risultato di un modello che lavora su un'altra modalità diventa testo, e un modello linguistico ci ragiona sopra. Ne discende che il valore sta nel riuso, perché ogni componente resta quello che era e cambia solo il modo in cui le sue risposte vengono messe in una frase."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.726Z

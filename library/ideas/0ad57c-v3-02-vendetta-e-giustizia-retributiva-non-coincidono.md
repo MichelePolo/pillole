@@ -22,6 +22,8 @@ image_subjects:
   - it:Giustizia retributiva
   - en:Retributive justice
 image_miss: "voce inesistente: it:Giustizia retributiva · en:Retributive justice: immagine già usata da un'idea della stessa fonte"
+deep: Accostare la giustizia retributiva alla vendetta regge finché si guarda al movente dichiarato, ma le emozioni che accompagnano i due atti possono differire. Nella vendetta il piacere nasce dal dolore dell'altro; nella retribuzione può mancare del tutto, oppure esprimere la soddisfazione che il torto sia riparato. Chi non prova alcun desiderio di rivalsa può avere comunque una ragione retributiva per punire, quindi il giudizio sull'una non decide l'altra.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.979Z

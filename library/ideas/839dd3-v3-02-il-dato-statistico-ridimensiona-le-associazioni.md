@@ -22,6 +22,8 @@ image_subjects:
   - it:Ipermobilità articolare
   - it:Sindrome da tachicardia posturale
   - it:Dolore cronico
+deep: Quando si confrontano frequenze così diverse, una sindrome rara finisce per sembrare una spiegazione plausibile per chiunque abbia articolazioni elastiche. Con percentuali di ipermobilità molto più alte dello 0,1-1 per cento della POTS, il collegamento automatico perde forza. Anche la differenza nel dolore cronico, meno di tre punti, indica che l'ipermobilità pesa poco su quel sintomo.
+deep_from: idea
 image:
   key: 3a47ef30dda33ef159b5cc11.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.57
     y: 0.42
+  subject: Scala del dolore per bambini
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.039Z

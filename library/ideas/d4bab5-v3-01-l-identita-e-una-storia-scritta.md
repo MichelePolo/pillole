@@ -22,6 +22,8 @@ image_subjects:
   - en:Dan P. McAdams
   - it:Identità personale
   - it:Narrazione
+deep: "Quando una persona cara si allontana, non perdiamo soltanto un legame: perdiamo chi ci ricordava episodi, sfumature e versioni di noi stessi che nessun altro custodisce. La psicologia narrativa di McAdams descrive il sé come una storia costruita anche grazie a questo sguardo esterno. Per questo un lutto tocca la memoria personale, perché a scomparire è un testimone della storia che abbiamo costruito insieme."
+deep_from: idea
 image:
   key: c503c2d17ec9c9d0e4128967.webp
   w: 648
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Narrative_Books_on_Library_Shelf.JPG
   article: en:Narrative
+  subject: Libri su uno scaffale di biblioteca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.313Z

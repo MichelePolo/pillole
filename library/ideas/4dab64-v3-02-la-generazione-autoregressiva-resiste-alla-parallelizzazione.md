@@ -27,6 +27,8 @@ image_subjects:
   - en:Transformer (deep learning architecture)
   - it:Intelligenza artificiale generativa
 image_miss: "voce senza immagine libera: en:Autoregressive model, e voce senza immagine libera: it:Modello autoregressivo · en:Transformer (deep learning architecture): immagine già usata da 9 idee · it:Intelligenza artificiale generativa: immagine già usata da 5 idee"
+deep: "Aggiungere potenza di calcolo non basta a velocizzare la generazione, perché il token successivo non può essere calcolato finché non è noto quello precedente. Il collo di bottiglia sta nella sequenza stessa: anche un hardware con molti processori deve procedere passo dopo passo. Per questo la lentezza dell'inferenza non si risolve soltanto con macchine più potenti, ma richiede di aggirare la dipendenza tra un passo e l'altro."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.320Z

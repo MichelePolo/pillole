@@ -25,6 +25,8 @@ image_subjects:
   - en:Service worker
   - en:Pyodide
 image_miss: "voce senza immagine libera: en:Web worker, e voce senza immagine libera: it:Web worker · pagina di disambiguazione: en:Service worker · voce inesistente: en:Pyodide"
+deep: Se il service worker viene chiuso dopo pochi secondi di inattività, qualunque stato tenuto in memoria si perde, e ricaricare Pyodide ogni volta costa tempo. Mettere lo stato in un web worker dedicato significa affidarlo a un componente adatto a un processo di lunga durata, mentre il service worker resta solo un intermediario che inoltra le richieste.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.874Z

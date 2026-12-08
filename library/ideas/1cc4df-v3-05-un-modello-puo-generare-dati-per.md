@@ -24,6 +24,8 @@ image_subjects:
   - en:Large language model
   - en:Synthetic data
 image_miss: "en:Large language model: immagine già usata da 21 idee · voce senza immagine libera: en:Synthetic data"
+deep: "Il vincolo cambia posto: raccogliere esempi reali costa tempo e denaro, ma con un modello che li genera la difficoltà si sposta sulla qualità del materiale prodotto. Il modello piccolo impara da ciò che riceve, quindi un errore sistematico del generatore si trasmette direttamente al nuovo modello. Per questo il controllo dei campioni non è un passaggio accessorio ma parte del metodo stesso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.691Z

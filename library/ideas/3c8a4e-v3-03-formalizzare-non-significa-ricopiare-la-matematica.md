@@ -24,6 +24,8 @@ image_subjects:
   - en:Classification of finite simple groups
   - en:Lean (proof assistant)
   - en:Formal verification
+deep: Tradurre una dimostrazione in linguaggio formale fa emergere lacune, ipotesi sottintese e passaggi da giustificare, e può suggerire risultati o semplificazioni nuove. Nel caso della classificazione, il tentativo ha individuato un passaggio problematico nell'Unbalanced Group Theorem, ha portato a un percorso alternativo, e una strada più breve è stata poi trovata dagli esseri umani.
+deep_from: idea
 image:
   key: 9439691154227182f91f89d9.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyclic_group.svg
   article: en:Classification of finite simple groups
   bg: "#ffffff"
+  subject: Gruppo ciclico di sei elementi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.729Z

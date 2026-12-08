@@ -25,6 +25,8 @@ image_subjects:
   - en:Competence (human resources)
   - it:Intelligenza artificiale
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un buon risultato prodotto con l'aiuto dell'IA dice qualcosa sul sistema e sulla persona insieme, e separare i due aspetti è il nodo. Valutando solo il lavoro finito non si sa cosa la persona saprebbe fare da sola quando il modello sbaglia o non c'è. L'autore distingue la performance di una competenza dal suo possesso e propone di misurare anche ciò che resta senza assistenza, perché è quello che serve quando lo strumento manca.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.782Z

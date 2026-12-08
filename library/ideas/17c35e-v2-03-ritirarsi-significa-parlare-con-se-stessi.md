@@ -21,6 +21,8 @@ image_subjects:
   - it:Lucio Anneo Seneca
   - it:Lettere morali a Lucilio
 image_miss: "it:Lucio Anneo Seneca: immagine già usata da un'idea della stessa fonte · it:Lettere morali a Lucilio: immagine già usata da un'idea della stessa fonte"
+deep: "Nel ritiro, dice Seneca, si dialoga con sé stessi con la stessa franchezza con cui si giudicano gli altri, cercando il vero e i propri difetti. Questo significa accettare di sentire la verità su di sé anche quando punge. Il tempo appartato non serve a farsi guardare: chi si isola per essere ammirato non ottiene altro che nuove chiacchiere intorno a sé."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.810Z

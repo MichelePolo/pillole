@@ -24,6 +24,8 @@ image_subjects:
   - en:Cybernetics
   - en:Aviation psychology
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il test di inseguimento misurava la capacità di seguire un bersaglio e reagire, un'abilità che si può scomporre e allenare. Trattare l'attenzione come qualcosa di misurabile in rapporto a una macchina è una mossa che precede di molto gli schermi. Le stesse tecniche usate per scegliere gli aviatori hanno fornito un modo di pensare l'attenzione come prestazione. L'attenzione richiesta oggi è quindi un'eredità di pratiche nate nell'addestramento militare, non un fenomeno nuovo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.223Z

@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Four causes
   - it:Aristotele
+deep: "Dire che un oggetto ha una materia non basta a spiegarlo: bisogna anche sapere quale forma realizza, chi lo produce e a quale scopo. La materia risponde alla domanda di che cosa sia fatto un oggetto, ma non dice perché esista. Per un essere vivente, secondo Aristotele, le quattro risposte si intrecciano, e questo rende la sua psicologia un'estensione della stessa griglia."
+deep_from: idea
 image:
   key: 094b868622a41975deb53574.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Aristotle%27s_Four_Causes_of_a_Table.svg
   article: en:Four causes
+  subject: Le quattro cause di un tavolo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.536Z

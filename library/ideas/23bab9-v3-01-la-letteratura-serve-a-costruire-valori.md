@@ -24,6 +24,8 @@ image_subjects:
   - it:Lev Tolstoj
   - it:Beppe Fenoglio
   - it:Albert Camus
+deep: "La tesi di Affinati ribalta l'idea che l'arte basti a se stessa: la letteratura, per lui, serve a costruire valori, perché l'uomo non nasce buono e ha bisogno di qualcosa che domini la propria natura. Il contrasto con la figura dell'artista-élite autorizzato a tutto è netto. È una posizione da discutere, ma coerente con il lavoro di Affinati con i ragazzi stranieri, che lo porta a vedere nelle storie uno strumento educativo."
+deep_from: idea
 image:
   key: d1f5fc383148ec3fc75ccfb9.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.61
     y: 0.3
+  subject: Lev Tolstoj
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.541Z

@@ -20,6 +20,8 @@ quiz:
   a: Perché nascono da ciò che lo sviluppatore vuole davvero costruire, quindi ci mette più energia e cura.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Il tempo che resta dopo il lavoro diventa il luogo in cui il software prende forma per ragioni proprie, non per una scadenza altrui. Da qui una differenza concreta: il codice per il lavoro riguarda spesso cose che lo sviluppatore trova noiose e può essere buttato pochi mesi dopo il rilascio. La citazione di Melinda Varian mette il paradosso in una frase: il programma migliore nasce mentre si dovrebbe lavorare ad altro."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.992Z

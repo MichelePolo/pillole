@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Effetto nocebo
   - it:Social network
+deep: "Quando ci aspettiamo una sensazione, l'attenzione si orienta verso i segnali corporei che la confermano e scarta quelli che non le somigliano. Vedere l'esperienza altrui può plasmare la nostra: il fenomeno spesso amplifica un disturbo già presente, o ne aggiunge di nuovi. Sui social, con migliaia di storie a portata di mano, l'effetto cresce, e conviene notare quando un'identificazione alimenta la paura."
+deep_from: idea
 image:
   key: 73f9f6f79e866f52f5456e4a.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Social_networking_services.jpg
   article: en:Social networking service
+  subject: Servizi di social network
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.954Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Disturbo da deficit di attenzione e iperattività
   - en:Time perception
 image_miss: "voce senza immagine libera: en:Attention deficit hyperactivity disorder, e voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività · voce senza immagine libera: it:Disturbo da deficit di attenzione/iperattività, e voce senza immagine libera: en:Attention deficit hyperactivity disorder · voce senza immagine libera: en:Time perception, e voce senza immagine libera: it:Percezione del tempo"
+deep: Secondo Russell Barkley, chi ha l'ADHD vive in un tempo che esiste solo adesso e in un tempo che sembra non esistere ancora. Una scadenza lontana appare irreale finché la pressione non diventa improvvisa. La proposta è portare il tempo fuori dalla testa, con segnali esterni che rendano la scadenza presente prima del momento critico. Un avviso formulato come azione concreta, come inizia il rapporto, risulta più difficile da ignorare di uno generico.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.847Z

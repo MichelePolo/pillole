@@ -23,6 +23,8 @@ image_subjects:
   - it:Sigmund Freud
   - it:Elizabeth Loftus
   - en:Repressed memory
+deep: "La rimozione reggeva l'impianto freudiano: senza di essa crollano l'inconscio dinamico e la cura come presa di coscienza. Proprio per questo è un bersaglio che si può verificare. Le versioni forti della rimozione traumatica non hanno trovato conferme solide, e il trauma può produrre piuttosto ricordi intrusivi. Gli esperimenti di Elizabeth Loftus sulla falsa memoria mostrano quanto sia facile indurre ricordi inesistenti."
+deep_from: idea
 image:
   key: 9a73c764605f7430bc99860a.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.59
     y: 0.42
+  subject: Elizabeth Loftus
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.155Z

@@ -24,6 +24,8 @@ image_subjects:
   - en:Embodied cognition
   - it:Cognizione incarnata
   - en:Cognitive science
+deep: Se il corpo plasma il contenuto dei concetti, cambia anche la domanda su cosa significhi capire qualcosa. Organismi con sensi o movimenti diversi non avrebbero solo un linguaggio diverso per le stesse idee, ma idee diverse. Questo sposta il pensiero dalla mente astratta alla relazione con l'ambiente fisico. La tesi, secondo l'autore, si regge su metafore e su studi neuroscientifici sull'attivazione sensomotoria.
+deep_from: idea
 image:
   key: 2f5fc4666bb45b011750f657.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.46
     y: 0.11
+  subject: Figura maschile umana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.371Z

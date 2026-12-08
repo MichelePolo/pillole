@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:The Interior Castle
   - it:Teresa d'Ávila
+deep: Nel Castello interiore il cammino verso Dio è uno spostamento dall'esterno verso il centro, e questo rende l'unione un approdo e non un'illuminazione improvvisa. Ogni stanza segna una tappa, quindi il progresso si misura come distanza percorsa dalle mura verso l'interno. Secondo l'autrice, la stessa immagine di cristallo e diamante torna nella musica contemporanea come figura di trasformazione, sempre legata a un percorso.
+deep_from: idea
 image:
   key: 35c33aa84f6b77d12f94a66f.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.29
+  subject: Teresa d'Avila di Rubens
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.804Z

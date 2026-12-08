@@ -32,6 +32,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Global_Population-Pyramid-1950-to-2100.jpg
   article: en:Population ageing
+  subject: Piramide della popolazione mondiale 1950-2100
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.326Z

@@ -21,14 +21,9 @@ quiz:
 image_subjects:
   - en:New York City Police Department
   - en:Welfare in the United States
-image:
-  key: 6452cf6e61aca49068baab02.webp
-  w: 800
-  h: 1000
-  credit: New York City Police Department (NYCPD)
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Patch_of_the_New_York_City_Police_Department.svg
-  article: en:New York City Police Department
+deep: Quando i conti non lasciano scelta, il disavanzo fissa il limite ma non dice dove tagliare. Chi decide quali servizi sopravvivono stabilisce anche chi paga, e questo passaggio resta politico anche quando viene presentato come calcolo. Lo mostra il caso di New York negli anni Settanta, dove banche, sindacati e istituzioni con forze molto sbilanciate hanno definito i sacrifici.
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.624Z

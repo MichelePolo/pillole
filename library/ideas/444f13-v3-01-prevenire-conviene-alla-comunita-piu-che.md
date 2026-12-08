@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Cintura di sicurezza
   - en:Seat belt
+deep: "La cintura riduce il rischio di morte per il conducente, ma per ciascuno la probabilità di un incidente resta bassa, quindi il beneficio individuale appare piccolo. La conseguenza è che le politiche sanitarie non possono reggersi sul solo calcolo di convenienza personale: molte misure funzionano proprio perché l'intera comunità le adotta. Per chi decide, la domanda giusta riguarda il valore della misura per la società, non per la singola persona."
+deep_from: idea
 image:
   key: 2cafcd88de6391f9cae03d18.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.2
+  subject: Donna che allaccia la cintura di sicurezza
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.436Z

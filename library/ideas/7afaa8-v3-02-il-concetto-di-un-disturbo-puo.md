@@ -24,6 +24,8 @@ image_subjects:
   - en:Looping effect
   - en:Ian Hacking
   - en:Culture-bound syndrome
+deep: "Un'etichetta clinica importata da altrove non si limita a descrivere una malattia: porta con sé un copione che chi ne soffre può fare proprio. Questo copione può produrre sintomi che prima non c'erano, perché l'esperienza si adegua al modo in cui il concetto viene nominato. Il filosofo Ian Hacking ha chiamato questo meccanismo looping effect. Concetto ed esperienza del malato si modellano così a vicenda, in un ciclo continuo di reciproca influenza."
+deep_from: idea
 image:
   key: f623d205e4fa4186dd9ff499.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.47
+  subject: Ian Hacking
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.272Z

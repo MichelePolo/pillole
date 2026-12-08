@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Willard Van Orman Quine
   - it:Epistemologia naturalizzata
+deep: "Quando l'epistemologia passa nelle mani della psicologia, la domanda cambia: non più quale sia la giustificazione della conoscenza, ma come un essere umano passi dagli stimoli dei sensi a una descrizione del mondo. Il problema si sposta dal tribunale della ragione alla storia naturale di chi conosce. Così la conoscenza diventa un fenomeno da osservare, al pari di un processo biologico."
+deep_from: idea
 image:
   key: e30180db037fa6eb8bcd5f53.webp
   w: 649
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.38
     y: 0.57
+  subject: Willard Van Orman Quine
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.371Z

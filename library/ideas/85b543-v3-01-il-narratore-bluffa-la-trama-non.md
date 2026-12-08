@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:The Adolescent (novel)
   - it:Fëdor Dostoevskij
+deep: "Il narratore annuncia continuamente che una questione sta per diventare decisiva, e poi la lascia cadere. Questo meccanismo non è un difetto di trama ma una scelta che sposta il lavoro sul lettore: smettendo di seguire l'intreccio, si cerca un nucleo stabile nel disordine. Le promesse non mantenute, dall'incontro politico senza esito alla sfida senza duello, costringono a leggere contro la storia. Il risultato è un racconto in cui il senso resta volutamente irraggiungibile."
+deep_from: idea
 image:
   key: b09da17b6e3a26acc05d5e8e.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.34
+  subject: Fëdor Dostoevskij
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.979Z

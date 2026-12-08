@@ -23,6 +23,8 @@ image_subjects:
   - en:GPT-4
   - it:Intelligenza artificiale
 image_miss: "voce senza immagine libera: en:GPT-4, e voce senza immagine libera: it:GPT-4 · it:Intelligenza artificiale: immagine già usata da un'idea della stessa fonte"
+deep: "Un ciclo ricorsivo che migliora il proprio ottimizzatore può funzionare con un modello forte e peggiorare con uno debole. Secondo l'autore, lo studio STOP mostra proprio questo: con GPT-4 il meccanismo regge, con GPT-3.5 e Mixtral no. La struttura ricorsiva da sola non garantisce nulla, perché il modello di base deve essere abbastanza capace da migliorare il meccanismo che lo migliora. Un harness ben costruito rende il modello più utilizzabile, ma non ne sostituisce la capacità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.592Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Supermassive black hole
   - en:Quasar
+deep: "Il dato sorprendente non è solo la massa ma il tempo: quei buchi neri erano già enormi nei primi miliardi di anni. Con i modelli attuali di formazione il caso non torna, e questo mette in discussione il modo in cui si spiegano le strutture cosmiche su grande scala. Per Silvia Onorato, che ha guidato lo studio, nessuna spiegazione teorica è ancora definitiva su come sia potuto accadere così presto."
+deep_from: idea
 image:
   key: cf663bc3006a5fa8445b8f3d.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg
   article: en:Supermassive black hole
   bg: "#0a0603"
+  subject: Buco nero nella galassia M87
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.190Z

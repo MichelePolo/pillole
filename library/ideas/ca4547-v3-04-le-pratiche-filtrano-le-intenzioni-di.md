@@ -21,6 +21,8 @@ quiz:
   a: Perché la pratica scientifica si regge sulla selezione di contributi eccellenti, e mezzi scorretti ne corromperebbero il funzionamento.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Una disciplina fiorente lascia passare soprattutto i tentativi che ne favoriscono la crescita, come una selezione che agisce da sola. Chi vuole cambiarne la direzione ha quindi una via precisa: contribuire con un lavoro di qualità, non imporre la propria idea con il potere. La frode scientifica mostra il rischio opposto, perché una comunità che cerca la verità con ogni mezzo finisce per corrodere proprio il sistema che la rende possibile. Il filtro dell'eccellenza protegge la pratica dalle intenzioni dei singoli."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.681Z

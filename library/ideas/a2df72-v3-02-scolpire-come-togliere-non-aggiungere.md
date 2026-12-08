@@ -24,6 +24,8 @@ image_subjects:
   - it:Michelangelo Buonarroti
   - en:Michelangelo
   - en:Sculpture
+deep: "Michelangelo oppose la scultura alla pittura: il pittore aggiunge, lo scultore toglie, finché la forma che cercava emerge dal blocco. Questo ribalta l'idea comune che creare sia accumulare. Togliere fretta, aspettative e soluzioni pronte diventa il gesto principale, e la figura non viene inventata ma liberata. Lo stesso criterio vale in terapia, dove il passo più utile è spesso lasciare spazio prima di riempirlo di interpretazioni."
+deep_from: idea
 image:
   key: 1a6a27be6e00add73e0ecdbd.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.56
     y: 0.52
+  subject: Michelangelo Buonarroti
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.743Z

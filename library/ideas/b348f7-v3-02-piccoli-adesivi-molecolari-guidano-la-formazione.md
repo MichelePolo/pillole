@@ -22,6 +22,8 @@ image_subjects:
   - en:Spider silk
   - en:Arginine
   - en:Tyrosine
+deep: Due amminoacidi deboli possono avere un ruolo sproporzionato, perché cambiano il comportamento dell'acqua intorno alle proteine. Quando si legano appena, espellono l'acqua e fanno addensare il materiale, anticipando la fibra. Trovarli anche nelle curve dei foglietti beta collega questo primo passaggio alla robustezza finale, come se un'interazione temporanea lasciasse un'impronta che si conserva nella forma solida.
+deep_from: idea
 image:
   key: f2abfa5d7e6587e1b1a3e3d3.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Arginin_-_Arginine.svg
   article: en:Arginine
   bg: "#ffffff"
+  subject: Formula di struttura dell'arginina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.738Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Goffredo Parise
   - it:Il gatto selvatico
+deep: Riconoscere un futuro attore in un barista di mensa richiede un'attenzione prolungata ai gesti, alle reazioni e al modo in cui gli altri si rivolgono a lui. Il giudizio non è un presentimento vago ma nasce dall'osservazione. Chi guarda con cura può scorgere una vocazione prima che si manifesti. Il rischio è che chi osserva attribuisca alla propria scelta una sorta di necessità.
+deep_from: idea
 image:
   key: 3203b2aa82f25713cd19bfcf.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.38
     y: 0.57
+  subject: Goffredo Parise
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.422Z

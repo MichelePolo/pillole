@@ -22,6 +22,8 @@ image_subjects:
   - en:Snow fly
   - en:Chionea
   - en:Marcus Stensmyr
+deep: La differenza rispetto agli altri insetti non sta nella resistenza al gelo, ma nel rimanere attivi, cioè nel muoversi dove gli altri si fermano. Questo smentisce l'idea che il freddo sotto zero coincida con l'immobilità. La sorpresa degli scienziati nasce proprio dal fatto che, secondo le conoscenze accumulate, questi animali non dovrebbero sopravvivere a quelle temperature.
+deep_from: idea
 image:
   key: 371f95b74f80751e270d8382.webp
   w: 777
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Chionea_lutescens,_male,_Pyh%C3%A4ranta,_Finland_(cropped).jpg
   article: en:Chionea
+  subject: Chionea lutescens
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.340Z

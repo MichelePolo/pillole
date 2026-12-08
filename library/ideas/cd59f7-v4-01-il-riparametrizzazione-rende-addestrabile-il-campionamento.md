@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Reparameterization trick
   - en:Variational autoencoder
+deep: "Senza questo spostamento, il gradiente si fermerebbe davanti al campionamento e la rete non saprebbe in quale direzione correggere media e varianza. Isolare il rumore fuori dal percorso di calcolo lascia la parte deterministica derivabile, quindi ottimizzabile. Il metodo, come si nota, non è legato alla sola gaussiana: cambia la distribuzione, non la logica del trucco."
+deep_from: idea
 image:
   key: 53f902c403c45e809b63b9d0.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:VAE_Basic.png
   article: en:Variational autoencoder
   bg: "#ffffff"
+  subject: Schema di autoencoder variazionale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.276Z

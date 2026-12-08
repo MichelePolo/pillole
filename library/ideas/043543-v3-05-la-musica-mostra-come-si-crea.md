@@ -26,6 +26,8 @@ image_subjects:
   - it:Alfred Schutz
   - en:Alfred Schutz
 image_miss: "licenza non ammessa (Public domain): Schtz1.jpg · voce senza immagine libera: en:Alfred Schütz, e licenza non ammessa (Public domain): Schtz1.jpg"
+deep: "Il caso della musica porta a una conseguenza sul linguaggio: la comprensione condivisa può nascere prima delle parole. Esecutori e ascoltatori si accordano su un tempo interiore comune mentre il brano si svolge, e questo accordo non si può ridurre a una spiegazione. Chi prova a riassumere un brano con un concetto ne perde ciò che si capisce solo ascoltandolo dall'inizio alla fine."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.142Z

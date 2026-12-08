@@ -24,6 +24,8 @@ image_subjects:
   - it:Campionamento (musica)
   - it:Drum machine
   - it:Mellotron
+deep: "Se un uso imprevisto prende il posto di quello originario, la tecnica cambia natura senza cambiare forma. Il campionamento mostra che l'origine di uno strumento non ne definisce il destino: da mezzo per ampliare la tavolozza sonora è diventato linguaggio autonomo, fino a fondare l'hip hop. Chi pensa a una tecnologia solo per come è stata concepita perde di vista ciò che gli utenti ne fanno davvero."
+deep_from: idea
 image:
   key: 035b5cced7c28a119c6b644d.webp
   w: 447
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Roland_TR-808_drum_machine.jpg
   article: it:Drum machine
   bg: "#fdfdfd"
+  subject: Roland TR-808
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.768Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Gestazione per altri
   - it:Procreazione medicalmente assistita
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Le discussioni sulle famiglie raramente partono da ciò che davvero predice il benessere dei figli. Secondo la ricerca citata, né il numero dei genitori né il loro orientamento né il fatto di aver partorito o solo allevato lo predicono. Il dato vale anche per gestazione per altri e PMA, percorsi che in Italia molte persone non possono affrontare, e resta lontano dal dibattito legislativo.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.998Z

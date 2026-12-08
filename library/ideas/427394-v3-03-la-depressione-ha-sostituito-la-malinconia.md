@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Depressione (psicologia)
   - en:Melancholia
+deep: "Il rovesciamento tra i due concetti segna un cambio di prospettiva: una condizione che abbracciava cultura e sensibilità si restringe a un disturbo da riconoscere e curare. Quando il termine più ampio diventa un sottoinsieme, la domanda su che cosa significhi soffrire si chiude prima di cominciare. Secondo l'autore, in questo modo la civiltà diventa il giudice che considera malato chi ne soffre, e il disagio di chi critica il mondo viene trattato come un guasto individuale."
+deep_from: idea
 image:
   key: f9d558fc0142bcaff7fbbb6f.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:At_Eternity%27s_Gate_-_Vincent_Van_Gogh.jpg
   article: it:Disturbo depressivo
+  subject: Sulla soglia dell'eternità di Vincent van Gogh
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:26.990Z

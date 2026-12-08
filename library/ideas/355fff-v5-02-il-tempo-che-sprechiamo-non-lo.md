@@ -23,6 +23,8 @@ quiz:
   a: Perché mentre si lavora non si nota il tempo perso in pause e distrazioni, e solo misurando si scopre dove va davvero il tempo.
 image_subjects:
   - it:Cubo di Rubik
+deep: "La percezione del proprio tempo è poco affidabile, perché mentre lavoriamo le pause e le distrazioni passano inosservate. Il video della soluzione funziona come un profiler: mostra dove il tempo si perde, cose che la memoria non registra. Lo stesso vale nel software, dove non si sa dove va il tempo finché non lo si misura. Le stime a occhio sul proprio lavoro si discostano quasi sempre molto dalla realtà."
+deep_from: idea
 image:
   key: 18ed77831a7e9dc410235d77.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Rubik%27s_cube.svg
   article: it:Cubo di Rubik
   bg: "#ffffff"
+  subject: Cubo di Rubik
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.509Z

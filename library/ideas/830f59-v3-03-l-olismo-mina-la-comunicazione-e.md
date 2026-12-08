@@ -23,6 +23,8 @@ image_subjects:
   - it:Comunicazione
   - it:Disaccordo
   - it:Olismo semantico
+deep: "Se ogni revisione di credenza cambia il significato di tutti i termini, cambiare idea diventa un fatto linguistico: chi ritratta non afferma più la stessa cosa di prima. Ne segue che due persone non condividono i medesimi contenuti, e il disaccordo su una proposizione diventa difficile da definire. La somiglianza di significato sembra una via d'uscita, ma cede quando le credenze divergono troppo."
+deep_from: idea
 image:
   key: 87471f503b24c502037dfca4.webp
   w: 522
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.48
     y: 0.31
+  subject: Statua a Calgary
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.733Z

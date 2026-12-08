@@ -24,6 +24,8 @@ image_subjects:
   - it:Cognizione
   - en:Cognition
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Un meccanismo pensato per decidere può essere fatto girare a vuoto, senza conseguenze reali: chi immagina una scelta la compie solo nella mente. Da qui la distinzione tra riuso e somiglianza: una simulazione è credibile quando somiglia al suo bersaglio, non quando produce un risultato qualsiasi. Ciò che conta per il concetto è dunque la combinazione dei due requisiti, non uno solo."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.236Z

@@ -23,6 +23,8 @@ image_subjects:
   - en:Pyodide
   - en:Service worker
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il vecchio approccio simulava richieste in un web worker, ma l'HTML inserito con innerHTML non eseguiva gli script, e la pagina restava senza comportamento. Con i service worker il browser intercetta le richieste di pagine e risorse, che vengono servite dal codice locale, e così JavaScript e CSS funzionano. La conseguenza va oltre questo progetto: un'app può prendere il posto di un server quando il browser gestisce le richieste."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.873Z

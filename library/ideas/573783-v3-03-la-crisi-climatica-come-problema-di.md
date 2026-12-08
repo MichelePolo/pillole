@@ -24,6 +24,8 @@ image_subjects:
   - en:Climate change
   - en:Securitization
   - en:Border control
+deep: "Per l'autore, trattare il clima come minaccia alla sicurezza nazionale cambia gli strumenti: si risponde con fondi, controlli e frontiere anziché con giustizia e cooperazione. Il rischio è che la logica militare finisca per aggravare ciò che dovrebbe contenere, perché la difesa dei confini diventa il modo principale di affrontare un problema globale. Le popolazioni più esposte vengono così trattate come pericolo da fermare, più che come persone da proteggere."
+deep_from: idea
 image:
   key: 1ca5b1c3574b4779485ab249.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature_With_Fahrenheit.svg
   article: en:Climate change
+  subject: Variazione della temperatura media dell'aria
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.259Z

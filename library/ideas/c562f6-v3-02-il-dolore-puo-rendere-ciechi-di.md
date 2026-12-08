@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Arthur Conan Doyle
   - en:Harry Houdini
+deep: "Il dolore lavora come una lente deformante: chi vuole rivedere un figlio perduto è portato a vedere ciò che desidera. Il caso di Doyle mostra che la competenza non basta a proteggere, perché l'intelligenza viene piegata dal bisogno emotivo. Quando la prova arriva, come con la scoperta dei trucchi, accettarla significa perdere quella persona una seconda volta, e questo costo spiega perché la smentita venga respinta anche da menti acute."
+deep_from: idea
 image:
   key: 08d8e81fc57a6e28c7ab4ca6.webp
   w: 517
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.56
     y: 0.22
+  subject: Arthur Conan Doyle
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.934Z

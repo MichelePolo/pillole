@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Libro animato
   - en:Movable book
+deep: Le figure che si trasformano sotto le dita, dal Seicento in poi, mescolavano gioco e lezione. Il bambino sollevava un lembo di carta e vedeva un'immagine cambiare in un'altra, mentre leggeva brevi spiegazioni morali. Il coinvolgimento fisico, secondo l'autrice, rendeva il libro un aiuto didattico più efficace. Il gioco faceva da veicolo all'insegnamento, e così attirava anche chi non amava leggere. Lo stesso principio anticipa gli strumenti interattivi di oggi.
+deep_from: idea
 image:
   key: 1a2b22198567ff303c6d3722.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.79
     y: 0.17
+  subject: Libro animato
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.807Z

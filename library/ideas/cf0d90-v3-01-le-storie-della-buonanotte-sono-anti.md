@@ -22,6 +22,8 @@ image_subjects:
   - en:Sleep story
   - it:Storia della buonanotte
   - en:Bedtime story
+deep: "Qui il criterio di valore si rovescia: un testo riuscito è quello che non lascia traccia, mentre la letteratura chiede di restare nella memoria. Per l'autore, questa rinuncia è un gesto radicale, perché toglie allo scrivere la sua promessa più comune, quella di far desiderare la fine. Il racconto diventa uno strumento per spegnere l'attenzione, non per accenderla."
+deep_from: idea
 image:
   key: 5076ef9801a2ed5090f75112.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.61
     y: 0.32
+  subject: Lettura serale di Madeline
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.341Z

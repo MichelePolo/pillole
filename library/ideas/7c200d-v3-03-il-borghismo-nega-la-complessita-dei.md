@@ -25,6 +25,8 @@ image_subjects:
   - it:Paese (insediamento)
   - it:Spopolamento
 image_miss: "voce senza immagine libera: it:Vito Teti · voce inesistente: it:Paese (insediamento) · voce inesistente: it:Spopolamento"
+deep: Immaginare il paese come un luogo dove tutti si conoscono e vivono felici significa trascurare chi ci abita davvero e spesso non conosce i vicini. Chi torna solo pochi giorni l'anno vede una festa, non una vita quotidiana. La cartolina copre quindi proprio lo spopolamento che il romanticismo dei borghi finge di non vedere.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.396Z

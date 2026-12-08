@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Pregiudizio
   - en:Prejudice
+deep: Un clima politico può spostare il confine di ciò che si considera accettabile in un ufficio, anche quando i regolamenti non cambiano. Se una vittoria elettorale legittima posizioni ostili agli stranieri, pregiudizi già presenti possono emergere più facilmente. Lo studio registra una disparità in aumento dopo una vittoria di misura, ma non vede le intenzioni dei singoli funzionari, quindi il meccanismo resta un'ipotesi plausibile e non una prova diretta.
+deep_from: idea
 image:
   key: be335e4d7d9c9a500d65838a.webp
   w: 387
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.54
     y: 0.37
+  subject: Mr. Prejudice di Horace Pippin
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.902Z

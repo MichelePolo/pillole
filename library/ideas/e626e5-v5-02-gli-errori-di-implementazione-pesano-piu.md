@@ -23,6 +23,8 @@ image_subjects:
   - en:RSA cryptosystem
   - en:Elliptic-curve cryptography
 image_miss: "voce senza immagine libera: en:RSA cryptosystem, e voce senza immagine libera: it:RSA (crittografia) · en:Elliptic-curve cryptography: immagine già usata da un'idea della stessa fonte"
+deep: Il punto debole sta spesso nel passaggio dalla teoria al programma. RSA, con le dimensioni di chiave raccomandate, è rimasto inviolato sul piano matematico ma molte volte è stato compromesso da implementazioni deboli. Scegliere una curva significa quindi valutare quanto sia difficile implementarla bene, non soltanto il numero di bit dichiarato. Un algoritmo solido sulla carta può risultare fragile nell'uso reale.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.334Z

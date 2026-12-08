@@ -22,6 +22,8 @@ image_subjects:
   - it:Musica araba
   - en:Tarab
   - en:Umm Kulthum
+deep: "Il tarab esiste solo nel rapporto tra chi suona e chi ascolta. Un brano non basta da solo: serve un pubblico che risponda con grida, applausi e richieste di bis, perché l'emozione nasce anche da quello scambio. Questo cambia il modo di intendere l'ascolto, che diventa un atto da compiere insieme e non una fruizione individuale. La stessa canzone può quindi risultare diversa a seconda della sala in cui viene eseguita."
+deep_from: idea
 image:
   key: dac890a03fbf9fadbbf7dde1.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.82
     y: 0.38
+  subject: Musicisti siriani ad Aleppo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.196Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Arrow of time
 image_miss: "licenza non ammessa (Public domain): Arthur_Stanley_Eddington.jpg"
+deep: I fotogrammi vicini nel tempo si assomigliano, e l'ordine della sequenza segue regole fisiche come la gravità. Un modello che stabilisce se una sequenza è nel verso giusto, o che riconosce la direzione del tempo, deve quindi ragionare sul movimento degli oggetti. Il video offre così un segnale che nessuno deve annotare a mano. Secondo l'autrice, questi compiti aiutano poi a classificare le azioni, ma serve ancora un fine-tuning.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.173Z

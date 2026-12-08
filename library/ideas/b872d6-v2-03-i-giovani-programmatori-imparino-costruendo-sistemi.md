@@ -24,6 +24,8 @@ image_subjects:
   - en:Computer programming
   - en:Interpreter (computing)
   - en:Hash table
+deep: Per chi inizia, l'autore dubita che leggere l'output di un'IA insegni abbastanza. Costruire un interprete, un piccolo database o una tabella hash obbliga a scegliere ogni passaggio, e questo produce un modello mentale del codice che la sola revisione non dà. Revisionare JavaScript per un cliente, al contrario, sarebbe secondo lui una perdita di tempo nel percorso di formazione.
+deep_from: idea
 image:
   key: b383689e589ed0f1b7497875.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg
   article: it:Programmazione (informatica)
+  subject: Manuali di linguaggi di programmazione
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.116Z

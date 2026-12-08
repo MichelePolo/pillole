@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Orlando furioso
   - it:Italo Calvino
+deep: "Ariosto non offre un centro da cui leggere il poema, e questo spiega perché ogni lettura può trovarvi una domanda propria. Se l'opera è fatta di fili paralleli, chi la legge oggi non deve forzarla per renderla attuale: basta seguire un filo diverso. Il classico, in questa prospettiva, non è ciò che resta uguale, ma ciò che cambia insieme ai lettori che lo interrogano."
+deep_from: idea
 image:
   key: 412c9ee84853bf9589d29f71.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.52
     y: 0.52
+  subject: Italo Calvino
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.517Z

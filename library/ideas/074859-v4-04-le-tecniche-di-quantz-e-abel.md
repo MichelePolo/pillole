@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Johann Joachim Quantz
   - en:Carl Friedrich Abel
+deep: Una tecnica strumentale nasce soprattutto dal lavoro quotidiano di un gruppo che si ascolta e si corregge. Quantz e Abel si formarono nell'orchestra di corte di Dresda, dove la cura per l'insieme permetteva di affinare il suono di ciascuno, e portarono quella formazione a Berlino e Londra. Chi cerca l'origine di una scuola deve guardare alla pratica di tutti i giorni, non solo ai nomi dei grandi solisti.
+deep_from: idea
 image:
   key: aa4393cef46fdcc7de8e1bfd.webp
   w: 600
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.38
     y: 0.29
+  subject: Johann Joachim Quantz
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.377Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Hospice
   - en:Joan Halifax
+deep: "Trattare la morte come una fase dello sviluppo umano sposta il confine del compito di chi assiste: la cura medica può finire, ma l'accompagnamento no. Questo significa che la morte non è un errore da correggere, bensì un momento che la persona attraversa e che merita presenza. La prospettiva nasce, secondo chi la propone, da anni di contatto diretto con i malati terminali, non da una teoria astratta. Ne discende un modo diverso di misurare il successo."
+deep_from: idea
 image:
   key: 3de9af19b36a3a204baf9992.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:De_Greeff_Hospice_House.jpg
   article: en:Hospice
+  subject: Hospice De Greeff
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

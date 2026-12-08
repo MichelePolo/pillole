@@ -20,6 +20,8 @@ quiz:
   a: Perché lo presenta come un'eccezione isolata e nasconde le radici più profonde che lo rendono possibile.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Attribuire una violenza a poche mele marce colloca il problema fuori dal sistema, e così nessuno si chiede quali idee l'abbiano nutrita. Secondo gli autori, il movimento kahanista cresceva prima in privato, al di fuori dei confini del discorso accettabile, per arrivare poi a contare in politica. Un'idea che circola sottovoce non smette di esistere solo perché non se ne parla. Nominarla apertamente è il primo passo per capire come mette radici.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.741Z

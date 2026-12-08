@@ -24,6 +24,8 @@ image_subjects:
   - it:Paradosso di Russell
   - en:Russell's paradox
   - en:Bertrand Russell
+deep: La contraddizione non dipende da un oggetto difettoso, ma dal fatto che una classe viene definita guardando a una totalità di cui essa stessa fa parte. Il rimedio, quindi, non consiste nel correggere un singolo elemento, bensì nell'impedire che un predicato si applichi a se stesso. La teoria dei tipi risponde proprio così, distinguendo i livelli a cui ogni predicato appartiene.
+deep_from: idea
 image:
   key: 6c42dc596c567b89fc1badef.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.41
+  subject: Bertrand Russell
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.139Z

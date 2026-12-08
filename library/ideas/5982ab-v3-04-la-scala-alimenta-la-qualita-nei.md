@@ -24,6 +24,8 @@ image_subjects:
   - en:Web search engine
   - en:Google Search
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Nei motori di ricerca ogni clic diventa un segnale che aiuta a ordinare i risultati, quindi chi ha più utenti raccoglie più dati e può migliorare il ranking. La parte più difficile non è costruire un indice grande ma ordinarlo bene. Per questo un concorrente piccolo può avere buone idee tecniche e restare indietro: senza dati di interazione sufficienti, quelle idee non si traducono in risultati migliori."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.548Z

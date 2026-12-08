@@ -22,6 +22,8 @@ image_subjects:
   - it:Aquilone
   - en:Kite
   - it:Propaganda
+deep: "Per secoli l'aquilone è stato uno strumento di guerra prima che un gioco. Serviva a sorvegliare il territorio e a inviare segnali a distanza, e con lanterne appese produceva un effetto misterioso e inquietante. Secondo alcune fonti, nel Duecento alcuni messaggi venivano fatti cadere oltre le linee nemiche per incitare i prigionieri alla rivolta: una forma antica di propaganda dall'aria."
+deep_from: idea
 image:
   key: d35fba9c4a983353a0b63844.webp
   w: 768
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Kitesflying.jpg
   article: en:Kite
+  subject: Aquiloni nel cielo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.336Z

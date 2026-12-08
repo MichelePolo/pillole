@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Pull request
   - en:Software agent
+deep: Chi legge un resoconto lungo deve prima decidere quali parti meritano attenzione, e questo lavoro ricade su di lui. Affidare a una persona poche frasi iniziali sposta questa selezione dal lettore a chi ha già il materiale sotto gli occhi. Il dettaglio resta accessibile per chi vuole approfondire, quindi nulla viene perso.
+deep_from: idea
 image:
   key: dfaf5d9bdc32bab529fd581a.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Git_session.svg
   article: en:Distributed version control
+  subject: Sessione di Git
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.419Z

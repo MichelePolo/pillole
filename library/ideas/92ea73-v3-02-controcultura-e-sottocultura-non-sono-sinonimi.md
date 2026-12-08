@@ -22,6 +22,8 @@ image_subjects:
   - it:Controcultura
   - it:Sottocultura
   - it:Punk
+deep: "La differenza tra i due prefissi cambia la domanda da porsi davanti a un gruppo. Non basta osservare uno stile, un abbigliamento o una musica: bisogna capire se quello stile nasce per contestare un ordine o per occupare una nicchia già ordinata. Una comunità può essere riconoscibile e compatta senza essere ostile al potere, e il lessico aiuta a separare queste due situazioni, spesso confuse nel parlare comune."
+deep_from: idea
 image:
   key: 6412301c138a0c8082fd4aa0.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.42
     y: 0.24
+  subject: Manifestante offre un fiore a un militare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.484Z

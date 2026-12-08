@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Graph theory
   - en:Computer network
+deep: "Un risultato negativo chiarisce più di molti esempi positivi, perché indica con precisione dove smette di valere una regola. Nel caso delle reti, sapere che esistono strutture in cui nessuna scelta di regole evita ogni guasto cambia la domanda: non serve più cercare la regola giusta, ma capire quanto spesso si incontrano queste reti. Il lavoro successivo ha cercato di descrivere per intero quando il limite si presenta."
+deep_from: idea
 image:
   key: 3ae05c5f6fd8aab439ebec53.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_of_simple_undirected_graph_3.svg
   article: en:Graph theory
   bg: "#ffffff"
+  subject: Grafo semplice non orientato
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:47.978Z

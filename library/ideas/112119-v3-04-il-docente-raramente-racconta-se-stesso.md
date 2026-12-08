@@ -24,6 +24,8 @@ image_subjects:
   - it:Insegnante
   - it:Canzone italiana
   - en:Teacher
+deep: "Nella canzone italiana la scuola cantata quasi sempre dal punto di vista di chi la subisce, mentre chi la insegna resta fuori dal racconto. Il contrasto con la letteratura è netto: lì i professori che scrivono della propria professione sono più numerosi degli ex studenti. Manca così un autoritratto del docente con dubbi e contraddizioni, e la scuola in musica appare vista solo dai banchi."
+deep_from: idea
 image:
   key: cd62e6f56ab37aa569233952.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.52
     y: 0.18
+  subject: Aleksej Savvateev
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.178Z

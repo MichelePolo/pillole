@@ -20,6 +20,8 @@ quiz:
   a: Il bisogno innato di intimità.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Il divario inizia prima dell'età adulta, quando i ragazzi si confidano con gli amici molto meno delle ragazze, e questo lascia un vuoto che poi si ripresenta. Se il confidente è uno solo, la persona che ti copre le spalle, la fine di quel rapporto non toglie soltanto una storia d'amore ma un intero canale di sostegno. Quando un solo sostegno regge tutto il peso, la sua caduta non riguarda più soltanto una coppia, ma l'intera stabilità di una persona.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.454Z

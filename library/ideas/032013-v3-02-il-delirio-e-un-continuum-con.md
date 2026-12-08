@@ -25,6 +25,8 @@ image_subjects:
   - it:Lisa Bortolotti
   - it:Credenza
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se la differenza tra delirio e credenza comune è di grado e non di natura, il confine tra normale e patologico somiglia più a una scelta di comodo che a una frontiera solida. Un delirio si distingue per coerenza e resistenza alle prove, non per un tipo di irrazionalità che gli sia proprio. Per chi lavora in clinica, questo sposta l'attenzione dal chiedersi se una credenza sia folle al valutare quanto rigidamente tenga e quanto si scontri con il resto della vita.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.058Z

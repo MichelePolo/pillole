@@ -24,6 +24,8 @@ image_subjects:
   - en:Autoencoder
   - it:Intelligenza artificiale
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: "Il vettore di lunghezza fissa funziona come un imbuto: qualunque frase in ingresso, breve o lunga, deve passare per la stessa dimensione. Più l'input si allunga, più informazione viene schiacciata nello stesso spazio, e le parti iniziali sono le prime a perdersi nel passaggio. Il guasto sta nella compressione obbligata, ed è per questo che l'attenzione è stata introdotta come via d'uscita."
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.422Z

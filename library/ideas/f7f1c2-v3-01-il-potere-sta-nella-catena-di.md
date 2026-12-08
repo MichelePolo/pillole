@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Galileo (sistema di navigazione)
 image_miss: "voce inesistente: it:Galileo (sistema di navigazione)"
+deep: "Un sistema spaziale dipende da chi tiene in mano le credenziali e le procedure di ripristino, anche se il segnale arriva dal cielo. Questo sposta la domanda di sovranità: non basta sapere dove sorge una stazione, occorre sapere chi può dare un ordine durante un'emergenza. Chi controlla la gestione quotidiana della rete governa il sistema più di chi ne possiede l'hardware."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.445Z

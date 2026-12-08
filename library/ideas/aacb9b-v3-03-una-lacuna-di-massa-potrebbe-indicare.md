@@ -23,6 +23,8 @@ image_subjects:
   - en:Black hole
   - it:Buco nero
   - en:Supernova
+deep: Una lacuna nella distribuzione delle masse è un indizio su come le coppie si sono formate, più che un semplice dato sulla frequenza. Se due popolazioni si sovrappongono poco, si può pensare che abbiano origini differenti, come la nascita da stelle che collassano senza esplodere. Gli autori presentano questa lettura come una possibilità compatibile con i dati, e il passo successivo sarà verificarla con altre osservazioni.
+deep_from: idea
 image:
   key: e39df953548adee55c7d2875.webp
   w: 652
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:SN1994D.jpg
   article: en:Supernova
+  subject: Supernova SN 1994D in NGC 4526
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.069Z

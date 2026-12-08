@@ -22,6 +22,8 @@ image_subjects:
   - it:Parentesi
   - en:Parenthesis
 image_miss: "pagina di disambiguazione: en:Henry Peacham · it:Parentesi: immagine già usata da un'idea della stessa fonte · en:Parenthesis: immagine già usata da un'idea della stessa fonte"
+deep: "Peacham sostiene che una deviazione dall'ordine lineare sia legittima solo quando serve un senso pertinente, e a patto che chi scrive conosca già la strada del ritorno. La digressione va pianificata: bisogna sapere come si svilupperà la frase o la trama. Così la deviazione diventa un arco che scavalca l'inserzione e ricollega ciò che viene prima a ciò che viene dopo, e la parentesi, pur dividendo, tiene insieme le parti del discorso."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.825Z

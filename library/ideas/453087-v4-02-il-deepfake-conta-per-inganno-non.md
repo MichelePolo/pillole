@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Deepfake
   - en:Deepfake
+deep: "Il criterio dell'inganno sposta la domanda: non conta quanto un'immagine sia nitida, ma se qualcuno, nel posto in cui circola, la prenderebbe per vera. Ne segue che la stessa foto può essere un deepfake in un notiziario e un gioco innocente in una vignetta. Anche animali, oggetti e luoghi rientrano, se somigliano a qualcosa di reale o plausibile."
+deep_from: idea
 image:
   key: 076b80731ca79352c6fe8de8.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.51
     y: 0.53
+  subject: Volto di donna generato dall'IA
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.251Z

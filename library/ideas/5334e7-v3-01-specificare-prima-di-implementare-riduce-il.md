@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Redis
 image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
+deep: "Una specifica scritta prima del codice, con razionale, strutture C e semantica del cursore, funziona come riferimento stabile. Quando il progetto cambia, la revisione si misura contro decisioni già prese, non contro la memoria di chi ha scritto il programma. Secondo l'autore è questo che rende gestibile il lavoro successivo: ogni riga si verifica rispetto alla specifica, senza rileggere tutto da zero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.450Z

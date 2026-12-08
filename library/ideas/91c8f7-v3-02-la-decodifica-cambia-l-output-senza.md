@@ -25,6 +25,8 @@ image_subjects:
   - en:Neural text generation
   - en:Language model
 image_miss: "voce inesistente: it:Generazione del linguaggio naturale · voce inesistente: en:Neural text generation · voce senza immagine libera: en:Language model"
+deep: Temperatura, top-k, nucleus sampling e penalità per le ripetizioni sono regole applicate al momento di generare, quindi cambiano il testo senza toccare i pesi del modello. Scegliere la parola più probabile a ogni passo porta a ripetersi, mentre campionare senza limiti può dare un testo meno coerente. A parità di modello, il risultato dipende molto da questa scelta, che spesso passa inosservata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.870Z

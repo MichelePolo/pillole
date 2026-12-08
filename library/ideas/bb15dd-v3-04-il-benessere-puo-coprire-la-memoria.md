@@ -22,6 +22,8 @@ image_subjects:
   - en:The Marriage of Maria Braun
   - it:Il matrimonio di Maria Braun
 image_miss: "voce senza immagine libera: en:The Marriage of Maria Braun, e licenza non ammessa (Copyrighted): Il_matrimоnio_di_Maria_Braun.png · licenza non ammessa (Copyrighted): Il_matrimоnio_di_Maria_Braun.png"
+deep: Il benessere può diventare un modo elegante di dimenticare. Quando la prosperità occupa lo spazio del presente, le responsabilità del passato rischiano di restare sullo sfondo, come i ritratti che scorrono nei titoli di coda. Il film suggerisce che la ricostruzione materiale e il silenzio morale possano procedere insieme, e questo legame tra ricchezza e oblio rende l'opera leggibile anche oggi.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.370Z

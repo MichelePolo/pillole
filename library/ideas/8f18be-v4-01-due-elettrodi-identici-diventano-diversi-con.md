@@ -23,6 +23,8 @@ image_subjects:
   - en:Electrode
   - en:Liquid metal
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Un sistema che non ha una differenza di potenziale a riposo ne produce una soltanto quando si muove, e il movimento è ciò che la attiva. Nel dispositivo di Wollongong la differenza nasce perché un elettrodo si ossida all'aria e si rimpicciolisce, mentre l'altro no. Il principio mostra come una variazione fisica di forma basti a creare una tensione.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.434Z

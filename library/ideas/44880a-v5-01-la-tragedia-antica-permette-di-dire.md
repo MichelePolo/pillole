@@ -24,6 +24,8 @@ quiz:
 image_subjects:
   - en:Euripides
   - en:Medea (play)
+deep: Quando la rabbia viene separata dal bisogno di piacere, cambia il modo in cui il pubblico guarda una donna ferita. Se il personaggio deve restare comprensibile, la sua collera diventa una colpa da giustificare; se può dissimulare senza cedere, la violenza resta una scelta sua. Il film riprende questa libertà e accetta che la protagonista risulti sgradevole anche verso chi le vuole bene, senza trasformare il dolore in una richiesta di indulgenza.
+deep_from: idea
 image:
   key: 961cc02612f21a72601ebd09.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.48
     y: 0.36
+  subject: Euripide
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.264Z

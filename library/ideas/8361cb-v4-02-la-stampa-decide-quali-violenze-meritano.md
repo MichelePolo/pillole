@@ -23,6 +23,8 @@ image_subjects:
   - it:Ida B. Wells
   - it:Giornalismo
 image_miss: "it:Linciaggio: immagine già usata da un'idea della stessa fonte · it:Ida B. Wells: immagine già usata da un'idea della stessa fonte · licenza non ammessa (Public domain): CBC_journalists_in_Montreal.jpg"
+deep: "Raccontare un linciaggio come cronaca nera gli toglie il carattere di violenza collettiva: la folla diventa giustizia popolare e la vittima un criminale. Il silenzio pesa quanto la narrazione, perché otto uomini uccisi nella contea di Barnwell nel dicembre 1889 non compaiono nemmeno nei giornali. Secondo Seguin e Nardin, è la selezione delle notizie a stabilire quali violenze diventano materia di discussione pubblica."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.305Z

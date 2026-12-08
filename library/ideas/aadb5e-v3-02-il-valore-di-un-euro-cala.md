@@ -25,6 +25,8 @@ image_subjects:
   - it:Reddito
   - it:Economia
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Trattare l'utilità decrescente come un dato di partenza, e non come una tesi da discutere, cambia il peso che un'analisi dei costi e dei benefici attribuisce ai gruppi. Se un euro vale meno per chi guadagna di più, un beneficio uguale in cifra assoluta pesa di più quando va a chi ha meno, e ignorarlo premia i redditi alti. L'elasticità al reddito serve a misurare questo effetto in modo esplicito, invece di lasciarlo implicito nei calcoli.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.446Z

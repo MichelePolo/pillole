@@ -24,6 +24,8 @@ image_subjects:
   - it:Bologna
   - it:Pittura
   - en:Elisabetta Sirani
+deep: Le artiste bolognesi non erano un'eccezione isolata ma il risultato di un sistema cittadino fatto di botteghe, committenti e allievi. Una pittrice che poteva dirigere uno studio e formare giovani pittori aveva una presenza professionale visibile, non solo un talento privato. Senza quelle strutture, anche la bravura più grande restava confinata tra le mura di casa, senza clienti e senza nomi destinati a durare nelle cronache.
+deep_from: idea
 image:
   key: d8f5590551ce157b3a0a2423.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Bologna_Panorama.jpg
   article: it:Bologna
+  subject: Bologna vista dalla Basilica di San Petronio
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.843Z

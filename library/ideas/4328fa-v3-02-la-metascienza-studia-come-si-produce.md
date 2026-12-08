@@ -22,6 +22,8 @@ image_subjects:
   - en:Metascience
   - it:Scienza
 image_miss: "voce senza immagine libera: en:Metascience · it:Scienza: immagine già usata da 3 idee"
+deep: Se la metascienza studia chi produce e condivide conoscenza, la scienza diventa oggetto di indagine come lo sono già la sociologia e il diritto. Discipline vicine si interrogano da tempo su questi temi, mentre nelle facoltà di biologia, secondo Mayank Chugh, non esiste uno spazio accademico per farlo, perché manca chi possa giudicarne i contributi. Il problema tocca quindi anche la possibilità di rivedere il modo in cui la ricerca viene organizzata.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.119Z

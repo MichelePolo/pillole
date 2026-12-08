@@ -27,6 +27,8 @@ image_subjects:
   - it:Fiume
   - en:Vascular system
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "A generare rabbia, stando a questa lettura, è la modalità con cui le differenze nascono: regole truccate, opportunità chiuse e costi scaricati su chi non ha colpe. Gli esperimenti con i bambini indicano una preferenza per l'equità più che per la parità assoluta. Anche in natura la disuguaglianza di dimensioni, come in fiumi e vasi sanguigni, può funzionare, a condizione che il flusso resti libero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.498Z

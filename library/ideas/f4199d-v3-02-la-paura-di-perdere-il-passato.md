@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Society of Antiquaries of London
   - en:Antiquarianism
+deep: Il timore che le campagne spopolate recidessero un legame con il passato diede alla ricerca antiquaria un'urgenza concreta. Le società locali e nazionali nacquero per raccogliere prove materiali, tra manoscritti e reperti archeologici, prima che andassero perdute. Il lavoro di conservazione prese così forma come risposta a un cambiamento già in corso, più che come curiosità astratta verso ciò che era stato.
+deep_from: idea
 image:
   key: 11db243ea870d999e3d05886.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Soc_Antiq_2010.JPG
   article: en:Society of Antiquaries of London
+  subject: Burlington House a Londra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.202Z

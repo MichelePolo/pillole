@@ -24,6 +24,8 @@ image_subjects:
   - en:Löwenheim–Skolem theorem
   - it:Alan Turing
   - en:Alan Turing
+deep: Il legame tra la logica del primo ordine e la nascita dell'informatica teorica sta in una domanda che sembra astratta, cioè che cosa si può dimostrare con un procedimento meccanico. Chi studia logica senza sapere di questo sviluppo può non vedere che il suo campo è già sulla strada delle macchine. Il ponte tra discipline spesso si trova risalendo alle domande da cui un campo è partito.
+deep_from: idea
 image:
   key: 93524624441c8d77ee239797.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Lowenheim-skolem.svg
   article: it:Teorema di Löwenheim-Skolem
+  subject: Schema del teorema di Löwenheim-Skolem
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.038Z

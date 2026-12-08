@@ -21,6 +21,8 @@ image_subjects:
   - en:Ars notoria
   - it:Ars notoria
 image_miss: "voce inesistente: en:Ars notoria · voce inesistente: it:Ars notoria"
+deep: La promessa di imparare in fretta non è un prodotto recente. L'Ars notoria, diffusa dal Duecento, prometteva di acquisire in poco tempo ciò che richiede anni, e cinquantasei manoscritti sopravvissuti mostrano quanto quell'offerta trovasse lettori. Il desiderio di sapere senza fatica appare quindi come una costante, che i sistemi odierni ripropongono senza averlo inventato.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.699Z

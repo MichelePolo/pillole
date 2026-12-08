@@ -24,6 +24,8 @@ warnings:
 image_subjects:
   - it:Friedrich Nietzsche
   - it:Karl Marx
+deep: "La distinzione tra contabile e patologo sposta il piano della critica: Marx misura i rapporti economici della borghesia, Nietzsche ne legge i sintomi. Il paragone fa pensare che una critica possa essere più vicina a una diagnosi che a un bilancio. Morselli lo scrive verso la fine del 1963, dopo aver letto Aurora e il riferimento a Adorno mostra che la difesa di Nietzsche è polemica."
+deep_from: idea
 image:
   key: 7502d690d082e254b60a7dfb.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.46
     y: 0.27
+  subject: Friedrich Nietzsche
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.486Z

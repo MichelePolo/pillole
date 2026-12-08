@@ -23,6 +23,8 @@ image_subjects:
   - en:The Guardian
   - it:Enigma
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Scrivere enigmi significa spesso riformulare problemi già esistenti, per renderli accessibili a un lettore sveglio ma non esperto. Lo sforzo maggiore va quindi nella spiegazione della soluzione più che nella domanda, perché il lettore può non risolvere l'enigma ma deve capirne l'enunciato e il ragionamento. Il principio vale anche per chi divulga un'idea difficile: meno cura nel sembrare brillante, più cura nel far seguire il ragionamento."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.037Z

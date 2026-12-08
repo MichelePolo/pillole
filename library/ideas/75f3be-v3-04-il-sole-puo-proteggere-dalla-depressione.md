@@ -23,6 +23,8 @@ image_subjects:
   - en:Endorphin
   - en:Sunlight
 image_miss: "voce senza immagine libera: it:Endorfine, e voce senza immagine libera: en:Endorphins · voce senza immagine libera: en:Endorphins, e voce senza immagine libera: it:Endorfine · en:Sunlight: immagine già usata da un'idea della stessa fonte"
+deep: Il legame tra pelle esposta al sole ed endorfine apre una spiegazione biologica dell'umore, che non dipende soltanto da come ci si sente in un determinato giorno. Se questo meccanismo contribuisse davvero a proteggere dalla depressione, la luce avrebbe un ruolo fisiologico concreto accanto a quello culturale. Resta però un possibile effetto da verificare, non una terapia, e ogni beneficio di questo tipo richiede attenzione alla quantità e alla prudenza.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.895Z

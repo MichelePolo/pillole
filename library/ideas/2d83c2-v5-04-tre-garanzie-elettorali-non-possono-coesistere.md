@@ -27,6 +27,8 @@ image_subjects:
   - it:Sistema elettorale
   - it:Legge elettorale
 image_miss: "voce senza immagine libera: it:Sistema elettorale, e voce senza immagine libera: en:Electoral system · voce senza immagine libera: it:Sistema elettorale, e voce senza immagine libera: en:Electoral system"
+deep: Il limite non è un difetto di questa o quella legge, ma una caratteristica del meccanismo a due livelli, che entra in gioco quando i partiti sono numerosi rispetto ai seggi di compensazione. Chi riforma una legge di questo tipo non può ottenere tutte e tre le garanzie insieme, e ogni regola che tutela un obiettivo lo fa a spese di un altro. La questione concreta diventa quale garanzia si è disposti a perdere.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.243Z

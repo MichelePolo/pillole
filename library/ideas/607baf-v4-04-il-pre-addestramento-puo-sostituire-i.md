@@ -24,6 +24,8 @@ image_subjects:
   - en:GPT-1
   - en:Transfer learning
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: Il miglioramento limitato dei primi approcci indicava che il lavoro più utile stava nel modello linguistico stesso, non nelle aggiunte fatte per ciascun compito. Riusare il modello con pochi parametri nuovi sposta la progettazione dal compito all'architettura comune. Ne deriva che la stessa base può servire a problemi diversi, e che le reti costruite su misura diventano meno necessarie.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.148Z

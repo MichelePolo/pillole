@@ -23,6 +23,8 @@ image_subjects:
   - en:Impartiality
   - en:Friendship
 image_miss: "voce senza immagine libera: en:Consequentialism, e voce senza immagine libera: it:Consequenzialismo · voce senza immagine libera: en:Impartiality, e voce senza immagine libera: it:Principio di imparzialità · en:Friendship: immagine già usata da un'idea della stessa fonte"
+deep: "Se il benessere di un amico pesa quanto quello di uno sconosciuto, la scelta di favorire chi ci è vicino perde la sua giustificazione morale. Ne discende che rompere una promessa fatta a un amico per aiutare un estraneo, a parità di benefici, sarebbe corretto. Chi trova questo esito inaccettabile non difende un pregiudizio: segnala il punto in cui la teoria si stacca dalle pratiche ordinarie della vita morale."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.824Z

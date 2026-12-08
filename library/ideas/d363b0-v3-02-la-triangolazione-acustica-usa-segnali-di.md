@@ -25,6 +25,8 @@ image_subjects:
   - it:Sonar
   - en:Sound localization
 image_miss: "licenza non ammessa (Attribution): Antiaircraft_defence_Sweden_1940.jpg · immagine troppo pesante (11531658 byte): https://upload.wikimedia.org/wikipedia/commons/4/41/Sottomarinodtcx.gif · voce senza immagine libera: en:Sound localization"
+deep: Il chirp funziona come un segnale comune che ogni ascoltatore può riconoscere nel proprio flusso audio. Senza un riferimento condiviso, registrazioni fatte da dispositivi diversi non si possono confrontare con precisione. Il ritardo con cui il suono arriva ai vari microfoni diventa allora leggibile, e le differenze temporali permettono di ricostruire da dove proviene. La precisione dipende più dall'allineamento che dal singolo apparecchio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.486Z

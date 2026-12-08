@@ -24,6 +24,8 @@ image_subjects:
   - en:Go (game)
   - it:Go (gioco)
   - en:AlphaGo
+deep: "Una mossa che sembra svantaggiosa se giudicata da sola può rivelarsi la migliore quando si considera ciò che rende possibile dopo. Questo cambia il criterio con cui si valutano le scelte: non basta che il risultato immediato sia buono, bisogna chiedersi quali posizioni future apre. Il collegamento con la pianificazione mostra che il vantaggio di una scelta dipende dal contesto in cui si inserisce, non dal suo valore isolato."
+deep_from: idea
 image:
   key: 70005010a6bb547e3edacdff.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FloorGoban.JPG
   article: en:Go (game)
+  subject: Goban da pavimento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.475Z

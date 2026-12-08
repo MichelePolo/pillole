@@ -21,6 +21,8 @@ quiz:
   a: Perché se entrambi usano le stesse componenti critiche, un guasto a quelle componenti colpisce entrambi.
 image_subjects:
   - en:Redundancy (engineering)
+deep: Avere sedi lontane tra loro somiglia a una protezione solo finché le sedi non condividono un punto debole. Se tutte passano dalla stessa chiave d'accesso o dalla stessa libreria software, un errore in quell'elemento colpisce tutto insieme, qualunque sia la distanza fisica. La domanda utile diventa quindi quali elementi siano comuni, più che quanti siti esistano. Un secondo fornitore con gli stessi componenti critici offre una ridondanza soltanto sulla carta.
+deep_from: idea
 image:
   key: a344a90b2953273a204ba492.webp
   w: 757
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 2.0 de
   page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
   article: en:Redundancy (engineering)
+  subject: Alimentatore ridondante per PC
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.446Z

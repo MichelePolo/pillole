@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Hierarchical navigable small world
   - en:Graph theory
+deep: Senza archi reciproci un nodo cancellato resta raggiungibile dai vicini che lo puntano, quindi la memoria non si libera davvero. Con la reciprocità ogni puntatore verso il nodo eliminato si conosce e si rimuove, e i vicini rimasti si ricollegano tra loro per somiglianza. Secondo l'autore il richiamo regge anche dopo aver rimosso il 95% degli elementi.
+deep_from: idea
 image:
   key: 3ae05c5f6fd8aab439ebec53.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Example_of_simple_undirected_graph_3.svg
   article: en:Graph theory
   bg: "#ffffff"
+  subject: Grafo semplice non orientato
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.326Z

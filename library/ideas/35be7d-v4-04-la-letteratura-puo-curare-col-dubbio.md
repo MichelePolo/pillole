@@ -22,6 +22,8 @@ image_subjects:
   - it:Milan Kundera
   - en:Milan Kundera
   - it:Il libro del riso e dell'oblio
+deep: "Il dubbio, che Kundera chiamava veleno, diventa qui un antidoto contro le etichette: un testo complesso e ambiguo non permette di chiudere la questione con una formula. Un romanzo non serve quindi a confermare ciò che già si pensa, ma a sospendere il giudizio abbastanza a lungo da vedere il caso per quello che è. È una funzione critica, più che un ornamento della cultura."
+deep_from: idea
 image:
   key: ecc30f924d1788c9ef18e18d.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.47
     y: 0.56
+  subject: Milan Kundera
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.870Z

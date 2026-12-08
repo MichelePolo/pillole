@@ -22,6 +22,8 @@ image_subjects:
   - it:Teoria dei gruppi
   - en:Cayley graph
   - en:Symmetry
+deep: "Se ogni gruppo si lascia leggere come insieme di simmetrie, un risultato sui gruppi diventa un'affermazione sulle forme che possono essere simmetriche in quel modo. Il grafo di Cayley fa da ponte: prende un gruppo astratto e lo traduce in una figura concreta, così che le sue operazioni risultino visibili come movimenti. Chi pensa ai gruppi solo come strutture algebriche perde questo collegamento con la geometria."
+deep_from: idea
 image:
   key: 9439691154227182f91f89d9.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Cyclic_group.svg
   article: en:Group theory
   bg: "#ffffff"
+  subject: Gruppo ciclico di sei elementi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.554Z

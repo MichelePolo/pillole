@@ -24,6 +24,8 @@ image_subjects:
   - en:Cringe
   - en:Second-hand embarrassment
 image_miss: "pagina di disambiguazione: en:Cringe · voce senza immagine libera: en:Vicarious embarrassment"
+deep: "Di fronte a una reazione diversa dalla nostra, la mossa più comune è sospendere il giudizio, osservare e chiedersi se abbiamo sbagliato. Il cringe interrompe questa sospensione e fornisce una spiegazione già pronta: l'altro non sa abbastanza. La distanza di sentire diventa così una mancanza di informazione altrui, e la nostra reazione non viene messa alla prova. Da qui nasce anche un sottile senso di superiorità."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.522Z

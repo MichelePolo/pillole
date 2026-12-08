@@ -23,6 +23,8 @@ image_subjects:
   - en:Artificial intelligence
   - en:Self-modifying code
 image_miss: "en:Large language model: immagine già usata da un'idea della stessa fonte · en:Artificial intelligence: immagine già usata da 16 idee · voce senza immagine libera: en:Self-modifying code, e voce senza immagine libera: it:Codice automodificante"
+deep: Il lavoro sui pesi, così come è descritto, unisce due domande che conviene tenere distinte. Una riguarda ciò che un modello riesce a ricavare dai pesi grezzi senza alcuno strumento. L'altra riguarda quanto bene un modello, quando dispone di codice, sappia modificare e migliorare altri modelli. Le due capacità sono diverse e richiedono prove diverse, quindi confonderle rende difficile giudicare i risultati di ciascuna.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.702Z

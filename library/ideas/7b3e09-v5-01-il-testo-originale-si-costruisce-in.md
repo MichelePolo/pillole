@@ -24,6 +24,8 @@ image_subjects:
   - en:Playwriting
   - it:Shakespeare
 image_miss: "pertinenza: immagine generica o di un soggetto diverso"
+deep: Lavorare su un testo già solido, come un classico, sposta l'attenzione sull'interpretazione del regista, che cambia a seconda di chi dirige. Scrivere un testo originale richiede invece di costruire quella solidità da zero, insieme al regista e allo spazio scenico. La pagina cambia durante le prove, perché le risposte degli artisti ne ridefiniscono la forma. Per chi scrive per il teatro significa accettare che la drammaturgia si compia nella messa in scena.
+deep_from: idea
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.380Z

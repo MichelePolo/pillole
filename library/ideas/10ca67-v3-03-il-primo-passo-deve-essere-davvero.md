@@ -22,6 +22,8 @@ image_subjects:
   - en:Procrastination
   - it:Procrastinazione
   - en:Task analysis
+deep: "Il blocco nasce spesso dalla stima del compito intero, non dal suo primo gesto, che in realtà è una catena di azioni distinte. Ridurre il passo iniziale a un'azione quasi gratuita cambia il costo di partenza, perché fermarsi dopo il primo gesto diventa accettabile. Il segnale pratico è semplice: se descrivere il passo provoca un sospiro, la descrizione è ancora troppo grande. La difficoltà vera, in molti casi, sta nell'inizio più che nel lavoro complessivo."
+deep_from: idea
 image:
   key: ce8937849e7f4d6b0ff79eda.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg
   article: en:Procrastination
   bg: "#a3673c"
+  subject: Foglietti adesivi con la scritta do it
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.846Z

@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Overdiagnosis
   - it:Tomografia computerizzata
+deep: "Trovare un'anomalia che non avrebbe mai dato sintomi significa aprire una catena di esami e cure per una persona che sta bene. Con strumenti molto sensibili, come l'angio-TC, capita di individuare piccole embolie polmonari che forse non richiederebbero interventi. Il costo non è solo pratico: esami e terapie inutili portano con sé ansia, che colpisce chi era sano. Gilbert Welch parla di epidemia di diagnosi proprio per questo."
+deep_from: idea
 image:
   key: 472c446597226f2cc34d45fe.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Modern%C3%AD_v%C3%BDpo%C4%8Detn%C3%AD_tomografie_s_p%C5%99%C3%ADmo_digit%C3%A1ln%C3%AD_detekc%C3%AD_rentgenov%C3%A9ho_z%C3%A1%C5%99en%C3%AD.jpg
   article: it:Tomografia computerizzata
+  subject: Scanner per tomografia computerizzata
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.437Z

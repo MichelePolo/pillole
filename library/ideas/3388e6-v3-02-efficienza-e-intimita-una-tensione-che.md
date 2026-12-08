@@ -24,6 +24,8 @@ image_subjects:
   - en:Telephone operator
   - it:Telefono
   - en:Telephone directory
+deep: Le aziende telefoniche non hanno ostacolato le chiacchiere per cattiveria, ma perché ogni conversazione lunga occupava una linea che poteva servire a un'altra chiamata. Da quella logica discende che la socialità fosse vista come un costo da contenere. Lo stesso criterio, applicato più tardi all'operatore umano, ha portato a sostituirlo con procedure automatiche, e il risparmio ha avuto un prezzo che nei bilanci non compariva.
+deep_from: idea
 image:
   key: b2898930dd75a92426a87335.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Italian_FACE_F51_telephone_2.jpg
   article: it:Telefono
   bg: "#fdfdfd"
+  subject: Telefono FACE F51
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.667Z

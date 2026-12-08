@@ -22,6 +22,8 @@ image_subjects:
   - it:Artico
   - en:Arctic
   - en:Anthropocene
+deep: Quando clima, ambiente e geopolitica si scaricano sull'Artico senza mediazioni, il Nord smette di essere un margine e diventa una finestra. La conseguenza è che quanto accade lassù mostra in anticipo processi destinati a toccare tutto il pianeta. Osservare l'Artico significa quindi leggere in controluce l'Antropocene, l'epoca in cui l'attività umana incide sugli equilibri terrestri. Il lontano, qui, rivela il vicino.
+deep_from: idea
 image:
   key: 98761ea5f7d6ea9d6353b7dd.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
   article: en:Anthropocene
+  subject: Luci delle città sulla Terra
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.464Z

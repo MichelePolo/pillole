@@ -23,6 +23,8 @@ image_subjects:
   - en:Jens Beckert
   - it:Aspettativa
 image_miss: "immagine troppo piccola (305 px): Beckert.jpg · pagina di disambiguazione: it:Aspettativa"
+deep: Un'impresa che proietta un mercato futuro orienta già le decisioni di investitori e fornitori, che si muovono in base a quell'immagine. Secondo Jens Beckert, citato dall'autore, il futuro si costruisce così nelle aspettative prima ancora che nei fatti. Ne segue che la domanda utile riguarda chi riesce a dare forma a quelle immagini, e con quali interessi. Una ricerca che si limita a seguire le trasformazioni decise dai soggetti più forti rinuncia a vedere le alternative.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.087Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:In the American West
   - it:Richard Avedon
   - en:Richard Avedon
+deep: "Togliere lo sfondo rimuove le scorciatoie con cui di solito si legge un ritratto: il paesaggio, il mestiere, il luogo rivelano già una classe o una storia. Senza questi indizi, lo spettatore non può collocare la persona in una categoria prima di averla guardata. Il vantaggio non è estetico ma cognitivo: l'attenzione resta sul volto e sul corpo, e il giudizio rallenta."
+deep_from: idea
 image:
   key: a2000a842978147ad5bd956b.webp
   w: 450
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.51
     y: 0.51
+  subject: Richard Avedon
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.741Z

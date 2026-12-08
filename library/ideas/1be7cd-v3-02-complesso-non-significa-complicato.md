@@ -24,6 +24,8 @@ image_subjects:
   - it:Sistema complesso
   - en:Complex system
   - it:Giorgio Parisi
+deep: Nel linguaggio di tutti i giorni complicato e complesso si scambiano facilmente, ma la distinzione cambia il modo di affrontare un problema. Un oggetto complicato, per quanto ricco di parti, serve a una cosa sola. Un sistema complesso, invece, conta per la varietà di comportamenti che può assumere, e per questo non basta conoscere i pezzi per prevederne l'uso.
+deep_from: idea
 image:
   key: 440307537e2f7c570659d810.webp
   w: 697
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.56
     y: 0.47
+  subject: Giorgio Parisi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.263Z

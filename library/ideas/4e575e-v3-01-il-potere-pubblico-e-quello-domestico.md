@@ -24,6 +24,8 @@ image_subjects:
   - it:Fatherland (film)
   - it:Thomas Mann
   - it:Paweł Pawlikowski
+deep: "Quando il prestigio di uno scrittore diventa uno strumento politico, la sua autorità in casa non resta separata da quella pubblica. Nel film le due forme di potere si alimentano a vicenda: lo stesso ascendente che i regimi rivali sfruttano per legittimarsi si traduce, dentro la famiglia, in privilegio e nella pretesa di governare i sentimenti altrui. La distinzione tra sfera pubblica e privata si assottiglia, e risulta difficile stabilire dove finisce l'una e dove comincia l'altra."
+deep_from: idea
 image:
   key: 033a2ddc10af13a9eb170ef2.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.54
     y: 0.33
+  subject: Paweł Pawlikowski
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.580Z

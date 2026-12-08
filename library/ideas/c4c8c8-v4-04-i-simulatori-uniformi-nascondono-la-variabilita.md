@@ -21,6 +21,8 @@ image_subjects:
   - en:Vaginal speculum
   - en:Medical simulation
 image_miss: "tolta in revisione: non adatta a tutti"
+deep: Un simulatore troppo regolare può far sembrare sicuro un dispositivo che sui corpi reali non regge. Nei modelli pelvici usati per FemScope la cervice era di solito dritta, mentre nelle persone posizione e forma variano molto, e il problema emerge solo quando il prototipo viene messo alla prova con variazioni che il modello di partenza non prevede. Per un banco di prova più fedele, le ricercatrici hanno costruito cervici di argilla da montare in modelli pelvici artificiali, e il primo test clinico è stato superato.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.330Z

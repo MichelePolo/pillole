@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Second-hand embarrassment
   - en:Social norm
+deep: "Il cringe funziona come un rilevatore: scatta quando un comportamento altrui non corrisponde a ciò che il gruppo considera normale, e così mostra regole che restano nascoste. Notare il disagio prima di reagire permette di capire da dove nasce la propria idea di naturale. Il rischio è che quello stesso disagio spinga a evitare chi è diverso, restringendo le occasioni di provare altri modi di stare al mondo."
+deep_from: idea
 image:
   key: 63403ed6c7bc3faa1ede5332.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Normas.JPG
   article: it:Norma (scienze sociali)
   bg: "#ffffff"
+  subject: Schema dei tipi di norma e sanzioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.522Z

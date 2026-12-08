@@ -24,6 +24,8 @@ image_subjects:
   - en:Climate change
   - en:Ecological economics
   - en:Disarmament
+deep: Trattare pace e clima come problemi separati significa curare i sintomi di una radice comune. Se sicurezza armata e sviluppo fossile poggiano su dominio, estrazione e competizione, un progetto di disarmo che ignora l'economia continuerà a riprodurre le condizioni del conflitto, mentre una transizione ecologica che lascia intatti i rapporti di potere scarica i costi sui più deboli.
+deep_from: idea
 image:
   key: 8d20e9c1e02f59c342a7be92.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Diagram_of_natural_resource_flows-en.svg
   article: en:Ecological economics
   bg: "#ffffff"
+  subject: Schema dei flussi di risorse naturali
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.261Z

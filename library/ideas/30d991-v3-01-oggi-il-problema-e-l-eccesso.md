@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Information overload
   - en:Data erasure
+deep: Con i file digitali conservare costa quasi nulla, quindi l'informazione si accumula senza che qualcuno decida di tenerla. Il lavoro di chi custodisce i dati è passato dal salvare ciò che rischiava di sparire allo scegliere che cosa eliminare, e questa scelta pesa più della raccolta. Quando i dati sono troppi, il rumore copre il segnale e diventa decisivo sapere da dove viene un'informazione e quanto è affidabile. La provenienza non è un dettaglio tecnico, ma un criterio per orientarsi.
+deep_from: idea
 image:
   key: de723cac420962617284ba73.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.86
     y: 0.44
+  subject: Sovraccarico di informazioni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.938Z

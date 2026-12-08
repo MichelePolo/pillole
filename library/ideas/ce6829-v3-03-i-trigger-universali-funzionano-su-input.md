@@ -23,6 +23,8 @@ image_subjects:
   - en:Adversarial machine learning
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Adversarial machine learning, e voce senza immagine libera: it:Adversarial machine learning · en:Large language model: immagine già usata da un'idea della stessa fonte"
+deep: Un trigger che funziona su input diversi e su modelli diversi lascia pensare che non dipenda dal singolo testo, ma da qualcosa di radicato nel modello. Il collegamento è con distorsioni dei dati di addestramento, assorbite nel comportamento complessivo. La vulnerabilità non sarebbe allora un difetto di un prompt, ma una traccia dei dati da cui il modello ha imparato. Resta però un'ipotesi, quella che l'autore giudica più plausibile.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.878Z

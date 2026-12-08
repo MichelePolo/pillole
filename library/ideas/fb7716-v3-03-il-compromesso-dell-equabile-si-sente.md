@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - it:Gottfried Leibniz
   - it:Temperamento equabile
+deep: Il temperamento equabile altera soprattutto le terze rispetto alla scala naturale, e Leibniz, nel 1709, notava che solo un orecchio allenato se ne accorge. Ne deriva che la distanza tra teoria e ascolto dipende dall'esperienza di chi ascolta. Il guadagno è la coerenza tra tonalità, che per questa tesi vale più della purezza perduta negli intervalli, e il costo resta quasi sempre inavvertito.
+deep_from: idea
 image:
   key: f1972937579fdfbcdd2d83c2.webp
   w: 600
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.54
     y: 0.34
+  subject: Gottfried Wilhelm von Leibniz
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:44:44.963Z

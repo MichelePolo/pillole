@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Plusvalenza
   - it:Azione (finanza)
+deep: Chi tratta il portafoglio come una riserva di valore, anziché come una fonte di vendite, rinvia l'imposta per tutta la vita. Il guadagno cresce sulla carta mentre il fisco non lo vede. Con un prestito garantito dai titoli arriva la liquidità senza che la plusvalenza venga realizzata, e il rinvio può così scivolare in un'esenzione di fatto. Il meccanismo riguarda chi possiede un patrimonio abbastanza grande da non dover mai vendere.
+deep_from: idea
 image:
   key: 7c722948a552805a649979b3.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg
   article: en:Capital gain
+  subject: Denaro
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.849Z

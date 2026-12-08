@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Bicicletta
 image_miss: "licenza non ammessa (GFDL 1.2): 15-07-12-Ciclistas-en-Mexico-RalfR-N3S_8973.jpg"
+deep: Spiegare un oggetto di tutti i giorni sembra facile finché non si prova a farlo passo per passo. Una bicicletta o un microchip danno l'impressione di essere capiti perché li si usa, ma il funzionamento sfugge quando si scende nel dettaglio. Anche su un fatto semplice come la stabilità della bicicletta i fisici discutono ancora. Accorgersi del momento in cui si salta un passaggio è il modo più concreto per distinguere la familiarità dalla comprensione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.874Z

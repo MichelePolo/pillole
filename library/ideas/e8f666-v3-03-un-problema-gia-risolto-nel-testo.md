@@ -22,6 +22,8 @@ image_subjects:
   - en:Grice's maxims
   - en:Cooperative principle
 image_miss: "voce senza immagine libera: en:Cooperative principle, e voce senza immagine libera: it:Massime conversazionali · voce senza immagine libera: en:Cooperative principle, e voce senza immagine libera: it:Massime conversazionali"
+deep: "Se la risposta è già scritta nell'enunciato, la domanda perde il suo senso comunicativo: chi la pone non chiede nulla che chi la riceve non sappia già. Secondo le massime di Grice, una domanda deve essere informativa e non ovvia. Un problema ben costruito obbliga a selezionare i dati utili, e questo è il vero esercizio di lettura."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.220Z

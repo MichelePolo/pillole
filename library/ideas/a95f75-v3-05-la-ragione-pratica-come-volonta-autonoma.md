@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Immanuel Kant
   - it:Critica della ragion pratica
+deep: Secondo il testo, per Kant la ragione pratica è la volontà che agisce secondo leggi. La moralità sta nel rapporto tra le azioni e l'autonomia della volontà, cioè nella sua capacità di darsi leggi universali. Una volontà che insegue un fine esterno o le proprie inclinazioni non è ancora pura. Qui la bontà del volere non si misura più sulla natura umana, a differenza del pensiero medievale.
+deep_from: idea
 image:
   key: e0e580221abc8ee0c9e78dc1.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.46
     y: 0.3
+  subject: Immanuel Kant
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.588Z

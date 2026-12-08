@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Great man theory
   - en:Oliver Cromwell
+deep: "Scegliere i grandi uomini come centro del racconto orienta anche la raccolta di curiosità: se il pubblico cerca la sorte delle spoglie dei re, le pagine seguono quella domanda. Il sapere storico appare così come una selezione di personaggi, e ciò che non rientra in quella scala resta fuori dalla memoria comune. Anche il gusto dei lettori entra così nel racconto."
+deep_from: idea
 image:
   key: 24cc62df84fd92873995d2da.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.5
     y: 0.16
+  subject: Napoleone nel suo studio di David
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.207Z

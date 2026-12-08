@@ -23,6 +23,8 @@ image_subjects:
   - it:Tensioattivo
   - en:Sodium lauryl sulfate
   - it:Dentifricio
+deep: "Ciò che scioglie i grassi in un sapone agisce per natura sulle sostanze grasse, e questo vale anche per i lipidi che tengono unita la pelle. La pulizia efficace e la protezione della barriera non coincidono automaticamente: un prodotto può essere potente proprio nel punto in cui dovrebbe essere delicato. Per questo un detergente andrebbe scelto in base alla superficie su cui agisce."
+deep_from: idea
 image:
   key: 32bc9ab7fac466ce8df0dd69.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Sapone_micella.svg
   article: it:Tensioattivo
   bg: "#ffffff"
+  subject: Schema di una micella
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.639Z

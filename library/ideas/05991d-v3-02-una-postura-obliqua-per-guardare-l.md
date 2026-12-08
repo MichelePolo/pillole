@@ -22,6 +22,8 @@ image_subjects:
   - it:Collage
   - en:Collage
   - it:Arte contemporanea
+deep: Il valore di una corrispondenza obliqua sta nel fatto che costringe a vedere un'opera dentro un contesto che non le appartiene in apparenza. Accostare un quadro a un album o una mostra a una città non serve a spiegarlo meglio, ma a farne emergere rapporti che la cronologia lascerebbe nascosti. Chi legge un'analisi che procede per affinità e deviazioni capisce che l'arte si può comprendere senza piegarla alla cronaca.
+deep_from: idea
 image:
   key: 01f6f18a6bcc7f044145370a.webp
   w: 600
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.26
     y: 0.31
+  subject: Collage Nostalgia
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.648Z

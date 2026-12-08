@@ -20,6 +20,8 @@ quiz:
   a: Perché l'analisi non misura i benefici della tutela giurisdizionale, come la prevenzione di errori e comportamenti opportunistici.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Che le gare contestate durino di più non dimostra da sola che il contenzioso sia da ridurre. L'analisi registra i costi in tempi e reazioni delle amministrazioni, ma lascia fuori i benefici: impugnare un atto tutela le imprese, previene errori e opportunismi, e obbliga a motivare meglio le decisioni. La questione diventa conciliare tutela effettiva e rapidità degli investimenti."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.100Z

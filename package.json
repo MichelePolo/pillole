@@ -1,6 +1,6 @@
 {
   "name": "pillole",
-  "version": "0.2.6",
+  "version": "0.2.10",
   "private": true,
   "description": "Distillatore personale di idee (passo 1 del progetto Deepstash App)",
   "license": "MIT",
@@ -18,7 +18,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test src/*.test.ts",
     "images": "tsx src/images-cli.ts",
-    "images:sheets": "tsx src/images-sheets.ts"
+    "images:sheets": "tsx src/images-sheets.ts",
+    "deep": "tsx src/deep-cli.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",

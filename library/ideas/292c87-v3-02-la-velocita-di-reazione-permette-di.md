@@ -22,6 +22,8 @@ image_subjects:
   - en:Neil Gehrels Swift Observatory
   - en:Transient astronomical event
   - en:Gamma-ray burst
+deep: Un evento che dura poco si perde se lo strumento impiega troppo a orientarsi verso la sorgente. Puntare rapidamente e avvisare altri osservatori permette di concentrare più strumenti sullo stesso bersaglio mentre è ancora attivo. Con dati disponibili quasi subito, l'analisi può seguire l'evoluzione dell'evento invece di ricostruirla a posteriori, e per i fenomeni transienti questo tempo di risposta pesa quanto la precisione della misura.
+deep_from: idea
 image:
   key: 5d5aa817bf2137735a58de3b.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:SN2018gv.gif
   article: en:Time-domain astronomy
+  subject: Curva di luce della supernova SN 2018gv
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.606Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Uomo di Neanderthal
   - en:Neanderthal
 image_miss: "it:Uomo di Neanderthal: immagine già usata da un'idea della stessa fonte · en:Neanderthal: immagine già usata da un'idea della stessa fonte"
+deep: Se i Neanderthal vivessero in gruppi chiusi, la loro storia sarebbe stata poco mobile; i genomi suggeriscono invece scambi e spostamenti. Il legame genetico tra individui di aree vicine implica che qualcuno si muovesse, e che gruppi diversi si incontrassero o si sostituissero nel tempo. Resta però da ricordare che queste ricostruzioni sociali poggiano su pochi resti e vanno trattate come ipotesi aperte.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.120Z

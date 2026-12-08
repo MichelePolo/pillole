@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Liberismo
 image_miss: "voce senza immagine libera: it:Liberismo, e voce senza immagine libera: en:Laissez-faire"
+deep: Un dibattito che oscilla senza stabilizzarsi suggerisce che l'elettorato non si è spostato in modo permanente verso una delle due soluzioni. Chi attribuisce ai partiti una svolta definitiva rischia di guardare un'altalena come se fosse una salita. Il confronto resta quindi aperto, e la stessa questione economica può tornare al centro senza che una risposta abbia già prevalso.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.347Z

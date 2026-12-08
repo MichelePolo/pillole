@@ -22,6 +22,8 @@ quiz:
   a: Perché gli esseri umani sanno adattarsi e reagire collettivamente, e la capacità di agire in senso pieno è propriamente umana.
 image_subjects:
   - en:Simon Willison
+deep: Attribuire agency a un sistema significa dargli la capacità di valutare la propria posizione e di muoversi per cambiarla, e per Willison questa capacità resta umana. Da qui deriva una fiducia nella reazione collettiva, la possibilità che le persone si adattino e rispondano insieme ai rischi, anche quelli legati a sistemi molto potenti. È un'ipotesi che lo stesso autore presenta come ottimistica, non come dimostrata.
+deep_from: idea
 image:
   key: 4efc93679d137bfe82cdbf4c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.46
     y: 0.52
+  subject: Simon Willison
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.267Z

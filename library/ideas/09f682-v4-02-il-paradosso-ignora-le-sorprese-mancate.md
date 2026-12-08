@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Surprise examination paradox
 image_miss: "voce senza immagine libera: en:Unexpected hanging paradox, e voce senza immagine libera: it:Paradosso dell'impiccagione imprevedibile"
+deep: Il paradosso della festa a sorpresa perde forza quando si considera che ogni sera senza festa è anch'essa un evento inatteso per chi l'aspettava. Sommando queste piccole sorprese a quella finale, la sorpresa complessiva si misura con la cross-entropia tra le convinzioni di chi attende e le scelte di chi organizza. Nessuna strategia riesce così a evitare la sorpresa senza pagarla da qualche altra parte.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.165Z

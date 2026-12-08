@@ -22,6 +22,8 @@ image_subjects:
   - en:Connectome
   - en:Drosophila melanogaster
   - en:Synapse
+deep: "Il cablaggio del circuito, cioè chi è connesso con chi, basta in questo caso a prevedere quali cellule si accendono davanti a una minaccia. Ne discende che la struttura fisica delle sinapsi non è solo un supporto: contiene già parte della logica della risposta. Per chi studia il comportamento, le mappe dettagliate del sistema nervoso diventano quindi un punto di partenza concreto."
+deep_from: idea
 image:
   key: 49732362ad29faf1b57ba1ca.webp
   w: 336
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:White_Matter_Connections_Obtained_with_MRI_Tractography.png
   article: en:Connectome
   bg: "#ffffff"
+  subject: Connessioni della sostanza bianca cerebrale
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.386Z

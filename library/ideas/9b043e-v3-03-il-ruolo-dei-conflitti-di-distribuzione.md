@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Giustizia ambientale
   - en:Environmental justice
+deep: "Parlare di ambiente come di un interesse condiviso può nascondere chi ne sopporta i costi maggiori: le discariche vicino ai quartieri poveri o i danni scaricati su Paesi che hanno contribuito meno a provocarli non compaiono in un linguaggio di cooperazione generica. Il conflitto, in questo caso, non è un ostacolo alla sostenibilità ma il modo in cui si decide chi ne è responsabile. Una diplomazia che evita il tema della ripartizione rischia di produrre accordi ordinati e ingiusti."
+deep_from: idea
 image:
   key: ca101fee69c34d8da2c69742.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Agbogbloshie.JPG
   article: it:Giustizia ambientale
+  subject: Lavoratori ad Agbogbloshie
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.372Z

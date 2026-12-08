@@ -22,6 +22,8 @@ image_subjects:
   - it:Rischio di credito
   - it:Basilea III
 image_miss: "voce senza immagine libera: it:Rischio di credito, e voce senza immagine libera: en:Credit risk · voce inesistente: it:Basilea III"
+deep: Un valore negativo nei dati sul credito non va liquidato come errore di registrazione, perché può riflettere una decisione reale. Una banca che riduce un fido o concorda un piano di rimborso fa scendere il debito, e alcuni finanziamenti legati alle fatture si estinguono quando il cliente paga. Se si eliminano questi casi per semplicità, si perde proprio l'informazione che spiega il cambiamento. Prima di correggere il dato bisogna ricostruire la causa economica che lo ha prodotto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.037Z

@@ -24,6 +24,8 @@ image_subjects:
   - it:Antonio Gramsci
   - en:Antonio Gramsci
 image_miss: "licenza non ammessa (Public domain): Gramsci_(9_×_11).png · licenza non ammessa (Public domain): Gramsci.png"
+deep: "Se la cultura è a sua volta un campo di lotta, allora cambiare il senso comune non viene prima della politica: ne fa già parte. Ne discende che la politicizzazione eccessiva non è il vero problema: il nodo è la distanza tra le passioni diffuse e la capacità di tradurle in potere concreto, cioè in decisioni, istituzioni, rapporti di forza."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.402Z

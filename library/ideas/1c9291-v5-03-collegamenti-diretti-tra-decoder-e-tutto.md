@@ -27,6 +27,8 @@ image_subjects:
   - en:Attention (machine learning)
   - en:Neural machine translation
   - en:Dzmitry Bahdanau
+deep: "Con l'attenzione il decoder non è più costretto a riassumere tutto in un solo punto: può guardare direttamente le parole di partenza e pesarle in modo diverso a ogni parola prodotta. Di conseguenza due parole lontane nella frase possono essere messe in relazione quanto due parole vicine. L'allineamento tra le due lingue non viene scritto a mano, ma si ricava dall'addestramento stesso."
+deep_from: idea
 image:
   key: e2c0558ad5c8aae475584485.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg
   article: en:Attention (machine learning)
+  subject: Schema del meccanismo di attenzione
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-06T10:31:02.422Z

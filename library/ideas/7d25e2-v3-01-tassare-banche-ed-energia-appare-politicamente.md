@@ -22,6 +22,8 @@ image_subjects:
   - it:Extraprofitto
   - it:Banca
   - it:Imposta sugli extraprofitti
+deep: Il consenso verso queste imposte nasce da un giudizio morale più che da un calcolo economico, e questo cambia il modo in cui il prelievo viene discusso. Dove il sospetto è diffuso, anche un governo contrario alle nuove tasse può trovare una via praticabile, perché il tributo si presenta come risposta a un abuso percepito. La differenza tra un prelievo accettato e uno contestato sta quindi nella reputazione del settore colpito.
+deep_from: idea
 image:
   key: 3d6492d5882009137ee4363c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.54
     y: 0.3
+  subject: Cassiere di banca
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.422Z

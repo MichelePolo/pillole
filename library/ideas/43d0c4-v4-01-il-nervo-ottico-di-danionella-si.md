@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Danionella
   - it:Danionella cerebrum
+deep: "Il recupero visivo dopo un danno al nervo ottico mostra che la rete delle cellule della retina può ricostruire i propri collegamenti. Il valore sta anche nel metodo: un test comportamentale, come la reazione a un'ombra che si avvicina, collega la ricrescita dei tratti nervosi a una funzione reale, e non soltanto a un'immagine al microscopio. Così il pesce diventa un modello per capire come la rigenerazione viene coordinata."
+deep_from: idea
 image:
   key: f69c10597a599e7d8548f6c1.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Danionella_priapus_(cropped).jpg
   article: en:Danionella
   bg: "#000000"
+  subject: Danionella priapus
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.431Z

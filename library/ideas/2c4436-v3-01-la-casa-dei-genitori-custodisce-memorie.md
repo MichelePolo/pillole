@@ -24,6 +24,8 @@ image_subjects:
   - en:Queens
   - it:Queens
   - en:Home
+deep: "Tenere un appartamento lontano da dove si vive costa e impegna, eppure il suo valore sta nel restare uno spazio legato alla presenza dei genitori. Vendere non è soltanto un atto economico: chiude una parte della storia familiare e richiede di accettare la perdita. Gli oggetti e le stanze sostengono la memoria più di quanto si pensi, e lasciarli intatti significa rimandare quella separazione. Il caso mostra che conservare un luogo può essere un modo di restare in relazione con chi non c'è più."
+deep_from: idea
 image:
   key: f3bd4f2fc734fe49260410e3.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Flushing_Meadows_May_2024_64.jpg
   article: en:Queens
+  subject: Unisfera di Queens
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.251Z

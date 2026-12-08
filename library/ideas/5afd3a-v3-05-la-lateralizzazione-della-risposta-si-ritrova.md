@@ -23,6 +23,8 @@ image_subjects:
   - en:Amygdala
   - it:Dopamina
   - en:Positron emission tomography
+deep: "Un'asimmetria trovata nei topi sarebbe facile da liquidare come peculiarità del modello animale. Qui invece le immagini di PET e risonanza funzionale su persone mostrano la stessa lateralizzazione, e questo sposta la questione: il circuito potrebbe essere condiviso dai mammiferi. Ne segue che il lato sinistro andrebbe considerato anche nello studio dell'essere umano, non solo nel topo, e che il fenomeno non è un'anomalia del modello."
+deep_from: idea
 image:
   key: 41b382ccb48b84fd5ef3db6b.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png
   article: en:Positron emission tomography
   bg: "#ffffff"
+  subject: Macchina per tomografia a emissione di positroni
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.338Z

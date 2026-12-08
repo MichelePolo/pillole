@@ -24,6 +24,8 @@ image_subjects:
   - en:Software design
   - en:Salvatore Sanfilippo
 image_miss: "voce senza immagine libera: en:Software design, e voce senza immagine libera: it:Progettazione (ingegneria del software) · en:Salvatore Sanfilippo: immagine già usata da un'idea della stessa fonte"
+deep: Un file in linguaggio naturale che descrive ogni struttura dati, con le idee che contiene e i trucchi di implementazione, diventa il punto di accesso al software. Chi deve modificare una parte legge la descrizione, si forma un modello mentale corretto e solo dopo chiede all'agente cosa cambiare. Il documento prende il posto del sorgente come luogo in cui capire il sistema.
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:12:42.116Z

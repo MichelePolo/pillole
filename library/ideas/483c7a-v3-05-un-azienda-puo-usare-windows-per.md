@@ -23,6 +23,8 @@ image_subjects:
   - en:Microsoft Windows
   - en:Steve Ballmer
   - en:Microsoft
+deep: "La difficoltà pratica sta nei tempi: finché i prodotti maturi restano redditizi, chi li difende ha buone ragioni per giudicare rischiosa ogni strada nuova. Chi finanzia il futuro con i profitti del presente deve quindi reggere un giudizio negativo per anni, prima che i conti dimostrino la scelta. Il caso di Ballmer mostra quanto questa scelta possa isolare chi la compie."
+deep_from: idea
 image:
   key: daaa0d931c438401f5c849fd.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Microsoft_Windows_7_(5127).jpg
   article: it:Microsoft Windows
+  subject: Stand di Windows 7 al Gamescom
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.374Z

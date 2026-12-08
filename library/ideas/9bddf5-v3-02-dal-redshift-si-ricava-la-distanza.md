@@ -23,6 +23,8 @@ image_subjects:
   - it:Redshift
   - en:Redshift
   - it:Legge di Hubble
+deep: La riga dell'idrogeno funziona come un riferimento fisso, perché in laboratorio se ne conosce con precisione la posizione. Lo scarto che si osserva nelle galassie lontane diventa quindi una misura. Quello spostamento indica quanto l'universo si sia dilatato durante il viaggio di quella luce, e da esso si ricava la distanza. Senza questo passaggio il cielo resterebbe una superficie piatta di punti, non un volume con profondità.
+deep_from: idea
 image:
   key: b5194bfd6b02143941e4cc7a.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Redshift_blueshift.svg
   article: it:Spostamento verso il rosso
   bg: "#ffffff"
+  subject: Schema dello spostamento verso il rosso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.376Z

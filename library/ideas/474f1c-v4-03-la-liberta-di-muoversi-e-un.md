@@ -22,6 +22,8 @@ image_subjects:
   - it:Randagismo
   - it:Cane
   - en:Stray dog
+deep: Il vantaggio non sta nella libertà in sé, ma nella possibilità di scegliere un'altra situazione quando quella attuale si rompe. Un cane legato a un proprietario ha meno margine per uscire da un gruppo sociale che non funziona più. Vedere la vita libera come adattamento sposta l'attenzione da ciò che manca al cane a ciò che gli permette di reagire.
+deep_from: idea
 image:
   key: 048901b5e94263443e0eb039.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.34
     y: 0.46
+  subject: Cane randagio
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.913Z

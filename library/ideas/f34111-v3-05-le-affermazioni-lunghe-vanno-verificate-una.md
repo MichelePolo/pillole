@@ -24,6 +24,8 @@ image_subjects:
   - en:Fact-checking
   - it:Verifica dei fatti
 image_miss: "voce senza immagine libera: en:Fact-checking, e voce senza immagine libera: it:Verifica dei fatti · voce senza immagine libera: it:Verifica dei fatti, e voce senza immagine libera: en:Fact-checking"
+deep: Un errore isolato in un paragrafo scritto con disinvoltura può passare inosservato, perché il resto del testo sembra attendibile. Separando i fatti, ciascuno diventa un oggetto di controllo a sé, con un proprio esito. Ne deriva una misura di precisione più onesta, che non si diluisce nella media del testo. È un modo di leggere che rende visibili le crepe prima che si confondano con il resto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.638Z

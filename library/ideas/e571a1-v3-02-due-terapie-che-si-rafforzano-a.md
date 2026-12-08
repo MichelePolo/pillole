@@ -24,6 +24,8 @@ image_subjects:
   - en:Amyloid beta
   - en:Chelation therapy
   - en:Alzheimer's disease
+deep: "Un farmaco che toglie i metalli dalla scena e uno che impedisce alle proteine di legarsi agiscono su punti diversi della stessa catena di eventi. Se ciascuno funziona da solo, la combinazione non è una somma scontata: il lavoro sostiene che l'effetto cresca perché l'uno rende più efficace l'altro. Resta però una previsione su un modello matematico, che andrebbe confermata prima di qualunque conclusione clinica."
+deep_from: idea
 image:
   key: 31a18e1a060e0ea186bdcabd.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.14
+  subject: Complesso deferasirox-ferro(III)
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.713Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Team sport
   - en:Athlete
   - en:Running
+deep: Secondo i ricercatori citati nel testo, quando si smette di praticare uno sport si perde anche il gruppo a cui si apparteneva, non soltanto l'immagine che si aveva di sé. Le relazioni che tenevano insieme l'identità collettiva si dissolvono nello stesso momento. Ne discende che il dolore del ritiro non si risolve con un semplice cambio di interessi, perché va ricostruito anche il legame con gli altri. Il peso della fine è dunque sociale quanto personale.
+deep_from: idea
 image:
   key: b1377264cec568c3d86db9c1.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.57
     y: 0.24
+  subject: Hockey su ghiaccio femminile
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.921Z

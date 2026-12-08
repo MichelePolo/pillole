@@ -24,6 +24,8 @@ image_subjects:
   - it:Elisabetta Sirani
   - en:Elisabetta Sirani
   - it:Pittura barocca
+deep: "Aprire una scuola significava trasformare una competenza personale in un'attività che passava ad altri. Accogliere allievi di entrambi i sessi andava oltre la sola vita di studio: voleva dire assumere un ruolo di maestra davanti a un pubblico misto, cosa che nelle accademie del tempo era difficile da ottenere. Anche la morte precoce pesa su questo bilancio, perché un'attività così ampia, in così pochi anni, lascia intuire quanto fosse richiesta."
+deep_from: idea
 image:
   key: a079457138145f03b2ada7f4.webp
   w: 595
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.43
     y: 0.3
+  subject: Elisabetta Sirani
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.843Z

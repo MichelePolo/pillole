@@ -25,6 +25,8 @@ image_subjects:
   - en:Gender identity
   - en:Pride
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Riconoscere l'identità di qualcuno non è un gesto neutro: chi la rivendica consegna agli altri un'affermazione che può essere accolta o respinta. Accoglierla apre uno spazio di riconoscimento, rifiutarla può spingere verso la vergogna o l'invisibilità. Il peso ricade quindi su chi ascolta e giudica, che è chiamato a rivedere le proprie abitudini prima di pretendere di avere ragione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.634Z

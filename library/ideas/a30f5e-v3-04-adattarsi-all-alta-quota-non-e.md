@@ -22,6 +22,8 @@ image_subjects:
   - en:High-altitude adaptation in humans
   - en:Tibetan Plateau
   - en:Ladakh
+deep: "Avere antenati dell'altopiano tibetano non garantisce da solo di portare i geni che aiutano a sopportare l'aria rarefatta: l'ascendenza indica una provenienza, non un elenco di varianti. Con soli dieci individui, inoltre, non si può dire con certezza se una variante fosse rara o assente nel gruppo, quindi il dato resta aperto."
+deep_from: idea
 image:
   key: 00db3167b0797a82a976020f.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg
   article: en:Tibetan Plateau
+  subject: Catena dell'Himalaya
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.532Z

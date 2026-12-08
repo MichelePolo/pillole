@@ -24,6 +24,8 @@ image_subjects:
   - it:Paolo Conte
   - it:Rima
 image_miss: "it:Paolo Conte: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: it:Rima, e voce senza immagine libera: en:Rhyme"
+deep: "Una rima che lega parole lontane costringe chi legge a sentire una distanza che il senso da solo non produrrebbe. Nel caso di Macaco, il suono di macaco si aggancia a opaco, e il senso cambia. In Fuga all'inglese un'allegoria solenne del tempo viene legata a un'ambientazione umile e crepuscolare. La rima non decora: tiene insieme registri che altrimenti non si incontrerebbero."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:57.061Z

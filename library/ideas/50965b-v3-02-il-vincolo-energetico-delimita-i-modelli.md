@@ -23,6 +23,8 @@ image_subjects:
   - en:Neural network
   - it:Intelligenza artificiale
   - en:Metabolism
+deep: Chiamare la realizzabilità multipla un'ipotesi di lavoro, e non un impegno fisso, cambia il modo di verificarla. Con il metabolismo come banco di prova, si può chiedere quanto l'ipotesi aiuti a capire la mente. Ogni sistema, biologico o di silicio, paga un costo energetico, e questo costo può mostrare che una stessa funzione mentale è possibile solo su certi substrati. Così l'indipendenza dal mezzo diventa una tesi da controllare.
+deep_from: idea
 image:
   key: cbb354f09084a0ee89cbd8d7.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC0
   page: https://commons.wikimedia.org/wiki/File:Metabolism-en.svg
   article: en:Metabolism
+  subject: Metabolismo cellulare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.091Z

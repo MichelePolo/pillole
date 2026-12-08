@@ -20,6 +20,8 @@ quiz:
   a: Perché il processo di sviluppo è disordinato e iterativo, quindi il risultato diverge dall'originale.
 image_subjects:
   - en:Software bug
+deep: Una copia esatta richiede un processo ordinato, e lo sviluppo reale raramente lo è. Il software viene riscritto più volte, cambia struttura e accumula correzioni suggerite da chi lo usa, e ogni passaggio sposta il risultato un po' più lontano dall'originale. Anche partendo dallo stesso sorgente, la divergenza non si azzera da sola. Per l'autore questa è una di quelle rassicurazioni che, guardate da vicino, non reggono.
+deep_from: idea
 image:
   key: 4ba331b30b71139ea1d66f59.webp
   w: 680
@@ -29,6 +31,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Codebeispiel_-_Syntax_error.png
   article: en:Software bug
   bg: "#000000"
+  subject: Errore di sintassi nel codice
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.701Z

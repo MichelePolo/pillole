@@ -25,6 +25,8 @@ image_subjects:
   - it:Tarocco
   - it:Cabala
 image_miss: "voce inesistente: it:Paul Foster Case · pagina di disambiguazione: it:Tarocco · pagina di disambiguazione: it:Cabala"
+deep: Il rigore di Case sta nel legare lo studio teorico a esercizi ripetuti, come si farebbe con un mestiere. Ne deriva che il tarocco diventa uno strumento da praticare con regolarità, non un oracolo da consultare. Quell'etica del lavoro individuale, che l'autore accosta a quella protestante, spiega perché il percorso chiede costanza più che illuminazioni improvvise.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.070Z

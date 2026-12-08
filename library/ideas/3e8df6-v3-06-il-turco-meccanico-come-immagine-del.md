@@ -24,6 +24,8 @@ image_subjects:
   - en:The Turk
   - en:Amazon Mechanical Turk
   - en:Automaton
+deep: L'automa settecentesco sembrava giocare a scacchi da solo, mentre un uomo nascosto al suo interno ne guidava il gioco. Dietro l'apparenza di autonomia c'era dunque un lavoro umano che rendeva possibile lo spettacolo. Il paragone con l'intelligenza artificiale porta a cercare, dietro i sistemi che sembrano autosufficienti, le persone invisibili che ne sostengono il funzionamento e a chiedersi dove si collocano oggi nel quadro digitale.
+deep_from: idea
 image:
   key: 8476502daaca382a8396192c.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg
   article: it:Amazon Mechanical Turk
+  subject: Il Turco meccanico di Racknitz
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.102Z

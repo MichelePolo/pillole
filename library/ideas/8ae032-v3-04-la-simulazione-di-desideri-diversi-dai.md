@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Desiderio
   - en:Desire
+deep: Simulare una credenza o un'emozione simile alla nostra richiede poco, perché la propria mente fornisce il modello già pronto. Con desideri irrazionali, immorali o incoerenti con le nostre convinzioni il modello non basta. Servono allora conoscenze generali su persone, culture e psicopatologie, che non passano dalla simulazione. Alcune previsioni sui desideri altrui dipendono quindi da altro che da noi stessi.
+deep_from: idea
 image:
   key: 8c6620d24f151cd8dee4f364.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.44
     y: 0.24
+  subject: Il desiderio di Aristide Maillol
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-28T10:34:15.237Z

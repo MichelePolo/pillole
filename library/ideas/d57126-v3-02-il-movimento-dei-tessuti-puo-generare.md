@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Piezoelectricity
   - en:Energy harvesting
+deep: "Il materiale è sagomato in strisce allungate, così che la forma stessa sfrutta la piegatura del tessuto. Il beneficio non è solo l'assenza di scariche: l'energia nasce dal movimento che il corpo produce comunque, senza un gesto aggiuntivo da parte di chi porta l'impianto. Un gesto già presente nel corpo diventa così una fonte di corrente."
+deep_from: idea
 image:
   key: 45ff51e515093b769fad678f.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:Piezoelectric_balance_presented_by_Pierre_Curie_to_Lord_Kelvin,_Hunterian_Museum,_Glasgow.jpg
   article: en:Piezoelectricity
+  subject: Bilancia piezoelettrica di Pierre Curie
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.243Z

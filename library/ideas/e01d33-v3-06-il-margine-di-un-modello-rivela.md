@@ -25,6 +25,8 @@ image_subjects:
   - it:Apprendimento automatico
   - en:Confusion matrix
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: "Il margine misura quanto la classe assegnata dall'etichetta superi o meno la rivale più forte, lungo tutto l'addestramento. Quando questo valore resta sotto zero, la spiegazione più semplice è che i dati vicini al punto non sostengono l'etichetta: il modello, generalizzando dagli altri esempi della stessa classe, tende verso un'altra risposta. Il confronto non richiede di sapere in anticipo quali etichette siano errate."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.786Z

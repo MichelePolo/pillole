@@ -22,6 +22,8 @@ image_subjects:
   - it:Supernova
   - en:SN 2024vjm
 image_miss: "formato non gestito (application/ogg): Supernova.ogv · voce inesistente: en:SN 2024vjm"
+deep: Di solito si pensa che una supernova cancelli il corpo che l'ha generata, lasciando al più un resto compatto. Qui invece la stella sopravvive all'esplosione in una forma riconoscibile, perché l'innesco termonucleare si ferma a metà. Il dato sposta il confine tra esplosioni distruttive e parziali, e obbliga a chiedersi quali altre stelle potrebbero aver vissuto una vicenda simile senza che nessuno l'abbia riconosciuta.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.234Z

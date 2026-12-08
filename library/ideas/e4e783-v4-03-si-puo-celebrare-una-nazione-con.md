@@ -24,6 +24,8 @@ image_subjects:
   - en:La Marseillaise
   - en:Charles Villiers Stanford
   - en:Symphony
+deep: Usare un inno altrui come materiale non obbliga a parlare con la sua voce. Stanford costruisce variazioni armoniche sulle frasi della Marsigliese, e il risultato suona britannico, perché l'inno diventa un'affermazione sinfonica invece di una semplice canzone. La citazione è una forma di rispetto, ma il modo di trattarla resta di chi compone, e lì si riconosce la sua identità musicale.
+deep_from: idea
 image:
   key: 61fa8255830f18413cedd9b4.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Paris_July_2011-16a.jpg
   article: en:La Marseillaise
+  subject: La Marsigliese sull'Arco di Trionfo
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.379Z

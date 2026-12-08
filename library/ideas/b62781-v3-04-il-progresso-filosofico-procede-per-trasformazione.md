@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Bertrando Spaventa
   - en:Georg Wilhelm Friedrich Hegel
+deep: "Se il sapere filosofico cresce per trasformazione, un'opera precedente non viene superata e lasciata alle spalle: resta dentro il sistema successivo, ma con un senso nuovo. Ne segue che trattare i testi del passato come tappe da archiviare significa fraintendere il modo in cui la filosofia avanza. Il cambiamento richiede rotture perché il suo oggetto non si lascia scomporre in parti da sommare."
+deep_from: idea
 image:
   key: 640c4340b51b177d00004d57.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.46
     y: 0.48
+  subject: Georg Wilhelm Friedrich Hegel
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.330Z

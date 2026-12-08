@@ -24,6 +24,8 @@ image_subjects:
   - it:Hendrick Avercamp
   - en:Hendrick Avercamp
 image_miss: "immagine troppo piccola (250 px): Hendrick_Avercamp.jpg · immagine troppo piccola (250 px): Hendrick_Avercamp.jpg"
+deep: Le figure di Avercamp sono spesso schizzi riusati in quadri diversi, eppure documentano il passaggio a nuovi rapporti tra classi sociali e alla nascita di una nazione. Un'immagine senza un soggetto preciso può quindi servire da fonte storica, a patto di leggerla con attenzione. Rebecca Albiani interpreta le forche sullo sfondo come segno di orgoglio per il sistema giudiziario decentrato della Repubblica, non come memento mori.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.324Z

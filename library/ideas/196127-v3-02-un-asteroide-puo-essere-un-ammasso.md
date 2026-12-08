@@ -22,6 +22,8 @@ image_subjects:
   - it:Dimorphos
   - it:Missione DART
   - en:Hera (spacecraft)
+deep: "Un corpo piccolo non deve per forza essere una roccia unica e compatta: può essere un insieme di frammenti che la gravità tiene uniti. Questo cambia il modo di leggere un urto, perché il materiale espulso non si disperde subito e continua a girare attorno al sistema. Il materiale rimasto in orbita dopo l'impatto diventa così una traccia della struttura interna, perché mostra come i frammenti restano legati tra loro."
+deep_from: idea
 image:
   key: 9e3399b940d3b3a44615396e.webp
   w: 560
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Didymos-Dimorphos_0401929889_03770_crop.png
   article: it:65803 Didymos
   bg: "#000000"
+  subject: Didymos e Dimorphos
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.149Z

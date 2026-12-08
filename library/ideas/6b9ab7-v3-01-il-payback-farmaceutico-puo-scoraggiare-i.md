@@ -24,6 +24,8 @@ image_subjects:
   - it:Spesa farmaceutica
   - en:Pharmaceutical industry
   - it:Farmaco
+deep: "Il meccanismo descritto colpisce un aspetto poco visibile della spesa pubblica: il problema non è solo quanto si spende, ma quanto è prevedibile il conto finale. Un prelievo calcolato a posteriori rende incerto il ritorno di un investimento come il lancio di un farmaco. Il paziente, alla fine, paga la distanza tra il momento della decisione industriale e il momento in cui le regole vengono applicate."
+deep_from: idea
 image:
   key: d6d0d7aeba6ee9265f2784c3.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.39
     y: 0.22
+  subject: Ispezione di una fabbrica di farmaci
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.145Z

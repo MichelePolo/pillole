@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Personal identity
 image_miss: "voce senza immagine libera: en:Personal identity, e voce senza immagine libera: it:Identità personale"
+deep: "Se l'identità pratica non dipende dalla metafisica, la domanda sul potenziamento cambia oggetto: non si chiede se la persona resti la stessa nel corpo, ma se resti capace di riflettere e di scegliere. Un'anima immateriale e un cervello deterministico, dunque, pongono lo stesso compito: valutare la propria vita e le proprie azioni."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.299Z

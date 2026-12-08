@@ -22,6 +22,8 @@ image_subjects:
   - it:Silvia Dai Pra'
   - it:Famiglia
   - it:Foibe
+deep: Il passato familiare non resta sullo sfondo, ma entra nel corpo e nel modo di reagire di chi viene dopo. Ferite e abitudini arrivano senza scelta, eppure ciascuno può trasformarle. La conseguenza è che l'influenza va riconosciuta prima di poter essere affrontata, perché non si cancella semplicemente decidendo di dimenticarla.
+deep_from: idea
 image:
   key: 99d837016bda2b2f9d038063.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.53
     y: 0.49
+  subject: Famiglia inupiat in Alaska
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.198Z

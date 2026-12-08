@@ -24,6 +24,8 @@ image_subjects:
   - it:Meccanismo di Antikythera
   - en:Antikythera mechanism
   - it:Antikythera
+deep: "Il meccanismo di Antikythera non fa conti su carta: traduce i cicli celesti in movimento, far girare una ruota vuol dire far avanzare la Luna, il Sole o un'eclissi. Il legame con il calcolo è quindi diretto: l'ordine del cielo diventa un ordine di denti e ingranaggi. Per questo lo si considera uno dei primi calcolatori analogici. Il dato più concreto è la sua età: circa duemila anni."
+deep_from: idea
 image:
   key: 322f53b915bece8175370ef0.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: CC BY 2.5
   page: https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg
   article: it:Macchina di Anticitera
+  subject: Replica della macchina di Anticitera
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.828Z

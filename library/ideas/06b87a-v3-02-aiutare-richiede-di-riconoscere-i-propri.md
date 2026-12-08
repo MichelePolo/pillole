@@ -22,6 +22,8 @@ image_subjects:
   - en:Nepal
   - en:Joan Halifax
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: In quella storia la difficoltà non era scegliere la cura più avanzata, ma accorgersi che una cura poteva rompere un equilibrio già costruito. Un trattamento che non tiene conto della vita concreta di una persona può aggravarne la condizione, anche se appare giusto sulla carta. Riconoscere il proprio limite significa valutare anche ciò che non fare, e questo vale nella cura come in ogni forma di aiuto offerto a chi ha già una sua strada.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.212Z

@@ -22,6 +22,8 @@ image_subjects:
   - en:Butterfly effect
   - en:Large language model
 image_miss: "formato non gestito (application/ogg): Double_pendulum_simultaneous_realisations.ogv · en:Large language model: immagine già usata da 7 idee"
+deep: "Per ottenere variazione non serve forzare scelte deboli. Conviene agire nei punti in cui più candidati sono validi: il token scelto cambia il contesto successivo, il modello si sposta e produce più facilmente una versione alternativa. Secondo l'autore, questo effetto valanga fa il lavoro della diversità senza pescare token di bassa qualità, e separa la variazione utile da quella casuale e dannosa."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.496Z

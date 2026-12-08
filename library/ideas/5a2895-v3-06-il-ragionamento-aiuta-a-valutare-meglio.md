@@ -23,6 +23,8 @@ image_subjects:
   - en:The Enigma of Reason
   - en:Hugo Mercier
   - en:Dan Sperber
+deep: "Secondo Mercier e Sperber, citati nel testo, il ragionamento servirebbe prima di tutto a valutare le ragioni altrui e a proteggersi dalle informazioni non vagliate. Ne discende una conseguenza pratica: un errore che sfugge a chi lo commette può essere colto subito da un interlocutore. Il confronto diventa quindi un correttivo, più che un passatempo, perché affida la verifica a chi non è coinvolto nella stessa idea."
+deep_from: idea
 image:
   key: 82e8e211e82dfdcbdafa9787.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.82
     y: 0.62
+  subject: Dan Sperber
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.075Z

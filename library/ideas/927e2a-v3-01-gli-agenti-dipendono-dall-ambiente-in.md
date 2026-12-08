@@ -23,6 +23,8 @@ image_subjects:
   - it:Luciano Floridi
   - it:Intelligenza artificiale generativa
   - it:Agente intelligente
+deep: Se il rendimento di un agente dipende dal mondo in cui lavora, la qualità di un sistema non sta solo nel modello che lo muove. Un assistente che consulta pagine confuse sbaglia anche se il suo motore è buono. Ne segue che chi costruisce ambienti digitali ordinati lavora direttamente sulle prestazioni degli agenti, e non solo su un fattore esterno a esse.
+deep_from: idea
 image:
   key: 625689332d3616ffe37ca57d.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.41
     y: 0.42
+  subject: Luciano Floridi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.925Z

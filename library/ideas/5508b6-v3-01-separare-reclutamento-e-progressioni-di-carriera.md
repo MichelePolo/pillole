@@ -22,6 +22,8 @@ quiz:
   a: Separare nettamente il reclutamento dalle progressioni di carriera, fissando i requisiti di avanzamento in anticipo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Mettere a concorso solo l'ingresso e affidare le progressioni a requisiti decisi in anticipo cambia il punto in cui si concentra la selezione. Se ogni avanzamento passa da un concorso, la carriera diventa una serie di prove ripetute, con un peso che si ripete a ogni passaggio. Separare le due fasi lascia intatti altri problemi, ma tocca quelli che si vedono di più nell'istituzione.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.076Z

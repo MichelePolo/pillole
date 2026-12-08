@@ -24,6 +24,8 @@ image_subjects:
   - it:Equazioni di Navier-Stokes
   - en:Navier–Stokes existence and smoothness
   - it:Fluidodinamica
+deep: Il caso discusso mostra che la viscosità non basta da sola a impedire che la velocità diventi illimitata in tempo finito. Il fluido parte da fermo e la velocità diverge perché è sollecitato da una forza esterna regolare, localizzata nello spazio e nel tempo. Mentre l'energia cinetica resta limitata, la forza esterna risulta essenziale, e la questione senza di essa resta distinta e aperta.
+deep_from: idea
 image:
   key: 81c3dd3b1f2e141d31340789.webp
   w: 496
@@ -32,6 +34,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:False_color_image_of_the_far_field_of_a_submerged_turbulent_jet.jpg
   article: en:Navier–Stokes existence and smoothness
+  subject: Getto turbolento sommerso
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.342Z

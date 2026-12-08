@@ -22,6 +22,8 @@ image_subjects:
   - it:Rafiki (film)
   - it:Diaspora africana
   - en:Nigerian art
+deep: "Il termine disbelonging descrive un legame che non rinuncia a sé ma non obbedisce alle regole del gruppo. Akinbola lo intende come attaccamento generativo, che apre spazi invece di chiuderli. L'amicizia di Ogunji e amanze, che sfugge al modello della famiglia eterosessuale, produce una nuova idea di casa e di femminilità diasporica. Il concetto vale anche per chi vive tra più culture: appartenere senza accettare i criteri che definiscono chi si è."
+deep_from: idea
 image:
   key: a521aa3183312b5bbd8093b1.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:African_People_Map.svg
   article: it:Diaspora africana
   bg: "#ffffff"
+  subject: Mappa della diaspora africana
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.893Z

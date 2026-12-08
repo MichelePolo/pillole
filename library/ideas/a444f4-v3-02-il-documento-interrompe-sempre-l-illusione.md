@@ -22,6 +22,8 @@ image_subjects:
   - it:Ingeborg Bachmann
   - en:Ingeborg Bachmann
   - en:Sandra Hüller
+deep: "Il cinema che mescola finzione e archivio ottiene un effetto preciso: ogni documento ricorda allo spettatore che il racconto è costruito. Questo non indebolisce il film, perché la vicinanza creata dalla recitazione resta reale anche quando viene messa in discussione. Il passato, in questo modo, non viene restituito com'era ma riattraversato con mezzi imperfetti. Chi guarda è costretto a tenere insieme due registri che non si riconciliano del tutto."
+deep_from: idea
 image:
   key: 876cde05750a79054320657c.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.43
     y: 0.33
+  subject: Sandra Hüller
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.384Z

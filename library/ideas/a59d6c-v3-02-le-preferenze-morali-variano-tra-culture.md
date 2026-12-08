@@ -24,6 +24,8 @@ image_subjects:
   - en:Moral Machine
   - it:Dilemma del carrello
 image_miss: "voce senza immagine libera: en:Moral Machine · voce inesistente: it:Dilemma del carrello"
+deep: Alcune preferenze, come salvare gli esseri umani invece degli animali, emergono dai dati dello studio e indicano una base comune che non dipende solo dalla cultura. Su altri punti i paesi si raggruppano con priorità diverse, per esempio nel peso dato ai giovani rispetto alla vecchiaia. Le scelte etiche hanno quindi una parte condivisa e una legata al contesto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.963Z

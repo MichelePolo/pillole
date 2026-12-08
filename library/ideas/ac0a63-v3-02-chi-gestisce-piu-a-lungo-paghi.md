@@ -22,6 +22,8 @@ image_subjects:
   - it:Monopolio naturale
   - it:Rete elettrica
   - it:Tariffa
+deep: Una proroga è un vantaggio concesso dallo Stato, e il costo di quel vantaggio non dovrebbe ricadere su chi non sceglie il distributore, come invece accade con il fornitore di energia, che si può cambiare. Se l'onere finisce in tariffa, a pagarlo sono proprio gli utenti. Un investimento migliora la rete, mentre una proroga le compra soltanto altri anni, e questa differenza dovrebbe guidare chi deve sostenere il prezzo.
+deep_from: idea
 image:
   key: 35a09e0da50b6009fab9f379.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Electricity_Grid_Schematic_English.svg
   article: it:Rete elettrica
+  subject: Schema della rete elettrica
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.001Z

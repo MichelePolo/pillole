@@ -23,6 +23,8 @@ image_subjects:
   - en:Thirty-Six Views of the Eiffel Tower
   - it:Torre Eiffel
   - en:Eiffel Tower
+deep: Il taglio ai bordi, tipico delle stampe giapponesi, è applicato da Rivière alla Torre Eiffel, alta circa 300 metri e vista quasi sempre a pezzi tra i palazzi. Lo stesso accade a Parigi, passata da circa 540.000 a 2,7 milioni di abitanti nell'Ottocento e resa come un groviglio di comignoli che sfuma fuori dal foglio. Il frammento restituisce l'esperienza di una città troppo grande per essere abbracciata con lo sguardo. La composizione parziale dice così qualcosa sul mondo moderno, anticipando l'istantanea fotografica.
+deep_from: idea
 image:
   key: cc3bd8508bb9288bd9a21557.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg
   article: it:Torre Eiffel
+  subject: Torre Eiffel dal Campo di Marte
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.353Z

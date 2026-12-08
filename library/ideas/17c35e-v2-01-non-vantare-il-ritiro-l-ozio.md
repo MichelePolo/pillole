@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Lucio Anneo Seneca
   - it:Lettere morali a Lucilio
+deep: "Il vanto cambia il senso del ritiro: quando l'ozio diventa un titolo, attira gli sguardi che avrebbe dovuto evitare. La conseguenza pratica è che chi dichiara la propria pausa offre agli altri materiale per commenti. Una ragione ordinaria, come la salute o la stanchezza, chiude la questione senza costruire un'immagine. Il ritiro vero si riconosce perché non ha bisogno di essere annunciato."
+deep_from: idea
 image:
   key: 0f947153d78986a0dd49438e.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.47
     y: 0.35
+  subject: Erma bifronte di Socrate e Seneca
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:22:38.808Z

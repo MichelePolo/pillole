@@ -23,6 +23,8 @@ image_subjects:
   - en:Cosmopolitanism
   - en:Stoicism
   - en:Diogenes of Sinope
+deep: Riconoscere una sola comunità razionale estende i doveri di giustizia oltre i confini di una città o di un popolo. Se ogni essere umano partecipa della stessa ragione, nessuno può essere escluso dal calcolo di ciò che è giusto distribuire. Il cosmopolitismo nasce così come conseguenza logica di una legge comune, e non come semplice sentimento di fratellanza, e questo cambia il criterio con cui si valutano i confini politici.
+deep_from: idea
 image:
   key: 08ece61c4b5cfd96964faa11.webp
   w: 480
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FougeretCosmopolitan.jpg
   article: it:Cosmopolitismo
+  subject: Frontespizio di Le Cosmopolite di Fougeret de Monbron
+  subject_by: model
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T07:11:45.730Z

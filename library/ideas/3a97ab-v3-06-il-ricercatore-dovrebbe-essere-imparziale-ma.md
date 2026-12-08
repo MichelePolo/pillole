@@ -25,6 +25,8 @@ image_subjects:
   - en:Impartiality
   - it:Neutralità
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: La distinzione tra imparzialità e neutralità pesa soprattutto quando si lavora su disuguaglianze già presenti. Un ricercatore può essere rigoroso nei metodi e trasparente nei dati, ma se resta neutrale rispetto alle conseguenze finisce per lasciare intatto ciò che esiste. Da qui la proposta di dichiarare anche il proprio posizionamento, che Bianchi presenta come sua tesi e non come regola condivisa.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-25T11:25:56.900Z

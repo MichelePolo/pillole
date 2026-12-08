@@ -22,6 +22,8 @@ image_subjects:
   - it:Aborto
   - it:Movimento femminista
   - it:Musicologia
+deep: "Il suono, in questa lettura, non decora la protesta ma ne decide la possibilità di esistere politicamente. Se un gruppo non è udibile, non può entrare nella discussione pubblica come soggetto. Il confronto con le marce silenziose degli anni novanta rende visibile la differenza: quando tamburi e voci amplificate rendono udibile la rivendicazione, questa acquista un peso che prima non aveva."
+deep_from: idea
 image:
   key: 9425e6e77592ce3163d18c24.webp
   w: 800
@@ -33,6 +35,8 @@ image:
   focus:
     x: 0.5
     y: 0.59
+  subject: Marcia pro-ERA a Detroit
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.108Z

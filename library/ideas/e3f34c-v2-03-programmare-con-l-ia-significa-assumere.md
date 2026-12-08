@@ -25,6 +25,8 @@ warnings:
 image_subjects:
   - en:Large language model
 image_miss: "tolta in revisione: illeggibile in una card"
+deep: "Quando si lavora con agenti e modelli linguistici su codice che non si verifica riga per riga, l'autore suggerisce di adottare la posizione di Linus: chi definisce design e direzione, mentre gli agenti svolgono il lavoro dei manutentori dei singoli moduli. Il vantaggio è la velocità e il minor numero di cambi di contesto. Per funzionare, però, questo approccio richiede competenze di architettura, perché una richiesta di risultato da sola non basta, e anche queste vanno apprese."
+deep_from: idea
 prompt_version: v2
 model: claude-haiku-5-5
 created: 2026-11-03T08:21:43.572Z

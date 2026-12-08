@@ -21,6 +21,8 @@ image_subjects:
   - en:Robots exclusion standard
   - it:Web scraping
   - it:Motore di ricerca
+deep: Un divieto che non obbliga nessuno funziona solo finché chi lo legge decide di rispettarlo. Il file indica le parti da non consultare, ma non ha forza vincolante, e questo lo rende una richiesta più che una barriera. Ripensarlo in termini più fini significherebbe dare al gestore un controllo preciso, mentre oggi la protezione reale dipende da regole esterne al file stesso.
+deep_from: idea
 image:
   key: fa95232342750860b1a47f61.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Robots_txt.svg
   article: en:Robots.txt
   bg: "#ffffff"
+  subject: File robots.txt di esempio
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T23:47:47.930Z

@@ -23,6 +23,8 @@ image_subjects:
   - it:Sindrome di Angelman
   - en:Integrated stress response
   - en:Asparagine
+deep: "La cellula non reagisce all'eccesso di un aminoacido come a un semplice ingombro: il segnale di stress che si attiva ferma il lavoro ordinario di fabbricazione delle proteine. Così un'alterazione chimica localizzata si trasforma in un rallentamento generale, perché la produzione proteica dipende dall'equilibrio di molti componenti insieme. Basta un solo pezzo fuori posto per frenare l'intera linea."
+deep_from: idea
 image:
   key: 47d761da7eacd38f8a34b085.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:L-Asparagin_-_L-Asparagine.svg
   article: en:Asparagine
   bg: "#ffffff"
+  subject: Struttura dell'L-asparagina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.973Z

@@ -23,6 +23,8 @@ image_subjects:
   - "en:The Grasshopper: Games, Life and Utopia"
   - en:Bernard Suits
 image_miss: "voce inesistente: en:The Grasshopper: Games, Life and Utopia · voce senza immagine libera: en:Bernard Suits"
+deep: "Se il calcio permettesse di portare la palla con le mani, il gioco diventerebbe un'altra cosa, forse più rapida ma priva di sfida. Il vincolo che sembra un capriccio è quindi ciò che tiene in piedi la competizione: senza di esso la partita si ridurrebbe a scegliere la strada più corta verso il risultato."
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.211Z

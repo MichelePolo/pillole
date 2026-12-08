@@ -22,6 +22,8 @@ image_subjects:
   - en:Habeas corpus
   - it:Habeas corpus
 image_miss: "voce senza immagine libera: en:Habeas corpus, e voce senza immagine libera: it:Habeas corpus · voce senza immagine libera: it:Habeas corpus, e voce senza immagine libera: en:Habeas corpus"
+deep: Un fermo di dodici ore, disposto senza un giudice e sulla base di criteri fissati da un funzionario di polizia, sposta il controllo dal fatto alla persona. Con questo meccanismo viene meno il principio per cui si è perseguiti solo dopo aver commesso un reato, e l'habeas corpus perde il suo presidio. La conseguenza è un diritto penale che agisce prima del fatto.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:36.009Z

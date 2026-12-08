@@ -22,6 +22,8 @@ image_subjects:
   - en:Ibn Bajjah
   - it:Forma (filosofia)
   - en:Hylomorphism
+deep: "Se le forme si distribuiscono secondo la distanza dalla materia, la gerarchia non è solo un ordine di classificazione ma un percorso: più una forma è lontana dalla materia, più è vicina all'intelletto. Ogni forma agisce come motore, quindi la conoscenza umana e i processi naturali sono due tratti di una stessa salita. Il punto rimasto incerto è come l'intelletto umano si congiunga con quello attivo, e questo lascia aperta la parte più delicata del sistema."
+deep_from: idea
 image:
   key: 6889459b110d6871e5a1dbcf.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Michelangelo,_schiavo_detto_atlante_(dettaglio).jpg
   article: it:Forma (filosofia)
+  subject: Schiavo detto Atlante di Michelangelo
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.624Z

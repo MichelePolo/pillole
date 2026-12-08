@@ -27,6 +27,8 @@ image_subjects:
   - en:Quantization (signal processing)
   - en:Transformer (deep learning architecture)
   - it:Rete neurale artificiale
+deep: "Ridurre la precisione numerica dei transformer non fa perdere lo stesso tipo di informazione ovunque: le attivazioni, con intervalli ampi e valori anomali, reggono male questo passaggio. Il problema cresce con la dimensione del modello, perché compaiono feature di magnitudo molto superiore alle altre. Per questo i metodi efficaci trattano separatamente pesi e attivazioni, oppure spostano parte della difficoltà dalle attivazioni verso i pesi, dove si presenta in forma diversa."
+deep_from: idea
 image:
   key: 7cbbdfc990dc740a46a6fe81.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   license: CC BY 3.0
   page: https://commons.wikimedia.org/wiki/File:Quantization_error.png
   article: en:Quantization (signal processing)
+  subject: Errore di quantizzazione
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.321Z

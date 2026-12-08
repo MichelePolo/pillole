@@ -25,6 +25,8 @@ image_subjects:
   - en:Engraving
   - en:Metropolitan Museum of Art
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Mostrare un uccello che guarda dritto negli occhi dello spettatore fa entrare il pubblico nella scena, e questo cambia il senso del genere. Le illustrazioni naturalistiche dovevano soltanto descrivere; queste figure si rivolgono a chi osserva e giocano con altri animali come in una commedia. Ne deriva che la natura, anche nelle stampe dedicate all'osservazione, era già filtrata da convenzioni e da un gusto condiviso da chi comprava e guardava.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-29T10:33:24.204Z

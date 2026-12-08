@@ -24,6 +24,8 @@ image_subjects:
   - en:Neural algorithmic reasoning
   - en:Petar Veličković
 image_miss: "voce inesistente: en:Neural algorithmic reasoning · voce inesistente: en:Petar Veličković"
+deep: "Se la struttura della rete ricalca i passaggi che l'algoritmo richiede, la rete ha bisogno di meno esempi per arrivare a un errore basso sui dati di validazione. La conseguenza pratica è che la scelta dell'architettura non è un dettaglio di ottimizzazione: decide quanti dati servono e quanto l'apprendimento si estende oltre gli esempi visti. Confrontare due architetture sullo stesso problema significa quindi confrontare quanto ciascuna somiglia alla procedura giusta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.673Z

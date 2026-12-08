@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Unione Sovietica
   - en:Soviet Union
+deep: Il rifiuto iniziale della moda mostra come un'ideologia possa costruire un divieto su una categoria, la borghesia, più che su un oggetto concreto. Quando il potere ha visto un'utilità nelle case di moda, quella stessa categoria è scivolata via e lo stile è diventato uno strumento di identità nazionale. Il caso insegna che una condanna ideologica dipende dal bisogno del momento, e può cambiare senza che cambi la dottrina dichiarata.
+deep_from: idea
 image:
   key: e4adf0d851c67b0d62aba644.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg
   article: it:Unione Sovietica
   bg: "#cc0000"
+  subject: Bandiera dell'Unione Sovietica
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.379Z

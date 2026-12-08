@@ -23,6 +23,8 @@ image_subjects:
   - en:Solvency II
   - it:Assicurazione
 image_miss: "voce inesistente: it:Solvibilità II · voce senza immagine libera: en:Solvency II, e voce senza immagine libera: it:Solvency II · voce senza immagine libera: it:Assicurazione, e licenza non ammessa (No restrictions): Coast_review_(1910)_(14760820941).jpg"
+deep: Il capitale che le assicurazioni devono immobilizzare non può produrre utili, quindi pesa come un costo nascosto nei conti. Modificare il requisito per una categoria di titoli sposta la convenienza tra un investimento e l'altro, anche se i rendimenti restano uguali. La scelta di portafoglio, in questa prospettiva, dipende dalla normativa almeno quanto dalle attese di guadagno.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.591Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:Stampa a caratteri mobili
   - en:Movable type
+deep: La forza della tecnica sta nel poter riutilizzare le lettere. Una matrice di legno serviva una sola pagina e spesso si rompeva; con caratteri separati le stesse lettere componevano testi diversi. Testo e supporto diventano così distinti, e cambiare contenuto non richiede una nuova matrice. È questa separazione a spiegare la rapidità con cui la tecnica si diffuse in Europa.
+deep_from: idea
 image:
   key: 704c45b768dae1ec033c6f01.webp
   w: 754
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png
   article: it:Stampa a caratteri mobili
+  subject: Officina tipografica del Cinquecento
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:43:20.126Z

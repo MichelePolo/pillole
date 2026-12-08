@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Seung Sahn
   - en:Bodhisattva
+deep: Il racconto su Seung Sahn mostra come un'azione buona possa avere un secondo fine, spesso invisibile a chi la compie. Tenere il conto dei propri meriti è già un segno che il servire risponde anche a un bisogno personale. Quando l'aiuto diventa fare al posto degli altri, si toglie loro il potere di agire, anche se le intenzioni restano generose. Per questo verificare il motivo del proprio servizio non è un gesto di modestia, ma una condizione perché l'aiuto resti utile.
+deep_from: idea
 image:
   key: d5cc2f1defe422ed40e53669.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.52
     y: 0.28
+  subject: Rilievo di bodhisattva a Plaosan
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.213Z

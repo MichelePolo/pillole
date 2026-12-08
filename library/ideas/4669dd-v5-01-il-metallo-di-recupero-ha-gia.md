@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - en:Scrap metal
   - en:Bihać
+deep: "Il lavoro di recupero lascia tracce sul supporto prima ancora che l'artista inizi. Sapere come si separa un metallo, quanto pesa e che cosa costa trasportarlo significa conoscere la lamiera come materia con una biografia economica. Per questo la scelta di dipingere su un oggetto recuperato non è solo estetica: il quadro eredita un percorso di scambi e di competenze che la superficie dipinta non cancella."
+deep_from: idea
 image:
   key: 0cdcf9d37da7cd399fafbf15.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Allegheny_Ludlum_Steel_Corp_Scrap_Piles.jpg
   article: en:Scrap
+  subject: Cumuli di rottami metallici
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.278Z

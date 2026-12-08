@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:School meal
   - en:Food policy
+deep: Le scelte alimentari di una persona avvengono dentro regole, prezzi e salari che nessun individuo controlla. Questo sposta la responsabilità della qualità del cibo dal singolo consumatore alle decisioni pubbliche. Un sussidio rivisto o una mensa scolastica gratuita incidono su tutti allo stesso modo, senza dipendere dalla virtù di chi compra. Il cibo diventa così oggetto di una scelta collettiva, con ricadute che vanno oltre il gusto personale.
+deep_from: idea
 image:
   key: aac5060735822663f072816e.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.42
     y: 0.22
+  subject: Pranzo scolastico con hamburger
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.008Z

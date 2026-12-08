@@ -25,6 +25,8 @@ image_subjects:
   - it:Intelligenza
   - en:Chicken (animal)
 image_miss: "tolta in revisione: non pertinente o troppo generica"
+deep: Se l'intelligenza si misura dalla capacità di agire bene in situazioni nuove, il confronto con la mente umana smette di essere una gara con un solo traguardo. Un animale che evita un ostacolo e un software che suggerisce un libro rientrano nella stessa definizione, pur operando in modi diversi. La conseguenza è che la paura di un'IA che ci imiti perde il suo appiglio, perché imitare non è il criterio.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.571Z

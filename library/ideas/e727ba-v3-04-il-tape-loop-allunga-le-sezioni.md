@@ -22,6 +22,8 @@ image_subjects:
   - it:Rebel Without a Pause
   - it:Tape loop
   - it:Registratore a nastro
+deep: "Il tape loop obbliga a pensare la lunghezza come una questione di spazio fisico: più nastro serve, più il frammento si estende. Ogni taglio e ogni giunta diventano scelte che si sentono subito nel ritmo. Il digitale ha tolto la fatica, ma ha lasciato intatta la logica del ripetere un frammento per costruire tensione. Chi usa un campionatore oggi eredita quindi un gesto nato con il nastro."
+deep_from: idea
 image:
   key: e8aa4fb7bb78b3e6ea03f36a.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: CC BY-SA 2.0
   page: https://commons.wikimedia.org/wiki/File:Roland_RE-101_Space_Echo_-_looped_tape.jpg
   article: it:Tape loop
+  subject: Nastro a loop del Roland RE-101
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-08T09:06:54.770Z

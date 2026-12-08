@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Richard Hamming
   - it:Carl Friedrich Gauss
+deep: Se la qualità di un lavoro dipende in gran parte da quale problema si sceglie, la cura va messa a monte, prima ancora che nella stesura. Un risultato ben eseguito su una questione marginale resta marginale, e una pubblicazione frettolosa su una questione importante ne sciupa il peso. Per questo conta meno la quantità di ciò che esce che la maturità di ciò che viene consegnato al lettore.
+deep_from: idea
 image:
   key: a077efc59889fcc462c89d8e.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.56
     y: 0.49
+  subject: Carl Friedrich Gauss
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.623Z

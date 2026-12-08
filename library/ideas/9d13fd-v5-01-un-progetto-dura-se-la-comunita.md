@@ -23,6 +23,8 @@ image_subjects:
   - it:Pozzo
   - it:Benin
   - en:Benin
+deep: "Un pozzo funziona finché qualcuno lo tiene in efficienza, e questo qualcuno è chi lo usa ogni giorno. Affidare la manutenzione alla comunità cambia il rapporto con l'opera: non è un regalo da custodire, ma una cosa propria. Per questo chi progetta interventi del genere deve decidere con la comunità fin dall'inizio cosa gestire e come, perché una struttura imposta dall'esterno rischia di restare senza cura appena finisce l'aiuto."
+deep_from: idea
 image:
   key: ef8c2297c887dfe1d19b102f.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Paul_Signac_Femmes_au_puits_1892.jpg
   article: it:Pozzo
+  subject: Donne al pozzo di Paul Signac
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:10:12.149Z

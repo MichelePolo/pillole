@@ -2223,3 +2223,6 @@
 {"at":"2026-12-07T11:42:58.671Z","kind":"dedup","source":"ebc73787cbe5","model":"claude-haiku-5-5","checked":6,"duplicates":[],"input_tokens":8726,"output_tokens":641,"usd":0.0011930999999999999}
 {"at":"2026-12-07T11:43:01.992Z","kind":"dedup","source":"ee5cc03e85b5","model":"claude-haiku-5-5","checked":5,"duplicates":[],"input_tokens":7921,"output_tokens":531,"usd":0.0010576}
 {"at":"2026-12-07T11:43:05.617Z","kind":"dedup","source":"f1fff0683476","model":"claude-haiku-5-5","checked":4,"duplicates":[],"input_tokens":6540,"output_tokens":467,"usd":0.0008875}
+{"at":"2026-12-07T22:02:19.830Z","kind":"deep","model":"claude-haiku-5-5","ideas":3014,"input_tokens":1065673,"output_tokens":1906821,"usd":2.6499445}
+{"at":"2026-12-07T22:03:18.120Z","kind":"deep","model":"claude-haiku-5-5","ideas":8,"input_tokens":2946,"output_tokens":7520,"usd":0.0040546}
+{"at":"2026-12-07T22:06:17.012Z","kind":"deep","model":"claude-haiku-5-5","ideas":45,"input_tokens":16472,"output_tokens":42658,"usd":0.022976200000000002}

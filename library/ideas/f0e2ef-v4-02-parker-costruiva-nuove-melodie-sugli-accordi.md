@@ -23,6 +23,8 @@ image_subjects:
   - it:Charlie Parker
   - en:Contrafact
   - it:Bebop
+deep: "Un brano jazz si può ascoltare come una melodia da cantare, oppure come una successione di accordi da riempire con una melodia nuova. Nel contrafact conta la seconda cosa: la struttura armonica è il materiale condiviso, e chi la usa firma la melodia. Per questo la stessa griglia armonica può dare origine a melodie molto diverse tra loro, pur restando riconoscibile come base comune."
+deep_from: idea
 image:
   key: af46b080ffd8e74651ac9442.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.5
     y: 0.33
+  subject: Charlie Parker
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.959Z

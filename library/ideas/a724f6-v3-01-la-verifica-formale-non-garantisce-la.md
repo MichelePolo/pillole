@@ -24,6 +24,8 @@ image_subjects:
   - en:Lean (proof assistant)
   - it:Dimostrazione matematica
   - en:Automated theorem proving
+deep: "Un risultato può passare ogni controllo formale restando opaco. Il caso citato mostra la distanza: la traduzione in Lean di una prova generata da un modello non coincideva con l'enunciato in linguaggio naturale, e trovare lo scarto ha richiesto settimane di lavoro umano. Secondo la filosofa citata, il valore sta nella struttura che mostra perché il risultato è vero, e quella struttura non arriva in automatico."
+deep_from: idea
 image:
   key: 6196585deb6f771ba95fb6c8.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
   article: en:Lean (proof assistant)
+  subject: Logo di Lean
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.529Z

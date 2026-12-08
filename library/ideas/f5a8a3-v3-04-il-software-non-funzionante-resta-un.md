@@ -22,6 +22,8 @@ quiz:
   a: Il software personale è accettabile se chi lo usa conosce i suoi limiti; un prodotto commerciale o una dichiarazione che il problema è risolto, con software difettoso, non lo è.
 image_subjects:
   - it:Bug (informatica)
+deep: La distinzione tra software personale e prodotto commerciale cambia il peso dell'errore. Chi scrive un programma per uso proprio conosce i suoi limiti e può tollerarli; chi lo vende o lo presenta come risolto a tutti non può farlo. Dichiarare chiuso un problema davanti a software che non funziona significa giudicare male la situazione. Per misurare servono indicatori concreti, come conversioni, abbandoni e soddisfazione degli utenti.
+deep_from: idea
 image:
   key: 42f7759962b41ef232e1be90.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg
   article: it:Bug
+  subject: La prima falena trovata nel Mark II
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.510Z

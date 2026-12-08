@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Catasto
   - en:Cadastre
+deep: Tra i rimedi che Granata giudica praticabili subito c'è un criterio che guarda all'uso effettivo di uno spazio, non solo a come è registrato al catasto. Se nel tempo un immobile funziona prevalentemente come alloggio turistico, la sua classificazione dovrebbe seguire questa realtà, e un appartamento non potrebbe restare formalmente una casa. Si tratta di uno strumento di regolazione che risponde direttamente agli effetti degli affitti brevi.
+deep_from: idea
 image:
   key: f4c4b4507913329c662ca572.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:FR_schloss_kinsky.jpg
   article: en:Cadastre
+  subject: Area del Castello Kinsky a Freistadt
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-03T00:37:50.172Z

@@ -25,6 +25,8 @@ image_subjects:
   - en:Distributed computing
   - en:Large language model
 image_miss: "voce senza immagine libera: en:Pipeline (computing) · voce senza immagine libera: en:Distributed computing, e voce senza immagine libera: it:Calcolo distribuito · en:Large language model: immagine già usata da 71 idee"
+deep: "Distribuire i layer su due macchine serve a far girare un modello troppo grande per una sola: ogni macchina tiene in memoria la sua metà, e tra le due passano solo le attivazioni. Il micro-batching accelera il prefill, ma il decoding no, perché ogni token attende che entrambe completino la propria parte. Il vantaggio è quindi di memoria, non di velocità nella generazione."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T00:05:05.562Z

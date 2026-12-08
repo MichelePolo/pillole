@@ -24,6 +24,8 @@ image_subjects:
   - en:Social learning
   - it:Apprendimento
   - en:Social learning theory
+deep: Un gruppo che copia le soluzioni altrui risparmia tempo, ma se nessuno sperimenta più nulla le novità smettono di arrivare. Il paradosso di Rogers nasce proprio da questa tensione tra copiare e inventare. Scegliere con cura da chi, quando e in quale ambito imparare appare come una risposta possibile, ma gli studiosi non concordano ancora sulla sua efficacia.
+deep_from: idea
 image:
   key: 249ad7dbd7c66ff1cc508f8a.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.5
     y: 0.51
+  subject: Studenti in un campo universitario
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-21T09:56:48.112Z

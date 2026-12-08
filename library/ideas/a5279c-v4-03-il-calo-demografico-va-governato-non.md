@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Scuola primaria
   - it:Istruzione in Italia
+deep: Lasciare che il bilancio segua il numero degli studenti è una scelta che somiglia a un non scegliere, perché le risorse finiscono dove capita. Casalone e Checchi, secondo il testo, la considerano una forma di subire il calo. Governarlo significa stabilire prima, con criteri espliciti, se i margini liberati vanno in altri settori o restano nella scuola. Su questo le preferenze politiche possono divergere molto.
+deep_from: idea
 image:
   key: 7bb7de3ca4b29e249754202b.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Czciesz_podstawowka_565.jpg
   article: it:Scuola primaria
+  subject: Scuola primaria di Český Těšín
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.997Z

@@ -20,6 +20,8 @@ quiz:
   a: Quello prestazionale fissa il risultato da raggiungere, mentre quello prescrittivo impone il modo in cui ottenerlo.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: "Sostituire la lista di divieti con un traguardo chiaro cambia il rapporto tra chi decide e chi progetta: il tecnico non riceve più una procedura da eseguire, ma un obiettivo da dimostrare. Un sindaco che sceglie tra la palestra e l'argine ha bisogno di questa chiarezza per ordinare le urgenze. Senza un obiettivo esplicito, la verifica finale non avrebbe nulla su cui misurarsi."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-09T09:56:12.665Z

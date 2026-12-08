@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - en:Floating-point arithmetic
   - en:Sine
+deep: Il problema non nasce da un errore grave, ma da differenze che in una pagina statica sarebbero invisibili. Le funzioni seno e coseno, diverse tra browser, bastano a far divergere due partite che dovrebbero coincidere. La conseguenza è che la riproducibilità di una simulazione dipende dai dettagli dell'implementazione matematica, non solo dal codice del gioco. Sostituire quelle funzioni con versioni proprie elimina la variabile e rende il calcolo uguale ovunque.
+deep_from: idea
 image:
   key: 3a4529d4debcd04f7c4d9f43.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Z3_Deutsches_Museum.JPG
   article: en:Floating-point arithmetic
+  subject: Replica dello Zuse Z3
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T07:14:27.459Z

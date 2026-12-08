@@ -22,6 +22,8 @@ image_subjects:
   - it:Emissioni di gas serra
   - it:Riscaldamento globale
 image_miss: "voce inesistente: it:Emissioni di gas serra · it:Riscaldamento globale: immagine già usata da un'idea della stessa fonte"
+deep: "Una cifra come 0,1°C sembra piccola, ma mostra che il ritardo ha un effetto preciso sul massimo di temperatura. Chi rinvia perché la soluzione costa o è incerta non cancella il costo, lo sposta: quel massimo più alto andrà poi riassorbito, con tempi e sforzi che non tornano indietro facilmente."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-10T10:33:53.443Z

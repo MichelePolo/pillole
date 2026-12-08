@@ -26,6 +26,8 @@ image_subjects:
   - en:Digg
   - en:Craigslist
   - it:Moderazione
+deep: La responsabilità di una persona può valere più di molti strumenti automatici, quando la scala lo consente. Chi legge i messaggi, decide e risponde delle conseguenze ha un vincolo che un algoritmo non sente. Il caso di Digg, dove un moderatore contrastava le manipolazioni meglio di sistemi complessi, e quello di Craigslist, con un fondatore che inseguiva gli spammer, vanno letti in questo senso. Non si tratta di preferire il piccolo in sé.
+deep_from: idea
 image:
   key: a09d0a4aa241f881aaa217fe.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Digg_logo_2025.svg
   article: en:Digg
+  subject: Logo di Digg
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-11T10:12:51.285Z

@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - it:NP-completo
   - en:NP-completeness
+deep: "Un problema NP-completo funziona come una porta d'accesso a tutta la classe: ogni problema di NP si traduce in lui in modo efficiente. Da questo segue che un solo algoritmo veloce per uno di essi darebbe un metodo veloce per tutti gli altri. Il peso attribuito a 3-SAT deriva proprio da questo, non da una sua particolarità interna. La forza del legame sta nelle traduzioni, che conservano la struttura del problema e permettono di trasferire un risultato da un caso all'altro."
+deep_from: idea
 image:
   key: 92e8a579d36a4ab2944485e2.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:P_np_np-complete_np-hard.svg
   article: it:NP-completo
   bg: "#ffffff"
+  subject: Classi P, NP, NP-completi e NP-difficili
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.263Z

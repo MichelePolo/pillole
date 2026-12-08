@@ -24,6 +24,8 @@ image_subjects:
   - it:André Weil
   - it:Harald Bohr
 image_miss: "immagine troppo piccola (152 px): LaurentSchwartz.jpg · immagine troppo piccola (272 px): Weil.jpg · voce senza immagine libera: it:Harald Bohr, e voce senza immagine libera: en:Harald Bohr"
+deep: Quando a orientare il voto è chi coordina il comitato, il risultato dipende anche da come vengono scelti e presentati i pareri ai colleghi. L'episodio del 1950, con Schwartz preferito a Weil, mostra che una candidatura può prevalere senza essere la più brillante agli occhi di tutti. Il premio riflette quindi anche rapporti di forza interni, e non solo il merito dei candidati.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-11-30T11:45:29.896Z

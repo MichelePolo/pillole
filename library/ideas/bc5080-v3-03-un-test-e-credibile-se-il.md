@@ -27,6 +27,8 @@ image_subjects:
   - en:Messier 87
   - it:Buco nero
 image_miss: "it:Event Horizon Telescope: immagine già usata da un'idea della stessa fonte · en:Messier 87: immagine già usata da un'idea della stessa fonte · it:Buco nero: immagine già usata da 8 idee"
+deep: "La credibilità di un risultato dipende anche da quanto il metodo fosse libero di sbagliare. Se la procedura non ha mai incontrato la risposta attesa e non è stata ritoccata dopo aver visto i dati reali, la concordanza con la teoria pesa di più. Verificare prima su dati simulati rafforza la stessa garanzia: un errore nel metodo emerge prima che possa passare per una scoperta."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.268Z

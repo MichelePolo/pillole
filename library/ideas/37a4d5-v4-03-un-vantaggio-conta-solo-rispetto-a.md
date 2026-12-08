@@ -21,6 +21,8 @@ image_subjects:
   - en:Clinical trial
   - it:Sperimentazione clinica
   - en:Randomized controlled trial
+deep: "Un risultato positivo non vale da solo: conta il termine di paragone, e quando il gruppo di controllo è fragile il vantaggio misurato dice meno della terapia che della debolezza del confronto. Pazienti che non avevano iniziato la cura, combinazioni non confermate e cicli più brevi del consueto rendono il confronto instabile. Ne deriva una regola pratica: prima di estendere un esito a pazienti e trattamenti diversi, bisogna verificare quanto fosse solido il punto di partenza."
+deep_from: idea
 image:
   key: 3714b475c370067654c47a9a.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY 2.0
   page: https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg
   article: en:Clinical trial
+  subject: Partecipante a uno studio clinico
+  subject_by: model
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-01T19:28:32.321Z

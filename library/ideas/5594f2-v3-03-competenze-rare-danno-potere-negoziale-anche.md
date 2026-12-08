@@ -20,6 +20,8 @@ quiz:
   a: Perché le loro abilità erano rare e difficili da sostituire, quindi chi li sfruttava ne aveva bisogno.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Una competenza rara dà potere anche a chi non è libero. I subacquei di origine africana, molto più abili dei marinai europei nel nuoto e nell'immersione, recuperavano in fretta metallo prezioso dai relitti. Questo garantiva loro trattamenti migliori della maggior parte degli schiavizzati e talvolta una quota di ciò che recuperavano. Il potere nasce dalla scarsità del sapere, non dalla giustizia del sistema.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-27T10:59:27.031Z

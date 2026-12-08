@@ -22,6 +22,8 @@ image_subjects:
   - it:Charles Sanders Peirce
   - en:Inquiry
 image_miss: "it:Charles Sanders Peirce: immagine già usata da un'idea della stessa fonte · voce senza immagine libera: en:Inquiry, e voce senza immagine libera: it:Inchiesta"
+deep: "Vietare di indagare ciò che si sa sembra ovvio, ma la formula cambia molto a seconda di cosa si intende vietare: l'atto di indagare, lo stato di chi si interroga o il gesto di domandare. Sono tre oggetti diversi, e una norma valida per uno può non valere per gli altri. Chi sostiene che indagine e atteggiamento interrogativo non coincidano sempre deve dire quale delle tre versioni difende."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.924Z

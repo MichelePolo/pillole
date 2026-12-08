@@ -23,6 +23,8 @@ quiz:
 image_subjects:
   - en:Single-cell sequencing
 image_miss: "voce senza immagine libera: en:Single-cell sequencing"
+deep: "Un esperimento di sequenziamento a singola cellula si traduce in una matrice: ogni riga è una cellula con un codice unico, ogni colonna è un gene, e ogni valore indica quanto RNA di quel gene è prodotto in quella cellula. Questa struttura semplice è il punto di partenza di quasi tutte le analisi successive, comprese quelle che usano il deep learning."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-07T08:54:21.461Z

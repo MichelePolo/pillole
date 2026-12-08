@@ -24,6 +24,8 @@ image_subjects:
   - en:Acetyl-CoA
   - en:Citric acid cycle
   - en:Hydrothermal vent
+deep: "Se la chimica di base bastava a produrre formiato, acetato e piruvato, le prime reazioni non richiedevano proteine già pronte. La conseguenza è che l'ambiente di partenza si allarga: accanto ai vulcani sottomarini diventa plausibile una pozza tiepida. Anche la sequenza di molecole imparentate con quelle delle cellule attuali può nascere senza enzimi, e questo sposta il problema dall'origine degli enzimi a quello dell'origine delle condizioni."
+deep_from: idea
 image:
   key: f9750188feb8e764d17cd06e.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Acetyl-CoA-2D_colored.svg
   article: en:Acetyl-CoA
+  subject: Struttura dell'acetil-coenzima A
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.360Z

@@ -22,6 +22,8 @@ image_subjects:
   - it:Cometa
   - it:Cometa di Encke
   - it:Sistema solare
+deep: "Il dato di partenza è la datazione: i nuclei si sono formati insieme al disco da cui è nato il Sistema solare. Questo fa di una cometa un oggetto che non ha subito la fusione e il rimescolamento dei pianeti, e quindi conserva una traccia delle condizioni iniziali. Ma la stessa vicinanza al Sole che rende interessanti le comete le consuma, e quindi lo studio deve tenere insieme la memoria e la perdita."
+deep_from: idea
 image:
   key: c8f18c1f7e720dc8266b7920.webp
   w: 410
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Comet_Diagram_text_stripped.png
   article: it:Cometa
   bg: "#000000"
+  subject: Schema di una cometa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.090Z

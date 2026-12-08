@@ -24,6 +24,8 @@ image_subjects:
   - it:Vladimir Jankélévitch
   - it:Maurice Merleau-Ponty
   - it:Musica
+deep: "La musica non si limita a offrire alla filosofia un oggetto da analizzare: può essere un modo di ragionare sul mondo. Il rapporto tra le due discipline non segue uno schema fisso di opposizione o di sintesi, e questo rende difficile ridurre l'arte a illustrazione di un'idea già formata. Nella creazione artistica la crisi della ragione universale appare con particolare evidenza, quindi l'ascolto diventa anche un esercizio di conoscenza."
+deep_from: idea
 image:
   key: dfc7ec4a0c5ac104ff3af51a.webp
   w: 463
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.63
     y: 0.28
+  subject: Maurice Merleau-Ponty
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.112Z

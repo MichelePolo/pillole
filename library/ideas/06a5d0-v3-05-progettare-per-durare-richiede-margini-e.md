@@ -23,6 +23,8 @@ image_subjects:
   - en:Voyager 1
   - en:Voyager program
   - en:Redundancy (engineering)
+deep: "La ridondanza sembra una garanzia, ma ha una durata: ogni copia di riserva può guastarsi a sua volta, e prima o poi finisce. Per questo un progetto robusto non basta a tenere in vita un sistema complesso per decenni. Conta anche la capacità di individuare il problema e spostare le funzioni su ciò che resta, un'attività che si svolge nel tempo e non solo al momento del lancio. La durata dipende così dall'uso successivo."
+deep_from: idea
 image:
   key: a344a90b2953273a204ba492.webp
   w: 757
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 2.0 de
   page: https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg
   article: en:Redundancy (engineering)
+  subject: Alimentatore ridondante per PC
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.394Z

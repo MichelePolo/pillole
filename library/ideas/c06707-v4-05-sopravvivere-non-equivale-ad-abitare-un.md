@@ -24,6 +24,8 @@ image_subjects:
   - it:Tardigrado
   - it:Marte (pianeta)
 image_miss: "it:Tardigrado: immagine già usata da un'idea della stessa fonte · licenza non ammessa (CC BY-SA 3.0 igo): OSIRIS_Mars_true_color.jpg"
+deep: Sopravvivere in dormienza e riprendere a vivere sono due prove distinte. Un organismo che resta fermo per secoli deve poi trovare condizioni adatte a crescere e a riprodursi, e il fatto di non essersi deteriorato non garantisce nulla di questo. Chi legge una notizia su un organismo che resiste a lungo dovrebbe quindi distinguere tra il tempo di attesa e la possibilità di insediarsi davvero.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.246Z

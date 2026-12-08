@@ -23,6 +23,8 @@ image_subjects:
   - en:Limit of a function
   - en:Calculus
 image_miss: "voce senza immagine libera: it:Calcolo infinitesimale, e voce senza immagine libera: en:Calculus · voce senza immagine libera: en:Limit of a function, e voce senza immagine libera: it:Limite di una funzione · voce senza immagine libera: en:Calculus, e voce senza immagine libera: it:Calcolo infinitesimale"
+deep: "Il calcolo differenziale e il limite, che a scuola sembrano punti fermi, sono stati, anche per persone di buona cultura scientifica, una materia ancora in costruzione. Chi oggi legge una definizione chiara vede il risultato di un lavoro che ha richiesto tempo. Questo sposta il modo di giudicare la difficoltà di un'idea: la sua semplicità attuale non dice quanto sia costata."
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.859Z

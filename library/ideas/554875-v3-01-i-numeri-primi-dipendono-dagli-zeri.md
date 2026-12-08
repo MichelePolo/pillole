@@ -21,6 +21,8 @@ image_subjects:
   - it:Ipotesi di Riemann
   - en:Riemann hypothesis
   - it:Bernhard Riemann
+deep: "Lo studio dei numeri primi passa per una funzione che, a prima vista, non ha nulla a che fare con la divisibilità. Il legame si vede dalle oscillazioni: quanto i primi si scostano dal loro andamento medio dipende da dove si trovano gli zeri di zeta. Di conseguenza un risultato sugli zeri è anche un risultato sui primi, e l'ipotesi che allinea tutti gli zeri non banali su una retta diventa il punto in cui si concentra la comprensione di quella distribuzione."
+deep_from: idea
 image:
   key: 92e1199be12e80585353f371.webp
   w: 800
@@ -30,6 +32,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:PrimeDuality.svg
   article: it:Ipotesi di Riemann
   bg: "#ffffff"
+  subject: Numeri primi e zeri zeta
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-22T09:53:05.471Z

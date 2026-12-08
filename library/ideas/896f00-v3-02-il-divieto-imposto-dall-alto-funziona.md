@@ -20,6 +20,8 @@ quiz:
   a: Perché diventa una norma sociale tra pari, riducendo il bisogno del bambino di avere il dispositivo e favorendo la socialità reale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un divieto calato dall'alto chiede obbedienza senza spiegare nulla, e chi lo subisce tende a cercare il modo di aggirarlo. Il limite regge quando diventa norma del gruppo dei pari, perché il bambino smette di sentire il possesso del dispositivo come requisito per stare con gli altri. Il dialogo con i genitori, in questa prospettiva, passa per accordi presi insieme a chi vive lo stesso territorio, non per una regola solitaria.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-06T09:31:46.943Z

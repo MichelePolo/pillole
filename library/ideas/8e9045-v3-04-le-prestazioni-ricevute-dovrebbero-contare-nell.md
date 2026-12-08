@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Indicatore della situazione economica equivalente
   - it:Istituto nazionale della previdenza sociale
+deep: Oggi molti benefici, come le agevolazioni universitarie, le riduzioni tariffarie o il bonus nido, restano fuori dal calcolo, e l'indicatore finisce per sottostimare il sostegno che una famiglia riceve. Includerli significherebbe far comparire nel valore le risorse effettivamente ottenute. Il passaggio richiederebbe soprattutto che le amministrazioni comunichino all'Inps i benefici assegnati.
+deep_from: idea
 image:
   key: 52d97f0ac402f72676b36f2d.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:INPS_logo_2023.svg
   article: it:Istituto Nazionale della Previdenza Sociale
+  subject: Logo dell'INPS
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.007Z

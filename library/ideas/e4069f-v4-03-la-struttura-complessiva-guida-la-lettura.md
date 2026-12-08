@@ -20,6 +20,8 @@ quiz:
   a: Perché offre pause e parti in cui il lettore può fermarsi e assimilare ciò che ha letto, come i movimenti di un brano musicale.
 image_subjects: []
 image_miss: nessun soggetto adatto
+deep: Un romanzo diviso in parti offre al lettore pause e un ritmo, come i movimenti di una composizione musicale. Quando manca un disegno d'insieme, anche le pagine riuscite non bastano, perché il difetto sta nel rapporto tra le parti e non nella frase. Per questo un libro può avere una pagina splendida ed essere comunque squilibrato nel suo complesso.
+deep_from: idea
 prompt_version: v4
 model: claude-haiku-5-5
 created: 2026-12-06T08:01:51.438Z

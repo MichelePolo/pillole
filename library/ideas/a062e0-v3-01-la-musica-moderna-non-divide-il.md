@@ -25,6 +25,8 @@ image_subjects:
   - it:Arnold Schönberg
   - it:Claude Debussy
   - it:Igor Stravinsky
+deep: Dividere la musica in innovatori e conservatori regge poco se si guarda a Schönberg, Debussy e Stravinsky, che hanno preso strade molto diverse. Il confine non passa tra chi ha abbandonato la tonalità e chi l'ha tenuta, perché anche la tradizione può diventare materiale per sperimentare. Il rischio di queste etichette è far sembrare il Novecento una sfida tra due schieramenti, mentre le scelte dei compositori furono più varie e intrecciate.
+deep_from: idea
 image:
   key: 04a103c284f241f05a393a87.webp
   w: 800
@@ -36,6 +38,8 @@ image:
   focus:
     x: 0.53
     y: 0.34
+  subject: Claude Debussy
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:20.111Z

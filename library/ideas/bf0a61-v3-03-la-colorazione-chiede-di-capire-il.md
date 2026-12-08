@@ -20,14 +20,9 @@ quiz:
   a: Perché un oggetto può avere più colori plausibili, cioè il problema è multimodale, e una distribuzione gestisce meglio questa ambiguità.
 image_subjects:
   - en:Image colorization
-image:
-  key: 6699f91608a40245fb1286c1.webp
-  w: 800
-  h: 466
-  credit: Film directed by Monta Bell, photograph by Barbara Flueckiger
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Lights_of_Old_Broadway_(1925)_Handschiegl_color.jpg
-  article: en:Film colorization
+deep: Colorare un'immagine in scala di grigi obbliga il modello a sapere che cosa rappresenta ogni zona, perché la sola luminosità non basta a stabilire la tinta. Un oggetto può avere più colori plausibili, e predire un singolo valore con errore quadratico costringe a scegliere una risposta che può non esistere. Predire una distribuzione su colori discretizzati, con la cross-entropia, tiene conto di questa pluralità.
+deep_from: idea
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.172Z

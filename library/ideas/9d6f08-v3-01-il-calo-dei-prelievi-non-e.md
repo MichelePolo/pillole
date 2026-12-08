@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Acqua potabile
   - it:Siccità
+deep: "Un numero che scende può essere letto in due modi opposti, e qui conta quale delle due letture si sceglie. Se l'acqua prelevata cala perché le falde non si ricaricano, il dato misura ciò che resta da prelevare, non ciò che si risparmia. Il rischio è confondere un sintomo con una prestazione: chi osserva solo il consumo registrato non vede la scarsità che lo produce."
+deep_from: idea
 image:
   key: 327ae2879073920b8e6ece31.webp
   w: 656
@@ -29,6 +31,8 @@ image:
   license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Mappa_siccit%C3%A0_gennaio_2024.jpg
   article: it:Siccità
+  subject: Mappa della siccità in Europa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-24T12:37:02.358Z

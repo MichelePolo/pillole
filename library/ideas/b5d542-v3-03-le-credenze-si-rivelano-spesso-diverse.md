@@ -22,6 +22,8 @@ image_subjects:
   - it:Introspezione
   - en:Introspection
 image_miss: "voce senza immagine libera: it:Introspezione, e voce senza immagine libera: en:Introspection · voce senza immagine libera: en:Introspection, e voce senza immagine libera: it:Introspezione"
+deep: Quando spieghiamo una scelta, il resoconto può sembrare plausibile senza corrispondere alle cause reali. Nell'esperimento descritto, prodotti identici venivano preferiti per una presunta qualità, mentre a pesare era la posizione sullo scaffale. Nisbett e Wilson concludono che l'accesso introspettivo non basta a produrre resoconti affidabili. Wilson precisa che il limite riguarda le cause inconsce delle decisioni, non ciò che si prova in quel momento.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-17T10:51:32.366Z

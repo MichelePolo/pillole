@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Bertrando Spaventa
   - en:Bertrando Spaventa
+deep: La differenza è tra tollerare come rinuncia a impedire e avere uno scopo che orienta l'azione. Un'istituzione che fa della tolleranza il proprio obiettivo non ha nulla da realizzare, e lascia dunque che ogni posizione resti com'è. Il rischio concreto è che la pluralità si trasformi in assenza di direzione, come in un'accademia dove tutto è permesso e nulla viene costruito.
+deep_from: idea
 image:
   key: d85359ce8420743c9eb554a9.webp
   w: 759
@@ -32,6 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.22
+  subject: Bertrando Spaventa
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-26T11:00:57.329Z

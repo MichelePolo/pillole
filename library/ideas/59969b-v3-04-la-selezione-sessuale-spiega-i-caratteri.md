@@ -21,6 +21,8 @@ quiz:
 image_subjects:
   - it:Selezione sessuale
   - it:Pavone
+deep: Il pavone mostra che un carattere può essere costoso per la sopravvivenza e favorito lo stesso, perché il criterio è l'accoppiamento. Qui il vantaggio non dipende dalla capacità di vivere meglio, ma dal numero di partner e quindi dai discendenti. Una volta capito questo, le differenze tra maschi e femmine diventano leggibili come effetto della competizione o della scelta, non come semplice differenza di funzione.
+deep_from: idea
 image:
   key: 9d8bd32268548981f4fe188c.webp
   w: 800
@@ -29,6 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Pavo_cristatus_in_Barbados_Wildlife_Reserve_12.jpg
   article: it:Selezione sessuale
+  subject: Pavone indiano maschio in parata
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-04T09:42:25.197Z

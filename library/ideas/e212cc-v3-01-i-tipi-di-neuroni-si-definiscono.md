@@ -23,6 +23,8 @@ image_subjects:
   - en:Neuron
   - en:Transcription factor
   - en:Brain
+deep: "Un neurone che perde il suo fattore di trascrizione continua a essere una cellula nervosa, ma non assume il ruolo previsto. Questo sposta l'identità cellulare dalla forma alla regolazione genica: non basta essere neuroni per essere di un certo tipo. Perché poche regole generali producano molte forme diverse, la chiave sta nella combinazione di questi geni di controllo, che decide quali programmi funzionali si accendono."
+deep_from: idea
 image:
   key: d757e64522ef6a8d42ee7a74.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png
   article: en:Neuron
   bg: "#ffffff"
+  subject: Neurone multipolare
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-16T09:53:43.104Z

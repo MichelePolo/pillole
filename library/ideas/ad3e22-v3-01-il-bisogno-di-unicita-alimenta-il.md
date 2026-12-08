@@ -22,6 +22,8 @@ quiz:
 image_subjects:
   - it:Teoria del complotto
   - en:Conspiracy theory
+deep: Chi si sente diverso dalla massa tende a difendere una credenza come parte della propria identità, quindi una smentita pesa più di un semplice errore. L'esperimento mostra che una teoria appare più convincente quando sembra custodita da pochi. Il legame è modesto, ma aiuta a capire perché correggere queste convinzioni richieda più dei soli fatti.
+deep_from: idea
 image:
   key: 8a52a00f1144b278ddda37fa.webp
   w: 720
@@ -30,6 +32,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
   article: it:Teoria del complotto
+  subject: Occhio della Provvidenza sul dollaro
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.098Z

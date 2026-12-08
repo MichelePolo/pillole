@@ -24,6 +24,8 @@ image_subjects:
   - en:Saras Sarasvathy
   - it:Imprenditorialità
   - en:Entrepreneurship
+deep: "Scegliere un obiettivo partendo dai mezzi disponibili cambia il rapporto tra meta e risorse: come chi apre la dispensa e decide il pasto da ciò che trova, la meta nasce dal contesto. La tesi attribuita a Saras Sarasvathy va nella stessa direzione: gli imprenditori di successo, secondo lui, provano, sbagliano e poi perseverano lungo la strada che sanno percorrere. Il senso dell'idea è che la conoscenza di un obiettivo arriva spesso dopo averci lavorato, non prima di iniziare."
+deep_from: idea
 image:
   key: 576a727d92bdb58145af6796.webp
   w: 800
@@ -35,6 +37,8 @@ image:
   focus:
     x: 0.49
     y: 0.42
+  subject: Saras Sarasvathy
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-05T09:37:00.855Z

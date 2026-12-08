@@ -22,6 +22,8 @@ image_subjects:
   - en:Sufism
   - en:Ottoman Empire
   - en:Qanoon-e-Islam
+deep: Spiegare una credenza come patrimonio di un solo gruppo rischia di tagliarne la storia. Se un'idea attraversa il misticismo, la navigazione e poi l'Asia meridionale, ogni tappa lascia un segno sul suo significato, e leggerla senza queste tappe porta a fraintendere ciò che appare come semplice abitudine. Anche una pratica locale può quindi custodire un percorso più lungo di quanto la sua superficie lasci intuire.
+deep_from: idea
 image:
   key: 54642600f734e1fd340b04ac.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Munqidh_min_al-dalal_(last_page).jpg
   article: it:Sufismo
   bg: "#ffffff"
+  subject: Munqidh min al-dalal, ultima pagina
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-14T09:05:17.443Z

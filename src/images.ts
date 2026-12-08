@@ -12,7 +12,38 @@ const WIDTH = 800; // larghezza massima pubblicata
 const THUMB_WIDTH = 960; // Wikimedia arrotonda le miniature a misure standard: si chiede la prima sopra WIDTH
 const MIN_WIDTH = 320; // sotto, di solito sono loghi e icone
 const MAX_SOURCE_BYTES = 8_000_000; // le miniature PNG di dipinti e foto arrivano a qualche MB
-const MAX_BYTES = 400_000; // dopo la conversione in WebP
+const MAX_BYTES = 400_000; // dopo la conversione in WebP: oltre, l'immagine non si usa
+// Il peso a cui si punta (8 dicembre 2026, per il traffico dell'app): un'immagine che alla prima
+// codifica lo supera si ricodifica con qualità più bassa e poi più stretta, finché ci sta. Vale solo
+// per le immagini nuove: quelle già pubblicate restano come sono (scelta di Michele).
+export const TARGET_BYTES = 150_000;
+// I tentativi, dal migliore: prima si cala la qualità a piena larghezza, poi si stringe.
+export const ENCODE_STEPS: readonly { width: number; quality: number }[] = [
+  { width: WIDTH, quality: 78 },
+  { width: WIDTH, quality: 70 },
+  { width: WIDTH, quality: 62 },
+  { width: 720, quality: 62 },
+  { width: 640, quality: 62 },
+];
+
+// Un solo formato in uscita: WebP, al massimo WIDTH px, senza metadati (EXIF, GPS…). Il primo
+// tentativo di ENCODE_STEPS che sta sotto TARGET_BYTES; se nessuno ci sta, il più leggero (il
+// controllo di MAX_BYTES lo fa chi chiama).
+export async function encodeWebp(source: Uint8Array): Promise<{ bytes: Uint8Array; width: number; height: number; step: number }> {
+  let best: { bytes: Uint8Array; width: number; height: number; step: number } | null = null;
+  for (const [step, { width, quality }] of ENCODE_STEPS.entries()) {
+    const { data, info } = await sharp(source, { animated: false })
+      .rotate() // applica l'orientamento EXIF prima di toglierlo
+      .resize({ width, withoutEnlargement: true })
+      .flatten({ background: '#ffffff' }) // le trasparenze dei PNG su sfondo bianco, come le mostra Wikipedia
+      .webp({ quality, effort: 5 })
+      .toBuffer({ resolveWithObject: true });
+    const got = { bytes: new Uint8Array(data), width: info.width, height: info.height, step };
+    if (!best || got.bytes.length < best.bytes.length) best = got;
+    if (got.bytes.length <= TARGET_BYTES) return got;
+  }
+  return best!;
+}
 
 export interface ImageMeta {
   key: string; // nome del file nell'archivio: hash del contenuto + estensione
@@ -22,6 +53,10 @@ export interface ImageMeta {
   license: string; // "CC BY-SA 4.0", "Pubblico dominio"…
   page: string; // la pagina del file su Commons (o su Wikipedia)
   article: string; // la voce da cui viene, "en:Metropolis (Dix)"
+  // Il soggetto, da mostrare sopra l'immagine intera: prima il titolo della voce in italiano, se c'è
+  // (subjectOf); poi la didascalia scelta dal modello (images-captions.ts, subject_by: model).
+  subject?: string;
+  subject_by?: 'model';
   focus?: { x: number; y: number }; // il centro dei volti, da tenere nel ritaglio (images-focus.ts)
   bg?: string; // il colore del bordo uniforme (schemi, formule): l'app la mostra intera su di esso
 }
@@ -39,17 +74,80 @@ export function parseSubject(s: string | undefined): { lang: 'it' | 'en'; title:
   return m ? { lang: m[1] as 'it' | 'en', title: m[2].trim() } : null;
 }
 
-// Le licenze ammesse: dominio pubblico (non solo statunitense), CC0, CC BY e CC BY-SA.
+// Il soggetto di un'immagine (dicembre 2026, richiesta di Michele): nell'app, aprendo l'immagine
+// intera, sta sopra i crediti come un titolo («Terry Riley»), così non si legge solo l'autore della
+// foto. È il titolo della voce da cui viene l'immagine, in italiano quando la voce inglese ha la
+// sua versione italiana. Non la descrizione del file su Commons: spesso è in un'altra lingua, lunga
+// o con le istruzioni di chi l'ha caricato («Please credit…»).
+export function subjectOf(article: string, itTitle?: string): string {
+  const a = parseSubject(article);
+  if (!a) return '';
+  return (a.lang === 'it' ? a.title : itTitle?.trim() || a.title).replace(/_/g, ' ');
+}
+
+// I titoli italiani di voci inglesi, dai collegamenti interlinguistici (50 voci per richiesta).
+// Le chiavi sono i titoli come sono stati chiesti, anche se Wikipedia li normalizza o li reindirizza.
+export async function italianTitles(enTitles: readonly string[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  for (let k = 0; k < enTitles.length; k += 50) {
+    const batch = enTitles.slice(k, k + 50);
+    const q = await api('en.wikipedia.org', { titles: batch.join('|'), redirects: '1', prop: 'langlinks', lllang: 'it', lllimit: 'max' });
+    const to = new Map<string, string>(batch.map((t) => [t, t]));
+    for (const step of [...(q.query?.normalized ?? []), ...(q.query?.redirects ?? [])] as { from: string; to: string }[])
+      for (const [asked, now] of to) if (now === step.from) to.set(asked, step.to);
+    const it = new Map<string, string>();
+    for (const page of q.query?.pages ?? []) if (page.langlinks?.[0]?.title) it.set(page.title, page.langlinks[0].title);
+    for (const [asked, now] of to) if (it.has(now)) out.set(asked, it.get(now)!);
+  }
+  return out;
+}
+
+// Le licenze ammesse: dominio pubblico in Italia (non solo statunitense), CC0, CC BY e CC BY-SA.
 // Niente NC/ND, GFDL da sola, fair use. Il dominio pubblico "solo USA" (per esempio un quadro del
-// 1928 di un pittore morto nel 1969, protetto in Italia fino al 2039) si riconosce dalle categorie.
+// 1928 di un pittore morto nel 1969, protetto in Italia fino al 2039) si riconosce dalle categorie:
+// un file in dominio pubblico si tiene solo se ha almeno una categoria che vale anche in Italia
+// (PD_ITALY); quelle statunitensi (PD-US-expired, PD US no notice, PD-1996…) da sole non bastano.
+// PD-Art e PD-scan dicono solo che la foto di un'opera piana non aggiunge diritti: conta la licenza
+// dell'opera, cioè il loro parametro («PD-Art (PD-old-100)» sì, «PD-Art (PD-US-expired)» no).
+// Le opere del governo federale statunitense (NASA, USGov…) restano ammesse, come prima.
+const PD_ITALY = new RegExp(
+  [
+    '^PD[- ](?:self|user|author|heirs|ineligible|textlogo|text|shape|chem|chart|algorithm|simple|anon-70-EU|anon-expired|EU\\b|Ital(?:y|ia)\\b)',
+    '^PDMark-owner$',
+    '^User-created public domain files$',
+    '^Screenshot film PD-Italia$',
+    '^PD-(?:ScottForesman|Highsmith|Gottlieb|Gotfryd)$', // archivi rilasciati dagli autori
+    '^PD[- ]?USGov', // il governo federale statunitense
+    '^PD[- ](?:NASA|USGS|USDA|USAID|NOAA)\\b',
+    '^PD[- ]US[- ](?:Government|Army|Navy|Air Force|Marines?|Coast Guard|Military|DoD|NIH|EPA|DOE|HHS|NIST|FEMA|NSA|FWS|FDA|Census|USIA|NOAA|HUD|NPS|FSA|money)\\b',
+  ].join('|'),
+  'i',
+);
+// Le categorie di servizio («… missing SDC copyright status») non dicono la licenza.
+const MAINTENANCE = /missing SDC|to be checked|Deprecated template/i;
+export function pdTag(category: string): string {
+  const k = category.replace(/^[^:]+:/, '').trim(); // «Category:», «Categoria:»
+  const wrapped = /^PD-(?:Art|scan)\s*(?:\((.+)\)|\|(.+))$/i.exec(k);
+  return wrapped ? (wrapped[1] ?? wrapped[2]).trim() : k;
+}
+function validInItaly(tag: string): boolean {
+  // PD-old: l'autore è morto da almeno 70 anni (senza numero vale 70). PD-old-auto si decide dalla
+  // categoria PD-old-N che mette accanto, perché da sola può voler dire anche 50 anni.
+  const old = /^PD[- ]old\b(.*)$/i.exec(tag);
+  if (old) {
+    if (/^[- ]auto/i.test(old[1])) return false;
+    const n = /^[- ](\d+)/.exec(old[1]);
+    return !n || Number(n[1]) >= 70;
+  }
+  const died = /^Author died more than (\d+) years ago/i.exec(tag);
+  if (died) return Number(died[1]) >= 70;
+  return PD_ITALY.test(tag);
+}
 export function licenseOk(code: string, categories: readonly string[]): boolean {
   const c = code.toLowerCase();
   if (/^cc-by(-sa)?-\d(\.\d)?(-[a-z]+)?$/.test(c) || c === 'cc0') return true;
   if (c !== 'pd') return false;
-  // Senza /i: "PD-US" non deve scattare su "PD-user" (rilascio dell'autore, valido ovunque).
-  const usOnly = categories.some((k) => /PD-US(?![a-zA-Z])|PD-1923|PD-1996|[Pp]ublic domain in the United States/.test(k));
-  const worldwide = categories.some((k) => /PD-(?:old|Art|self|user|author|USGov|NASA|ineligible|shape|textlogo|scan)|CC-PD-Mark/i.test(k));
-  return worldwide || !usOnly;
+  return categories.filter((k) => !MAINTENANCE.test(k)).some((k) => validInItaly(pdTag(k)));
 }
 
 // PEGI 3: Commons cataloga con precisione nudi, cadaveri e violenza; queste categorie bastano a
@@ -66,13 +164,23 @@ const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|
 export const unsafeCategory = (categories: readonly string[]) =>
   categories.find((c) => SEXUAL.test(c)) ?? (isArtwork(categories) ? undefined : categories.find((c) => UNSAFE.test(c)));
 
+// Le entità HTML che Commons lascia nei metadati: numeriche (&#160; &#xA0;) e le più comuni per nome.
+// Una sola passata, così «&amp;lt;» resta «&lt;» e non diventa «<».
+const ENTITIES: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', shy: '', ndash: '–', mdash: '—', hellip: '…',
+  laquo: '«', raquo: '»', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', copy: '©', middot: '·', times: '×',
+};
+const decodeEntities = (s: string) =>
+  s.replace(/&(?:#(\d+)|#x([0-9a-f]+)|([a-z]+));/gi, (all, dec: string | undefined, hex: string | undefined, name: string | undefined) => {
+    if (name) return ENTITIES[name.toLowerCase()] ?? all;
+    const cp = dec ? Number(dec) : parseInt(hex!, 16);
+    return cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : all;
+  });
+// Dopo la decodifica niente < e >: un «&lt;script&gt;» nel testo di Commons non diventa markup
+// (chi mostra i crediti li escapa comunque: pagina /i/ del Worker, Text nell'app).
 const plain = (html: string) =>
-  html
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
+  decodeEntities(html.replace(/<[^>]+>/g, ' '))
+    .replace(/[<>]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -86,6 +194,7 @@ export function cleanCredit(raw: string): string {
   let t = plain(raw)
     .replace(new RegExp(`\\(\\s*${ROLE}(?:\\s*[·|]\\s*${ROLE})*\\s*\\)`, 'gi'), '')
     .replace(/\s*\[[^\]]*\bmail\s*:[^\]]*\]/gi, '') // «[user: x, mail: nome at dominio]»: niente indirizzi
+    .replace(/(?:mailto:)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, '') // né quelli scritti per intero
     .replace(/(?:\bUnknown\s*(?:author|artist|photographer|illustrator|engraver)s?(?=[^A-Za-z]|$|Unknown)\s*)+/gi, 'Unknown ') // il modello {{Unknown|author}} di Commons, anche ripetuto
     .replace(/(?<!Autore\s)\b(Sconosciuto|Unknown)\b\s*(Unknown author|autore sconosciuto)?/gi, 'Autore sconosciuto')
     // Le parole del modello restate incollate («Autore sconosciutoauthor»), ripetute o con aggiunte.
@@ -103,11 +212,13 @@ export function cleanCredit(raw: string): string {
     .replace(/\.\s+(?:Feel free|Please|If you|You (?:may|can)|Permission)\b.*$/i, '.') // le istruzioni di chi ha caricato
     .replace(/(^|[\s(,;])(?:[a-z]{2,3}:)?User\s*:\s*(?=\S)/gi, '$1') // «User:Mario», «en:User:Mario» → «Mario»
     .replace(/\(\s+/g, '(')
-    .replace(/\s*\(\s*\)/g, '') // parentesi rimaste vuote
+    .replace(/\(\s*[,;:]\s*/g, '(') // i separatori rimasti accanto a un indirizzo tolto: «(… commons, )»
+    .replace(/\s*[,;:]\s*\)/g, ')')
+    .replace(/\s*(?:\(\s*\)|\[\s*\]|<\s*>)/g, '') // parentesi rimaste vuote
     .replace(/\s+([,;:.)])/g, '$1') // gli spazi lasciati dai link prima della punteggiatura
     .replace(/\s+/g, ' ')
     .trim();
-  t = t.replace(/^[,;:.\s]+/, '');
+  t = t.replace(/^[,;:.\s]+/, '').replace(/[\s,;:]+$/, '');
   if (/^this (work|file|image) is (licensed|in the public domain)/i.test(t)) return ''; // è il testo della licenza, non l'autore
   const url = /^https?:\/\/[^\s/]+/.exec(t); // solo la fonte (con eventuali altri link): basta il sito
   if (url && (/^https?:\/\/\S+$/.test(t) || /^https?:\/\/\S+\s+(Gallery|Source|Fonte)\s*:/i.test(t))) return new URL(url[0]).hostname.replace(/^www\./, '');
@@ -130,8 +241,15 @@ async function get(url: string | URL): Promise<Response> {
 }
 
 // host: "it.wikipedia.org", "en.wikipedia.org" o "commons.wikimedia.org"
-async function api(host: string, params: Record<string, string>): Promise<any> {
+export async function api(host: string, params: Record<string, string>): Promise<any> {
   const res = await get(`https://${host}/w/api.php?${new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', ...params })}`);
+  if (!res.ok) throw new Error(`${host}: HTTP ${res.status}`);
+  return res.json();
+}
+
+// Le entità di Wikidata o di Commons (dati strutturati dei file): action=wbgetentities.
+export async function wb(host: string, params: Record<string, string>): Promise<any> {
+  const res = await get(`https://${host}/w/api.php?${new URLSearchParams({ action: 'wbgetentities', format: 'json', ...params })}`);
   if (!res.ok) throw new Error(`${host}: HTTP ${res.status}`);
   return res.json();
 }
@@ -195,14 +313,7 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
   const source = new Uint8Array(await res.arrayBuffer());
   if (source.length > MAX_SOURCE_BYTES) return { miss: `immagine troppo pesante (${source.length} byte): ${src}` };
 
-  // Un solo formato in uscita: WebP, al massimo WIDTH px, senza metadati (EXIF, GPS…).
-  const { data, info: out } = await sharp(source, { animated: false })
-    .rotate() // applica l'orientamento EXIF prima di toglierlo
-    .resize({ width: WIDTH, withoutEnlargement: true })
-    .flatten({ background: '#ffffff' }) // le trasparenze dei PNG su sfondo bianco, come le mostra Wikipedia
-    .webp({ quality: 78, effort: 5 })
-    .toBuffer({ resolveWithObject: true });
-  const bytes = new Uint8Array(data);
+  const { bytes, width: outWidth, height: outHeight } = await encodeWebp(source);
   if (bytes.length > MAX_BYTES) return { miss: `immagine troppo pesante anche in WebP (${bytes.length} byte): ${src}` };
 
   // Dove tagliarla nelle card: senza indicazioni l'app usa la sua regola, quindi un errore qui
@@ -215,12 +326,13 @@ export async function resolveImage(subject: string, otherLanguage = true): Promi
   return {
     meta: {
       key: `${createHash('sha256').update(bytes).digest('hex').slice(0, 24)}.webp`,
-      w: out.width,
-      h: out.height,
+      w: outWidth,
+      h: outHeight,
       credit: (credit || 'Autore sconosciuto').slice(0, 160),
       license: code === 'pd' ? 'Pubblico dominio' : (md.LicenseShortName?.value ?? code),
       page: info.descriptionurl,
       article: `${s.lang}:${page.title}`,
+      subject: subjectOf(`${s.lang}:${page.title}`, s.lang === 'en' ? page.langlinks?.[0]?.title : undefined),
       ...hints,
     },
     bytes,

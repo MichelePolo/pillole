@@ -24,6 +24,8 @@ image_subjects:
   - it:Kalām
   - en:Saadia Gaon
   - en:Kalam
+deep: "Saadya usa la ragione come strumento di difesa della fede: se rivelazione e logica non si contraddicono, un argomento razionale può confermare ciò che la religione insegna. Il limite è però dichiarato, perché alcune verità restano fuori dalla portata della mente. Si tratta di una via intermedia tra la fede senza argomenti e la ragione che pretende di spiegare tutto, utile proprio davanti a chi contesta la religione con la logica."
+deep_from: idea
 image:
   key: 5dcacf781560364b0a530edd.webp
   w: 800
@@ -32,6 +34,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Ta%C5%9Fk%C3%B6pr%C3%BCzadepages.jpg
   article: it:Kalām
+  subject: Pagine del trattato di Taşköprüzade
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-13T09:39:19.990Z

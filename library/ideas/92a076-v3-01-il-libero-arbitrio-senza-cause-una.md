@@ -23,6 +23,8 @@ image_subjects:
   - it:Libero arbitrio
   - it:Determinismo
   - it:Causalità
+deep: "Le teorie non causali sostengono un'idea controintuitiva: per essere libera, un'azione dovrebbe sfuggire a ogni catena causale. Questo le distingue dalle versioni che ammettono una causa, purché non deterministica. Il cambiamento del Novecento è decisivo: quando la causalità probabilistica è diventata accettabile, la tesi ha dovuto giustificarsi di nuovo, e il suo sostegno attuale si lega soprattutto alla questione della fortuna."
+deep_from: idea
 image:
   key: 223311312868c009505c9d99.webp
   w: 800
@@ -34,6 +36,8 @@ image:
   focus:
     x: 0.52
     y: 0.31
+  subject: Ercole al bivio di Annibale Carracci
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-18T10:18:36.973Z

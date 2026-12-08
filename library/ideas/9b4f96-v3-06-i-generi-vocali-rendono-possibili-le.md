@@ -22,6 +22,8 @@ image_subjects:
   - it:Sofista (dialogo)
   - it:Platone
 image_miss: "it:Sofista (dialogo): immagine già usata da un'idea della stessa fonte · it:Platone: immagine già usata da un'idea della stessa fonte"
+deep: Le vocali servono a far sì che le consonanti si uniscano in parole pronunciabili, e i generi sommi fanno qualcosa di simile per le forme. Essere, identico e diverso non descrivono un oggetto particolare, ma stabiliscono come gli altri concetti possono combinarsi. Ne deriva che il senso di questi generi si vede solo nell'uso che se ne fa sugli altri, e che la dialettica è l'arte di riconoscere quali unioni siano possibili.
+deep_from: idea
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.561Z

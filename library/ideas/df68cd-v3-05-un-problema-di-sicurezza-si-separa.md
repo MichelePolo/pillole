@@ -23,6 +23,8 @@ image_subjects:
   - en:Access control
   - en:Transport Layer Security
   - en:Authentication
+deep: Una connessione cifrata protegge il trasporto, ma non verifica che chi invia un comando ne abbia il permesso. Una password robusta ostacola l'accesso iniziale, però non limita ciò che può fare chi ha già ottenuto un'identità valida. Secondo gli autori, ogni controllo va descritto con il componente che lo esegue e con la reazione prevista quando non viene rispettato.
+deep_from: idea
 image:
   key: 72e8df56359677cb3ce35a66.webp
   w: 800
@@ -31,6 +33,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:-32_Security_system.jpg
   article: en:Access control
+  subject: Sistema di controllo degli accessi
+  subject_by: model
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-20T10:08:32.171Z
