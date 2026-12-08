@@ -30,7 +30,7 @@ image:
   key: 0410c600f219c6b1858dde2b.webp
   w: 558
   h: 367
-  credit: it:Enrico Colombini
+  credit: Enrico Colombini
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Avventura_nel_castello.jpg
   article: it:Avventura testuale

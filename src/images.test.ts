@@ -68,6 +68,12 @@ test('PEGI: le categorie di Commons su nudi e violenza scartano l’immagine', (
 test('crediti ripuliti', () => {
   assert.equal(cleanCredit('<a href="x">Canticle</a> ( <a>talk</a> ) ( <a>Uploads</a> )'), 'Canticle');
   assert.equal(cleanCredit('Sconosciuto Unknown author'), 'Autore sconosciuto');
+  assert.equal(cleanCredit('it:Carlo Alberto di Savoia'), 'Carlo Alberto di Savoia');
+  assert.equal(cleanCredit('de:Benutzer:Verwüstung'), 'Verwüstung');
+  assert.equal(cleanCredit('en:NASA, en:STScI, en:WikiSky'), 'NASA, STScI, WikiSky');
+  assert.equal(cleanCredit('it:indeciso42'), 'indeciso42');
+  assert.equal(cleanCredit('Eric Gaba (Sting - fr:Sting)'), 'Eric Gaba (Sting)');
+  assert.equal(cleanCredit('https://example.org'), 'example.org');
   assert.equal(cleanCredit('<a href="https://isas-gallery.jp/tag/mmx">https://isas-gallery.jp/tag/mmx</a>'), 'isas-gallery.jp');
   assert.equal(cleanCredit('This work is licensed under the Government of Japan Standard Terms'), '');
 });
