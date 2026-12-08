@@ -25,16 +25,7 @@ image_subjects:
   - en:Referendum
 deep: Scelte coerenti nel momento in cui vengono prese possono sommarsi in un quadro incoerente nel tempo. Votare una prestazione più generosa e poi respingere la misura che ne garantisce la tenuta sembra contraddittorio, ma ogni voto isolato può essere sensato. Così diventa difficile far combaciare ciò che si approva oggi con ciò che si dovrà finanziare domani.
 deep_from: idea
-image:
-  key: 71dce52fb5e5aa3750e7865d.webp
-  w: 800
-  h: 618
-  credit: Seattle Municipal Archives from Seattle, WA
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Initiative_flyer,_1971_(48880312513).jpg
-  article: en:Referendum
-  subject: Volantino della Pike Place Market Initiative
-  subject_by: model
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.508Z

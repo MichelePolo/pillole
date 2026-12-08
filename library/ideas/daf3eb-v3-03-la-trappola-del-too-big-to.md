@@ -24,16 +24,7 @@ image_subjects:
   - it:Banca centrale europea
 deep: "Uno strumento pensato per calmare i mercati può finire per rassicurare soprattutto chi ha trascurato i conti. Se i mercati sanno che la banca centrale interverrà comunque, il governo perde lo stimolo a risanare. Secondo l'autore il rischio di dominanza fiscale nasce proprio qui: la politica dei tassi finisce per dipendere dalle scelte di bilancio, anche quando l'istituto vorrebbe decidere in autonomia."
 deep_from: idea
-image:
-  key: deac02fe9bce91c352841cc2.webp
-  w: 800
-  h: 1200
-  credit: Marc Bryan-Brown
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:AIG_Headquarters.jpg
-  article: en:Too big to fail
-  subject: Sede dell'American International Group
-  subject_by: model
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-23T10:53:54.670Z

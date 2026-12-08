@@ -26,19 +26,7 @@ image_subjects:
   - en:Stephen King
 deep: "Il male, in King, non appartiene a pochi personaggi malvagi: nasce dentro la comunità, dove desideri e pulsioni si alimentano a vicenda. Secondo l'autore, anche gli adulti, i coetanei e le istituzioni contribuiscono alla tragedia, spesso senza volerlo. Così l'orrore diventa un problema collettivo, non la colpa di un singolo individuo isolato. Leggere così King significa guardare il contesto prima del mostro."
 deep_from: idea
-image:
-  key: 687a56e45b72fb1b42bee105.webp
-  w: 800
-  h: 1152
-  credit: Jacket by Alex Gotfryd Photo by Alex Gotfryd
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Carrie_(1974)_front_cover,_first_edition.jpg
-  article: en:Carrie (novel)
-  focus:
-    x: 0.36
-    y: 0.23
-  subject: Copertina della prima edizione di Carrie
-  subject_by: model
+image_miss: "licenza: pubblico dominio non valido in Italia (revisione dell'8 dicembre 2026)"
 prompt_version: v3
 model: claude-haiku-5-5
 created: 2026-11-19T10:28:35.963Z
