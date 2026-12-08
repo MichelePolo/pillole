@@ -17,8 +17,8 @@ source:
 anchor: subtract a baseline value from the return
 anchor_check: exact
 quiz:
-  q: Perché si sottrae un baseline dal rendimento nel REINFORCE?
-  a: Per ridurre la varianza della stima del gradiente mantenendone invariato il bias.
+  q: Nel REINFORCE, perché si sottrae al rendimento un valore di riferimento (baseline)?
+  a: Per ridurre la varianza della stima del gradiente senza introdurre distorsioni.
 warnings:
   - corpo di 48 parole (60-120)
 image_subjects:
@@ -30,6 +30,6 @@ model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.077Z
 ---
 
-# Il baseline riduce la varianza senza alterare il bias
+# Un valore di riferimento riduce la varianza senza distorcere la stima
 
-Nel REINFORCE il rendimento usato per aggiornare la politica è rumoroso, perché dipende da un singolo episodio. Sottrarre un valore di riferimento, tipicamente lo stato-valore, rende l'aggiornamento più stabile senza spostarne la direzione media. Per questo sottrarre un baseline quando è possibile è una pratica quasi sempre utile.
+Nel REINFORCE il rendimento usato per aggiornare la politica è rumoroso, perché dipende da un singolo episodio. Sottrarre un valore di riferimento, tipicamente il valore dello stato, rende l'aggiornamento più stabile senza spostarne la direzione media. Per questo sottrarre un baseline quando è possibile è una pratica quasi sempre utile.

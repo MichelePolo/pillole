@@ -2,7 +2,7 @@
 id: a95997-v5-01-l-influenza-dei-maestri-dura-piu
 lang: it
 kind: dato
-context: Karol J. Borowiecki e Marc T. Law, studio sui compositori
+context: Borowiecki e Law, i maestri dei compositori
 topics:
   - musica
   - storia
@@ -19,8 +19,8 @@ source:
 anchor: composers' music bears a greater stylistic resemblance to that of their teachers' teachers' teachers
 anchor_check: exact
 quiz:
-  q: "Nello studio di Borowiecki e Law sui compositori, a quali compositori somiglia di più lo stile di un musicista: ai suoi contemporanei o ai maestri dei suoi maestri?"
-  a: Ai maestri dei suoi maestri dei suoi maestri, più che ai compositori contemporanei.
+  q: "Nello studio di Borowiecki e Law sui compositori, a quali compositori somiglia di più lo stile di un musicista: ai suoi contemporanei o ai maestri dei maestri dei suoi maestri?"
+  a: Ai maestri dei maestri dei suoi maestri, più che ai compositori contemporanei.
 warnings:
   - occhiello di 10 parole (avviso oltre 8)
 image_subjects:
@@ -44,4 +44,4 @@ created: 2026-12-07T11:41:55.080Z
 
 # L'influenza dei maestri dura più generazioni
 
-Secondo gli economisti Karol J. Borowiecki e Marc T. Law, lo stile di un insegnante si trasmette ai suoi allievi e poi agli allievi degli allievi. ==Sorprendentemente, un compositore assomiglia di più ai maestri dei suoi maestri, che non ha mai conosciuto, che ai compositori suoi contemporanei.== Lo stile si indebolisce a ogni generazione, ma alcuni tratti sopravvivono per due o tre generazioni, anche quando nel frattempo i gusti musicali sono cambiati parecchio.
+Secondo gli economisti Karol J. Borowiecki e Marc T. Law, lo stile di un insegnante si trasmette ai suoi allievi e poi agli allievi degli allievi. ==Sorprendentemente, un compositore assomiglia di più ai maestri dei maestri dei suoi maestri, che quasi certamente non ha mai conosciuto, che ai compositori suoi contemporanei.== Lo stile si indebolisce a ogni generazione, ma alcuni tratti sopravvivono per due o tre generazioni, anche quando nel frattempo i gusti musicali sono cambiati parecchio.

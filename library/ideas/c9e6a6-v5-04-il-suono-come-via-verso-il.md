@@ -2,7 +2,7 @@
 id: c9e6a6-v5-04-il-suono-come-via-verso-il
 lang: it
 kind: concetto
-context: Annie Besant e Charles Leadbeater, Thought-Forms (1901)
+context: Acustica e spiritualismo nell'Ottocento
 topics:
   - filosofia
   - storia

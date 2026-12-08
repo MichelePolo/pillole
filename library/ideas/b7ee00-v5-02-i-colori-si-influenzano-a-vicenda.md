@@ -45,4 +45,4 @@ created: 2026-12-07T11:41:55.048Z
 
 # I colori si influenzano a vicenda nel campo visivo
 
-Chevreul, studiando l'industria tessile, mostrò che i colori accostati cambiano l'uno la percezione dell'altro. Questo contrasto simultaneo non dipende dal pigmento in sé ma da come l'occhio riceve due tinte vicine. Il principio fu decisivo per gli impressionisti e per i neoimpressionisti, che lo usarono per costruire luminosità sulla tela.
+Chevreul, che lavorava nell'industria tessile, mostrò che i colori accostati cambiano l'uno la percezione dell'altro. Questo contrasto simultaneo non dipende dal pigmento in sé ma da come l'occhio riceve due tinte vicine. Il principio fu decisivo per gli impressionisti e per i neoimpressionisti, che lo usarono per costruire luminosità sulla tela.

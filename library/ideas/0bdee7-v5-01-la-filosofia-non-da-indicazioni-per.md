@@ -36,6 +36,6 @@ model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.066Z
 ---
 
-# La filosofia non dà indicazioni per la vita
+# Una filosofia della liberazione non dice come vivere nei vincoli
 
-Umberto Eco criticò il pensiero di Deleuze degli anni Settanta perché, pur liberatorio, non offriva alcuna guida su come affrontare i problemi concreti della vita, quelli che lui chiamava arborei: lavoro, soldi, relazioni, casa. Un pensiero che esalta il flusso senza dighe e il rizoma senza radici lascia scoperta la domanda più quotidiana, quella su come pagare l'affitto. Benvenuto ricorda la risposta ironica di un'amica che, davanti all'invito a diventare un rizoma, replicò proprio con quella domanda. Il punto non è che la filosofia debba risolvere tutto, ma che una filosofia della liberazione totale dice poco su come vivere dentro i vincoli.
+Umberto Eco criticò il pensiero di Deleuze degli anni Settanta perché, pur liberatorio, non offriva alcuna guida su come affrontare i problemi concreti della vita, quelli «arborei», legati a vincoli e necessità. Un pensiero che esalta il flusso senza dighe e il rizoma senza radici lascia scoperta la domanda più quotidiana, quella su come pagare l'affitto. Benvenuto ricorda la risposta ironica di un'amica che, davanti all'invito a diventare un rizoma, replicò proprio con quella domanda. Il punto non è che la filosofia debba risolvere tutto, ma che una filosofia della liberazione totale dice poco su come vivere dentro i vincoli.

@@ -17,7 +17,7 @@ source:
 anchor: It revitalized the traditional art of ukiyo-e by incorporating Western artistic influences
 anchor_check: exact
 quiz:
-  q: Che cosa unisce il movimento shin-hanga alla tradizione dell'ukiyo-e?
+  q: In che modo il movimento shin-hanga rinnovò la tradizione dell'ukiyo-e?
   a: Influenze artistiche occidentali innestate su tecniche giapponesi di stampa a matrice di legno.
 image_subjects:
   - en:Shin-hanga

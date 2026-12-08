@@ -42,4 +42,4 @@ created: 2026-12-07T11:41:55.050Z
 
 # Mescolare i colori nell'occhio, non sulla tavolozza
 
-Nel puntinismo, sviluppato dai neoimpressionisti sulla base delle teorie ottiche di Chevreul e Ogden Rood, i colori puri non vengono miscelati sulla tavolozza ma stesi come piccoli punti affiancati. È l'occhio dello spettatore a mescolarli, ottenendo una luminosità maggiore rispetto alla miscela fisica. Seurat applicò questo metodo con precisione quasi scientifica in Una domenica alla Grande Jatte.
+Nel puntinismo, sviluppato dai neoimpressionisti sulla base delle teorie ottiche di Chevreul e Ogden Rood, i colori puri non vengono miscelati sulla tavolozza ma stesi come piccoli punti affiancati. È l'occhio dello spettatore a mescolarli, ottenendo una luminosità maggiore rispetto alla miscela fisica. Seurat applicò questo metodo con precisione quasi scientifica in Una domenica pomeriggio alla Grande Jatte.

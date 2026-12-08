@@ -11,6 +11,7 @@ source:
   id: ee5cc03e85b5
   lang: en
   title: Redis streams as a pure data structure
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/128
 anchor: Redis Streams are kinda of a Sorted Set in append only mode
@@ -39,4 +40,4 @@ created: 2026-12-07T11:41:55.059Z
 
 # Uno stream può sostituire oggetti e indici
 
-Per tenere traccia delle partite si poteva usare un sorted set con il tempo come punteggio e un hash separato per ogni partita. Con uno stream basta una voce per partita, che fa da identificatore, e le query per intervallo sono già disponibili. Così si riducono il lavoro di modellazione e la memoria occupata, perché non serve un oggetto separato per identificare ogni evento.
+Per tenere traccia delle partite in un'app sui campi da tennis locali, osserva antirez, si poteva usare un sorted set con il tempo come punteggio e un hash separato per ogni partita. Con uno stream basta una voce per partita, che fa da identificatore, e le query per intervallo sono già disponibili. Così si riduce il lavoro di modellazione e crolla la memoria: in una prova di antirez un milione di partite occupava 220 MB con sorted set e hash, appena 16,8 MB con uno stream.

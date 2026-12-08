@@ -34,4 +34,4 @@ created: 2026-12-07T11:41:55.077Z
 
 # Più agenti in parallelo aggiornano lo stesso modello
 
-Nell'A3C più attori lavorano in parallelo, ognuno con una copia dei parametri, e aggiornano in modo asincrono i parametri globali. Ogni thread porta una piccola correzione nella propria direzione, e l'insieme di queste correzioni agisce come una versione parallela della discesa del gradiente su minibatch. Il parallelismo quindi non serve solo a velocizzare, ma anche a diversificare l'esperienza.
+Nell'A3C più attori lavorano in parallelo, ognuno con una copia dei parametri, e aggiornano in modo asincrono i parametri globali. Ogni thread porta una piccola correzione nella propria direzione, e l'insieme di queste correzioni agisce come una versione parallela della discesa del gradiente su minibatch. Il prezzo dell'asincronia è che i singoli attori possono agire, a volte, con versioni diverse della politica.

@@ -38,4 +38,4 @@ created: 2026-12-07T11:41:55.055Z
 
 # La pioggia dipende dalla mano dello stampatore
 
-Nelle stampe di pioggia di Hasui Kawase le linee diagonali non sono tutte uguali. Kawase le ottiene con il baren, lo strumento con cui lo stampatore preme il foglio contro la matrice di legno, e il risultato dipende dal modo in cui la mano si muove su ogni singolo foglio. Per questo ogni scena ha una trama di pioggia diversa dalle altre. ==Il segno non è fissato dall'artista ma dal gesto di chi stampa==, e ogni esemplare porta con sé una variazione irripetibile.
+Nelle stampe di pioggia di Hasui Kawase la pioggia costante è resa con tratti diagonali, mentre le linee della pioggia battente nascono dal baren, lo strumento con cui lo stampatore preme il foglio contro la matrice di legno, e il risultato dipende dal modo in cui la mano si muove su ogni singolo foglio. Per questo ogni scena ha una trama di pioggia diversa dalle altre. ==Il segno non è fissato dall'artista ma dal gesto di chi stampa==, e ogni esemplare porta con sé una variazione irripetibile.

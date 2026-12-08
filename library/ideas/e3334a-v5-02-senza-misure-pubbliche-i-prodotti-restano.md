@@ -11,6 +11,7 @@ source:
   id: e3334a97cdc2
   lang: en
   title: Measurement, benchmarking, and data analysis are underrated
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/why-benchmark/
 anchor: the products are generally sub-optimal, often in ways that are relatively straightforward to fix once measured

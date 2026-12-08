@@ -11,6 +11,7 @@ source:
   id: e3334a97cdc2
   lang: en
   title: Measurement, benchmarking, and data analysis are underrated
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/why-benchmark/
 anchor: Trusting vendors is not a strategy.

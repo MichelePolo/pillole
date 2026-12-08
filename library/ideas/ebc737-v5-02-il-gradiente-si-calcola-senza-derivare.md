@@ -2,7 +2,7 @@
 id: ebc737-v5-02-il-gradiente-si-calcola-senza-derivare
 lang: it
 kind: concetto
-context: Sutton e Barto, il teorema del gradiente di politica
+context: Il teorema del gradiente di politica
 topics:
   - ai
   - matematica

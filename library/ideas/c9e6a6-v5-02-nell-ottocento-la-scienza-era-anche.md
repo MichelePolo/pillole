@@ -41,4 +41,4 @@ created: 2026-12-07T11:41:55.036Z
 
 # Nell'Ottocento la scienza era anche gioco
 
-Secondo Lucas Thompson, i manuali di divulgazione acustica rivolti a bambini e dilettanti dell'Ottocento proponevano la scienza come intrattenimento e istruzione insieme. Gli esperimenti, come pendoli, fischietti e fiammelle, si potevano fare in casa e coinvolgevano tutta la famiglia. ==Il gioco era considerato un modo vero per imparare==, non un'alternativa leggera allo studio. Questo modello anticipa in parte le pedagogie novecentesche basate sulla scoperta attiva.
+Secondo Lucas Thompson, i manuali di divulgazione acustica rivolti a bambini e dilettanti dell'Ottocento proponevano la scienza come intrattenimento e istruzione insieme. Gli esperimenti, come pendoli, fischietti e fiammelle, si potevano fare in casa e coinvolgevano tutta la famiglia. ==Il gioco era considerato un modo vero per imparare==, non un'alternativa leggera allo studio. Questa visione anticipa gli approcci educativi del primo Novecento, come quello di Maria Montessori.

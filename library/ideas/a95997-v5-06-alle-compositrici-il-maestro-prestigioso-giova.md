@@ -2,7 +2,7 @@
 id: a95997-v5-06-alle-compositrici-il-maestro-prestigioso-giova
 lang: it
 kind: dato
-context: Borowiecki e Law, il divario di genere nell'istruzione musicale
+context: Borowiecki e Law, compositrici e maestri
 topics:
   - musica
   - storia
@@ -20,7 +20,7 @@ anchor: studying with distinguished teachers was associated with greater promine
 anchor_check: exact
 quiz:
   q: Nello studio di Borowiecki e Law, perché studiare con maestri prestigiosi non porta alle compositrici lo stesso vantaggio che ai compositori uomini?
-  a: Perché le compositrici avevano meno opportunità di impiego, responsabilità domestiche e pregiudizi da affrontare, e i maestri potevano investire meno in loro.
+  a: Perché le compositrici avevano meno opportunità di impiego e più responsabilità domestiche e pregiudizi da affrontare, e i maestri potevano investire meno in loro.
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:
@@ -44,4 +44,4 @@ created: 2026-12-07T11:41:55.096Z
 
 # Alle compositrici il maestro prestigioso giova meno
 
-Nello studio di Borowiecki e Law, le compositrici hanno studiato con un numero leggermente maggiore di insegnanti rispetto ai colleghi uomini, ma il prestigio dei maestri ha inciso sulla notorietà solo per gli uomini. Gli autori ipotizzano che le donne avessero meno opportunità di lavoro, responsabilità domestiche, pregiudizi della critica e che i maestri investissero meno in allieve destinate a carriere incerte. Il problema, quindi, non è solo l'accesso ai grandi maestri ma anche le occasioni per trarne vantaggio.
+Nello studio di Borowiecki e Law, le compositrici hanno studiato con un numero leggermente maggiore di insegnanti rispetto ai colleghi uomini, ma il prestigio dei maestri ha inciso sulla notorietà solo per gli uomini. Gli autori ipotizzano che le donne avessero meno opportunità di lavoro, più responsabilità domestiche e pregiudizi della critica da affrontare, e che i maestri investissero meno in allieve destinate a carriere incerte. Il problema, quindi, non è solo l'accesso ai grandi maestri ma anche le occasioni per trarne vantaggio.

@@ -11,6 +11,7 @@ source:
   id: ee5cc03e85b5
   lang: en
   title: Redis streams as a pure data structure
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/128
 anchor: Streams are CSV files on steroids

@@ -18,7 +18,7 @@ anchor: Mentre si viaggia sull'autostrada è tanto smisurato lo spazio da percor
 anchor_check: exact
 quiz:
   q: Nel racconto di Raffaele La Capria sui viaggi in autostrada americana, perché il paesaggio finisce per assorbire il viaggiatore?
-  a: Perché lo spazio da percorrere è così smisurato che gli stessi elementi si ripetono per ore, fino a far perdere la percezione delle differenze.
+  a: Perché lo spazio da percorrere è così smisurato che gli stessi elementi si ripetono per giorni e giorni, fino a far perdere la percezione delle differenze.
 image_subjects:
   - en:Interstate Highway System
   - it:Raffaele La Capria
@@ -37,4 +37,4 @@ created: 2026-12-07T11:41:55.062Z
 
 # Lo spazio sterminato rende il paesaggio monotono
 
-Negli Stati Uniti la vastità delle distanze appiattisce il paesaggio. Su un'autostrada lo spazio da percorrere è così grande che gli stessi elementi, case, boschi e pianure, si ripetono per ore fino alla noia. Raffaele La Capria, scrivendo del suo viaggio da New York a Boston, nota che anche le città, nate di recente e costruite in fretta, si assomigliano tra loro, con poche differenze. ==La monotonia nasce dalla dimensione del territorio più che dalla varietà reale della natura==, che resta diversa da uno stato all'altro.
+Negli Stati Uniti la vastità delle distanze appiattisce il paesaggio. Su un'autostrada lo spazio da percorrere è così grande che gli stessi elementi si ripetono per giorni e giorni, fino alla noia. Raffaele La Capria, scrivendo del suo viaggio da New York a Boston, nota che anche le città, nate di recente e costruite in fretta, si assomigliano tra loro, con poche differenze. ==La monotonia nasce dalla dimensione del territorio più che dalla varietà reale della natura==, che resta diversa da uno stato all'altro.

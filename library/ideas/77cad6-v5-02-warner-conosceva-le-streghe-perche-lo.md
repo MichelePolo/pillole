@@ -41,4 +41,4 @@ created: 2026-12-07T11:41:55.126Z
 
 # Warner conosceva le streghe perché lo era
 
-A una festa a Bloomsbury, Virginia Woolf chiese a Sylvia Townsend Warner come facesse a sapere tanto sulle streghe. Warner rispose con semplicità di esserlo. La risposta è asciutta e rovescia la domanda sull'erudizione in una dichiarazione di identità. Nel romanzo Lolly Willowes la stregoneria non è un argomento di studio ma una condizione che permette alle donne di sottrarsi ai ruoli imposti. Il episodio aiuta a leggere il libro come una testimonianza diretta più che come un esercizio di folklore.
+A una festa a Bloomsbury, Virginia Woolf chiese a Sylvia Townsend Warner come facesse a sapere tanto sulle streghe. Warner rispose con semplicità di esserlo. La risposta è asciutta e rovescia la domanda sull'erudizione in una dichiarazione di identità. Nel romanzo Lolly Willowes la stregoneria non è un argomento di studio ma una condizione che permette alle donne di sottrarsi ai ruoli imposti. La battuta lega l'autrice alla scelta della sua protagonista più che a uno studio erudito del folklore.

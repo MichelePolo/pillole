@@ -2,7 +2,7 @@
 id: 081210-v5-02-nei-semimetalli-topologici-gli-elettroni-non
 lang: it
 kind: concetto
-context: I semimetalli topologici, nei fili
+context: Semimetalli topologici e fili di rame
 topics:
   - fisica
 subtopics:

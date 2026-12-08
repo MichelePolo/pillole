@@ -20,7 +20,7 @@ anchor: È dunque ingenuo contrapporre fascismo e democrazia, come se fossero si
 anchor_check: exact
 quiz:
   q: Nel saggio di Rocco Ronchi su democrazia e fascismo, perché il fascismo viene considerato il doppio della democrazia e non il suo opposto?
-  a: Perché la democrazia contiene una tendenza latente verso l'autocrazia, e il fascismo ne è l'ombra che riemerge nei momenti di crisi.
+  a: Perché il fascismo è una possibilità che abita la democrazia stessa, il suo doppio pronto a riemergere nei momenti di crisi.
 warnings:
   - corpo di 58 parole (60-120)
 image_subjects:

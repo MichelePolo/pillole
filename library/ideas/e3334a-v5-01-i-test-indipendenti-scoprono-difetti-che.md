@@ -11,6 +11,7 @@ source:
   id: e3334a97cdc2
   lang: en
   title: Measurement, benchmarking, and data analysis are underrated
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/why-benchmark/
 anchor: Kyle's early work found critical flaws in nearly everything he tested
@@ -39,4 +40,4 @@ created: 2026-12-07T11:41:55.119Z
 
 # I test indipendenti scoprono difetti che i produttori ignorano
 
-Prima del lavoro di Kyle Kingsbury, alcune grandi aziende testavano bene i sistemi distribuiti, ma la maggior parte di quelli diffusi no. Con i test Jepsen, Kingsbury ha trovato difetti gravi in quasi tutto ciò che ha esaminato: Redis perdeva scritture durante una partizione, MongoDB perdeva grandi quantità di dati, RabbitMQ perdeva conferme di scrittura. Dan Luu sostiene che, senza quel lavoro, i produttori avrebbero continuato a liquidare i bug come irriproducibili o irrilevanti. ==Misurare la correttezza== ha cambiato le pratiche dell'intero settore.
+Prima del lavoro di Kyle Kingsbury, alcune grandi aziende testavano bene i sistemi distribuiti, ma la maggior parte di quelli diffusi no. Con i test Jepsen, Kingsbury ha trovato difetti gravi in quasi tutto ciò che ha esaminato: Redis perdeva scritture durante una partizione, MongoDB perdeva grandi quantità di dati, RabbitMQ perdeva scritture già confermate. Dan Luu sostiene che, senza quel lavoro, i produttori avrebbero continuato a liquidare i bug come irriproducibili o irrilevanti. ==Misurare la correttezza== ha cambiato le pratiche dell'intero settore.

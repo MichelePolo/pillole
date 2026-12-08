@@ -2,7 +2,7 @@
 id: c9e6a6-v5-01-il-suono-diventa-visibile-con-la
 lang: it
 kind: storia
-context: Ernst Chladni, le figure di sabbia (1777)
+context: Ernst Chladni, le figure di sabbia (1787)
 topics:
   - fisica
   - storia
@@ -43,4 +43,4 @@ created: 2026-12-07T11:41:55.031Z
 
 # Il suono diventa visibile con la sabbia
 
-Nel 1777 il fisico Ernst Chladni appoggiò granelli di sabbia su una lamina metallica e la fece vibrare con un archetto da violino. La sabbia si disponeva in figure simmetriche diverse a seconda del modo in cui veniva sfregata la lamina. Con un esperimento semplice, il suono diventava qualcosa che si poteva vedere. Le figure di Chladni ebbero una fortuna enorme perché chiunque poteva ripeterle con pochi materiali.
+Nel 1787 il fisico Ernst Chladni appoggiò granelli di sabbia su una lamina metallica e la fece vibrare con un archetto da violino. La sabbia si disponeva in figure simmetriche diverse a seconda del modo in cui veniva sfregata la lamina. Con un esperimento semplice, il suono diventava qualcosa che si poteva vedere. Le figure di Chladni ebbero una fortuna enorme perché chiunque poteva ripeterle con pochi materiali.

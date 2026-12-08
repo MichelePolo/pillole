@@ -31,4 +31,4 @@ created: 2026-12-07T11:41:55.052Z
 
 # Una cura per tutto va guardata con sospetto
 
-Il bagno di terra veniva proposto come rimedio contro spasmi, convulsioni, lebbra, reumatismi, tisi e perfino la rigidità del corpo. Quando un solo trattamento promette di guarire malattie tanto diverse, la promessa stessa diventa il segnale da controllare. Una cura che non indica un meccanismo preciso per una malattia precisa non ha ancora dimostrato nulla, e l'ampiezza delle promesse è spesso il primo indizio che qualcosa non torna.
+Il bagno di terra, promosso da James Graham nel 1790, veniva proposto come rimedio contro spasmi, convulsioni, lebbra, reumatismi, tisi e perfino la rigidità del corpo. Quando un solo trattamento promette di guarire malattie tanto diverse, la promessa stessa diventa il segnale da controllare. Una cura che non indica un meccanismo preciso per una malattia precisa non ha ancora dimostrato nulla, e l'ampiezza delle promesse è spesso il primo indizio che qualcosa non torna.

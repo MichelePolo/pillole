@@ -19,7 +19,7 @@ source:
 anchor: living in one of these musical capitals increased a composer's productivity by approximately 50 per cent
 anchor_check: exact
 quiz:
-  q: Nello studio sui compositori, che cosa rende le capitali musicali anche costose per chi ci vive?
+  q: Secondo lo studio di Borowiecki e Law sui compositori, che cosa rendeva le capitali musicali costose per chi ci viveva?
   a: La concorrenza tra colleghi e il confronto continuo, che generano stress e sono associati a una vita più breve.
 image_subjects:
   - it:Vienna
