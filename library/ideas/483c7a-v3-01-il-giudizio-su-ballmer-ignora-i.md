@@ -29,7 +29,7 @@ image:
   key: 22bc0f94ac70af3e66ac15c7.webp
   w: 681
   h: 969
-  credit: "Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se)…"
+  credit: "Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons)…"
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Steve_ballmer_2007_outdoors2-2.jpg
   article: en:Steve Ballmer

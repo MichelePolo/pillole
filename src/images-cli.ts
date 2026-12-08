@@ -7,6 +7,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { costUsd, IDEAS_DIR, MODEL } from './config.js';
+import { BATCH_DEADLINE_MS, cancelBatch, waitForBatch } from './batch.js';
 import { analyzeImage, type ImageHints } from './images-focus.js';
 import { cleanCredit, italianTitles, parseSubject, resolveImage, subjectOf, UA, type ImageMeta } from './images.js';
 import { buildRequest, IDEAS_PER_REQUEST, parseResponse } from './images-subjects.js';
@@ -123,10 +124,11 @@ async function captionIdeas(list: IdeaFile[]): Promise<void> {
   } else {
     const batch = await client.messages.batches.create({ requests: chunks.map((c, k) => ({ custom_id: `d${k}`, params: captions.buildRequest(values.model!, c) })) });
     console.log(`Batch ${batch.id}, in attesa…`);
-    let status = batch;
-    while (status.processing_status !== 'ended') {
-      await new Promise((r) => setTimeout(r, 30_000));
-      status = await client.messages.batches.retrieve(batch.id);
+    if (!(await waitForBatch(client, batch))) {
+      // Le immagini restano con il soggetto di prima: le didascalie si riprovano con --captions.
+      console.error(`Didascalie: batch ${batch.id} non finito in ${BATCH_DEADLINE_MS / 60_000} minuti, annullato`);
+      await cancelBatch(client, batch.id);
+      return;
     }
     for await (const r of await client.messages.batches.results(batch.id)) {
       if (r.result.type !== 'succeeded') {
@@ -247,12 +249,13 @@ if (chunks.length) {
   } else {
     const batch = await client.messages.batches.create({ requests: chunks.map((c, k) => ({ custom_id: `c${k}`, params: buildRequest(model, c) })) });
     console.log(`Batch ${batch.id}, in attesa…`);
-    let status = batch;
-    while (status.processing_status !== 'ended') {
-      await new Promise((r) => setTimeout(r, 30_000));
-      status = await client.messages.batches.retrieve(batch.id);
+    const ended = await waitForBatch(client, batch);
+    if (!ended) {
+      // Senza soggetti le idee si saltano e la notte dopo si riprovano; le altre vanno avanti.
+      console.error(`Soggetti: batch ${batch.id} non finito in ${BATCH_DEADLINE_MS / 60_000} minuti, annullato`);
+      await cancelBatch(client, batch.id);
     }
-    for await (const r of await client.messages.batches.results(batch.id)) {
+    if (ended) for await (const r of await client.messages.batches.results(batch.id)) {
       const chunk = chunks[Number(r.custom_id.slice(1))];
       if (r.result.type !== 'succeeded') {
         console.error(`  ✗ richiesta ${r.custom_id}: ${r.result.type}`);
@@ -267,19 +270,31 @@ if (chunks.length) {
   }
   const usd = costUsd(model, inTok, outTok) * (values.sync ? 1 : 0.5);
   console.log(`Soggetti scelti per ${todo.filter((i) => subjects.has(i.meta.id)).length} idee · ${inTok} + ${outTok} token · $${usd.toFixed(3)}`);
+  // I soggetti si salvano subito, prima di cercare le immagini: sono pagati, e se il giro si
+  // interrompe dopo, la notte seguente riparte da qui (idea con soggetti e senza image né image_miss).
+  if (!dry)
+    for (const idea of todo) {
+      const subs = subjects.get(idea.meta.id);
+      if (!subs) continue;
+      const file = path.join(IDEAS_DIR, idea.path);
+      await writeFile(file, setFrontKeys(await readFile(file, 'utf8'), { image_subjects: subs }));
+    }
 }
 
 // --- 2. immagini -------------------------------------------------------------------------
 // Un'immagine che si ripete non aiuta a ricordare: idee sorelle (stessa fonte) con la stessa
 // immagine sarebbero card consecutive uguali. Quindi un file al massimo una volta per fonte e
 // MAX_REUSE volte in tutta la biblioteca; se la prima voce dà un doppione si prova la seguente.
+// Lo stesso file si riconosce dalla sua pagina su Commons (image.page), non da key: key è l'hash
+// del WebP, che cambia se la codifica cambia (per esempio con il tetto di peso di TARGET_BYTES).
 const MAX_REUSE = 3;
-const usage = new Map<string, string[]>(); // file → idee che lo usano, in ordine di creazione
-for (const i of all) if (i.meta.image) usage.set(i.meta.image.key, [...(usage.get(i.meta.image.key) ?? []), i.meta.id]);
+const usage = new Map<string, string[]>(); // pagina del file → idee che lo usano, in ordine di creazione
+const use = (page: string, id: string) => usage.set(page, [...(usage.get(page) ?? []), id]);
+for (const i of all) if (i.meta.image) use(i.meta.image.page, i.meta.id);
 const sourceOf = new Map(all.map((i) => [i.meta.id, i.meta.source.id]));
-const release = (key: string | undefined, id: string) => key && usage.set(key, (usage.get(key) ?? []).filter((x) => x !== id));
-function taken(key: string, idea: IdeaFile): string | null {
-  const users = (usage.get(key) ?? []).filter((id) => id !== idea.meta.id);
+const release = (page: string | undefined, id: string) => page && usage.set(page, (usage.get(page) ?? []).filter((x) => x !== id));
+function taken(page: string, idea: IdeaFile): string | null {
+  const users = (usage.get(page) ?? []).filter((id) => id !== idea.meta.id);
   if (users.some((id) => sourceOf.get(id) === idea.meta.source.id)) return "già usata da un'idea della stessa fonte";
   if (users.length >= MAX_REUSE) return `già usata da ${users.length} idee`;
   return null;
@@ -289,11 +304,11 @@ const redo = new Set<string>();
 if (values.dedupe) {
   const seen = new Map<string, string[]>();
   for (const i of all) {
-    const key = i.meta.image?.key;
-    if (!key) continue;
-    const before = seen.get(key) ?? [];
+    const page = i.meta.image?.page;
+    if (!page) continue;
+    const before = seen.get(page) ?? [];
     if (before.some((id) => sourceOf.get(id) === i.meta.source.id) || before.length >= MAX_REUSE) redo.add(i.meta.id);
-    else seen.set(key, [...before, i.meta.id]);
+    else seen.set(page, [...before, i.meta.id]);
   }
   console.log(`Doppioni da rifare: ${redo.size}`);
 }
@@ -303,6 +318,7 @@ const report: Outcome[] = [];
 await mkdir(IMAGES_CACHE, { recursive: true });
 const upload = !dry && !values['no-upload'];
 let uploadFailed = 0;
+let errors = 0;
 
 for (const idea of ideas) {
   const subs = subjects.get(idea.meta.id);
@@ -311,29 +327,47 @@ for (const idea of ideas) {
   const pending = fresh || redo.has(idea.meta.id) || (values.force && !!values.ids) || (!idea.meta.image && (!idea.meta.image_miss || values.retry));
   const out: Outcome = { id: idea.meta.id, title: idea.title, context: idea.meta.context, subjects: subs, image: idea.meta.image, miss: idea.meta.image_miss, tried: [], warnings: [] };
   if (pending) {
-    release(idea.meta.image?.key, idea.meta.id);
+    const previous = idea.meta.image;
+    release(previous?.page, idea.meta.id);
     out.image = undefined;
     out.miss = subs.length ? undefined : 'nessun soggetto adatto';
-    for (const s of subs) {
-      const r = await resolveImage(s);
-      if ('miss' in r) {
-        out.tried.push(r.miss);
-        continue;
+    let notUploaded = false;
+    try {
+      for (const s of subs) {
+        const r = await resolveImage(s);
+        if ('miss' in r) {
+          out.tried.push(r.miss);
+          continue;
+        }
+        const why = taken(r.meta.page, idea);
+        if (why) {
+          out.tried.push(`${s}: immagine ${why}`);
+          continue;
+        }
+        out.image = r.meta;
+        out.warnings = r.warnings;
+        use(r.meta.page, idea.meta.id);
+        await writeFile(path.join(IMAGES_CACHE, r.meta.key), r.bytes);
+        break;
       }
-      const why = taken(r.meta.key, idea);
-      if (why) {
-        out.tried.push(`${s}: immagine ${why}`);
-        continue;
-      }
-      out.image = r.meta;
-      out.warnings = r.warnings;
-      usage.set(r.meta.key, [...(usage.get(r.meta.key) ?? []), idea.meta.id]);
-      await writeFile(path.join(IMAGES_CACHE, r.meta.key), r.bytes);
-      break;
+      // Prima nell'archivio, poi nell'idea: un'idea non deve mai puntare a un file che non c'è.
+      // Se il caricamento fallisce l'idea resta com'era e il giro dopo la riprova da capo.
+      notUploaded = !!(upload && out.image && (await uploadImages([out.image.key], IMAGES_CACHE)).failed.length);
+    } catch (err) {
+      // Un errore su un'idea (le API di Wikimedia anche dopo i tentativi, un file che sharp non
+      // legge) non ferma il giro: nel resoconto è un'immagine mancata, con l'errore; l'idea resta
+      // com'era (i soggetti sono già salvati) e la notte dopo si riprova.
+      errors++;
+      if (out.image) release(out.image.page, idea.meta.id);
+      if (previous) use(previous.page, idea.meta.id);
+      out.image = undefined;
+      out.miss = `errore: ${err instanceof Error ? err.message : String(err)}`;
+      out.tried.push(out.miss);
+      console.log(`✗ ${idea.title}\n    ${out.miss}`);
+      report.push(out);
+      continue;
     }
-    // Prima nell'archivio, poi nell'idea: un'idea non deve mai puntare a un file che non c'è.
-    // Se il caricamento fallisce l'idea resta com'era e il giro dopo la riprova da capo.
-    if (upload && out.image && (await uploadImages([out.image.key], IMAGES_CACHE)).failed.length) {
+    if (notUploaded) {
       uploadFailed++;
       console.log(`✗ ${idea.title}\n    caricamento non riuscito: idea lasciata com'era`);
       continue;
@@ -350,7 +384,7 @@ for (const idea of ideas) {
 }
 
 const withImage = report.filter((o) => o.image).length;
-console.log(`\n${withImage}/${report.length} idee con immagine${dry ? ' (prova a secco: idee non modificate)' : ''}`);
+console.log(`\n${withImage}/${report.length} idee con immagine${errors ? ` · ${errors} con errori, da riprovare` : ''}${dry ? ' (prova a secco: idee non modificate)' : ''}`);
 if (uploadFailed) {
   console.error(`${uploadFailed} immagini non caricate nell'archivio`);
   process.exitCode = 1;

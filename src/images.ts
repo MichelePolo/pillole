@@ -102,17 +102,52 @@ export async function italianTitles(enTitles: readonly string[]): Promise<Map<st
   return out;
 }
 
-// Le licenze ammesse: dominio pubblico (non solo statunitense), CC0, CC BY e CC BY-SA.
+// Le licenze ammesse: dominio pubblico in Italia (non solo statunitense), CC0, CC BY e CC BY-SA.
 // Niente NC/ND, GFDL da sola, fair use. Il dominio pubblico "solo USA" (per esempio un quadro del
-// 1928 di un pittore morto nel 1969, protetto in Italia fino al 2039) si riconosce dalle categorie.
+// 1928 di un pittore morto nel 1969, protetto in Italia fino al 2039) si riconosce dalle categorie:
+// un file in dominio pubblico si tiene solo se ha almeno una categoria che vale anche in Italia
+// (PD_ITALY); quelle statunitensi (PD-US-expired, PD US no notice, PD-1996…) da sole non bastano.
+// PD-Art e PD-scan dicono solo che la foto di un'opera piana non aggiunge diritti: conta la licenza
+// dell'opera, cioè il loro parametro («PD-Art (PD-old-100)» sì, «PD-Art (PD-US-expired)» no).
+// Le opere del governo federale statunitense (NASA, USGov…) restano ammesse, come prima.
+const PD_ITALY = new RegExp(
+  [
+    '^PD[- ](?:self|user|author|heirs|ineligible|textlogo|text|shape|chem|chart|algorithm|simple|anon-70-EU|anon-expired|EU\\b|Ital(?:y|ia)\\b)',
+    '^PDMark-owner$',
+    '^User-created public domain files$',
+    '^Screenshot film PD-Italia$',
+    '^PD-(?:ScottForesman|Highsmith|Gottlieb|Gotfryd)$', // archivi rilasciati dagli autori
+    '^PD[- ]?USGov', // il governo federale statunitense
+    '^PD[- ](?:NASA|USGS|USDA|USAID|NOAA)\\b',
+    '^PD[- ]US[- ](?:Government|Army|Navy|Air Force|Marines?|Coast Guard|Military|DoD|NIH|EPA|DOE|HHS|NIST|FEMA|NSA|FWS|FDA|Census|USIA|NOAA|HUD|NPS|FSA|money)\\b',
+  ].join('|'),
+  'i',
+);
+// Le categorie di servizio («… missing SDC copyright status») non dicono la licenza.
+const MAINTENANCE = /missing SDC|to be checked|Deprecated template/i;
+export function pdTag(category: string): string {
+  const k = category.replace(/^[^:]+:/, '').trim(); // «Category:», «Categoria:»
+  const wrapped = /^PD-(?:Art|scan)\s*(?:\((.+)\)|\|(.+))$/i.exec(k);
+  return wrapped ? (wrapped[1] ?? wrapped[2]).trim() : k;
+}
+function validInItaly(tag: string): boolean {
+  // PD-old: l'autore è morto da almeno 70 anni (senza numero vale 70). PD-old-auto si decide dalla
+  // categoria PD-old-N che mette accanto, perché da sola può voler dire anche 50 anni.
+  const old = /^PD[- ]old\b(.*)$/i.exec(tag);
+  if (old) {
+    if (/^[- ]auto/i.test(old[1])) return false;
+    const n = /^[- ](\d+)/.exec(old[1]);
+    return !n || Number(n[1]) >= 70;
+  }
+  const died = /^Author died more than (\d+) years ago/i.exec(tag);
+  if (died) return Number(died[1]) >= 70;
+  return PD_ITALY.test(tag);
+}
 export function licenseOk(code: string, categories: readonly string[]): boolean {
   const c = code.toLowerCase();
   if (/^cc-by(-sa)?-\d(\.\d)?(-[a-z]+)?$/.test(c) || c === 'cc0') return true;
   if (c !== 'pd') return false;
-  // Senza /i: "PD-US" non deve scattare su "PD-user" (rilascio dell'autore, valido ovunque).
-  const usOnly = categories.some((k) => /PD-US(?![a-zA-Z])|PD-1923|PD-1996|[Pp]ublic domain in the United States/.test(k));
-  const worldwide = categories.some((k) => /PD-(?:old|Art|self|user|author|USGov|NASA|ineligible|shape|textlogo|scan)|CC-PD-Mark/i.test(k));
-  return worldwide || !usOnly;
+  return categories.filter((k) => !MAINTENANCE.test(k)).some((k) => validInItaly(pdTag(k)));
 }
 
 // PEGI 3: Commons cataloga con precisione nudi, cadaveri e violenza; queste categorie bastano a
@@ -129,13 +164,20 @@ const UNSAFE = /\bnud(e|es|ity|ism|ist)\b|\bnaked\b|naturis[mt]|topless|genital|
 export const unsafeCategory = (categories: readonly string[]) =>
   categories.find((c) => SEXUAL.test(c)) ?? (isArtwork(categories) ? undefined : categories.find((c) => UNSAFE.test(c)));
 
+// Le entità HTML che Commons lascia nei metadati: numeriche (&#160; &#xA0;) e le più comuni per nome.
+// Una sola passata, così «&amp;lt;» resta «&lt;» e non diventa «<».
+const ENTITIES: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', shy: '', ndash: '–', mdash: '—', hellip: '…',
+  laquo: '«', raquo: '»', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', copy: '©', middot: '·', times: '×',
+};
+const decodeEntities = (s: string) =>
+  s.replace(/&(?:#(\d+)|#x([0-9a-f]+)|([a-z]+));/gi, (all, dec: string | undefined, hex: string | undefined, name: string | undefined) => {
+    if (name) return ENTITIES[name.toLowerCase()] ?? all;
+    const cp = dec ? Number(dec) : parseInt(hex!, 16);
+    return cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : all;
+  });
 const plain = (html: string) =>
-  html
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .replace(/&nbsp;/g, ' ')
+  decodeEntities(html.replace(/<[^>]+>/g, ' '))
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -149,6 +191,7 @@ export function cleanCredit(raw: string): string {
   let t = plain(raw)
     .replace(new RegExp(`\\(\\s*${ROLE}(?:\\s*[·|]\\s*${ROLE})*\\s*\\)`, 'gi'), '')
     .replace(/\s*\[[^\]]*\bmail\s*:[^\]]*\]/gi, '') // «[user: x, mail: nome at dominio]»: niente indirizzi
+    .replace(/(?:mailto:)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, '') // né quelli scritti per intero
     .replace(/(?:\bUnknown\s*(?:author|artist|photographer|illustrator|engraver)s?(?=[^A-Za-z]|$|Unknown)\s*)+/gi, 'Unknown ') // il modello {{Unknown|author}} di Commons, anche ripetuto
     .replace(/(?<!Autore\s)\b(Sconosciuto|Unknown)\b\s*(Unknown author|autore sconosciuto)?/gi, 'Autore sconosciuto')
     // Le parole del modello restate incollate («Autore sconosciutoauthor»), ripetute o con aggiunte.
@@ -166,11 +209,13 @@ export function cleanCredit(raw: string): string {
     .replace(/\.\s+(?:Feel free|Please|If you|You (?:may|can)|Permission)\b.*$/i, '.') // le istruzioni di chi ha caricato
     .replace(/(^|[\s(,;])(?:[a-z]{2,3}:)?User\s*:\s*(?=\S)/gi, '$1') // «User:Mario», «en:User:Mario» → «Mario»
     .replace(/\(\s+/g, '(')
-    .replace(/\s*\(\s*\)/g, '') // parentesi rimaste vuote
+    .replace(/\(\s*[,;:]\s*/g, '(') // i separatori rimasti accanto a un indirizzo tolto: «(… commons, )»
+    .replace(/\s*[,;:]\s*\)/g, ')')
+    .replace(/\s*(?:\(\s*\)|\[\s*\]|<\s*>)/g, '') // parentesi rimaste vuote
     .replace(/\s+([,;:.)])/g, '$1') // gli spazi lasciati dai link prima della punteggiatura
     .replace(/\s+/g, ' ')
     .trim();
-  t = t.replace(/^[,;:.\s]+/, '');
+  t = t.replace(/^[,;:.\s]+/, '').replace(/[\s,;:]+$/, '');
   if (/^this (work|file|image) is (licensed|in the public domain)/i.test(t)) return ''; // è il testo della licenza, non l'autore
   const url = /^https?:\/\/[^\s/]+/.exec(t); // solo la fonte (con eventuali altri link): basta il sito
   if (url && (/^https?:\/\/\S+$/.test(t) || /^https?:\/\/\S+\s+(Gallery|Source|Fonte)\s*:/i.test(t))) return new URL(url[0]).hostname.replace(/^www\./, '');
