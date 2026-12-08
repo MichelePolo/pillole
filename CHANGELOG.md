@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.10](https://github.com/MichelePolo/pillole/compare/v0.2.9...v0.2.10) (2026-12-08)
+
+
+### Features
+
+* **immagini:** tetto di peso di 150 KB per le immagini nuove ([#117](https://github.com/MichelePolo/pillole/issues/117)) ([940b94c](https://github.com/MichelePolo/pillole/commit/940b94ce78cd5fb89d9f17c714b436c9540383c2))
+
+
+### Bug Fixes
+
+* **immagini:** licenze solo USA, email nei crediti, errori e batch senza scadenza ([#119](https://github.com/MichelePolo/pillole/issues/119)) ([c66c065](https://github.com/MichelePolo/pillole/commit/c66c065be7d95f17a566c04adf40883a7a05ac58))
+* **immagini:** tolte 17 immagini non in pubblico dominio in Italia ([#120](https://github.com/MichelePolo/pillole/issues/120)) ([9160aa8](https://github.com/MichelePolo/pillole/commit/9160aa8957a11b1756428e7c86d24ddadad4bf00))
+
 ## [0.2.9](https://github.com/MichelePolo/pillole/compare/v0.2.8...v0.2.9) (2026-12-07)
 
 
