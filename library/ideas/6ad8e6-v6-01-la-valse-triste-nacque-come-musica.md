@@ -17,9 +17,9 @@ source:
 anchor: that it was originally part of the incidental music for a play
 anchor_check: exact
 quiz:
-  q: Nel dramma Kuolema di Arvid Järnefelt, che cosa segnala l'arrivo della Morte nella prima scena?
-  a: La musica si interrompe quando la Morte bussa tre volte alla porta, e la donna viene reclamata nella forma del marito defunto.
-deep: "Il valzer è la forma di una morte che invita alla danza: nel dramma la musica si interrompe quando la Morte bussa tre volte alla porta, e a reclamare la donna è la figura del marito defunto. Il brano è rimasto legato al tema della morte anche da solo. La fonte lo ricorda nel film Death Takes a Holiday del 1934, dove la Morte danza con Grazia in giardino mentre dall'interno della villa suona proprio questa musica."
+  q: Per quale opera Jean Sibelius scrisse in origine la musica che sarebbe diventata la Valse triste?
+  a: Come musica di scena per Kuolema (Morte), il dramma di Arvid Järnefelt del 1903, per la danza di una donna in punto di morte.
+deep: "Il valzer è la forma di una morte che invita alla danza: nel dramma la musica si interrompe quando la Morte bussa tre volte alla porta, e a reclamare la donna è la figura del marito defunto. Il brano è rimasto legato al tema della morte anche da solo. Lo si sente anche nel film Death Takes a Holiday del 1934, dove la Morte danza con Grazia in giardino mentre dall'interno della villa suona proprio questa musica."
 image_subjects:
   - it:Valse triste
   - en:Valse triste

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel libro Beneath the Wage di Annie McClanahan, che cosa c'è di reale dietro la promessa di essere il proprio capo nella gig economy?
   a: Una sorveglianza intensificata, un ritmo più veloce e una disponibilità continua anche nel tempo non pagato, governata da un algoritmo.
-deep: "Il caso della California è emblematico: la sua Corte Suprema ha insistito sul contatto minimo con la direzione, ma l'autrice descrive un \"boss algoritmico\" che esercita un controllo intenso. La formula del collaboratore indipendente viene definita soprattutto per negazione: ciò che non copre, come assicurazione contro la disoccupazione, previdenza, congedi e tutela contro le discriminazioni."
+deep: "Il caso della California è emblematico: la sua Corte Suprema ha insistito sul contatto minimo con la direzione, ma McClanahan descrive un \"boss algoritmico\" che esercita un controllo intenso. La formula del collaboratore indipendente viene definita soprattutto per negazione: ciò che non copre, come assicurazione contro la disoccupazione, previdenza, congedi e tutela contro le discriminazioni."
 image_subjects:
   - it:Gig economy
   - en:Gig economy

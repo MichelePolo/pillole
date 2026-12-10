@@ -2,13 +2,11 @@
 id: 9e1d58-v6-03-aggiornare-una-stima-con-altre-stime
 lang: it
 kind: metodo
-context: Sutton e Barto, sul bootstrapping
+context: Lilian Weng, le differenze temporali
 topics:
   - ai
-  - psicologia
 subtopics:
   - agenti
-  - apprendimento-memoria
 source:
   id: 9e1d58627b38
   lang: en
@@ -19,9 +17,9 @@ source:
 anchor: TD learning methods update targets with regard to existing estimates rather than exclusively relying on actual rewards and complete returns
 anchor_check: exact
 quiz:
-  q: Che cosa distingue il bootstrapping delle differenze temporali dal metodo Monte Carlo?
+  q: Nel reinforcement learning, che cosa distingue il bootstrapping delle differenze temporali dal metodo Monte Carlo?
   a: Le differenze temporali aggiornano le stime usando altre stime e possono imparare da episodi incompleti, mentre Monte Carlo attende la fine dell'episodio.
-deep: "Il bootstrapping è efficiente ma introduce un rischio: se la stima del punto successivo è sbagliata, l'errore si propaga all'indietro lungo la catena di stati. Il testo collega questo rischio al cosiddetto deadly triad, la combinazione di off-policy, approssimazione non lineare e bootstrapping, che può rendere l'addestramento instabile o divergente."
+deep: "Il bootstrapping è efficiente ma introduce un rischio: se la stima del punto successivo è sbagliata, l'errore si propaga all'indietro lungo la catena di stati. Questo rischio è legato alla cosiddetta «triade letale» (deadly triad), la combinazione di off-policy, approssimazione non lineare e bootstrapping, che può rendere l'addestramento instabile o divergente."
 image_subjects:
   - en:Temporal difference learning
   - en:Richard S. Sutton

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Xunzi, la correttezza dei nomi non può essere stabilita dalla disputa razionale?
   a: Perché le convenzioni linguistiche sono in ultima analisi arbitrarie, quindi devono essere stabilite dall'autorità dei sovrani saggi.
-deep: "Xunzi usò l'argomento di Zhuangzi sugli indessicali, cioè il fatto che i termini cambiano referente con il contesto, per sostenere che non esiste un fondamento razionale invariabile dei nomi. Da qui la sua conclusione: chi inventa nomi di propria autorità \"sovverte\" l'ordine e va condannato come chi falsifica pesi e misure. Il testo nota la tensione tra questa fiducia nell'autorità e il bisogno di spiegare perché una convenzione sia migliore di un'altra."
+deep: "Xunzi usò l'argomento di Zhuangzi sugli indessicali, cioè il fatto che i termini cambiano referente con il contesto, per sostenere che non esiste un fondamento razionale invariabile dei nomi. Da qui la sua conclusione: chi inventa nomi di propria autorità \"sovverte\" l'ordine e va condannato come chi falsifica pesi e misure. Resta una tensione tra questa fiducia nell'autorità e il bisogno di spiegare perché una convenzione sia migliore di un'altra."
 image_subjects:
   - it:Xunzi
   - en:Xunzi

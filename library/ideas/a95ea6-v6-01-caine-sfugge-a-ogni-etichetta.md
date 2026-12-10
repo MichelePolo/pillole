@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella carriera di Michael Caine, che cosa dimostrano i ruoli che vanno da Harry Palmer ad Alfie fino al gangster di Carter?
   a: Che l'attore cambiava identità da un ruolo all'altro, sfuggendo a un'etichetta fissa.
-deep: "Il caso più chiaro è Zulu: Caine vi interpreta un ufficiale aristocratico pur essendo figlio di un facchino del mercato del pesce, e la fonte nota che il suo accento altoborghese lo metteva a disagio. Reinventarsi, per lui, significava dunque anche imparare una voce diversa da quella d'origine. Il limite del criterio è che la fonte stessa riconosce lavori più deboli, come La vendetta di Carter, dove la nuova versione non regge il confronto con l'originale."
+deep: "Il caso più chiaro è Zulu: Caine vi interpreta un ufficiale aristocratico pur essendo figlio di un facchino del mercato del pesce, e quell'accento altoborghese lo metteva a disagio. Reinventarsi, per lui, significava dunque anche imparare una voce diversa da quella d'origine. Non tutto riuscì: il remake La vendetta di Carter (2000) è tra i suoi lavori meno felici."
 image_subjects:
   - it:Michael Caine
   - en:Michael Caine
@@ -43,4 +43,4 @@ created: 2026-12-08T13:22:50.990Z
 
 # Caine sfugge a ogni etichetta
 
-Secondo Luca Prono, la grandezza di Michael Caine sta nel rifiutare ogni etichetta. Dopo lo sfondamento con Zulu, l'attore passa dalla spia disincantata Harry Palmer al seduttore proletario di Alfie, poi al gangster freddo di Carter e all'umorismo di Un colpo all'italiana. ==Ogni ruolo è una nuova identità, non una variazione dello stesso personaggio.== Anche nel nuovo millennio, con Cuarón, Sorrentino e soprattutto Christopher Nolan, la sua carriera non si riduce alla nostalgia, ma cerca autori che lo sorprendano ancora.
+Secondo Luca Prono, la grandezza di Michael Caine sta nel rifiutare ogni etichetta. Dopo il successo di Zulu, l'attore passa dalla spia disincantata Harry Palmer al seduttore proletario di Alfie, poi al gangster freddo di Carter e all'umorismo di Un colpo all'italiana. ==Ogni ruolo è una nuova identità, non una variazione dello stesso personaggio.== Anche nel nuovo millennio, con Cuarón, Sorrentino e soprattutto Christopher Nolan, la sua carriera non si riduce alla nostalgia, ma cerca autori che lo sorprendano ancora.

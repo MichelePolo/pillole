@@ -7,7 +7,6 @@ topics:
   - ai
 subtopics:
   - agenti
-  - sicurezza-allineamento
 source:
   id: 9e1d58627b38
   lang: en
@@ -20,7 +19,7 @@ anchor_check: exact
 quiz:
   q: In che cosa AlphaGo Zero si differenzia da AlphaGo nel modo di imparare a giocare a Go?
   a: AlphaGo Zero impara solo con il reinforcement learning e l'autogioco, senza partite di esperti umani oltre alle regole.
-deep: Rispetto ad AlphaGo, la versione Zero ha eliminato l'apprendimento supervisionato e ha unito in un'unica rete la politica e la funzione di valore. Il testo sottolinea che ha ottenuto prestazioni migliori con un tempo di addestramento più breve. Gli autori del testo suggeriscono di leggere i due articoli affiancati per cogliere le differenze, che sono soprattutto di architettura e di fonte dei dati di addestramento.
+deep: Rispetto ad AlphaGo, la versione Zero ha eliminato l'apprendimento supervisionato e ha unito in un'unica rete la politica e la funzione di valore. Ha ottenuto prestazioni migliori con un tempo di addestramento più breve. L'autrice suggerisce di leggere i due articoli affiancati per cogliere le differenze, che sono soprattutto di architettura e di fonte dei dati di addestramento.
 image_subjects:
   - en:AlphaGo Zero
   - en:AlphaGo
@@ -32,4 +31,4 @@ created: 2026-12-08T13:22:50.949Z
 
 # AlphaGo Zero impara giocando contro sé stesso
 
-AlphaGo Zero ha raggiunto un livello da professionista usando solo apprendimento per rinforzo e partite contro sé stesso, senza partite di esperti umani oltre alle regole del gioco. Rete neurale e ricerca ad albero Monte Carlo lavorano insieme: la rete suggerisce le mosse e valuta le posizioni, la ricerca migliora la scelta, e la rete viene poi addestrata sui risultati. ==Un sistema può superare la conoscenza umana partendo solo dalle regole.==
+AlphaGo Zero ha raggiunto un livello da professionista usando solo apprendimento per rinforzo e partite contro sé stesso, senza partite di esperti umani oltre alle regole del gioco. Rete neurale e ricerca ad albero Monte Carlo lavorano insieme: la rete suggerisce le mosse e valuta le posizioni, la ricerca migliora la scelta, e la rete viene poi addestrata sui risultati. ==Un sistema può arrivare al livello dei migliori umani partendo solo dalle regole.==

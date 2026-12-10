@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:51.020Z
 
 # Per Sibelius le gru erano una guida
 
-Jean Sibelius era affascinato dalle gru e attribuiva loro un valore simbolico. Nel suo diario annota di vederle volare verso sud ogni giorno, piene di musica, e di sentirsi il loro allievo obbediente: il loro grido era il filo che guidava la sua vita. Questo interesse entra davvero nella musica. Nel dramma Kuolema i violini imitano il richiamo delle gru, e in seguito due numeri vengono fusi nella «Scene with Cranes», dove i clarinetti ne riproducono i versi.
+Jean Sibelius era affascinato dalle gru e attribuiva loro un valore simbolico. Nel suo diario annota di vederle volare verso sud ogni giorno, piene di musica, e di sentirsi il loro allievo obbediente: il loro grido era il filo che guidava la sua vita. Questo interesse entra davvero nella musica. Nel dramma Kuolema i violini imitano il richiamo delle gru, e in seguito due numeri vengono fusi nella «Scena con gru», dove i clarinetti ne riproducono i versi.

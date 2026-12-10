@@ -17,9 +17,9 @@ source:
 anchor: Discontinuity, however, was actually twice as frequent in mind wandering.
 anchor_check: exact
 quiz:
-  q: Nello studio di Windt e Kirberg, come si differenziano i salti improvvisi dei pensieri vaganti dalle trasformazioni dei sogni?
-  a: Nei pensieri vaganti il cambiamento avviene con salti da un argomento all'altro, mentre nei sogni le cose si riempiono di dettagli e si trasformano, intrecciando fonti diverse.
-deep: "Un partecipante descrive il proprio vagabondaggio come un passare tra molte versioni di sé: un'insegnante di liceo che pensa al preside, a uno sport extra, a situazioni possibili in prima persona. Il sogno, invece, tende a riempire i dettagli: una spiaggia diventa un parco con panchine, e chi cammina accanto si trasforma in un altro. Il salto del pensiero errante e la trasformazione del sogno sono due modi diversi di cambiare scena."
+  q: Nello studio di Windt e Kirberg, la discontinuità, cioè il passaggio improvviso da una cosa all'altra, era più frequente nei sogni o nei pensieri vaganti?
+  a: Nei pensieri vaganti, dove era circa il doppio che nei sogni.
+deep: "Un partecipante descrive il proprio vagabondaggio come un passare tra molte versioni di sé: immaginandosi insegnante di liceo, salta da un preside che non gli piace a un'attività sportiva extrascolastica, esplorando in prima persona le situazioni possibili. Il sogno, invece, tende a riempire i dettagli: una spiaggia diventa un parco con panchine, e chi cammina accanto si trasforma in un altro. Il salto del pensiero errante e la trasformazione del sogno sono due modi diversi di cambiare scena."
 image_subjects:
   - en:Mind-wandering
   - it:Sogno

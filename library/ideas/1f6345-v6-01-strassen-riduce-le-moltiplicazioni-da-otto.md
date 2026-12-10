@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel metodo di Strassen per matrici due per due, che cosa cambia rispetto al calcolo classico?
   a: Le moltiplicazioni scendono da otto a sette, mentre le addizioni e sottrazioni aumentano molto.
-deep: Il guadagno si vede solo nel caso asintotico, cioè per matrici abbastanza grandi da compensare le addizioni in più. Per due matrici due per due le operazioni totali salgono da 12 a 25, quindi il trucco, da solo, non rende più veloce il calcolo di una matrice piccola. Il passaggio ricorsivo ai blocchi è ciò che porta l'esponente a log in base 2 di 7, valore che la fonte indica come circa 2,807.
+deep: Il guadagno si vede solo nel caso asintotico, cioè per matrici abbastanza grandi da compensare le addizioni in più. Per due matrici due per due le operazioni totali salgono da 12 a 25, quindi il trucco, da solo, non rende più veloce il calcolo di una matrice piccola. Il passaggio ricorsivo ai blocchi è ciò che porta l'esponente a log in base 2 di 7, cioè circa 2,807.
 image_subjects:
   - en:Strassen algorithm
   - it:Volker Strassen

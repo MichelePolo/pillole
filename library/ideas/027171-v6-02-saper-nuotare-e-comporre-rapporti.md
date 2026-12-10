@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel corso di Deleuze su Spinoza, perché saper nuotare è un'arte di comporre rapporti?
   a: Perché nuotare non è dominare l'acqua né subirla, ma integrare il corpo con l'acqua trovando un assetto in cui corpo ed elemento si adattano l'uno all'altro.
-deep: "Il tutorial è semplice, ma l'autrice lo usa per un esercizio di pensiero: immaginare di abbandonare ogni possesso, lasciando a riva tutto tranne sé stessi, senza affogare davvero. Da qui emerge un'idea più difficile: una casa, un territorio o un pensiero non sono proprietà di un io, ma intensificazioni di forze e prodotti di relazioni. Il limite è che l'esercizio resta un esercizio: la vita reale, con l'affitto da pagare, non si lascia abbandonare così facilmente."
+deep: "L'esempio del nuoto è semplice, ma l'autrice lo usa per un esercizio di pensiero: immaginare di abbandonare ogni possesso, lasciando a riva tutto tranne sé stessi, senza affogare davvero. Da qui emerge un'idea più difficile: una casa, un territorio o un pensiero non sono proprietà di un io, ma intensificazioni di forze e prodotti di relazioni. Il limite è che l'esercizio resta un esercizio: la vita reale, con l'affitto da pagare, non si lascia abbandonare così facilmente."
 image_subjects:
   - it:Baruch Spinoza
   - en:Baruch Spinoza

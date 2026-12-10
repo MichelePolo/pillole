@@ -2,7 +2,7 @@
 id: 080771-v6-03-il-reclutamento-dei-nemici-ha-due
 lang: it
 kind: storia
-context: Operation Paperclip, il reclutamento di scienziati tedeschi
+context: Il reclutamento di scienziati tedeschi nel dopoguerra
 topics:
   - storia
   - tecnologia

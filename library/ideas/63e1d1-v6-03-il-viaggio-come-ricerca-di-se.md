@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nell'ultima storia di Corto Maltese, Mu – la città perduta, che cosa cerca il protagonista e come finisce la ricerca?
   a: Cerca il continente scomparso di Mu, che appare solo per un attimo e si dissolve nel nulla.
-deep: Nel 1992, alle Samoa, Pratt non raggiunse la tomba di Robert Louis Stevenson perché un ciclone aveva abbattuto alberi sul sentiero e il suo corpo era appesantito. Il rimpianto per quella visita mancata mostra quanto per lui la ricerca contasse più del risultato. La lettura resta utile per capire perché l'avventura, nelle sue storie, sia spesso malinconica.
+deep: Nel 1992, alle Samoa, Pratt non raggiunse la tomba di Robert Louis Stevenson perché un ciclone aveva abbattuto alberi sul sentiero e il suo corpo era appesantito. Il rimpianto per quella visita mancata mostra quanto per lui la ricerca contasse più del risultato. Anche per questo l'avventura, nelle sue storie, è spesso malinconica.
 image_subjects:
   - it:Corto Maltese
   - it:Hugo Pratt
@@ -43,4 +43,4 @@ created: 2026-12-08T13:22:51.086Z
 
 # Il viaggio come ricerca di sé
 
-Nei racconti di Pratt il viaggio non serve soltanto a spostare i personaggi da un luogo all'altro. Corto Maltese cerca continenti perduti, isole e tracce di storie lontane, ma l'oggetto della ricerca resta spesso sfuggente, come il continente di Mu che si dissolve appena intravisto. Il viaggio diventa così una domanda aperta più che una conquista. Questa tensione tra cercare e non trovare attraversa anche la vita dell'autore, che non riuscì a salire sul monte Vaea.
+Nei racconti di Pratt il viaggio non serve soltanto a spostare i personaggi da un luogo all'altro. Corto Maltese cerca continenti perduti, isole e tracce di storie lontane, ma l'oggetto della ricerca resta spesso sfuggente, come il continente di Mu che si dissolve appena intravisto. Il viaggio diventa così una domanda aperta più che una conquista. Questa tensione tra cercare e non trovare attraversa anche la vita dell'autore, che nel 1992, alle Samoa, non riuscì a salire sul monte Vaea fino alla tomba di Stevenson.

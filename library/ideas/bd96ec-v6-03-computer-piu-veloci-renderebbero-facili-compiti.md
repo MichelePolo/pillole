@@ -12,6 +12,7 @@ source:
   id: bd96ec284464
   lang: en
   title: Against essential and accidental complexity
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/essential-complexity/
 anchor: ggplot only exists because computers are so fast
@@ -26,16 +27,7 @@ image_subjects:
   - en:Dan Luu
   - en:Fred Brooks
   - en:ggplot2
-image:
-  key: d39321bce6927c195bbb1604.webp
-  w: 800
-  h: 924
-  credit: Bill Carney, Hadley Wickham, Greg Swinehart
-  license: CC0
-  page: https://commons.wikimedia.org/wiki/File:Ggplot2_hex_logo.svg
-  article: en:Ggplot2
-  subject: Logo di ggplot2
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.073Z

@@ -45,4 +45,4 @@ created: 2026-12-08T13:22:50.907Z
 
 # Riprodurre la coscienza non segue dalle capacità attuali
 
-Secondo il saggista Michael Pollan, molte prassi intelligenti possono essere riprodotte dalle macchine, ma questo non autorizza a concludere che la coscienza sia riproducibile né che la sua comparsa in nuove forme sia imminente. Nessuna forma attuale di IA soddisfa, secondo l'articolo, i criteri per rientrare nella definizione di coscienza. Chi sostiene un'IA cosciente dovrebbe quindi adottare una definizione diversa e più bassa di coscienza.
+Secondo il saggista Michael Pollan, molte prassi intelligenti possono essere riprodotte dalle macchine, ma questo non autorizza a concludere che la coscienza sia riproducibile né che la sua comparsa in nuove forme sia imminente. C'è anche un certo accordo sul fatto che nessuna forma attuale di IA soddisfi i criteri per rientrare nella definizione di coscienza. Per Manera, chi sostiene un'IA cosciente dovrebbe quindi adottare una definizione diversa e più bassa di coscienza.

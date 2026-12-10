@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel libro Beneath the Wage di Annie McClanahan, perché la mancia può essere considerata una forma di pagamento simile al salario in natura?
   a: Perché anche la mancia è imprevedibile e non regolata, e sposta il controllo del lavoro dal datore di lavoro al cliente.
-deep: "Il meccanismo ha una conseguenza pratica: la retribuzione dipende dal comportamento dei clienti e dalla domanda, quindi il lavoratore si autogestisce senza le protezioni del lavoro dipendente. Le forme di pagamento a cottimo o a compito, oggi come nel passato, rendono difficile applicare le tecniche del management scientifico e rafforzano l'esclusione dei servizi dalle regole sul lavoro."
+deep: "Pagato a mancia, a cottimo o a compito, il lavoro dei servizi è più precario: questi modi di pagare scaricano sul lavoratore la gestione di sé proprio dove le tecniche del management scientifico sono troppo difficili da applicare. E l'idea che i servizi sfuggissero alla razionalizzazione del management scientifico ha permesso di escluderli da norme, riforme e tutele del lavoro."
 image_subjects:
   - it:Mancia
   - en:Tip (gratuity)
@@ -43,4 +43,4 @@ created: 2026-12-08T13:22:51.026Z
 
 # La mancia ha sostituito il salario in natura
 
-Secondo Annie McClanahan, prima dell'industrializzazione molti lavoratori erano pagati in cibo, bevande o alloggio, con accordi informali più che con contratti. Quando il lavoro dei servizi si è spostato dagli spazi domestici a quelli pubblici, la mancia ha preso questo posto. Anche la mancia è imprevedibile, e sposta il controllo sul lavoratore dal datore di lavoro al cliente. La paga oraria standard, dunque, è stata storicamente un'eccezione più che la norma.
+Secondo Annie McClanahan, storicamente, anche in piena industrializzazione, molti lavoratori erano pagati in cibo, bevande o alloggio, con accordi informali più che con contratti. Quando il lavoro dei servizi si è spostato dagli spazi domestici a quelli pubblici, la mancia ha preso questo posto. Anche la mancia è imprevedibile, e sposta il controllo sul lavoratore dal datore di lavoro al cliente. La paga oraria standard, dunque, è stata storicamente un'eccezione più che la norma.

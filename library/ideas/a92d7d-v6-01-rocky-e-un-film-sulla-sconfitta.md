@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel film Rocky del 1976, qual è secondo Baldassarre il vero soggetto, al di là della storia sportiva?
   a: L'America perdente e la desolazione urbana e umana in cui vive il protagonista, più che la vittoria sul ring.
-deep: Il film fu scritto di getto da Sylvester Stallone, in cerca di riscatto personale, e il regista John G. Avildsen ne sottolinea il tono dimesso. Il cinema americano degli anni Settanta, da Taxi Driver a Un uomo da marciapiede, mostra la stessa società ai margini. Rocky IV, di impronta reaganiana, e Rocky V tornano poi rispettivamente alla glorificazione e al realismo.
+deep: Il film fu scritto di getto da Sylvester Stallone, in cerca di riscatto personale, e il regista John G. Avildsen ne sottolinea il tono dimesso. Il cinema americano di quegli anni, da Un uomo da marciapiede (1969) a Taxi Driver (1976), mostra la stessa società ai margini. Rocky IV, di impronta reaganiana, e Rocky V segnano poi rispettivamente il culmine della glorificazione e il ritorno al realismo.
 image_subjects:
   - it:Rocky (film)
   - en:Rocky (film)
@@ -46,4 +46,4 @@ created: 2026-12-08T13:22:50.867Z
 
 # Rocky è un film sulla sconfitta, non sul trionfo
 
-Secondo Roberto Baldassarre, il film è un ritratto di perdenti: il protagonista Balboa vive una vita mediocre in una Philadelphia degradata, tra debiti, bar e lavori umili. La storia del pugile che conquista la fama è dunque uno sfondo, mentre il centro è la desolazione urbana e umana. Il successo arriva dopo, nella saga, che edulcora e glorifica questa visione. ==Il vero soggetto è l'America perdente, non la vittoria sportiva.==
+Secondo Roberto Baldassarre, il film è un ritratto di perdenti: il protagonista Balboa vive una vita mediocre in una Philadelphia degradata, tra crediti da riscuotere per il boss del quartiere, bar e lavori umili. La storia del pugile che conquista la fama è dunque uno sfondo, mentre il centro è la desolazione urbana e umana. Il successo arriva dopo, nella saga, che edulcora e glorifica questa visione. ==Il vero soggetto è l'America perdente, non la vittoria sportiva.==

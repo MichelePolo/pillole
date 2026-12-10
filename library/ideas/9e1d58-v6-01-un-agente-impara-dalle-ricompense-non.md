@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel reinforcement learning, quale segnale guida un agente che si trova in un ambiente sconosciuto?
   a: Un segnale di ricompensa ottenuto interagendo con l'ambiente, che l'agente cerca di massimizzare nel tempo.
-deep: "Il testo ricorda che l'idea è nata per problemi concreti: un bot che gioca per ottenere punteggi alti, o un robot che completa compiti fisici. In entrambi i casi nessuno spiega all'agente quale mossa sia giusta; l'agente deve scoprirlo provando e osservando quanto guadagna. Questo rende il metodo adatto ai problemi in cui fornire esempi corretti è costoso o impossibile."
+deep: "L'idea nasce da problemi concreti: un bot che gioca per ottenere punteggi alti, o un robot che completa compiti fisici. In entrambi i casi nessuno spiega all'agente quale mossa sia giusta; l'agente deve scoprirlo provando e osservando quanto guadagna. Questo rende il metodo adatto ai problemi in cui fornire esempi corretti è costoso o impossibile."
 image_subjects:
   - it:Apprendimento per rinforzo
   - en:Reinforcement learning

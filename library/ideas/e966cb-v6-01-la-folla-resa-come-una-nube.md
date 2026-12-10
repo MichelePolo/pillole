@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel corto animato Vista mare, perché la folla dei turisti è disegnata come una nube invece che come singole persone?
   a: Perché la nube mette in primo piano il comportamento collettivo, cioè il gesto ripetuto, più che i singoli individui.
-deep: "Il procedimento è quello della caricatura per massa: si toglie l'identità al singolo per mostrare un comportamento. La satira lo usa da sempre, ma ha un limite: chi è rappresentato come massa diventa un bersaglio collettivo, e il disegno non distingue chi è consapevole da chi non lo è. Nella recensione il peso maggiore ricade su chi subisce il fenomeno in prima persona, cioè gli abitanti delle località turistiche."
+deep: "Il procedimento è quello della caricatura per massa: si toglie l'identità al singolo per mostrare un comportamento. Nella recensione la nube è fatta di cellulari, aste allungabili, cappellini, braccia, occhiali da sole e ghigni, e una capra che bruca inconsapevole apre e chiude il corto come commento sardonico al «pensiero vacante» delle masse. Per Renzi il peso maggiore ricade su chi subisce il fenomeno in prima persona, cioè gli abitanti delle località turistiche."
 image_subjects:
   - it:Turismo di massa
   - en:Overtourism
@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:51.015Z
 
 # La folla resa come una nube tossica
 
-Nel corto Vista mare la folla dei turisti non ha volti individuali: appare come una nube da cui spuntano cellulari, aste per selfie, cappellini e ghigni. Il disegno cancella le singole persone e mostra soltanto il gesto ripetuto, che è il vero bersaglio della satira. Secondo Vittorio Renzi questa scelta rende efficace la critica: il turismo di massa non nasce da individui cattivi, ma da un comportamento collettivo che sommerge chi vive nei luoghi visitati. Lo sguardo passa così dal singolo al sistema, cioè al modo in cui la folla occupa il paese.
+Nel corto Vista mare la folla dei turisti non ha volti individuali: appare come una nube da cui spuntano cellulari, aste per selfie, cappellini e ghigni. Il disegno cancella le singole persone e mostra soltanto il gesto ripetuto, che è il vero bersaglio della satira. Secondo Vittorio Renzi questa scelta rende efficace la critica: a essere presa di mira è l'inconsapevolezza delle masse, e il degrado che ne deriva sommerge prima di tutto chi vive nei luoghi visitati. Lo sguardo passa così dal singolo al sistema, cioè al modo in cui la folla occupa il paese.

@@ -2,7 +2,7 @@
 id: 1e080f-v6-03-il-problema-difficile-riguarda-l-esperienza
 lang: it
 kind: concetto
-context: Il problema difficile della coscienza, in filosofia della mente
+context: Il problema difficile della coscienza
 topics:
   - filosofia
   - psicologia
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa chiede, in filosofia della mente, il problema difficile della coscienza?
   a: Come e perché gli organismi possiedano i qualia, cioè la coscienza fenomenica ed esperienza soggettiva.
-deep: "Il problema è stato formulato come distinzione tra funzioni cognitive, spiegabili per via meccanica, e il fatto che ci sia 'qualcosa che si prova' a svolgerle. L'articolo lo collega alla questione dell'IA: anche un sistema molto competente potrebbe non avere esperienza soggettiva, e nessun test di comportamento basta a escluderlo con certezza."
+deep: "Il problema è stato formulato come distinzione tra funzioni cognitive, spiegabili per via meccanica, e il fatto che ci sia 'qualcosa che si prova' a svolgerle. La questione tocca anche l'IA: anche un sistema molto competente potrebbe non avere esperienza soggettiva, e nessun test di comportamento basta a escluderlo con certezza."
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:

@@ -19,9 +19,9 @@ source:
 anchor: The cleverer I am at miniaturizing the world
 anchor_check: exact
 quiz:
-  q: Secondo Gaston Bachelard, che rapporto c'è tra rimpicciolire il mondo e possederlo, e come lo applica la fonte ai dioramas di Schouten?
-  a: Più si è bravi a miniaturizzare il mondo, meglio lo si possiede, perché il piccolo si porta alla propria presa; la fonte usa questo per chiedersi quanto Schouten conoscesse il mondo che ritraeva.
-deep: "Il materiale conferma il punto: le figure sono di papier-mâché pressato in uno stampo e risultano vuote all'interno, come si vede guardandole di lato. Il Rijksmuseum, nelle sue descrizioni, si concentra sul valore narrativo, cioè i tipi di barche nel porto o l'uomo in abito elegante nell'angolo della scena du. Nessuno di questi aspetti spiega perché scegliere proprio il diorama, e la fonte lascia la domanda aperta."
+  q: Secondo Gaston Bachelard, che rapporto c'è tra rimpicciolire il mondo e possederlo, e che cosa suggerisce per i diorama di Gerrit Schouten?
+  a: Più si è bravi a miniaturizzare il mondo, meglio lo si possiede, perché il piccolo si porta alla propria presa; nei diorama di Schouten fa chiedere quanto l'artista conoscesse il mondo che ritraeva.
+deep: "Anche il materiale è povero: le figure sono di papier-mâché pressato in uno stampo e risultano vuote all'interno, come si vede guardandole di lato. Il Rijksmuseum, nelle sue descrizioni, si concentra sul valore narrativo, cioè i tipi di barche nel porto o l'uomo in abito elegante nell'angolo della scena di una festa du. Nessuno di questi aspetti spiega perché scegliere proprio il diorama, e la domanda resta aperta."
 image_subjects:
   - it:Gaston Bachelard
   - it:Diorama
@@ -45,4 +45,4 @@ created: 2026-12-08T13:22:50.917Z
 
 # Per Bachelard, miniaturizzare il mondo è possederlo
 
-Per il filosofo Gaston Bachelard, rimpicciolire qualcosa significa portarlo alla propria presa: più si è capaci di miniaturizzare il mondo, più lo si possiede. Il suo ragionamento si applica bene ai dioramas di Gerrit Schouten, scene di piantagioni, villaggi e danze du in papier-mâché. Il formato in miniatura dà a chi guarda la sensazione di controllare una società che magari conosceva poco. Per questo conviene chiedersi quanto l'artista conoscesse davvero i mondi che rappresentava.
+Per il filosofo Gaston Bachelard, rimpicciolire qualcosa significa portarlo alla propria presa: più si è capaci di miniaturizzare il mondo, più lo si possiede. Il suo ragionamento si applica bene ai diorama di Gerrit Schouten, scene in papier-mâché di piantagioni, villaggi e du, le feste religiose delle persone schiavizzate in Suriname. Il formato in miniatura dà a chi guarda la sensazione di controllare una società che magari conosceva poco. Per questo conviene chiedersi quanto l'artista conoscesse davvero i mondi che rappresentava.

@@ -28,16 +28,7 @@ image_subjects:
   - en:Automation
   - it:Lavoro
   - it:Intelligenza artificiale generativa
-image:
-  key: d9aff6eb40d64ddae9de4132.webp
-  w: 800
-  h: 551
-  credit: Achim Hering
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg
-  article: en:Automation
-  subject: Sala di controllo di una centrale elettrica
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.024Z
@@ -45,4 +36,4 @@ created: 2026-12-08T13:22:51.024Z
 
 # L'IA non elimina il lavoro dei servizi, lo rende più fragile
 
-Secondo Annie McClanahan, nel suo libro Beneath the Wage, il problema non è la scomparsa del lavoro ma il suo indebolimento. Gran parte dei lavori dei servizi, come cassieri, cuochi, infermieri e insegnanti, non è ancora automatizzabile. Le tecnologie generative sono una automazione =="così così"==: di qualità inferiore al lavoro umano, con guadagni di produttività modesti, e spesso spostano i lavoratori verso impieghi ancora peggio pagati. Il lavoro si moltiplica e si svalorizza, anziché sparire.
+Secondo Annie McClanahan, nel suo libro Beneath the Wage, il problema non è la scomparsa del lavoro ma il suo indebolimento. Gran parte dei lavori dei servizi, come cassieri, cuochi, infermieri e insegnanti, non è ancora automatizzabile. Le tecnologie generative sono un'automazione =="così così"==: di qualità inferiore al lavoro umano, con guadagni di produttività modesti, e spesso spostano i lavoratori verso impieghi ancora peggio pagati. Il lavoro si moltiplica e si svalorizza, anziché sparire.

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel caso del Congresso di Milano del 1880, quale scelta educativa favorì l'oralità a scapito della lingua dei segni, e con quale motivazione?
   a: Si favorì l'insegnamento del parlato, con la motivazione che la lingua dei segni isolasse i sordi dalla comunità più ampia.
-deep: Nel 1913 George W. Veditz, in un film della National Association for the Deaf, difese la vitalità della lingua dei segni contro la pressione verso l'oralità. Ancora oggi, secondo gli attivisti sordi citati nella fonte, i guanti che "traducono" la lingua dei segni in inglese non colgono né la sua dimensione corporea né la sua distanza grammaticale dall'inglese.
+deep: Nel 1913 George W. Veditz, in un film della National Association of the Deaf, difese la vitalità della lingua dei segni contro la pressione verso l'oralità. Ancora oggi, secondo gli attivisti sordi, i guanti che "traducono" la lingua dei segni in inglese non colgono né la sua dimensione corporea né la sua distanza grammaticale dall'inglese.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects:
@@ -36,4 +36,4 @@ created: 2026-12-08T13:22:50.896Z
 
 # La scelta di escludere la lingua dei segni ebbe conseguenze lunghe
 
-Nel 1880 il Congresso di Milano sfavorì di fatto la lingua dei segni in Stati Uniti ed Europa, sostenendo che isolasse i sordi dalla comunità più ampia. Al suo posto si affermò la logopedia, cioè l'insegnamento del parlato, sostenuta tra gli altri da Alexander Graham Bell. Quella decisione continuò a pesare sull'educazione dei sordi per decenni, e la fonte mostra come anche i sistemi di comunicazione più neutrali nascondessero una scelta su che cosa significasse integrarsi.
+Nel 1880 il Congresso di Milano sfavorì di fatto la lingua dei segni in Stati Uniti ed Europa, sostenendo che isolasse i sordi dalla comunità più ampia. Al suo posto si affermò la logopedia, cioè l'insegnamento del parlato, sostenuta tra gli altri da Alexander Graham Bell. Quella decisione continuò a pesare sull'educazione dei sordi per decenni, e anche sistemi in apparenza neutrali, come i guanti di Clark, portavano con sé una scelta su che cosa significasse integrarsi.

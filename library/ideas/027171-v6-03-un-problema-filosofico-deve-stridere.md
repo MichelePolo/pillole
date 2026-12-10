@@ -17,7 +17,7 @@ source:
 anchor: Un problema filosofico, ho imparato, funziona quando non consola, ma stride.
 anchor_check: exact
 quiz:
-  q: Nel saggio su Deleuze, perché un problema filosofico dovrebbe stridere invece di consolare?
+  q: Per Simone Vero, lettrice di Deleuze, perché un problema filosofico dovrebbe stridere invece di consolare?
   a: "Perché il pensiero lavora quando incontra attrito: un problema che rassicura non mette in discussione ciò che crediamo di sapere."
 deep: "La stessa autrice racconta di aver letto Logica del senso sentendosi dire che non ci avrebbe capito niente, e di averci continuato a non capire senza più stare male. Il limite lo indica lei stessa: per rispondere con rigore alle domande di Deleuze servono tempo, risorse e strumenti che non tutti hanno, e una lettura pop rischia di restare alla superficie. Lo stridore è utile solo se accompagnato da un lavoro paziente."
 image_subjects:

@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:51.016Z
 
 # Il contrasto netto rende leggibile il grottesco
 
-Il corto usa un bianco e nero molto contrastato, senza grigi, con ampie campiture in 2D e una resa simile all'inchiostro di china. Secondo Vittorio Renzi la scelta è perfettamente adatta al contenuto: un paesaggio ridotto a cartolina sporca e di cattivo gusto diventa più leggibile quando il disegno elimina le sfumature. Il segno marcato e l'ironia ricordano Bruno Bozzetto, con uno stile satirico e ludico che evita il tono predicatorio.
+Il corto Vista mare usa un bianco e nero molto contrastato, senza grigi, con ampie campiture in 2D e una resa simile all'inchiostro di china. Secondo Vittorio Renzi la scelta è perfettamente adatta al contenuto: un paesaggio ridotto a cartolina sporca e di cattivo gusto diventa più leggibile quando il disegno elimina le sfumature. Il segno marcato e l'ironia ricordano Bruno Bozzetto, con uno stile satirico e ludico che evita il tono predicatorio.

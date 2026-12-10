@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel contrasto tra fabbrica e servizi descritto da McClanahan, quale immagine del lavoro dei servizi nasce dall'opposizione alla fabbrica?
   a: Il lavoro dei servizi appare arretrato, personale e non razionalizzabile, mentre quello di fabbrica appare moderno e qualificato.
-deep: Quando il manifatturiero si riduce, le tutele costruite per la fabbrica non raggiungono i lavoratori dei servizi. Il desiderio di tornare a quel modello diventa una fantasia che attraversa anche la sinistra sindacale. Secondo l'autrice la reindustrializzazione è impossibile, perché la manifattura è stata in parte automatizzata e non solo delocalizzata.
+deep: Quando il manifatturiero si riduce, le tutele costruite per la fabbrica non raggiungono i lavoratori dei servizi. Il desiderio di tornare a quel modello diventa una fantasia che attraversa anche la sinistra sindacale. Secondo McClanahan la reindustrializzazione è impossibile, perché la manifattura è stata in parte automatizzata e non solo delocalizzata.
 image_subjects:
   - it:Catena di montaggio
   - it:Fordismo

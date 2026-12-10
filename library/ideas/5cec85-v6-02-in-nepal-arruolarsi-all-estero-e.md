@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel Nepal delle colline, da dove viene la parola lahure e che cosa indica?
   a: Viene dai nepalesi che andavano a combattere per l'impero sikh e indica un soldato nepalese al servizio di un esercito straniero.
-deep: "La fonte mostra il lato sociale del fenomeno: quando i fratelli maggiori e i vicini tornavano dalle missioni, tutto il villaggio si riuniva per ascoltarne le imprese. Chi non veniva selezionato restava con poche alternative, perché i lavori qualificati nel distretto erano scarsi e la maggior parte della gente lavorava la terra. Il prestigio, quindi, si intreccia con la mancanza di sbocchi locali."
+deep: "Il fenomeno ha anche un lato sociale: quando i fratelli maggiori e i vicini tornavano dalle missioni, tutto il villaggio si riuniva per ascoltarne le imprese. Chi non veniva selezionato restava con poche alternative, perché i lavori qualificati nel distretto erano scarsi e la maggior parte della gente lavorava la terra. Il prestigio, quindi, si intreccia con la mancanza di sbocchi locali."
 image_subjects:
   - it:Gurkha
   - en:Gurkha

@@ -26,16 +26,7 @@ image_subjects:
   - it:Mohismo
   - en:Mohism
   - it:Filosofia cinese
-image:
-  key: e180135958c3f37180c3099d.webp
-  w: 800
-  h: 568
-  credit: SY
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Birth_Places_of_Chinese_Philosophers.png
-  article: en:Mohism
-  subject: Luoghi di nascita dei filosofi cinesi
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.058Z

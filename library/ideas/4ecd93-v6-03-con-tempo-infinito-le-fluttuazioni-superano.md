@@ -45,4 +45,4 @@ created: 2026-12-08T13:22:51.081Z
 
 # Con tempo infinito, le fluttuazioni superano gli osservatori
 
-In un articolo del 2002 intitolato "Disturbing Implications of a Cosmological Constant", Leonard Susskind e colleghi mostrarono che, nel tempo infinito, fluttuazioni quantistiche abbastanza complesse da imitare un osservatore diventano più probabili degli osservatori evoluti. Il motivo è semplice: le stesse configurazioni si ripetono all'infinito, mentre gli osservatori reali sono un numero finito, uno ciascuno. Così le copie casuali superano di gran lunga le persone reali.
+In un articolo del 2002 intitolato "Disturbing Implications of a Cosmological Constant", Leonard Susskind e colleghi mostrarono che, nel tempo infinito, fluttuazioni quantistiche abbastanza complesse da imitare un osservatore diventano più probabili degli osservatori evoluti. Il motivo è semplice: le stesse configurazioni si ripetono all'infinito, mentre gli osservatori reali sono un numero finito. Così le copie casuali superano di gran lunga le persone reali.

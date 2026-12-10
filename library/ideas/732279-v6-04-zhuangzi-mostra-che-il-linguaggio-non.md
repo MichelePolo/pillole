@@ -2,7 +2,7 @@
 id: 732279-v6-04-zhuangzi-mostra-che-il-linguaggio-non
 lang: it
 kind: concetto
-context: Zhuangzi, la critica della perfetta distinzione tra nomi e cose
+context: Zhuangzi, gli indessicali «questo» e «quello»
 topics:
   - filosofia
   - letteratura
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché Zhuangzi usa i pronomi dimostrativi "questo" e "quello" per criticare i Mohisti?
   a: Perché il riferimento di questi termini cambia con la prospettiva e il contesto, quindi nessun criterio di somiglianza resta invariabile.
-deep: 'Il passo di Zhuangzi sulla prospettiva è citato così: "ciò che è ciascuno è questo, ciò che non è è quello". Il testo sottolinea che Zhuangzi non rifiutava la realtà di somiglianze e differenze tra le cose, ma negava che il linguaggio potesse fissarle in modo costante. È una critica della pretesa di avere un criterio unico, non della capacità di ragionare in generale.'
+deep: 'Il passo di Zhuangzi sulla prospettiva è citato così: "nessuna cosa non è quello, nessuna cosa non è questo; quello nasce da questo, questo va insieme a quello". Zhuangzi, però, non rifiutava la realtà di somiglianze e differenze tra le cose, ma negava che il linguaggio potesse fissarle in modo costante. Per Zhuangzi la vita è più ampia di ciò che la ragione umana può afferrare, e certe forme di sapere, come quella del carraio Pian, non si lasciano dire a parole.'
 warnings:
   - occhiello di 10 parole (avviso oltre 8)
 image_subjects:

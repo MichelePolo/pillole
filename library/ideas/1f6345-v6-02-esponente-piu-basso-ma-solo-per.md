@@ -2,7 +2,7 @@
 id: 1f6345-v6-02-esponente-piu-basso-ma-solo-per
 lang: it
 kind: concetto
-context: Algoritmi di Coppersmith e Winograd (1987)
+context: La corsa all'esponente del prodotto di matrici
 topics:
   - matematica
 subtopics:
@@ -31,4 +31,4 @@ created: 2026-12-08T13:22:50.968Z
 
 # Esponente più basso, ma solo per matrici enormi
 
-Negli ultimi quattro decenni l'esponente del costo del prodotto di matrici è sceso da circa 2,8 a poco più di 2,37, passo dopo passo. Ma questi miglioramenti riguardano il comportamento per dimensioni molto grandi: i coefficienti nascosti dagli algoritmi possono essere enormi, e per matrici di dimensioni ragionevoli i metodi più veloci sulla carta non battono quello classico. Per gli algoritmi usabili in pratica, il miglior esponente resta circa 2,7734. Una stima asintotica dice come cresce il costo, non quanto costa davvero una moltiplicazione.
+Dal 1969 a oggi l'esponente del costo del prodotto di matrici è sceso da circa 2,8 a poco più di 2,37, passo dopo passo. Ma questi miglioramenti riguardano il comportamento per dimensioni molto grandi: i coefficienti nascosti dagli algoritmi possono essere enormi, e per matrici di dimensioni ragionevoli i metodi più veloci sulla carta non battono quello classico. Per gli algoritmi usabili in pratica, il miglior esponente resta circa 2,7734. Una stima asintotica dice come cresce il costo, non quanto costa davvero una moltiplicazione.

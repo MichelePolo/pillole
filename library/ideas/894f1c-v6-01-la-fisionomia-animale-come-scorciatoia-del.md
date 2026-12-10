@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nei disegni di Charles Le Brun sulla fisionomia animale, perché gli stereotipi zoomorfi erano utili nelle grandi scene affollate?
   a: Perché davano in un solo sguardo un'impressione di carattere e di classe sociale, permettendo di distinguere i personaggi.
-deep: La fonte ricorda che Le Brun lavorava a Versailles, con grandi composizioni piene di figure mitologiche, storiche e bibliche. In quel contesto il pubblico doveva riconoscere subito il ruolo di ciascuno, e la somiglianza con un animale era un codice visivo condiviso. Il problema è che la stessa scorciatoia, usata fuori dalla pittura, diventa un pregiudizio sulle persone reali.
+deep: Le Brun lavorava a Versailles, con grandi composizioni piene di figure mitologiche, storiche e bibliche. In quel contesto il pubblico doveva riconoscere subito il ruolo di ciascuno, e la somiglianza con un animale era un codice visivo condiviso. Il problema è che la stessa scorciatoia, usata fuori dalla pittura, diventa un pregiudizio sulle persone reali.
 image_subjects:
   - it:Charles Le Brun
   - it:Fisiognomica

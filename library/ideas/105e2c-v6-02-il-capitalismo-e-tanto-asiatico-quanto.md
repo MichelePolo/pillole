@@ -26,16 +26,7 @@ image_subjects:
   - en:Hangzhou
   - en:Aden
   - en:Surat
-image:
-  key: 81d9dc04aa065eeddb980aca.webp
-  w: 800
-  h: 393
-  credit: EditQ
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_4_(cropped).jpg
-  article: en:Hangzhou
-  subject: Qianjiang, nuova città di Hangzhou
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.007Z

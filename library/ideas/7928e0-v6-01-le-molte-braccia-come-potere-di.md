@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella statua vietnamita di Avalokiteśvara al Musée Guimet, che cosa significano le molte braccia?
   a: Simboleggiano la capacità del bodhisattva di affrontare ogni situazione da ogni direzione.
-deep: "Le braccia disposte a raggiera ricordano la ruota del Dharma, che rappresenta il primo sermone del Buddha, quando stabilì le leggi del buddhismo. La fonte precisa che queste forme sono simboli, non descrizioni anatomiche: una statua così si legge come un diagramma della compassione più che come un corpo. Lo stesso linguaggio di gesti e simboli vale per altre immagini religiose."
+deep: "Le braccia disposte a raggiera ricordano la ruota del Dharma, che rappresenta il primo sermone del Buddha, quando stabilì le leggi del buddhismo. Una statua così si legge come un diagramma della compassione più che come un corpo. Lo stesso linguaggio di gesti e simboli vale per altre immagini religiose."
 image_subjects:
   - it:Avalokitesvara
   - en:Avalokiteśvara
@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:50.994Z
 
 # Le molte braccia come potere di agire ovunque
 
-Il tratto più evidente della statua sono le molte braccia, che simboleggiano la capacità del bodhisattva di affrontare ogni situazione da ogni direzione. Nella scultura sono disposte in tre mudra e in una grande raggiera di circa ventidue coppie, dietro la quale si apre una coda di almeno cento braccia più piccole. Il corpo diventa così un'immagine di presenza simultanea, che raggiunge chi soffre da più parti insieme. ==La forma stessa dell'opera dice ciò che il bodhisattva fa.== Il linguaggio visivo lavora qui come un testo leggibile da chi conosce il simbolismo buddhista.
+Il tratto più evidente della statua sono le molte braccia, che simboleggiano la capacità del bodhisattva di affrontare ogni situazione da ogni direzione. Nella scultura ci sono ventidue coppie di braccia grandi, tre delle quali formano altrettanti mudra, e dietro di esse si apre, come una coda di pavone, una raggiera di almeno cento braccia più piccole. Il corpo diventa così un'immagine di presenza simultanea, che raggiunge chi soffre da più parti insieme. ==La forma stessa dell'opera dice ciò che il bodhisattva fa.== Il linguaggio visivo lavora qui come un testo leggibile da chi conosce il simbolismo buddhista.

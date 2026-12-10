@@ -11,7 +11,7 @@ source:
   id: ca06c422dda7
   lang: en
   title: "Frederick Lindemann: an influential scientist with a modest scientific legacy"
-  author: No Author
+  author: Andrew Robinson
   site: Physics World
   url: https://physicsworld.com/a/frederick-lindemann-an-influential-scientist-with-a-modest-scientific-legacy/
 anchor: He organized the statistical branch of the wartime government, allowing Churchill to make rapid, data-driven decisions

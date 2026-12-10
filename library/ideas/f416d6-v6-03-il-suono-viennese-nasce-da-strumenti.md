@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel caso dei Wiener Philharmoniker, da che cosa nasce, secondo Riccardo Muti, il loro suono riconoscibile?
   a: Da strumenti particolari, da musicisti di grande talento e da una tradizione esecutiva radicata, oltre che dalla lunga collaborazione con il direttore.
-deep: "Muti collega il suono a tre elementi: strumenti, musicisti e tradizione. Il vibrato degli archi viene citato anche nello staccato, dove di solito non ci si aspetterebbe, e questo è il dettaglio che rende riconoscibile l'orchestra a un ascoltatore attento. Sono però osservazioni di un direttore che parla dall'interno del rapporto, e vanno verificate ascoltando più esecuzioni."
+deep: "Muti collabora con i Wiener Philharmoniker da 55 anni, e nell'autobiografia ha scritto che questa è stata forse la collaborazione più importante della sua vita: per lui l'orchestra e i suoi musicisti sono custodi della cultura europea. Sono però osservazioni di un direttore che parla dall'interno del rapporto, e vanno verificate ascoltando più esecuzioni."
 image_subjects:
   - it:Wiener Philharmoniker
   - it:Oboe

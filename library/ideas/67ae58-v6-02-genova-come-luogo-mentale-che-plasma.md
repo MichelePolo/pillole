@@ -13,6 +13,7 @@ source:
   id: 67ae58fca52d
   lang: it
   title: Genova. Dicono di lei | Marco Ercolani, Lucetta Frisa
+  author: Marco Ercolani, Lucetta Frisa
   site: doppiozero
   url: https://www.doppiozero.com/genova-dicono-di-lei
 anchor: Ho maturato lì molte ‘pieghe’ del mio cervello

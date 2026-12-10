@@ -12,6 +12,7 @@ source:
   id: bd96ec284464
   lang: en
   title: Against essential and accidental complexity
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/essential-complexity/
 anchor: Branches were simulated by simply copying the entire source tree and then manually attempting to merge copies of the source tree.
@@ -42,4 +43,4 @@ created: 2026-12-08T13:22:51.074Z
 
 # Il controllo di versione ha reso possibili grandi progetti
 
-Nei primi anni Novanta Microsoft sviluppava Windows 2000 senza un sistema di controllo di versione in grado di gestire rami e repository di quella dimensione. Le unioni si facevano copiando interi alberi di sorgenti e fondendoli a mano, con poche decine di modifiche al giorno. Strumenti moderni come il merge automatico e i rami hanno reso possibile un progetto di quella scala, dimostrando che il guadagno di produttività non era affatto limitato come sosteneva Brooks.
+Negli anni Novanta Microsoft sviluppava Windows 2000 senza un sistema di controllo di versione in grado di gestire rami e repository di quella dimensione. Le unioni si facevano copiando interi alberi di sorgenti e fondendoli a mano, con al massimo un centinaio di modifiche al giorno. Strumenti con rami e merge automatico, arrivati solo dopo, hanno tolto quel collo di bottiglia, dimostrando che il guadagno di produttività non era affatto limitato come sosteneva Brooks.

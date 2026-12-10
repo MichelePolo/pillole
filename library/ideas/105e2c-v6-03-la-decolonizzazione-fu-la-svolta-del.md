@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nella tesi di Sven Beckert sul capitalismo del Novecento, perché la decolonizzazione ha un peso così grande?
   a: Perché ha spostato il potere economico dagli interessi lontani delle metropoli a Stati locali, che hanno guidato l'industrializzazione in Asia e altrove.
-deep: "Il dato più netto è il calo: nel 1950 l'Europa, URSS compresa, e i suoi derivati occidentali generavano circa il 70% del PIL mondiale, nel 2023 solo il 39%. Lo stesso processo ha prodotto esperimenti diversi, dalla pianificazione quinquennale all'industrializzazione per sostituire le importazioni. La tesi è forte e Beckert la presenta come tale, senza limitarne la portata."
+deep: "Il dato più netto è il calo: nel 1950 l'Europa, URSS compresa, e i suoi derivati occidentali generavano circa il 70% del PIL mondiale, nel 1975 il 63%, nel 2000 il 51% e nel 2023 solo il 39%. Lo stesso processo ha prodotto esperimenti diversi, dalla pianificazione quinquennale all'industrializzazione per sostituire le importazioni. Già nel 1975 la quota era scesa al 63%, nel 2000 al 51%."
 image_subjects:
   - en:Sven Beckert
   - it:Decolonizzazione

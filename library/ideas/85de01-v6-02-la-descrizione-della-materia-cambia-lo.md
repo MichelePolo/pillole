@@ -11,7 +11,7 @@ source:
   id: 85de011947cf
   lang: en
   title: 5 Ways to Look More Closely at Chinese Buddhist Art
-  author: Guest Author
+  author: Ellen Tang
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/5-ways-to-look-more-closely-at-chinese-buddhist-art/
 anchor: The label for this mid-6th-century Buddha names limestone with traces of pigment.
@@ -24,16 +24,7 @@ image_subjects:
   - en:Buddha in the Metropolitan Museum of Art
   - it:Buddhismo
   - en:Limestone
-image:
-  key: 93d4afb0cdf7c2764d6dfa12.webp
-  w: 800
-  h: 1032
-  credit: Wilfredo Rodríguez (Wilfredor)
-  license: CC0
-  page: https://commons.wikimedia.org/wiki/File:Hong_Kong_Budha.jpg
-  article: it:Buddismo
-  subject: Buddha di Tian Tan
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.093Z
@@ -41,4 +32,4 @@ created: 2026-12-08T13:22:51.093Z
 
 # La descrizione della materia cambia lo sguardo
 
-Una scheda che segnala «tracce di pigmento» cambia ciò che un osservatore cerca. Guardando solo la pietra di oggi, la superficie attuale sembra l'intenzione completa dello scultore. La scheda documenta invece che il colore faceva parte della storia dell'oggetto, e la perdita della superficie diventa parte dell'incontro con la scultura. La fonte precisa però che la fotografia non basta a ricostruire lo schema cromatico originale.
+Una scheda che segnala «tracce di pigmento» cambia ciò che un osservatore cerca. Guardando solo la pietra di oggi, la superficie attuale sembra l'intenzione completa dello scultore. La scheda documenta invece che il colore faceva parte della storia dell'oggetto, e la perdita della superficie diventa parte dell'incontro con la scultura. Quelle tracce, però, non bastano a ricostruire lo schema cromatico originale.

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché la fragola selvatica, pur producendo più fiori e frutti, non è stata scelta per il volo spaziale?
   a: Perché generava troppi stoloni, che avrebbero sottratto spazio prezioso a bordo.
-deep: "Il confronto mostra anche una differenza genetica: la Delizz dava bacche grandi e rosse, mentre la selvatica frutti piccoli e gialli per una mutazione recessiva. Il colore dipende quindi dall'eredità della pianta, non da una scelta. La lezione è che il confronto tra varietà deve misurare insieme resa, aspetto e comportamento, perché un tratto come la produzione di stoloni può annullare un vantaggio numerico. Lo studio è stato condotto in condizioni simulate di microgravità nei laboratori terrestri."
+deep: "Il confronto mostra anche una differenza genetica: la Delizz dava bacche grandi e rosse, mentre la selvatica frutti piccoli e gialli per una mutazione recessiva. Il colore dipende quindi dall'eredità della pianta, non da una scelta. La lezione è che il confronto tra varietà deve misurare insieme resa, aspetto e comportamento, perché un tratto come la produzione di stoloni può annullare un vantaggio numerico. Lo studio è stato condotto a terra, in condizioni che simulano il volo spaziale."
 image_subjects:
   - en:Strawberry
   - it:Fragola

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo Bourdieu, che cosa fanno le riviste scientifiche quando selezionano gli articoli in base ai criteri dominanti?
   a: Consacrano le ricerche fedeli ai principi della scienza ufficiale e scoraggiano quelle eterodosse, definendo che cosa può essere pubblicato.
-deep: "Il meccanismo colpisce anche chi lavora fuori dall'ortodossia: un rifiuto non viene letto come giudizio sul singolo risultato, ma come segno di eresia. Mahfoud lo applica al Blue Brain Project, che aveva già fondi e prestigio al centro del campo e poteva quindi usare gli strumenti della scienza normale per fare una rivoluzione. Il limite, secondo Bourdieu, è che la teoria di Kuhn finisce per funzionare come un'ideologia."
+deep: "Il meccanismo colpisce anche chi lavora fuori dall'ortodossia: un rifiuto non viene letto come giudizio sul singolo risultato, ma come segno di eresia. Mahfoud lo applica al Blue Brain Project, che aveva già fondi e prestigio al centro del campo e poteva quindi usare gli strumenti della scienza normale per fare una rivoluzione. Bourdieu osserva anche che teorie parziali come quella di Kuhn possono svolgere funzioni ideologiche nel campo scientifico."
 image_subjects:
   - it:Pierre Bourdieu
   - en:Pierre Bourdieu

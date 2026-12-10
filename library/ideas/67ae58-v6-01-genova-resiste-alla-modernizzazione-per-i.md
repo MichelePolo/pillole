@@ -13,6 +13,7 @@ source:
   id: 67ae58fca52d
   lang: it
   title: Genova. Dicono di lei | Marco Ercolani, Lucetta Frisa
+  author: Marco Ercolani, Lucetta Frisa
   site: doppiozero
   url: https://www.doppiozero.com/genova-dicono-di-lei
 anchor: Genova è il più intricato labirinto topografico del mondo
@@ -25,16 +26,7 @@ image_subjects:
   - it:Genova
   - en:Genoa
   - it:Henry James
-image:
-  key: c9825e542f77ebeab8a4a222.webp
-  w: 800
-  h: 400
-  credit: See File history below for details.
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Flag_of_Genoa.svg
-  article: it:Genova
-  subject: Bandiera di Genova
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:50.900Z

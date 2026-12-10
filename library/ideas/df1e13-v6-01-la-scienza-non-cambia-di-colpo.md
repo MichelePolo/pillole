@@ -34,4 +34,4 @@ created: 2026-12-08T13:22:51.089Z
 
 # La scienza non cambia di colpo
 
-Secondo Tara Mahfoud, il cambiamento scientifico non avviene con una rivelazione improvvisa, come suggeriva Thomas Kuhn con il concetto di paradigm shift. Il team del Blue Brain Project sperava che la pubblicazione del megapaper su Cell convincesse i colleghi all'improvviso. In realtà il dibattito sul livello di dettaglio dei modelli del cervello è continuato, e l'accordo tra i pari si è costruito per gradi. ==La comprensione scientifica cambia lentamente e non in linea retta.==
+Secondo Tara Mahfoud, il cambiamento scientifico non avviene con una rivelazione improvvisa, come suggeriva Thomas Kuhn con il concetto di cambio di paradigma. Il team del Blue Brain Project sperava che la pubblicazione del megapaper su Cell convincesse i colleghi all'improvviso. In realtà il dibattito sul livello di dettaglio dei modelli del cervello è continuato, e l'accordo tra i pari si è costruito per gradi. ==La comprensione scientifica cambia lentamente e non in linea retta.==

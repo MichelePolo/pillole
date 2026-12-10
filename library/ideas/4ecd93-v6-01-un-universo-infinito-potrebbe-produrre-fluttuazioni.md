@@ -20,7 +20,7 @@ anchor: in that case, our existence may be the tail end of a probabilistic fluct
 anchor_check: exact
 quiz:
   q: Secondo l'idea di Boltzmann del 1895, perché la nostra esistenza potrebbe essere una fluttuazione in un universo infinito e senza età?
-  a: Perché in un universo infinito e in equilibrio termico, fluttuazioni casuali di disordine possono verificarsi per caso, e noi saremmo una di queste.
+  a: Perché in un universo infinito e in equilibrio termico, fluttuazioni casuali possono creare per caso sacche lontane dall'equilibrio, e noi ci troveremmo a vivere in una di queste.
 deep: "Il problema nasce dal fatto che la seconda legge della termodinamica è basata sulla probabilità. Se si aspetta abbastanza, anche eventi estremamente improbabili diventano possibili. Per questo le fluttuazioni più piccole sono più probabili di quelle grandi: Arthur Eddington lo notò nel 1931, osservando che una fluttuazione della forma di un fisico è più plausibile di una delle dimensioni di un mondo."
 image_subjects:
   - en:Ludwig Boltzmann
@@ -34,4 +34,4 @@ created: 2026-12-08T13:22:51.080Z
 
 # Un universo infinito potrebbe produrre fluttuazioni casuali
 
-Nel 1895 Ludwig Boltzmann osservò quasi di passaggio che, se l'universo è infinito e senza età, ha probabilmente già raggiunto l'equilibrio termico. In quel caso la nostra esistenza potrebbe essere una fluttuazione probabilistica, un piccolo scarto dall'equilibrio in un mare di rumore uniforme. Per Boltzmann noi saremmo semplicemente una sacca di disordine che, per caso, si trova a vivere. Questa intuizione è il punto di partenza di un problema che la cosmologia discute ancora oggi.
+Nel 1895 Ludwig Boltzmann osservò quasi di passaggio che, se l'universo è infinito e senza età, ha probabilmente già raggiunto l'equilibrio termico. In quel caso la nostra esistenza potrebbe essere una fluttuazione probabilistica, un piccolo scarto dall'equilibrio in un mare di rumore uniforme. In una conferenza successiva aggiunse che l'universo può produrre molte sacche lontane dall'equilibrio, e che noi ci troviamo per caso a vivere in una di esse. Questa intuizione è il punto di partenza di un problema che la cosmologia discute ancora oggi.

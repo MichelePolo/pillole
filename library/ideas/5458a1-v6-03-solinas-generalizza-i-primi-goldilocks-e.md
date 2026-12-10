@@ -2,7 +2,7 @@
 id: 5458a1-v6-03-solinas-generalizza-i-primi-goldilocks-e
 lang: it
 kind: concetto
-context: I primi di Solinas, in generalizzazione
+context: John D. Cook, i primi di Solinas
 topics:
   - matematica
   - tecnologia
@@ -13,7 +13,7 @@ source:
   id: 5458a1574deb
   lang: en
   title: Goldilocks and Solinas Primes
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/
 anchor: Goldilocks primes are a special case of Solinas primes
@@ -33,4 +33,4 @@ created: 2026-12-08T13:22:50.973Z
 
 # Solinas generalizza i primi Goldilocks e Mersenne
 
-I primi Goldilocks sono un caso particolare dei primi di Solinas, cioè primi della forma f(2^m), dove f è un polinomio di grado basso con coefficienti piccoli. Anche i primi di Mersenne rientrano in questa famiglia. Anche questi primi permettono trucchi per accelerare l'aritmetica modulare. I coefficienti, di solito compresi tra −1, 0 e 1, sono scelti perché rendono le implementazioni più efficienti.
+I primi Goldilocks sono un caso particolare dei primi di Solinas, cioè primi della forma f(2^m), dove f è un polinomio di grado basso con coefficienti piccoli. Anche i primi di Mersenne rientrano in questa famiglia. Tutti questi primi permettono trucchi per accelerare l'aritmetica modulare. I coefficienti, di solito −1, 0 o 1, sono scelti perché rendono le implementazioni più efficienti.

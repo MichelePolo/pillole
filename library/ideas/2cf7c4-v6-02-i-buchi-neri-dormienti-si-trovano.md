@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel catalogo Gaia Dr4, come si riesce a individuare un buco nero dormiente che non emette luce?
   a: Osservando l'oscillazione della stella compagna, che il buco nero fa muovere con la sua attrazione gravitazionale.
-deep: Il limite del metodo è che la stella compagna va osservata con grande precisione, e le oscillazioni si misurano nel tempo. Il dato più estremo è un buco nero di 37 masse solari, il più massiccio di questo tipo trovato finora, e uno a circa 650 anni luce, il più vicino alla Terra. Fonti diverse classificano in modo diverso questi oggetti, perché la massa va stimata dal moto della stella.
+deep: Il limite del metodo è che la stella compagna va osservata con grande precisione, e le oscillazioni si misurano nel tempo. Il dato più estremo è un buco nero di 37 masse solari, il più massiccio di questo tipo trovato finora, e uno a circa 650 anni luce, il più vicino alla Terra.
 image_subjects:
   - it:Buco nero
   - en:Black hole
@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:50.977Z
 
 # I buchi neri dormienti si trovano dal moto delle stelle
 
-Un buco nero dormiente non si nutre del materiale circostante, quindi è difficile da osservare direttamente. Gaia lo individua indirettamente: il buco nero fa oscillare la stella compagna, e il movimento di quella stella rivela la presenza invisibile. Con la Data Release 4 i buchi neri dormienti di massa stellare noti passano da tre a ventisei. Il metodo è quindi l'osservazione del moto di una stella vicina, non la luce emessa dal buco nero.
+Un buco nero dormiente non si nutre del materiale circostante, quindi è difficile da osservare direttamente. Gaia lo individua indirettamente: il buco nero fa oscillare la stella compagna, e il movimento di quella stella rivela la presenza invisibile. Con la Data Release 4 i buchi neri dormienti di massa stellare trovati da Gaia passano da tre a ventisei. Il metodo è quindi l'osservazione del moto di una stella vicina, non la luce emessa dal buco nero.

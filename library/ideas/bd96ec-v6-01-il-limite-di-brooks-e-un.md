@@ -2,7 +2,7 @@
 id: bd96ec-v6-01-il-limite-di-brooks-e-un
 lang: it
 kind: concetto
-context: Fred Brooks, No Silver Bullet (1986)
+context: Dan Luu contro No Silver Bullet di Brooks
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: bd96ec284464
   lang: en
   title: Against essential and accidental complexity
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/essential-complexity/
 anchor: The limit on how much accidental complexity Brooks sees is really a limit of his imagination
@@ -44,4 +45,4 @@ created: 2026-12-08T13:22:51.072Z
 
 # Il limite di Brooks è un limite di immaginazione
 
-Brooks sostiene che la parte essenziale della complessità del software renda impossibili grandi guadagni di produttività. Ma per stabilire un tale limite bisognerebbe prevedere tutti gli strumenti futuri e i problemi che diventeranno trattabili. Brooks, scrivendo di categorie di strumenti già note, non poteva farlo. Il suo limite riflette ciò che lui riusciva a immaginare nel 1986, non una proprietà fondamentale della programmazione.
+Brooks sostiene che la parte essenziale della complessità del software renda impossibili grandi guadagni di produttività. Ma, obietta Dan Luu, per stabilire un tale limite bisognerebbe prevedere tutti gli strumenti futuri e i problemi che diventeranno trattabili. Brooks, scrivendo di categorie di strumenti già note, non poteva farlo. Il suo limite riflette ciò che lui riusciva a immaginare nel 1986, non una proprietà fondamentale della programmazione.

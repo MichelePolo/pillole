@@ -5,7 +5,7 @@ kind: concetto
 context: I Mohisti, l'intensionalità nel linguaggio
 topics:
   - filosofia
-  - ai
+  - storia
 subtopics:
   - epistemologia
   - storia-antica
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo i Mohisti, "amare le persone" e "cavalcare cavalli" hanno condizioni di verità diverse pur avendo la stessa forma grammaticale?
   a: Perché "amare le persone" richiede di amare tutte le persone senza eccezioni, mentre "cavalcare cavalli" richiede solo di cavalcarne alcuni.
-deep: "Questa osservazione ha un risvolto etico: i Mohisti sostenevano l'amore universale, ma ammettevano l'esecuzione giustificata dei criminali. Distinguendo tra \"uccidere briganti\" e \"uccidere persone\", difendevano la coerenza della propria dottrina. Il testo nota però che questa distinzione non convinse necessariamente i loro avversari, e che la coerenza logica non basta a dimostrare la giustezza di una dottrina morale."
+deep: "Questa osservazione ha un risvolto etico: i Mohisti sostenevano l'amore universale, ma ammettevano l'esecuzione giustificata dei criminali. Distinguendo tra \"uccidere briganti\" e \"uccidere persone\", difendevano la coerenza della propria dottrina. Questa distinzione, però, non convinse necessariamente i loro avversari: la coerenza logica non basta a dimostrare la giustezza di una dottrina morale."
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects:
@@ -35,4 +35,4 @@ created: 2026-12-08T13:22:51.061Z
 
 # I Mohisti notarono che il significato non segue la forma grammaticale
 
-I Mohisti osservarono che frasi con la stessa forma grammaticale possono avere condizioni di verità diverse. "Amare le persone" richiede amare tutte le persone senza eccezioni, mentre "cavalcare cavalli" richiede solo di cavalcarne almeno uno. Notarono anche che espressioni come "sapere cani" e "sapere canidi" non sono intercambiabili, anche se i termini si riferiscono alle stesse cose. Questa attenzione alle differenze di significato è forse la loro scoperta più originale.
+I Mohisti osservarono che frasi con la stessa forma grammaticale possono avere condizioni di verità diverse. "Amare le persone" richiede di amare tutte le persone senza eccezioni, mentre "cavalcare cavalli" richiede solo di cavalcarne almeno uno. Notarono anche che espressioni come "conoscere i gou" e "conoscere i quan", due nomi cinesi del cane, non sono intercambiabili, anche se i termini si riferiscono agli stessi animali. Questa attenzione alle differenze di significato è forse la loro scoperta più originale.

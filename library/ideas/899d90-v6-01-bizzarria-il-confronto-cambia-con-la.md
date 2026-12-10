@@ -26,16 +26,7 @@ image_subjects:
   - it:Sogno
   - en:Mind-wandering
   - it:Sogno (psicologia)
-image:
-  key: c738f85c9358e8e1ab895fab.webp
-  w: 623
-  h: 368
-  credit: Jean-Jules-Antoine Lecomte du Nouÿ
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Lecomte_du_Nouy_Il_sogno_dell%27eunuco.jpg
-  article: it:Sogno
-  subject: Il sogno dell'eunuco di Lecomte du Nouy
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.099Z

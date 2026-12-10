@@ -25,16 +25,7 @@ deep: La parola diorama fu coniata nel 1822, quando Schouten lavorava già da an
 image_subjects:
   - it:Diorama
   - en:Diorama
-image:
-  key: 8dead1fcae4b4aad3a7ecccb.webp
-  w: 774
-  h: 472
-  credit: Autore sconosciuto
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:TTTE-BTS-DIORAMA-10340955.png
-  article: en:Diorama
-  subject: Diorama di Thomas & Friends
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:50.919Z
@@ -42,4 +33,4 @@ created: 2026-12-08T13:22:50.919Z
 
 # I diorama incorniciati portavano le colonie nei salotti
 
-Alla fine del Settecento i primi teatrini prospettici, resi popolari dallo stampatore di Augusta Martin Engelbrecht, mostravano scene di incisioni sovrapposte da osservare con un apparecchio speciale. I diorama di Gerrit Schouten sono tridimensionali e più tardi, ma conservano quell'effetto teatrale: il fondo è inclinato verso chi guarda. Incorniciati come quadri, questi oggetti entravano nei salotti della madrepatria con scene della vita coloniale. Anticipavano così una curiosità per l'altro che la scienza avrebbe poi trasformato in metodo.
+Nel Settecento i primi teatrini prospettici, resi popolari dallo stampatore di Augusta Martin Engelbrecht, mostravano scene di incisioni sovrapposte da osservare con un apparecchio speciale. I diorama di Gerrit Schouten sono tridimensionali e più tardi, ma conservano quell'effetto teatrale: la base è inclinata verso chi guarda. Incorniciati come quadri, questi oggetti entravano nei salotti della madrepatria con scene della vita coloniale. Anticipavano così una curiosità per l'altro che la scienza avrebbe poi trasformato in metodo.

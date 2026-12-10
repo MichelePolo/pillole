@@ -2,7 +2,7 @@
 id: 0593c8-v6-03-nei-servizi-il-salario-non-segue
 lang: it
 kind: concetto
-context: Lo sciopero dei dottorandi della California
+context: Annie McClanahan, salari e produttività nei servizi
 topics:
   - economia
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo McClanahan, legare il salario alla produttività non funziona per i dottorandi che insegnano?
   a: Perché la loro produttività è quasi ferma, quindi se il costo della vita sale i salari reali calano.
-deep: Nel ragionamento dell'autrice, i lavoratori che si oppongono a classi più numerose o all'insegnamento online non rifiutano il progresso in sé. Rifiutano un aumento di produttività che peggiora il lavoro e la qualità dell'istruzione. Le stesse rivendicazioni includono la casa e la sicurezza, perché il salario deve coprire la riproduzione della vita.
+deep: Nel ragionamento di McClanahan, i lavoratori che si oppongono a classi più numerose o all'insegnamento online non rifiutano il progresso in sé. Rifiutano un aumento di produttività che peggiora il lavoro e la qualità dell'istruzione. Le stesse lotte si alleano con i sindacati degli inquilini sul costo della casa e avanzano richieste non solo economiche, come l'accesso alle cure, nella cosiddetta contrattazione per il bene comune.
 image_subjects:
   - it:Sciopero
   - en:Graduate student strike

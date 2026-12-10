@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel ragionamento dei Mohisti sui nomi, perché avere i capelli neri non basta a chiamare qualcuno "uomo nero"?
   a: Perché la somiglianza deve riguardare il criterio appropriato al modello, non un tratto qualsiasi.
-deep: 'Il problema è che una cosa può somigliare a un modello in molti modi diversi. Un uomo dai capelli neri somiglia al modello di "uomo nero", ma non per questo è un uomo nero: deve somigliarvi nel modo appropriato, secondo un criterio. Il testo osserva che i Mohisti non fornirono mai un elenco esaustivo di questi criteri, e che ciò apriva la porta a discussioni sul contesto.'
+deep: 'Il problema è che una cosa può somigliare a un modello in molti modi diversi. Un uomo dai capelli neri somiglia al modello di "uomo nero", ma non per questo è un uomo nero: deve somigliarvi nel modo appropriato, secondo un criterio. I Mohisti, però, non fornirono mai un elenco esaustivo di questi criteri, e questo apriva la porta a discussioni sul contesto.'
 image_subjects:
   - it:Mohismo
   - en:Mohism

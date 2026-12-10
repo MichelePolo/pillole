@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel prodotto righe per colonne, che cosa rappresenta la matrice risultante rispetto alle due di partenza?
   a: È la trasformazione lineare ottenuta applicando in successione le due trasformazioni, cioè la loro composizione.
-deep: "Il confronto con il prodotto elemento per elemento chiarisce la questione: anche quello si può fare, ma non descrive la composizione di trasformazioni. Un esempio concreto: ruotare un piano e poi allungarlo equivale a un'unica trasformazione, la cui matrice è il prodotto delle due matrici. Il costo del calcolo, di cui si occupa il resto dell'articolo, nasce da una regola che ha un senso preciso."
+deep: "Il confronto con il prodotto elemento per elemento chiarisce la questione: anche quello si può fare, ma non descrive la composizione di trasformazioni. Un esempio concreto: ruotare un piano e poi allungarlo equivale a un'unica trasformazione, la cui matrice è il prodotto delle due matrici."
 image_subjects:
   - it:Matrice (matematica)
   - en:Matrix (mathematics)

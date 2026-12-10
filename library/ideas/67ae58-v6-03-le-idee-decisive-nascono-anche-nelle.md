@@ -4,13 +4,16 @@ lang: it
 kind: storia
 context: Nietzsche, Ecce homo, lo Zarathustra a Rapallo
 topics:
-  - psicologia
+  - letteratura
+  - filosofia
 subtopics:
-  - abitudini-motivazione
+  - classici
+  - altro
 source:
   id: 67ae58fca52d
   lang: it
   title: Genova. Dicono di lei | Marco Ercolani, Lucetta Frisa
+  author: Marco Ercolani, Lucetta Frisa
   site: doppiozero
   url: https://www.doppiozero.com/genova-dicono-di-lei
 anchor: secondo cui tutto ciò che è decisivo nasce nonostante tutto
@@ -23,19 +26,7 @@ image_subjects:
   - it:Ecce homo
   - en:Ecce Homo (Nietzsche book)
   - it:Friedrich Nietzsche
-image:
-  key: f049a4e4170f8d4a83aafb5f.webp
-  w: 800
-  h: 994
-  credit: Caravaggio
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Ecce_Homo-Caravaggio_(c._1605).jpg
-  article: it:Ecce Homo
-  subject: Ecce Homo di Caravaggio
-  focus:
-    x: 0.57
-    y: 0.24
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:50.902Z

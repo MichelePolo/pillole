@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel buddhismo Mahayana, che cosa distingue un bodhisattva da chi ha raggiunto il nirvana e basta?
   a: Il bodhisattva resta tra gli esseri umani per insegnare e aiutare, invece di uscire subito dal ciclo della rinascita.
-deep: "Il testo colloca il bodhisattva dentro una dottrina della salvezza che passa per la relazione con altri, non per la sola meditazione personale. Un limite da tenere presente: la fonte non discute le differenze tra scuole e regioni, e osserva solo che la figura compare nel IX secolo con la diffusione dello Zen, senza spiegare come. Per questo l'idea va letta come quadro generale."
+deep: "Il bodhisattva appartiene a una dottrina della salvezza che passa per la relazione con altri, non per la sola meditazione personale. Avalokiteśvara è figura maschile o femminile a seconda dell'area geografica; in Vietnam, dove fu scolpita la statua, è soprattutto una figura femminile che dona i figli, come Guanyin in Cina e Kannon in Giappone."
 image_subjects:
   - it:Bodhisattva
   - en:Bodhisattva

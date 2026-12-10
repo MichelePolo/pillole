@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella Toyota di Taiichi Ohno, che cosa diventa un fattore produttivo essenziale?
   a: La comunicazione interna alla fabbrica, che entra nel processo produttivo come una parte del capitale.
-deep: "Il kanban, un pezzo di carta in un involucro di vinile, è il mezzo concreto di questa idea: autorizza un reparto a prelevare pezzi da quello precedente oppure ordina la produzione di una certa quantità. Per usarlo, il lavoratore deve segnalare, chiedere e coordinarsi. La fonte sottolinea quindi che produce anche parlando, e non soltanto con le mani."
+deep: "Il kanban, un pezzo di carta in un involucro di vinile, è il mezzo concreto di questa idea: autorizza un reparto a prelevare pezzi da quello precedente oppure ordina la produzione di una certa quantità. Per usarlo, il lavoratore deve segnalare, chiedere e coordinarsi. Produce quindi anche parlando, e non soltanto con le mani."
 image_subjects:
   - en:Taiichi Ohno
   - en:Toyota Production System

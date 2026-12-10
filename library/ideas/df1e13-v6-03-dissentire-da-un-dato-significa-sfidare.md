@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel racconto di Latour e Woolgar su riviste come Nature e Science, perché uno scienziato può cambiare idea su un'affermazione senza nuove prove?
   a: Perché si fida dell'autorità della rivista che l'ha pubblicata, e quindi della rete di istituzioni che c'è dietro.
-deep: Nel racconto di Latour e Woolgar, uno scienziato cambia idea quando un collega dice di aver letto l'affermazione su Nature, senza che nessuno riesamini le prove. La fiducia non è irrazionale, ma la credibilità dipende dalla posizione istituzionale di chi pubblica, e questo conta anche quando si valutano le ricerche riportate dai giornali.
+deep: Nel racconto di Latour e Woolgar, uno scienziato cambia idea quando un collega dice di aver letto l'affermazione su Nature, senza che nessuno riesamini le prove. Per Mahfoud riviste come Nature e Science danno autorità alle affermazioni definendole scientifiche, e così tracciano il confine tra scienza e non scienza.
 image_subjects:
   - en:Bruno Latour
   - en:Steve Woolgar
@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:51.091Z
 
 # Dissentire da un dato significa sfidare una rete
 
-Latour e Woolgar osservano che gli scienziati tendono ad accettare più facilmente le affermazioni pubblicate su riviste prestigiose, perché ne riconoscono l'autorità. Un disaccordo su un'affermazione non riguarda solo il suo contenuto: coinvolge chi l'ha prodotta, chi l'ha finanziata, chi l'ha valutata e chi ha selezionato il giornale. Per questo una tesi scientifica appare legittima non soltanto per le prove, ma per la rete di istituzioni che la sostiene. ==Contestare un risultato vuol dire contestare tutta quella rete.==
+Latour e Woolgar osservano che gli scienziati tendono ad accettare più facilmente le affermazioni pubblicate su riviste prestigiose, perché ne riconoscono l'autorità. Come nota Tara Mahfoud, un disaccordo su un'affermazione non riguarda solo il suo contenuto: coinvolge chi l'ha prodotta, chi l'ha finanziata, chi l'ha valutata e chi l'ha accettata nella rivista. Per questo una tesi scientifica appare legittima non soltanto per le prove, ma per la rete di istituzioni che la sostiene. ==Contestare un risultato vuol dire contestare tutta quella rete.==

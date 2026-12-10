@@ -13,7 +13,7 @@ source:
   id: 5458a1574deb
   lang: en
   title: Goldilocks and Solinas Primes
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/
 anchor: All the NIST prime field curves have a base field whose number of elements is a Solinas prime.
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Che cosa hanno in comune le curve NIST a campo primo, per quanto riguarda il loro campo di base?
   a: Il numero di elementi del campo di base è un primo di Solinas.
-deep: "La scelta di primi con struttura speciale è un compromesso: la velocità di calcolo guadagna, ma la struttura è anche un elemento che può essere studiato con attenzione. L'articolo collega questo tema al dibattito pubblico sulle curve NIST, che è stato molto acceso. Il punto da ricordare è che la scelta dei parametri crittografici è una decisione di ingegneria con implicazioni di fiducia."
+deep: "Il primo Goldilocks originale, 2^448 − 2^224 − 1, è l'ordine del campo di base della curva Ed448: Mike Hamburg lo chiamò così per la forma legata al rapporto aureo e per la dimensione «giusta». L'articolo ricorda che Solinas ha co-progettato le curve NIST e che la NSA raccomanda di usare P-384, il cui primo è 2^384 − 2^128 − 2^96 + 2^32 − 1."
 image_subjects:
   - en:P-384
   - en:Solinas prime

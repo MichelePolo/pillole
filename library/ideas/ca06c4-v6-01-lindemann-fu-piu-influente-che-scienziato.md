@@ -12,7 +12,7 @@ source:
   id: ca06c422dda7
   lang: en
   title: "Frederick Lindemann: an influential scientist with a modest scientific legacy"
-  author: No Author
+  author: Andrew Robinson
   site: Physics World
   url: https://physicsworld.com/a/frederick-lindemann-an-influential-scientist-with-a-modest-scientific-legacy/
 anchor: If something new came up, he could rapidly assess its significance for physics as a whole

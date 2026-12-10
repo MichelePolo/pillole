@@ -23,16 +23,7 @@ deep: "I sogni tendono a intrecciare elementi provenienti da fonti disparate e i
 image_subjects:
   - it:Sogno
   - en:South Park
-image:
-  key: 326e998085ed5d48f521cb9a.webp
-  w: 800
-  h: 953
-  credit: "Original: Trademark rights owned by Comedy Central. This SVG Version: Lommes"
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:South_park_sign.svg
-  article: it:South Park
-  subject: Logo di South Park
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-08T13:22:51.101Z

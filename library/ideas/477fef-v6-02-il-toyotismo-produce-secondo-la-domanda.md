@@ -17,7 +17,7 @@ source:
 anchor: significa rispondere alla domanda, non farla dipendere dall’offerta di merci
 anchor_check: exact
 quiz:
-  q: Perché, secondo la fonte, il modello Toyota regge meglio di quello fordista quando la domanda rallenta?
+  q: Perché il modello produttivo Toyota regge meglio di quello fordista quando la domanda rallenta?
   a: Perché produce in base alla domanda reale e non accumula grandi scorte, quindi riduce i costi quando il mercato rallenta.
 deep: "Il punto non è solo la quantità prodotta. Le scorte immagazzinate possono deteriorarsi o diventare obsolete se la produzione si ferma, e diventare invenduto se continua: entrambe le strade generano sprechi. La regola di Ohno è produrre solo quanto serve, adeguandosi anche alle preferenze dei clienti, come il mercato giapponese di piccole quantità di molti tipi di auto."
 image_subjects:

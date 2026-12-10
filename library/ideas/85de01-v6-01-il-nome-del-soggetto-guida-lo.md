@@ -11,7 +11,7 @@ source:
   id: 85de011947cf
   lang: en
   title: 5 Ways to Look More Closely at Chinese Buddhist Art
-  author: Guest Author
+  author: Ellen Tang
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/5-ways-to-look-more-closely-at-chinese-buddhist-art/
 anchor: Guanyin, Buddha, and luohan identify different subjects, even when the figures share robes or a seated posture.
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nelle etichette del Metropolitan Museum, perché distinguere Guanyin, il Buddha e il luohan cambia il modo di guardare una statua?
   a: Perché ogni nome indica un soggetto diverso, quindi chiamare tutte le figure buddhiste «Buddha» fa perdere informazioni.
-deep: "Nella fonte il caso di partenza è una statuina di giada alta 8,3 cm, datata al XVIII secolo e identificata come luohan. Il nome guida anche il confronto: la figura piegata in avanti va messa accanto a una statua più eretta della stessa materia, osservando ginocchia, spalle e pieghe. La fonte avverte però che il nome non spiega ogni ornamento, quindi la descrizione deve restare fedele a ciò che è visibile."
+deep: "Il caso di partenza è una statuina di giada alta 8,3 cm, datata al XVIII secolo e identificata come luohan. Il nome guida anche il confronto: la figura piegata in avanti va messa accanto a una statua più eretta della stessa materia, osservando ginocchia, spalle e pieghe. Il nome, però, non spiega ogni ornamento, quindi la descrizione deve restare fedele a ciò che è visibile."
 image_subjects:
   - en:Metropolitan Museum of Art
   - en:Guanyin

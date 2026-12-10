@@ -44,4 +44,4 @@ created: 2026-12-08T13:22:51.096Z
 
 # Per Muti i tagli spezzano l'architettura
 
-Riccardo Muti sostiene che la Sinfonia n. 8 di Bruckner vada eseguita nella sua interezza, perché i tagli alterano il tempo e quindi l'architettura musicale. Non chiede semplicemente un'opera più lunga: per lui ripristinare i passaggi tolti è essenziale alla struttura del pezzo. ==Ha paragonato i tagli a un corpo al quale manca un dito==, una immagine forte che esprime quanto consideri questi passaggi necessari.
+Riccardo Muti sostiene che la Sinfonia n. 8 di Bruckner vada eseguita nella sua interezza, perché i tagli alterano il tempo e quindi l'architettura musicale. Non chiede semplicemente un'opera più lunga: per lui ripristinare i passaggi tolti è essenziale alla struttura del pezzo. ==Ha paragonato i tagli a un corpo al quale manca un dito==, un'immagine forte che esprime quanto consideri questi passaggi necessari.

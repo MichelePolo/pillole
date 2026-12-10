@@ -5,10 +5,8 @@ kind: concetto
 context: Rocky di Avildsen, la boxe come rito e spettacolo
 topics:
   - cinema
-  - economia
 subtopics:
   - linguaggio-cinematografico
-  - storia-economica
 source:
   id: a92d7dc87112
   lang: it
@@ -36,4 +34,4 @@ created: 2026-12-08T13:22:50.869Z
 
 # La boxe oscilla tra sacrificio e spettacolo
 
-Secondo Baldassarre, nel film la boxe ha due facce. Da un lato è uno sport puro, rituale e fatto di sacrificio, come gli allenamenti mattutini e massacranti di Rocky. Dall'altro è spettacolo di consumo, vanagloria e guadagno economico, come mostra la promozione del grande incontro costruita da Apollo Creed e dal suo entourage. Il film tiene insieme le due dimensioni senza sceglierne una.
+Secondo Baldassarre, nel film la boxe ha due facce. Da un lato è uno sport puro, rituale e fatto di sacrificio, come gli allenamenti mattutini e massacranti di Rocky. Dall'altro è spettacolo di consumo, vanagloria e guadagno economico, come mostra la promozione del grande incontro costruita da Apollo Creed e dal suo entourage. Il film affida le due dimensioni ai due pugili, mettendole l'una di fronte all'altra.

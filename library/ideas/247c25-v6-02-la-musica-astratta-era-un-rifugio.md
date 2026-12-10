@@ -18,9 +18,9 @@ source:
 anchor: music was a safe place, the safest place
 anchor_check: exact
 quiz:
-  q: Perché, secondo la compositrice, la musica strumentale poteva offrire protezione in epoca sovietica?
+  q: Perché, secondo la compositrice Žibuoklė Martinaitytė, la musica strumentale poteva offrire protezione in epoca sovietica?
   a: Perché, essendo priva di parole, non si poteva accusare chi la scriveva di aver detto qualcosa di sbagliato.
-deep: "Il dettaglio decisivo è che la musica non offriva una libertà aperta, ma una zona di ambiguità: chi ascoltava poteva attribuire alla stessa melodia significati diversi. La fonte ricorda anche la fatica del passare tra russo e lituano, lingue in cui alcuni concetti non si traducevano bene. Il limite è che la libertà di scrivere non garantiva né l'esecuzione né una vita comoda: Kutavičius, per esempio, non poteva insegnare all'accademia."
+deep: "Il dettaglio decisivo è che la musica non offriva una libertà aperta, ma una zona di ambiguità: chi ascoltava poteva attribuire alla stessa melodia significati diversi. Martinaitytė stessa, nata in Russia in una famiglia che in casa parlava lituano, è cresciuta con due identità. Il limite è che la libertà di scrivere non garantiva né l'esecuzione né una vita comoda: il compositore Bronius Kutavičius, per esempio, non poteva insegnare all'accademia."
 image_subjects:
   - en:Žibuoklė Martinaitytė
   - en:Censorship in the Soviet Union
