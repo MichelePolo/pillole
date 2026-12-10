@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel saggio di Giulia Della Cioppa su Alessandra Saugo, perché alcuni scrittori restano ai margini del riconoscimento?
   a: "Non solo per snobismo: la marginalità dipende anche dalla natura di chi scrive, e il riconoscimento ha un prezzo che non tutti accettano di pagare."
-deep: "Saugo ha sottratto la propria voce anche in vita: morì nel 2017, a 45 anni, e su una trentina di persone interrogate dall'autrice ventinove non la conoscevano. I suoi libri sono usciti postumi grazie al salvataggio di un'amica su una pen-drive, dopo che i file erano scomparsi dal computer. Il caso mostra il lato concreto del prezzo: senza un autore vivo che li sostenga, i libri rischiano di restare invisibili."
+deep: "Saugo ha sottratto la propria voce anche in vita: morì nel 2017, a 45 anni, e su una trentina di persone interrogate dall'autrice ventinove non la conoscevano. I suoi libri sono usciti postumi perché un'amica li salvò su una pen-drive nei giorni dopo la sua morte: nelle settimane seguenti i file scomparvero dal computer. Il caso mostra il lato concreto del prezzo: senza un autore vivo che li sostenga, i libri rischiano di restare invisibili."
 image_subjects:
   - it:Alessandra Saugo
   - it:Scrittura
@@ -44,4 +44,4 @@ created: 2026-12-10T14:47:25.677Z
 
 # Il riconoscimento ha un prezzo
 
-Giulia Della Cioppa sostiene che alcuni scrittori restano ai margini non per snobismo, ma perché la marginalità dipende anche dalla natura di chi scrive. Il desiderio di essere riconosciuti c'è in quasi tutti, e ==non tutti sono disposti a pagarne il prezzo==: l'esposizione, la vita pubblica, il lavoro di promozione. Un buon libro, osserva l'autrice, non cammina da solo sulle sue gambe e ha bisogno del suo autore per essere venduto. Chi rifiuta quel prezzo non è per forza vittima di un ostruzionismo: spesso compie una scelta che costa qualcosa, e che pesa anche sulla sua stessa opera.
+Scrivendo di Alessandra Saugo, Giulia Della Cioppa sostiene che alcuni scrittori restano ai margini non per snobismo, ma perché la marginalità dipende anche dalla natura di chi scrive. Il desiderio di essere riconosciuti c'è in quasi tutti, e ==non tutti sono disposti a pagarne il prezzo==: l'esposizione, la vita pubblica, il lavoro di promozione. Un buon libro, osserva l'autrice, non cammina da solo sulle sue gambe e ha bisogno del suo autore per essere venduto. Chi non lo paga sa che cosa perde e finisce per fare ostruzionismo alla propria opera: non per snobismo, ma per una condizione che dipende anche dalla sua natura.

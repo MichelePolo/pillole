@@ -19,22 +19,12 @@ anchor_check: exact
 quiz:
   q: Nella campagna di Bodega Bay contro la centrale nucleare, che cosa cambiò secondo lo storico Thomas Wellock nell'agenda ambientalista?
   a: Il passaggio dalla tutela dei paesaggi per il godimento pubblico alla preoccupazione per l'impatto della crescita economica e della tecnologia sull'ambiente.
-deep: "Il progetto fu ritirato nel 1964, dopo che erano già iniziati gli scavi per le fondamenta, mentre il terreno fu acquisito con l'esproprio anche se Rose Gaffney si opponeva alla vendita. La campagna mostra un meccanismo che si ripete: una protesta locale, sostenuta da un'associazione nazionale, sposta una questione di territorio verso la politica energetica. Il limite è che la transizione è letta attraverso un solo caso, quello di Bodega."
+deep: "Il progetto fu ritirato nel 1964, dopo che erano già iniziati gli scavi per le fondamenta, mentre il terreno fu acquisito con l'esproprio anche se Rose Gaffney si opponeva alla vendita. La campagna mostra un meccanismo che si ripete: una protesta locale, sostenuta da un'associazione nazionale, sposta una questione di territorio verso la politica energetica."
 image_subjects:
   - en:Bodega Head
   - en:Sierra Club
   - en:Pacific Gas and Electric Company
-image:
-  key: f39ee5070d73df215ddb01df.webp
-  w: 800
-  h: 909
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Pacific_Gas_and_Electric_Company_logo.svg
-  article: en:Pacific Gas and Electric Company
-  subject: Logo della Pacific Gas and Electric Company
-  bg: "#ffffff"
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.753Z

@@ -2,7 +2,7 @@
 id: 87eb87-v6-02-un-onda-dal-basso-puo-riscaldare
 lang: it
 kind: concetto
-context: Scienza in rete, sul riscaldamento stratosferico improvviso
+context: Il riscaldamento stratosferico improvviso
 topics:
   - fisica
 subtopics:

@@ -33,4 +33,4 @@ created: 2026-12-10T14:47:25.646Z
 
 # La rispettabilità può nascondere il disordine
 
-Lo Svedese Levov, con la sua famiglia, appare rispettabile e impeccabile, ma dietro questa superficie si agitano contraddizioni e pulsioni violente destinate a travolgerle. Proprio per questo la scrittura deve restare composta: il disordine emerge con più forza dalle incrinature di una superficie apparentemente perfetta. Il romanzo mostra così come l'ordine esteriore possa essere la forma più efficace per raccontare il caos interiore, e la sua compostezza non è un limite ma lo strumento della sua tensione.
+Lo Svedese Levov, con la sua famiglia, appare rispettabile e impeccabile, ma dietro questa superficie si agitano contraddizioni e pulsioni violente destinate a travolgerli. Proprio per questo la scrittura deve restare composta: il disordine emerge con più forza dalle incrinature di una superficie apparentemente perfetta. Il romanzo mostra così come l'ordine esteriore possa essere la forma più efficace per raccontare il caos interiore, e la sua compostezza non è un limite ma lo strumento della sua tensione.

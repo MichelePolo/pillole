@@ -11,7 +11,7 @@ source:
   id: dd1ff9e5b9fb
   lang: en
   title: Understanding
-  author: Khalifa, Kareem
+  author: Stephen Grimm, Kareem Khalifa
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/understanding/
 anchor: Patently poor explanations can also generate a rich “sense” of understanding in some audiences
@@ -42,6 +42,6 @@ model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.769Z
 ---
 
-# Una buona spiegazione non garantisce comprensione
+# Sentirsi di capire non garantisce una buona spiegazione
 
 Per Carl Hempel la comprensione è un sentimento soggettivo e psicologico, che non deve entrare nella definizione di spiegazione scientifica. Una spiegazione può quindi essere pessima e tuttavia produrre una forte sensazione di capire, come accade ad alcuni sostenitori delle teorie del complotto. Il criterio della scienza deve essere oggettivo: ==la qualità di una spiegazione non dipende da quanto appaia convincente==.

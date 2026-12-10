@@ -31,4 +31,4 @@ created: 2026-12-10T14:47:25.582Z
 
 # Il colore come bene accessibile a tutti
 
-Per Bruno Taut il colore era una questione politica prima che estetica. Nel suo manifesto del 1919 sostiene che il colore non costa come le decorazioni in rilievo o le sculture: ==è la gioia della vita==, e quindi offre un accesso egualitario alla bellezza. Da qui la scelta di colori vivaci anche nelle case popolari, come nella Waldsiedlung Zehlendorf, che i vicini chiamavano con scherno "colonia dei pappagalli". Per Taut la bellezza non doveva essere un privilegio di chi poteva permettersi ornamenti costosi.
+Per Bruno Taut il colore era una questione politica prima che estetica. Nel suo manifesto del 1919 sostiene che il colore non costa come le decorazioni in rilievo o le sculture: ==è la gioia della vita==, e quindi offre un accesso egualitario alla bellezza. Da qui la scelta di colori vivaci anche nelle case popolari, come nella Waldsiedlung Zehlendorf, che i suoi abitanti chiamavano con scherno "colonia dei pappagalli". Per Taut la bellezza non doveva essere un privilegio di chi poteva permettersi ornamenti costosi.

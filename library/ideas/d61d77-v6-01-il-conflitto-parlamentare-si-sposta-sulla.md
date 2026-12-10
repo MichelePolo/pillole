@@ -13,7 +13,7 @@ source:
   id: d61d77ddf870
   lang: it
   title: Dove va il Parlamento? L'IA "misura" il dibattito politico italiano | M. Broso e J. Pinay
-  author: Matteo Broso
+  author: Matteo Broso, Jeanne Pinay
   site: Lavoce.info
   url: https://lavoce.info/archives/116585/dove-va-il-parlamento-lia-misura-il-dibattito-politico-italiano/
 anchor: In molte democrazie occidentali, il conflitto politico si è spostato dai temi economici a quelli culturali
@@ -44,4 +44,4 @@ created: 2026-12-10T14:47:25.738Z
 
 # Il conflitto parlamentare si sposta sulla cultura
 
-Nelle democrazie occidentali il conflitto politico si è spostato dai temi economici a quelli culturali, come documenta una letteratura ormai ampia. Lo studio di Matteo Broso e Jeanne Pinay sugli interventi alla Camera dal 1948 al 2022 mostra che anche in Italia i partiti parlano sempre meno di lavoro e stato sociale, dove ormai sono vicini, e sempre più di immigrazione e diritti civili, dove si allontanano. Il conflitto non è scomparso: ha cambiato terreno.
+Nelle democrazie occidentali il conflitto politico si è spostato dai temi economici a quelli culturali, come documenta una letteratura ormai ampia. Lo studio di Matteo Broso e Jeanne Pinay sugli interventi alla Camera dal 1948 al 2022 mostra che anche in Italia i partiti parlano sempre meno di lavoro e stato sociale, dove ormai sono vicini, e sempre più di immigrazione, dove si allontanano, come accade anche sui diritti civili. Il conflitto non è scomparso: ha cambiato terreno.

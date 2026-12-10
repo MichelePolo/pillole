@@ -2,7 +2,7 @@
 id: 2409ce-v6-02-un-ciclo-di-ritagli-rende-equa
 lang: it
 kind: metodo
-context: Il Banach-Knaster algorithm, analizzato da Rohit Parikh
+context: La procedura di Banach-Knaster, analizzata da Rohit Parikh
 topics:
   - filosofia
   - matematica
@@ -13,7 +13,7 @@ source:
   id: 2409ce0aeed8
   lang: en
   title: Formal Approaches to Social Procedures
-  author: Klein, Dominik
+  author: Jan van Eijck, Rineke Verbrugge, Dominik Klein
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/social-procedures/
 anchor: Continue to trim the piece until there are no further objections about the size.

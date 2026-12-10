@@ -20,8 +20,8 @@ anchor: Encountering El Greco’s work, Rilke wrote in a letter to his publisher
 anchor_check: exact
 quiz:
   q: Nella Toledo che Rilke visitò nel 1912, che cosa gli sembrò accadere ai dipinti di El Greco che aveva ammirato altrove?
-  a: "Gli sembrarono assorbiti dal luogo stesso: il paesaggio attorno alla città unificava le impressioni create dai quadri."
-deep: Rilke considerava El Greco uno degli incontri più importanti della sua vita e voleva studiarlo a fondo. Quando si trovò davanti alle vedute di Toledo, il paesaggio gli sembrò più forte dei quadri. Il suo tentativo di tradurre in parole il chiaroscuro e la forza espressiva del pittore mostra quanto la sua poesia dipendesse dalla visione diretta dei luoghi.
+  a: "Gli sembrarono assorbiti dal luogo stesso: i quadri non facevano che unificare le impressioni create dal paesaggio desertico attorno alla città."
+deep: Rilke considerava El Greco uno degli incontri più importanti della sua vita e voleva studiarlo a fondo. Quando si trovò davanti alle vedute di Toledo, il paesaggio gli sembrò più forte dei quadri. Già prima del viaggio cercava di riprodurre nella lingua il chiaroscuro e la forza espressiva delle immagini del pittore, e nel 1909 lo aveva difeso dal giudizio riduttivo dello storico dell'arte Julius Meier-Graefe.
 image_subjects:
   - en:Toledo, Spain
   - en:El Greco
@@ -43,4 +43,4 @@ created: 2026-12-10T14:47:25.601Z
 
 # Toledo rende visibile la pittura di El Greco
 
-Rilke aveva ammirato El Greco a Monaco prima di arrivare a Toledo, ma nella città trovò che i dipinti sembravano assorbiti dal luogo stesso. Il paesaggio desertico e le colline attorno alla città sembravano unificare le impressioni, come se i quadri ne fossero la continuazione. Per Rilke la città stessa aveva qualcosa di metafisico: ==la realtà e la visione sembravano convergere== in natura, in architettura e nell'arte del pittore. Il suo modo di guardare ai luoghi diventò così una forma di interpretazione.
+Rilke aveva ammirato El Greco a Monaco prima di arrivare a Toledo, ma nella città trovò che i dipinti sembravano assorbiti dal luogo stesso. I quadri, sentiva, non facevano che unificare le forti impressioni create dal paesaggio desertico attorno alla città. Per Rilke la città stessa aveva qualcosa di metafisico: ==la realtà e la visione sembravano convergere== in natura, in architettura e nell'arte del pittore. Il suo modo di guardare ai luoghi diventò così una forma di interpretazione.

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: In Black Panthers di Agnès Varda, che cosa significa girare un documentario dal punto di vista del movimento filmato invece che dall'esterno?
   a: Significa accogliere la causa e la postura del gruppo, immergendosi nel movimento e rinunciando alla neutralità dello sguardo osservatore.
-deep: "Il film mostra anche i poliziotti che contengono i manifestanti, e la voce fuori campo riprende il linguaggio del movimento che li chiama \"the pigs\". Il caso di Huey P. Newton, incarcerato con l'accusa di omicidio di un poliziotto senza prove concrete, fa da sfondo alle immagini. La partigianeria del film costò cara: le reti statunitensi lo censurarono e la televisione francese non lo trasmise mai."
+deep: "Il film mostra anche i poliziotti che contengono i manifestanti, e la voce fuori campo riprende il linguaggio duro con cui il movimento li indicava. Il caso di Huey P. Newton, incarcerato con l'accusa di aver ucciso un poliziotto, fa da sfondo alle immagini. La partigianeria del film costò cara: le reti statunitensi lo censurarono e la televisione francese non lo trasmise mai."
 image_subjects:
   - en:Black Panther Party
   - it:Agnès Varda

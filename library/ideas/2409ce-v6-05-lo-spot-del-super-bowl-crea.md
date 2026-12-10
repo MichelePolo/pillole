@@ -13,7 +13,7 @@ source:
   id: 2409ce0aeed8
   lang: en
   title: Formal Approaches to Social Procedures
-  author: Klein, Dominik
+  author: Jan van Eijck, Rineke Verbrugge, Dominik Klein
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/social-procedures/
 anchor: a brand name that is common knowledge in a large group is worth a lot of money
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Chwe, perché uno spot costoso durante il Super Bowl vale per un'azienda più del suo semplice contenuto?
   a: Perché rende il nome del marchio conoscenza comune in un grande gruppo, cioè tutti sanno che tutti lo hanno visto.
-deep: "Il meccanismo non richiede che lo spot sia convincente: basta che sia visto da un pubblico ampio e riconoscibile da tutti. Il costo elevato diventa così un segnale di serietà e di visibilità collettiva. Il ragionamento vale anche per riti sociali come il prelievo in contanti davanti al cassiere, che rende pubblico un fatto privato."
+deep: "Il meccanismo non richiede che lo spot sia convincente: basta che sia visto da un pubblico ampio e riconoscibile da tutti. Chwe confronta il costo enorme di questi spot con i benefici evidenti: una parte del guadagno sta proprio nella conoscenza comune che creano. Il ragionamento vale anche per riti sociali come il prelievo in contanti davanti al cassiere, che rende pubblico un fatto privato."
 image_subjects:
   - it:Super Bowl
   - en:Super Bowl

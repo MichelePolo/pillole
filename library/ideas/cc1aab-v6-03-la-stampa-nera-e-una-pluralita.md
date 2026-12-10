@@ -2,7 +2,7 @@
 id: cc1aab-v6-03-la-stampa-nera-e-una-pluralita
 lang: it
 kind: concetto
-context: Kim Gallon, sulla stampa nera come pluralità
+context: Gallon e West, sulla stampa nera come pluralità
 topics:
   - storia
   - letteratura
@@ -19,9 +19,9 @@ source:
 anchor: should we view the Black Press not as a singular, monolithic entity but as a series of overlapping and interconnected presses
 anchor_check: exact
 quiz:
-  q: Perché Kim Gallon propone di non considerare la stampa nera come un'entità unica e monolitica?
+  q: Perché Kim Gallon ed E. James West propongono di non considerare la stampa nera come un'entità unica e monolitica?
   a: Perché è composta da più testate diverse, interconnesse e talvolta in conflitto, ognuna con una propria idea di libertà.
-deep: "Il testo cita il caso della stampa religiosa e di quella studentesca, che raramente entrano nelle storie tradizionali del giornalismo nero. Riconoscere questa pluralità cambia il modo di studiare il declino della stampa: un calo dei grandi quotidiani storici non coincide necessariamente con la fine di tutte le voci nere."
+deep: "La stampa religiosa e quella studentesca, per esempio, entrano raramente nelle storie tradizionali del giornalismo nero. Riconoscere questa pluralità cambia il modo di studiare il declino della stampa: un calo dei grandi quotidiani storici non coincide necessariamente con la fine di tutte le voci nere."
 image_subjects:
   - en:Black press
   - it:Ebony (rivista)
@@ -33,4 +33,4 @@ created: 2026-12-10T14:47:25.783Z
 
 # La stampa nera è una pluralità di testate
 
-Secondo Kim Gallon, parlare di stampa nera come di un blocco unico nasconde la sua varietà. Accanto ai grandi giornali storici ci sono testate alternative, religiose, studentesche e queer, ciascuna con un proprio modo di intendere la libertà. Come si è smesso di parlare di una sola comunità nera, così si dovrebbe smettere di parlare di un'unica stampa. Il concetto di libertà resta condiviso, ma le sue forme sono plurali e a volte in conflitto.
+Secondo Kim Gallon ed E. James West, parlare di stampa nera come di un blocco unico nasconde la sua varietà. Accanto ai grandi giornali storici ci sono testate alternative, religiose, studentesche e queer, ciascuna con un proprio modo di intendere la libertà. Come si è smesso di parlare di una sola comunità nera, così si dovrebbe smettere di parlare di un'unica stampa. Il concetto di libertà resta condiviso, ma le sue forme sono plurali e a volte in conflitto.

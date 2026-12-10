@@ -25,19 +25,7 @@ image_subjects:
   - en:Butterfly Jam
   - it:Kantemir Balagov
   - en:Barry Jenkins
-image:
-  key: e97f8f01e6a4b1984dbade9a.webp
-  w: 800
-  h: 843
-  credit: Jian Maldonado
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Filmmaker_Barry_Jenkins_(cropped).jpg
-  article: en:Barry Jenkins
-  subject: Barry Jenkins
-  focus:
-    x: 0.7
-    y: 0.28
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.663Z

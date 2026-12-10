@@ -11,6 +11,7 @@ source:
   id: 674676bf321e
   lang: en
   title: How do cars do in out-of-sample crash testing?
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/car-safety/
 anchor: For a long time, adult NHSTA and IIHS tests used a 1970s 50%-ile male dummy
@@ -43,4 +44,4 @@ created: 2026-12-10T14:47:25.728Z
 
 # I crash test misurano un corpo solo
 
-Per molti anni i test NHTSA e IIHS hanno usato un manichino maschile degli anni Settanta, costruito sulle misure di un uomo di statura e peso medi di quell'epoca. Il manichino femminile, ottenuto riducendo quello maschile, è entrato nelle auto solo nel 2003, nonostante la richiesta arrivata nel 1980. Nei crash frontali il manichino femminile è quasi sempre sul sedile del passeggero. Le auto vengono così ottimizzate per un corpo specifico, e l'effetto può non valere per donne o per persone di corporatura diversa.
+Per molti anni i test NHTSA e IIHS hanno usato un manichino maschile degli anni Settanta, costruito sulle misure di un uomo di statura e peso medi di quell'epoca. Il manichino femminile, ottenuto riducendo quello maschile, è entrato nelle auto solo nel 2003, nonostante la richiesta arrivata nel 1980. Nei crash frontali il manichino femminile, quando c'è, è sempre sul sedile del passeggero. Le auto vengono così ottimizzate per un corpo specifico, e l'effetto può non valere per donne o per persone di corporatura diversa.

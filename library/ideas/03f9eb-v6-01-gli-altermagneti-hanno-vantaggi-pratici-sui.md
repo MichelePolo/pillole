@@ -17,7 +17,7 @@ source:
 anchor: they produce almost no stray magnetic fields
 anchor_check: exact
 quiz:
-  q: Perché gli altermagneti producono quasi nessun campo magnetico disperso, a differenza dei ferromagneti?
+  q: Perché gli altermagneti non producono quasi alcun campo magnetico disperso, a differenza dei ferromagneti?
   a: Perché i loro momenti magnetici si dispongono in senso antiparallelo e quindi non hanno magnetizzazione netta.
 deep: Un ferromagnete ha i momenti magnetici allineati nella stessa direzione, e questo genera un campo magnetico esterno che disturba i componenti vicini e limita quanto possono essere avvicinati. Negli altermagneti la disposizione antiparallela si annulla a livello macroscopico. Il limite emerso dall'esperimento è che la fase altermagnetica del Mn5Si3 esiste solo in un intervallo ristretto di temperature, quindi non è ancora utilizzabile a temperatura ambiente.
 image_subjects:

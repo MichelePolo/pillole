@@ -2,10 +2,9 @@
 id: 87eb87-v6-03-el-nino-altera-le-probabilita-non
 lang: it
 kind: concetto
-context: Scienza in rete, sul legame tra El Niño e vortice polare
+context: El Niño e il vortice polare
 topics:
   - fisica
-  - psicologia
 subtopics:
   - probabilita-statistica
 source:
@@ -20,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Il legame tra El Niño e i riscaldamenti stratosferici è deterministico?
   a: "No: El Niño modifica la probabilità che si verifichino riscaldamenti stratosferici improvvisi, senza determinarli."
-deep: Il collegamento tra un oceano lontano migliaia di chilometri e un vortice sopra il Polo sembra improbabile perché l'atmosfera è un sistema globale. Il testo presenta questo legame come un'ipotesi plausibile e statisticamente sostenuta, non come una relazione certa, e lo distingue esplicitamente da una causa unica.
+deep: Il collegamento tra un oceano lontano migliaia di chilometri e un vortice sopra il Polo sembra improbabile perché l'atmosfera è un sistema globale. Il legame è plausibile e sostenuto dalle statistiche, ma non è una relazione certa né una causa unica.
 warnings:
   - occhiello di 11 parole (avviso oltre 8)
 image_subjects:

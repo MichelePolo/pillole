@@ -43,4 +43,4 @@ created: 2026-12-10T14:47:25.586Z
 
 # Chiedere agli uomini l'impossibile
 
-Taut chiude la sua visione con una frase di Goethe tratta da Le affinità elettive: "Man verlangt so selten von den Leuten das Unmögliche", cioè "si chiede così raramente alle persone l'impossibile". Nel contesto del libro la frase giustifica le architetture irreali: un'utopia che non pretende nulla dagli uomini non cambia niente. Taut usa il sublime come invito a immaginare un futuro di pace che sembra fuori portata.
+Taut cita una frase di Goethe tratta da Le affinità elettive: "Man verlangt so selten von den Leuten das Unmögliche", cioè "si chiede così raramente alle persone l'impossibile". Nel contesto del libro la frase giustifica le architetture irreali: un'utopia che non pretende nulla dagli uomini non cambia niente. Taut usa il sublime come invito a immaginare un futuro di pace che sembra fuori portata.

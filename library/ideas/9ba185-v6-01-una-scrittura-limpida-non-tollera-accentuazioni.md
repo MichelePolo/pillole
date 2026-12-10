@@ -18,7 +18,7 @@ source:
 anchor: non è affatto scontato che accentuarne o modificarne i registri espressivi sia una scelta altrettanto valida
 anchor_check: exact
 quiz:
-  q: Perché, secondo Paolo Simonetti, una traduzione inventiva di Pastorale americana non è automaticamente legittima come lo è per Nabokov o Faulkner?
+  q: Perché, secondo Paolo Simonetti, una traduzione inventiva di Pastorale americana non è automaticamente legittima come per Operazione Shylock?
   a: Perché la complessità di Pastorale americana si affida a una prosa di straordinaria limpidezza, in cui ogni parola è già al posto giusto, e accentuare i registri può alterarne l'equilibrio.
 deep: Nabokov e Faulkner mettono alla prova la lingua con giochi di parole e periodi labirintici, e lì una traduzione inventiva può essere necessaria. Pia Masiero, nel 2013, mostrò che alcune scelte lessicali della vecchia traduzione di Pastorale americana introducevano un sarcasmo estraneo alla prospettiva dei personaggi, attenuando il coinvolgimento emotivo del romanzo.
 image_subjects:

@@ -2,10 +2,9 @@
 id: 87eb87-v6-04-un-ssw-aumenta-le-probabilita-del
 lang: it
 kind: concetto
-context: Scienza in rete, sul freddo in Europa dopo un SSW
+context: Freddo in Europa e riscaldamento stratosferico
 topics:
   - fisica
-  - tecnologia
 subtopics:
   - probabilita-statistica
 source:
@@ -33,6 +32,6 @@ model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.777Z
 ---
 
-# Un SSW aumenta le probabilità del freddo, non le garantisce
+# Il riscaldamento stratosferico rende il freddo più probabile, non certo
 
-Quando il segnale di un riscaldamento stratosferico scende fino al suolo, cresce la probabilità che la corrente a getto si sposti verso sud e favorisca irruzioni fredde alle medie latitudini. Questo però non è una certezza: non ogni evento raggiunge la troposfera, il segnale impiega da una a tre settimane a propagarsi, e il freddo deve centrare regioni piccole e protette come il Mediterraneo. Il freddo può arrivare anche senza un SSW.
+Quando il segnale di un riscaldamento stratosferico scende fino al suolo, cresce la probabilità che la corrente a getto si sposti verso sud e favorisca irruzioni fredde alle medie latitudini. Questo però non è una certezza: non ogni evento raggiunge la troposfera, il segnale impiega da una a tre settimane a propagarsi, e il freddo deve centrare regioni piccole e protette come il Mediterraneo. Il freddo può arrivare anche senza un riscaldamento stratosferico.

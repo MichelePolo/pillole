@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella parabola dell'uccello marino dello Zhuangzi, perché il banchetto del marchese uccide l'uccello?
   a: "Perché il marchese lo nutre con ciò che nutre lui e non con ciò che serve all'uccello: la cura è modellata sui propri bisogni."
-deep: Il rischio non riguarda solo gli animali. Tse ricorda il bambino che non viene mai lasciato cadere e così smette di correre e arrampicarsi, e la vedova che nessuno nomina più il marito, finché alla fine non lo sente più nemmeno. Sono cure fondate su una supposizione sbagliata sul bisogno dell'altro, non su cattiveria.
+deep: Il rischio non riguarda solo gli animali. Tse ricorda il bambino che non viene mai lasciato cadere e così smette di correre e arrampicarsi, e la vedova a cui gli amici smettono di nominare il marito, per non turbarla, e che presto non sente più il suo nome. Sono cure fondate su una supposizione sbagliata sul bisogno dell'altro, non su cattiveria.
 image_subjects:
   - en:Zhuangzi (book)
   - it:Zhuangzi (libro)

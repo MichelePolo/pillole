@@ -18,7 +18,7 @@ anchor: i loro racconti permettono di risalire fino al 1936 per ricostruire la s
 anchor_check: exact
 quiz:
   q: Ad Andreyushkino, in che modo i racconti degli abitanti vanno oltre le osservazioni di cui disponiamo?
-  a: Permettono di ricostruire la storia degli incendi e del disgelo fino al 1936, molto oltre la memoria personale.
+  a: Permettono di ricostruire la storia degli incendi e del disgelo fino al 1936, un periodo che le misure non registrano.
 deep: "Tre anni prima della rete di avvistamento, il fuoco aveva raggiunto zone dove gli abitanti non ricordavano di averlo mai visto. Il sapere locale ha quindi un confine: copre ciò che le persone hanno vissuto, non ciò che è accaduto prima. Per questo i racconti che risalgono al 1936 sono preziosi: sono il punto in cui la memoria arriva dove le misure non arrivano."
 image_subjects:
   - it:Siberia

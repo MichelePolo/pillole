@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che cosa mancò alla prima di Hulda a Monte-Carlo, e con quale effetto sul pubblico?
   a: "Mancò una messa in scena completa: l'allestimento con scenografia minima suscitò poco entusiasmo."
-deep: "Franck non vide mai in scena nessuna delle sue quattro opere. Il rifiuto parigino e l'allestimento minimo di Monte-Carlo mostrano un problema frequente per il repertorio meno noto: senza una messa in scena piena, una partitura resta sulla carta e viene giudicata da chi non l'ha ascoltata. La fonte propone una versione scenica come passo necessario per riportarla alla luce."
+deep: "Franck non vide mai in scena nessuna delle sue quattro opere. Il rifiuto parigino e l'allestimento minimo di Monte-Carlo mostrano un problema frequente per il repertorio meno noto: senza una messa in scena piena, una partitura resta sulla carta e viene giudicata da chi non l'ha ascoltata. Georg Predota propone una versione scenica come passo necessario per riportarla alla luce."
 image_subjects:
   - it:Hulda (opera)
   - it:César Franck
@@ -32,4 +32,4 @@ created: 2026-12-10T14:47:25.499Z
 
 # Hulda, rifiutata a Parigi e poi riscoperta
 
-Hulda fu inizialmente respinta a Parigi. Dopo la morte di Franck tornò l'interesse per le sue opere inedite, e l'opera debuttò al Théâtre de Monte-Carlo nel marzo 1894. ==Ma l'allestimento, quasi privo di scenografia==, suscitò poco entusiasmo. Il caso mostra come una partitura possa restare in ombra anche per un compositore già noto, perché senza una produzione completa il giudizio si forma sulla carta. Oggi Joël-Marie Fauquet la considera una partitura di primo livello, ricca di invenzione e di forza evocativa.
+Hulda fu inizialmente respinta a Parigi. Dopo la morte di Franck tornò l'interesse per le sue opere inedite, e l'opera debuttò al Théâtre de Monte-Carlo nel marzo 1894. ==Ma l'allestimento, quasi privo di scenografia==, suscitò poco entusiasmo. Il caso mostra come un allestimento povero possa lasciare in ombra una partitura, anche di un compositore già noto. Oggi Joël-Marie Fauquet la considera una partitura di primo livello, ricca di invenzione e di forza evocativa.

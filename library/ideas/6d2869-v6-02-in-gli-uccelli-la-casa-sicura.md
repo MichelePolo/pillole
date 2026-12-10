@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel confronto tra Gli uccelli e i film precedenti di Hitchcock, che cosa cambia nel modo in cui è trattata la casa?
   a: In Rebecca e Psycho la casa è subito un luogo di pericolo, mentre in Gli uccelli è all'inizio un luogo sicuro che poi si incrina.
-deep: "Il confronto di Bishop si basa su pochi film dello stesso regista, quindi la sua è una lettura critica, non una regola generale. La casa Brenner non esiste più, ma la scuola Potter, costruita nel 1873, e la chiesa di St. Teresa of Avila sono ancora a Bodega e si possono vedere. Il meccanismo è quello della fiducia tradita: lo spettatore lo riconosce perché associa la casa a un luogo che dovrebbe proteggerlo."
+deep: "La casa Brenner non esiste più, ma la scuola Potter, costruita nel 1873, e la chiesa di St. Teresa of Avila sono ancora a Bodega e si possono vedere. Il meccanismo è quello della fiducia tradita: lo spettatore lo riconosce perché associa la casa a un luogo che dovrebbe proteggerlo."
 image_subjects:
   - en:The Birds (film)
   - en:Bodega Bay

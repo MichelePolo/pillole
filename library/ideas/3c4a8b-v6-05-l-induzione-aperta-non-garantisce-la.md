@@ -13,7 +13,7 @@ source:
   id: 3c4a8b35c97d
   lang: en
   title: Pseudo-Scotus
-  author: Schuman, Boaz Faraday
+  author: Boaz Faraday Schuman
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/pseudo-scotus/
 anchor: Rather, sometimes one must survey more, and sometimes fewer
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Qual è la differenza tra induzione aperta e induzione chiusa secondo Pseudo-Scotus?
   a: Nell'induzione chiusa si esaminano tutti i casi e la conclusione è garantita; in quella aperta si esaminano solo alcuni casi e la conclusione è solo probabile.
-deep: "Il testo osserva che l'induzione aperta è più vicina alla nozione moderna di inferenza induttiva di molte logiche precedenti, perché riconosce esplicitamente il limite della conclusione. Il problema pratico resta quello del numero: non c'è una soglia valida ovunque, e l'esempio dei cigni mostra che una generalizzazione anche molto supportata può essere smentita. Pseudo-Scotus non dice però come scegliere quel numero."
+deep: "L'induzione aperta è più vicina alla nozione moderna di inferenza induttiva di molte logiche precedenti, perché riconosce esplicitamente il limite della conclusione. Il problema pratico resta quello del numero: non c'è una soglia valida ovunque, e l'esempio dei cigni mostra che una generalizzazione anche molto supportata può essere smentita. Pseudo-Scotus non dice però come scegliere quel numero."
 image_subjects:
   - en:Inductive reasoning
   - en:Problem of induction

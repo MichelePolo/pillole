@@ -2,7 +2,7 @@
 id: 59c917-v6-01-il-copyright-automatico-chiudeva-ogni-opera
 lang: it
 kind: concetto
-context: Creative Commons, le licenze nate nel 2001
+context: Creative Commons, nata nel 2001
 topics:
   - tecnologia
 subtopics:
@@ -11,6 +11,7 @@ source:
   id: 59c917a7f7bb
   lang: en
   title: "Licence to Share: A Q&A with Creative Commons at 25"
+  author: Creative Commons
   site: The Public Domain Review
   url: https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25
 anchor: Anyone who wanted to reuse a photo, song, lesson plan, etc. had to track down the rightsholder and ask for permission.

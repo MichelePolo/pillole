@@ -24,16 +24,7 @@ image_subjects:
   - it:Fondo per lo sviluppo e la coesione
   - it:Mezzogiorno d'Italia
   - it:Italia
-image:
-  key: 2e33d4792a22a6f631afc510.webp
-  w: 800
-  h: 533
-  credit: See below.
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg
-  article: it:Italia
-  subject: Bandiera d'Italia
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.480Z
@@ -41,4 +32,4 @@ created: 2026-12-10T14:47:25.480Z
 
 # La quota del Sud va garantita anche sui pagamenti
 
-Per legge l'80 per cento delle risorse del Fondo sviluppo e coesione va al Mezzogiorno, ma le assegnazioni non sono pagamenti. Dal 2026 i trasferimenti di cassa hanno un tetto annuo che non tiene conto dei territori, quindi nulla assicura che ogni anno il Sud riceva la sua quota. Secondo l'autore, la garanzia sulle assegnazioni non basta: ==serve una regola che fissi la proporzione anche sulla cassa effettivamente trasferita==, con verifiche pluriennali per non bloccare i progetti già pronti.
+Per legge l'80 per cento delle risorse del Fondo sviluppo e coesione va al Mezzogiorno, ma le assegnazioni non sono pagamenti. Dal 2026 i trasferimenti di cassa hanno un tetto annuo che non tiene conto dei territori, quindi nulla assicura che ogni anno il Sud riceva la sua quota. Secondo Vincenzo Vinciguerra, la garanzia sulle assegnazioni non basta: ==serve una regola che fissi la proporzione anche sulla cassa effettivamente trasferita==, con verifiche pluriennali per non bloccare i progetti già pronti.

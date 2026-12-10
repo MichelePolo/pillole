@@ -13,7 +13,7 @@ source:
   id: 2409ce0aeed8
   lang: en
   title: Formal Approaches to Social Procedures
-  author: Klein, Dominik
+  author: Jan van Eijck, Rineke Verbrugge, Dominik Klein
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/social-procedures/
 anchor: the Gale-Shapley matching algorithm is hugely favourable to the party that is doing the proposing
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nell'algoritmo di Gale-Shapley, quale dei due gruppi ottiene il miglior abbinamento stabile possibile?
   a: Il gruppo che fa le proposte, perché ogni proposta viene fatta seguendo l'ordine delle proprie preferenze.
-deep: "L'esempio classico è quello dei matrimoni, ma lo stesso schema è stato usato per abbinare studenti di tango con leader e follower e per assegnare studenti a tesi con relatori. Il fatto che lo stesso algoritmo funzioni in contesti così diversi mostra quanto la struttura formale possa essere separata dal problema sociale. Resta però un limite: chi propone può manipolare il risultato dichiarando preferenze false."
+deep: "L'esempio classico è quello dei matrimoni, ma lo stesso schema è stato usato per abbinare studenti di tango con leader e follower e per assegnare studenti a tesi con relatori. Il fatto che lo stesso algoritmo funzioni in contesti così diversi mostra quanto la struttura formale possa essere separata dal problema sociale. Resta però un limite: i partecipanti possono manipolare il risultato dichiarando preferenze false."
 image_subjects:
   - it:Algoritmo di Gale-Shapley
   - en:Stable marriage problem

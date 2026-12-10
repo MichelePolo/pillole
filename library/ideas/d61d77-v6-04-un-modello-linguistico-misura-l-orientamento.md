@@ -11,7 +11,7 @@ source:
   id: d61d77ddf870
   lang: it
   title: Dove va il Parlamento? L'IA "misura" il dibattito politico italiano | M. Broso e J. Pinay
-  author: Matteo Broso
+  author: Matteo Broso, Jeanne Pinay
   site: Lavoce.info
   url: https://lavoce.info/archives/116585/dove-va-il-parlamento-lia-misura-il-dibattito-politico-italiano/
 anchor: Al modello sono state fornite le prime duecento parole di ciascun intervento, senza il nome né il partito dell’oratore

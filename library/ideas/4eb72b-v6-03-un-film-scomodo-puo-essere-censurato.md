@@ -26,16 +26,7 @@ image_subjects:
   - en:Black Panther Party
   - it:Censura cinematografica
   - it:Agnès Varda
-image:
-  key: 9646b24500b7728452c54c20.webp
-  w: 400
-  h: 564
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Anders_als_die_andern_1919_poster.jpg
-  article: en:Film censorship
-  subject: Manifesto di Anders als die andern
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.774Z

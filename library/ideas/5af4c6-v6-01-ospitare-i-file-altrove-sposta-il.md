@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel modello in cui i file di dbshare.town restano sul PDS dell'utente, chi si occupa della moderazione e delle richieste di rimozione?
   a: Il provider scelto dall'utente per il suo PDS, non l'app che mostra e aggrega i database.
-deep: "Il meccanismo regge perché il PDS è un server personale scelto dall'utente, quindi la responsabilità segue il rapporto tra utente e provider e non quello tra utente e app. La fonte non dice se questo spostamento basti davanti a un giudice: il vantaggio è pratico e immediato, ma non elimina il rischio, lo redistribuisce."
+deep: "Il meccanismo regge perché il PDS è un server personale scelto dall'utente, quindi la responsabilità segue il rapporto tra utente e provider e non quello tra utente e app. Non è detto che questo spostamento basti davanti a un giudice: il vantaggio è pratico e immediato, ma non elimina il rischio, lo redistribuisce."
 image_subjects:
   - en:Bluesky
   - en:AT Protocol

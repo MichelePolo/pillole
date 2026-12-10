@@ -23,17 +23,7 @@ image_subjects:
   - en:Ali Toyta
   - en:Coprolite
   - en:Taphonomy
-image:
-  key: 1dbd4a87ee961f9240726fda.webp
-  w: 800
-  h: 533
-  credit: Poozeum
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Coprolite_Poozeum.jpg
-  article: en:Coprolite
-  subject: Coprolite di Tyrannosaurus rex
-  bg: "#000002"
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.494Z

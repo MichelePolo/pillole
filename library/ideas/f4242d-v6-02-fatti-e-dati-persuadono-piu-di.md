@@ -19,7 +19,7 @@ source:
 anchor: Il ricorso a fatti accaduti e dati convince più che le idee o le storie dei candidati.
 anchor_check: exact
 quiz:
-  q: Quale tipo di argomento ha convinto di più gli elettori nei dialoghi con il chatbot, secondo i ricercatori che hanno usato la tecnica LASSO?
+  q: Nello studio su Nature sui chatbot che sostengono un candidato, quale tipo di argomento ha convinto di più gli elettori?
   a: Il ricorso a fatti accaduti e dati, più che le idee o le storie dei candidati.
 deep: "Il risultato suggerisce che un chatbot può convincere di più usando argomenti verificabili che usando il tono o il racconto personale. Il limite è che l'analisi è di tipo associativo: dice quali strategie accompagnano lo spostamento, senza dimostrare da sola che siano la causa."
 warnings:

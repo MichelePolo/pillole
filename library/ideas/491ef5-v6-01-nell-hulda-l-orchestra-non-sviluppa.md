@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nell'opera Hulda di Franck, su che cosa si fonda secondo Bruneau l'unità della linea orchestrale?
   a: Sull'intima unione tra voci e strumenti, in cui ogni cellula melodica commenta la parola, non su ricorrenze tematiche.
-deep: "La fonte nota che l'ambientazione norvegese richiama subito Wagner, che Franck ammirava, ma il metodo di Hulda è diverso: la musica resta legata alla parola e alla scena, e l'unità nasce dall'unione tra voci e strumenti, non dal ritorno dei motivi. Per chi ascolta, questo è un buon punto di partenza per non cercare un tessuto wagneriano."
+deep: "L'ambientazione norvegese richiama subito Wagner, che Franck ammirava, ma il metodo di Hulda è diverso: la musica resta legata alla parola e alla scena, e l'unità nasce dall'unione tra voci e strumenti, non dal ritorno dei motivi. Chi vi cerca un tessuto di temi ricorrenti alla Wagner, quindi, rischia di non coglierne la logica."
 image_subjects:
   - it:Hulda (opera)
   - en:César Franck

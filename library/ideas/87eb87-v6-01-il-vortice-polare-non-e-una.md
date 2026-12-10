@@ -2,9 +2,8 @@
 id: 87eb87-v6-01-il-vortice-polare-non-e-una
 lang: it
 kind: concetto
-context: Scienza in rete, sul vortice polare stratosferico
+context: Le due facce del vortice polare
 topics:
-  - tecnologia
   - fisica
 subtopics:
   - altro

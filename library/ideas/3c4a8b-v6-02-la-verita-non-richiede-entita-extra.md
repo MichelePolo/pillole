@@ -2,7 +2,7 @@
 id: 3c4a8b-v6-02-la-verita-non-richiede-entita-extra
 lang: it
 kind: concetto
-context: Pseudo-Scotus, la verità delle proposizioni senza complexe significabilia
+context: Pseudo-Scotus sulla verità delle proposizioni
 topics:
   - filosofia
 subtopics:
@@ -11,7 +11,7 @@ source:
   id: 3c4a8b35c97d
   lang: en
   title: Pseudo-Scotus
-  author: Schuman, Boaz Faraday
+  author: Boaz Faraday Schuman
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/pseudo-scotus/
 anchor: '"Socrates is white" is true because Socrates is white'
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Pseudo-Scotus, la proposizione "Socrate è bianco" è vera, nella sua critica ai complexe significabilia?
   a: Perché Socrate è bianco; non serve una struttura ulteriore nel mondo che la renda vera.
-deep: "Il primo argomento distingue i significabili che dipendono da Dio da quelli che non ne dipendono: nel primo caso Dio potrebbe annientarne uno lasciando intatto il resto e rendere falsa una verità che Dio stesso garantisce; nel secondo caso si avrebbe una seconda causa prima indipendente. Il secondo argomento mostra un regresso alla maniera del Terzo Uomo: se la relazione tra Socrate e la bianchezza richiede un'ulteriore relazione, la catena non finisce mai."
+deep: "Il primo argomento distingue i significabili che dipendono da Dio da quelli che non ne dipendono: nel primo caso Dio potrebbe togliere la bianchezza a Socrate lasciando intatto il significabile, e «Socrate è bianco» resterebbe vero anche senza bianchezza; nel secondo caso si avrebbe una seconda causa prima indipendente. Il secondo argomento mostra un regresso alla maniera del Terzo Uomo: se la relazione tra Socrate e la bianchezza richiede un'ulteriore relazione, la catena non finisce mai."
 image_subjects:
   - en:Pseudo-Scotus
   - en:Medieval logic

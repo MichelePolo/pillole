@@ -17,7 +17,7 @@ source:
 anchor: Such systems, he wrote, 'are the basic units of nature on the face of the earth'
 anchor_check: exact
 quiz:
-  q: Secondo Arthur Tansley, che cosa distingue un ecosistema da un organismo, come sosteneva John Phillips?
+  q: Secondo Arthur Tansley, perché un ecosistema non è un organismo, come sosteneva invece John Phillips?
   a: Un ecosistema è un insieme di piante, animali, suolo, acqua e clima in scambio continuo, privo di una forza guida nascosta, mentre un organismo ha una direzione di sviluppo propria.
 deep: "Tansley temeva che la visione di Phillips rendesse la vegetazione quasi mistica, come se ogni brughiera fosse guidata da una forza invisibile. La sua obiezione era metodologica: spiegare il sistema a partire dalle interazioni tra le sue parti, senza invocare un principio finalistico. Questa distinzione resta utile ancora oggi quando si discute se un ecosistema abbia proprietà emergenti o sia solo la somma dei suoi componenti."
 image_subjects:

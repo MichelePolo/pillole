@@ -11,6 +11,7 @@ source:
   id: 59c917a7f7bb
   lang: en
   title: "Licence to Share: A Q&A with Creative Commons at 25"
+  author: Creative Commons
   site: The Public Domain Review
   url: https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25
 anchor: Choosing a more restrictive license may limit valuable reuse by people without necessarily preventing AI training.

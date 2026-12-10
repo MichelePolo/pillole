@@ -40,4 +40,4 @@ created: 2026-12-10T14:47:25.494Z
 
 # Un reperto isolato dice poco, il contesto molto
 
-Per oggetti di milioni di anni fa è spesso difficile capire a cosa servissero davvero. A Ali Toyta 2 invece ossa e utensili sono rimasti abbastanza vicini da ricostruire ciò che accadde attorno alla carcassa. Il valore del ritrovamento sta quindi nella relazione tra reperti diversi, più che nei singoli oggetti. Un utensile trovato da solo dice poco sulla sua funzione; lo stesso utensile accanto ai resti su cui fu usato racconta un'azione precisa. Per questo, in archeologia, il modo in cui un reperto giace conta quanto il reperto stesso.
+Per oggetti di milioni di anni fa è spesso difficile capire a cosa servissero davvero. Ad Ali Toyta 2 invece ossa e utensili sono rimasti abbastanza vicini da ricostruire ciò che accadde attorno alla carcassa. Il valore del ritrovamento sta quindi nella relazione tra reperti diversi, più che nei singoli oggetti. Un utensile trovato da solo dice poco sulla sua funzione; lo stesso utensile accanto ai resti su cui fu usato racconta un'azione precisa. Per questo, in archeologia, il modo in cui un reperto giace conta quanto il reperto stesso.

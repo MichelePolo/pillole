@@ -2,7 +2,7 @@
 id: 2409ce-v6-01-chi-taglia-rinuncia-al-vantaggio-se
 lang: it
 kind: metodo
-context: Divide and choose, procedura di Steinhaus
+context: «Io taglio, tu scegli», la divisione equa
 topics:
   - filosofia
   - matematica
@@ -13,7 +13,7 @@ source:
   id: 2409ce0aeed8
   lang: en
   title: Formal Approaches to Social Procedures
-  author: Klein, Dominik
+  author: Jan van Eijck, Rineke Verbrugge, Dominik Klein
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/social-procedures/
 anchor: If the valuations are common knowledge, the situation is reversed
@@ -42,6 +42,6 @@ model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.706Z
 ---
 
-# Chi taglia rinuncia al vantaggio se le valutazioni sono note
+# Chi taglia passa in vantaggio se le valutazioni sono note
 
 Nella procedura "io taglio, tu scegli" chi divide una risorsa eterogenea può essere avvantaggiato se entrambi conoscono le reciproche valutazioni. Quando ciascuno sa solo la propria stima, chi taglia ottiene al massimo una quota equa, mentre chi sceglie può scegliere la parte migliore. ==Quando le valutazioni sono di pubblico dominio, la posizione si inverte==: chi taglia può costruire una divisione che gli conviene.

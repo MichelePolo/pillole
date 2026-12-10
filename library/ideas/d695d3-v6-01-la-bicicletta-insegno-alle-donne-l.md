@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo Anna Banti, che ruolo ebbe la bicicletta durante la guerra nella mobilità delle donne?
   a: Diede alle donne una libertà di spostamento autonoma mai provata prima, e preparò il passaggio al volante.
-deep: "La fonte colloca questa svolta anche nella resistenza: le staffette partigiane usarono la bicicletta come strumento di velocità a buon mercato, che assunse un carattere avventuroso e spesso eroico. Il passaggio è anche sociale: l'automobile era allora un bene di poche signore, che preferivano farsi guidare dallo chauffeur. La patente, dunque, arrivò alle donne dopo la bicicletta, non prima."
+deep: "Banti colloca questa svolta anche nella Resistenza: le staffette partigiane usarono la bicicletta come strumento di velocità a buon mercato, che assunse un carattere avventuroso e spesso eroico. Il passaggio è anche sociale: l'automobile era allora un bene di poche signore, che preferivano farsi guidare dallo chauffeur. Le donne al volante c'erano già prima della guerra, ma fu la bicicletta a preparare il passaggio di massa all'automobile."
 image_subjects:
   - it:Anna Banti
   - it:Bicicletta

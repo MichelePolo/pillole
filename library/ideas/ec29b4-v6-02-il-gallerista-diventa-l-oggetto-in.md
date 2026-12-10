@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella performance A Perfect Day di Cattelan del 1999, che cosa diventa il gallerista?
   a: Diventa lui stesso l'oggetto in vendita, esposto al centro dell'attenzione come le opere.
-deep: "Il dettaglio decisivo è il ruolo: il gallerista è la persona incaricata di vendere le opere, e per una sera diventa lui stesso merce esposta. La fonte ricorda anche che il gallerista perse i sensi e fu portato in ospedale, quindi la messa in scena ebbe conseguenze reali. L'opera costringe così a vedere un legame che di solito resta nascosto dietro le quinte del mercato."
+deep: "Il dettaglio decisivo è il ruolo: il gallerista è la persona incaricata di vendere le opere, e per una sera diventa lui stesso merce esposta. Il gallerista, peraltro, perse i sensi e fu portato in ospedale: la messa in scena ebbe conseguenze reali. L'opera costringe così a vedere un legame che di solito resta nascosto dietro le quinte del mercato."
 image_subjects:
   - it:Maurizio Cattelan
   - en:Maurizio Cattelan

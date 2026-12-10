@@ -2,11 +2,11 @@
 id: 03ae68-v6-04-le-due-domande-sul-ghiaccio-non
 lang: it
 kind: concetto
-context: Ricerca sul ghiaccio marino, Xuelong 2
+context: Josephine Nymand sul ghiaccio marino
 topics:
-  - tecnologia
+  - biologia
 subtopics:
-  - infrastrutture
+  - ecologia
 source:
   id: 03ae68d55741
   lang: it
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché le osservazioni sul ghiaccio marino non bastano a dire se il ghiaccio reggerà a chi va a pescare?
   a: Perché le domande di chi progetta una nave e di chi attraversa il ghiaccio sono diverse, e un progetto pensato per la prima non risponde necessariamente alla seconda.
-deep: Sulla rotta della nave cinese Xuelong 2 i ricercatori misurano il tipo e lo spessore della banchisa; queste osservazioni servono a capire come cambia il ghiaccio e a progettare le navi che lo attraversano. Nel progetto Tara Polaris I, invece, nessun ente di ricerca cinese compare tra i partner scientifici, benché la stazione sia arrivata fin lì proprio al seguito di quel rompighiaccio.
+deep: Sulla rotta della nave cinese Xuelong 2 i ricercatori misurano il tipo e lo spessore della banchisa; queste osservazioni servono a capire come cambia il ghiaccio e a progettare le navi che lo attraversano.
 image_subjects:
   - en:Sea ice
   - it:Ghiaccio marino

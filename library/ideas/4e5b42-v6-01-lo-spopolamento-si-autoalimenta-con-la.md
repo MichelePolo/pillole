@@ -11,7 +11,7 @@ source:
   id: 4e5b4298b5e3
   lang: it
   title: Perché non si ferma lo spopolamento delle aree interne | I. Giorgetti e M. Pompili
-  author: Isabella Giorgetti
+  author: Isabella Giorgetti, Marco Pompili
   site: Lavoce.info
   url: https://lavoce.info/archives/116586/perche-non-si-ferma-lo-spopolamento-delle-aree-interne/
 anchor: meno residenti rendono più difficile mantenere scuole, trasporti e presidi sanitari

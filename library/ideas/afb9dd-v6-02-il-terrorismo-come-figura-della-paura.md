@@ -13,7 +13,7 @@ source:
   id: afb9dd183130
   lang: en
   title: Can We Stop Saying “Post-9/11” Now?
-  author: Jay Shelat
+  author: Jay Shelat, Arin Keeble
   site: Public Books
   url: https://www.publicbooks.org/can-we-stop-saying-post-9-11-now/
 anchor: no greater totem of fear in the Western world than the terrorist
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nell'analisi di Omar El Akkad, che cosa rende la figura del terrorista così potente nel mondo occidentale?
   a: Associa il terrorismo quasi sempre a persone arabe, islamiche o di pelle scura, alimentando una paura che può giustificare politiche razziste, anche se i dati indicano un'altra minaccia.
-deep: La fonte cita rapporti del Center for Strategic & International Studies e del Soufan Center che documentano la crescita del terrorismo suprematista bianco. Richiama anche la facilità con cui le voci sui "neonati decapitati" si sono diffuse dopo il 7 ottobre, a dimostrazione di come la paura del nemico possa precedere e sostituire le prove.
+deep: Rapporti del Center for Strategic & International Studies e del Soufan Center documentano la crescita del terrorismo suprematista bianco.
 image_subjects:
   - en:Omar El Akkad
   - en:Terrorism
@@ -45,4 +45,4 @@ created: 2026-12-10T14:47:25.734Z
 
 # Il terrorismo come figura della paura
 
-Secondo Omar El Akkad, dopo l'11 settembre il terrorista è diventato il principale simbolo di paura nel mondo occidentale. La parola finisce per evocare quasi sempre una persona araba, islamica o di pelle scura, anche quando i dati mostrano che il terrorismo di estrema destra costituisce una minaccia maggiore negli Stati Uniti. Il problema non sono soltanto i fatti, ma l'immagine che la paura costruisce. Una figura fissa del nemico rende più facile giustificare politiche razziste.
+Secondo Omar El Akkad, dopo l'11 settembre il terrorista è diventato il principale simbolo di paura nel mondo occidentale. La parola finisce per evocare quasi sempre una persona araba, islamica o di pelle scura, anche se, come notano Jay Shelat e Arin Keeble, i dati mostrano che il terrorismo di estrema destra costituisce una minaccia maggiore negli Stati Uniti. Il problema non sono soltanto i fatti, ma l'immagine che la paura costruisce. Una figura fissa del nemico rende più facile giustificare politiche razziste.

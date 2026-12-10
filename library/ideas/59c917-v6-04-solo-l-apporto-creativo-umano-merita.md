@@ -11,12 +11,13 @@ source:
   id: 59c917a7f7bb
   lang: en
   title: "Licence to Share: A Q&A with Creative Commons at 25"
+  author: Creative Commons
   site: The Public Domain Review
   url: https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25
 anchor: Copyright exists to incentivize human creativity and, where the hallmarks of creative choices do not exist, protection should not arise.
 anchor_check: exact
 quiz:
-  q: Secondo questa idea, quando un'opera creata con l'AI può essere protetta dal copyright?
+  q: Secondo il team di Creative Commons, quando un'opera creata con l'AI può essere protetta dal copyright?
   a: Quando riflette scelte creative della persona, come selezionare, disporre o rielaborare in modo sostanziale il materiale generato.
 deep: Il confine pratico è il punto più difficile. Scegliere tra dieci immagini generate e disporle in sequenza è già un atto creativo? Il criterio caso per caso è prudente, ma lascia aperte molte zone grigie, che dovranno essere chiarite nei singoli casi, prima di tutto dal lavoro di giudici e legislatori.
 image_subjects:

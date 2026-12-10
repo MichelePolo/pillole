@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nello studio su Nature sulle presidenziali statunitensi del 2024, che cosa succede alle preferenze dei partecipanti dopo una conversazione con un chatbot che sostiene un candidato?
   a: Le preferenze si spostano in media verso il candidato sostenuto dal chatbot.
-deep: "Il confronto tiene conto delle preferenze di partenza, con una regressione lineare, quindi non è solo il caso che le persone già vicine a un candidato si confermino. Lo studio non misura però il voto reale né quanto duri lo spostamento nel tempo: misura la preferenza subito dopo tre scambi di messaggi."
+deep: "Il confronto tiene conto delle preferenze di partenza, con una regressione lineare, quindi non è solo il caso che le persone già vicine a un candidato si confermino. Ciò che si misura, però, è la preferenza dichiarata dopo tre scambi di messaggi, non il voto reale."
 image_subjects:
   - en:Nature (journal)
   - it:Chatbot
@@ -43,4 +43,4 @@ created: 2026-12-10T14:47:25.671Z
 
 # Chatbot che sostengono un candidato spostano le preferenze di voto
 
-Secondo lo studio pubblicato su Nature nel dicembre 2025 da Hause Lin, Gabriela Czarnek, David G. Rand e colleghi, parlare con un chatbot che sostiene un candidato sposta in media le preferenze dei partecipanti verso quel candidato. ==Lo spostamento avviene anche nelle presidenziali statunitensi del 2024==, dove un gruppo sorteggiato ha discusso con un chatbot pro Harris o pro Trump e ha poi espresso di nuovo la propria preferenza su una scala da 0 a 100.
+Secondo lo studio pubblicato su Nature nel dicembre 2025 da Hause Lin, Gabriela Czarnek, David G. Rand e colleghi, parlare con un chatbot che sostiene un candidato ==sposta in media le preferenze dei partecipanti verso quel candidato==. Lo spostamento si è visto nelle presidenziali statunitensi del 2024, dove un gruppo sorteggiato ha discusso con un chatbot pro Harris o pro Trump e ha poi espresso di nuovo la propria preferenza su una scala da 0 a 100.

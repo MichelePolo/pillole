@@ -19,9 +19,9 @@ source:
 anchor: negli atti le loro voci vengono registrate con l’espressione [inaudible]
 anchor_check: exact
 quiz:
-  q: Nel cortometraggio Rubber Coated Steel, perché il silenzio dei giovani testimoni non viene riempito da una voce immaginaria?
+  q: Nel cortometraggio Rubber Coated Steel, perché il silenzio delle due giovani vittime non viene riempito da una voce immaginaria?
   a: "Perché il film non cerca di restituire la voce alle vittime: il loro silenzio resta intatto e viene amplificato come fatto politico."
-deep: "Abu Hamdan è un perito fonico forense: la sua analisi spettrografica degli spari ha dimostrato l'uso di munizioni vere, portando all'incriminazione di un soldato. Il film ricostruisce quel processo mai arrivato davanti a un tribunale civile. Il silenzio degli adolescenti non viene riempito da una voce immaginaria, e questo rifiuto di parlare al posto loro è una scelta etica precisa."
+deep: "Abu Hamdan è un perito fonico forense: la sua analisi spettrografica degli spari ha dimostrato l'uso di munizioni vere, contribuendo all'incriminazione di un soldato. Il film ricostruisce quel processo mai arrivato davanti a un tribunale civile. Il silenzio degli adolescenti non viene riempito da una voce immaginaria, e questo rifiuto di parlare al posto loro è una scelta etica precisa."
 image_subjects:
   - en:Lawrence Abu Hamdan
   - en:Forensic Architecture

@@ -13,7 +13,7 @@ source:
   id: 2409ce0aeed8
   lang: en
   title: Formal Approaches to Social Procedures
-  author: Klein, Dominik
+  author: Jan van Eijck, Rineke Verbrugge, Dominik Klein
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/social-procedures/
 anchor: cannot do so

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Nathalie Pettorelli, le attività che degradano gli ecosistemi sembrano più convenienti di quanto siano?
   a: Perché i sistemi contabili registrano i profitti di quelle attività ma non contano i servizi ecosistemici perduti, come protezione dalle inondazioni, acqua pulita e stoccaggio del carbonio.
-deep: Un bilancio che include i servizi ecosistemici deve però stabilire come misurarli e a quale prezzo, e questo è un problema tuttora aperto. Il meccanismo è ben visibile in luoghi come il Mar d'Aral, dove la pesca e l'agricoltura irrigua hanno generato profitti di breve periodo mentre si perdevano pesca e clima locale.
+deep: "Un bilancio che include i servizi ecosistemici deve però stabilire come misurarli e a quale prezzo, e questo è un problema tuttora aperto. Il meccanismo è ben visibile nel Mar d'Aral: l'irrigazione ha prosciugato i fiumi che lo alimentavano, il lago ha perso circa il 90 per cento dell'acqua e con essa gran parte dei pesci e della pesca."
 image_subjects:
   - it:Servizi ecosistemici
   - it:Nathalie Pettorelli

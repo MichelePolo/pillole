@@ -23,16 +23,7 @@ deep: "Papadouris racconta di aver studiato la campagna presidenziale statuniten
 image_subjects:
   - it:Pensiero critico
   - en:Critical thinking
-image:
-  key: 18ebcaef72836e88dbb4639e.webp
-  w: 800
-  h: 459
-  credit: David Revoy
-  license: CC BY 4.0
-  page: https://commons.wikimedia.org/wiki/File:2013-07-19_grow-your-own-ideas_by-David-Revoy.jpg
-  article: it:Pensiero critico
-  subject: Coltiva le tue idee
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente, poco leggibile o non adatta"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.620Z

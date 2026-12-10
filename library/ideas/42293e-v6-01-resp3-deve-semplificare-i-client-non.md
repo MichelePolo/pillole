@@ -11,6 +11,7 @@ source:
   id: 42293ef11717
   lang: en
   title: An update about Redis developments in 2019
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/126
 anchor: The goal of RESP3, as I already blogged in these pages, is to actually simplify the clients landscape.

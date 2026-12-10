@@ -2,7 +2,7 @@
 id: 163bb1-v6-03-il-paesaggio-di-ronda-restituisce-a
 lang: it
 kind: storia
-context: Rilke, il ritorno a Ronda
+context: Rilke a Ronda
 topics:
   - letteratura
 subtopics:
@@ -17,7 +17,7 @@ source:
 anchor: Here, in the crisp mountain air of southern Spain, Rilke found peace. He started writing again.
 anchor_check: exact
 quiz:
-  q: Che cosa permise a Rilke di tornare a scrivere durante il soggiorno a Ronda, dopo le delusioni parigine?
+  q: Che cosa permise a Rilke di tornare a scrivere durante il soggiorno a Ronda, dopo la delusione di Toledo?
   a: La pace trovata nell'aria di montagna e nel paesaggio della campagna, con i pastori e le loro greggi.
 deep: Rilke passò l'inverno all'Hotel Reina Victoria, in una stanza nel sottotetto con ampia vista sulla campagna. Camminava scalzo tra le querce e scambiava un buongiorno in spagnolo con i pastori. Nelle sue lettere la scena delle capre diventa quasi comica, con una capra che lo fissa come se la lettera fosse indirizzata a lei.
 image_subjects:
@@ -40,4 +40,4 @@ created: 2026-12-10T14:47:25.603Z
 
 # Il paesaggio di Ronda restituisce a Rilke la scrittura
 
-Dopo i tentativi a Parigi e la delusione per le sedute, Rilke trovò a Ronda la pace necessaria per scrivere di nuovo. La città, sospesa su un altopiano roccioso sopra una profonda gola, e la campagna pastorale attorno gli offrirono immagini semplici e intense. Qui compose la sua Trilogia spagnola e l'inizio della sesta Elegia duinese. Il ritorno alla scrittura non avvenne grazie a una rivelazione, ma nel contatto diretto con un luogo concreto e con la vita quotidiana dei pastori.
+Dopo la delusione di Toledo, dove la donna annunciata dalle sedute spiritiche non era comparsa, Rilke trovò a Ronda la pace necessaria per scrivere di nuovo. La città, sospesa su un altopiano roccioso sopra una profonda gola, e la campagna pastorale attorno gli offrirono immagini semplici e intense. Qui compose la sua Trilogia spagnola e l'inizio della sesta Elegia duinese. Il ritorno alla scrittura non avvenne grazie a una rivelazione, ma nel contatto diretto con un luogo concreto e con la vita quotidiana dei pastori.

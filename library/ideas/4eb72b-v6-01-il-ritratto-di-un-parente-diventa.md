@@ -2,7 +2,7 @@
 id: 4eb72b-v6-01-il-ritratto-di-un-parente-diventa
 lang: it
 kind: concetto
-context: Agnès Varda, il cortometraggio Uncle Yanco (1967)
+context: Agnès Varda, il cortometraggio Oncle Yanco (1967)
 topics:
   - arte
   - cinema
@@ -46,4 +46,4 @@ created: 2026-12-10T14:47:25.772Z
 
 # Il ritratto di un parente diventa un atto politico
 
-Nel 1967 Agnès Varda gira Oncle Yanco a Sausalito, sulla baia di San Francisco, dove vive lo zio Jean Varda, detto Yanco. Il film non è un semplice ritratto familiare: la regista usa l'affetto per lo zio per raccontare una comunità di case galleggianti che rifiuta la corsa al denaro. Lo sguardo personale diventa così uno strumento per osservare un modo alternativo di vivere, che la società statunitense dell'epoca non riconosceva come valido.
+Nel 1967 Agnès Varda gira Oncle Yanco a Sausalito, sulla baia di San Francisco, dove vive Jean Varda, detto Yanco, un parente che lei chiama zio. Il film non è un semplice ritratto familiare: la regista usa l'affetto per lo zio per raccontare una comunità di case galleggianti che rifiuta la corsa al denaro. Lo sguardo personale diventa così uno strumento per osservare un modo alternativo di vivere, che la società statunitense dell'epoca non riconosceva come valido.

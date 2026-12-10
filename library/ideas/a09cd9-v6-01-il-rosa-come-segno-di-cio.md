@@ -46,4 +46,4 @@ created: 2026-12-10T14:47:25.661Z
 
 # Il rosa come segno di ciò che salva
 
-Nel cinema di Balagov il colore lavora come un linguaggio. Il regista ammanta di rosa ciò che c'è di buono in un mondo grigio, come il fenicottero o lo zucchero filato, e così riporta un senso di magia dove tutto sembrerebbe plumbeo. Il rosa non è mai decorativo: segnala dove il film cerca una possibilità di positività, anche quando la storia è cupa.
+In Butterfly Jam di Kantemir Balagov il colore lavora come un linguaggio. Il regista ammanta di rosa ciò che c'è di buono in un mondo grigio, come il fenicottero o lo zucchero filato, e così riporta un senso di magia dove tutto sembrerebbe plumbeo. Il rosa non è mai decorativo: segnala dove il film cerca una possibilità di positività, anche quando la storia è cupa.

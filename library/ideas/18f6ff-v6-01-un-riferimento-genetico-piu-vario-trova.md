@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nello studio sul pangenoma, che cosa limita l'uso di un genoma di riferimento costruito su pochi donatori europei?
   a: Rappresenta poco la diversità genetica umana, quindi può nascondere varianti presenti in altre popolazioni; un pangenoma, unendo molti genomi, la rappresenta meglio.
-deep: "Lo studio ha analizzato 211 persone con condizioni del neurosviluppo, 125 delle quali autistiche, e le ha confrontate con 284 persone neurotipiche provenienti da Medio Oriente e altre aree. Ma l'81 per cento dei partecipanti aveva ascendenza mediorientale e 15 delle 24 nazionalità erano rappresentate da tre persone o meno: il campione è ancora sbilanciato."
+deep: "Lo studio ha analizzato 211 persone con condizioni del neurosviluppo, 125 delle quali autistiche, e ne ha unito i genomi a quelli di 284 persone neurotipiche del Medio Oriente e di altre aree per costruire il pangenoma. Ma l'81 per cento dei partecipanti aveva ascendenza mediorientale e 15 delle 24 nazionalità erano rappresentate da tre persone o meno: il campione è ancora sbilanciato."
 image_subjects:
   - en:Pangenome
   - en:Autism spectrum disorder

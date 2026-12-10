@@ -11,7 +11,7 @@ source:
   id: dd1ff9e5b9fb
   lang: en
   title: Understanding
-  author: Khalifa, Kareem
+  author: Stephen Grimm, Kareem Khalifa
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/understanding/
 anchor: while understanding is compatible with environmental luck, it is not compatible with Gettier luck
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Quale tipo di fortuna, secondo alcuni autori, è compatibile con la comprensione ma non con la conoscenza?
   a: "La fortuna ambientale: si può comprendere affidandosi per caso alla fonte giusta in un ambiente pieno di informazioni fuorvianti."
-deep: "L'esempio è quello di un incendio su cui circolano molte spiegazioni sbagliate, mentre una sola fonte dice il vero: il cablaggio difettoso. Chi si affida a quella fonte per caso può comprendere perché la casa è bruciata, pur senza avere una conoscenza in senso stretto. Il punto resta controverso, e alcuni autori negano che la comprensione sia una specie di conoscenza."
+deep: "L'esempio è quello di un incendio su cui circolano molte spiegazioni sbagliate, mentre una sola fonte dice il vero: il cablaggio difettoso. Chi si affida a quella fonte per caso può comprendere perché la casa è bruciata, pur senza avere una conoscenza in senso stretto. Il punto resta controverso, e altri autori sostengono invece che la comprensione sia una specie di conoscenza."
 image_subjects:
   - it:Epistemologia
   - en:Epistemic luck
@@ -44,4 +44,4 @@ created: 2026-12-10T14:47:25.770Z
 
 # La comprensione tollera la fortuna, la conoscenza no
 
-Secondo alcuni studiosi la comprensione può dipendere in parte da una fortuna esterna, per esempio quando in un ambiente pieno di informazioni fuorvianti ci si affida per caso alla fonte giusta. La conoscenza, invece, non tollera questo tipo di fortuna. Altri filosofi, come Pritchard, sostengono che anche la comprensione richieda un modo di acquisizione affidabile e non il semplice caso fortunato.
+Secondo alcuni studiosi, come Duncan Pritchard, la comprensione può dipendere in parte da una fortuna esterna, per esempio quando in un ambiente pieno di informazioni fuorvianti ci si affida per caso alla fonte giusta. La conoscenza, invece, non tollera questo tipo di fortuna. Anche per loro, però, la comprensione non tollera la fortuna «alla Gettier», quella che spezza il legame tra la credenza e i fatti.
