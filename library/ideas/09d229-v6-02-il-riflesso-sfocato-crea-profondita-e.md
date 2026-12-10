@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella Veduta di Delft di Vermeer, che cosa fa il riflesso della città nel fiume?
   a: Mostra la città in forme più morbide e sfocate, e il contrasto con i dettagli netti degli edifici rende la scena più realistica e profonda.
-deep: Il quadro è anche l'unica veduta urbana di Vermeer, che di solito lavora su interni illuminati con forti chiaroscuri. Da una finestra immaginaria la città appare ferma, quasi immobile, con cieli cupi sopra le rive chiare in primo piano e tetti bianchi colpiti dal sole sullo sfondo. La luce e il riflesso lavorano insieme per creare profondità senza bisogno di movimento.
+deep: Il quadro è anche l'unica veduta panoramica di città dipinta da Vermeer (l'altra sua scena urbana è La stradina), che di solito lavora su interni illuminati con forti chiaroscuri. Da una finestra immaginaria la città appare ferma, quasi immobile, con cieli cupi sopra le rive chiare in primo piano e tetti bianchi colpiti dal sole sullo sfondo. La luce e il riflesso lavorano insieme per creare profondità senza bisogno di movimento.
 image_subjects:
   - it:Veduta di Delft
   - it:Johannes Vermeer

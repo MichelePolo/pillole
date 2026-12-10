@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel movimento guidato dal vescovo Brynjólfur Sveinsson, quali due spinte portarono i religiosi islandesi a conservare il passato precristiano?
   a: Umanesimo e nazionalismo.
-deep: Il Codex Regius era stato copiato a sua volta da chierici medievali, quindi conservare materiale pagano era già un'abitudine ecclesiastica. Il limite è che la fonte non dice quanto l'interesse fosse filologico e quanto patriottico. L'Edda, inoltre, serviva a insegnare la poesia skaldica, usata per onorare i re.
+deep: Il Codex Regius era stato copiato a sua volta da chierici medievali, quindi conservare materiale pagano era già un'abitudine ecclesiastica. L'Edda, inoltre, serviva a insegnare la poesia skaldica, usata per onorare i re.
 image_subjects:
   - en:Brynjólfur Sveinsson
   - en:Codex Regius
@@ -44,4 +44,4 @@ created: 2026-12-10T16:58:09.406Z
 
 # Umanesimo e nazionalismo salvarono il passato pagano
 
-In Islanda, nel Seicento, la chiesa luterana riportò in primo piano la mitologia precristiana. Il vescovo Brynjólfur Sveinsson di Skálholt guidò il movimento, e la sua scoperta del più antico manoscritto conosciuto dell'Edda, il Codex Regius del Tredicesimo secolo, ispirò nuove copie ed edizioni. Dietro questo interesse c'era una miscela di umanesimo e nazionalismo: ==il recupero del passato pagano nacque dal desiderio di costruire un'identità nazionale==, più che dalla devozione per gli antichi dèi.
+In Islanda, nel Seicento, la chiesa luterana riportò in primo piano la mitologia precristiana. Il vescovo Brynjólfur Sveinsson di Skálholt guidò il movimento, e la sua scoperta del Codex Regius, manoscritto del Tredicesimo secolo che conserva l'Edda poetica, la raccolta di carmi mitologici a cui attinge anche Snorri, ispirò nuove copie ed edizioni. Dietro questo interesse c'era una miscela di umanesimo e nazionalismo: ==il recupero del passato pagano nacque da interessi eruditi e dal desiderio di costruire un'identità nazionale==, più che dalla devozione per gli antichi dèi.

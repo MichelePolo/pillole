@@ -13,7 +13,7 @@ source:
   id: aaf3a65f9a70
   lang: en
   title: "Call Me Brother: What a Men’s Liberation Newspaper Tells Us About Second-Wave Feminism"
-  author: Annabel Barry
+  author: Annabel Barry, Caroline Godard, Anna Park, Jadie Stillwell
   site: Public Books
   url: https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/
 anchor: Rooted in the testimonial model of consciousness-raising, Brother relied heavily on self-disclosure
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel giornale Brother, perché la presa di coscienza sulla mascolinità era considerata utile anche agli uomini?
   a: Perché le norme rigide di genere impedivano agli uomini una piena comprensione delle proprie esperienze, come il divieto di piangere.
-deep: "Il metodo aveva un limite evidente: la fonte nota che le esperienze condivise restavano chiuse in un ambito ristretto, quasi esclusivamente di uomini bianchi, e non arrivavano a formare una visione politica ampia. L'autrice cita la critica che anche i gruppi femministi di presa di coscienza ricevettero per la loro insularità."
+deep: "Il metodo aveva un limite evidente: le autrici notano che le esperienze condivise restavano chiuse in un ambito ristretto, quasi esclusivamente di uomini bianchi, e non arrivavano a formare una visione politica ampia. Le autrici ricordano la critica che anche i gruppi femministi di presa di coscienza ricevettero per la loro insularità."
 image_subjects:
   - en:Consciousness-raising
   - en:Men's liberation

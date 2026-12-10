@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel cortometraggio My Good Boy di Sara Priorelli, perché il registro grottesco può trattare il possesso senza diventare una tesi morale?
   a: Perché il tono comico e surreale lascia la riflessione allo spettatore invece di imporgliela come ammonimento.
-deep: "Nel film l'uomo viene usato quasi solo come macchina sessuale, e il suo ritorno in casa spezza le attenzioni che la donna riservava al cane. Il grottesco rende questo squilibrio leggibile senza giudicarlo: la gelosia e la dipendenza compaiono come gesti buffi e ripetuti, non come colpe da condannare. È un modo di trattare il possesso che sposta il peso dal messaggio alla forma."
+deep: "Nel film il ritorno a casa del compagno interrompe le attenzioni che la donna riservava al suo cane, ormai incapace di muoversi da solo. Il grottesco rende questo squilibrio leggibile senza giudicarlo: la gelosia e la dipendenza compaiono come gesti buffi e ripetuti, non come colpe da condannare. È un modo di trattare il possesso che sposta il peso dal messaggio alla forma."
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v6

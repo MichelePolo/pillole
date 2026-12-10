@@ -33,4 +33,4 @@ created: 2026-12-10T16:58:09.354Z
 
 # Pochi tratti visibili diventano la spiegazione di una persona
 
-Lo stereotipo riduce una persona a pochi segni parziali, come l'aspetto o l'abbigliamento, e li trasforma in una conoscenza completa di chi è. Così chi appartiene al «noi» e chi ne resta fuori viene deciso a partire da ciò che si vede. Il meccanismo è rapido e sembra naturale, perché sembra bastare un'occhiata. ==Il potere dello stereotipo sta nel far sembrare spiegazione ciò che è soltanto un'immagine.== Per questo il giudizio colpisce anche chi non ha fatto nulla.
+Lo stereotipo, nell'analisi di Stuart Hall, riduce una persona a pochi segni parziali, come l'aspetto o l'abbigliamento, e li trasforma in una conoscenza completa di chi è. Così chi appartiene al «noi» e chi ne resta fuori viene deciso a partire da ciò che si vede. Il meccanismo è rapido e sembra naturale, perché sembra bastare un'occhiata. ==Il potere dello stereotipo sta nel far sembrare spiegazione ciò che è soltanto un'immagine.== Per questo il giudizio colpisce anche chi non ha fatto nulla.

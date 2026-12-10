@@ -5,10 +5,8 @@ kind: metodo
 context: Storm 58 e le candidate esolune di Webb
 topics:
   - fisica
-  - psicologia
 subtopics:
-  - altro
-  - bias-cognitivi
+  - cosmologia-astrofisica
 source:
   id: 4579d6da364f
   lang: it
@@ -43,6 +41,6 @@ model: claude-haiku-5-5
 created: 2026-12-10T16:58:09.398Z
 ---
 
-# Le forme dei cali di luce distinguono le lune dalla polvere
+# La forma dei cali di luce distingue lune e polvere
 
-Il segnale osservato intorno a Storm 58 è stato interpretato come il passaggio di corpi compatti, cioè possibili lune, più che di addensamenti di polvere. Secondo gli autori dello studio, la polvere di un disco tende a produrre cali più irregolari, asimmetrici e prolungati rispetto a quelli registrati. La forma netta dei segnali suggerisce quindi oggetti solidi, anche se la polvere non è ancora esclusa del tutto. Questo tipo di confronto tra ipotesi alternative è il cuore del ragionamento scientifico in questo campo.
+Il segnale osservato dal telescopio Webb intorno al pianeta Storm 58 è stato interpretato come il passaggio di corpi compatti, cioè possibili lune, più che di addensamenti di polvere. Secondo gli autori dello studio, la polvere di un disco tende a produrre cali più irregolari, asimmetrici e prolungati rispetto a quelli registrati. La forma netta dei segnali suggerisce quindi oggetti solidi, anche se la polvere non è ancora esclusa del tutto. Questo tipo di confronto tra ipotesi alternative è il cuore del ragionamento scientifico in questo campo.

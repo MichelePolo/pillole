@@ -45,4 +45,4 @@ created: 2026-12-10T16:58:09.355Z
 
 # Ascoltare una storia non significa riconoscerne l'autorità
 
-Chiedere a qualcuno di raccontare la propria esperienza può sembrare un gesto di apertura, ma può lasciare la persona con la sua storia e tenere altrove il potere di interpretarla. Accogliere un racconto non obbliga a cambiarne il significato. Si può ascoltare e continuare a decidere da soli che cosa quella storia voglia dire. Il punto decisivo è chi conserva l'ultima parola sull'interpretazione.
+Secondo bell hooks, chiedere a qualcuno di raccontare la propria esperienza può sembrare un gesto di apertura, ma può lasciare la persona con la sua storia e tenere altrove il potere di interpretarla. Accogliere una storia non significa ancora riconoscere autorità a chi la racconta. Si può ascoltare e continuare a decidere da soli che cosa quella storia voglia dire. Il punto decisivo è chi conserva l'ultima parola sull'interpretazione.

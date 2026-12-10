@@ -44,4 +44,4 @@ created: 2026-12-10T16:58:09.356Z
 
 # La forza non coincide con la violenza, ma ha dei limiti
 
-Muraro distingue forza e violenza e non traccia un confine invalicabile tra le due. Ammette che in certe circostanze la forza possa superare quel confine. La misura dell'agire si cerca nel rapporto tra la giustezza dei mezzi, legata alla loro efficacia, e la giustizia dei fini. Questa posizione rifiuta sia l'idea che il fine giustifichi ogni mezzo, sia la paralisi di chi si adegua all'ordine costituito.
+In Dio è violent (2012) Luisa Muraro distingue forza e violenza e non traccia un confine invalicabile tra le due. Ammette che in certe circostanze la forza possa superare quel confine. La misura dell'agire si cerca nel rapporto tra la giustezza dei mezzi, legata alla loro efficacia, e la giustizia dei fini. Questa posizione rifiuta sia l'idea che il fine giustifichi ogni mezzo, sia la paralisi di chi si adegua all'ordine costituito.

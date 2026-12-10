@@ -19,9 +19,9 @@ source:
 anchor: It's about the repatterning of the flow of energy through mitochondria that leads to new physical structures.
 anchor_check: exact
 quiz:
-  q: Nello studio sui topi trattati con psilocibina, che cosa è cambiato nei mitocondri della corteccia prefrontale mediale a 24 ore?
-  a: La capacità respiratoria dei singoli mitocondri è aumentata, mentre il loro numero complessivo è leggermente diminuito.
-deep: "Il dato chiave è la forma del cambiamento: il numero dei mitocondri è calato di circa l'11 per cento, mentre l'attività di tre enzimi della catena respiratoria è salita del 30-37 per cento. Ciò suggerisce che le singole unità diventino più efficienti, non che se ne producano di nuove. Gli stessi autori precisano però che si tratta di un'ipotesi, la cosiddetta ipotesi dell'energetica degli psichedelici, da verificare con studi futuri."
+  q: Nello studio sui topi trattati con psilocibina, che cosa è cambiato nei mitocondri della corteccia prefrontale mediale?
+  a: "È aumentata la loro capacità respiratoria: cambia il modo in cui l'energia scorre attraverso i mitocondri, non solo la quantità disponibile."
+deep: "Il dato chiave è la forma del cambiamento: la quantità di DNA mitocondriale nel tessuto è calata di circa l'11 per cento, mentre l'attività di tre enzimi della catena respiratoria è salita del 30-37 per cento. Ciò suggerisce che le singole unità diventino più efficienti, non che se ne producano di nuove. Gli stessi autori precisano però che si tratta di un'ipotesi, la cosiddetta ipotesi dell'energetica degli psichedelici, da verificare con studi futuri."
 image_subjects:
   - it:Psilocibina
   - it:Mitocondrio
@@ -41,6 +41,6 @@ model: claude-haiku-5-5
 created: 2026-12-10T16:58:09.333Z
 ---
 
-# Lo psilocibina richiede energia, e i mitocondri la forniscono
+# La psilocibina richiede energia, e i mitocondri la forniscono
 
 Ogni processo biologico ha un costo energetico, e anche l'esperienza psichedelica ne ha uno. La psilocibina induce la crescita di spine dendritiche, che richiede nuova membrana, il riassetto del citoscheletro e la sintesi di proteine. Nello studio sui topi, i ricercatori hanno osservato che nella corteccia prefrontale mediale i mitocondri aumentano la loro capacità respiratoria. ==Il cambiamento riguarda il modo in cui l'energia scorre attraverso i mitocondri==, non solo la quantità disponibile.

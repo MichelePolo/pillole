@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella Altarpiece No. 2 di Hilma af Klint, perché il triangolo rovesciato è letto come una discesa?
   a: Perché, in contrasto con l'ascesa della prima pala, indica la discesa dello spirituale nel mondo materiale.
-deep: "Secondo la fonte, af Klint praticava sedute spiritiche, e questa pratica rende concreta l'idea di un legame continuo tra mondo materiale e spirituale. La lettura dei simboli resta però un'interpretazione: il triangolo rovesciato è detto indicare una discesa, mentre la spirale, che può andare in entrambe le direzioni, rende il significato più aperto. Chi guarda le pale può quindi trovare più di un percorso."
+deep: "Af Klint praticava sedute spiritiche, e questa pratica rende concreta l'idea di un legame continuo tra mondo materiale e spirituale. La lettura dei simboli resta però un'interpretazione: il triangolo rovesciato viene letto come una discesa, mentre la spirale, che può andare in entrambe le direzioni, rende il significato più aperto. Chi guarda le pale può quindi trovare più di un percorso."
 image_subjects:
   - it:Hilma af Klint
   - en:Hilma af Klint

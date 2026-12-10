@@ -8,7 +8,7 @@ topics:
   - economia
 subtopics:
   - privacy-sicurezza
-  - macroeconomia
+  - altro
 source:
   id: 0af696e14dac
   lang: it
@@ -36,4 +36,4 @@ created: 2026-12-10T16:58:09.418Z
 
 # Il contratto non giustifica la personalizzazione della pubblicità
 
-Il criterio stabilito dalla Corte di giustizia è che un trattamento basato sul contratto deve essere oggettivamente indispensabile per una finalità che fa parte della prestazione. La personalizzazione della pubblicità non rientra in questa categoria, perché i servizi di un social network possono essere forniti anche senza di essa. Per questo la base contrattuale non regge la profilazione pubblicitaria.
+Il criterio stabilito dalla Corte di giustizia è che un trattamento basato sul contratto deve essere oggettivamente indispensabile per una finalità che fa parte della prestazione. La personalizzazione della pubblicità non rientra in questa categoria, perché i servizi di un social network possono essere forniti anche senza di essa. Per questo la base contrattuale non regge la profilazione pubblicitaria: il Tribunale dell'Unione europea ha applicato lo stesso criterio nella causa tra Meta e il Comitato europeo per la protezione dei dati.

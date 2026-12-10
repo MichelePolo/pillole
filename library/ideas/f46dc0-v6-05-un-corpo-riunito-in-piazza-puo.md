@@ -5,10 +5,8 @@ kind: concetto
 context: Judith Butler, sulla performatività dell'assemblea
 topics:
   - filosofia
-  - arte
 subtopics:
-  - filosofia-della-mente
-  - altro
+  - etica
 source:
   id: f46dc0a16dae
   lang: it

@@ -7,20 +7,19 @@ topics:
   - filosofia
 subtopics:
   - etica
-  - filosofia-della-tecnica
 source:
   id: aaf3a65f9a70
   lang: en
   title: "Call Me Brother: What a Men’s Liberation Newspaper Tells Us About Second-Wave Feminism"
-  author: Annabel Barry
+  author: Annabel Barry, Caroline Godard, Anna Park, Jadie Stillwell
   site: Public Books
   url: https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/
 anchor: sounds like the supreme arrogance of the grape grower
 anchor_check: exact
 quiz:
-  q: Secondo Cullen nel collettivo Brother, perché il separatismo maschile è diverso da quello femminile?
+  q: Secondo Cullen, membro del collettivo Brother, perché il separatismo maschile è diverso da quello femminile?
   a: Perché il separatismo ha senso per gruppi oppressi, mentre per gli uomini l'esclusione delle donne riproduce il patriarcato.
-deep: "Cullen usò l'esempio dei lavoratori agricoli: dire che gestire una vigna costa troppo mentre i braccianti chiedono giustizia sarebbe una forma di arroganza. Il problema, osserva la fonte, restò irrisolto: il collettivo non riuscì mai a conciliare la necessità di spazi solo maschili con il rischio di escludere le donne."
+deep: "Cullen paragonò gli uomini riuniti a parlare di come il patriarcato danneggi anche loro al viticoltore che, davanti alle richieste dei braccianti, si lamenta di quanto costi mandare avanti una vigna: «la suprema arroganza». In pratica la regola di non tagliare nulla impedì al giornale di restare uno spazio solo maschile: Brother ripubblicava articoli dei giornali femministi e lettere di femministe, alcune scettiche verso il separatismo degli uomini."
 image_subjects:
   - en:Men's liberation
   - en:Lesbian separatism

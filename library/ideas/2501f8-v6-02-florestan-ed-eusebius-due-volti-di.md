@@ -17,7 +17,7 @@ source:
 anchor: they are two facets of the author himself
 anchor_check: exact
 quiz:
-  q: Nei Davidsbündlertänze, come va letta la coppia Florestan ed Eusebius secondo Petrushansky?
+  q: Secondo il pianista Boris Petrushansky, come vanno intese le due personalità artistiche di Schumann, Florestan ed Eusebius?
   a: Come due facce dello stesso compositore, che si scambiano tratti come vasi comunicanti.
 deep: I diversi umori dei Davidsbündlertänze richiamano a Petrushansky le due personalità, ma senza una divisione netta tra i brani. La metafora dei vasi comunicanti suggerisce che le qualità opposte si scambino continuamente, come un liquido che circola tra due recipienti. Per un interprete il rischio è sezionare il ciclo in parti chiuse; l'idea del pianista chiede invece di cercare la continuità tra i caratteri e di non trattarli come maschere alternate.
 image_subjects:
@@ -32,4 +32,4 @@ created: 2026-12-10T16:58:09.381Z
 
 # Florestan ed Eusebius, due volti di Schumann
 
-Schumann rappresentava la propria creatività con due personalità artistiche, l'impulsivo Florestan e Eusebius, che mostrano lati opposti del suo modo di comporre. Per Petrushansky non sono mondi separati: sono due facce dello stesso autore, e nell'interpretazione conviene cercare tratti dell'una dentro l'altra. Il paragone è quello dei vasi comunicanti: l'impulsività di Florestan può affiorare in Eusebius, e Florestan può mostrare un lato più morbido. ==Ogni carattere si arricchisce dell'altro==, in un flusso che va in entrambe le direzioni.
+Schumann rappresentava la propria creatività con due personalità artistiche, l'impulsivo Florestan e il sognante Eusebius, che mostrano lati opposti del suo modo di comporre. Per il pianista Boris Petrushansky non sono mondi separati: sono due facce dello stesso autore, e nell'interpretazione conviene cercare tratti dell'una dentro l'altra. Il paragone è quello dei vasi comunicanti: l'impulsività di Florestan può affiorare in Eusebius, e Florestan può mostrare un lato più morbido. ==Ogni carattere si arricchisce dell'altro==, in un flusso che va in entrambe le direzioni.

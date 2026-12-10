@@ -20,21 +20,12 @@ anchor_check: exact
 quiz:
   q: Nelle pale d'altare di Hilma af Klint, che cosa cambia rispetto alla tradizione cristiana?
   a: Le scene figurative vengono sostituite dall'astrazione, usata per esplorare la trascendenza spirituale.
-deep: La fonte ricorda che af Klint attinse a Rosacrocianesimo, Teosofia, buddhismo e cristianesimo esoterico per costruire il suo linguaggio simbolico. Le tre Altarpiece chiudono il progetto più ampio Paintings for the Temple, quindi sono il punto di arrivo di una ricerca lunga e non un episodio isolato. Il rifiuto della figura non è dunque un gesto di rottura improvvisato.
+deep: Af Klint attinse a Rosacrocianesimo, Teosofia, buddhismo e cristianesimo esoterico per costruire il suo linguaggio simbolico. Le tre Altarpiece chiudono il progetto più ampio Paintings for the Temple, quindi sono il punto di arrivo di una ricerca lunga e non un episodio isolato. Il rifiuto della figura non è dunque un gesto di rottura improvvisato.
 image_subjects:
   - it:Hilma af Klint
   - en:Hilma af Klint
   - it:Pala d'altare
-image:
-  key: 6f3fdef73d1c2ae0e3cd7012.webp
-  w: 800
-  h: 590
-  credit: Jan van Eyck / Presumibilmente Hubert van Eyck
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg
-  article: it:Pala d'altare
-  subject: Annunciazione del Polittico dell'Agnello mistico
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T16:58:09.402Z

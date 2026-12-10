@@ -20,21 +20,11 @@ anchor_check: exact
 quiz:
   q: Nella terza Altarpiece di Hilma af Klint, che cosa rappresenta la stella a sei punte formata da triangoli intrecciati?
   a: Nella Teosofia, i triangoli intrecciati indicano il rapporto tra spirito e materia, e nella pala riconciliano i due opposti.
-deep: "La fonte ricorda che la stella a sei punte compare in molte fedi e sistemi spirituali, quindi il suo significato non appartiene a una sola tradizione. Il punto più interessante è la tensione finale: la composizione sembra completa, ma le spirali la rendono dinamica. Per questo la pala può essere letta come immagine di un'armonia che non si ferma, e non come una conclusione chiusa."
+deep: "Al centro della stella c'è un altro triangolo chiuso in un cerchio, e nel cuore della composizione un cerchio blu: le forme si annidano l'una nell'altra. Il punto più interessante è la tensione finale: la composizione sembra completa, ma le spirali la rendono dinamica. Per questo la pala può essere letta come immagine di un'armonia che non si ferma, e non come una conclusione chiusa."
 image_subjects:
   - en:Hexagram
   - en:Hilma af Klint
-image:
-  key: 997e8028c40fc7fbf8ae979d.webp
-  w: 800
-  h: 693
-  credit: Tomruen
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Regular_star_figure_2(3,1).svg
-  article: en:Hexagram
-  subject: Esagramma composto da due triangoli
-  bg: "#ffffff"
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T16:58:09.403Z

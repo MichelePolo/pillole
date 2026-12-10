@@ -8,7 +8,7 @@ topics:
   - economia
 subtopics:
   - privacy-sicurezza
-  - macroeconomia
+  - altro
 source:
   id: 0af696e14dac
   lang: it
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nella causa Meta-EDPB, quali verifiche deve compiere un titolare che vuole usare il legittimo interesse per la profilazione pubblicitaria?
   a: Deve dimostrare l'assenza di alternative realistiche e meno invasive e che l'utente può ragionevolmente aspettarsi quel trattamento; in mancanza, serve il consenso.
-deep: "Il punto che il corpo non sviluppa è la distinzione pratica: il legittimo interesse resta utilizzabile per il marketing, ma non per una profilazione di questa portata. Quando la profilazione non è giustificabile con questa base, il titolare deve passare al consenso. Il controllo richiesto è una valutazione scritta e specifica, che spieghi perché l'interessato può aspettarsi quel trattamento."
+deep: "C'è una distinzione pratica: il legittimo interesse resta utilizzabile per il marketing, ma non per una profilazione di questa portata. Quando la profilazione non è giustificabile con questa base, il titolare deve passare al consenso. Secondo Massimo Borgobello, autore dell'articolo, serve una valutazione scritta e specifica, che spieghi perché l'interessato può aspettarsi quel trattamento."
 image_subjects:
   - it:Meta Platforms
   - en:Facebook

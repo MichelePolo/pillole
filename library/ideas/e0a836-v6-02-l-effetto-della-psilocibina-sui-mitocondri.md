@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Alex Kwan, la finestra temporale dei cambiamenti dopo la psilocibina potrebbe essere utile per le terapie?
   a: Perché gli psichedelici aumentano la plasticità neurale solo per un periodo limitato, e conoscerne la durata permetterebbe di scegliere il momento giusto per intervenire.
-deep: Il ricercatore Martin Picard ha definito sorprendente la scomparsa dell'effetto dopo tre giorni, perché i mitocondri sembravano aver cambiato fenotipo in modo stabile. La fonte non spiega ancora il motivo di questa scomparsa, e per questo il quadro temporale resta un dato da confermare con altre ricerche sugli animali e sulle persone.
+deep: Il ricercatore Martin Picard ha definito sorprendente la scomparsa dell'effetto dopo tre giorni, perché i mitocondri sembravano aver cambiato fenotipo in modo stabile. Lo studio non spiega ancora il motivo di questa scomparsa, e per questo il quadro temporale resta un dato da confermare con altre ricerche sugli animali e sulle persone.
 image_subjects:
   - it:Psilocibina
   - it:Mitocondrio

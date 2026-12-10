@@ -2,7 +2,7 @@
 id: b46c87-v6-02-una-storia-decisiva-vale-piu-di
 lang: it
 kind: metodo
-context: "Dan Luu, su Star Trek: Voyager"
+context: "Star Trek: Voyager, un finale alternativo"
 topics:
   - letteratura
   - cinema
@@ -18,9 +18,9 @@ source:
 anchor: John Gallishaw once categorized all stories as either stories of achievement or of decision.
 anchor_check: exact
 quiz:
-  q: Che differenza c'è, secondo Dan Luu, tra una storia di conquista e una storia di decisione?
+  q: Che differenza c'è, secondo John Gallishaw, tra una storia di conquista e una storia di decisione?
   a: Nella storia di conquista si raggiunge un obiettivo, in quella di decisione il protagonista deve scegliere tra due opzioni entrambe importanti.
-deep: "Il finale ipotizzato ha un vincolo preciso: la soluzione tecnica deve essere preparata nella prima metà dell'episodio, altrimenti diventa deus ex machina. Anche il prigioniero può sopravvivere, per fortuna, senza che la scelta perda valore. Luu osserva che la decisione è difficile proprio perché il comandante non può appoggiarsi a un sacrificio altrui."
+deep: "L'autore scarta le soluzioni più comode: se un membro dell'equipaggio si sacrifica da solo, l'attenzione si sposta dalla decisione della capitana e il finale si indebolisce. Anche il prigioniero può sopravvivere per un colpo di fortuna, senza che la scelta perda valore: conta che la capitana Janeway abbia deciso. Per arrivarci, la trama accumula difficoltà, mostrando una via d'uscita e poi togliendola."
 image_subjects:
   - "it:Star Trek: Voyager"
   - "en:Star Trek: Voyager"
@@ -32,4 +32,4 @@ created: 2026-12-10T16:58:09.393Z
 
 # Una storia decisiva vale più di una vittoria
 
-Secondo Dan Luu, le storie si dividono in storie di conquista e storie di decisione, come proponeva John Gallishaw. Le storie di decisione sono più difficili da scrivere, perché entrambe le scelte possibili devono contare davvero. Nel finale che propone per Voyager, la capitana deve decidere se sacrificare il prigioniero o un membro dell'equipaggio. ==Non importa l'esito, ma che la scelta sia sua e pesi.== Questo rende il finale significativo anche senza un colpo di scena tecnologico.
+John Gallishaw divideva le storie in storie di conquista e storie di decisione. Le storie di decisione sono più difficili da scrivere, perché entrambe le scelte possibili devono contare davvero. Nel finale alternativo che un anonimo critico degli anni Novanta propone per Voyager, la capitana deve decidere se sacrificare il prigioniero o un membro dell'equipaggio. ==Non importa l'esito, ma che la scelta sia sua e pesi.== Questo rende il finale significativo anche senza un colpo di scena tecnologico.

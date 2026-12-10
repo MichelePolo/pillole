@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Quale meccanismo del marketing Tommaso Lisa vede all'opera nella scrittura contemporanea sulla natura?
   a: "L'effetto carenza: ciò che sembra raro viene desiderato di più e spinge ad afferrarlo subito."
-deep: "Nel marketing l'effetto carenza funziona perché un bene raro sembra più desiderabile. Applicato alla natura, lo stesso meccanismo rischia di trasformare una specie in un trofeo da completare, come la lista di farfalle che Korsgaard spunta una per una. Il meccanismo è reale, ma il testo non dimostra che il lettore reagisca davvero così: è un'interpretazione critica dell'autore della recensione."
+deep: "Nel marketing l'effetto carenza funziona perché un bene raro sembra più desiderabile. Applicato alla natura, lo stesso meccanismo rischia di trasformare una specie in un trofeo da completare, come la lista di farfalle che Korsgaard spunta una per una."
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v6

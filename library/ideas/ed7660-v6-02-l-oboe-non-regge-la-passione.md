@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel trattato di Berlioz, perché l'oboe non va usato per la passione eroica o la rabbia violenta?
   a: Perché, forzato in quei ruoli, il suo timbro diventa grottesco.
-deep: "Lo stesso criterio vale per gli altri strumenti: il clarinetto, per Berlioz, ha una tenerezza nobile nel registro acuto e una minaccia fredda nel grave, mentre il fagotto non ha brillantezza né nobiltà e tende al grottesco, ma è utile come base dei legni. La regola non è un divieto assoluto: si tratta di conoscere il carattere di ogni strumento per non chiedergli ciò che non sa dare."
+deep: "Lo stesso criterio vale per gli altri strumenti: il clarinetto, per Berlioz, ha una tenerezza nobile, con l'amore eroico nel registro acuto e una minaccia fredda nel grave, mentre il fagotto non ha brillantezza né nobiltà e tende al grottesco, ma è utile come base dei legni. Per l'oboe il divieto è netto, ma il principio è più generale: conoscere il carattere di ogni strumento per non chiedergli ciò che non sa dare."
 image_subjects:
   - it:Oboe
   - it:Hector Berlioz

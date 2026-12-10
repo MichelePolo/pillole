@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel Grand traité di Hector Berlioz, che cosa significa trattare il timbro di uno strumento come un personaggio?
   a: Significa descrivere il suo carattere espressivo ed emotivo, cioè ciò che lo strumento può esprimere sul piano drammatico.
-deep: "Berlioz non si limitava a spiegare la meccanica degli strumenti: il trattato cercava anche di descrivere il loro timbro, un aspetto allora poco studiato. Il ruolo assegnato a ogni strumento nasce dall'esperienza di compositore e direttore, e le sue opere, come la Symphonie fantastique, sono il laboratorio in cui questi caratteri vengono messi alla prova. Va letta come il giudizio di un compositore, non come una legge acustica."
+deep: "Berlioz non si limitava a spiegare la meccanica degli strumenti: il trattato cercava anche di descrivere il loro timbro, un aspetto allora poco studiato. Compositore e direttore, per l'orchestrazione Berlioz prendeva come modelli Gluck, Weber e Beethoven, e le sue opere, come la Symphonie fantastique, sono il laboratorio in cui questi caratteri vengono messi alla prova. Sono giudizi di un compositore, non leggi acustiche."
 image_subjects:
   - it:Hector Berlioz
   - en:Treatise on Instrumentation

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel libro di Lea Korsgaard sulle farfalle, perché lo stupore sembra sfuggire quando viene pianificato?
   a: "Perché gioia e grazia sono refrattarie alla contabilità: svaniscono appena si cerca di afferrarle e misurarle."
-deep: Korsgaard spunta farfalle da una lista e organizza i viaggi come appuntamenti, mentre Lisa nota che l'autrice cerca l'estasi con uno zelante pragmatismo. Il limite di questa lettura è che la pianificazione può anche rendere possibile un'esperienza che altrimenti non avverrebbe, e l'entusiasmo dei dilettanti nasce spesso proprio dalla metodica e dalla costanza.
+deep: Korsgaard spunta farfalle da una lista e organizza i viaggi come appuntamenti, mentre Lisa nota che l'autrice cerca l'estasi con uno zelante pragmatismo. Il sogno entomologico, del resto, è pianificato a scadenza, perché deve durare una sola stagione, dopo la quale l'autrice confessa che passerà ad altro, all'uncinetto o forse al giardinaggio.
 image_subjects:
   - it:Farfalla
 image:

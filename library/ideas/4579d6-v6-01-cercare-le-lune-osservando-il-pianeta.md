@@ -6,7 +6,7 @@ context: Webb e il metodo dei transiti sulle esolune
 topics:
   - fisica
 subtopics:
-  - altro
+  - cosmologia-astrofisica
 source:
   id: 4579d6da364f
   lang: it
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella ricerca di esolune con il metodo dei transiti proposto per il telescopio Webb, che cosa si misura al posto della luce della stella?
   a: Si misura la luminosità del pianeta stesso, osservando se una luna gli passa davanti e ne oscura la luce.
-deep: Nel caso studiato, il gigante gassoso Storm 58, nella nebulosa di Orione, ha una massa di circa 8,5 volte quella di Giove e una temperatura di quasi duemila gradi Celsius. Il suo raffreddamento lento lo rende un bersaglio luminoso da osservare. Resta però da escludere che i cali di luce siano dovuti a strumenti o alla luce di altre sorgenti.
+deep: Nel caso studiato, il gigante gassoso Storm 58, nella nebulosa di Orione, ha una massa di circa 8,5 volte quella di Giove e una temperatura di quasi duemila gradi Celsius. Il suo raffreddamento lento lo rende un bersaglio luminoso da osservare. Gli autori hanno già escluso cause strumentali e luce di altre sorgenti; l'alternativa ancora aperta è il passaggio di polvere attorno al pianeta.
 image_subjects:
   - en:Exomoon
   - en:Transit method

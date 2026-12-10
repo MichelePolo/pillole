@@ -2,7 +2,7 @@
 id: 2501f8-v6-01-la-voce-nascosta-va-sentita-non
 lang: it
 kind: concetto
-context: Boris Petrushansky, la voce interiore di Humoreske
+context: Boris Petrushansky, la voce interiore della Humoreske
 topics:
   - musica
 subtopics:
@@ -44,4 +44,4 @@ created: 2026-12-10T16:58:09.379Z
 
 # La voce nascosta va sentita, non suonata
 
-Nella Humoreske op. 20 di Schumann lo spartito indica una melodia interna che non va eseguita apertamente. Da giovane Petrushansky cercava di farla emergere, convinto che tutto ciò che è scritto debba suonare. Col tempo ha cambiato idea: ==quella voce deve risuonare dentro il musicista==, nella sua coscienza, e modellarne lo stato d'animo. Segue un percorso che l'orecchio esterno non percepisce, accessibile solo a quello interiore.
+Nella Humoreske op. 20 di Schumann lo spartito indica una melodia interna che non va eseguita apertamente. Da giovane il pianista Boris Petrushansky cercava di farla emergere, convinto che tutto ciò che è scritto debba suonare. Col tempo ha cambiato idea: ==quella voce deve risuonare dentro il musicista==, nella sua coscienza, e modellarne lo stato d'animo. Segue un percorso che l'orecchio esterno non percepisce, accessibile solo a quello interiore.

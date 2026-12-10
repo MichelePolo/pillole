@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel trattato di Berlioz, che cosa può produrre l'unione di due o più strumenti che nessuno di essi produce da solo?
   a: Un colore sonoro nuovo, come il corno lontano e spettrale o il tremolio dell'orchestra, che non appartiene a nessun singolo strumento.
-deep: "Gli esempi della fonte sono precisi. Quattro timpani con un solo corno inglese suggeriscono assenza e solitudine; quattro corni con un'arpa evocano campane lontane. Il principio è che il timbro nasce dall'impasto, non dal singolo strumento. Un limite: la fonte descrive questi effetti senza spiegare nel dettaglio perché funzionano, quindi restano osservazioni di un compositore più che leggi acustiche dimostrate."
+deep: "Gli esempi di Berlioz sono precisi. Quattro timpani con un solo corno inglese suggeriscono assenza e solitudine; quattro corni con un'arpa evocano campane lontane. Il principio è che il timbro nasce dall'impasto, non dal singolo strumento. Gli stessi impasti tornano nelle sue partiture, che per Berlioz erano un laboratorio."
 image_subjects:
   - it:Corno francese
   - it:Hector Berlioz

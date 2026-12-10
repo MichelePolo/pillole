@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: In Belva nera, perché il racconto orale può far sopravvivere un fatto che i documenti non confermano?
   a: "Perché tramandarlo a voce non lo smentisce: lo trasforma in un ideale che resiste al tempo."
-deep: "Il film mette in scena il paradosso in modo concreto: testimonianze, credenze e piccole mitologie locali producono una verità che non si può verificare con i documenti. La recensione collega questo al western, dove il mito non è un riferimento cinefilo ma la prova di una verità cristallizzata nel tempo, che solo il mockumentary riesce a cogliere."
+deep: "Il film mette in scena il paradosso in modo concreto: testimonianze, credenze e piccole mitologie locali producono una verità che non si può verificare con i documenti. Per questo il richiamo al western non è una citazione cinefila ma il segno di una verità mitica cristallizzata nel tempo, che solo il mockumentary può tentare di cogliere."
 image_subjects:
   - it:Belva nera (film)
   - it:Mockumentary

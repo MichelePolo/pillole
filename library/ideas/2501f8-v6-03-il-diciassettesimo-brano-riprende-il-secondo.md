@@ -44,4 +44,4 @@ created: 2026-12-10T16:58:09.381Z
 
 # Il diciassettesimo brano riprende il secondo
 
-Per Petrushansky la revisione del 1850 dei Davidsbündlertänze di Schumann presenta il ciclo come un insieme più compiuto dell'edizione originale del 1837. Il segno decisivo è il diciassettesimo brano, che richiama il secondo e lega l'intera raccolta in un unico racconto. Il pianista lo descrive come una storia di illusioni, passioni, paure, visioni e speranze, attraversata dall'amore per un ideale. Per lui questa è la versione definitiva, e il confronto con la prima edizione ha rafforzato la sua convinzione.
+Per il pianista Boris Petrushansky la revisione del 1850 dei Davidsbündlertänze di Schumann presenta il ciclo come un insieme più compiuto dell'edizione originale del 1837. Il segno decisivo è il diciassettesimo brano, che richiama il secondo e lega l'intera raccolta in un unico racconto. Il pianista lo descrive come una storia di illusioni, passioni, paure, visioni e speranze, attraversata dall'amore per un ideale. Per lui questa è la versione definitiva, e il confronto con la prima edizione ha rafforzato la sua convinzione.
