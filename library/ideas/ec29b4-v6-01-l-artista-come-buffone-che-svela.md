@@ -20,6 +20,9 @@ quiz:
   q: Nel lavoro di Maurizio Cattelan, che cosa significa il ruolo del buffone secondo Nancy Spector?
   a: Il buffone presenta l'artista come un uomo qualunque, e suggerisce che questa figura sia più fragile di quanto appaia.
 deep: "Le due parole che Spector usa, disperazione e senso di colpa, indicano le radici del lavoro di Cattelan. Il buffone funziona perché sembra innocuo: chi ride non sospetta subito che la figura sia più fragile di quanto appaia. Il riso diventa così il modo in cui lo spettatore entra in contatto con un disagio che, senza quella maschera, resterebbe a distanza."
+image_subjects:
+  - it:Maurizio Cattelan
+image_miss: "it:Maurizio Cattelan: immagine già usata da un'idea della stessa fonte"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-10T14:47:25.685Z

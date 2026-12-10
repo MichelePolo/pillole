@@ -4456,3 +4456,67 @@
 {"id": "f4242d-v6-01-chatbot-che-sostengono-un-candidato-spostano", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T15:17:04.000Z"}
 {"id": "f4242d-v6-02-fatti-e-dati-persuadono-piu-di", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T15:17:04.000Z"}
 {"id": "f4242d-v6-03-anche-sui-referendum-i-chatbot-spostano", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stesso effetto dello stesso studio di «Chatbot che sostengono un candidato spostano le preferenze di voto», esteso a un referendum.", "duplicate_of": "f4242d-v6-01-chatbot-che-sostengono-un-candidato-spostano", "at": "2026-12-10T15:17:04.000Z"}
+{"id": "09d229-v6-01-bruegel-mette-al-centro-il-lavoro", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "09d229-v6-02-il-riflesso-sfocato-crea-profondita-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "09d229-v6-03-le-mucche-come-simbolo-della-terra", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "0af696-v6-01-le-misure-d-urgenza-dell-edpb", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: dettaglio procedurale (portata territoriale delle misure d'urgenza dell'EDPB) legato alla sola sentenza T-8/24 del 9 dicembre 2026.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "0af696-v6-02-il-legittimo-interesse-non-giustifica-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "0af696-v6-03-il-contratto-non-giustifica-la-personalizzazione", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "2501f8-v6-01-la-voce-nascosta-va-sentita-non", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "2501f8-v6-02-florestan-ed-eusebius-due-volti-di", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "2501f8-v6-03-il-diciassettesimo-brano-riprende-il-secondo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "2501f8-v6-04-waldszenen-procede-dall-interiorita-alla-semplicita", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "4579d6-v6-01-cercare-le-lune-osservando-il-pianeta", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "4579d6-v6-02-le-forme-dei-cali-di-luce", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "4579d6-v6-03-una-scoperta-ancora-da-confermare-richiede", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: il principio che una scoperta va confermata con osservazioni ripetute è un truismo, e il corpo non nomina nemmeno Storm 58; il criterio è già nel box di «Le forme dei cali di luce distinguono le lune dalla polvere».", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "6000d3-v6-01-una-burla-come-scusa-per-copiare", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "6000d3-v6-02-umanesimo-e-nazionalismo-salvarono-il-passato", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "70a3ed-v6-01-un-protocollo-piu-semantico-riduce-il", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi della pubblicata «RESP3 deve semplificare i client, non complicarli» (il protocollo dice al client il tipo, il client non deve conoscere i comandi).", "duplicate_of": "42293e-v6-01-resp3-deve-semplificare-i-client-non", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "70a3ed-v6-02-il-passaggio-a-resp3-rompe-la", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: dettagli di versione (ZSCORE, script Lua) di un piano poi rivisto: Redis 6 è uscito con RESP2 di default e RESP3 attivabile con HELLO.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "70a3ed-v6-03-una-transizione-lunga-protegge-gli-utenti", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: piano di transizione Redis 5/6 superato dagli eventi (protocollo scelto per connessione con HELLO); il principio generale è banale.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "778f16-v6-01-af-klint-sostituisce-la-figura-con", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "778f16-v6-02-materia-e-spirito-si-legano-in", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "778f16-v6-03-nella-terza-pala-le-forze-opposte", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "99dd41-v6-01-uno-sguardo-che-rifiuta-i-modelli", "prompt_version": "v6", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: «voleva andare per conto suo» e il rifiuto degli schemi restano generici; l'idea concreta dello sguardo di Marialba Russo è già nelle altre due della stessa fonte.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "99dd41-v6-02-fotografare-cio-che-il-soggetto-non", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "99dd41-v6-03-lo-sguardo-fotografico-come-ricerca-antropologica", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "9e8674-v6-01-nelle-feste-attese-e-realta-non", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che a Natale le attese di armonia familiare si scontrino con i conflitti è un luogo comune; il resto è presentazione di un'antologia stagionale.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "9e8674-v6-02-tornare-a-casa-puo-farci-regredire", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: la regressione nei vecchi ruoli tornando a casa è un'osservazione nota, qui ridotta alla trama di un racconto segnalato in un articolo natalizio.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "aaf3a6-v6-01-anche-gli-uomini-hanno-partecipato-alla", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "aaf3a6-v6-02-la-presa-di-coscienza-puo-servire", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "aaf3a6-v6-03-il-separatismo-ha-senso-solo-per", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "aaf3a6-v6-04-il-potere-uguale-per-tutti-puo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "ad4095-v6-01-il-grottesco-tiene-lontana-la-morale", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b46c87-v6-01-nelle-serie-i-personaggi-non-possono", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b46c87-v6-02-una-storia-decisiva-vale-piu-di", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b46c87-v6-03-la-soluzione-tecnica-va-preparata-prima", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «La soluzione tecnica va preparata prima» ripete la regola classica contro il deus ex machina (il finale deve discendere dalle premesse) senza aggiungere altro.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b94680-v6-01-proporre-regioni-prima-di-classificarle", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b94680-v6-02-condividere-il-calcolo-accelera-il-riconoscimento", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b94680-v6-03-integrare-la-proposta-di-regioni-nella", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b94680-v6-04-separare-classificazione-e-maschera-pixel-per", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «Separare classificazione e maschera pixel per pixel» è un dettaglio d'architettura di Mask R-CNN (terzo ramo, maschere per classe non presenti nella fonte), non un'idea concettuale: soglia severa per il tema ai.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "b94680-v6-05-correggere-il-riquadro-predicendo-scarti-relativi", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «Correggere il riquadro predicendo scarti relativi» è un dettaglio tecnico della regressione dei riquadri (scala logaritmica), da manuale più che idea, con corpo sotto la lunghezza minima.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "bbbb32-v6-01-il-governo-diviso-limita-il-potere", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: legata all'esito delle elezioni di midterm e alle maggioranze attuali; il meccanismo dei pesi e contrappesi è da manuale e il corpo confonde il veto del presidente con un'arma del Congresso.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "bbbb32-v6-02-le-indagini-parlamentari-logorano-piu-dell", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "c0f55f-v6-01-anche-una-nanoparticella-puo-essere-in", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "c0f55f-v6-02-le-glueball-si-avvicinano-alla-conferma", "prompt_version": "v6", "verdict": "discard", "reason": "forma", "note": "revisione di Claude: il ragionamento non regge (un decadimento vietato per le particelle con quark, la cui assenza proverebbe la glueball) e il box In profondità dice il contrario del corpo.", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "c0f55f-v6-03-chi-cede-la-carica-dipende-dalla", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "c0f55f-v6-04-due-metodi-indipendenti-chiudono-il-dibattito", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "c0f55f-v6-05-un-liquido-puo-fare-da-dente", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cb7cf3-v6-01-ridurre-la-natura-a-simbolo-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cb7cf3-v6-02-la-fretta-narrativa-accende-il-desiderio", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cb7cf3-v6-03-lo-stupore-sfugge-a-chi-lo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cb7cf3-v6-04-il-come-conta-piu-del-perche", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: ripete «Ridurre la natura a simbolo la impoverisce» della stessa fonte: il significato spirituale imposto oscura l'osservazione concreta.", "duplicate_of": "cb7cf3-v6-01-ridurre-la-natura-a-simbolo-la", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cb7cf3-v6-05-il-principiante-riscopre-cio-che-l", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: il valore della domanda ingenua è già nella pubblicata «Chi fa domande sciocche capisce più a fondo» (psicologia, soglia stretta).", "duplicate_of": "7a2fd3-v4-01-chi-fa-domande-sciocche-capisce-piu", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cfad67-v6-01-la-leggenda-conta-piu-dell-animale", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "cfad67-v6-02-il-racconto-orale-fa-sopravvivere-il", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "e0a836-v6-01-lo-psilocibina-richiede-energia-e-i", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "e0a836-v6-02-l-effetto-della-psilocibina-sui-mitocondri", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "ed7660-v6-01-per-berlioz-ogni-strumento-ha-un", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "ed7660-v6-02-l-oboe-non-regge-la-passione", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "ed7660-v6-03-orchestrare-e-parte-della-composizione", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "ed7660-v6-04-combinando-strumenti-nasce-un-colore-nuovo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "f46dc0-v6-01-chi-nomina-un-gruppo-ne-decide", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "f46dc0-v6-02-pochi-tratti-visibili-diventano-la-spiegazione", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "f46dc0-v6-03-ascoltare-una-storia-non-significa-riconoscerne", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "f46dc0-v6-04-la-forza-non-coincide-con-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
+{"id": "f46dc0-v6-05-un-corpo-riunito-in-piazza-puo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T20:29:37.000Z"}
