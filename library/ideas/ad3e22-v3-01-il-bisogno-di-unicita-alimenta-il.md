@@ -28,7 +28,7 @@ image:
   key: 8a52a00f1144b278ddda37fa.webp
   w: 720
   h: 726
-  credit: de:Benutzer:Verwüstung
+  credit: Verwüstung
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Dollarnote_siegel_hq.jpg
   article: it:Teoria del complotto

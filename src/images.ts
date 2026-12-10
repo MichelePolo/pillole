@@ -210,7 +210,9 @@ export function cleanCredit(raw: string): string {
     .replace(/^this (?:image|file|photo|picture|work|drawing|graphic) (?:was|has been) (?:created|made|taken|drawn|photographed) by (?:me,?\s*)?/i, '')
     .replace(/^(?:original |own )?(?:photo(?:graph)?|photography|picture|image|foto) (?:was )?(?:taken|made|created|shot) by /i, '')
     .replace(/\.\s+(?:Feel free|Please|If you|You (?:may|can)|Permission)\b.*$/i, '.') // le istruzioni di chi ha caricato
-    .replace(/(^|[\s(,;])(?:[a-z]{2,3}:)?User\s*:\s*(?=\S)/gi, '$1') // «User:Mario», «en:User:Mario» → «Mario»
+    .replace(/(^|[\s(,;])(?:[a-z]{2,3}:)?(?:User|Utente|Benutzer|Utilisateur|Usuario|Gebruiker)\s*:\s*(?=\S)/gi, '$1') // «User:Mario», «de:Benutzer:Mario» → «Mario»
+    .replace(/(^|[\s(,;])[a-z]{2,3}:(?=[^\s/:])/g, '$1') // il collegamento alla Wikipedia: «it:Carlo Alberto di Savoia» → «Carlo Alberto di Savoia»
+    .replace(/\(([^()\s]+) - \1\)/g, '($1)') // «Eric Gaba (Sting - fr:Sting)», senza il prefisso, ripeteva il nome
     .replace(/\(\s+/g, '(')
     .replace(/\(\s*[,;:]\s*/g, '(') // i separatori rimasti accanto a un indirizzo tolto: «(… commons, )»
     .replace(/\s*[,;:]\s*\)/g, ')')

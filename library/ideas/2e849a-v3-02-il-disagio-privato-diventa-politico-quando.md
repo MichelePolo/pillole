@@ -27,7 +27,7 @@ image:
   key: ad0e3c1b44357925060809b0.webp
   w: 800
   h: 533
-  credit: it:indeciso42
+  credit: indeciso42
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:PRECARI115062021.jpg
   article: it:Precariato

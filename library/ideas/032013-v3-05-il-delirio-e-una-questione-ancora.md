@@ -30,7 +30,7 @@ image:
   key: 814c1cbe3217c9d04d3e8aa4.webp
   w: 450
   h: 529
-  credit: scanned by de:Benutzer:Summi
+  credit: scanned by Summi
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Phrenology1.jpg
   article: it:Filosofia della mente

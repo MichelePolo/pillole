@@ -29,7 +29,7 @@ image:
   key: 1501be70e031209361041b7b.webp
   w: 800
   h: 1137
-  credit: it:Carlo Alberto di Savoia
+  credit: Carlo Alberto di Savoia
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Statuto_albertino.jpeg
   article: it:Statuto Albertino

@@ -29,7 +29,7 @@ image:
   key: a7a5b394c0a59f5184985105.webp
   w: 800
   h: 633
-  credit: it:Carmelo Lupini
+  credit: Carmelo Lupini
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Monumento_a_Lorenzo_Calogero.jpg
   article: it:Lorenzo Calogero
