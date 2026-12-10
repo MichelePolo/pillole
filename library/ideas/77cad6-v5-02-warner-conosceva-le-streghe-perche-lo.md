@@ -23,6 +23,8 @@ image_subjects:
   - en:Virginia Woolf
   - en:Sylvia Townsend Warner
   - en:Lolly Willowes
+deep: "Tra erudizione e vita vissuta passa una differenza che la battuta di Warner fa pesare sulla parte di chi studia. Chi parla di streghe dall'esterno le tratta come oggetti di ricerca, mentre per lei la stregoneria era una via d'uscita concreta. Questo spostamento dà al romanzo il suo sguardo: Laura non osserva la stregoneria, la abita."
+deep_from: idea
 image:
   key: 24135ecfc4f072050454c6a5.webp
   w: 800
@@ -34,8 +36,8 @@ image:
   focus:
     x: 0.4
     y: 0.33
-deep: "Tra erudizione e vita vissuta passa una differenza che la battuta di Warner fa pesare sulla parte di chi studia. Chi parla di streghe dall'esterno le tratta come oggetti di ricerca, mentre per lei la stregoneria era una via d'uscita concreta. Questo spostamento dà al romanzo il suo sguardo: Laura non osserva la stregoneria, la abita."
-deep_from: idea
+  subject: Virginia Woolf
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.126Z

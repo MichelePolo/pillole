@@ -21,6 +21,8 @@ quiz:
   a: Perché il profeta parla dall'interno di una comunità e la costringe a rileggere se stessa, ricordandole promesse dimenticate e contraddizioni non viste.
 image_subjects:
   - en:Michael Walzer
+deep: Se la profezia nasce da una memoria condivisa, la sua autorità non viene da fuori della comunità ma dal suo stesso passato. Ne segue che chi parla con parole altrui rischia di restare estraneo, anche quando ha ragione. Il profeta che richiama promesse dimenticate chiede alla comunità di rileggere se stessa, e questo rende la sua voce un fatto politico, non un commento.
+deep_from: idea
 image:
   key: 0cebb9cacd7d7111c24ee13b.webp
   w: 395
@@ -32,8 +34,8 @@ image:
   focus:
     x: 0.48
     y: 0.26
-deep: Se la profezia nasce da una memoria condivisa, la sua autorità non viene da fuori della comunità ma dal suo stesso passato. Ne segue che chi parla con parole altrui rischia di restare estraneo, anche quando ha ragione. Il profeta che richiama promesse dimenticate chiede alla comunità di rileggere se stessa, e questo rende la sua voce un fatto politico, non un commento.
-deep_from: idea
+  subject: Michael Walzer
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.122Z

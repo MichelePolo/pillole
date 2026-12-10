@@ -23,6 +23,8 @@ image_subjects:
   - it:Hasui Kawase
   - en:Woodblock printing in Japan
   - en:Ukiyo-e
+deep: Il punto bianco era un codice che bastava a dire neve; le linee fitte dicono qualcosa di più, cioè quanto la neve cade e con quale violenza. Il cambiamento non nasce dal capriccio ma dall'osservazione diretta del soggetto. Un segno può restare valido a lungo e poi perdere forza quando si chiede al disegno una precisione nuova.
+deep_from: idea
 image:
   key: 168a9a9a45e5c30be6ba80d2.webp
   w: 800
@@ -31,8 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Shibai_Ukie_by_Masanobu_Okumura.jpg
   article: en:Ukiyo-e
-deep: Il punto bianco era un codice che bastava a dire neve; le linee fitte dicono qualcosa di più, cioè quanto la neve cade e con quale violenza. Il cambiamento non nasce dal capriccio ma dall'osservazione diretta del soggetto. Un segno può restare valido a lungo e poi perdere forza quando si chiede al disegno una precisione nuova.
-deep_from: idea
+  subject: Shibai ukie di Masanobu Okumura
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.055Z

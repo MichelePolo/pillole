@@ -23,6 +23,8 @@ image_subjects:
   - it:Federico Fellini
   - it:Roma (film 1972)
   - it:Bernardino Zapponi
+deep: "Quando una collaborazione diventa il marchio di un autore, il resto della carriera scompare dalla memoria collettiva. Il sodalizio più noto finisce per funzionare come una lente che restringe lo sguardo: ogni altro lavoro viene letto in funzione di quello. Recuperare il percorso intero significa riconoscere che la reputazione di uno sceneggiatore può dipendere più dalla fortuna di un rapporto che dalla varietà di ciò che ha scritto."
+deep_from: idea
 image:
   key: 7f7ff668127054cb78460d91.webp
   w: 800
@@ -34,8 +36,8 @@ image:
   focus:
     x: 0.56
     y: 0.22
-deep: "Quando una collaborazione diventa il marchio di un autore, il resto della carriera scompare dalla memoria collettiva. Il sodalizio più noto finisce per funzionare come una lente che restringe lo sguardo: ogni altro lavoro viene letto in funzione di quello. Recuperare il percorso intero significa riconoscere che la reputazione di uno sceneggiatore può dipendere più dalla fortuna di un rapporto che dalla varietà di ciò che ha scritto."
-deep_from: idea
+  subject: Federico Fellini
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.125Z

@@ -27,6 +27,8 @@ image_subjects:
   - en:RGB color model
   - en:CMYK color model
   - en:Jacob Christoph Le Blon
+deep: Chi lavora con la luce e chi lavora con i pigmenti usa regole opposte, e confonderle produce risultati sbagliati. Sommando luci si arriva al bianco, mentre mescolando pigmenti si assorbe più luce e si scurisce fino al nero. Già Jacob Christoph Le Blon, nel Settecento, aveva separato i colori-materia dai colori-luce, mostrando che il problema non è nuovo.
+deep_from: idea
 image:
   key: 7df2a33926fb433d9596ee54.webp
   w: 800
@@ -35,8 +37,8 @@ image:
   license: CC BY-SA 4.0
   page: https://commons.wikimedia.org/wiki/File:CMYK_Color_Swatches.svg
   article: en:CMYK color model
-deep: Chi lavora con la luce e chi lavora con i pigmenti usa regole opposte, e confonderle produce risultati sbagliati. Sommando luci si arriva al bianco, mentre mescolando pigmenti si assorbe più luce e si scurisce fino al nero. Già Jacob Christoph Le Blon, nel Settecento, aveva separato i colori-materia dai colori-luce, mostrando che il problema non è nuovo.
-deep_from: idea
+  subject: Campioni di colore CMYK
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.049Z

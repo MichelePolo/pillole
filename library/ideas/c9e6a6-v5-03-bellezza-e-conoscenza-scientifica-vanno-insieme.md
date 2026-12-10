@@ -25,6 +25,8 @@ image_subjects:
   - en:Alfred Marshall Mayer
   - en:Sound (1879 book)
   - en:Alfred M. Mayer
+deep: "Nel Sound di Mayer l'entusiasmo estetico non indebolisce la prova: le figure della fiamma di König sono fiori luminosi da ammirare e i pendoli si incorniciano come ornamenti. Il piacere serve a tenere viva l'attenzione dello sperimentatore, che resta tale anche quando guarda. Un testo di questo tipo unisce quindi due registri che oggi tendiamo a separare."
+deep_from: idea
 image:
   key: 92fab0871a51c88e222af907.webp
   w: 800
@@ -36,8 +38,8 @@ image:
   focus:
     x: 0.56
     y: 0.3
-deep: "Nel Sound di Mayer l'entusiasmo estetico non indebolisce la prova: le figure della fiamma di König sono fiori luminosi da ammirare e i pendoli si incorniciano come ornamenti. Il piacere serve a tenere viva l'attenzione dello sperimentatore, che resta tale anche quando guarda. Un testo di questo tipo unisce quindi due registri che oggi tendiamo a separare."
-deep_from: idea
+  subject: Alfred M. Mayer
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.037Z

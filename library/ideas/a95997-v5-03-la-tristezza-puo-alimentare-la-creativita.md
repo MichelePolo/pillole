@@ -26,6 +26,8 @@ warnings:
 image_subjects:
   - it:Wolfgang Amadeus Mozart
   - it:Ludwig van Beethoven
+deep: "Il rapporto tra dolore e creazione cambia forma: il lavoro non nasce dalla tristezza, ma diventa un modo di reggerla. Questo sposta l'attenzione dal talento che sboccia nel dolore alla disciplina che lo organizza. Chi vede nel tormento la fonte dell'opera perde di vista la fatica quotidiana con cui il tormento viene incanalato, ed è proprio quella fatica a rendere il lavoro possibile."
+deep_from: idea
 image:
   key: ac173869f0eef62e45ccee50.webp
   w: 800
@@ -37,8 +39,8 @@ image:
   focus:
     x: 0.53
     y: 0.37
-deep: "Il rapporto tra dolore e creazione cambia forma: il lavoro non nasce dalla tristezza, ma diventa un modo di reggerla. Questo sposta l'attenzione dal talento che sboccia nel dolore alla disciplina che lo organizza. Chi vede nel tormento la fonte dell'opera perde di vista la fatica quotidiana con cui il tormento viene incanalato, ed è proprio quella fatica a rendere il lavoro possibile."
-deep_from: idea
+  subject: Wolfgang Amadeus Mozart
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.081Z

@@ -4207,3 +4207,114 @@
 {"id": "f1fff0-v5-02-l-originalita-nasce-dal-lavoro-ostinato", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «l'originalità nasce dal lavoro ostinato, non da un dono» è un luogo comune, e il romanzo di Maugham è usato solo come esempio motivazionale.", "at": "2026-12-08T09:09:21.000Z"}
 {"id": "f1fff0-v5-03-il-rischio-di-fallire-e-necessario", "prompt_version": "v5", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: invito a non temere di sbagliare e a fidarsi del proprio orecchio, consiglio di auto-aiuto senza una tesi concreta.", "at": "2026-12-08T09:09:21.000Z"}
 {"id": "f1fff0-v5-04-scrivere-con-orario-fisso-anche-senza", "prompt_version": "v5", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: stessa tesi dell'idea già scartata 5d7cd2-v4-02 «La scrittura richiede costanza quotidiana» (banale).", "at": "2026-12-08T09:09:21.000Z"}
+{"id":"5458a1-v6-01-il-primo-primo-goldilocks-prende-nome","prompt_version":"v6","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Un primo scelto per la sua forma aurea»: Ripete l'affermazione di «Un primo scelto per la sua forma aurea»: il nome Goldilocks deriva dalla forma che richiama il rapporto aureo, e Ed448 ha una dimensione né troppo grande né troppo piccola.","by":"auto","duplicate_of":"e626e5-v5-01-un-primo-scelto-per-la-sua","at":"2026-12-08T13:23:59.013Z"}
+{"id":"9e1d58-v6-04-due-accorgimenti-stabilizzano-il-q-learning","prompt_version":"v6","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Rete neurale stabilizzata da replay e rete target»: Il DQN con replay e rete target congelata è già affermato in «Rete neurale stabilizzata da replay e rete target», che dice la stessa cosa con parole quasi identiche: replay di esperienze e rete target aggiornata separatamente per stabilizzare l'apprendimento.","by":"auto","duplicate_of":"93e3dc-v5-03-rete-neurale-stabilizzata-da-replay-e","at":"2026-12-08T13:24:39.280Z"}
+{"id": "027171-v6-01-il-rizoma-si-fa-non-si", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "027171-v6-02-saper-nuotare-e-comporre-rapporti", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "027171-v6-03-un-problema-filosofico-deve-stridere", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "0593c8-v6-01-il-salario-familiare-fordista-e-un", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "0593c8-v6-02-i-servizi-sono-definiti-per-contrasto", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "0593c8-v6-03-nei-servizi-il-salario-non-segue", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "0593c8-v6-04-chi-fornisce-servizi-non-puo-permettersi", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "0593c8-v6-05-la-cultura-registra-il-lavoro-senza", "prompt_version": "v6", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: l'idea di cultura come «registro» resta astratta e l'esempio dei microlavoratori non si capisce; inoltre la formula «la cultura è una forma di registrazione» è dell'intervistatrice Brouillette, non di McClanahan.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "06c779-v6-01-l-ia-non-elimina-il-lavoro", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "06c779-v6-02-la-mancia-ha-sostituito-il-salario", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "06c779-v6-03-il-lavoro-flessibile-nasconde-sorveglianza-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "080771-v6-01-il-fallimento-tecnologico-insegna-quanto-il", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: ripete «Un buon progetto non garantisce un'industria» della stessa fonte (stesso caso Pulqui II nel box), che è più concreta.", "duplicate_of": "080771-v6-02-un-buon-progetto-non-garantisce-un", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "080771-v6-02-un-buon-progetto-non-garantisce-un", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "080771-v6-03-il-reclutamento-dei-nemici-ha-due", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "105e2c-v6-01-il-capitalismo-non-ha-una-data", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi di «Il capitalismo è tanto asiatico quanto europeo» (capitalismo nato globale, non invenzione europea), che è più concreta.", "duplicate_of": "105e2c-v6-02-il-capitalismo-e-tanto-asiatico-quanto", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "105e2c-v6-02-il-capitalismo-e-tanto-asiatico-quanto", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "105e2c-v6-03-la-decolonizzazione-fu-la-svolta-del", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "105e2c-v6-04-il-commercio-ha-plasmato-anche-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1e080f-v6-01-l-ia-puo-simulare-il-pensiero", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: soglia stretta per l'IA: il testo che imita il pensiero senza comprensione è già detto in «La scorciatoia statistica al posto della comprensione» (e in «Gli artefatti ci superano senza capire nulla»).", "duplicate_of": "741de2-v3-03-la-scorciatoia-statistica-al-posto-della", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1e080f-v6-02-riprodurre-la-coscienza-non-segue-dalle", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1e080f-v6-03-il-problema-difficile-riguarda-l-esperienza", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1f6345-v6-01-strassen-riduce-le-moltiplicazioni-da-otto", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1f6345-v6-02-esponente-piu-basso-ma-solo-per", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "1f6345-v6-03-il-prodotto-di-matrici-e-composizione", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "247c25-v6-01-ascoltare-la-natura-richiede-prima-calma", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «una mente calma sente meglio i suoni della natura» è un luogo comune, già scartato in forme simili («Ascoltare con attenzione è una forma di presenza»).", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "247c25-v6-02-la-musica-astratta-era-un-rifugio", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "247c25-v6-03-comporre-rivela-emozioni-che-non-si", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi della pubblicata «Scrivere è un modo per trovare le cose» (creare come scoperta di ciò che non si sapeva).", "duplicate_of": "f7bd02-v3-04-scrivere-e-un-modo-per-trovare", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "247c25-v6-04-senza-testo-l-ascolto-diventa-piu", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "2cf7c4-v6-01-la-via-lattea-e-piu-dinamica", "prompt_version": "v6", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: «più dinamica di quanto si pensasse» senza nominare alcuna fusione concreta; il corpo stesso dice che Gaia lo aveva già mostrato.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "2cf7c4-v6-02-i-buchi-neri-dormienti-si-trovano", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "2cf7c4-v6-03-il-censimento-dei-pianeti-giganti-temperati", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: notizia del rilascio di un catalogo (Gaia DR4, numeri di candidati) senza un meccanismo durevole.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "356ede-v6-01-un-alfabeto-sulla-mano-restituisce-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "356ede-v6-02-la-scelta-di-escludere-la-lingua", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "477fef-v6-01-in-toyota-la-comunicazione-diventa-fattore", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "477fef-v6-02-il-toyotismo-produce-secondo-la-domanda", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "477fef-v6-03-il-capitale-mette-a-reddito-il", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: Stessa tesi di «In Toyota la comunicazione diventa fattore produttivo»: il linguaggio diventa fattore/mezzo di produzione (la fonte: «Il linguaggio diviene… un fattore della produzione», da cui il semiocapitale). Domande del ripasso quasi identiche e il box della 03 ripete «nel toyotismo il lavoratore produce parlando»; la coda sui like è generica. Soglia stretta per economia: tenere la 01, più concreta (kanban, Ohno).", "duplicate_of": "477fef-v6-01-in-toyota-la-comunicazione-diventa-fattore", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "477fef-v6-04-l-impresa-postfordista-si-appropria-dei", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "4ecd93-v6-01-un-universo-infinito-potrebbe-produrre-fluttuazioni", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "4ecd93-v6-02-il-problema-dei-cervelli-di-boltzmann", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "4ecd93-v6-03-con-tempo-infinito-le-fluttuazioni-superano", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "4ecd93-v6-04-senza-affidabilita-del-mondo-la-scienza", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: ripete «Il problema dei cervelli di Boltzmann mostra un limite dei modelli»: il paradosso come criterio per scartare le teorie (il box di quella cita già l'instabilità cognitiva di Carroll).", "duplicate_of": "4ecd93-v6-02-il-problema-dei-cervelli-di-boltzmann", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5458a1-v6-02-i-primi-goldilocks-accelerano-l-aritmetica", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: l'efficienza della forma speciale è detta meglio in «Solinas generalizza i primi Goldilocks e Mersenne»; inoltre il nome non viene dalla comodità computazionale ma dal rapporto aureo (cfr. «Un primo scelto per la sua forma aurea»).", "duplicate_of": "5458a1-v6-03-solinas-generalizza-i-primi-goldilocks-e", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5458a1-v6-03-solinas-generalizza-i-primi-goldilocks-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5458a1-v6-04-i-primi-di-solinas-nelle-curve", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5cec85-v6-01-il-visto-da-studente-portava-in", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5cec85-v6-02-in-nepal-arruolarsi-all-estero-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "5cec85-v6-03-il-bisogno-di-soldi-fa-sottovalutare", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «chi ha debiti accetta rischi maggiori» è un truismo sostenuto da un solo aneddoto, sotto la soglia stretta per economia e psicologia.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "63e1d1-v6-01-restare-bambini-come-scelta-di-vita", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «restare bambini significa conservare la curiosità» è un luogo comune; la citazione di Pratt da sola non regge un'idea, e il quiz ripete la domanda nella risposta.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "63e1d1-v6-02-per-pratt-l-immagine-contava-piu", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "63e1d1-v6-03-il-viaggio-come-ricerca-di-se", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "67ae58-v6-01-genova-resiste-alla-modernizzazione-per-i", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "67ae58-v6-02-genova-come-luogo-mentale-che-plasma", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "67ae58-v6-03-le-idee-decisive-nascono-anche-nelle", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "6ad8e6-v6-01-la-valse-triste-nacque-come-musica", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "6ad8e6-v6-02-per-sibelius-le-gru-erano-una", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "6ad8e6-v6-03-lo-stesso-brano-cambia-senso-con", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "732279-v6-01-i-mohisti-tardi-concepivano-la-logica", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "732279-v6-02-nei-mohisti-il-ragionamento-procede-per", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "732279-v6-03-per-xunzi-il-significato-dei-nomi", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "732279-v6-04-zhuangzi-mostra-che-il-linguaggio-non", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "732279-v6-05-i-mohisti-notarono-che-il-significato", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "7928e0-v6-01-le-molte-braccia-come-potere-di", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "7928e0-v6-02-il-bodhisattva-resta-per-aiutare-gli", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "7928e0-v6-03-perle-e-gesti-come-linguaggio-della", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "85de01-v6-01-il-nome-del-soggetto-guida-lo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "85de01-v6-02-la-descrizione-della-materia-cambia-lo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "85de01-v6-03-il-materiale-cambia-il-modo-di", "prompt_version": "v6", "verdict": "discard", "reason": "vago", "note": "revisione di Claude: consiglio da listicle (dipinto e scultura si guardano diversamente) senza un'idea precisa.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "894f1c-v6-01-la-fisionomia-animale-come-scorciatoia-del", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "894f1c-v6-02-il-naso-aquilino-come-segno-dell", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "894f1c-v6-03-il-corpo-non-misura-la-morale", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stessa tesi della sorella «La fisionomia animale come scorciatoia del carattere» (dal volto al giudizio morale), più debole e già ripresa nel deep del naso aquilino.", "duplicate_of": "894f1c-v6-01-la-fisionomia-animale-come-scorciatoia-del", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "899d90-v6-01-bizzarria-il-confronto-cambia-con-la", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "899d90-v6-02-sogni-e-pensieri-vaganti-sono-quasi", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "899d90-v6-03-i-pensieri-vaganti-sono-piu-discontinui", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "899d90-v6-04-nei-sogni-le-identita-si-fondono", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "90284b-v6-01-per-bachelard-miniaturizzare-il-mondo-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "90284b-v6-02-il-punto-di-vista-dei-diorama", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "90284b-v6-03-i-diorama-incorniciati-portavano-le-colonie", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "9e1d58-v6-01-un-agente-impara-dalle-ricompense-non", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "9e1d58-v6-02-il-futuro-vale-meno-del-presente", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: stesso meccanismo della pubblicata «Il tasso di sconto decide il peso del futuro» (temi ai/economia, soglia severa).", "duplicate_of": "87fd91-v3-03-il-tasso-di-sconto-decide-il", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "9e1d58-v6-03-aggiornare-una-stima-con-altre-stime", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "9e1d58-v6-05-alphago-zero-impara-giocando-contro-se", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a465ea-v6-01-trascrizione-in-diretta-rielaborare-clip-che", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: post su uno strumento legato a un modello specifico (Cohere Transcribe 2), senza un'idea durevole.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a92d7d-v6-01-rocky-e-un-film-sulla-sconfitta", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a92d7d-v6-02-balboa-e-un-travis-bickle-mite", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a92d7d-v6-03-la-boxe-oscilla-tra-sacrificio-e", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a95ea6-v6-01-caine-sfugge-a-ogni-etichetta", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "a95ea6-v6-02-la-classe-operaia-entra-nel-cinema", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "b70d02-v6-01-il-gusto-fresco-conta-anche-nello", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che mangiare sempre gli stessi pasti pesi sul morale è ovvio, e la fonte non porta dati.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "b70d02-v6-02-le-piante-in-orbita-fanno-piu", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: che le piante assorbano anidride carbonica e producano ossigeno è un fatto da manuale.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "b70d02-v6-03-la-resa-migliore-non-sempre-vince", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "bd96ec-v6-01-il-limite-di-brooks-e-un", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "bd96ec-v6-02-nei-problemi-reali-la-complessita-accidentale", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "bd96ec-v6-03-computer-piu-veloci-renderebbero-facili-compiti", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "bd96ec-v6-04-il-controllo-di-versione-ha-reso", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "bd96ec-v6-05-l-argomento-di-brooks-contro-l", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: la conclusione (non si possono escludere progressi futuri che Brooks non poteva prevedere) è quella di «Il limite di Brooks è un limite di immaginazione».", "duplicate_of": "bd96ec-v6-01-il-limite-di-brooks-e-un", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "be620b-v6-01-essere-poco-di-moda-protegge-una", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "be620b-v6-02-redis-serve-gopher-leggendo-le-sue", "prompt_version": "v6", "verdict": "discard", "reason": "effimero", "note": "revisione di Claude: dettaglio tecnico di una funzione di Redis (poi rimossa), non un'idea durevole.", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "be620b-v6-03-redis-pubblico-va-protetto-con-password", "prompt_version": "v6", "verdict": "discard", "reason": "banale", "note": "revisione di Claude: «un server aperto deve esporre solo ciò che va letto» è una regola ovvia, già vicina a «Gli ACL proteggono i dati dagli errori dei programmatori».", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "ca06c4-v6-01-lindemann-fu-piu-influente-che-scienziato", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "ca06c4-v6-02-le-biografie-di-lindemann-trascurano-la", "prompt_version": "v6", "verdict": "discard", "reason": "duplicato", "note": "revisione di Claude: la conclusione (eredità scientifica modesta) è già in «Lindemann fu più influente che scienziato»; in più attribuisce «The Prof in Two Worlds» a Frederick Edwin Smith, morto nel 1930.", "duplicate_of": "ca06c4-v6-01-lindemann-fu-piu-influente-che-scienziato", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "ca06c4-v6-03-lindemann-rese-la-statistica-uno-strumento", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "df1e13-v6-01-la-scienza-non-cambia-di-colpo", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "df1e13-v6-02-le-riviste-consacrano-cio-che-conta", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "df1e13-v6-03-dissentire-da-un-dato-significa-sfidare", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "e966cb-v6-01-la-folla-resa-come-una-nube", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "e966cb-v6-02-il-contrasto-netto-rende-leggibile-il", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "f416d6-v6-01-due-versioni-dell-ottava-di-bruckner", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "f416d6-v6-02-per-muti-i-tagli-spezzano-l", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}
+{"id": "f416d6-v6-03-il-suono-viennese-nasce-da-strumenti", "prompt_version": "v6", "verdict": "keep", "at": "2026-12-10T14:41:43.000Z"}

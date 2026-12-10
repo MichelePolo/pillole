@@ -33,6 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Statuto_albertino.jpeg
   article: it:Statuto Albertino
+  subject: Prima pagina dello Statuto Albertino
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.114Z

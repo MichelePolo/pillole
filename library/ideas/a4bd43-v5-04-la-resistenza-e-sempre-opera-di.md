@@ -26,6 +26,8 @@ warnings:
 image_subjects:
   - it:I piccoli maestri
   - it:Luigi Meneghello
+deep: Se la resistenza nasce da pochi, il numero dei partigiani conta meno della distanza che li separa da chi applaude. Chi immagina la lotta come moto spontaneo di un intero popolo confonde l'esito con l'origine. Secondo Ronchi, la solitudine non è un'eccezione da spiegare ma la condizione normale di chi sceglie di opporsi, e la pagina di Meneghello mostra come quella condizione possa durare fino all'ultimo giorno.
+deep_from: idea
 image:
   key: bd2cd7f2219b096159c475dc.webp
   w: 800
@@ -37,8 +39,8 @@ image:
   focus:
     x: 0.53
     y: 0.21
-deep: Se la resistenza nasce da pochi, il numero dei partigiani conta meno della distanza che li separa da chi applaude. Chi immagina la lotta come moto spontaneo di un intero popolo confonde l'esito con l'origine. Secondo Ronchi, la solitudine non è un'eccezione da spiegare ma la condizione normale di chi sceglie di opporsi, e la pagina di Meneghello mostra come quella condizione possa durare fino all'ultimo giorno.
-deep_from: idea
+  subject: I piccoli maestri ad Asiago
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.115Z

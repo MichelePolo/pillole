@@ -23,6 +23,8 @@ image_subjects:
   - it:Hasui Kawase
   - en:Baren (printmaking tool)
   - en:Woodblock printing in Japan
+deep: "Il segno della pioggia dipende così da un gesto che nessun disegno può fissare del tutto. Per chi guarda una stampa di Kawase, la differenza tra un esemplare e l'altro non è un difetto ma parte dell'opera. Il lavoro dell'artista non si chiude sulla matrice: la resa finale passa per le mani di chi stampa, e questo cambia il senso di che cosa sia un'opera unica."
+deep_from: idea
 image:
   key: 2e613f621993ae93d5da16f7.webp
   w: 800
@@ -31,8 +33,8 @@ image:
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg
   article: en:Woodblock printing in Japan
-deep: "Il segno della pioggia dipende così da un gesto che nessun disegno può fissare del tutto. Per chi guarda una stampa di Kawase, la differenza tra un esemplare e l'altro non è un difetto ma parte dell'opera. Il lavoro dell'artista non si chiude sulla matrice: la resa finale passa per le mani di chi stampa, e questo cambia il senso di che cosa sia un'opera unica."
-deep_from: idea
+  subject: La grande onda di Kanagawa di Hokusai
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.055Z

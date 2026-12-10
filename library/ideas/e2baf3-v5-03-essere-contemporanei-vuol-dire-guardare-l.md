@@ -21,6 +21,8 @@ quiz:
   a: Chi riesce a percepire l'oscurità del proprio tempo più che le sue luci.
 image_subjects:
   - it:Giorgio Agamben
+deep: "Chi percepisce l'oscurità del proprio tempo non la scambia per il male, ma la registra come ciò che i nostri strumenti non riescono a leggere. Di conseguenza ciò che resta in ombra non è automaticamente marginale: potrebbe essere proprio la parte decisiva. Per la poesia ne discende un compito preciso: tenere d'occhio i segnali deboli prima che abbiano forma riconoscibile."
+deep_from: idea
 image:
   key: b0538c77c0eca97dcad86d93.webp
   w: 800
@@ -32,8 +34,8 @@ image:
   focus:
     x: 0.57
     y: 0.3
-deep: "Chi percepisce l'oscurità del proprio tempo non la scambia per il male, ma la registra come ciò che i nostri strumenti non riescono a leggere. Di conseguenza ciò che resta in ombra non è automaticamente marginale: potrebbe essere proprio la parte decisiva. Per la poesia ne discende un compito preciso: tenere d'occhio i segnali deboli prima che abbiano forma riconoscibile."
-deep_from: idea
+  subject: Giorgio Agamben
+  subject_by: model
 prompt_version: v5
 model: claude-haiku-5-5
 created: 2026-12-07T11:41:55.123Z
