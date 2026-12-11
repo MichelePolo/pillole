@@ -18,7 +18,7 @@ anchor: Delany sometimes used up to 200 pieces of paper to create a flower’s p
 anchor_check: exact
 quiz:
   q: Nei collage di Mary Delany, come otteneva profondità e dettaglio nei petali dei fiori?
-  a: Sovrapponendo pezzi di carta più piccoli su quelli più grandi, usando in tutto fino a duecento ritagli per un petalo.
+  a: Sovrapponendo pezzi di carta più piccoli su quelli più grandi, fino a usarne duecento per i petali di un solo fiore.
 deep: "Il metodo era lento: in circa dieci anni Delany realizzò 985 collage, prima di smettere nel 1783 per la vista debole e l'età. Il British Museum li considera precursori del collage artistico, ripreso poi da artisti come Hannah Höch e Man Ray."
 image_subjects:
   - en:Mary Delany

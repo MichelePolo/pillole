@@ -40,6 +40,6 @@ model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.499Z
 ---
 
-# Un bel quartiere non basta a fare casa
+# Una bella architettura non basta a fare casa
 
 Nel corto It Isn't So di Fabrizio Paterniti Martello, la periferia è l'opposto di una città che evolve: resta uguale, dimessa, asfittica. Per chi vive lì è un rifugio spesso provvisorio, mentre le strutture del centro, pensate per tutti, restano un miraggio e una promessa ingannevole. ==Un edificio non basta a far sentire qualcuno a casa==: lo spazio urbano può promettere appartenenza senza mantenerla. Il film non offre soluzioni, ma mostra che l'architettura da sola non garantisce l'integrazione.

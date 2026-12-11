@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché il torque spin-orbita di Néel non può comandare gli altermagneti?
   a: Perché funziona solo nei materiali privi di simmetria di inversione, e gli altermagneti la possiedono.
-deep: "Il vincolo è geometrico: con la simmetria di inversione la risposta lineare al campo elettrico è vietata, come mostrano i confronti che la fonte fa tra i due tipi di torque. Per questo gli altermagneti, pur essendo materiali di grande interesse, risultano esclusi dai metodi elettrici tradizionali."
+deep: "Il vincolo è geometrico: con la simmetria di inversione la risposta lineare al campo elettrico è vietata. Per questo gli altermagneti, pur essendo materiali di grande interesse, risultano esclusi dai metodi elettrici tradizionali."
 image_subjects:
   - en:Spin-orbit torque
   - en:Antiferromagnetism

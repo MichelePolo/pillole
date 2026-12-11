@@ -7,7 +7,6 @@ topics:
   - filosofia
 subtopics:
   - epistemologia
-  - bias-cognitivi
 source:
   id: 0da00628304f
   lang: en
@@ -20,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Windelband, il metodo genetico non basta a fondare la validità dei principi logici?
   a: Perché spiegare come si crede di fatto non dice quali credenze siano giuste, e riduce la verità a ciò che le culture o la maggioranza accettano.
-deep: L'esempio del pomodoro maturo mostra la distinzione. Potremmo vivere in un mondo dove i pomodori maturi sono blu, e la norma 'credi che siano rossi' varrebbe lì come qui. Ma la norma che impone di evitare le contraddizioni è condizione di qualunque verità, in qualunque mondo. Il limite del metodo critico è che la prova di queste condizioni non può essere empirica, e ciò lo rende difficile da verificare.
+deep: L'esempio del pomodoro maturo mostra la distinzione. Potremmo vivere in un mondo dove i pomodori maturi sono blu, e lì la norma 'credi che siano rossi' non varrebbe, senza che la verità smetta di essere possibile. Ma la norma che impone di evitare le contraddizioni è condizione di qualunque verità, in qualunque mondo. La prova che queste norme sono condizioni indispensabili della validità universale non può quindi essere empirica, come vorrebbe il metodo genetico.
 image_subjects:
   - en:Wilhelm Windelband
   - en:Southwest school of neo-Kantianism

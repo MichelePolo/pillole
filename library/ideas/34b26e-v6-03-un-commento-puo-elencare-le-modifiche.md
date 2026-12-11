@@ -11,6 +11,7 @@ source:
   id: 34b26e97dad4
   lang: en
   title: "Writing system software: code comments."
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/124
 anchor: Specifically a checklist comment does one or both of the following things

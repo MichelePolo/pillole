@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che cosa permette il blocco residuo di ResNet e quale problema risolve nelle reti molto profonde?
   a: Trasmette l'input di uno strato a due strati più avanti, evitando che l'addestramento peggiori con la profondità a causa di gradienti che svaniscono o esplodono.
-deep: L'idea di base è che, se uno strato non ha nulla di utile da aggiungere, la rete può limitarsi a trasmettere l'input senza degradarlo. Ciò rende più facile ottimizzare reti molto profonde, perché il gradiente può risalire lungo la scorciatoia. La fonte collega questo disegno anche a una struttura del sistema visivo umano, ma è un'analogia, non una prova.
+deep: L'idea di base è che, se uno strato non ha nulla di utile da aggiungere, la rete può limitarsi a trasmettere l'input senza degradarlo. Ciò rende più facile ottimizzare reti molto profonde, perché il gradiente può risalire lungo la scorciatoia. Lilian Weng collega questo disegno anche a una struttura del sistema visivo umano, ma è un'analogia, non una prova.
 image_subjects:
   - en:Residual neural network
   - en:Deep learning

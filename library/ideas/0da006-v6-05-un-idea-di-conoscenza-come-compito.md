@@ -2,7 +2,7 @@
 id: 0da006-v6-05-un-idea-di-conoscenza-come-compito
 lang: it
 kind: concetto
-context: Jeremy Heis, sul neokantismo
+context: Paul Natorp e la teoria finale
 topics:
   - filosofia
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nella visione genetica della conoscenza di Natorp, perché la teoria finale non può essere raggiunta?
   a: "Perché il compito della conoscenza è infinito: c'è sempre altro da capire e spiegazioni più profonde da dare."
-deep: L'immagine dell'asintoto chiarisce che la teoria finale non è un'utopia da raggiungere, ma una direzione che orienta il lavoro scientifico. Il limite della posizione è che non dice quali criteri concreti permettano di riconoscere un progresso reale rispetto a un cambiamento di teoria solo apparente.
+deep: L'immagine dell'asintoto chiarisce che la teoria finale non è un'utopia da raggiungere, ma una direzione che orienta il lavoro scientifico. Per Natorp l'infinità del compito esprime anche l'indipendenza dell'oggetto, che supera sempre ciò che ne sappiamo; e l'oggetto resta il metro della conoscenza, perché questa vi tende come a un unico punto d'arrivo.
 image_subjects:
   - it:Scuola di Marburgo
   - it:Hermann Cohen
@@ -43,4 +43,4 @@ created: 2026-12-11T08:22:36.492Z
 
 # Un'idea di conoscenza come compito infinito
 
-Per i neokantiani di Marburgo parlare di un oggetto implica la richiesta di un'unità completa della conoscenza. Questa unità non è ancora raggiunta, quindi la teoria finale va postulata come ideale regolativo, un punto verso cui il sapere tende senza mai raggiungerlo, come un asintoto. Così l'oggettività è un processo in corso e non un possesso definitivo. Natorp chiamava questa visione genetica della conoscenza.
+Per i neokantiani di Marburgo parlare di un oggetto implica la richiesta di un'unità completa della conoscenza. Questa unità non è ancora raggiunta, quindi la teoria finale va postulata come ideale regolativo, un punto verso cui il sapere tende senza mai raggiungerlo, come un asintoto. Così l'oggettività è un processo in corso e non un possesso definitivo. Natorp la chiamava visione «genetica» della conoscenza.

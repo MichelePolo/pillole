@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nelle lettere dal carcere di Rosa Luxemburg a Sophie Liebknecht, perché la natura non è un rifugio innocente?
   a: Perché anche la natura mostra crudeltà e sofferenza, come lo scarabeo divorato vivo dalle formiche, e partecipa della violenza della storia.
-deep: "Pedace osserva che la dichiarazione d'amore di Luxemburg per le cinciallegre non è un'abiura politica. È il riconoscimento che nessuna appartenenza, nemmeno quella a cui una persona ha dedicato la vita, esaurisce il movimento della vita. Il punto vale anche oggi: chi cerca nella natura un sollievo dalla storia deve accettare che la natura stessa sia tutt'altro che innocente."
+deep: "Pedace osserva che la dichiarazione d'amore di Luxemburg per le cinciallegre non è un'abiura politica. È il riconoscimento che nessuna appartenenza, nemmeno quella a cui una persona ha dedicato la vita, esaurisce il movimento della vita. Nella lettera del 2 maggio 1917 Luxemburg precisa infatti di non cercare nella natura semplicemente un luogo in cui riposare."
 image_subjects:
   - it:Rosa Luxemburg
   - en:Rosa Luxemburg
@@ -45,4 +45,4 @@ created: 2026-12-11T08:22:36.569Z
 
 # Nella natura convivono meraviglia e crudeltà
 
-Nelle lettere dal carcere, Rosa Luxemburg non vede nella natura un rifugio idillico. Descrive uno scarabeo stercorario sopra il quale le formiche si cibano mentre è ancora vivo, e un animale ferito che la fa piangere. Secondo Pedace, la natura partecipa della violenza della storia e in essa meraviglia e sofferenza continuano a coesistere. Il rapporto con il mondo naturale non è dunque una fuga dalla politica.
+Nelle lettere dal carcere, Rosa Luxemburg non vede nella natura un rifugio idillico. Descrive uno scarabeo stercorario divorato ancora vivo dalle formiche e un bufalo ferito che la fa piangere. Secondo Pedace, la natura partecipa della violenza della storia e in essa meraviglia e sofferenza continuano a coesistere. Il rapporto con il mondo naturale non è dunque una fuga dalla politica.

@@ -2,7 +2,7 @@
 id: 0da006-v6-01-il-sapere-non-e-uno-specchio
 lang: it
 kind: concetto
-context: Marburg, Hermann Cohen e Paul Natorp
+context: La scuola di Marburgo, Cohen e Natorp
 topics:
   - filosofia
 subtopics:
@@ -19,8 +19,8 @@ anchor: the object signifies the law; it signifies the lasting unity in which th
 anchor_check: exact
 quiz:
   q: Secondo i neokantiani di Marburgo, perché la conoscenza di un oggetto non è una copia del dato?
-  a: Perché l'oggetto è ciò che è unificato da leggi, e la validità della conoscenza dipende da queste leggi non da una corrispondenza con un oggetto in sé.
-deep: Natorp criticava il realismo ingenuo perché l'oggetto in sé, dato fuori da ogni soggettività, resta un enigma e non una spiegazione. Il punto forte della posizione è che la conoscenza si giustifica con altra conoscenza, non con una presunta corrispondenza con qualcosa di inaccessibile. Il limite è che questo rende difficile capire in che senso un esperimento possa contraddire una teoria.
+  a: Perché l'oggetto è ciò che è unificato da leggi, e la validità della conoscenza dipende da queste leggi, non da una corrispondenza con un oggetto in sé.
+deep: Natorp criticava il realismo ingenuo perché l'oggetto in sé, dato fuori da ogni soggettività, resta un enigma e non una spiegazione. Il punto forte della posizione è che la conoscenza si giustifica con altra conoscenza, non con una presunta corrispondenza con qualcosa di inaccessibile. Il prezzo è rinunciare agli esperimenti cruciali, capaci di stabilire la verità di una teoria in modo neutrale, indipendente da ogni teoria.
 image_subjects:
   - en:Marburg School
   - en:Hermann Cohen
@@ -44,4 +44,4 @@ created: 2026-12-11T08:22:36.489Z
 
 # Il sapere non è uno specchio della realtà
 
-I neokantiani di Marburgo rifiutavano l'idea che la conoscenza copi un oggetto già dato, come uno specchio. Per loro l'oggetto non si presenta da solo: diventa tale solo quando le sue apparenze si lasciano ricondurre a leggi unitarie. Conoscere significa quindi ordinare i fenomeni secondo regole, non ricevere passivamente un'immagine del mondo. Questa tesi distingue il Marburgo dal realismo ingenuo, che parte dall'oggetto in sé come dato primitivo e presuppone proprio ciò che dovrebbe spiegare.
+I neokantiani di Marburgo rifiutavano l'idea che la conoscenza copi un oggetto già dato, come uno specchio. Per loro l'oggetto non si presenta da solo: diventa tale solo quando le sue apparenze si lasciano ricondurre a leggi unitarie. Conoscere significa quindi ordinare i fenomeni secondo regole, non ricevere passivamente un'immagine del mondo. Questa tesi distingue la scuola di Marburgo dal realismo ingenuo, che parte dall'oggetto in sé come dato primitivo e presuppone proprio ciò che dovrebbe spiegare.

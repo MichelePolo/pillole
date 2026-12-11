@@ -17,9 +17,9 @@ source:
 anchor: as a widow, Mary Pendarves had more freedom than she had ever before
 anchor_check: exact
 quiz:
-  q: Perché, secondo la fonte, la vedovanza diede a Mary Delany più libertà rispetto al matrimonio?
-  a: Le permise di muoversi liberamente nella società e di scegliere le proprie amicizie, più di quanto avesse mai avuto.
-deep: Il matrimonio con Alexander Pendarves era cominciato quando lei aveva 17 anni e lui ne aveva 60, e si contava che lei gli sopravvivesse ed ereditasse il patrimonio. Il marito morì prima del previsto e la lasciò senza nulla, senza nemmeno essere menzionata nel testamento dopo quattro anni di matrimonio. La vedovanza fu dunque una perdita economica e insieme la prima stagione di libertà della sua vita.
+  q: Che cosa guadagnò Mary Delany quando rimase vedova del primo marito, pur senza ricevere eredità?
+  a: "Una libertà mai avuta prima: poteva muoversi liberamente nella società e scegliere le proprie amicizie."
+deep: Il matrimonio con Alexander Pendarves era cominciato quando lei aveva 17 anni e lui ne aveva 60, e si contava che lei gli sopravvivesse ed ereditasse il patrimonio. Il marito morì prima del previsto e la lasciò senza nulla, senza nemmeno menzionarla nel testamento. La vedovanza fu dunque una perdita economica e insieme la prima stagione di libertà della sua vita.
 image_subjects:
   - en:Mary Delany
   - en:Margaret Cavendish Bentinck, Duchess of Portland

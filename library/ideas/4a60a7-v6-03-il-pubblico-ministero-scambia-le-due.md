@@ -13,7 +13,7 @@ source:
   id: 4a60a7cca30b
   lang: en
   title: Legal Probabilism
-  author: Bello, Marcello
+  author: Rafal Urbaniak, Marcello Di Bello
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/legal-probabilism/
 anchor: the 1 in 12 million probability that a random couple would have the specified characteristics should be interpreted as
@@ -43,4 +43,4 @@ created: 2026-12-11T08:22:36.520Z
 
 # Il pubblico ministero scambia le due direzioni
 
-Nel processo per la morte dei figli, Sally Clark fu condannata anche perché il numero 1 su 73 milioni, cioè la probabilità che entrambi morissero di morte in culla, fu letto come la probabilità che fosse innocente. Questo errore si chiama fallacia del pubblico ministero: confondere la probabilità di una prova dato che l'imputato è innocente con la probabilità che l'imputato sia innocente data la prova. Nel caso di Clark il numero era anche basato sull'assunzione di indipendenza, che era probabilmente falsa.
+Nel processo per la morte dei figli, Sally Clark fu condannata anche per il peso del numero 1 su 73 milioni, la probabilità che entrambi morissero di morte in culla: un numero facile da leggere, sbagliando, come la probabilità che lei fosse innocente. Questo errore si chiama fallacia del pubblico ministero: confondere la probabilità di una prova dato che l'imputato è innocente con la probabilità che l'imputato sia innocente data la prova. Nel caso di Clark il numero era anche basato sull'assunzione di indipendenza, che era probabilmente falsa, e la condanna fu poi annullata in appello.

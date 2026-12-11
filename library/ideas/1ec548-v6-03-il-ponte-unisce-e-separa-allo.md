@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Harrison, il ponte è un simbolo ambivalente che unisce e separa insieme?
   a: Perché collega due spazi restando però il luogo che li tiene distinti, e attraversarlo costringe a lasciare il familiare per confrontarsi con l'estraneo.
-deep: "Il contrasto con il traghetto chiarisce il punto: il traghetto mantiene la separazione tra le sponde, il ponte pretende di annullarla. È per questo che, nella storia, le comunità di fiume si sono opposte quasi sempre alla costruzione di ponti. Il tema è anche ricorrente nell'immaginario delle opere che ne fanno un simbolo di passaggi pericolosi, come i 'ponti del diavolo' sui passi di montagna."
+deep: "Il contrasto con il traghetto chiarisce il punto: il traghetto mantiene la separazione tra le sponde, il ponte pretende di annullarla. È per questo che, nella storia, le comunità di fiume si sono opposte quasi sempre alla costruzione di ponti. Lo stesso doppio volto compare nella tradizione medievale dei 'ponti del diavolo' sui passi di montagna, sentiti come opere arroganti e minacciose."
 image_subjects:
   - it:Ponte
   - en:Bridge

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nella metafora di Nietzsche dell'uomo come cavo tra la bestia e l'oltreuomo, che cosa significa che l'umano abita uno spazio sospeso?
   a: Significa che l'uomo non appartiene stabilmente né alla condizione animale né a quella superiore, ma vive in una tensione permanente tra le due, senza mai diventare pienamente umano.
-deep: "Nietzsche è più pessimista del suo stesso paragone: per lui l'uomo è solo un cavo, più fragile di un ponte. L'immagine spiega anche perché la condizione umana sia instabile: la sponda animale è un passato da cui ci si vuole allontanare, quella divina è troppo al di là delle possibilità umane. Il risultato è una posizione che non offre un approdo sicuro, ma una tensione permanente."
+deep: "Cimatti osserva che Nietzsche è più pessimista dell'immagine del ponte: per lui l'uomo è solo un cavo, ancora più fragile. L'immagine spiega anche perché la condizione umana sia instabile: la sponda animale è un passato da cui ci si vuole allontanare, quella divina è troppo al di là delle possibilità umane. Il risultato è una posizione che non offre un approdo sicuro, ma una tensione permanente."
 image_subjects:
   - it:Così parlò Zarathustra
   - it:Friedrich Nietzsche
@@ -44,4 +44,4 @@ created: 2026-12-11T08:22:36.525Z
 
 # L'umano come ponte, né bestia né dio
 
-Nietzsche descrive l'uomo come un cavo teso tra la bestia e l'oltreuomo: una tensione tra la condizione puramente corporea e un essere disincarnato, come una figura angelica o, oggi, un'intelligenza artificiale. L'umano non si trova stabilmente da nessuna delle due parti. È un tentativo sempre esposto al rischio di cadere, che consiste non nell'attraversare un ponte ma nell'abitare lo spazio sospeso tra due sponde ugualmente indesiderabili. Per questo l'umanità non è mai completamente compiuta.
+Nietzsche descrive l'uomo come un cavo teso tra la bestia e l'oltreuomo. Per Cimatti è una tensione tra la condizione puramente corporea e un essere disincarnato, come una figura angelica o, oggi, un'intelligenza artificiale. L'umano non si trova stabilmente da nessuna delle due parti. È un tentativo sempre esposto al rischio di cadere, che consiste non nell'attraversare un ponte ma nell'abitare lo spazio sospeso tra due sponde ugualmente indesiderabili. Per questo l'umanità non è mai completamente compiuta.

@@ -17,7 +17,7 @@ source:
 anchor: si è costretti a scegliere se privilegiare l’ampiezza del campo di vista o la nitidezza
 anchor_check: exact
 quiz:
-  q: Nel Roman Space Telescope, che cosa permette di ottenere insieme un campo di vista ampio e immagini molto nitide?
+  q: Che cosa distingue il Roman Space Telescope dalla maggior parte dei telescopi, costretti a scegliere tra campo di vista ampio e nitidezza?
   a: La combinazione di una risoluzione simile a quella di Hubble con un campo di vista cento volte più ampio, che i telescopi precedenti non offrivano.
 deep: Il mosaico del centro della Via Lattea, composto da 28 campi di vista, mostra circa 300 milioni di stelle, nebulose planetarie e possibili oggetti di Herbig-Haro, cioè regioni di gas rese luminose dai getti di materia espulsi da stelle in formazione. Un'immagine così vasta e così dettagliata in un solo insieme permette di studiare intere regioni del cielo invece di singoli oggetti.
 image_subjects:
@@ -41,4 +41,4 @@ created: 2026-12-11T08:22:36.562Z
 
 # Di solito si sceglie tra ampiezza e nitidezza
 
-Nella maggior parte dei telescopi, puntare su un campo di vista ampio significa rinunciare alla nitidezza delle immagini, e viceversa. Il Roman Space Telescope, erede tecnologico di Hubble, combina le due caratteristiche: raggiunge una risoluzione analoga a quella di Hubble su un campo di vista cento volte più ampio. Così una porzione di cielo come la nebulosa della Carena è stata ripresa in appena nove ore, mentre con i telescopi precedenti non sarebbe bastato un mese. ==Se Hubble era come guardare dal buco della serratura, Roman è come spalancare la porta==.
+Nella maggior parte dei telescopi, puntare su un campo di vista ampio significa rinunciare alla nitidezza delle immagini, e viceversa. Il Roman Space Telescope, erede tecnologico di Hubble, combina le due caratteristiche: raggiunge una risoluzione analoga a quella di Hubble su un campo di vista cento volte più ampio. Così una porzione di cielo come la nebulosa della Carena è stata ripresa in appena nove ore, mentre con i telescopi precedenti non sarebbe bastato un mese. Come dice l'astrofisico Luigi Rolly Bedin, ==se Hubble era come guardare dal buco della serratura, Roman è come spalancare la porta==.

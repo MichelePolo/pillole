@@ -17,9 +17,9 @@ source:
 anchor: Sorvegliare vuol dire decidere prima che cosa il sistema può fare da solo
 anchor_check: exact
 quiz:
-  q: Nella fonte di Lara Conticello sulla sorveglianza dell'IA, che cosa va deciso prima ancora che il sistema operi?
+  q: Secondo Lara Conticello, che cosa va deciso prima ancora che un sistema di IA operi, per poterlo sorvegliare?
   a: Che cosa il sistema può fare da solo, perché la sorveglianza consiste anzitutto in questa decisione preventiva.
-deep: Il regolamento europeo, all'articolo 14, chiede a chi sorveglia di capire capacità e limiti del sistema, di accorgersi delle anomalie, di non fidarsi in automatico dell'esito e di poterlo disattendere o interrompere. La fonte nota che quasi tutto riguarda l'esito e il potere di intervenire, non il percorso seguito dal sistema. Per questo la sorveglianza resta possibile anche con sistemi troppo complessi da ripercorrere passo per passo.
+deep: Il regolamento europeo, all'articolo 14, chiede a chi sorveglia di capire capacità e limiti del sistema, di accorgersi delle anomalie, di non fidarsi in automatico dell'esito e di poterlo disattendere o interrompere. Conticello nota che quasi tutto riguarda l'esito e il potere di intervenire, non il percorso seguito dal sistema. Per questo la sorveglianza resta possibile anche con sistemi troppo complessi da ripercorrere passo per passo.
 image_subjects:
   - en:AI safety
   - en:AI alignment

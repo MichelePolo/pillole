@@ -2,7 +2,7 @@
 id: 1ec548-v6-04-il-ponte-puo-tradire-la-promessa
 lang: it
 kind: storia
-context: Il film L'ultimo ponte (1953), secondo Thomas Harrison
+context: Il film L'ultimo ponte (1953)
 topics:
   - cinema
   - storia

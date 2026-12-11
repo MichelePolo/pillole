@@ -20,8 +20,8 @@ anchor: Qui è possibile essere due cose nello stesso momento.
 anchor_check: exact
 quiz:
   q: Secondo Katie Kitamura nel romanzo Audizione, come si forma il significato di una performance per chi interpreta?
-  a: Nasce dalla sovrapposizione di due menti, tra l'interprete che si osserva e il controllo che cede alla libertà.
-deep: "Kitamura parla di una violenza e di una passione nel legame tra interprete e autore, e la recensione sottolinea che Catalogo ne mostra il percorso fisico, dai muscoli alla scena. La citazione non è una teoria astratta: descrive un'esperienza di chi sta sul palco e di chi guarda, il che rende il punto utile anche per chi non ha mai danzato."
+  a: "Nasce dalla sovrapposizione di due menti: chi interpreta si osserva recitare, e il significato è insieme reale e frutto delle proprie scelte e abilità."
+deep: "Kitamura parla di una violenza e di una passione nel legame tra interprete e autore, e secondo Alessandro Iachino Catalogo ne mostra il percorso fisico, dai muscoli alla scena. Catalogo, ideato da D'Agostin e Ciappina con Damien Modolo, riunisce assoli d'addio creati per lei da altri coreografi, come Silvia Gribaudi ed Emio Greco."
 image_subjects:
   - en:Katie Kitamura
   - en:Audition (novel)
@@ -46,4 +46,4 @@ created: 2026-12-11T08:22:36.537Z
 
 # Interprete e autore si fondono nel gesto
 
-Il romanzo Audizione di Katie Kitamura descrive il rapporto tra un'interprete e un autore come una sovrapposizione di due menti. Chi interpreta si osserva mentre recita e ascolta la propria voce, e il significato che nasce è insieme reale e prevedibile, frutto della tecnica e delle scelte fatte. Il controllo cede poi alla libertà. Questa dinamica è la stessa che lo spettacolo Catalogo mostra nel passaggio di una coreografia nel corpo di una danzatrice.
+Il romanzo Audizione di Katie Kitamura descrive il rapporto tra un'interprete e un autore come una sovrapposizione di due menti. Chi interpreta si osserva mentre recita e ascolta la propria voce, e il significato che nasce è insieme reale e prevedibile, frutto della tecnica e delle scelte fatte. È, scrive Kitamura, il risultato di un «controllo che si arrende alla libertà». Questa dinamica è la stessa che lo spettacolo Catalogo mostra nel passaggio di una coreografia nel corpo di una danzatrice.

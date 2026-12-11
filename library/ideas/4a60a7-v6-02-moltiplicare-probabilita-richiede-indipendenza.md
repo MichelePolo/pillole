@@ -13,7 +13,7 @@ source:
   id: 4a60a7cca30b
   lang: en
   title: Legal Probabilism
-  author: Bello, Marcello
+  author: Rafal Urbaniak, Marcello Di Bello
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/legal-probabilism/
 anchor: The Court pointed out the mistake of assuming that multiplying the probabilities of each feature would give the probability of their joint occurrence.
@@ -25,17 +25,7 @@ deep: Il caso mostra come un numero impressionante possa nascondere un'ipotesi n
 image_subjects:
   - en:People v. Collins
   - en:Independence (probability theory)
-image:
-  key: 6d1c01dcd04ebb657848e336.webp
-  w: 800
-  h: 400
-  credit: Ainali
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg
-  article: en:Independence (probability theory)
-  subject: Schema della deviazione standard
-  bg: "#ffffff"
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.518Z

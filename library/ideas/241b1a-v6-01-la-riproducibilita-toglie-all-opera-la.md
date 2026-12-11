@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Walter Benjamin, che cosa accade all'opera d'arte quando viene riprodotta in massa con fotografia e cinema?
   a: Perde la sua aura, cioè il suo qui ed ora legato al rito, e resta soltanto il suo valore espositivo.
-deep: "La tesi di Benjamin è del 1936 e nasce dal confronto con la fotografia e il cinema delle sue epoche. Il punto non è un rimpianto nostalgico: la perdita dell'aura è anche una liberazione dal rito, che rende l'arte accessibile a più persone. Il problema emerge quando la visibilità diventa il solo criterio di valore, perché allora ciò che non si mostra bene scompare dal discorso pubblico."
+deep: "La tesi di Benjamin è del 1936 e nasce dal confronto con la fotografia e il cinema della sua epoca. Il punto non è un rimpianto nostalgico: la perdita dell'aura è anche una liberazione dal rito, che rende l'arte accessibile a più persone. Il problema emerge quando la visibilità diventa il solo criterio di valore, perché allora ciò che non si mostra bene scompare dal discorso pubblico."
 image_subjects:
   - it:Walter Benjamin
   - en:Walter Benjamin

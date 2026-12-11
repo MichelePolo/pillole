@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Aristotele, perché un essere umano che vive fuori dalla comunità non è più pienamente umano?
   a: Perché l'umano esiste essenzialmente nelle relazioni sociali e politiche con gli altri esseri umani, quindi chi vive fuori dalla comunità per natura è una bestia o un dio.
-deep: "Il ragionamento poggia sulla distinzione tra vivere da soli per natura e vivere da soli per caso. Aristotele parla di chi vive fuori dalla comunità per natura, non per una circostanza accidentale come un naufragio o un esilio. La tesi è quindi più forte di quanto sembri: l'isolamento non è una scelta personale che l'individuo potrebbe compiere, ma una condizione che lo colloca fuori dall'umano."
+deep: "Il ragionamento poggia sulla distinzione tra vivere da soli per natura e vivere da soli per caso. Aristotele parla di chi vive fuori dalla comunità per natura, non per una circostanza accidentale. Cimatti nota anche che l'esempio dell'animale solitario va preso con cautela: l'orso non lo è mai del tutto, perché nella stagione degli amori deve cercare i suoi simili. E la relazione più importante, quella del linguaggio, è a sua volta un ponte tra pensiero ed espressione."
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.524Z

@@ -26,16 +26,7 @@ image_subjects:
   - en:Paul Virilio
   - it:Paul Virilio
   - en:Chronoscopy
-image:
-  key: f2a4a3b046e913fe75ac85f6.webp
-  w: 800
-  h: 600
-  credit: Gerardus
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Virilio_Groningen.JPG
-  article: it:Paul Virilio
-  subject: Stadsmarkering S10 di Paul Virilio
-  subject_by: model
+image_miss: "tolta in revisione: immagine poco pertinente o poco leggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.547Z
@@ -43,4 +34,4 @@ created: 2026-12-11T08:22:36.547Z
 
 # Il tempo degli schermi è solo presente
 
-Il filosofo Paul Virilio chiama tempo cronoscopico un tempo istantaneo basato sul presente, senza senso storico, che si impone su quello cronologico e su quello biologico dei cicli sonno-veglia. Lo si vede quando più scrolliamo più contenuti appaiono, o quando una serie parte in automatico al termine di un episodio. Guardiola nota che il confine tra gesti appresi e tempo biologico socializzato diventa sempre più difficile da distinguere.
+Il filosofo Paul Virilio chiama tempo cronoscopico un tempo istantaneo basato sul presente, senza senso storico, che si impone su quello cronologico e su quello biologico dei cicli sonno-veglia. Lo si vede quando più scrolliamo più contenuti appaiono, o quando una serie parte in automatico al termine di un episodio. Guardiola nota che gesti appresi e tempo biologico socializzato diventano sempre più difficili da distinguere.

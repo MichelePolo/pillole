@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nei paesaggi di alberi di Klimt, perché il cielo non compare mai?
   a: Il cielo è solo suggerito da piccole fessure nella parte alta dei dipinti, perché l'interesse di Klimt è l'ornamento e il ritmo più che la veduta naturale.
-deep: La scelta non è isolata. Nel Parco di Kammer, del 1910 circa, conservato al Museum of Modern Art di New York, solo i tronchi nella parte bassa lasciano intuire che il mosaico verde sopra rappresenti le chiome. Klimt, a differenza della rigidezza di Signac e Seurat, aggiunge profondità con tratti di pennello verticali.
+deep: La scelta non è isolata. Nel Parco di Kammer, del 1910 circa, conservato al Museum of Modern Art di New York, solo i tronchi nella parte bassa lasciano intuire che il mosaico verde sopra rappresenti le chiome. Rispetto alle tele di Signac e Seurat manca ogni rigidità, e Klimt aggiunge profondità con tratti di pennello verticali.
 image_subjects:
   - it:Gustav Klimt
   - en:Gustav Klimt

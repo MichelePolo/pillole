@@ -2,7 +2,7 @@
 id: 721234-v6-02-la-mente-include-le-relazioni-non
 lang: it
 kind: concetto
-context: Gregory Bateson, Verso un'ecologia della mente
+context: Gregory Bateson, Verso un'ecologia della mente e Mente e natura
 topics:
   - filosofia
   - psicologia
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Per Gregory Bateson, nel libro Verso un'ecologia della mente, dove si colloca la mente?
   a: La mente non è solo il pensiero umano ma il sistema di relazioni di cui l'individuo fa parte, che include organismo e ambiente.
-deep: "Bateson non la presenta come una dottrina mistica: riprende l'antica corrispondenza tra microcosmo e macrocosmo e la toglie dallo sfondo metafisico. Lo stesso tipo di relazione si ripete a scale diverse, dalla foglia all'ecosistema, dal corpo alla società. Questa idea di 'isomorfismo di processi' è un'ipotesi epistemologica, non un fatto verificato nei dettagli."
+deep: "Bateson non presenta questa idea come una dottrina mistica: riprende l'antica corrispondenza tra microcosmo e macrocosmo e la toglie dallo sfondo metafisico. Lo stesso tipo di relazione si ripete a scale diverse, dalla foglia all'ecosistema, dal corpo alla società. Bateson chiama questo principio 'isomorfismo di processi', e Pedace lo legge come una versione laica della tradizione che va da Paracelso a Goethe."
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.569Z

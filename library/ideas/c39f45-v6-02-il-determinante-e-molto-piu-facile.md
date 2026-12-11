@@ -2,7 +2,7 @@
 id: c39f45-v6-02-il-determinante-e-molto-piu-facile
 lang: it
 kind: dato
-context: Eliminazione gaussiana e costo di calcolo
+context: Determinante e permanente, il costo di calcolo
 topics:
   - matematica
 subtopics:
@@ -11,7 +11,7 @@ source:
   id: c39f45be46e8
   lang: en
   title: Determinant, Permanent, Immanant
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/
 anchor: The determinant can be computed in O(n³) time using Gaussian elimination with partial pivoting.

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel corto It Isn't So di Fabrizio Paterniti Martello, perché il mockumentary non offre una verità chiara da registrare?
   a: Perché ogni scena è un'ipotesi parziale e il titolo nega l'assunto del film, lasciando la questione aperta allo spettatore.
-deep: "Nel corto il narratore recita le sue riflessioni con un tono salmodiante, quasi ipnotico, mentre le immagini non chiariscono mai che cosa accada. La voce appartiene con ogni probabilità all'amico Lewis, non al protagonista che vediamo: lo spettatore è indotto a identificarli e poi deve ricredersi. Il meccanismo funziona come obiezione alla narrazione documentaria, che di solito promette un punto di vista affidabile."
+deep: "Nel corto il narratore recita le sue riflessioni con un tono salmodiante, quasi ipnotico, mentre le immagini non chiariscono mai che cosa accada. La voce appartiene a un amico d'infanzia di Lewis, mentre l'uomo che vediamo è con ogni probabilità Lewis stesso: lo spettatore è indotto a identificarli e poi deve ricredersi. Il meccanismo funziona come obiezione alla narrazione documentaria, che di solito promette un punto di vista affidabile."
 image_subjects:
   - en:Mockumentary
   - it:Falso documentario

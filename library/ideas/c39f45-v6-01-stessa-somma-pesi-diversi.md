@@ -11,7 +11,7 @@ source:
   id: c39f45be46e8
   lang: en
   title: Determinant, Permanent, Immanant
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/
 anchor: If you simply sum the elements of P without multiplying by anything, the result is the permanent of M.
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel determinante e nel permanente di una matrice, che cosa distingue i due calcoli, pur partendo dagli stessi prodotti?
   a: "Il peso di ciascun prodotto: il segno della permutazione per il determinante, nessun peso (costante 1) per il permanente."
-deep: "Nella fonte la differenza è espressa come scelta della funzione χ(σ) che pesa ogni prodotto: per il determinante è la funzione che manda σ nel suo segno, per il permanente è la costante χ(σ) = 1. Questo mostra che entrambi sono casi particolari di una famiglia più ampia, gli immanenti, ottenuta cambiando soltanto quel peso."
+deep: "John D. Cook esprime la differenza come scelta di una funzione χ(σ) che pesa ogni prodotto: per il determinante è la funzione che manda σ nel suo segno, per il permanente è la costante χ(σ) = 1. Questo mostra che entrambi sono casi particolari di una famiglia più ampia, gli immanenti, ottenuta cambiando soltanto quel peso."
 image_subjects:
   - it:Determinante
   - en:Determinant

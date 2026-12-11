@@ -41,6 +41,6 @@ model: claude-haiku-5-5
 created: 2026-12-11T08:22:36.548Z
 ---
 
-# La distanza dagli altri rende virtuale la loro morte
+# Nella sorveglianza a distanza, il virtuale è l'altro
 
-Guardiola analizza il Virtual neighborhood border watch program, un sistema di sorveglianza partecipativa in cui tra il 2006 e il 2014 chiunque poteva guardare il confine tra Messico e Stati Uniti attraverso una webcam accesa sempre. Il programma si definiva comunità virtuale, ma il punto rivelatore è un altro: a essere virtuale è l'altro, il migrante, il corpo che non conta, con cui si gioca a fare lo sceriffo. Se l'altro diventa un'immagine, anche la sua morte perde peso.
+Guardiola analizza il Virtual neighborhood border watch program, un sistema di sorveglianza partecipativa in cui tra il 2006 e il 2014 chiunque poteva guardare il confine tra Messico e Stati Uniti attraverso una webcam accesa sempre. Il programma si definiva comunità virtuale, ma il punto rivelatore è un altro: a essere virtuale è l'altro, il migrante, il corpo che non conta, con cui si gioca a fare lo sceriffo. Per Guardiola, quando l'altro diventa virtuale, anche la sua morte lo diventa.

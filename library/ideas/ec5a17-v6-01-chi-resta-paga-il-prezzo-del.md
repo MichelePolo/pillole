@@ -9,7 +9,7 @@ subtopics:
   - ascolto-interpretazione
 source:
   id: ec5a179cb89f
-  lang: it
+  lang: en
   title: Ida Moberg’s Buddha Opera Asiens ljus Reaches the Stage
   author: Ville Salonen
   site: interlude.hk

@@ -2,7 +2,7 @@
 id: 50c6fb-v6-01-un-addio-puo-essere-un-atto
 lang: it
 kind: concetto
-context: Catalogo di Marco D'Agostin, sulla danza d'addio
+context: Catalogo, l'addio di Marta Ciappina
 topics:
   - arte
   - filosofia
@@ -19,9 +19,9 @@ source:
 anchor: Un addio è anche un atto politico ed etico, ci ricorda Catalogo.
 anchor_check: exact
 quiz:
-  q: Nello spettacolo Catalogo di Marco D'Agostin, in che senso l'addio della danzatrice Marta Ciappina viene presentato come qualcosa di più di una scelta personale?
+  q: Nello spettacolo Catalogo, ideato da Marco D'Agostin e Marta Ciappina, in che senso l'addio della danzatrice viene presentato come qualcosa di più di una scelta personale?
   a: Perché cede spazio ad altri artisti e ha un valore politico ed etico per la comunità della danza.
-deep: La recensione ricorda che Marta Ciappina ha vinto il premio Ubu per Gli anni proprio pochi giorni prima della data in cui racconta la sua decisione. Il gesto di cedere il palco arriva quindi nel momento del massimo riconoscimento, non in una fase di declino, e questo rende la scelta meno ovvia di quanto sembri.
+deep: Marta Ciappina ha vinto il premio Ubu per Gli anni il giorno prima della data in cui, nello spettacolo, racconta la sua decisione. Il gesto di cedere il palco arriva quindi nel momento del massimo riconoscimento, non in una fase di declino, e questo rende la scelta meno ovvia di quanto sembri.
 image_subjects:
   - en:Contemporary dance
   - it:Danza contemporanea

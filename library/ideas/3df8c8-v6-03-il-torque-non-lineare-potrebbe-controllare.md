@@ -2,7 +2,7 @@
 id: 3df8c8-v6-03-il-torque-non-lineare-potrebbe-controllare
 lang: it
 kind: concetto
-context: Lo studio sul torque non lineare di Néel
+context: Il torque non lineare di Néel
 topics:
   - fisica
 subtopics:
@@ -31,4 +31,4 @@ created: 2026-12-11T08:22:36.584Z
 
 # Il torque non lineare potrebbe controllare gli altermagneti
 
-I ricercatori propongono un nuovo meccanismo: il torque non lineare di Néel. Invece di crescere in proporzione al campo elettrico applicato, l'effetto scala con il quadrato di quel campo. Con analisi di simmetria e calcoli quantistici mostrano che può esistere in un'ampia classe di antiferromagneti, inclusi quelli centrosimmetrici e gli altermagneti, dove i torque convenzionali sono vietati. ==Nei calcoli su materiali reali l'effetto potrebbe essere abbastanza forte da invertire l'ordine magnetico==, soprattutto nel MnBi₂Te₄ drogato.
+Jin Cao e colleghi propongono un nuovo meccanismo: il torque non lineare di Néel. Invece di crescere in proporzione al campo elettrico applicato, l'effetto scala con il quadrato di quel campo. Con analisi di simmetria e calcoli quantistici mostrano che può esistere in un'ampia classe di antiferromagneti, inclusi quelli centrosimmetrici e gli altermagneti, dove i torque convenzionali sono vietati. ==Nei calcoli su materiali reali l'effetto potrebbe essere abbastanza forte da invertire l'ordine magnetico==, soprattutto nel MnBi₂Te₄ drogato.

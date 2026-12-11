@@ -13,7 +13,7 @@ source:
   id: ebceb3ff45e5
   lang: en
   title: Teleological Theories of Mental Content
-  author: Neander, Karen
+  author: Peter Schulte, Karen Neander
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/content-teleological/
 anchor: the representations of this set must correspond to certain other (usually external) states in a systematic way

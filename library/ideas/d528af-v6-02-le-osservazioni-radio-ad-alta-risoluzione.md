@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché osservare la stessa regione del cielo a frequenze radio diverse aiuta a distinguere due sorgenti sovrapposte?
   a: Perché emissioni di natura diversa, come quella non termica di un resto di supernova e quella termica di una regione HII, hanno spettri diversi, quindi cambiano in modo distinguibile con la frequenza.
-deep: L'indice spettrale descrive come cambia l'intensità dell'emissione con la frequenza. Emissione non termica, tipica dei resti di supernova, e emissione termica, tipica delle regioni HII, hanno spettri diversi, quindi osservarle a più frequenze permette di distinguerle. La sensibilità delle nuove survey è ciò che rende possibile questa separazione.
+deep: L'indice spettrale descrive come cambia l'intensità dell'emissione con la frequenza. Emissione non termica, tipica dei resti di supernova, ed emissione termica, tipica delle regioni HII, hanno spettri diversi, quindi osservarle a più frequenze permette di distinguerle. La sensibilità delle nuove survey è ciò che rende possibile questa separazione.
 image_subjects:
   - en:Australian Square Kilometre Array Pathfinder
   - it:Via Lattea

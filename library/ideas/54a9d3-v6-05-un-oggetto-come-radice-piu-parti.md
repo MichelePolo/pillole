@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel Deformable Parts Model, che ruolo hanno il filtro radice e i costi di deformazione nel punteggio di un oggetto?
   a: Il filtro radice individua l'area dell'oggetto, e i costi di deformazione penalizzano le parti che si spostano dalla posizione ideale.
-deep: Il modello usa HOG o caratteristiche simili come base per i punteggi, e l'addestramento sfrutta un SVM latente, perché la posizione delle parti non è annotata. Il punto debole è il costo della ricerca delle parti in ogni posizione e scala. Gli autori hanno poi mostrato, con Girshick e colleghi nel 2015, che il modello si può riscrivere come una CNN.
+deep: Il modello usa HOG o caratteristiche simili come base per i punteggi, e l'addestramento sfrutta una SVM latente (macchina a vettori di supporto), perché la posizione delle parti non è annotata. Il punto debole è il costo della ricerca delle parti in ogni posizione e scala. Nel 2015 Girshick e colleghi hanno poi mostrato che il modello si può riscrivere come una rete convoluzionale.
 image_subjects:
   - en:Deformable part model
   - en:Object detection
