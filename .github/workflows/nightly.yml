@@ -16,7 +16,7 @@ on:
     inputs:
       max:
         description: Articoli nuovi per feed
-        default: '3'
+        default: '2'
 
 permissions:
   contents: write
@@ -89,7 +89,7 @@ jobs:
 
       - name: Feed
         env:
-          MAX: ${{ inputs.max || '3' }}
+          MAX: ${{ inputs.max || '2' }}
         run: |
           if ! [[ "$MAX" =~ ^[1-9][0-9]?$ ]]; then echo "max deve essere un numero da 1 a 99"; exit 1; fi
           # I titoli vengono da pagine web: mentre girano, il runner ignora i comandi "::…::".

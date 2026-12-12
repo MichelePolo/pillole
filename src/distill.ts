@@ -4,7 +4,7 @@ import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { makeAnchorChecker } from './anchor.js';
 import { dedupIdeas } from './dedup.js';
-import { COMPATIBLE_PROMPT_VERSIONS, LIBRARY_DIR, MAX_OUTPUT_TOKENS, MODEL, PROMPT_VERSION, RUNS_FILE, costUsd } from './config.js';
+import { COMPATIBLE_PROMPT_VERSIONS, DISTILL_MODEL, LIBRARY_DIR, MAX_OUTPUT_TOKENS, MODEL, PROMPT_VERSION, RUNS_FILE, costUsd } from './config.js';
 import { loadSource, saveSource, type Source } from './extract.js';
 import { writeIdea } from './markdown.js';
 import { buildUserMessage, SYSTEM_PROMPT } from './prompt.js';
@@ -22,7 +22,7 @@ Opzioni:
   --think     abilita il thinking adattivo (più lento e costoso, a volte più accurato)
   --no-dedup  non controlla i duplicati delle idee nuove (vedi npm run dedup)
   --batch     usa l'API batch: costa la metà, ma la risposta arriva in minuti o ore (job notturno)
-  --model X   modello da usare (predefinito: ${MODEL})
+  --model X   modello che distilla (predefinito: ${DISTILL_MODEL}; i duplicati li controlla ${MODEL})
   --help      mostra questo aiuto`;
 
 const { values, positionals } = parseArgs({
@@ -34,7 +34,7 @@ const { values, positionals } = parseArgs({
     think: { type: 'boolean', default: false },
     'no-dedup': { type: 'boolean', default: false },
     batch: { type: 'boolean', default: false },
-    model: { type: 'string', default: MODEL },
+    model: { type: 'string', default: DISTILL_MODEL },
     help: { type: 'boolean', default: false },
   },
 });
@@ -77,7 +77,8 @@ function requestFor(source: Source): Anthropic.MessageCreateParamsNonStreaming {
   return {
     model,
     max_tokens: MAX_OUTPUT_TOKENS,
-    system: SYSTEM_PROMPT,
+    // Il prompt di sistema (regole ed esempi) è uguale per ogni fonte: in cache costa molto meno.
+    system: [{ type: 'text', text: SYSTEM_PROMPT, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: buildUserMessage(source) }],
     output_config: { format: { type: 'json_schema', schema: OUTPUT_JSON_SCHEMA as unknown as Record<string, unknown> } },
     ...(values.think ? { thinking: { type: 'adaptive' as const } } : {}),
@@ -253,7 +254,8 @@ async function main(): Promise<void> {
   let duplicates = 0;
   if (!values['dry-run'] && !values['no-dedup'] && fresh.size > 0) {
     try {
-      const d = await dedupIdeas(client, model, fresh);
+      // I duplicati li giudica il modello dei compiti brevi: basta e costa molto meno.
+      const d = await dedupIdeas(client, MODEL, fresh);
       duplicates = d.duplicates;
       totals.inTok += d.inTok;
       totals.outTok += d.outTok;

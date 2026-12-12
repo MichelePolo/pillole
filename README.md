@@ -25,7 +25,7 @@ cp .env.example .env    # poi inserisci ANTHROPIC_API_KEY
    ```bash
    npm run distill
    ```
-   Alla fine del giro `distill` controlla i duplicati delle idee nuove: per ognuna gli embedding scelgono le 5 idee più vicine in biblioteca (più le sorelle della stessa fonte) e Haiku giudica se ripete la stessa affermazione. I duplicati finiscono in `library/reviews.jsonl` come scartati in automatico (`"by": "auto"`) e non arrivano alla revisione. Costa circa un decimo di centesimo per fonte. Il controllo è prudente: rifatto sulle 95 idee v3 trova 2 dei 4 duplicati scartati a mano e non scarta nessuna idea tenuta. `--no-dedup` lo salta; `npm run dedup` lo rilancia sulle idee non ancora riviste.
+   Alla fine del giro `distill` controlla i duplicati delle idee nuove: per ognuna gli embedding scelgono le 5 idee più vicine in biblioteca (più le sorelle della stessa fonte) e Haiku (non Sonnet, che distilla: basta e costa un ventesimo) giudica se ripete la stessa affermazione. I duplicati finiscono in `library/reviews.jsonl` come scartati in automatico (`"by": "auto"`) e non arrivano alla revisione. Costa circa un decimo di centesimo per fonte. Il controllo è prudente: rifatto sulle 95 idee v3 trova 2 dei 4 duplicati scartati a mano e non scarta nessuna idea tenuta. `--no-dedup` lo salta; `npm run dedup` lo rilancia sulle idee non ancora riviste.
 4. Rivedi ogni idea dal terminale: `k` la tieni, `d` la scarti indicando il motivo, `s` la salti, `q` esci.
    ```bash
    npm run review
@@ -51,9 +51,9 @@ cp .env.example .env    # poi inserisci ANTHROPIC_API_KEY
 | vago | Non si capisce cosa sostiene | 1 e 3: un solo concetto, titolo come affermazione |
 | banale | Lo sapevi già | 8: meno idee, niente ovvio |
 | effimero | È una notizia, non un'idea | 7: filtro di durata |
-| infedele | Non dice ciò che dice la fonte | 5, 6 e 13; prova anche `--think` o `--model claude-sonnet-5-5` |
+| infedele | Non dice ciò che dice la fonte | 5, 6 e 13; prova anche `--think` |
 | duplicato | Ripete un'altra idea | 8; quelli evidenti li scarta già il controllo automatico dopo `distill` |
-| forma | Lunghezza, lingua o stile sbagliati | 2, 3 e 4 |
+| forma | Lunghezza, lingua o stile sbagliati | 2, 3, 4 e 4c (registro per tema) |
 
 ## Cosa produce
 
@@ -74,7 +74,9 @@ Il corpo può contenere `==evidenziazioni==`, che mdlib-pure renderizza con il p
 
 ## Costi
 
-La chiamata sincrona a Claude Haiku 5.5 costa 0,10 $ per milione di token in ingresso e 0,50 $ in uscita, per prompt fino a 100.000 token. Una voce lunga della Stanford Encyclopedia of Philosophy sono circa 34.000 token, cioè meno di mezzo centesimo; 10 articoli costano pochi centesimi. Il costo reale di ogni chiamata finisce in `runs.jsonl`. Il job notturno usa l'API batch, che costa la metà.
+Le idee le distilla Claude Sonnet 5.5 (`DISTILL_MODEL` in `src/config.ts`, o la variabile `PILLOLE_DISTILL_MODEL`): la chiamata sincrona costa 2 $ per milione di token in ingresso e 10 $ in uscita. Una voce lunga della Stanford Encyclopedia of Philosophy sono circa 34.000 token, cioè circa 10 centesimi con le idee in uscita; un articolo di rivista ne costa circa 6. Il prompt di sistema (regole ed esempi di stile) è uguale per ogni fonte e va in cache. Il controllo dei duplicati, le immagini e i box di approfondimento usano Claude Haiku 5.5 (`MODEL`, o `PILLOLE_MODEL`), a 0,10 $ e 0,50 $ per milione. Il costo reale di ogni chiamata finisce in `runs.jsonl`. Il job notturno usa l'API batch, che costa la metà.
+
+Perché Sonnet: a dicembre 2026, con il prompt `v7` (un registro per tema), un confronto alla cieca sulle stesse 14 fonti ha dato a Sonnet il registro migliore in 12 casi su 13 contro Haiku `v6`, con 1 errore grave contro 10. Con Haiku, invece, il prompt `v7` cambiava poco il registro.
 
 ## Note di sicurezza
 
@@ -109,14 +111,14 @@ Il workflow usa il secret `CLOUDFLARE_API_TOKEN` (token con il modello *Edit Clo
 
 Ogni notte GitHub Actions (workflow `nightly`, alle 3:17 italiane) porta idee nuove dai feed di `feeds.txt`:
 
-1. `npm run feeds` sceglie per ogni feed fino a 3 articoli nuovi, i più recenti (meno se la riga del feed ha `max=N`: i feed di AI e tecnologia ne portano uno, per bilanciare i temi). Esclude video, podcast e articoli già in biblioteca. Li segna come visti in `library/feeds.json`.
+1. `npm run feeds` sceglie per ogni feed fino a 2 articoli nuovi, i più recenti (meno se la riga del feed ha `max=N`: i feed di AI e tecnologia ne portano uno, per bilanciare i temi). Esclude video, podcast e articoli già in biblioteca. Li segna come visti in `library/feeds.json`.
 2. `npm run distill -- --batch` li distilla con l'[API batch](https://platform.claude.com/docs/en/build-with-claude/batch-processing), a metà prezzo: la risposta arriva in qualche minuto, al massimo in 5 ore. Alla fine calcola gli embedding e scarta i duplicati.
 3. Il job apre una PR `chore: idee della notte del …` con le idee nuove e il registro del giro.
 
 Per rivedere le idee: `git switch chore/notte-…`, poi `npm run review`, poi commit e push. Il push fa partire la CI, che nelle PR aperte dal bot non parte da sola. Poi unisci la PR e pubblica (*Actions → deploy → Run workflow*). Se la PR della notte è ancora aperta, il giro successivo non si salta: lavora sul suo ramo (con dentro `main`) e aggiunge lì le idee nuove, con il registro in un commento. Così nessun articolo si perde e gli stessi articoli non vengono scelti due volte; prima di rivedere basta un `git pull` sul ramo. Se nel frattempo arriva una revisione, il job la unisce prima di spingere (`reviews.jsonl` si unisce per righe, vedi `.gitattributes`).
 
 - **A mano**: *Actions → nightly → Run workflow*, anche con meno articoli per feed. In locale si fa lo stesso con `npm run feeds -- --out coda.txt` e poi `npm run distill -- --batch coda.txt`.
-- **Costi**: ogni articolo costa circa 0,002 $ con il batch, più circa 0,001 $ di controllo dei duplicati. Con 21 feed e 3 articoli ciascuno, il primo giro costa circa 0,20 $; poi i feed portano solo gli articoli nuovi.
+- **Costi**: ogni articolo costa circa 0,03 $ con il batch, più circa 0,001 $ di controllo dei duplicati. Un giro pieno (34 feed, al massimo 2 articoli ciascuno, 1 per i feed con `max=1`) sono circa 59 articoli, cioè meno di 2 $; di solito i feed portano meno articoli nuovi e una notte costa fra 0,50 $ e 1,50 $.
 - **Secret**: `ANTHROPIC_API_KEY` nelle impostazioni del repository.
 - **Fonti che rifiutano i lettori automatici**: con un 403 o una pagina anti-bot (testo sotto i 1.500 caratteri) l'articolo si salta e resta visto. Prima di aggiungere un feed, prova un suo articolo con `npm run distill -- --dry-run URL`.
 - **PDF**: `distill` legge anche i PDF, da URL o da file. Il titolo viene dai metadati oppure dal primo blocco di testo della prima pagina.
