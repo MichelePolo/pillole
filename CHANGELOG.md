@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.13](https://github.com/MichelePolo/pillole/compare/v0.2.12...v0.2.13) (2026-12-12)
+
+
+### Bug Fixes
+
+* **distill:** prompt v8, ogni scheda spiega da sé i termini e non chiude a effetto ([#133](https://github.com/MichelePolo/pillole/issues/133)) ([efd1cc1](https://github.com/MichelePolo/pillole/commit/efd1cc11774603aab0f5ac3c60a53b6c48d0de89))
+
 ## [0.2.12](https://github.com/MichelePolo/pillole/compare/v0.2.11...v0.2.12) (2026-12-12)
 
 
