@@ -18,14 +18,15 @@ export const OUTPUT_JSON_SCHEMA = {
       items: {
         type: 'object',
         properties: {
+          // Prima dei testi: il modello genera i campi in quest'ordine, e il primo tema decide il registro (regola 4c).
+          topics: { type: 'array', items: { type: 'string', enum: [...TOPICS] }, description: 'Il primo tema decide il registro di corpo e deep' },
+          subtopics: { type: 'array', items: { type: 'string', enum: [...ALL_SUBTOPICS] } },
           context: { type: 'string', description: "Occhiello di 2-7 parole: il soggetto concreto dell'idea (opera, persona, studio, sistema, luogo)" },
           title: { type: 'string', description: 'Affermazione in italiano di massimo 8 parole' },
           body: { type: 'string', description: 'Prosa in italiano di 60-120 parole, un solo concetto' },
           deep: { type: 'string', description: "«In profondità»: 40-70 parole dalla fonte che il corpo non dice (esempio, meccanismo, limite)" },
           kind: { type: 'string', enum: [...KINDS] },
           anchor: { type: 'string', description: 'Frase copiata alla lettera dalla fonte, nella sua lingua originale, 5-25 parole' },
-          topics: { type: 'array', items: { type: 'string', enum: [...TOPICS] } },
-          subtopics: { type: 'array', items: { type: 'string', enum: [...ALL_SUBTOPICS] } },
           quiz_question: { type: 'string' },
           quiz_answer: { type: 'string' },
         },

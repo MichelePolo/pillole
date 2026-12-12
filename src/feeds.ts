@@ -12,7 +12,8 @@ import { LIBRARY_DIR } from './config.js';
 import { loadIdeas } from './markdown.js';
 import { oneLine } from './sanitize.js';
 
-export const ARTICLES_PER_FEED = 3;
+// Due articoli: con Sonnet ogni fonte costa circa dieci volte più che con Haiku.
+export const ARTICLES_PER_FEED = 2;
 const FEEDS_FILE = 'feeds.txt';
 const STATE_FILE = path.join(LIBRARY_DIR, 'feeds.json');
 // Basta ricordare gli ultimi link di ogni feed: i feed mostrano al più qualche centinaio di voci.
