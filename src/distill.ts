@@ -136,12 +136,17 @@ async function distillBatch(client: Anthropic, sources: Source[], totals: RunTot
 async function handleMessage(source: Source, message: Anthropic.Message, totals: RunTotals, fresh: Set<string>, priceFactor: number): Promise<void> {
   const inTok = message.usage.input_tokens;
   const outTok = message.usage.output_tokens;
-  const usd = costUsd(model, inTok, outTok) * priceFactor;
-  totals.inTok += inTok;
+  // Il prompt di sistema va in cache: questi token non sono in input_tokens ma si pagano.
+  const cache = { write: message.usage.cache_creation_input_tokens ?? 0, read: message.usage.cache_read_input_tokens ?? 0 };
+  const usd = costUsd(model, inTok, outTok, cache) * priceFactor;
+  totals.inTok += inTok + cache.write + cache.read;
   totals.outTok += outTok;
   totals.usd += Number.isNaN(usd) ? 0 : usd;
 
-  const log = { at: new Date().toISOString(), source: source.id, title: source.title, model, prompt_version: PROMPT_VERSION, ...(priceFactor !== 1 ? { batch: true } : {}), stop_reason: message.stop_reason, input_tokens: inTok, output_tokens: outTok, usd };
+  const log = {
+    at: new Date().toISOString(), source: source.id, title: source.title, model, prompt_version: PROMPT_VERSION, ...(priceFactor !== 1 ? { batch: true } : {}), stop_reason: message.stop_reason,
+    input_tokens: inTok, output_tokens: outTok, ...(cache.write ? { cache_write_tokens: cache.write } : {}), ...(cache.read ? { cache_read_tokens: cache.read } : {}), usd,
+  };
 
   if (message.stop_reason === 'refusal') {
     // Haiku 5.5 ha classificatori di sicurezza senza fallback lato server: la fonte va saltata o rivista a mano.
@@ -181,7 +186,8 @@ async function handleMessage(source: Source, message: Anthropic.Message, totals:
   await appendFile(RUNS_FILE, JSON.stringify({ ...log, verdict: parsed.verdict, ideas: written }) + '\n');
 
   const verdict = parsed.verdict === 'no_durable_ideas' ? 'niente di durevole' : `${written} idee`;
-  console.log(`  → ${verdict} · ${inTok} token in, ${outTok} out · ${usd.toFixed(5)} $`);
+  const cached = cache.read ? ` (+${cache.read} dalla cache)` : cache.write ? ` (+${cache.write} in cache)` : '';
+  console.log(`  → ${verdict} · ${inTok} token in${cached}, ${outTok} out · ${usd.toFixed(5)} $`);
 }
 
 async function main(): Promise<void> {

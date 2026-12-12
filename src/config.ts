@@ -61,9 +61,18 @@ export const PRICES: Record<string, Pricing> = {
   'claude-sonnet-5-5': { short: { in: 2, out: 10 } },
 };
 
-export function costUsd(model: string, inputTokens: number, outputTokens: number): number {
+// I token del prompt in cache (cache_control: il prompt di sistema di distill) non sono in
+// input_tokens: scriverli in cache costa 1,25 volte l'ingresso, rileggerli un decimo.
+export interface CacheTokens { write: number; read: number }
+export const CACHE_WRITE_FACTOR = 1.25;
+export const CACHE_READ_FACTOR = 0.1;
+
+export function costUsd(model: string, inputTokens: number, outputTokens: number, cache: CacheTokens = { write: 0, read: 0 }): number {
   const p = PRICES[model];
   if (!p) return Number.NaN;
-  const rate = p.long && p.threshold && inputTokens > p.threshold ? p.long : p.short;
-  return (inputTokens * rate.in + outputTokens * rate.out) / 1_000_000;
+  // La soglia delle tariffe lunghe vale per tutto il prompt, cache compresa.
+  const prompt = inputTokens + cache.write + cache.read;
+  const rate = p.long && p.threshold && prompt > p.threshold ? p.long : p.short;
+  const input = inputTokens + cache.write * CACHE_WRITE_FACTOR + cache.read * CACHE_READ_FACTOR;
+  return (input * rate.in + outputTokens * rate.out) / 1_000_000;
 }
