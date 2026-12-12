@@ -1,4 +1,4 @@
-# Feed letti dal job notturno (npm run feeds): fino a 3 articoli nuovi per feed a notte.
+# Feed letti dal job notturno (npm run feeds): fino a 2 articoli nuovi per feed a notte.
 # Una riga per feed: URL [max=N] # nome (lingua). max=N abbassa il numero per quel feed: serve a
 # bilanciare i temi (a novembre 2026 AI e tecnologia erano il 43% della biblioteca, musica l'1%).
 # Le fonti singole stanno in sources.txt.

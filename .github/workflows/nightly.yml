@@ -5,18 +5,22 @@
 # La revisione si fa in locale sul ramo della PR (npm run review), poi si unisce la PR
 # e si pubblica l'app (Actions → deploy → Run workflow).
 #
+# Parte dal cron del Worker nous-api (repository nous-mobile, src/dispatch.ts), che alle 2:17 UTC
+# chiede a GitHub un workflow_dispatch: i cron di GitHub slittano di ore (l'11 dicembre 2026 il giro
+# è partito alle 18:16). Il cron qui sotto resta come riserva e si ferma se il giro di oggi è già partito.
+#
 # Serve il secret ANTHROPIC_API_KEY. Le PR aperte con GITHUB_TOKEN non fanno partire la CI:
 # i controlli richiesti girano al primo push della revisione sul ramo.
 name: nightly
 
 on:
   schedule:
-    - cron: '17 2 * * *' # 3:17 in Italia (4:17 con l'ora legale)
+    - cron: '17 4 * * *' # riserva, due ore dopo il Worker (5:17 in Italia, 6:17 con l'ora legale)
   workflow_dispatch:
     inputs:
       max:
         description: Articoli nuovi per feed
-        default: '3'
+        default: '2'
 
 permissions:
   contents: write
@@ -32,8 +36,33 @@ defaults:
     shell: bash
 
 jobs:
+  # La riserva: se oggi il giro è già partito (dal Worker o a mano), il cron di GitHub non ne fa un secondo.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Il giro di oggi è già partito?
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != schedule ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          n=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow nightly.yml --event workflow_dispatch --created ">=$(date -u +%F)" --json databaseId --jq length)
+          if [ "$n" -gt 0 ]; then
+            echo "::notice::Il giro di oggi è già partito: la riserva di GitHub si ferma qui."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   nightly:
-    if: github.ref == 'refs/heads/main'
+    needs: gate
+    if: github.ref == 'refs/heads/main' && needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     env:
@@ -89,7 +118,7 @@ jobs:
 
       - name: Feed
         env:
-          MAX: ${{ inputs.max || '3' }}
+          MAX: ${{ inputs.max || '2' }}
         run: |
           if ! [[ "$MAX" =~ ^[1-9][0-9]?$ ]]; then echo "max deve essere un numero da 1 a 99"; exit 1; fi
           # I titoli vengono da pagine web: mentre girano, il runner ignora i comandi "::…::".

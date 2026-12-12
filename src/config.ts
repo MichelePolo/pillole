@@ -4,11 +4,15 @@ import path from 'node:path';
 // Carica ANTHROPIC_API_KEY e le altre variabili da .env (Node >= 20.12).
 if (existsSync('.env')) process.loadEnvFile('.env');
 
+// Modello dei compiti brevi: controllo dei duplicati, immagini, box di approfondimento.
 export const MODEL = process.env.PILLOLE_MODEL ?? 'claude-haiku-5-5';
+// Modello che distilla le idee. Sonnet segue il registro per tema e inventa molto meno di Haiku
+// (confronto alla cieca del 12 dicembre 2026), a circa 0,03 $ per fonte con il batch.
+export const DISTILL_MODEL = process.env.PILLOLE_DISTILL_MODEL ?? 'claude-sonnet-5-5';
 
 // Cambia questa stringa ogni volta che modifichi il prompt in prompt.ts:
 // la revisione calcola il tasso di scarto separatamente per ogni versione.
-export const PROMPT_VERSION = 'v6';
+export const PROMPT_VERSION = 'v7';
 
 // Versioni le cui idee restano valide con il prompt corrente, dalla più vecchia.
 // v3 ha solo allargato il vocabolario degli argomenti: le idee v2 non vanno rifatte.
@@ -18,9 +22,11 @@ export const PROMPT_VERSION = 'v6';
 // precedenti restano valide così come sono, senza occhiello (decisione del 6 dicembre 2026).
 // v6 aggiunge «In profondità» (deep), scritto dalla fonte: le idee precedenti restano valide e
 // ricevono un «In profondità» scritto dalla sola idea con npm run deep (decisione del 7 dicembre 2026).
+// v7 scrive corpo e deep in un registro che dipende dal primo tema (scientifico, saggistico,
+// accessibile), con esempi di stile: le idee precedenti restano valide (decisione del 12 dicembre 2026).
 // build-index le pubblica (per ogni fonte, solo la versione più recente) e distill
 // non ridistilla le fonti già fatte con una di queste, se non con --force.
-export const COMPATIBLE_PROMPT_VERSIONS: readonly string[] = ['v2', 'v3', 'v4', 'v5', 'v6'];
+export const COMPATIBLE_PROMPT_VERSIONS: readonly string[] = ['v2', 'v3', 'v4', 'v5', 'v6', 'v7'];
 
 export const LIBRARY_DIR = path.resolve(process.env.PILLOLE_LIBRARY ?? 'library');
 export const IDEAS_DIR = path.join(LIBRARY_DIR, 'ideas');
