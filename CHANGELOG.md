@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.12](https://github.com/MichelePolo/pillole/compare/v0.2.11...v0.2.12) (2026-12-12)
+
+
+### Features
+
+* **distill:** registro per tema (prompt v7), Sonnet e 2 articoli per feed ([#129](https://github.com/MichelePolo/pillole/issues/129)) ([dc0dbeb](https://github.com/MichelePolo/pillole/commit/dc0dbeb713505522f8913c5db0a5663574723b88))
+
+
+### Bug Fixes
+
+* **distill:** il costo conta anche i token del prompt in cache ([#132](https://github.com/MichelePolo/pillole/issues/132)) ([04fd70f](https://github.com/MichelePolo/pillole/commit/04fd70ff5f3ef452aeb903ede9b51bebe4f0ce35))
+
 ## [0.2.11](https://github.com/MichelePolo/pillole/compare/v0.2.10...v0.2.11) (2026-12-08)
 
 
