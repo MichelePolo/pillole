@@ -18,9 +18,9 @@ source:
 anchor: It is one of the earliest examples of conceptual art.
 anchor_check: exact
 quiz:
-  q: Che cosa hanno in comune Bull's Head di Picasso e Bicycle Wheel di Duchamp?
+  q: Che cosa hanno in comune la Testa di toro di Picasso e la Ruota di bicicletta di Duchamp?
   a: Entrambe sono sculture fatte assemblando parti di bicicletta, che cambiano significato una volta unite.
-deep: "Duchamp realizzava sculture di questo tipo già prima di coniare il termine «readymade». L'originale di Bicycle Wheel, del 1913, è andato distrutto o perduto, ma l'artista rifece l'opera più volte in anni successivi: la versione del 1951 è la terza."
+deep: "Duchamp realizzava sculture di questo tipo già prima di coniare il termine «readymade» (un oggetto comune scelto ed esposto come opera). L'originale della Ruota di bicicletta, del 1913, è andato distrutto o perduto, ma l'artista rifece l'opera più volte in anni successivi: la versione del 1951 è la terza."
 image_subjects:
   - it:Marcel Duchamp
   - en:Bicycle Wheel
@@ -42,4 +42,4 @@ created: 2026-12-12T02:20:11.445Z
 
 # Pezzi di bicicletta diventano scultura e arte concettuale
 
-Nel 1942 Pablo Picasso unì una sella di bicicletta a un manubrio e ottenne Bull's Head, la testa di un toro: due oggetti trovati, disposti con cura, somigliano a tutt'altro. Marcel Duchamp fissò invece una ruota funzionante a uno sgabello di legno, in Bicycle Wheel, una delle prime opere di arte concettuale. ==Parti di bicicletta, assemblate, cambiano significato e diventano opere d'arte.==
+Nel 1942 Pablo Picasso unì una sella di bicicletta a un manubrio e ottenne Testa di toro: due oggetti trovati, disposti con cura, somigliano a tutt'altro. Marcel Duchamp fissò invece una ruota funzionante a uno sgabello di legno, in Ruota di bicicletta, una delle prime opere di arte concettuale, in cui l'idea conta più dell'abilità manuale. ==Parti di bicicletta, assemblate, cambiano significato e diventano opere d'arte.==

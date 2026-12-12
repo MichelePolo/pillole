@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel cortometraggio Per finta di Diego Fossati, perché le tre scene di gioco sono montate in modo alternato?
   a: "Perché ognuna cresce verso la sopraffazione: intrecciandole, il loro percorso inesorabile si carica di tensione fino a esplodere."
-deep: "A tenere insieme le tre linee, in apertura e in chiusura, c'è l'immagine della testa di un bambolotto che brucia: per Pomponio è l'innocenza tradita dell'infanzia che si liquefa davanti agli occhi dello spettatore. Nel litigio iniziale il punto di svolta è la frase \"sei come il papà con la mamma\", dopo la quale il giocattolo viene smembrato."
+deep: "A tenere insieme le tre linee, in apertura e in chiusura, c'è l'immagine della testa di un bambolotto che brucia: per Pomponio è l'innocenza tradita dell'infanzia che si liquefa davanti agli occhi dello spettatore. Nel gioco di obbligo o verità, alla ragazzina di origini straniere viene ordinato, tra l'altro, di cantare l'Inno di Mameli."
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v7

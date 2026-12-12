@@ -20,7 +20,7 @@ anchor: Ossigeno e metano, accompagnati da abbondante CO, sarebbero quindi un "a
 anchor_check: exact
 quiz:
   q: Nel pianeta simulato attorno a Trappist-1, che cosa indica un forte accumulo di monossido di carbonio insieme a ossigeno e metano?
-  a: Che quei gas sono stati prodotti dalla stella con la fotolisi dell'anidride carbonica, e non dalla vita.
+  a: Che a fabbricare quei gas è stata la stella e non la vita, visto che il CO nasce dalla fotolisi dell'anidride carbonica.
 deep: "Lo studio ha verificato anche il caso opposto: aggiungendo microrganismi che si nutrono di CO, il gas scompare e resta un'atmosfera ricca di ossigeno. Questo suggerisce che la vita potrebbe aumentare l'ossigeno non solo con la fotosintesi, ma anche consumando il monossido di carbonio."
 warnings:
   - corpo di 57 parole (60-120)

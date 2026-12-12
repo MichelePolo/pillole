@@ -2,7 +2,7 @@
 id: 6d3d9d-v6-03-segmentare-l-immagine-unendo-pixel-simili
 lang: it
 kind: metodo
-context: Felzenszwalb e Huttenlocher, la segmentazione grafica
+context: Felzenszwalb e Huttenlocher, la segmentazione su grafo
 topics:
   - matematica
   - tecnologia
@@ -19,22 +19,13 @@ source:
 anchor: segmenting an image into similar regions using a graph-based approach
 anchor_check: exact
 quiz:
-  q: Nella segmentazione grafica di Felzenszwalb, quando due componenti vengono unite?
-  a: Quando il peso dell'arco che le collega non supera la soglia minima di differenza interna delle due componenti.
-deep: "Il parametro k regola la dimensione delle regioni: con valori più alti si ottengono componenti più grandi. Nell'esempio della foto del 2013 la stessa tecnica con k=100 isola la chiazza calva, mentre con k=1000 le regioni diventano più grandi e grossolane. L'algoritmo è anche la fase di inizializzazione della Selective Search, che lo usa come punto di partenza per proporre regioni candidate."
+  q: Nella segmentazione su grafo di Felzenszwalb, quando due componenti vengono unite?
+  a: Quando il peso dell'arco che le collega è piccolo rispetto alle differenze interne delle due componenti.
+deep: "Il parametro k regola la dimensione delle regioni: con valori più alti si ottengono componenti più grandi. In una foto del 2013 del cestista Manu Ginobili, usata come esempio, la stessa tecnica con k=100 isola la chiazza calva, mentre con k=1000 le regioni diventano più grandi e grossolane. L'algoritmo è anche la fase di inizializzazione della Selective Search, che lo usa come punto di partenza per proporre regioni candidate."
 image_subjects:
   - en:Image segmentation
   - en:Pixel
-image:
-  key: d9972d3179d496f15b567f81.webp
-  w: 800
-  h: 1393
-  credit: Newe A, Ganslandt T
-  license: CC BY 3.0
-  page: https://commons.wikimedia.org/wiki/File:Model_of_a_segmented_femur_-_journal.pone.0079004.g005.png
-  article: en:Image segmentation
-  subject: Femore segmentato
-  subject_by: model
+image_miss: "revisione delle immagini della notte del 12 dicembre 2026: non pertinente o illeggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.779Z

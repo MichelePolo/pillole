@@ -19,20 +19,11 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Nicolò Vinci, un preordine è un segnale più forte di un interesse dichiarato?
   a: Perché chiede al cliente un impegno concreto, con denaro o con una decisione d'acquisto, invece di una semplice dichiarazione.
-deep: "Nel caso della mascherina, i preordini a circa 70 euro hanno permesso di avviare la produzione solo dopo aver visto denaro reale. Il limite è che un preordine non dice se i clienti torneranno a comprare: per questo la frequenza degli acquisti va verificata separatamente, con le prime vendite e il costo di acquisizione dei clienti."
+deep: "Nel caso della mascherina, i preordini a circa 70 euro hanno permesso di avviare la produzione solo dopo aver verificato un interesse concreto. Prima di raccoglierli aveva cercato i proprietari dello stesso modello nelle community online, verificato quanto fosse diffuso il problema e realizzato alcuni mockup: produrre la mascherina richiedeva un ordine minimo tra 50 e 600 pezzi, con il rischio di restare con centinaia di prodotti invenduti."
 image_subjects:
   - it:Preordine
   - en:Pre-order
-image:
-  key: a8ffb8345e5c69c0ad93bbe4.webp
-  w: 572
-  h: 996
-  credit: Caleb Stanford
-  license: CC0
-  page: https://commons.wikimedia.org/wiki/File:Preorder.png
-  article: en:Preorder
-  subject: Diagramma di Hasse di un preordine
-  subject_by: model
+image_miss: "revisione delle immagini della notte del 12 dicembre 2026: non pertinente o illeggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.842Z

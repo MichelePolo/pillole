@@ -17,9 +17,9 @@ source:
 anchor: It seems like picking the 12 countries is really driving the results
 anchor_check: exact
 quiz:
-  q: Nello studio su Autism sull'indice vaccinale, che cosa succede all'associazione quando si includono tutti i paesi con dati disponibili?
+  q: Nello studio della rivista Autism che confrontava calendari vaccinali e autismo in dodici paesi, che cosa succede all'associazione quando si includono tutti i paesi con dati disponibili?
   a: Scompare, il che suggerisce che la scelta dei dodici paesi determina il risultato.
-deep: "Il criterio dell'autore è legittimo in linea di principio, perché gruppi omogenei riducono il rumore, ma ha un costo: se la selezione non è dichiarata in anticipo o è decisa guardando i dati, il risultato dipende dalle scelte e non dal fenomeno. La verifica più semplice è fissare il criterio prima dell'analisi e mostrare come cambia l'effetto includendo o escludendo ciascun paese."
+deep: "Tsai definisce la scelta di soli dodici paesi un cattivo disegno dello studio. Coccia nega di averli selezionati ad arte e ricorda che i revisori avevano approvato il metodo; la direttrice della rivista ha però avviato un'indagine, giudicando il linguaggio dell'articolo indebitamente causale. Già l'anno prima l'Organizzazione mondiale della sanità aveva esaminato 36 studi senza trovare alcuna relazione tra vaccini e diagnosi di autismo."
 image_subjects:
   - en:Autism
   - en:Vaccine
@@ -40,4 +40,4 @@ created: 2026-12-11T18:19:23.744Z
 
 # Un risultato che sparisce con un campione diverso
 
-Per verificare se un risultato regge, si può ripetere l'analisi con tutti i casi disponibili invece di quelli scelti a mano. Nel caso dello studio su Autism, Alexander Tsai riferisce che l'associazione tra indice vaccinale e prevalenza dell'autismo scompare quando si includono tutti i paesi con dati, segno che la scelta dei dodici paesi guida il risultato. L'autore sostiene di aver scelto paesi con redditi e sistemi sanitari simili per ridurre la variabilità, ma un campione piccolo scelto a priori rende fragile qualunque correlazione.
+Per verificare se un risultato regge, si può ripetere l'analisi con tutti i casi disponibili invece di quelli scelti a mano. Nel caso di uno studio pubblicato sulla rivista Autism, Alexander Tsai riferisce che l'associazione tra indice vaccinale e prevalenza dell'autismo scompare quando si includono tutti i paesi con dati, segno che la scelta dei dodici paesi guida il risultato. L'autore dello studio, Mario Coccia, sostiene di aver scelto paesi con redditi e sistemi sanitari simili per ridurre la variabilità, ma un campione piccolo scelto a mano rende fragile qualunque correlazione.

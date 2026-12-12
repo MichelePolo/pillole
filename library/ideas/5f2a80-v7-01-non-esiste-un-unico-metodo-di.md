@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché Germaine Schnitzer riteneva che non esistesse un metodo di tecnica pianistica valido per tutti?
   a: Perché ogni mente e ogni mano sono diverse, e la tecnica artistica nasce da pensiero e ascolto, non dalla sola ripetizione meccanica.
-deep: "Per Schnitzer la tecnica non si conquista con la sola ripetizione meccanica. Passa dallo studio del pensiero musicale e dall'ascolto attento di sé mentre si suona. Il suo maestro Raoul Pugno, a quanto pare, preferiva discutere il significato interno delle composizioni piuttosto che impartire un'istruzione tecnica convenzionale: un'impostazione che la fonte considera sorprendentemente moderna."
+deep: "Secondo Nico de Napoli, che ne ricostruisce la storia, quello di Schnitzer è un atteggiamento sorprendentemente moderno. La pianista aveva studiato al Conservatorio di Parigi con Raoul Pugno, che a quanto pare preferiva discutere il significato interno delle composizioni piuttosto che impartire un'istruzione tecnica convenzionale. Nata a Parigi nel 1888, a otto anni, si racconta, trasponeva Bach a prima vista; dopo Pugno studiò a Vienna con Emil von Sauer, allievo di Liszt."
 image_subjects:
   - en:Germaine Schnitzer
   - it:Pianoforte
@@ -42,4 +42,4 @@ created: 2026-12-12T02:20:11.484Z
 
 # Non esiste un unico metodo di tecnica pianistica
 
-Nell'intervista raccolta da Harriette Moore Brower in *Piano Mastery* (1915), la pianista Germaine Schnitzer rifiuta l'idea di un metodo tecnico valido per tutti. Ogni mente è diversa, e ogni mano è particolare e diversa dalle altre: per questo la tecnica non si può ridurre a una ricetta uguale per ogni allievo. Il lavoro duro serve, ma da solo non basta. ==La tecnica artistica nasce dal pensiero e dall'ascolto==: della grande musica, del modo di suonare dei grandi pianisti e, soprattutto, della propria esecuzione e degli effetti che si vogliono ottenere.
+Nell'intervista raccolta da Harriette Moore Brower in Piano Mastery (1915), la pianista Germaine Schnitzer rifiuta l'idea di un metodo tecnico valido per tutti. Ogni mente è diversa, e ogni mano è particolare e diversa dalle altre: per questo la tecnica non si può ridurre a una ricetta uguale per ogni allievo. Il lavoro duro serve, ma da solo non basta. ==La tecnica artistica nasce dal pensiero e dall'ascolto==: della grande musica, del modo di suonare dei grandi pianisti e, soprattutto, della propria esecuzione e degli effetti che si vogliono ottenere.

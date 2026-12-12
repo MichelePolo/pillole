@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Ernst Mach, che cosa è davvero un oggetto come una tavola?
   a: È l'insieme delle osservazioni che ne facciamo, non una cosa in sé separata dall'esperienza.
-deep: "Mach arrivò a questa convinzione da ragazzo, leggendo Kant e giudicando inutile la nozione di cosa in sé. La tesi resta controversa: molti fisici, come Planck, sostenevano che la scienza debba descrivere una realtà indipendente da chi osserva. Il punto debole della posizione di Mach è proprio il rischio di ridurre il mondo alle sole sensazioni."
+deep: "Mach arrivò a questa convinzione da ragazzo, leggendo Kant e giudicando inutile la nozione di cosa in sé. La tesi resta controversa: molti fisici, come Planck, sostenevano che la scienza debba descrivere una realtà indipendente da chi osserva. In una lezione tenuta a Vienna nel 1864, Mach sostenne che descrivere solo ciò che l'osservatore misura avrebbe unificato la fisica con la psicologia, la descrizione dell'esperienza."
 image_subjects:
   - it:Ernst Mach
   - en:Ernst Mach
@@ -43,6 +43,6 @@ model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.856Z
 ---
 
-# Il mondo è ciò che osserviamo
+# Per Mach il mondo è ciò che osserviamo
 
-Per Ernst Mach un oggetto non è una cosa in sé separata dall'esperienza, ma l'insieme delle osservazioni che ne facciamo: come una tavola si sente sotto il braccio, come appare alla luce della sera, quanto misura un metro. ==Il mondo è il mondo come viene esperito==, e la fisica dovrebbe descrivere ciò che l'osservatore misura, non una realtà nascosta dietro le misure.
+Per Ernst Mach un oggetto non è una cosa in sé separata dall'esperienza, ma l'insieme delle osservazioni che ne facciamo: come una tavola si sente sotto il braccio, come appare alla luce della sera, quanto risulta lunga misurandola con un metro. ==Il mondo è il mondo come viene esperito==, e la fisica dovrebbe descrivere ciò che l'osservatore misura, non una realtà nascosta dietro le misure.

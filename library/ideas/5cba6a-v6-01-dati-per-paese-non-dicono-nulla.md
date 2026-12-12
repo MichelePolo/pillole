@@ -17,9 +17,9 @@ source:
 anchor: You have no idea what’s going on with the individual person
 anchor_check: exact
 quiz:
-  q: Perché un confronto tra paesi non può dire se un vaccino incide sul rischio di autismo in un singolo bambino?
+  q: Secondo l'epidemiologo Brian Lee, perché un confronto tra medie nazionali non può dire nulla su ciò che accade al singolo bambino?
   a: Perché uno studio ecologico confronta medie di gruppo e non osserva i singoli individui, quindi non permette di inferire cause individuali.
-deep: "Nel caso discusso, il confronto riguarda dodici paesi ad alto reddito e un indice di dosi costruito dall'autore, mentre le stime di prevalenza del Global Burden of Disease sono modellate su tendenze regionali quando mancano dati nazionali. Il limite va oltre la statistica: le dosi valutate riguardano le schedule vaccinali di un anno, mentre la prevalenza include persone di tutte le età, quindi il confronto non coincide con i bambini diagnosticati in un periodo preciso."
+deep: "Nell'articolo uscito sulla rivista Autism, il confronto riguarda dodici paesi ad alto reddito e un indice di dosi costruito dall'autore dello studio, Mario Coccia, mentre le stime di prevalenza del Global Burden of Disease sono modellate su tendenze regionali quando mancano dati nazionali. Il limite va oltre la statistica: le dosi valutate riguardano i calendari vaccinali di un solo anno, il 2025, mentre la prevalenza include persone di tutte le età, quindi il confronto non coincide con i bambini diagnosticati in un periodo preciso."
 image_subjects:
   - en:Ecological fallacy
   - en:Epidemiology
@@ -31,4 +31,4 @@ created: 2026-12-11T18:19:23.744Z
 
 # Dati per paese non dicono nulla sui singoli
 
-Secondo Brian Lee, epidemiologo dell'Università della Pennsylvania, uno studio ecologico confronta gruppi interi, come i paesi, e non osserva le singole persone. Per questo una correlazione tra medie nazionali non dice nulla su ciò che accade al singolo bambino. ==Il rischio è scambiare un'associazione tra gruppi per un meccanismo che agisce sugli individui==, un errore che i metodologi chiamano errore ecologico. Il problema non si risolve con calcoli migliori: con questo disegno non si può inferire una causa individuale. Per testare un'ipotesi del genere servirebbe seguire coorti di bambini nel tempo.
+Secondo l'epidemiologo statunitense Brian Lee, uno studio ecologico confronta gruppi interi, come i paesi, e non osserva le singole persone. Per questo una correlazione tra medie nazionali non dice nulla su ciò che accade al singolo bambino. ==Il rischio è scambiare un'associazione tra gruppi per un meccanismo che agisce sugli individui==, un errore che i metodologi chiamano errore ecologico. Il problema non si risolve con calcoli migliori: con questo disegno non si può inferire una causa individuale. Un disegno più rigoroso seguirebbe gruppi di bambini nel tempo, ma secondo Lee l'insieme dei dati mostra già che i vaccini non causano l'autismo.

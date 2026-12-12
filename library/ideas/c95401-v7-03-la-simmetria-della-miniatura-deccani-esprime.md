@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella miniatura deccani del Principe che annusa una rosa, che cosa esprime la disposizione simmetrica degli elementi?
   a: "L'armonia: il principe al centro è il sovrano che la cerca e la garantisce, mentre il cielo agitato suggerisce i pericoli del potere."
-deep: Il dipinto non porta iscrizioni, ma ritrae con ogni probabilità il principe Bidar Bakht, figlio di Azam Shah e nipote prediletto dell'imperatore Aurangzeb, che governò Malwa. Nella guerra di successione seguita alla morte di Aurangzeb combatté accanto al padre contro il principe Muazzam, e i due morirono nella battaglia di Jajau, presso Agra, nel 1707.
+deep: Il dipinto non porta iscrizioni, ma ritrae con ogni probabilità il principe Bidar Bakht, figlio di Azam Shah e nipote prediletto dell'imperatore Aurangzeb e governatore del Malwa. Nella guerra di successione seguita alla morte di Aurangzeb combatté accanto al padre contro il principe Muazzam, e i due morirono nella battaglia di Jajau, presso Agra, nel 1707.
 image_subjects:
   - en:Deccani painting
   - en:Deccan Sultanates
@@ -43,4 +43,4 @@ created: 2026-12-12T02:20:11.505Z
 
 # La simmetria della miniatura deccani esprime armonia sovrana
 
-Il dipinto, del 1700 circa, mostra un giovane principe che annusa una rosa in un giardino, circondato da fiori, farfalle e uccelli. Le miniature deccani sono note per i colori brillanti e le composizioni raffinate, e in esse la simmetria ha un ruolo centrale: due farfalle a destra bilanciano due uccelli a sinistra, e quattro gru stanno ai piedi del principe, due per lato. La sua posizione al centro rimanda al ruolo di sovrano, che cerca l'armonia e la garantisce. ==Il cielo agitato, a vortici di blu, grigio, bianco e oro, contrasta con la quiete del giardino==, forse alludendo ai pericoli che incombono su chi governa.
+Il dipinto, del 1700 circa, mostra un giovane principe che annusa una rosa in un giardino, circondato da fiori, farfalle e uccelli. Le miniature deccani (dell'altopiano del Deccan, nell'India centro-meridionale) sono note per i colori brillanti e le composizioni raffinate, e in esse la simmetria ha un ruolo centrale: due farfalle a destra bilanciano due uccelli a sinistra, e quattro gru stanno ai piedi del principe, due per lato. La sua posizione al centro rimanda al ruolo di sovrano, che cerca l'armonia e la garantisce. ==Il cielo agitato, a vortici di blu, grigio, bianco e oro, contrasta con la quiete del giardino==, forse alludendo ai pericoli che incombono su chi governa.

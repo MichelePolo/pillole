@@ -2,7 +2,7 @@
 id: ae2280-v7-02-il-film-sceglie-i-rumori-invece
 lang: it
 kind: concetto
-context: Per finta, il sound design al posto della musica
+context: Per finta di Diego Fossati, il sonoro
 topics:
   - cinema
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel cortometraggio Per finta di Diego Fossati, che cosa sostituisce in gran parte la musica e a che scopo?
   a: Un sound design accurato, fatto di rumori come il vento artificiale, le padelle giocattolo e il pianto del bambolotto, che ribadisce l'intento realistico.
-deep: La scelta si accompagna a una macchina a mano estremamente mobile, che accentua la tensione crescente delle tre storie e si concentra ora sui volti, ora sui particolari del corpo dei protagonisti. Il realismo resta però un intento dichiarato che il regista poi smentisce, rivelando a un certo punto la propria presenza.
+deep: La scelta si accompagna a una macchina a mano (la cinepresa tenuta in mano, non fissata a un supporto) estremamente mobile, che accentua la tensione crescente delle tre storie e si concentra ora sui volti, ora sui particolari del corpo dei protagonisti. Il realismo resta però un intento dichiarato che il regista poi smentisce, rivelando a un certo punto la propria presenza.
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects: []

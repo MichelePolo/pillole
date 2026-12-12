@@ -13,6 +13,7 @@ source:
   id: 1ca6390c606b
   lang: en
   title: How (some) good corporate engineering blogs are written
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/corp-eng-blogs/
 anchor: Approval/editing process mainly makes posts more compelling to engineers
@@ -41,4 +42,4 @@ created: 2026-12-12T02:20:11.432Z
 
 # I blog tecnici migliori hanno approvazioni leggere e rapide
 
-Dan Luu ha intervistato persone di tre aziende con blog tecnici apprezzati (Cloudflare, Heap, Segment) e di tre con blog poco interessanti. I blog riusciti condividono un processo semplice: poche approvazioni, quasi nessuna da parte di funzioni non tecniche, tempi di risposta rapidi e una revisione che rende i testi più interessanti per gli ingegneri. A sostenerlo c'è un dirigente di alto livello, cofondatore, C-level o vicepresidente. ==Un processo di approvazione leggero, voluto dal vertice, accompagna i blog che gli ingegneri vogliono leggere.== Il campione è piccolo e Luu stesso invita alla cautela nel generalizzare.
+Dan Luu ha intervistato persone di tre aziende con blog tecnici apprezzati (Cloudflare, Heap, Segment) e di tre con blog poco interessanti. I blog riusciti condividono un processo semplice: poche approvazioni, quasi nessuna da parte di funzioni non tecniche, tempi di risposta rapidi e una revisione che rende i testi più interessanti per gli ingegneri. A sostenerlo c'è un dirigente di alto livello: un cofondatore, un membro del vertice (C-level, come amministratore delegato o direttore tecnico) o un vicepresidente. ==Un processo di approvazione leggero, voluto dal vertice, accompagna i blog che gli ingegneri vogliono leggere.== Il campione è piccolo e Luu stesso invita alla cautela nel generalizzare.

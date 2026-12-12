@@ -11,7 +11,7 @@ source:
   id: 1ca6afd02d45
   lang: en
   title: Regular primes
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/03/regular-primes/
 anchor: Bernoulli numbers come up in a wide variety of power series, integrals, combinatorial problems, and elsewhere.
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché John D. Cook sostiene che i numeri di Bernoulli non sono arbitrari, pur servendo a scrivere la serie della tangente?
   a: Perché compaiono in molte serie di potenze, integrali e problemi combinatori, non solo nella serie della tangente.
-deep: Nei corsi di analisi la serie del seno viene presentata e quella del coseno è spesso un esercizio. Per la tangente si chiedono i primi tre termini, ma il termine generale non si ricava a vista. Cook scherza dicendo che i numeri di Bernoulli sono ciò che dà alla serie della tangente una forma ordinata, e poi mostra che il loro ruolo va ben oltre.
+deep: Nei corsi di analisi la serie del seno viene presentata e quella del coseno è spesso un esercizio. Per la tangente si chiedono i primi tre termini, ma il termine generale non si ricava a vista. Cook scherza dicendo che i numeri di Bernoulli sono ciò che dà alla serie della tangente una forma ordinata, e poi mostra che il loro ruolo va ben oltre, fino alla dimostrazione di Kummer dell'ultimo teorema di Fermat per i primi regolari.
 image_subjects:
   - it:Numero di Bernoulli
   - en:Bernoulli number

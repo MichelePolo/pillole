@@ -2,7 +2,7 @@
 id: d55c80-v6-02-il-rancore-si-nutre-della-propria
 lang: it
 kind: concetto
-context: Memorie dal sottosuolo di Dostoevskij
+context: Lettera di un sicario e Dostoevskij
 topics:
   - letteratura
   - psicologia
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nella Lettera di un sicario di Hleb Papou, perché il rancore del narratore non si esaurisce?
   a: Perché trova nella propria inferiorità un motivo ulteriore per alimentarlo, come l'uomo del sottosuolo di Dostoevskij.
-deep: "Dostoevskij presenta un io che analizza le proprie miserie e insieme se ne compiace. Il meccanismo è circolare: la sofferenza confessata diventa un motivo per continuare a soffrirne, e riconoscere i propri limiti non porta a cambiare nulla. È un'idea che riguarda chiunque si sia sentito escluso dalla felicità altrui e abbia trovato più comodo restare dov'era."
+deep: "Dostoevskij presenta un io che analizza le proprie miserie e insieme se ne compiace. Il meccanismo è circolare: la sofferenza confessata diventa un motivo per continuare a soffrirne, e riconoscere i propri limiti non porta a cambiare nulla. Nel film l'uomo ammette di aver desiderato in segreto il fallimento dell'amico, perché il suo successo avrebbe smentito le ragioni con cui si era assolto dalla propria rinuncia."
 image_subjects:
   - it:Memorie dal sottosuolo
   - it:Fëdor Dostoevskij
@@ -43,4 +43,4 @@ created: 2026-12-11T18:19:23.816Z
 
 # Il rancore si nutre della propria inferiorità
 
-Il narratore di Lettera di un sicario non riesce a perdonare all'amico la felicità che avrebbe voluto per sé. Il suo risentimento non nasce solo dall'invidia: si alimenta della consapevolezza della propria inferiorità. Più riconosce la propria miseria, più trova una ragione per restarci. Il film richiama così il protagonista delle Memorie dal sottosuolo, la cui lucidità su di sé diventa anche una forma di compiacimento. ==Il rancore sopravvive proprio a ciò che lo dovrebbe spegnere==, cioè alla comprensione di sé.
+Il narratore di Lettera di un sicario non riesce a perdonare all'amico la felicità che avrebbe voluto per sé. Il suo risentimento non nasce solo dall'invidia: si alimenta della consapevolezza della propria inferiorità. Più riconosce la propria miseria, più trova una ragione per restarci. Per il critico Francesco Puma, il personaggio richiama così il protagonista delle Memorie dal sottosuolo, la cui lucidità su di sé diventa anche una forma di compiacimento. ==Il rancore sopravvive proprio a ciò che lo dovrebbe spegnere==, cioè alla comprensione di sé.

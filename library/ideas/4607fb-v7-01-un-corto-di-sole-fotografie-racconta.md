@@ -2,7 +2,7 @@
 id: 4607fb-v7-01-un-corto-di-sole-fotografie-racconta
 lang: it
 kind: concetto
-context: A Story of Solitude and Terror, il cortometraggio di Sorini
+context: A Story of Solitude and Terror di Sorini
 topics:
   - cinema
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Come racconta la vicenda di Jane Turner il cortometraggio A Story of Solitude and Terror di Andrea Sorini?
   a: "Senza parole né movimento: solo fotografie in pellicola dei luoghi, che lasciano emergere la storia attraverso i dettagli e l'assenza."
-deep: "Secondo il critico Marco Romagna, la grana dell'emulsione diventa il posto dove cercare lo spirito di Jane Turner: forse in una bruciatura rossa, in una sfocatura, in una figura lontana. Più probabilmente a materializzarsi è la sua assenza, il senso di vuoto. Le foto in 35mm si susseguono lente, lontane dal ritmo rapido del fotoromanzo di Chris Marker."
+deep: "Secondo il critico Marco Romagna, la grana dell'emulsione diventa il posto dove cercare lo spirito di Jane Turner: forse in una bruciatura rossa, in una sfocatura, in una figura lontana. Più probabilmente a materializzarsi è la sua assenza, il senso di vuoto. Le foto in 35mm si susseguono lente, lontane dal ritmo rapido, da fotoromanzo, della Jetée di Chris Marker, un altro film fatto quasi solo di foto."
 warnings:
   - occhiello di 10 parole (avviso oltre 8)
 image_subjects:

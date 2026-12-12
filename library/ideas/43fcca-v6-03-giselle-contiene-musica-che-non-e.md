@@ -18,8 +18,8 @@ anchor: Like Giselle, Adam’s last ballet gathered music by other composers ove
 anchor_check: exact
 quiz:
   q: Perché la partitura di Giselle non è interamente opera di Adam?
-  a: Perché Adam riutilizzò musica propria da Faust e prese brani da altri autori, mentre alcuni pezzi furono aggiunti da Burgmüller e Drigo.
-deep: Il pas de deux più celebre de Il Corsaro è in gran parte opera di Drigo, non di Adam. Il caso mostra che il nome sul programma indica il compositore principale, non necessariamente l'autore di ogni nota. La fonte non dice chi abbia scelto i brani aggiunti né quando, ma sottolinea che l'assolo più famoso di Giselle arrivò solo decenni dopo la prima.
+  a: Perché Adam riutilizzò musica propria da Faust e prese alcune battute da altri autori, e furono aggiunti brani di Burgmüller e, probabilmente, di Drigo.
+deep: Il pas de deux più celebre del Corsaro è in gran parte opera di Drigo, non di Adam. Il caso mostra che il nome sul programma indica il compositore principale, non necessariamente l'autore di ogni nota. Anche la trama di Giselle cambiò con le produzioni, e tra il 1844 e il 1945 diverse versioni facevano morire alla fine anche Albrecht, l'innamorato della protagonista.
 image_subjects:
   - it:Giselle
   - it:Il Corsaro (balletto)

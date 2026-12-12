@@ -43,4 +43,4 @@ created: 2026-12-12T02:20:11.441Z
 
 # Un bozzetto rifiutato fu stampato lo stesso
 
-Henri de Toulouse-Lautrec preparò Cycle Michael come bozzetto per la pubblicità di una catena di bicicletta. L'inserzionista lo rifiutò perché non rappresentava con precisione il prodotto. Al centro c'è il campione gallese Jimmy Michael, con lo stuzzicadenti che gli sporge dalla bocca. Toulouse-Lautrec non lasciò perdere: pagò di tasca sua una tiratura di 200 stampe da vendere agli appassionati di ciclismo. ==Un'opera respinta dal committente trovò comunque i suoi acquirenti tra i tifosi.==
+Henri de Toulouse-Lautrec preparò Cycle Michael come bozzetto per la pubblicità di una catena di bicicletta. L'inserzionista lo rifiutò perché non rappresentava con precisione il prodotto. Al centro c'è il campione gallese Jimmy Michael, con lo stuzzicadenti che gli sporge dalla bocca. Toulouse-Lautrec non lasciò perdere: pagò di tasca sua una tiratura di 200 stampe da vendere agli appassionati di ciclismo. ==Un'opera respinta dal committente fu offerta comunque al pubblico dei tifosi.==

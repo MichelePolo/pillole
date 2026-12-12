@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella rappresentazione di Jefferson a Monticello, perché il silenzio su certi temi può essere considerato una scelta significativa?
   a: Perché l'interprete si limita agli scritti del personaggio, e così l'omissione riflette l'evasione storica di Jefferson sulla schiavitù.
-deep: Il metodo serve a evitare di inventare parole al personaggio, ma lascia al pubblico il compito di colmare i vuoti. In un luogo dove vissero le persone ridotte in schiavitù, il silenzio può essere letto come una forma di rimozione. Il rischio è che il visitatore esca convinto di aver assistito a una verità storica completa.
+deep: Il metodo serve a evitare di inventare parole al personaggio, ma lascia al pubblico il compito di colmare i vuoti. In un luogo dove vissero le persone ridotte in schiavitù, il silenzio può essere letto come una forma di rimozione. Quando l'attore si allontana con la scusa di cercare la lettera, è la guida del museo a prendere la parola e a raccontare senza reticenze la schiavitù a Monticello.
 image_subjects:
   - it:Monticello (Virginia)
   - en:Monticello
@@ -32,4 +32,4 @@ created: 2026-12-11T18:19:23.803Z
 
 # Nelle rievocazioni storiche il silenzio è una scelta
 
-Negli allestimenti storici l'interprete di solito si limita a ciò che il personaggio ha scritto, e questo può diventare un modo per tacere. A Monticello l'attore che impersona Jefferson non parla di Sally Hemings, perché lei non compare nei suoi scritti, e la lettera a Edward Coles sulla schiavitù non viene letta. Il pubblico percepisce così un'omissione che sembra voluta, come se la messa in scena replicasse l'evasione del personaggio sulla questione più scomoda. ==Ciò che non viene detto in scena fa parte della rappresentazione==.
+Negli allestimenti storici l'interprete di solito si limita a ciò che il personaggio ha scritto, e questo può diventare un modo per tacere. A Monticello l'attore che impersona Jefferson non parla di Sally Hemings, una delle donne che Jefferson teneva in schiavitù, perché, come avverte la guida, Jefferson non parlò mai di lei per iscritto, e la lettera a Edward Coles sulla schiavitù non viene letta. A Rezek questa è sembrata un'omissione voluta, come se la messa in scena replicasse l'evasione del personaggio sulla questione più scomoda. ==Ciò che non viene detto in scena fa parte della rappresentazione==.

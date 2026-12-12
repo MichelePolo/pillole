@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nel caso della pittrice Olga Wisinger-Florian, quale risorsa usò per affermarsi nel mercato dell'arte viennese?
   a: Il denaro e le reti di relazioni della famiglia nell'alta società viennese, frequentando eventi mondani e facendosi ritrarre per promuoversi.
-deep: "La fonte ricorda che la sua strategia non era solo talento: la clientela comprendeva membri della casa imperiale e perfino l'imperatore Francesco Giuseppe I. Le relazioni sociali non sostituivano la qualità pittorica, ma le davano l'accesso ai compratori che contavano, cosa che alle colleghe senza famiglia benestante era spesso negata."
+deep: "Tra i suoi clienti c'erano anche lo zar Ferdinando di Bulgaria, che la ospitò per tre mesi nella residenza estiva sul Mar Nero, l'arciduca Carlo Ludovico e perfino l'imperatore Francesco Giuseppe I. Il successo commerciale culminò con la presenza a tre esposizioni universali: Chicago 1893, Parigi 1900 e Saint Louis 1904."
 image_subjects:
   - it:Olga Wisinger-Florian
   - en:Ludwig Angerer
@@ -46,4 +46,4 @@ created: 2026-12-11T18:19:23.739Z
 
 # Una pittrice che si fece strada con la rete sociale
 
-Wisinger-Florian usò con metodo la ricchezza e le relazioni della famiglia nell'alta società viennese. Frequentava balli, cene e serate all'opera, e si fece ritrarre dal fotografo di corte Ludwig Angerer per far circolare la propria immagine. Così ==si conquistò clienti come il principe reggente Luitpold di Baviera e la famiglia Rothschild==, in un mercato dell'arte affollato dove una donna doveva creare da sola la propria visibilità.
+La pittrice viennese Olga Wisinger-Florian usò con metodo la ricchezza e le relazioni della famiglia nell'alta società viennese. Frequentava balli, cene e serate all'opera, e si fece ritrarre dal fotografo di corte Ludwig Angerer per far circolare la propria immagine. Così ==si conquistò clienti come il principe reggente Luitpold di Baviera e la famiglia Rothschild==, in un mercato dell'arte affollato dove una donna doveva creare da sola la propria visibilità.

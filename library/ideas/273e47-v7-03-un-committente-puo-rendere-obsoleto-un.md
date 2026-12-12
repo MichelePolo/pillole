@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché Haydn scrisse circa 175 brani per il baryton, strumento poi caduto in disuso?
   a: Perché scrivere musica su ordinazione faceva parte del suo incarico e il principe Esterházy, suo datore di lavoro, suonava il baryton.
-deep: "L'episodio mostra come il lavoro di un compositore di corte dipendesse dai gusti e dalle abitudini di chi lo pagava. La fonte lo presenta come una curiosità della biografia di Haydn: una parte consistente della sua produzione fu scritta per uno strumento che il tempo avrebbe reso quasi dimenticato."
+deep: "L'episodio mostra come il lavoro di un compositore di corte dipendesse dai gusti e dalle abitudini di chi lo pagava. Il principe Nikolaus Esterházy, vissuto dal 1714 al 1790, fu il datore di lavoro di Haydn per gran parte della sua carriera, e i trii per baryton, come il n. 124 in sol maggiore, erano pensati perché fosse lui stesso a suonarli."
 image_subjects:
   - en:Baryton (instrument)
   - it:Baryton (strumento)
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-12T02:20:11.424Z
 ---
 
-# Un committente può rendere obsoleto un repertorio
+# Haydn scrisse circa 175 brani per uno strumento poi dimenticato
 
-Il principe Nikolaus Esterházy amava suonare il baryton, strumento ad arco imparentato con la viola da gamba, dotato di una serie in più di corde per simpatia (che vibrano da sole), pizzicabili anche da dietro il manico. Scrivere musica su ordinazione faceva parte dei compiti di Haydn, che per il principe compose circa 175 brani. Alla fine del Settecento però il baryton passò di moda. ==Quel vasto catalogo perse così la sua funzione==, e oggi di questi strumenti ne restano circa cinquanta.
+Il principe Nikolaus Esterházy amava suonare il baryton, strumento ad arco imparentato con la viola da gamba, dotato di una serie in più di corde simpatiche (che vibrano per risonanza quando si suonano le altre), pizzicabili anche da dietro il manico. Scrivere musica su ordinazione faceva parte dei compiti di Haydn, che per il principe compose circa 175 brani. Alla fine del Settecento però il baryton passò di moda. ==Quel vasto catalogo perse così la sua funzione==, e oggi di questi strumenti ne restano circa cinquanta.

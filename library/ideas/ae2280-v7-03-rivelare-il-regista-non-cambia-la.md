@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel cortometraggio Per finta di Diego Fossati, che effetto ha sul senso del film la rivelazione della presenza del regista?
   a: "Non lo cambia molto, anzi lo rafforza: i bambini non si limitano a imitare gli adulti, ma contengono già il germe della sopraffazione."
-deep: "Per la critica l'infanzia del film appare priva di innocenza probabilmente perché è già consapevole di essere rappresentazione. La presenza del regista dichiarata nel corto va quindi nella stessa direzione: nessuno, davanti alla macchina da presa, è del tutto spontaneo. Il giro della giostra evoca una storia umana in cui l'innocenza è perduta."
+deep: "Per la critica l'infanzia del film appare priva di innocenza probabilmente perché è già consapevole di essere rappresentazione. Il corto parte dall'idea che i bambini ci guardano, ci ascoltano, ci imitano e così, in qualche modo, ci giudicano. Il giro della giostra evoca una storia umana in cui l'innocenza è perduta."
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v7

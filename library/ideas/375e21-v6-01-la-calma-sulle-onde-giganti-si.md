@@ -17,9 +17,9 @@ source:
 anchor: The breath-training regimens are similar to those undertaken by freedivers, the goal being to increase your CO2 tolerance
 anchor_check: exact
 quiz:
-  q: Nel surf da onde giganti di Nazaré, perché il controllo della respirazione conta quanto la forza fisica?
+  q: Nel surf da onde giganti di Nazaré, perché i surfer si allenano a respirare come gli apneisti?
   a: Perché il panico fa lottare il corpo contro l'acqua e consuma ossigeno, mentre la calma permette di restare lucidi sott'acqua.
-deep: "Il dettaglio che il corpo non dice è che la preparazione è insieme fisica e mentale. Cotton, 46 anni, spiega che non può controllare le onde, quindi controlla tutto il resto: attrezzatura, forma fisica, respiro. Il paragone con l'apnea rende l'idea concreta: l'apneista impara a non reagire al bisogno d'aria, e il surfer a non lottare contro l'acqua. Il corpo che lotta brucia ossigeno proprio quando ne serve di più."
+deep: "Cotton, 46 anni, spiega che non può controllare le onde, quindi controlla tutto il resto: attrezzatura, forma fisica, respiro. Le onde enormi, per lui, sono soprattutto una questione di allenamento e pianificazione: «È come sbarcare sulla Luna: sembra impossibile, ma pianifichi e ti alleni»."
 image_subjects:
   - it:Nazaré (Portogallo)
   - en:Nazaré
@@ -32,4 +32,4 @@ created: 2026-12-11T18:19:23.727Z
 
 # La calma sulle onde giganti si allena
 
-A Nazaré il pericolo più grande è il panico. Quando centinaia di tonnellate d'acqua ti sbattono, il corpo vuole agitarsi e lottare, ma così brucia ossigeno. Per questo i big wave surfer si allenano come gli apneisti, con esercizi di respirazione che aumentano la tolleranza all'anidride carbonica, in modo che il corpo tardi a mandare i segnali di paura. ==La calma, qui, è una competenza tecnica==, non un tratto di carattere. Andrew Cotton la costruisce con una routine fatta di trazioni, cardio, respirazione, sauna e bagni freddi.
+A Nazaré, spiega Andrew Cotton, restare calmi grazie al respiro è fondamentale. Quando centinaia di tonnellate d'acqua ti sbattono, il corpo vuole agitarsi e lottare, ma così brucia ossigeno. Per questo i big wave surfer si allenano come gli apneisti, con esercizi di respirazione che aumentano la tolleranza all'anidride carbonica, per restare calmi quando il corpo comincia a mandare segnali di paura. ==La calma, qui, è una competenza tecnica==, non un tratto di carattere. Cotton la costruisce con una routine fatta di trazioni, cardio, respirazione, sauna e bagni freddi.

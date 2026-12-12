@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-12T02:20:11.475Z
 ---
 
-# La noce moscata costò lo sterminio di un popolo
+# Per la noce moscata le isole Banda furono svuotate
 
-Prima del XVIII secolo l'albero della noce moscata cresceva solo nelle isole Banda, un minuscolo arcipelago all'estremità sud-orientale dell'Oceano Indiano. Noce moscata e macis (il rivestimento del seme) circolavano però in Eurasia e Africa fin dal I secolo a.C., come simbolo di prestigio dei nobili più che come conservante. Gli olandesi vollero il monopolio: nel 1621 il governatore Jan Pieterszoon Coen decise di svuotare le isole dei loro abitanti, non più di quindicimila, per dividerle in piantagioni con manodopera schiava. Secondo Amitav Ghosh, ==i bandanesi furono tra le prime vittime della «maledizione delle risorse»==.
+Prima del XVIII secolo l'albero della noce moscata cresceva solo nelle isole Banda, un minuscolo arcipelago all'estremità sud-orientale dell'Oceano Indiano. Noce moscata e macis (il rivestimento del seme) circolavano però in Eurasia e Africa fin dal I secolo a.C., come simbolo di prestigio dei nobili più che come conservante. Gli olandesi cercarono di imporre accordi agli isolani e, davanti alla loro resistenza, nel 1621 il governatore Jan Pieterszoon Coen decise di svuotare le isole dei loro abitanti, non più di quindicimila, per dividerle in piantagioni con manodopera schiava. Secondo Amitav Ghosh, ==i bandanesi furono tra le prime vittime della «maledizione delle risorse»==.

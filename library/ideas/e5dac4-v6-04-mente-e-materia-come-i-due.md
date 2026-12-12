@@ -21,7 +21,7 @@ anchor_check: missing
 quiz:
   q: Perché, secondo Schrödinger, il problema di come la materia produca la coscienza si dissolve?
   a: Perché il mondo appare sempre nell'esperienza, e Sé e mondo esterno sono costituiti dagli stessi elementi primitivi.
-deep: Schrödinger riconobbe che questa posizione somiglia al dogma delle Upanishad, «tu sei quello», anche se non lo dice apertamente. È un'idea che molti filosofi della mente considerano una via d'uscita dal problema difficile della coscienza, ma che altri rifiutano perché sembra eliminare la domanda invece di rispondere.
+deep: Schrödinger riconobbe che questa posizione somiglia al dogma delle Upanishad, «tu sei quello», anche se non lo dice apertamente. Per lui il mondo esterno e la coscienza sono la stessa cosa, in quanto costituiti dagli stessi elementi primitivi; oggi, osserva l'autrice, diremmo che il mondo è fatto di informazione.
 warnings:
   - corpo di 56 parole (60-120)
 image_subjects:

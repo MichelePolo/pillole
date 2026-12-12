@@ -2,7 +2,7 @@
 id: e5dac4-v6-02-la-fisica-deve-descrivere-una-realta
 lang: it
 kind: concetto
-context: Max Planck contro Ernst Mach, il dibattito del 1908-1909
+context: Planck contro Mach, 1908-1909
 topics:
   - filosofia
   - fisica
@@ -45,6 +45,6 @@ model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.857Z
 ---
 
-# La fisica deve descrivere una realtà oggettiva
+# Per Planck la fisica deve descrivere una realtà oggettiva
 
 Max Planck sostenne che la fisica debba descrivere processi naturali che esistono in piena indipendenza da noi, e che la stessa descrizione valga per fisici di ogni luogo e tempo. Per lui ridurre la scienza alle misure significava rinunciare a capire come il mondo è davvero. ==La scienza mira a un mondo indipendente dall'osservatore==, un ideale che Planck difese per tutta la vita.

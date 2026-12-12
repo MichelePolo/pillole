@@ -43,4 +43,4 @@ created: 2026-12-11T18:19:23.709Z
 
 # Il ritmo della febbre guida la terapia
 
-Golgi notò che l'accesso febbrile della malaria coincideva con la segmentazione dei plasmodi, cioè con la liberazione di una nuova generazione di parassiti. Da qui ricavò che il chinino andava somministrato alcune ore prima del parossismo, quando i parassiti erano più sensibili al farmaco. ==Conoscere la fase del ciclo del parassita permette di colpirlo nel momento giusto.== È uno degli esempi più chiari di terapia basata sulla biologia del patogeno.
+Golgi notò che l'accesso febbrile della malaria coincideva con la segmentazione dei plasmodi, cioè con la liberazione di una nuova generazione di parassiti. Da qui ricavò che il chinino andava somministrato alcune ore prima del parossismo, così da essere già in circolo quando i nuovi parassiti, più sensibili al farmaco, entravano nel sangue. ==Conoscere la fase del ciclo del parassita permette di colpirlo nel momento giusto.== Secondo Corbellini fu il primo esempio di terapia precoce basata direttamente sulla biologia del patogeno.

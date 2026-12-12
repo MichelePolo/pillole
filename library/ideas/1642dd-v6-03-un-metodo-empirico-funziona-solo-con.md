@@ -17,7 +17,7 @@ source:
 anchor: Un metodo empirico funziona quando l'oggetto è costruito in modo che ciò che si vede coincida con ciò che conta
 anchor_check: exact
 quiz:
-  q: Quali due condizioni rendono affidabile un metodo empirico, secondo l'articolo?
+  q: Quali due condizioni rendono affidabile un metodo empirico, secondo lo storico della medicina Gilberto Corbellini?
   a: Un oggetto costruito in modo che ciò che si vede coincida con ciò che conta, e la presenza di controlli indipendenti che possano smentire l'ipotesi.
 deep: "La malaria offriva entrambe le condizioni: i plasmodi sono unità separate, ciascuna in un globulo rosso, con fasi distinguibili. Il tessuto nervoso, invece, è un insieme in cui le connessioni si sovrappongono e la funzione non coincide con la forma visibile. Nel caso del cervello, quindi, la stessa fiducia nell'osservazione diretta portò Golgi fuori strada."
 image_subjects:

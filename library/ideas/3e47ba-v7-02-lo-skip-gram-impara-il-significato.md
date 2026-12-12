@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nello skip-gram di Mikolov, come si ottengono i vettori che rappresentano le parole?
   a: Sono parametri del modello, appresi mentre questo impara a prevedere le parole di contesto di una parola bersaglio.
-deep: "Nell'esempio della fonte, una finestra di 5 parole sulla frase di Ned Stark «The man who passes the sentence should swing the sword» genera per il bersaglio «swing» quattro coppie: con «sentence», «should», «the» e «sword». Le matrici sono due: W di dimensione V×N dà l'embedding, W' di dimensione N×V codifica le parole come contesto ed è indipendente da W, non ne è la trasposta."
+deep: "Nell'esempio di Lilian Weng, una finestra di 5 parole sulla frase di Ned Stark «The man who passes the sentence should swing the sword» genera per il bersaglio «swing» quattro coppie: con «sentence», «should», «the» e «sword». Le matrici sono due: W di dimensione V×N (V parole del vocabolario, N dimensioni dell'embedding) dà l'embedding, W' di dimensione N×V codifica le parole come contesto ed è indipendente da W, non ne è la trasposta."
 image_subjects:
   - en:Word2vec
   - en:Tomáš Mikolov

@@ -2,7 +2,7 @@
 id: 6e9f69-v7-03-un-difetto-algoritmico-emerge-mettendo-insieme
 lang: it
 kind: concetto
-context: La bozza del Quality Jobs Act, la revisione collettiva
+context: Quality Jobs Act, la revisione collettiva
 topics:
   - ai
 subtopics:

@@ -5,10 +5,10 @@ kind: concetto
 context: Golgi e Cajal, il Nobel del 1906
 topics:
   - filosofia
-  - psicologia
+  - storia
 subtopics:
   - epistemologia
-  - bias-cognitivi
+  - storia-della-scienza
 source:
   id: 1642dd62ae6e
   lang: it

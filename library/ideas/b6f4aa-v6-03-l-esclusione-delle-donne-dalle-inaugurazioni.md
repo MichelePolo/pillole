@@ -2,7 +2,7 @@
 id: b6f4aa-v6-03-l-esclusione-delle-donne-dalle-inaugurazioni
 lang: it
 kind: storia
-context: Olga Wisinger-Florian e la Casa degli Artisti di Vienna
+context: Wisinger-Florian e la Casa degli Artisti
 topics:
   - storia
   - arte
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Che cosa fece Olga Wisinger-Florian quando la Casa degli Artisti ignorò la sua richiesta di una posizione più visibile per il suo quadro?
   a: Ritirò il quadro dalla parete, e la società alla fine acconsentì alla sua richiesta.
-deep: "Il caso mostra una regola ricorrente: l'accettazione formale delle opere femminili conviveva con l'esclusione sociale delle artiste. La fonte la descrive come un piccolo scandalo, ma la lezione è più ampia: la fiducia nel proprio lavoro, unita alla pressione concreta, poteva cambiare le condizioni di un'istituzione chiusa."
+deep: "Nel diario annotò, furiosa: «Le signore non possono venire all'inaugurazione! Ma i nostri quadri per loro vanno bene!». Più tardi presiedette la Società delle scrittrici e artiste, e nel 1910 fu tra le fondatrici dell'Associazione austriaca delle artiste, che esiste ancora. Si ritirò nel 1913, quando divenne cieca."
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:

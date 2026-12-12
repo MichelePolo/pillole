@@ -2,7 +2,7 @@
 id: 313884-v7-06-la-crisi-planetaria-e-una-crisi
 lang: it
 kind: concetto
-context: Amitav Ghosh, la crisi planetaria come crisi di cultura
+context: Amitav Ghosh, la crisi planetaria
 topics:
   - filosofia
   - economia

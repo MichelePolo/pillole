@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché il sistema V3101 Cyg è stato puntato dal telescopio Hubble?
   a: Perché nel luglio 2019 un astronomo amatoriale ne ha notato un brillamento, che lo ha reso quasi diecimila volte più luminoso del normale.
-deep: Il caso mostra come un oggetto debole e stabile possa restare fuori dall'attenzione per decenni. A scoprire il sistema non è stato un osservatorio ma un astronomo amatoriale, che ha notato il brillamento e ha segnalato l'anomalia, permettendo poi a un telescopio spaziale di analizzarla nell'ultravioletto lontano.
+deep: Con la spettroscopia nell'ultravioletto lontano di Hubble, il gruppo di Warwick è riuscito a separare la luce della nana bianca da quella della compagna, molto più debole. Il sistema si trova nella costellazione del Cigno, a circa 353 anni luce dalla Terra, ed è tra i più vicini noti del suo genere.
 image_subjects:
   - en:V3101 Cygni
   - en:Hubble Space Telescope

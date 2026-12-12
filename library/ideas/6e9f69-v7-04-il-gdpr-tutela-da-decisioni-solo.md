@@ -2,7 +2,7 @@
 id: 6e9f69-v7-04-il-gdpr-tutela-da-decisioni-solo
 lang: it
 kind: concetto
-context: L'articolo 22 del GDPR sul lavoro
+context: L'articolo 22 del GDPR
 topics:
   - ai
   - tecnologia

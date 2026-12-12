@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nello studio della Kyushu University sul disco della stella V1094 Sco, perché il modello «un pianeta per ogni spazio vuoto» non basta?
   a: "Perché non spiega l'intero pattern: gli spazi vuoti interni sono scavati da un pianeta, mentre gli anelli esterni si formano per aggregazione della polvere sotto la sua stessa gravità."
-deep: Nel disco, esteso per circa 380 unità astronomiche, i ricercatori hanno individuato quattro anelli sottili e spazi vuoti tra 100 e 230 unità astronomiche dalla stella. Lo spazio più interno è compatibile con un pianeta di circa cinquantacinque masse terrestri. Gli anelli esterni sono più regolari e la regione ha temperatura e turbolenza più basse, indizi di un meccanismo diverso.
+deep: Nel disco, esteso per circa 380 unità astronomiche (tredici volte la distanza tra il Sole e Nettuno), i ricercatori hanno individuato quattro anelli sottili e spazi vuoti tra 100 e 230 unità astronomiche dalla stella. Lo spazio più interno è compatibile con un pianeta di circa cinquantacinque masse terrestri. Gli anelli esterni sono più regolari e la regione ha temperatura e turbolenza più basse, indizi di un meccanismo diverso.
 image_subjects:
   - en:V1094 Scorpii
   - en:Protoplanetary disk

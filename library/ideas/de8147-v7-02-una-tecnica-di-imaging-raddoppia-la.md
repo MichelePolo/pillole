@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-12T02:20:11.487Z
 ---
 
-# Una tecnica di imaging raddoppia la nitidezza dei dischi
+# Una nuova tecnica raddoppia la nitidezza di vecchi dati di Alma
 
 Per studiare la struttura del disco di V1094 Sco, il gruppo di Masayuki Yamaguchi ha rielaborato dati di archivio del radiotelescopio Alma con Priism, una tecnica di imaging a super-risoluzione sviluppata in Giappone. Il metodo ricostruisce i dati dell'immagine e permette di vedere gli anelli con il doppio della nitidezza. ==Nuove tecniche di analisi possono rivelare dettagli già contenuti in osservazioni vecchie==, senza bisogno di nuovi strumenti: qui hanno mostrato che il disco ha quattro anelli sottili e spazi vuoti, e che non hanno tutti la stessa origine.

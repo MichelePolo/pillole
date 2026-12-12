@@ -13,7 +13,7 @@ source:
   id: 0bcddacb0376
   lang: it
   title: Riconoscere la propria voce. Su “Itinerario di Paolina” di Anna Banti
-  author: Anna Banti, Edoardo Bassetti
+  author: Edoardo Bassetti
   site: Le parole e le cose²
   url: https://www.leparoleelecose.it/riconoscere-la-propria-voce/
 anchor: Per conoscere (e quindi ri-conoscere) la propria voce è allora necessario voltarsi all’indietro
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Edoardo Bassetti, perché per riconoscere la propria voce bisogna voltarsi all'indietro, e in che senso questo gesto guarda al futuro?
   a: Perché la voce si scopre ripercorrendo il passato, e nell'antichità quel volgersi indietro significava sporgersi verso un tempo a venire.
-deep: Il saggio collega il gesto del voltarsi al doppio senso della parola «itinerario», che indica sia il percorso già compiuto sia quello che si progetta di seguire. Un itinerario si può ricostruire solo a destinazione raggiunta, perciò la conoscenza di sé arriva sempre con una certa distanza dagli eventi.
+deep: Bassetti collega il gesto del voltarsi al doppio senso della parola «itinerario», che indica sia il percorso già compiuto sia quello che si progetta di seguire. Un itinerario si può ricostruire solo a destinazione raggiunta, perciò la conoscenza di sé arriva sempre con una certa distanza dagli eventi.
 image_subjects:
   - it:Anna Banti
   - en:Anna Banti

@@ -4,9 +4,9 @@ lang: it
 kind: dato
 context: Gli Stati Generali della giustizia minorile
 topics:
-  - filosofia
+  - psicologia
 subtopics:
-  - etica
+  - psicologia-sociale
 source:
   id: dc14db5b6238
   lang: it
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella relazione degli Stati Generali sulla giustizia minorile citata da Virginia Suigo, che cosa succede quando l'accoglienza dei ragazzi non funziona?
   a: Il carcere prende il suo posto, e i ragazzi stranieri finiscono più spesso nei Centri di Prima Accoglienza e negli istituti penali.
-deep: Nel testo il dato riguarda anche ragazzi nati e cresciuti in Italia, figli di genitori immigrati, che le statistiche registrano comunque come stranieri. Un caso raccontato dall'autrice è quello di un giovane fermato senza motivo, come gli capita spesso, pur parlando un italiano impeccabile. Il sospetto diventa così un'abitudine che pesa sugli ingressi in carcere.
+deep: Il dato riguarda anche ragazzi nati e cresciuti in Italia, figli di genitori immigrati, che le statistiche registrano comunque come stranieri. Un caso raccontato all'autrice da una collega è quello di un giovane fermato senza motivo, come gli capita spesso, pur parlando un italiano impeccabile. Il sospetto diventa così un'abitudine che pesa sugli ingressi in carcere.
 image_subjects:
   - it:Carcere
   - en:Prison

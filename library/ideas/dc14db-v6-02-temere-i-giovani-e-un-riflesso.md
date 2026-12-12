@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo l'articolo di Virginia Suigo, il timore degli adulti verso i giovani è una novità oppure qualcosa di ricorrente, e perché oggi appare più assurdo?
   a: È ricorrente, come mostra già Platone; oggi appare più assurdo perché i giovani sono sempre meno.
-deep: "Il termine juvenoia descrive il timore ricorrente degli adulti verso i più giovani, che attraversa la storia. Il testo ricorda il passo della Repubblica in cui il padre ha paura dei figli e il maestro teme e adula gli allievi. Il dato demografico recente aggiunge un paradosso: l'inverno demografico rende gli adolescenti una minoranza che si riduce di anno in anno, mentre la paura nei loro confronti continua a crescere."
+deep: "Alberto Nettuno, nel libro Minori dentro, ricorda che da decenni i giovani sono tra i «folk devils», le figure su cui una società in difficoltà proietta le proprie paure. Già nella Repubblica di Platone il padre ha paura dei figli e il maestro teme e adula gli allievi. Il dato demografico recente aggiunge un paradosso: l'inverno demografico rende gli adolescenti una minoranza che si riduce di anno in anno, mentre la paura nei loro confronti continua a crescere."
 image_subjects:
   - it:Platone
   - en:Republic (Plato)

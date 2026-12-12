@@ -2,7 +2,7 @@
 id: 637254-v6-02-ogni-matrice-grande-ha-una-parte
 lang: it
 kind: concetto
-context: Terence Tao, il sottospazio invariante
+context: Le matrici e i sottospazi invarianti
 topics:
   - matematica
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: In una matrice di dimensione finita, che cosa si può sempre trovare secondo Terence Tao?
   a: Almeno un sottospazio, come una retta o un piano, che la matrice lascia invariato.
-deep: "Per un vettore scelto a caso, la trasformazione di solito lo porta fuori dalla sua retta, quindi la proprietà non è scontata. Il fenomeno che la rende utile in pratica sta dietro l'algoritmo PageRank, usato da Google per ordinare le pagine web: anche lì una struttura più semplice, nascosta dentro una matrice molto grande, permette di calcolare ciò che serve."
+deep: "Per un vettore scelto a caso, la trasformazione di solito lo porta fuori dalla sua retta, quindi la proprietà non è scontata. Un fenomeno collegato sta dietro l'algoritmo PageRank, usato da Google per ordinare le pagine web: anche lì una struttura più semplice, nascosta dentro una matrice molto grande, permette di calcolare ciò che serve."
 image_subjects:
   - en:Invariant subspace
   - en:Terence Tao

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nell'Autoritratto con girasole di Van Dyck, che cosa simboleggia il fiore?
   a: Devozione e fedeltà, in particolare al re Carlo I, perché il girasole si volge verso il sole, immagine del Creatore e della monarchia.
-deep: I girasoli arrivarono in Europa dal Perù nel 1569, portati dagli spagnoli, e per un secolo furono coltivati nei giardini per curiosità. Van Dyck non dichiarò mai la propria lealtà, ma era devoto a Carlo I. All'inizio degli anni 1640, durante la guerra civile inglese, il ritratto fu usato come pezzo di propaganda per spingere i cittadini a schierarsi con i realisti.
+deep: I girasoli, originari del Nord America, arrivarono in Europa nel Cinquecento portati dagli spagnoli (allora si credeva che venissero dal Perù), e per un secolo furono coltivati nei giardini per curiosità. All'inizio degli anni Quaranta del Seicento, durante la guerra civile inglese, il ritratto fu usato come pezzo di propaganda per spingere i cittadini a schierarsi con i realisti.
 image_subjects:
   - en:Self-Portrait with a Sunflower
   - en:Anthony van Dyck

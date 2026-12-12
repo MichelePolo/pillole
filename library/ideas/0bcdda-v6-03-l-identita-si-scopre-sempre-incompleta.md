@@ -13,7 +13,7 @@ source:
   id: 0bcddacb0376
   lang: it
   title: Riconoscere la propria voce. Su “Itinerario di Paolina” di Anna Banti
-  author: Anna Banti, Edoardo Bassetti
+  author: Edoardo Bassetti
   site: Le parole e le cose²
   url: https://www.leparoleelecose.it/riconoscere-la-propria-voce/
 anchor: io sono un’altra
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Nell'Itinerario di Paolina, perché l'identità del sé non può essere fissata una volta per tutte?
   a: Perché l'immagine riflessa non coincide con il corpo in continuo cambiamento e ogni definizione viene contraddetta da un'altra.
-deep: Il riflesso nello specchio è menzognero, eppure è l'unico termine di paragone a disposizione. Il saggio mostra così che la ricerca di sé non approda mai a una conclusione stabile, e che anche la vocazione dichiarata con più sicurezza può essere rimessa in discussione.
+deep: Il riflesso nello specchio è menzognero, eppure torna più volte nel racconto come termine di paragone. Bassetti mostra così che la ricerca di sé non approda mai a una conclusione stabile, e che anche la vocazione dichiarata con più sicurezza può essere rimessa in discussione.
 image_subjects:
   - it:Anna Banti
   - it:Specchio
@@ -32,6 +32,6 @@ model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.828Z
 ---
 
-# L'identità si scopre sempre incompleta e altrui
+# Per Anna Banti nessuna definizione di sé è definitiva
 
 Nell'opera di Anna Banti nessuna definizione di sé è definitiva. Già in Itinerario di Paolina, la protagonista si riconosce come un'altra davanti allo specchio, e l'immagine riflessa non coincide con il corpo che cambia con gli anni. L'intera narrativa di Banti, secondo Bassetti, ruota attorno alla domanda «e io, chi sono?», posta ancora e ancora lungo più di cinquant'anni di scrittura.

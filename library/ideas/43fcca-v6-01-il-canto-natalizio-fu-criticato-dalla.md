@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché i critici ecclesiastici si opposero al Cantique de Noël di Adam nei decenni dopo la sua prima esecuzione?
   a: Perché il canto veniva eseguito per le strade e nelle feste, fuori dal contesto religioso, e dopo la prima guerra mondiale fu escluso dagli inni.
-deep: "La fonte nota un paradosso: il canto che la chiesa aveva escluso dagli inni è oggi cantato dai cori ecclesiastici come dai cantanti pop. Il percorso dal popolare al sacro non era scontato. Il testo, scritto da un poeta insolito, avvocato di formazione tornato all'attività vinicola di famiglia, mostra quanto l'origine fosse improbabile per un brano destinato a diventare un classico natalizio."
+deep: "Il paradosso è che il canto che la chiesa aveva escluso dagli inni è oggi cantato dai cori ecclesiastici come dai cantanti pop. Anche l'autore delle parole era insolito: Placide Cappeau, di Roquemaure, nel sud della Francia, aveva studiato da avvocato ma era poi tornato all'attività vinicola di famiglia."
 image_subjects:
   - it:Minuit, chrétiens
   - it:Adolphe Adam

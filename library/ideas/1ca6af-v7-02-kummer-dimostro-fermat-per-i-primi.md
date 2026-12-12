@@ -11,7 +11,7 @@ source:
   id: 1ca6afd02d45
   lang: en
   title: Regular primes
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/03/regular-primes/
 anchor: In 1850 Ernst Kummer proved Fermat’s last theorem for most values of n, sorta.

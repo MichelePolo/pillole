@@ -2,7 +2,7 @@
 id: 871f2f-v7-04-i-futuristi-rendevano-la-velocita-ripetendo
 lang: it
 kind: concetto
-context: Umberto Boccioni, Dynamism of a Cyclist
+context: Umberto Boccioni, Dinamismo di un ciclista
 topics:
   - arte
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Come cercavano i futuristi, per esempio Boccioni, di suggerire la velocità su una tela ferma?
   a: Ripetendo linee e forme, fino a rendere il soggetto molto astratto.
-deep: "Anche la Cyclist di Natalia Goncharova, dello stesso anno, rende la velocità con la ripetizione, o eco, delle forme. Vi aggiunge però elementi del cubismo, come le lettere che evocano le insegne, ed è per questo un'opera cubo-futurista: il dinamismo futurista incontra il linguaggio del cubismo."
+deep: "Anche Il ciclista di Natalia Goncharova, dello stesso anno, rende la velocità con la ripetizione, o eco, delle forme. Vi aggiunge però elementi del cubismo, come le lettere che evocano le insegne, ed è per questo un'opera cubo-futurista: il dinamismo futurista incontra il linguaggio del cubismo."
 image_subjects:
   - it:Umberto Boccioni
   - en:Umberto Boccioni
@@ -43,4 +43,4 @@ created: 2026-12-12T02:20:11.445Z
 
 # I futuristi rendevano la velocità ripetendo le forme
 
-I futuristi, avanguardia nata in Italia, cercavano di rendere velocità e dinamismo su una tela che per sua natura è ferma. Lo facevano spesso ripetendo linee e forme. In Dynamism of a Cyclist (1913) Umberto Boccioni porta l'astrazione così lontano che, senza conoscere il titolo, è difficile capire che cosa sia raffigurato. ==Il movimento si ottiene dissolvendo il soggetto in linee e forme ripetute.==
+I futuristi, avanguardia nata in Italia, cercavano di rendere velocità e dinamismo su una tela che per sua natura è ferma. Lo facevano spesso ripetendo linee e forme. In Dinamismo di un ciclista (1913) Umberto Boccioni porta l'astrazione così lontano che, senza conoscere il titolo, è difficile capire che cosa sia raffigurato. ==Il movimento si ottiene dissolvendo il soggetto in linee e forme ripetute.==

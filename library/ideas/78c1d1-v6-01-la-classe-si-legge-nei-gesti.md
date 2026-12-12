@@ -20,8 +20,8 @@ anchor: le differenze di estrazione sociale e di classe siano naturalmente incor
 anchor_check: exact
 quiz:
   q: In Possible Love di Lee Chang-dong, che cosa rivelano l'abito di Mi-ok e i vestiti costosi della regista?
-  a: Le differenze di classe, che si vedono nei gesti e nei vestiti più che nei soldi o nel lavoro.
-deep: "La fonte collega il film a Parasite di Bong Joon-ho e a No Other Choice di Park Chan-wook, che affrontano lo stesso tema. Il meccanismo è il contrasto: le due protagoniste sono quasi identiche nell'aspetto fisico, come mostrano i campi e controcampi, ma appartengono a mondi sociali diversi. La distanza emerge quando vengono messe nello stesso spazio, perché la coabitazione forzata rende visibile ciò che la somiglianza nasconde."
+  a: Le differenze di classe, che si vedono nei gesti e nei vestiti, e non solo nei soldi o nel lavoro.
+deep: "Daniela Brogi accosta il film a Parasite di Bong Joon-ho e a No Other Choice di Park Chan-wook, che affrontano lo stesso tema. Il meccanismo è il contrasto: le due protagoniste sono fisicamente molto simili, come mostrano i campi e controcampi, ma appartengono a mondi sociali diversi. La distanza emerge quando vengono messe nello stesso spazio, perché la coabitazione rende visibile ciò che la somiglianza nasconde."
 image_subjects:
   - en:Burning (film)
   - it:Possible Love
@@ -46,4 +46,4 @@ created: 2026-12-11T18:19:23.737Z
 
 # La classe si legge nei gesti e nei vestiti
 
-Secondo Daniela Brogi, nel film di Lee Chang-dong le differenze di classe non stanno solo nei soldi o nel lavoro. Stanno nei corpi, nei gesti e nei vestiti, come abitudini che sembrano naturali. ==Il vestito sbagliato== è il segno più immediato: Mi-ok si preoccupa del proprio abito, mentre la regista documenta la vita degli operai indossando abiti costosi senza accorgersene. L'appartenenza sociale si rivela nel modo in cui una persona abita il mondo, prima ancora che nelle parole che usa.
+Secondo Daniela Brogi, in Possible Love di Lee Chang-dong le differenze di classe non stanno solo nei soldi o nel lavoro. Stanno nei corpi, nei gesti e nei vestiti, come abitudini che sembrano naturali. ==Il vestito sbagliato== è il segno più immediato: Mi-ok si preoccupa del proprio abito, mentre la regista documenta la vita degli operai indossando abiti costosi senza accorgersene. L'appartenenza sociale si rivela nel modo in cui una persona abita il mondo, prima ancora che nelle parole che usa.

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel lavoro di Marisa Merz, che ruolo ha la casa?
   a: "È il laboratorio in cui vita e arte si intrecciano: lì l'artista trova i materiali, anche i più quotidiani e modesti, e li trasforma in opere."
-deep: "Una seggiolina da bimba, di legno e metallo, viene ribaltata e schienale e seduta diventano il supporto di due dipinti con figurine femminili. Una scatola di cartone, spalancata e dipinta di cielo, contiene altre due figure sinuose. Il materiale povero non è un ripiego: nella composizione e ricomposizione continua, ogni oggetto può trasfigurarsi in opera."
+deep: "Una seggiolina da bimba, di legno e metallo, viene ribaltata e schienale e seduta diventano il supporto di due dipinti con figurine femminili. Una scatola di cartone, spalancata e dipinta di cielo, contiene altre due figure sinuose. Nella composizione e ricomposizione continua, ogni oggetto può trasfigurarsi in opera."
 image_subjects:
   - it:Marisa Merz
   - en:Marisa Merz

@@ -19,23 +19,11 @@ anchor_check: exact
 quiz:
   q: Nel caso della mascherina di ricambio per moto d'epoca, perché un prodotto che vende non basta a fare un'impresa?
   a: Perché il mercato era troppo piccolo per costruire un'azienda scalabile, anche con clienti disposti a pagare.
-deep: Il margine di circa 3mila euro era reale, ma un mercato limitato a una nicchia di proprietari di un solo modello di moto non poteva reggere una crescita. Il test non è quindi un giudizio sul prodotto in sé, bensì sull'estensione della domanda che può raggiungere. Prima di avviare la produzione conviene chiedersi quante persone compreranno ripetutamente e quanto costerà trovarle.
+deep: Il margine di circa 3mila euro era reale, ma un mercato limitato a una nicchia di proprietari di un solo modello di moto non poteva reggere una crescita. Il test non è quindi un giudizio sul prodotto in sé, bensì sull'estensione della domanda che può raggiungere. Per Vinci, con l'intelligenza artificiale che rende più accessibile lo sviluppo, il vantaggio delle startup potrebbe spostarsi dal costruire più in fretta al capire prima che cosa valga la pena costruire.
 image_subjects:
   - it:Mascherina (abbigliamento)
   - en:Motorcycle helmet
-image:
-  key: 610708933f1da244b34dbda5.webp
-  w: 800
-  h: 600
-  credit: Jérôme Greco from la louviere, Belgique
-  license: CC BY 2.0
-  page: https://commons.wikimedia.org/wiki/File:Valentino_Rossi%27s_AGV_helmets.jpg
-  article: en:Motorcycle helmet
-  subject: Caschi AGV di Valentino Rossi
-  focus:
-    x: 0.42
-    y: 0.42
-  subject_by: model
+image_miss: "revisione delle immagini della notte del 12 dicembre 2026: non pertinente o illeggibile"
 prompt_version: v6
 model: claude-haiku-5-5
 created: 2026-12-11T18:19:23.841Z

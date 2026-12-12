@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo Haydn, perché l'isolamento al servizio degli Esterházy lo rese originale?
   a: Perché, lontano dal mondo e senza nessuno che lo confondesse o disturbasse, doveva trovare da sé la propria strada.
-deep: "La fonte collega questa condizione allo sviluppo del genere sinfonico. Haydn riassume così la sua esperienza: era appartato dal mondo, nessuno vicino a lui lo confondeva o lo infastidiva nel suo percorso, e perciò doveva essere originale. L'isolamento geografico andava di pari passo con la libertà artistica e con un'orchestra eccellente sempre a disposizione."
+deep: "Emily E. Hogstad collega questa condizione allo sviluppo del genere sinfonico. Haydn rimase sul libro paga degli Esterházy per quasi tre decenni. L'isolamento geografico andava di pari passo con la libertà artistica e con un'orchestra eccellente sempre a disposizione."
 image_subjects:
   - it:Joseph Haydn
   - en:Esterházy Palace
@@ -44,4 +44,4 @@ created: 2026-12-12T02:20:11.417Z
 
 # L'isolamento a corte rese Haydn originale
 
-Dal 1761 Joseph Haydn restò per decenni al servizio della famiglia Esterházy, per lo più in un palazzo isolato di campagna. Era lontano dal mondo, ma godeva di grande libertà artistica e di un'orchestra di corte di virtuosi. Quella situazione divenne un vero laboratorio creativo, in cui sperimentare senza sosta, soprattutto nella scrittura sinfonica. Lo disse lui stesso: nessuno nei dintorni poteva confonderlo o disturbarlo nel suo cammino. ==Senza modelli attorno a sé, non gli restava che essere originale.==
+Dal 1761 Joseph Haydn restò per decenni al servizio della famiglia Esterházy, per lo più in un palazzo isolato di campagna. Era lontano dal mondo, ma godeva di grande libertà artistica e di un'orchestra di corte di virtuosi. Quella situazione divenne un vero laboratorio creativo, in cui sperimentare senza sosta, soprattutto nella scrittura sinfonica. Lo disse lui stesso: nessuno nei dintorni poteva confonderlo o disturbarlo nel suo cammino. ==E così, concluse, doveva essere originale.==

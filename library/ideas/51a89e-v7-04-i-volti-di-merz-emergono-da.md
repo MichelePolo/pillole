@@ -27,16 +27,7 @@ image_subjects:
   - it:Marisa Merz
   - it:Grafite
   - en:Graphite
-image:
-  key: 6a4ec5cb1bd7101dd11775ab.webp
-  w: 360
-  h: 353
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:GraphiteUSGOV.jpg
-  article: it:Grafite
-  subject: Grafite
-  subject_by: model
+image_miss: "revisione delle immagini della notte del 12 dicembre 2026: non pertinente o illeggibile"
 prompt_version: v7
 model: claude-sonnet-5-5
 created: 2026-12-12T02:20:11.467Z

@@ -2,7 +2,7 @@
 id: 375e21-v6-03-il-piacere-delle-onde-chiede-sfide
 lang: it
 kind: concetto
-context: Andrew Cotton, il bisogno di sfide sempre più grandi
+context: Andrew Cotton, onde sempre più grandi
 topics:
   - psicologia
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel surf da onde giganti, perché chi insegue la stessa sensazione di sempre finisce per cercare onde più grandi?
   a: Perché la sensazione si attenua e per riprovarla serve un rischio maggiore, un processo che lo studio del 2009 associa a una possibile dipendenza.
-deep: "Il costo non è nel corpo di Cotton, ma nella spinta che lo porta a onde più grandi: ha ricostruito tre volte il legamento crociato anteriore e nel 2017 ha subito una lesione alla vertebra L2. La fonte non dice se questa escalation sia sana: la presenta come un percorso, dalle onde di pochi piedi a quelle di Nazaré. Cotton la descrive come naturale, ma la domanda di fondo resta aperta."
+deep: "Il prezzo di questa spinta si vede nel corpo di Cotton: si è fatto ricostruire tre volte il legamento crociato anteriore e nel 2017 ha subito una lesione alla vertebra L2. Lui stesso descrive questa escalation come un percorso, dalle onde di pochi piedi del Devon a quelle di Nazaré: a ogni tappa, dice, sopravvivi e capisci che non era così terribile."
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:
@@ -43,4 +43,4 @@ created: 2026-12-11T18:19:23.729Z
 
 # Il piacere delle onde chiede sfide sempre maggiori
 
-Andrew Cotton descrive la stessa sensazione che provava a dieci anni: l'euforia di essere su un'onda. Per sentirla ancora bisogna cercare posti più estremi, e così la sfida cresce a ogni passo. Uno studio del 2009 basato su interviste ai big wave surfer parla del ==lato oscuro del flow==: questi sportivi sembrano dare la priorità alla sensazione euforica che lo sport induce, forse una forma di dipendenza.
+Andrew Cotton descrive la stessa sensazione che provava a dieci anni: l'euforia di essere su un'onda. Per sentirla ancora bisogna cercare posti più estremi, e così la sfida cresce a ogni passo. Uno studio del 2009 basato su interviste ai big wave surfer parla del ==lato oscuro del flow==, cioè dello stato di totale assorbimento in ciò che si fa: questi sportivi sembrano dare la priorità alla sensazione euforica che lo sport induce, forse una forma di dipendenza.

@@ -18,7 +18,7 @@ source:
 anchor: inviò Hermes perché portasse agli uomini il pudore (aidós) e la giustizia (díke)
 anchor_check: exact
 quiz:
-  q: Nel mito del Protagora di Platone, che cosa svolge il pudore insieme alla giustizia per la vita umana?
+  q: Nel mito del Protagora di Platone, quale funzione svolge il pudore insieme alla giustizia per la vita umana?
   a: Serve da ordinamento della città e da vincolo di amicizia, regolando la giusta distanza tra gli esseri umani.
 deep: "Platone colloca il pudore accanto alla giustizia, come due doni che servono da ordinamento della città. Tagliapietra ricava da qui una lettura attuale: il pudore riconosce che la realtà non è mai immediata e che nella comunicazione resta sempre qualcosa di non detto. Il moderno lo ha ridotto a fatto soggettivo, ma nella sua origine era un vincolo tra le persone."
 image_subjects:

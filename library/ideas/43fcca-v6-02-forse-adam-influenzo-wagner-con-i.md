@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel balletto Giselle di Adam, in che modo i temi musicali ricorrenti raccontano la vicenda?
   a: Ogni tema torna in scene diverse e cambia significato, come la melodia del gioco dei fiori che diventa un ricordo doloroso nella scena della follia.
-deep: "Una melodia già ascoltata torna in un'altra scena e cambia significato. Nel gioco dei fiori l'amore è festa; nella scena della follia la stessa musica è un ricordo doloroso. La fonte non prova un debito diretto di Wagner: dice che l'influenza è molto probabile, non certa. Restano due fatti: Wagner vide il balletto poco dopo la prima, e Adam aveva già usato questo meccanismo nel 1841."
+deep: "Giselle andò in scena il 28 giugno 1841, nel ventiduesimo compleanno della sua prima interprete, Carlotta Grisi. Adam scrisse la musica in fretta, e se ne divertì: «Avevo fretta, e questo accende sempre la mia immaginazione», ricordò. L'idea non era sua: era nata dal poeta Théophile Gautier, che aveva letto il racconto di Heine sulle villi, giovani morte prima delle nozze che a mezzanotte escono dalle tombe."
 image_subjects:
   - it:Giselle
   - it:Adolphe Adam

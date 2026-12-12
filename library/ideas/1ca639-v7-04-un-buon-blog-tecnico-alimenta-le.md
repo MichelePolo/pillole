@@ -2,7 +2,7 @@
 id: 1ca639-v7-04-un-buon-blog-tecnico-alimenta-le
 lang: it
 kind: storia
-context: Dan Luu, il blog di Cloudflare e le assunzioni
+context: Il blog di Cloudflare e le assunzioni
 topics:
   - economia
   - tecnologia
@@ -13,6 +13,7 @@ source:
   id: 1ca6390c606b
   lang: en
   title: How (some) good corporate engineering blogs are written
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/corp-eng-blogs/
 anchor: the Cloudflare blog has generated at least a few more generations of folks who interviewed because they saw a blog post and now write compelling posts for the blog.

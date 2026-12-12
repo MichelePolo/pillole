@@ -13,6 +13,7 @@ source:
   id: 06bc53f12821
   lang: en
   title: On Redis master-slave terminology
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/122
 anchor: I don’t believe that terminology out of context is offensive
@@ -32,4 +33,4 @@ created: 2026-12-12T02:20:11.458Z
 
 # Nei database master-slave non allude alla schiavitù
 
-Secondo antirez, nel sistema Redis i termini master e slave indicano ruoli diversi nella replicazione e non hanno alcun legame con la schiavitù. Li ha ripresi da MySQL e oggi sono il modo in cui si chiamano quelle parti di Redis. Il suo argomento è che ==una parola fuori contesto non è offensiva in sé==: conta l'ambito in cui la si usa. Per questo non vede ragione di cambiare la terminologia solo per accontentare una parte di chi la trova sgradevole.
+Secondo antirez, nel sistema Redis i termini master e slave indicano ruoli diversi nella replicazione e non hanno alcun legame con la schiavitù. Li ha ripresi da MySQL e all'epoca erano il modo in cui si chiamavano quelle parti di Redis. Il suo argomento è che ==una parola fuori contesto non è offensiva in sé==: conta l'ambito in cui la si usa. Per questo non vede ragione di cambiare la terminologia solo per accontentare una parte di chi la trova sgradevole.

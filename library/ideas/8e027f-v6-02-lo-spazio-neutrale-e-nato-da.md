@@ -2,7 +2,7 @@
 id: 8e027f-v6-02-lo-spazio-neutrale-e-nato-da
 lang: it
 kind: storia
-context: Lo spazio come regione neutrale
+context: Eisenhower e la libertà dello spazio
 topics:
   - storia
   - tecnologia
@@ -46,4 +46,4 @@ created: 2026-12-11T18:19:23.819Z
 
 # Lo spazio neutrale è nato da un'ambiguità legale
 
-Dopo il lancio dello Sputnik nel 1957, gli Stati Uniti accelerarono i satelliti da ricognizione, ma non era chiaro dove finisse lo spazio aereo di un paese. Eisenhower vide in questa incertezza un'opportunità: se lo spazio fosse stato considerato una regione neutrale, la ricognizione sarebbe diventata una pratica internazionale accettata invece di un gesto aggressivo. Il principio della libertà dello spazio fu quindi costruito con cura, presentando le missioni come scientifiche anche quando erano test segreti.
+Dopo il lancio dello Sputnik nel 1957, gli Stati Uniti accelerarono i programmi di satelliti da ricognizione, ma non era chiaro dove finisse lo spazio aereo di un paese. Eisenhower vide in questa incertezza un'opportunità: se lo spazio fosse stato considerato una regione neutrale, la ricognizione sarebbe diventata una pratica internazionale accettata invece di un gesto aggressivo. Il principio della libertà dello spazio fu quindi costruito con cura, presentando le missioni come scientifiche anche quando erano test segreti.

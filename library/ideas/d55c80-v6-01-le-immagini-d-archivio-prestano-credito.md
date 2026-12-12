@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: In Lettera di un sicario di Hleb Papou, che effetto ha l'uso di immagini d'archivio accostate a una voce inventata?
   a: Le immagini conferiscono alla confessione l'aspetto di un documento storico, che il film problematizza nelle precisazioni finali.
-deep: "Un cartello iniziale riconduce il testo al cosiddetto foglio ocra di Leandro Solari, datato 1978 e conservato in un archivio di Rosario, in Argentina. È un riferimento preciso che dà credito alla finzione. Il meccanismo è noto: materiali reali inseriti in una storia immaginaria trasferiscono la propria autorità anche a ciò che è costruito, e il montaggio decide quale senso assumano i volti e le folle."
+deep: "Un cartello iniziale riconduce il testo al cosiddetto foglio ocra di Leandro Solari, datato 1978 e conservato in un archivio di Rosario, in Argentina. È un riferimento preciso che dà credito alla finzione. Materiali reali inseriti in una storia immaginaria trasferiscono la propria autorità anche a ciò che è costruito, e il montaggio decide quale senso assumano i volti e le folle."
 image_subjects:
   - it:Archivio audiovisivo del movimento operaio e democratico
   - it:Montaggio cinematografico
@@ -42,4 +42,4 @@ created: 2026-12-11T18:19:23.814Z
 
 # Le immagini d'archivio prestano credito alla finzione
 
-Papou costruisce il cortometraggio montando documenti dell'AAMOD, girati tra gli anni Quaranta e Settanta, sotto la voce di un uomo che confessa un sentimento privato. Le immagini storiche prestano alla vicenda individuale la concretezza di un'esperienza collettiva, e la lettera sembra avere la forza di un documento. ==Il film però mette in discussione questa apparenza== nelle precisazioni finali, che dichiarano come le informazioni non siano mai state verificate. Lo spettatore è così invitato a distinguere la testimonianza delle immagini dalla storia che il montaggio costruisce attorno a esse.
+Papou costruisce il cortometraggio montando documenti dell'Archivio audiovisivo del movimento operaio e democratico (AAMOD), girati tra gli anni Quaranta e Settanta, sotto la voce di un uomo che confessa un sentimento privato. Le immagini storiche prestano alla vicenda individuale la concretezza di un'esperienza collettiva, e la lettera sembra avere la forza di un documento. ==Il film però mette in discussione questa apparenza== nelle precisazioni finali, che dichiarano come le informazioni non siano mai state verificate. Lo spettatore è così invitato a distinguere la testimonianza delle immagini dalla storia che il montaggio costruisce attorno a esse.

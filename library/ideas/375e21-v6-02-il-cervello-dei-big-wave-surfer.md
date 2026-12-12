@@ -2,7 +2,7 @@
 id: 375e21-v6-02-il-cervello-dei-big-wave-surfer
 lang: it
 kind: dato
-context: Lo studio fMRI del 2022 sui big wave surfer
+context: Lo studio fMRI sui big wave surfer
 topics:
   - biologia
   - psicologia
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nello studio fMRI del 2022 sui big wave surfer, che cosa distingue il loro cervello da quello di altri surfer esperti?
   a: Una risposta più forte nelle aree che rilevano le minacce e meno interazione tra le aree che regolano le emozioni.
-deep: "La fonte non dice se questo schema sia innato o costruito dall'esperienza. Il confronto è con surfer esperti di onde normali, quindi lo studio non misura il coraggio in generale, ma una risposta specifica alle immagini disturbanti. Andrew Cotton, interpellato sul coraggio, risponde di no: per lui il fattore decisivo è l'allenamento e la pianificazione."
+deep: "Lo studio non stabilisce se questo schema sia innato o costruito dall'esperienza. Il confronto è con surfer esperti di onde normali, quindi lo studio non misura il coraggio in generale, ma una risposta specifica alle immagini disturbanti. Andrew Cotton, alla domanda se sia più coraggioso della media, risponde di no: per lui il fattore decisivo è l'allenamento e la pianificazione."
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:

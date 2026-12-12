@@ -2,7 +2,7 @@
 id: 871f2f-v7-03-la-terra-della-pista-e-carta
 lang: it
 kind: dato
-context: Jean Metzinger, At the Velodrome (1912)
+context: Jean Metzinger, Al velodromo (1912)
 topics:
   - arte
 subtopics:
@@ -17,9 +17,9 @@ source:
 anchor: This is also the first modernist artwork depicting a specific sporting event, the Paris-Roubaix race.
 anchor_check: exact
 quiz:
-  q: Come ha reso Jean Metzinger la terra della pista in At the Velodrome?
+  q: Come ha reso Jean Metzinger la terra della pista nel dipinto Al velodromo?
   a: Con della carta vetrata, usata come elemento di collage al posto del colore.
-deep: "Come nelle opere di Toulouse-Lautrec, il soggetto è un atleta in carne e ossa e non una figura generica. La novità sta nel modo: la carta vetrata al posto del colore per la terra della pista porta nel quadro un materiale reale, tipico del collage."
+deep: "Come nelle opere di Toulouse-Lautrec, il soggetto è un atleta in carne e ossa e non una figura generica. Il dipinto si trova oggi a Venezia, nella Collezione Peggy Guggenheim."
 image_subjects:
   - en:Jean Metzinger
   - it:Jean Metzinger
@@ -43,4 +43,4 @@ created: 2026-12-12T02:20:11.444Z
 
 # La terra della pista è carta vetrata
 
-At the Velodrome, dipinto da Jean Metzinger nel 1912, ritrae un atleta reale, Charles Crupelandt, durante la corsa Parigi-Roubaix. È la prima opera modernista dedicata a uno specifico evento sportivo. Metzinger vi inserì anche elementi di collage, cioè materiali veri incollati sulla tela: la polvere della pista, in realtà, è carta vetrata. ==La corsa non è solo dipinta, ma in parte costruita con un materiale reale.==
+Al velodromo, dipinto da Jean Metzinger nel 1912, ritrae un atleta reale, Charles Crupelandt, durante la corsa Parigi-Roubaix. È la prima opera modernista dedicata a uno specifico evento sportivo. Metzinger vi inserì anche elementi di collage, cioè materiali veri incollati sulla tela: la polvere della pista, in realtà, è carta vetrata. ==La corsa non è solo dipinta, ma in parte costruita con un materiale reale.==

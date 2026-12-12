@@ -11,6 +11,7 @@ source:
   id: 06bc53f12821
   lang: en
   title: On Redis master-slave terminology
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/122
 anchor: Moreover I don't believe in the right to be offended, because it's a subjective thing.

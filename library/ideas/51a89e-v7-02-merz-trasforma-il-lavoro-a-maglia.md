@@ -2,7 +2,7 @@
 id: 51a89e-v7-02-merz-trasforma-il-lavoro-a-maglia
 lang: it
 kind: concetto
-context: Marisa Merz, il lavoro a maglia con il rame
+context: Marisa Merz e il lavoro a maglia
 topics:
   - arte
 subtopics:

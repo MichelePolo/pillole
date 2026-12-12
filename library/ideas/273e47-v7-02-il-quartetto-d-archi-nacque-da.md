@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché Haydn cominciò a scrivere quartetti d'archi per il barone Fürnberg?
   a: Perché i musicisti disponibili nella tenuta formavano un quartetto di due violini, viola e violoncello, e la musica andava adattata a loro.
-deep: La fonte cita come esempio il Quartetto op. 1 n. 1. Il punto è che la forma nasce da una condizione concreta, i giocatori a disposizione, e non da un progetto teorico. Solo nel resto della lunga carriera Haydn ne fece un filone centrale della sua produzione, con oltre sessanta quartetti.
+deep: Tra i primi frutti di quell'occasione c'è il Quartetto op. 1 n. 1. Tra i più celebri dei successivi c'è l'op. 76 n. 3, detto «Quartetto dell'Imperatore», che in un movimento a variazioni (la stessa melodia ripresa più volte in forme diverse) usa il tema dell'inno «Gott erhalte Franz den Kaiser», scritto da Haydn nel 1797 e rimasto di fatto l'inno austriaco fino al 1918.
 image_subjects:
   - it:Quartetto d'archi
   - en:String quartet

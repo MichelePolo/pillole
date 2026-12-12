@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Rezek, a chi appartiene oggi la Dichiarazione d'indipendenza, e perché?
   a: A chi la legge e la usa, perché il suo valore sta nei principi che può ancora guidare, non in Jefferson né nei firmatari.
-deep: Rezek ricorda che dei 56 firmatari 44 possedevano persone ridotte in schiavitù, e che Jefferson ne possedeva 610. Il testo contiene quindi una contraddizione che nessuna lettura può cancellare. Il punto non è scegliere tra il documento e i suoi autori, ma riconoscere che le sue promesse di libertà vanno oltre chi le ha scritte. Il limite della posizione è che separare il testo dall'autore può anche attenuare la responsabilità di chi lo ha tradito.
+deep: Rezek ricorda che dei 56 firmatari 44 possedevano persone ridotte in schiavitù, e che nel corso della vita Jefferson ne tenne in schiavitù 610. Il testo contiene quindi una contraddizione che nessuna lettura può cancellare. Il punto non è scegliere tra il documento e i suoi autori, ma riconoscere che le sue promesse di libertà vanno oltre chi le ha scritte. Per Rezek bisogna affrontare a fondo le contraddizioni e i limiti del testo, e il momento storico da cui nacque, ma anche riconoscere ciò che ne resta valido oggi.
 image_subjects:
   - it:Dichiarazione d'indipendenza americana
   - en:Monticello
@@ -44,4 +44,4 @@ created: 2026-12-11T18:19:23.801Z
 
 # La Dichiarazione appartiene a chi la usa
 
-Rezek sostiene che la Dichiarazione d'indipendenza non vada letta come un testo di Thomas Jefferson. Il documento fu scritto da una commissione e firmato da 56 uomini, e la sua forza sta nelle idee che contiene, non nella persona che l'ha redatta. Quando un testo fondativo viene identificato con un solo autore, diventa un monumento da venerare; quando appartiene a chi lo legge, resta uno strumento per giudicare il potere. Per questo, secondo lui, oggi il testo serve soprattutto a chi difende lo stato di diritto. ==Il testo appartiene a chi lo legge==, non alla memoria di chi lo ha firmato.
+Rezek sostiene che la Dichiarazione d'indipendenza non vada letta soprattutto come un testo di Thomas Jefferson. Il documento fu scritto da una commissione e firmato da 56 uomini, e la sua forza sta nelle idee che contiene, non nella persona che l'ha redatta. Per Rezek i testi sono molto più affidabili degli uomini che li hanno scritti. Per questo, secondo lui, oggi il testo serve soprattutto a chi difende lo stato di diritto. ==Il testo appartiene a chi lo legge==, non alla memoria di chi lo ha firmato.
