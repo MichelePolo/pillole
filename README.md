@@ -109,7 +109,7 @@ Il workflow usa il secret `CLOUDFLARE_API_TOKEN` (token con il modello *Edit Clo
 
 ## Il job notturno
 
-Ogni notte GitHub Actions (workflow `nightly`, alle 3:17 italiane) porta idee nuove dai feed di `feeds.txt`:
+Ogni notte GitHub Actions (workflow `nightly`) porta idee nuove dai feed di `feeds.txt`. Lo fa partire alle 3:17 italiane il cron del Worker `nous-api` (repository nous-mobile), perché i cron di GitHub slittano di ore; quello del workflow resta come riserva alle 5:17 e si ferma se il giro del giorno è già partito. Il giro:
 
 1. `npm run feeds` sceglie per ogni feed fino a 2 articoli nuovi, i più recenti (meno se la riga del feed ha `max=N`: i feed di AI e tecnologia ne portano uno, per bilanciare i temi). Esclude video, podcast e articoli già in biblioteca. Li segna come visti in `library/feeds.json`.
 2. `npm run distill -- --batch` li distilla con l'[API batch](https://platform.claude.com/docs/en/build-with-claude/batch-processing), a metà prezzo: la risposta arriva in qualche minuto, al massimo in 5 ore. Alla fine calcola gli embedding e scarta i duplicati.
