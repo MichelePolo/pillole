@@ -6,8 +6,10 @@ import { makeAnchorChecker } from './anchor.js';
 import { dedupIdeas } from './dedup.js';
 import { COMPATIBLE_PROMPT_VERSIONS, DISTILL_MODEL, LIBRARY_DIR, MAX_OUTPUT_TOKENS, MODEL, PROMPT_VERSION, RUNS_FILE, costUsd } from './config.js';
 import { loadSource, saveSource, type Source } from './extract.js';
-import { writeIdea } from './markdown.js';
+import { loadIdeas, writeIdea, type IdeaFile } from './markdown.js';
+import { polishIdeas } from './polish.js';
 import { buildUserMessage, SYSTEM_PROMPT } from './prompt.js';
+import { loadReviews } from './reviews.js';
 import { DistillOutput, normalizeRaw, OUTPUT_JSON_SCHEMA, softWarnings } from './schema.js';
 
 const HELP = `Uso: npm run distill -- [sorgenti...] [opzioni]
@@ -21,8 +23,9 @@ Opzioni:
   --force     ridistilla anche le sorgenti già fatte con questa versione del prompt
   --think     abilita il thinking adattivo (più lento e costoso, a volte più accurato)
   --no-dedup  non controlla i duplicati delle idee nuove (vedi npm run dedup)
+  --no-polish non rifinisce le idee nuove (termini non spiegati, chiuse a effetto: vedi npm run polish)
   --batch     usa l'API batch: costa la metà, ma la risposta arriva in minuti o ore (job notturno)
-  --model X   modello che distilla (predefinito: ${DISTILL_MODEL}; i duplicati li controlla ${MODEL})
+  --model X   modello che distilla (predefinito: ${DISTILL_MODEL}; duplicati e rifinitura li fa ${MODEL})
   --help      mostra questo aiuto`;
 
 const { values, positionals } = parseArgs({
@@ -33,6 +36,7 @@ const { values, positionals } = parseArgs({
     force: { type: 'boolean', default: false },
     think: { type: 'boolean', default: false },
     'no-dedup': { type: 'boolean', default: false },
+    'no-polish': { type: 'boolean', default: false },
     batch: { type: 'boolean', default: false },
     model: { type: 'string', default: DISTILL_MODEL },
     help: { type: 'boolean', default: false },
@@ -70,6 +74,9 @@ async function expandInputs(args: string[]): Promise<string[]> {
   }
   return out;
 }
+
+// Le fonti delle idee scritte in questo giro: la rifinitura rilegge il loro testo.
+const freshSources = new Map<string, Source>();
 
 interface RunTotals { sources: number; ideas: number; empty: number; skipped: number; failed: number; inTok: number; outTok: number; usd: number; anchorMissing: number }
 
@@ -176,6 +183,7 @@ async function handleMessage(source: Source, message: Anthropic.Message, totals:
       warnings: softWarnings(draft),
     });
     fresh.add(path.basename(file, '.md'));
+    freshSources.set(source.id, source);
     written++;
   }
 
@@ -272,10 +280,35 @@ async function main(): Promise<void> {
     }
   }
 
+  // Dopo i duplicati, sulle idee rimaste: le scartate non servono.
+  let polished = 0;
+  if (!values['dry-run'] && !values['no-polish'] && fresh.size > 0) {
+    try {
+      const discarded = new Set([...(await loadReviews())].filter(([, r]) => r.verdict === 'discard').map(([id]) => id));
+      const bySource = new Map<string, IdeaFile[]>();
+      for (const i of await loadIdeas()) {
+        if (!fresh.has(i.meta.id) || discarded.has(i.meta.id)) continue;
+        bySource.set(i.meta.source.id, [...(bySource.get(i.meta.source.id) ?? []), i]);
+      }
+      const groups = [...bySource].flatMap(([id, ideas]) => {
+        const source = freshSources.get(id);
+        return source ? [{ source, ideas }] : [];
+      });
+      const p = await polishIdeas(client, MODEL, groups);
+      polished = p.edits;
+      totals.inTok += p.inTok;
+      totals.outTok += p.outTok;
+      totals.usd += p.usd;
+    } catch (err) {
+      // Le idee sono già scritte: senza la rifinitura arrivano alla revisione come sono.
+      console.error(`  ✗ rifinitura saltata: ${err instanceof Error ? err.message : String(err)} (rilanciala con npm run polish)`);
+    }
+  }
+
   console.log('\nRiepilogo');
   console.log(`  sorgenti elaborate: ${totals.sources} · saltate: ${totals.skipped} · fallite: ${totals.failed}`);
   if (!values['dry-run']) {
-    console.log(`  idee scritte: ${totals.ideas} · scartate come duplicati: ${duplicates} · sorgenti senza idee durevoli: ${totals.empty}`);
+    console.log(`  idee scritte: ${totals.ideas} · scartate come duplicati: ${duplicates} · modifiche di rifinitura: ${polished} · sorgenti senza idee durevoli: ${totals.empty}`);
     console.log(`  anchor non trovati nella fonte: ${totals.anchorMissing}${totals.anchorMissing ? ' (controllali in revisione)' : ''}`);
   }
   console.log(`  token: ${totals.inTok} in, ${totals.outTok} out · costo${values['dry-run'] ? ' stimato' : ''}: ${totals.usd.toFixed(4)} $`);
