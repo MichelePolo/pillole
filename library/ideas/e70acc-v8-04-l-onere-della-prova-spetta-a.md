@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nell'argomento della teiera di Bertrand Russell, a chi spetta l'onere della prova e perché non basta dire «non puoi dimostrare il contrario»?
   a: "Spetta a chi afferma l'esistenza della teiera: non poterne provare l'assenza non rende ragionevole crederci."
-deep: Secondo Pievani oggi molti avversari della scienza usano come arma retorica il falso argomento dell'assenza di prove, e molti ci cascano. Cita la tecnica di dibattito dell'attivista statunitense Charles Kirk, Prove me wrong (dimostrami che ho torto), che giudica mistificante perché scarica l'onere della prova su chi dubita invece che su chi sostiene la tesi.
+deep: Secondo Pievani oggi molti avversari della scienza usano come arma retorica il falso argomento dell'assenza di prove, e molti ci cascano. Il recensore Mario Barenghi porta come caso emblematico la tecnica di dibattito di un attivista statunitense, Prove me wrong (dimostrami che ho torto), e la giudica mistificante perché scarica l'onere della prova su chi dubita invece che su chi sostiene la tesi.
 image_subjects:
   - en:Russell's teapot
   - en:Bertrand Russell

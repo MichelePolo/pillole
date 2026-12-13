@@ -25,19 +25,7 @@ image_subjects:
   - en:Flight attendant
   - en:Film noir
   - en:Carlito's Way
-image:
-  key: b9872f1c25921d58c97fabad.webp
-  w: 800
-  h: 1198
-  credit: Austrian Airlines (www.austrian.com)
-  license: CC BY-SA 2.0
-  page: https://commons.wikimedia.org/wiki/File:Austrian_Crew_-_8961564592.jpg
-  article: en:Flight attendant
-  subject: Equipaggio di volo Austrian
-  focus:
-    x: 0.5
-    y: 0.15
-  subject_by: model
+image_miss: "tolta in revisione: foto promozionale di assistenti di volo di una compagnia, estranea al film"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-13T02:20:19.350Z

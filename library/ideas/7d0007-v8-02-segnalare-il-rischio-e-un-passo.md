@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché il progetto degli studenti AlziDetect è passato da strumento di rilevazione precoce a strumento di segnalazione del rischio?
   a: Perché la rilevazione richiede una rigorosa validazione clinica; la segnalazione del rischio invece indirizza il paziente verso una diagnosi completa in clinica.
-deep: "Ali-Mansur Valiyev ricorda Bukhara, dove i centri di screening sono molto distanti: lì si affronta il viaggio solo se si è già predisposti. Nel progetto pilota in due cliniche di Hong Kong il software ha segnalato come ad alto rischio cinque pazienti su circa 530; secondo Harihar Rengan oltre 165 pazienti sono poi andati da un medico di base."
+deep: "Il cofondatore Ali-Mansur Valiyev ricorda Bukhara, dove passava le estati da bambino e dove i centri di screening sono molto distanti: lì si affronta il viaggio solo se si sa di poter essere già a rischio. Nel progetto pilota in due cliniche di Hong Kong il software ha segnalato come ad alto rischio cinque pazienti su circa 530; secondo Harihar Rengan oltre 165 pazienti sono poi andati da un medico di base."
 image_subjects:
   - en:Magnetic resonance imaging
   - it:Morbo di Alzheimer

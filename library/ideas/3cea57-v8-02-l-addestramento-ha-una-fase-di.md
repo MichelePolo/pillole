@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella teoria di Tishby sull'addestramento delle reti profonde, che cosa accade nella seconda fase?
   a: Gli strati nascosti comprimono la rappresentazione dell'input, dimenticando i dettagli irrilevanti per la previsione.
-deep: "Le simulazioni usate non applicavano regolarizzazione, né decadimento dei pesi né dropout. Le due fasi si vedono anche nei gradienti: nelle prime epoche la media dei gradienti è circa tre ordini di grandezza maggiore della deviazione standard; poi l'errore si stabilizza e la deviazione standard diventa molto più rumorosa, tanto più quanto lo strato è lontano dall'uscita, perché il rumore si amplifica nella retropropagazione."
+deep: "Le simulazioni non usavano regolarizzazione, cioè tecniche che frenano l'adattamento eccessivo ai dati. Le due fasi si vedono anche nei gradienti, le correzioni che aggiornano i pesi della rete: nelle prime epoche, i primi passaggi completi sui dati, la loro media è circa mille volte la loro deviazione standard. Poi l'errore si stabilizza e i gradienti diventano molto più rumorosi, tanto più quanto lo strato è lontano dall'uscita, perché il rumore si amplifica mentre le correzioni risalgono dall'uscita verso l'ingresso."
 image_subjects:
   - en:Information bottleneck method
   - en:Naftali Tishby
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-13T02:20:19.346Z
 ---
 
-# L'addestramento ha una fase di apprendimento e una di compressione
+# Per Tishby l'addestramento prima apprende, poi comprime
 
-Secondo Naftali Tishby e Ravid Shwartz-Ziv, l'addestramento di una rete neurale profonda attraversa due fasi. Nella prima la rete impara a rappresentare i dati in ingresso e a ridurre l'errore di generalizzazione, cioè l'errore su dati mai visti. Nella seconda gli strati nascosti comprimono la rappresentazione dell'input e dimenticano i dettagli irrilevanti. Sul piano dell'informazione, dove ogni strato è un punto definito dall'informazione mutua con l'input e con l'etichetta, la compressione compare dopo che l'errore di generalizzazione è diventato molto piccolo. Per Tishby ==la parte più importante dell'apprendimento è in realtà dimenticare==.
+Secondo Naftali Tishby e Ravid Shwartz-Ziv, l'addestramento di una rete neurale profonda attraversa due fasi. Nella prima la rete impara a rappresentare i dati in ingresso e a ridurre l'errore di generalizzazione, cioè l'errore su dati mai visti. Nella seconda gli strati nascosti, quelli tra ingresso e uscita, comprimono la rappresentazione dell'input e dimenticano i dettagli irrilevanti. Nelle loro simulazioni, se si segna ogni strato come un punto su un piano secondo quanto rivela dell'input e dell'etichetta (la risposta corretta), si vede che la compressione compare dopo che l'errore di generalizzazione è diventato molto piccolo. Per Tishby ==la parte più importante dell'apprendimento è in realtà dimenticare==.

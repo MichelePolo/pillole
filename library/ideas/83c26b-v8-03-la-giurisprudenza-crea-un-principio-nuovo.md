@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nell'esempio del taxi usato da Deleuze, che cosa ha reso compatibili l'uso del taxi e il divieto di fumare?
   a: "Un nuovo principio giuridico: il taxi è stato istituito come servizio pubblico, e perciò vi si estende il divieto di fumare previsto nei luoghi pubblici."
-deep: Il capovolgimento avvenne in circa dieci anni. All'inizio i primi taxisti che vietavano il fumo suscitavano dibattito e qualcuno fu condannato; dopo, a essere condannato sarebbe stato il cliente che fuma, mentre il taxista che glielo impedisce non rischia nulla. Deleuze ripete l'esempio nelle lezioni e alla lettera D dell'Abécédaire.
+deep: Il capovolgimento avvenne in circa dieci anni. All'inizio i primi taxisti che vietavano il fumo suscitavano dibattito e qualcuno fu condannato; dopo, a essere condannato sarebbe stato il cliente che fuma, mentre il taxista che glielo impedisce non rischia nulla. Deleuze ripete l'esempio nelle lezioni e alla lettera G (come «gauche», sinistra) dell'Abécédaire, la lunga intervista filmata ordinata secondo le lettere dell'alfabeto.
 image_subjects:
   - it:Tassì
   - it:Gilles Deleuze
@@ -42,4 +42,4 @@ created: 2026-12-13T02:20:19.365Z
 
 # La giurisprudenza crea un principio nuovo davanti al caso nuovo
 
-Deleuze porta l'esempio del taxi per mostrare la logica giurisprudenziale, che per lui è leibniziana, creatrice e casuistica, cioè procede caso per caso. Per molto tempo fumare in taxi fu lecito, perché il taxi era assimilato a un appartamento mobile e il cliente a un affittuario. Poi il taxi è stato istituito come servizio pubblico, e nei luoghi pubblici il fumo è vietato. Con questo nuovo principio due pratiche prima incompatibili, usare il taxi e vietare di fumare, sono diventate compossibili, cioè possono coesistere. ==Un nuovo taglio delle cose produce effetti concretissimi sulle vite.==
+Deleuze porta l'esempio del taxi per mostrare la logica giurisprudenziale, che per lui è leibniziana, creatrice e casuistica, cioè procede caso per caso. Per molto tempo fumare in taxi fu lecito, perché il taxi era assimilato a un appartamento mobile e il cliente a un affittuario. Poi il taxi è stato istituito come servizio pubblico, e nei luoghi pubblici il fumo è vietato. Con questo nuovo principio due pratiche prima incompatibili, usare il taxi e vietare di fumare, sono diventate compossibili, cioè possono coesistere. ==Questo nuovo taglio delle cose, che fa del taxi un luogo pubblico, produce effetti concretissimi==: i clienti non possono più fumare e i taxisti non devono più subire il fumo passivo.

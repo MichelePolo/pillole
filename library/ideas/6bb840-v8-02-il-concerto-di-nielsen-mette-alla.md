@@ -2,7 +2,7 @@
 id: 6bb840-v8-02-il-concerto-di-nielsen-mette-alla
 lang: it
 kind: concetto
-context: Carl Nielsen, il Concerto per violino op. 33
+context: Carl Nielsen, Concerto per violino op. 33
 topics:
   - musica
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa richiede il Concerto per violino di Nielsen al solista, oltre alla padronanza tecnica?
   a: Un senso dell'architettura musicale, perché l'opera alterna lirismo ed energia orchestrale con instabilità armonica e ritmica.
-deep: Nell'incisione del 2023 con la Danish National Symphony Orchestra diretta da Fabio Luisi, la violinista Bomsori Kim è stata lodata dalla critica per la qualità luminosa del suono e per la capacità di librarsi liricamente sopra l'orchestra. Nei passaggi simili a cadenze, in cui il solista suona libero e in evidenza, porta una spontaneità rapsodica.
+deep: Nell'incisione uscita nel 2023 con la Danish National Symphony Orchestra diretta da Fabio Luisi, la violinista Bomsori Kim è stata lodata dalla critica per la qualità luminosa del suono e per la capacità di librarsi liricamente sopra l'orchestra. Nei passaggi simili a cadenze, in cui il solista suona libero e in evidenza, porta una spontaneità rapsodica.
 image_subjects:
   - it:Carl Nielsen
   - it:Concerto per violino (Nielsen)
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-13T02:20:19.381Z
 ---
 
-# Il concerto di Nielsen mette alla prova la costruzione
+# Il concerto di Nielsen chiede al solista il senso dell'architettura
 
-Il Concerto per violino di Carl Nielsen (op. 33) alterna passaggi lirici, in cui il violino canta una melodia, e una scrittura orchestrale energica. A questo si aggiunge un'instabilità imprevista nell'armonia, cioè nel modo in cui si susseguono gli accordi, e nel ritmo. Secondo l'articolo di Georg Predota, per questo il solista non può affidarsi alla sola bravura: servono un notevole dominio tecnico e il senso dell'architettura musicale, cioè la capacità di tenere insieme le parti contrastanti in un disegno unitario. ==Il solista deve dominare tecnica e struttura.==
+Il Concerto per violino di Carl Nielsen (op. 33) alterna passaggi lirici, in cui il violino canta una melodia, e una scrittura orchestrale energica. A questo si aggiunge un'instabilità imprevista nell'armonia, cioè nel modo in cui si susseguono gli accordi, e nel ritmo. Secondo Georg Predota, per questo il concerto chiede al solista ==un notevole dominio tecnico e il senso dell'architettura musicale==, cioè la capacità di tenere insieme le parti contrastanti in un disegno unitario.

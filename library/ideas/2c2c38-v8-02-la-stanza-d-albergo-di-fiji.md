@@ -25,16 +25,7 @@ image_subjects:
   - en:Long take
   - en:Early cinema
   - en:Theatre
-image:
-  key: 3261ca0b9ffdc327ef29b550.webp
-  w: 800
-  h: 1166
-  credit: Lafayette Photo, London
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg
-  article: en:Theatre
-  subject: Sarah Bernhardt
-  subject_by: model
+image_miss: "tolta in revisione: Sarah Bernhardt in Amleto, estranea al film"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-13T02:20:19.350Z
@@ -42,4 +33,4 @@ created: 2026-12-13T02:20:19.350Z
 
 # La stanza d'albergo di Fiji funziona da palcoscenico
 
-Nel corto Fiji la camera d'albergo equivale a un palcoscenico teatrale, e lo si capisce dalla prima scena. La ragazza che fa la dimostrazione di sicurezza è ripresa in un quasi-piano-sequenza, cioè una ripresa lunga con pochissimi stacchi di montaggio, e guarda dritta in macchina, verso lo spettatore, come se fosse su un palco. Secondo il critico Alessandro Aniballi, questa frontalità richiama il cinema delle origini, quello dei primi decenni, in cui gli attori si rivolgevano al pubblico invece di fingere che non ci fosse. ==La stanza è uno spazio scenico, non un semplice ambiente.==
+Nel corto Fiji ==la camera d'albergo equivale a un palcoscenico teatrale==, e lo si capisce dalla prima scena. La ragazza che fa la dimostrazione di sicurezza è ripresa in un quasi-piano-sequenza, cioè una ripresa lunga con pochissimi stacchi di montaggio, e guarda dritta in macchina, verso lo spettatore, come se fosse su un palco. Secondo il critico Alessandro Aniballi, questa frontalità richiama il cinema delle origini, quello dei primi decenni, in cui gli attori si rivolgevano al pubblico invece di fingere che non ci fosse.

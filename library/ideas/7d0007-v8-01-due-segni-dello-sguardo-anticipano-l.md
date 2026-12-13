@@ -2,7 +2,7 @@
 id: 7d0007-v8-01-due-segni-dello-sguardo-anticipano-l
 lang: it
 kind: concetto
-context: Ryan Zhu, AlziDetect e il test dello sguardo
+context: AlziDetect, il test dello sguardo
 topics:
   - biologia
 subtopics:
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-13T02:20:19.394Z
 ---
 
-# Due segni dello sguardo anticipano l'Alzheimer
+# Due segni dello sguardo possono segnalare l'Alzheimer precoce
 
-Secondo Ryan Zhu, cofondatore di AlziDetect, la letteratura scientifica indica due segni precoci di Alzheimer misurabili con una telecamera. Il primo: nei pazienti con Alzheimer, e in generale con demenza, i movimenti oculari orizzontali tendono a essere più lenti, con differenze dell'ordine dei millisecondi, impercettibili a occhio nudo ma rilevabili da telecamere abbinate a un modello di machine learning (apprendimento automatico). Il secondo: la capacità di concentrazione diminuisce nel tempo, e si misura chiedendo al paziente di fissare a lungo un punto sullo schermo. AlziDetect usa questi due segnali nel suo test dello sguardo.
+Secondo Ryan Zhu, cofondatore di AlziDetect, una start-up nata da un progetto di studenti delle superiori, la letteratura scientifica indica due segni precoci di Alzheimer misurabili con una telecamera. Il primo: nei pazienti con Alzheimer, e in generale con demenza, i movimenti oculari orizzontali tendono a essere più lenti, con differenze dell'ordine dei millisecondi, impercettibili a occhio nudo ma rilevabili da telecamere abbinate a un modello di machine learning (apprendimento automatico). Il secondo: la capacità di concentrazione diminuisce nel tempo, e si misura chiedendo al paziente di fissare a lungo un punto sullo schermo. AlziDetect usa questi due segnali nel suo test dello sguardo.

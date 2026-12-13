@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel libro Sei storie di buona ignoranza di Telmo Pievani, quale tipo di ignoranza è il preludio al vero progresso scientifico?
   a: Quella di chi sa di non sapere, l'ignoranza pienamente consapevole.
-deep: "Pievani elenca quanto ignoriamo: la quasi totalità dell'universo è fatta di materia ed energia oscure, così chiamate perché se ne intuisce la presenza ma non si vedono; sono classificate poco più di due milioni di specie viventi, ma restano quasi ignoti batteri, microbi e virus; non sappiamo a che serva l'80% del DNA. Anche gli scienziati, avverte, cadono in errori non riconosciuti e autoinganni."
+deep: "Pievani elenca quanto ignoriamo: la quasi totalità dell'universo è fatta di materia ed energia oscure, così chiamate perché se ne intuisce la presenza ma non si vedono; sono classificate poco più di due milioni di specie viventi, ma della varietà di batteri, microbi e virus sappiamo pochissimo; non sappiamo a che serva l'80% del DNA. Anche gli scienziati, avverte, cadono in errori non riconosciuti e autoinganni."
 image_subjects:
   - it:Telmo Pievani
   - en:James Clerk Maxwell
@@ -44,4 +44,4 @@ created: 2026-12-13T02:20:19.337Z
 
 # Sapere di non sapere è il motore della scienza
 
-Nel libro Sei storie di buona ignoranza Telmo Pievani distingue tre ignoranze. C'è quella di chi non sa di non sapere, e quella di chi presume di sapere senza sapere. C'è poi quella di chi sa di non sapere: per il fisico Maxwell, che Pievani cita, questa ignoranza pienamente consapevole prepara ogni vero progresso scientifico. Il legame con la conoscenza è stretto: la scienza avanza mettendo a fuoco i fenomeni che sfuggono alle spiegazioni già acquisite, e quasi ogni scoperta rivela cose che prima non sapevamo di ignorare. ==Accorgersi di ciò che non si sa mette in moto la conoscenza.==
+Nel libro Sei storie di buona ignoranza Telmo Pievani distingue tre ignoranze. C'è quella di chi non sa di non sapere, e quella di chi presume di sapere senza sapere. C'è poi quella di chi sa di non sapere: per il fisico Maxwell, che Pievani cita, questa ignoranza pienamente consapevole prepara ogni vero progresso scientifico. Il legame tra ignoranza e conoscenza è stretto: la scienza avanza mettendo a fuoco i fenomeni che sfuggono alle spiegazioni già acquisite, e quasi ogni scoperta rivela cose che prima non sapevamo di ignorare. ==Accorgersi di ciò che non si sa mette in moto la conoscenza.==

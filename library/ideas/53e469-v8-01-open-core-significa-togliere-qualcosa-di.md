@@ -12,6 +12,7 @@ source:
   id: 53e469ccbdd5
   lang: en
   title: Redis is not "open core"
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/121
 anchor: In an open core business model around an open source system it is *fundamental* that you take something useful out of the free software part.
@@ -19,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Sanfilippo, che cosa distingue un vero modello open core da un semplice software modulare con alcune parti a pagamento?
   a: Nell'open core si toglie alla parte libera qualcosa di utile per renderlo proprietario; la sola modularità non basta.
-deep: "Sanfilippo spiega perché la sola modularità non basta a parlare di open core: Redis è modulare da tempo, ma i moduli non sono nati per mettere un prezzo a funzioni prima disponibili. Le streams, una delle nuove strutture dati di Redis 5, sono state realizzate quando il sistema era già modulare e sono nel nucleo con licenza BSD."
+deep: "Sanfilippo spiega perché la sola modularità non basta a parlare di open core: Redis è modulare da tempo, ma i moduli non sono nati per mettere un prezzo a funzioni prima disponibili. Gli stream, una delle nuove strutture dati di Redis 5, sono stati realizzati quando il sistema era già modulare e sono nel nucleo con la licenza BSD, una licenza libera molto permissiva."
 image_subjects:
   - it:Redis
   - it:Open core
