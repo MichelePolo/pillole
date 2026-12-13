@@ -19,7 +19,8 @@
     "test": "node --import tsx --test src/*.test.ts",
     "images": "tsx src/images-cli.ts",
     "images:sheets": "tsx src/images-sheets.ts",
-    "deep": "tsx src/deep-cli.ts"
+    "deep": "tsx src/deep-cli.ts",
+    "polish": "tsx src/polish-cli.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
