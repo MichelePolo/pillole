@@ -12,6 +12,8 @@
 # Hyperallergic, Apollo, Antinomie, Cineforum (feed non trovato), TheCollector (mescola arte, storia e filosofia),
 # The Quietus ed Early Music America (soprattutto recensioni e annunci).
 # The Paris Review: tolta il 16 novembre 2026, rispondeva 403 a un articolo a notte (10, 11, 13 e 14 novembre).
+# skip=PEZZO lascia fuori gli articoli il cui indirizzo contiene PEZZO. Quinlan: la rubrica «Palestina – Citazione»
+# ripubblica quasi le stesse citazioni di registi (distillata il 18 e il 24 novembre e l'8 dicembre 2026: doppioni).
 
 # --- AI e tecnologia: un articolo per feed a notte, il tema è già il più rappresentato
 https://simonwillison.net/atom/entries/ max=1 # Simon Willison, solo i post lunghi (EN)
@@ -48,7 +50,7 @@ https://www.sensesofcinema.com/feed/ # Senses of Cinema (EN)
 https://publicdomainreview.org/rss.xml # The Public Domain Review (EN)
 https://www.publicbooks.org/feed/ max=2 # Public Books (EN)
 https://www.leparoleelecose.it/?feed=rss2 max=2 # Le parole e le cose (IT)
-https://quinlan.it/feed/ max=2 # Quinlan, critica cinematografica (IT)
+https://quinlan.it/feed/ max=2 skip=palestina-citazione # Quinlan, critica cinematografica (IT)
 https://musicologynow.org/feed/ max=2 # Musicology Now, American Musicological Society (EN)
 https://www.dailyartmagazine.com/feed/ max=2 # DailyArt Magazine, storia dell'arte (EN)
 https://www.cinefiliaritrovata.it/feed/ max=2 # Cinefilia Ritrovata, Cineteca di Bologna (IT)

@@ -9,6 +9,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { JSDOM } from 'jsdom';
 import { LIBRARY_DIR } from './config.js';
+import { isSkipped, parseFeedLine, type FeedLine } from './feed-line.js';
 import { loadIdeas } from './markdown.js';
 import { oneLine } from './sanitize.js';
 
@@ -71,18 +72,7 @@ export function parseFeed(xml: string, base: string): Item[] {
   return items;
 }
 
-// Una riga di feeds.txt: «URL [max=N] # nome». max=N abbassa per quel feed il numero di articoli
-// a notte (mai sopra --max): serve a bilanciare i temi senza togliere le fonti.
-export function parseFeedLine(line: string): { url: string; name: string; max?: number } | null {
-  const l = line.trim();
-  if (!/^https?:\/\//.test(l)) return null;
-  const [head, ...comment] = l.split('#');
-  const [url, ...opts] = head.trim().split(/\s+/);
-  const m = opts.map((o) => /^max=(\d+)$/.exec(o)).find(Boolean);
-  return { url, name: comment.join('#').trim() || new URL(url).hostname, ...(m && { max: Number(m[1]) }) };
-}
-
-async function readFeeds(): Promise<{ url: string; name: string; max?: number }[]> {
+async function readFeeds(): Promise<FeedLine[]> {
   const lines = (await readFile(FEEDS_FILE, 'utf8')).split('\n');
   return lines.map(parseFeedLine).filter((f): f is NonNullable<typeof f> => f !== null);
 }
@@ -109,7 +99,7 @@ async function main(): Promise<void> {
       if (items.length === 0) throw new Error('nessuna voce nel feed');
       const seen = new Set(st.seen);
       const fresh = items
-        .filter((i) => !seen.has(i.link) && !known.has(articleKey(i.link)) && !NOT_TEXT.test(new URL(i.link).pathname))
+        .filter((i) => !seen.has(i.link) && !known.has(articleKey(i.link)) && !NOT_TEXT.test(new URL(i.link).pathname) && !isSkipped(i.link, feed))
         .sort((a, b) => b.date - a.date)
         .slice(0, Math.min(max, feed.max ?? max));
       for (const i of fresh) console.log(`  + ${i.title || i.link}`);
