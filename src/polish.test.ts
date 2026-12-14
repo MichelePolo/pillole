@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { applyEdits, MAX_GROWTH, replaceBody, type Edit } from './polish.js';
+import { applyEdits, isInsertion, MAX_GROWTH, replaceBody, type Edit } from './polish.js';
 
 const e = (da: string, a: string, extra: Partial<Edit> = {}): Edit => ({ n: 1, campo: 'corpo', tipo: 'termine', da, a, motivo: '', ...extra });
 
@@ -30,8 +30,8 @@ test("rifiuta un'aggiunta troppo lunga, un «da» assente o vuoto e gli a capo",
 });
 
 test('le modifiche valgono sul testo lasciato dalle precedenti', () => {
-  const r = applyEdits('Usa una pipe.', [e('una pipe', 'una pipe (un tubo tra due comandi)'), e('(un tubo tra due comandi)', '(un collegamento tra due comandi)')]);
-  assert.equal(r.text, 'Usa una pipe (un collegamento tra due comandi).');
+  const r = applyEdits('Usa una pipe.', [e('una pipe', 'una pipe (un tubo tra due comandi)'), e('tra due comandi)', 'tra due comandi, in Unix)')]);
+  assert.equal(r.text, 'Usa una pipe (un tubo tra due comandi, in Unix).');
 });
 
 test('replaceBody cambia solo il corpo', () => {
@@ -44,4 +44,16 @@ test('una chiusa a effetto si toglie soltanto', () => {
   const r = applyEdits(body, [e('Così la natura insegna.', 'La pala dura di più.', { tipo: 'chiusa' })]);
   assert.equal(r.text, body);
   assert.deepEqual(r.rejected.map((x) => x.why), ['una chiusa si toglie, non si riscrive']);
+});
+
+test('un termine si spiega con un inciso, senza togliere o cambiare parole', () => {
+  assert.equal(isInsertion('la AGPL', 'la AGPL (una licenza libera)'), true);
+  assert.equal(isInsertion('Rilke attraversò', 'Rilke (poeta di lingua tedesca) attraversò'), true);
+  assert.equal(isInsertion('con il Requiem di Giuseppe Verdi,', 'con una musica solenne,'), false);
+  assert.equal(isInsertion('agli archi', 'agli strumenti a corda'), false);
+  assert.equal(isInsertion('la AGPL', 'la AGPL'), false);
+  const body = 'Un utente lo ha pubblicato con il Requiem di Giuseppe Verdi, e il video è circolato.';
+  const r = applyEdits(body, [e('con il Requiem di Giuseppe Verdi,', 'con una musica solenne,')]);
+  assert.equal(r.text, body);
+  assert.deepEqual(r.rejected.map((x) => x.why), ['un termine si spiega, non si sostituisce']);
 });
