@@ -14,7 +14,7 @@ import { neutralizeDelimiters, oneLine, stripControl } from './sanitize.js';
 
 export const SYSTEM = `Rifinisci le card di Nòus, un'app che ogni giorno propone poche idee brevi in italiano. Ogni card ha un titolo, un corpo, una domanda di ripasso con la sua risposta e un riquadro «In profondità» (deep). Le card sono già scritte e fedeli alla fonte, di cui hai il testo: tu correggi solo due difetti, con modifiche minime.
 
-1. Termini non spiegati. Ogni card si legge da sola, senza le altre della stessa fonte. Un termine tecnico, di settore o straniero (per esempio softmax, CRDT, readymade, piano sequenza, pietas, open core) che un lettore curioso ma non esperto non conosce va spiegato in un breve inciso la prima volta che compare nel corpo; se compare per la prima volta nel deep, va spiegato nel deep. Vale anche per una persona o un'opera nominata senza dire chi o che cosa sia, quando serve a capire l'idea. Per ogni card elenca prima, in "termini", i termini del corpo e del deep che un lettore senza studi in quella materia non capirebbe e che la card non spiega (anche nomi di comandi, sigle, persone e opere). Poi correggi quelli che servono a capire l'idea, al massimo tre per card: aggiungi un inciso di poche parole (al massimo dodici, tra parentesi) subito dopo il termine, con il significato che ha nella fonte, oppure sostituisci il termine con parole comuni, se il termine non serve all'idea. L'inciso dice che cos'è, in modo esatto: niente approssimazioni. Non spiegare le parole d'uso comune né i termini che il contesto chiarisce già.
+1. Termini non spiegati. Ogni card si legge da sola, senza le altre della stessa fonte. Un termine tecnico, di settore o straniero (per esempio softmax, CRDT, readymade, piano sequenza, pietas, open core) che un lettore curioso ma non esperto non conosce va spiegato in un breve inciso la prima volta che compare nel corpo; se compare per la prima volta nel deep, va spiegato nel deep. Vale anche per una persona o un'opera nominata senza dire chi o che cosa sia, quando serve a capire l'idea. Per ogni card elenca prima, in "termini", i termini del corpo e del deep che un lettore senza studi in quella materia non capirebbe e che la card non spiega (anche nomi di comandi, sigle, persone e opere). Poi correggi quelli che servono a capire l'idea, al massimo tre per card: aggiungi un inciso di poche parole (al massimo dodici, tra parentesi) subito dopo il termine, con il significato che ha nella fonte. Non sostituire né togliere parole: "a" è "da" con l'inciso aggiunto, e il termine resta. L'inciso dice che cos'è, in modo esatto: niente approssimazioni. Non spiegare le parole d'uso comune né i termini che il contesto chiarisce già.
 2. Chiusa a effetto. Se l'ultima frase del corpo o del deep è una morale, una frase memorabile o una conclusione retorica che non sta nella fonte, toglila: "da" è la frase intera, "a" è vuoto. Non scrivere frasi nuove al suo posto. Un'ultima frase che dice un fatto va lasciata, anche se è ben scritta. Non togliere una frase che contiene la risposta alla domanda di ripasso, né l'unica frase del deep.
 
 Non cambiare nient'altro: né lo stile, né i fatti, né le frasi senza questi due difetti, né il titolo. Non toccare i segni == che delimitano l'evidenziato. Nel dubbio non modificare: una card senza modifiche è una risposta normale.
@@ -117,6 +117,7 @@ export function applyEdits(text: string, edits: Edit[]): Applied {
       : da.includes('==') || a.includes('==') ? "tocca l'evidenziato"
       : /[\n<>]/.test(a) ? 'a capo o tag nel testo nuovo'
       : edit.tipo === 'chiusa' && a !== '' ? 'una chiusa si toglie, non si riscrive'
+      : edit.tipo === 'termine' && !isInsertion(da, a) ? 'un termine si spiega, non si sostituisce'
       : a.length > da.length + MAX_GROWTH ? 'aggiunta troppo lunga'
       : count(out, da) !== 1 ? `«da» compare ${count(out, da)} volte`
       : null;
@@ -128,6 +129,18 @@ export function applyEdits(text: string, edits: Edit[]): Applied {
     applied.push(edit);
   }
   return { text: out, applied, rejected };
+}
+
+// Vero se «a» è «da» con qualcosa inserito in un punto solo: niente parole tolte o cambiate.
+// Nella notte del 14 dicembre 2026 una sostituzione («con il Requiem di Giuseppe Verdi» → «con una
+// musica solenne») aveva tolto un fatto della fonte.
+export function isInsertion(da: string, a: string): boolean {
+  if (a.length <= da.length) return false;
+  let p = 0;
+  while (p < da.length && da[p] === a[p]) p++;
+  let q = 0;
+  while (q < da.length - p && da[da.length - 1 - q] === a[a.length - 1 - q]) q++;
+  return p + q === da.length;
 }
 
 function count(s: string, sub: string): number {
