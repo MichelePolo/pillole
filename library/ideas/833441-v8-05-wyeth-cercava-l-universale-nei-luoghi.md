@@ -11,15 +11,15 @@ source:
   id: 833441269b1b
   lang: en
   title: "Masterpiece Story: Christina’s World by Andrew Wyeth"
-  author: Guest Author
+  author: Alex Cohen
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/christinas-world-andrew-wyeth/
 anchor: sharing their belief that the universal could be uncovered in the minute and mundane.
 anchor_check: exact
 quiz:
-  q: Quale convinzione Andrew Wyeth ereditò dal padre dai filosofi Thoreau ed Emerson?
-  a: Che l'universale si possa scoprire nel piccolo e nel quotidiano, per questo dipinse per decenni gli stessi luoghi.
-deep: L'articolo suggerisce che l'insistenza del padre sull'attenzione esaustiva abbia preparato lo stile forense di Andrew, cioè quasi da indagine, tanto è minuzioso. Persone, natura, edifici e interni del Nordest rurale occuparono la sua attenzione per settant'anni. Quella dedizione al luogo e al realismo gli valse ammirazione e, insieme, altrettanta indifferenza critica.
+  q: Quale idea dei filosofi Thoreau ed Emerson Andrew Wyeth fece sua seguendo il padre?
+  a: Che l'universale si possa scoprire nel piccolo e nel quotidiano; per questo dipinse per decenni gli stessi luoghi.
+deep: Il padre, N.C. Wyeth, era il celebre illustratore dell'Isola del tesoro, e Andrew era il più giovane dei figli. Wyeth diceva di sentire molto l'elemento personale di ciò che dipingeva, e che in questo stava tutta la qualità del suo lavoro. Quella dedizione al luogo e al realismo gli valse ammirazione e, insieme, altrettanta indifferenza critica.
 image_subjects:
   - en:N. C. Wyeth
   - it:Andrew Wyeth
@@ -41,4 +41,4 @@ created: 2026-12-14T02:21:04.587Z
 
 # Wyeth cercava l'universale nei luoghi che conosceva
 
-Andrew Wyeth, figlio dell'illustratore N.C. Wyeth, fu giudicato troppo fragile per andare a scuola e studiò pittura e disegno nello studio del padre. Qui imparò un'attenzione minuziosa ed empatica per il soggetto. Ereditò da lui anche l'affinità con Thoreau ed Emerson, filosofi trascendentalisti, convinti che l'universale si scopra nel piccolo e nel quotidiano. Per quasi tutta la carriera, per settant'anni, osservò da vicino due soli luoghi: la zona di Chadd's Ford in Pennsylvania e Cushing nel Maine. Voleva andare più a fondo in ciò che conosceva intimamente fin dall'infanzia.
+Andrew Wyeth, figlio dell'illustratore N.C. Wyeth, fu giudicato troppo fragile per andare a scuola e studiò pittura e disegno nello studio del padre. Qui imparò un'attenzione minuziosa ed empatica per il soggetto. Ereditò da lui anche l'affinità con Thoreau ed Emerson, filosofi americani dell'Ottocento detti trascendentalisti, convinti che l'universale si scopra nel piccolo e nel quotidiano. Per quasi tutta la carriera, per settant'anni, osservò da vicino due soli luoghi: la zona di Chadd's Ford in Pennsylvania e Cushing nel Maine. Voleva andare più a fondo in ciò che conosceva intimamente fin dall'infanzia.

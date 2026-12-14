@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Marrone, quale ideologia sta dietro la condanna del mangiare di notte, anche dove il galateo non lo vieta?
   a: L'idea che il sonno non vada disturbato, perché bisogna dormire bene per essere in forma di giorno e lavorare di più e meglio.
-deep: "A questa morale contribuisce anche il medico che pontifica sulla salute: una digestione disturbata da incubi, causati per esempio da un piatto di rigatoni rifritto o da una fetta di panettone avanzata dopo una cena. Marrone ricorda inoltre che l'islamismo ha proposto come penitenza annuale proprio il non mangiare alla luce del giorno, segno che gli orari del cibo hanno un valore morale."
+deep: "A questa morale contribuisce anche il medico che pontifica sulla salute evocando una digestione disturbata da incubi, causati per esempio da un piatto di rigatoni rifritto o da una fetta di panettone avanzata dopo una cena. Marrone ricorda inoltre che l'islam, con il Ramadan, ha proposto come penitenza annuale proprio il non mangiare alla luce del giorno, segno che gli orari del cibo hanno un valore morale."
 image_subjects:
   - en:Snack
   - en:Night eating syndrome
@@ -42,4 +42,4 @@ created: 2026-12-14T02:21:04.639Z
 
 # Mangiare di notte sfida la morale del buon sonno
 
-Gianfranco Marrone osserva che esiste una morale del nutrirsi che esclude le ore piccole. Il galateo, in linea di principio, non vieterebbe di mangiare di notte; ad agire è piuttosto l'ideologia del non disturbare un sonno che si vuole libero da ogni piacere fuori orario. Il motivo è produttivo: si deve dormire bene per essere in forma di giorno, cioè per lavorare di più e meglio. Il cibo notturno diventa così una piccola trasgressione, perché sposta il corpo dal tempo del riposo a quello del desiderio. ==Le regole su quando mangiare dicono quali valori governano il tempo di una società.==
+Gianfranco Marrone osserva che esiste una morale del nutrirsi che esclude le ore piccole. Il galateo, in linea di principio, non vieterebbe di mangiare di notte; ad agire è piuttosto l'ideologia del non disturbare un sonno che si vuole libero da ogni piacere fuori orario. Il motivo è produttivo: si deve dormire bene per essere in forma di giorno, cioè per lavorare di più e meglio. ==Le regole su quando mangiare dicono quali valori governano il tempo di una società.==

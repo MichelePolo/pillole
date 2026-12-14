@@ -13,7 +13,7 @@ source:
   id: 833441269b1b
   lang: en
   title: "Masterpiece Story: Christina’s World by Andrew Wyeth"
-  author: Guest Author
+  author: Alex Cohen
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/christinas-world-andrew-wyeth/
 anchor: Wyeth was pitched against Abstract Expressionists like Rothko himself.
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché critici come Clement Greenberg guardavano con diffidenza ad Andrew Wyeth?
   a: "Perché lo ritenevano volutamente non moderno: ostinato nel realismo rurale mentre l'astrazione newyorkese costruiva il prestigio internazionale dell'arte americana."
-deep: "Il rifiuto critico non ha impedito al quadro di diventare un'icona, come American Gothic, Nighthawks e Whaam!, dipinti americani ormai riferimenti culturali comuni. Il suo influsso arriva nella cultura di massa: la serie di videogiochi The Last of Us ha riprodotto la fattoria degli Olson, e un episodio di Atlanta porta il nome di Wyeth."
+deep: "Il rifiuto critico non ha impedito al quadro di diventare un'icona, come American Gothic, Nighthawks e Whaam!, dipinti americani ormai riferimenti culturali comuni. Il suo influsso arriva nella cultura di massa: la serie di videogiochi The Last of Us ha riprodotto la fattoria degli Olson, e un episodio della serie televisiva Atlanta, di Donald Glover, porta il nome di Wyeth."
 image_subjects:
   - en:Mark Rothko
   - en:Clement Greenberg

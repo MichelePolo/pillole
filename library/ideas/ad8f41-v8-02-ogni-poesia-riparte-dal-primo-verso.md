@@ -18,8 +18,8 @@ anchor: continuando poi in un’improvvisazione libera sullo stesso tema
 anchor_check: exact
 quiz:
   q: Come è costruita ogni poesia di Rilkeana di Ana Hatherly rispetto al testo di Rilke?
-  a: Ha per titolo il primo verso di una poesia di Rilke, inizia con la sua traduzione o reinterpretazione e poi continua in una libera improvvisazione, con ulteriori varianti dette glosse.
-deep: "Un esempio è la poesia «Gli Affannati», che ha per titolo e punto di partenza il verso «Wir sind die Treibenden» dal sonetto XXII della prima parte dei Sonetti a Orfeo. Hatherly lo trasforma in un'immagine propria: l'acqua che cade da una cascata e prosegue dimentica del volo."
+  a: Ha per titolo il primo verso di una poesia di Rilke, inizia con la sua traduzione o reinterpretazione e poi continua in una libera improvvisazione, e con la «glossa» si dispiega in ulteriori sotto-varianti.
+deep: "Un esempio è la poesia «Gli Affannati», che ha per titolo e punto di partenza il verso «Wir sind die Treibenden» (reso da Hatherly con «Affannati lo siamo») dal sonetto XXII della prima parte dei Sonetti a Orfeo. Hatherly lo trasforma in un'immagine propria: l'acqua che cade da una cascata e prosegue dimentica del volo."
 image_subjects:
   - it:Rainer Maria Rilke
   - en:Rainer Maria Rilke
@@ -43,4 +43,4 @@ created: 2026-12-14T02:21:04.644Z
 
 # Ogni poesia riparte dal primo verso di Rilke
 
-Il metodo di Rilkeana, il libro in cui Ana Hatherly rilegge Rilke (Rainer Maria Rilke, poeta tedesco), è descritto da Serena Cacchioli nella prefazione. Ogni poesia ha per titolo il primo verso, in tedesco, di un testo di Rilke e comincia con la traduzione o reinterpretazione in portoghese di quel verso. Poi prosegue in una libera improvvisazione sullo stesso tema. Per ogni variazione elegiaca l'autrice usa inoltre la «glossa», un dispositivo che dispiega il poema in ulteriori sotto-varianti. ==I testi di Hatherly tengono Rilke in trasparenza==, come una scrittura su carta velina che lascia emergere gli strati sottostanti a ogni verso e a ogni silenzio.
+Il metodo di Rilkeana, il libro in cui la poetessa portoghese Ana Hatherly rilegge Rainer Maria Rilke (poeta di lingua tedesca nato a Praga), è descritto da Serena Cacchioli nella prefazione. Ogni poesia ha per titolo il primo verso, in tedesco, di un testo di Rilke e comincia con la traduzione o reinterpretazione in portoghese di quel verso. Poi prosegue in una libera improvvisazione sullo stesso tema. Per ogni variazione elegiaca l'autrice usa inoltre la «glossa», un dispositivo che dispiega il poema in ulteriori sotto-varianti. ==I testi di Hatherly tengono Rilke in trasparenza==, come una scrittura su carta velina che lascia emergere gli strati sottostanti a ogni verso e a ogni silenzio.

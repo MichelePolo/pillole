@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché Anderszewski dice che Schumann è un compositore «senza pelle» e che la sua musica è toccante?
   a: "Perché in lui non ci sono protezione né finzione né calcolo: la sua scrittura, a volte goffa o imperfetta, commuove proprio per quella vulnerabilità."
-deep: Il Concerto per violino di Schumann, uno dei preferiti di Anderszewski, ha un ultimo movimento difficilissimo e ossessivamente ripetitivo. Brahms e Clara (la moglie di Schumann) distrussero diverse opere tarde, tra cui un pezzo per viola, ritenendole frutto di una «mente folle» e volendo proteggere la reputazione di Schumann. Il concerto restò sconosciuto fino al 1927 circa.
+deep: Il Concerto per violino di Schumann, uno dei preferiti di Anderszewski, ha un ultimo movimento difficilissimo e ossessivamente ripetitivo. Secondo il pianista, Brahms e Clara (la moglie di Schumann) distrussero diverse opere tarde, tra cui un pezzo per viola, ritenendole frutto di una «mente folle» e volendo proteggere la reputazione di Schumann. Il concerto restò sconosciuto al pubblico per decenni, fino alla prima esecuzione del 1937.
 image_subjects:
   - en:Robert Schumann
   - en:Piotr Anderszewski
@@ -45,4 +45,4 @@ created: 2026-12-14T02:21:04.629Z
 
 # Schumann commuove proprio per la sua vulnerabilità
 
-Piotr Anderszewski descrive Robert Schumann come un compositore «senza pelle»: nessuna protezione, nessuna finzione, tutto lo raggiunge in modo diretto. Nella sua musica il pianista trova un'innocenza e un'assenza totale di calcolo, qualità che invece rimprovera a Brahms. La scrittura di Schumann è a volte goffa o imperfetta, e non sempre adatta agli strumenti, soprattutto agli strumenti a corda. ==Proprio per quella vulnerabilità tocca nel profondo==: l'imperfezione, per Anderszewski, non è un difetto da scusare ma ciò che rende la musica commovente.
+Piotr Anderszewski descrive Robert Schumann come un compositore «senza pelle»: nessuna protezione, nessuna finzione, tutto lo raggiunge in modo diretto. Nella sua musica il pianista trova un'innocenza e un'assenza totale di calcolo, qualità la cui mancanza, forse, rimprovera a Brahms. La scrittura di Schumann è a volte goffa o imperfetta, e non sempre adatta agli strumenti, soprattutto agli archi, come il violino. ==Proprio per quella vulnerabilità tocca nel profondo==.

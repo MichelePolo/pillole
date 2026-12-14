@@ -2,7 +2,7 @@
 id: 233981-v8-03-la-media-mensile-nasconde-i-picchi
 lang: it
 kind: metodo
-context: Esposito, come misurare la latenza in esercizio
+context: Tempi di risposta dei sistemi clinici
 topics:
   - tecnologia
   - matematica

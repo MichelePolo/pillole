@@ -18,7 +18,7 @@ source:
 anchor: As a matter of context, the Arietta actually does make sense after that ten-minute-or-so struggle.
 anchor_check: exact
 quiz:
-  q: Nella Sonata op. 111 di Beethoven, che rapporto vede Anderszewski tra il primo movimento e l'Arietta?
+  q: Nella Sonata op. 111 di Beethoven, che rapporto vede il pianista Piotr Anderszewski tra il primo movimento e l'Arietta?
   a: "L'Arietta trova senso dopo la lotta del primo movimento: senza quel conflitto non potrebbe esistere così."
 deep: "Il grande cambiamento strutturale dell'Arietta, un tema con variazioni, avviene quando Beethoven rompe lo schema: normalmente si dovrebbe finire con la struttura di 8 più 8 battute. Il motivo resta, ma la scrittura diventa libera e improvvisativa. Dopo la quarta variazione, Anderszewski non sa se la quinta si possa ancora chiamare variazione: la sente come una strana «falsa» coda (passaggio conclusivo) verso la fine."
 image_subjects:
@@ -44,4 +44,4 @@ created: 2026-12-14T02:21:04.630Z
 
 # L'Arietta di Beethoven ha senso dopo la lotta
 
-Nell'ultima sonata (composizione per pianoforte in più movimenti) di Beethoven, l'op. 111 in do minore, il primo movimento è relativamente breve e Anderszewski lo sente come una lotta psicologica e fisica. Non è il suo preferito, ma lo considera necessario: ci si chiede come potrebbe esistere la straordinaria Arietta (il tempo finale, un tema con variazioni) che segue senza quel movimento. ==Dopo quei dieci minuti circa di lotta, l'Arietta acquista senso.== Il pianista nota che questo senso di conflitto, psicologico e fisico, ricorre spesso in Beethoven, non solo in questa sonata.
+Nell'ultima sonata per pianoforte di Beethoven, l'op. 111 in do minore, il primo movimento è relativamente breve e il pianista Piotr Anderszewski lo sente come una lotta psicologica e fisica. Non è il suo preferito, ma lo considera necessario: ci si chiede come potrebbe esistere, senza quel movimento, la straordinaria Arietta che segue (il tempo finale, un tema con variazioni). ==Dopo quei dieci minuti circa di lotta, l'Arietta acquista senso.== Il pianista nota che questo senso di conflitto, psicologico e fisico, ricorre spesso in Beethoven, non solo in questa sonata.

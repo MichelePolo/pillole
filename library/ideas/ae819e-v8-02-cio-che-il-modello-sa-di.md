@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nell'esperimento di Simon Willison con GPT-6.3 Astra, perché il modello ha inserito un pellicano in bicicletta, il suo test abituale?
   a: "Perché la funzione di memoria di ChatGPT aveva inserito nella conversazione, senza che lui lo chiedesse, note sulle conversazioni precedenti: non era conoscenza appresa nell'addestramento."
-deep: "Interrogato sul perché del pellicano, il modello ha risposto che era un omaggio voluto: sapeva da conversazioni passate che quel soggetto è il benchmark (test di confronto) preferito dell'utente. Le note iniettate comprendevano anche un'allarmante lunga lista di altri elementi di contesto personale, inseriti senza alcuna richiesta da parte sua."
+deep: "Interrogato sul perché del pellicano, il modello ha risposto che era un omaggio voluto: sapeva da conversazioni passate che quel soggetto è il benchmark (test di confronto) preferito dell'utente. Le note iniettate comprendevano anche una lista, lunga in modo allarmante, di altri elementi di contesto personale, inseriti senza alcuna richiesta da parte sua."
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects:
@@ -46,4 +46,4 @@ created: 2026-12-14T02:21:04.641Z
 
 # Ciò che il modello sa di te può venire dalla memoria
 
-Nel video di Astra compariva un pellicano in bicicletta, il test abituale con cui Simon Willison mette alla prova i generatori di immagini. Per un attimo Willison ha pensato che il modello avesse imparato il suo test durante l'addestramento, cioè che fosse finito nei pesi (i valori numerici che il modello impara durante l'addestramento). Invece la funzione di memoria di ChatGPT aveva inserito nella conversazione, in modo invisibile e senza che lui lo chiedesse, note tratte dalle conversazioni precedenti. ==Quando un modello sembra conoscere un tuo dettaglio, può trattarsi di contesto iniettato dalla memoria e non di conoscenza interiorizzata.== Willison dichiara di continuare a non apprezzare questa funzione.
+Nel video di Astra compariva un pellicano in bicicletta, il test abituale con cui Simon Willison mette alla prova i modelli di intelligenza artificiale, chiedendo loro di disegnarlo scrivendo codice. Per un attimo Willison ha pensato che il modello avesse imparato il suo test durante l'addestramento, cioè che fosse finito nei pesi (i parametri numerici in cui il modello conserva ciò che ha appreso). Invece la funzione di memoria di ChatGPT aveva inserito nella conversazione, in modo invisibile e senza che lui lo chiedesse, note tratte dalle conversazioni precedenti. ==Quando un modello sembra conoscere un tuo dettaglio, può trattarsi di contesto iniettato dalla memoria e non di conoscenza interiorizzata.== Willison dichiara di continuare a non apprezzare questa funzione.

@@ -2,7 +2,7 @@
 id: cbb386-v8-01-matta-clark-taglia-gli-edifici-per
 lang: it
 kind: concetto
-context: Gordon Matta-Clark, il cutting degli edifici
+context: Gordon Matta-Clark e gli edifici tagliati
 topics:
   - arte
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché Gordon Matta-Clark tagliava gli edifici anonimi vicini alla demolizione, secondo Carol Goodden?
   a: Per introdurvi la luce con un intervento scultoreo, perché giudicava disumani gli edifici di uffici e residenze, con corridoi monotoni e illuminazione uniforme.
-deep: In Splitting (1974) Matta-Clark divide in due una tipica casa americana della classe media, a telaio leggero in legno (ballon frame), poco prima di un ipotetico collasso strutturale. Il taglio attraversa facciata, scale e solai e spezza gli angoli retti. Nelle sue opere l'architettura passa da volume a superficie e torna volume quando un frammento di tetto o di muro viene estratto e allestito in galleria.
+deep: In Splitting (1974) Matta-Clark divide in due una tipica casa americana della classe media, a telaio leggero in legno (balloon frame), poco prima di un ipotetico collasso strutturale. Il taglio attraversa facciata, scale e solai e spezza gli angoli retti. Nelle sue opere l'architettura passa da volume a superficie e torna volume quando un frammento di tetto o di muro viene estratto e allestito in galleria.
 image_subjects:
   - en:Gordon Matta-Clark
   - it:Gordon Matta-Clark
