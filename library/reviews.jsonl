@@ -4787,3 +4787,4 @@
 {"id": "f40166-v8-04-piu-opzioni-sono-un-costo-ragionevole", "prompt_version": "v8", "verdict": "keep", "at": "2026-12-13T08:52:43.000Z"}
 {"id": "f40166-v8-05-la-filosofia-unix-non-regge-oltre", "prompt_version": "v8", "verdict": "keep", "at": "2026-12-13T08:52:43.000Z"}
 {"id": "f40166-v8-06-separare-gli-strumenti-non-elimina-la", "prompt_version": "v8", "verdict": "keep", "at": "2026-12-13T08:52:43.000Z"}
+{"id":"9bdf9e-v8-03-un-segreto-puo-durare-piu-dell","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Il rischio quantistico è già attuale per i dati sensibili»: Ripete l'affermazione centrale di «Il rischio quantistico è già attuale per i dati sensibili»: i dati cifrati intercettati oggi possono essere decifrati in futuro, quindi la transizione è urgente.","by":"auto","duplicate_of":"404678-v3-02-il-rischio-quantistico-e-gia-attuale","at":"2026-12-14T02:21:49.589Z"}
