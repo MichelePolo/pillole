@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.2.14](https://github.com/MichelePolo/pillole/compare/v0.2.13...v0.2.14) (2026-12-14)
+
+
+### Features
+
+* **distill:** rifinitura delle idee nuove con Haiku ([#138](https://github.com/MichelePolo/pillole/issues/138)) ([34a5255](https://github.com/MichelePolo/pillole/commit/34a52554c63019ca7b0b55393bd41994713923b8))
+* **feeds:** skip= per lasciare fuori una rubrica di un feed ([#136](https://github.com/MichelePolo/pillole/issues/136)) ([d151b02](https://github.com/MichelePolo/pillole/commit/d151b02a2875f929e6681912c1f840cf445c4b2a))
+
+
+### Bug Fixes
+
+* **distill:** limite di risposta a 16.000 token ([#141](https://github.com/MichelePolo/pillole/issues/141)) ([8ae1cf1](https://github.com/MichelePolo/pillole/commit/8ae1cf1e615c2e327d5818a3eda06fba0f8610fe))
+* **polish:** un termine si spiega con un inciso, non si sostituisce ([#140](https://github.com/MichelePolo/pillole/issues/140)) ([52e6711](https://github.com/MichelePolo/pillole/commit/52e6711f2b3b839a1d8126bafef14299c2124e23))
+
 ## [0.2.13](https://github.com/MichelePolo/pillole/compare/v0.2.12...v0.2.13) (2026-12-13)
 
 
