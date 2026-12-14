@@ -48,7 +48,10 @@ export const MAX_SOURCE_CHARS = 200_000;
 // Sotto questa lunghezza la fonte si rifiuta: è una pagina anti-bot, un paywall o un
 // estratto vuoto (la pagina di Springer "Client Challenge" ne ha 209).
 export const MIN_SOURCE_CHARS = 1_500;
-export const MAX_OUTPUT_TOKENS = 12_000;
+// Un articolo lungo e denso supera i 12.000 token di risposta: il 14 dicembre 2026
+// «From GAN to WGAN» di Lil'Log è stato troncato e perso. L'SDK rifiuta le richieste
+// sincrone senza streaming oltre circa 21.000 token: 16.000 ci stanno con margine.
+export const MAX_OUTPUT_TOKENS = 16_000;
 
 // Obiettivo del passo 1: scartare meno di un'idea su cinque.
 export const TARGET_DISCARD_RATE = 0.2;
