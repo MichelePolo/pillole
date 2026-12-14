@@ -31,7 +31,7 @@ cp .env.example .env    # poi inserisci ANTHROPIC_API_KEY
    - un breve inciso, tra parentesi, dopo i termini che un profano non capirebbe;
    - la cancellazione di un'ultima frase a effetto.
 
-   Le modifiche le applica il codice, solo se il pezzo da cambiare compare una volta sola, l'evidenziato resta intatto e l'inciso resta breve. Una chiusa si può solo togliere, mai riscrivere: nelle prove, quando Haiku la riscriveva, inventava. Ogni modifica compare nel registro della notte con `~`.
+   Le modifiche le applica il codice, solo se il pezzo da cambiare compare una volta sola, l'evidenziato resta intatto e l'inciso resta breve. Una chiusa si può solo togliere, mai riscrivere: nelle prove, quando Haiku la riscriveva, inventava. Allo stesso modo un termine si può solo spiegare, non sostituire: nella notte del 14 dicembre una sostituzione aveva tolto un fatto della fonte. Ogni modifica compare nel registro della notte con `~`.
 
    Sulle 48 idee della prima notte v8 ha aggiunto 41 incisi, quasi tutti esatti, e tolto 5 chiuse. È circa un terzo dei termini segnalati dalla revisione: il resto lo corregge ancora la revisione. Costa circa 5 centesimi a notte. `--no-polish` la salta; `npm run polish -- --ids …` la rilancia.
 4. Rivedi ogni idea dal terminale: `k` la tieni, `d` la scarti indicando il motivo, `s` la salti, `q` esci.
