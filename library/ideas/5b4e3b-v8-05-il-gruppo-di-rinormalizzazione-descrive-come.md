@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa descrive il gruppo di rinormalizzazione di Kenneth Wilson e che cosa accade ai dettagli microscopici?
   a: Descrive come cambia il comportamento di un sistema passando da scale piccole a grandi; i dettagli microscopici diventano irrilevanti per il comportamento su larga scala.
-deep: Per il problema di Kondo Wilson usò una versione numerica dell'RG, eliminò i dettagli irrilevanti e mise a nudo lo stato fondamentale a bassa energia, dando ragione ad Anderson. Il lavoro gli valse il Nobel per la fisica del 1982. Wilson era un fisico delle particelle di formazione.
+deep: Per il problema di Kondo Wilson usò una versione numerica del gruppo di rinormalizzazione, eliminò i dettagli irrilevanti e mise a nudo lo stato fondamentale a bassa energia, dando ragione ad Anderson. Nel 1982 ricevette il Nobel per la fisica per la teoria delle transizioni di fase, costruita sul gruppo di rinormalizzazione. Wilson era un fisico delle particelle di formazione.
 image_subjects:
   - en:Kenneth G. Wilson
   - en:Renormalization group
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.741Z
 ---
 
-# Il gruppo di rinormalizzazione descrive come cambiano le scale
+# Il gruppo di rinormalizzazione descrive il passaggio tra le scale
 
-Nel 1975 Kenneth Wilson risolse in modo quantitativo il problema di Kondo con il gruppo di rinormalizzazione (RG), una tecnica matematica che descrive come cambia il comportamento di un sistema quando si passa da scale piccole a scale grandi, di distanza, impulso o energia. Allontanandosi, i dettagli microscopici diventano «irrilevanti»: restano importanti, ma non influenzano più il comportamento su larga scala. ==La natura è organizzata in una gerarchia di scale, ciascuna con la propria teoria==: per prevedere dove cade un pallone non servono i dettagli dei nuclei atomici. Lo stesso linguaggio descrive transizioni di fase (come il passaggio tra acqua e vapore) e il legame dei quark (particelle che formano protoni e neutroni) nel protone.
+Nel 1975 Kenneth Wilson risolse in modo quantitativo il problema di Kondo (il comportamento di un'impurità magnetica in un metallo vicino allo zero assoluto) con il gruppo di rinormalizzazione (RG), una tecnica matematica che descrive come cambia il comportamento di un sistema quando si passa da scale piccole a scale grandi, di distanza, impulso o energia. Allontanandosi, i dettagli microscopici diventano «irrilevanti»: restano importanti, ma non influenzano più il comportamento su larga scala. ==La natura è organizzata in una gerarchia di scale, ciascuna con la propria teoria==: per prevedere dove cade un pallone non servono i dettagli dei nuclei atomici. Lo stesso linguaggio descrive transizioni di fase (come il punto critico, in cui acqua e vapore diventano indistinguibili) e il legame dei quark (particelle che formano protoni e neutroni) nel protone.

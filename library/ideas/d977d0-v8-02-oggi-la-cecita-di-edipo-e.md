@@ -2,7 +2,7 @@
 id: d977d0-v8-02-oggi-la-cecita-di-edipo-e
 lang: it
 kind: concetto
-context: Marco Lorenzi, la cecità di Edipo in Incendi
+context: Lorenzi, la cecità di Edipo in Incendi
 topics:
   - letteratura
   - filosofia

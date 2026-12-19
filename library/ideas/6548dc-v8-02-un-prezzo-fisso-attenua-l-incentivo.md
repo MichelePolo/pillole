@@ -19,9 +19,9 @@ source:
 anchor: Diversamente dagli impianti eolici e fotovoltaici, l’idroelettrico a bacino e a serbatoio è programmabile
 anchor_check: exact
 quiz:
-  q: Perché, secondo Stagnaro, un corrispettivo indipendente dal prezzo orario indebolisce la gestione degli impianti idroelettrici a serbatoio?
+  q: Perché, secondo Stagnaro, un corrispettivo indipendente dal prezzo di mercato del momento indebolisce la gestione degli impianti idroelettrici a serbatoio?
   a: Perché attenua il segnale di prezzo e riduce l'incentivo a usare l'acqua nelle ore in cui l'energia vale di più.
-deep: "Il risultato dipende da come i contratti sono costruiti: tanto migliore quanto più ne seguono l'andamento dei prezzi. Ma a quel punto, osserva Stagnaro, non si capisce che senso abbia imitare la borsa elettrica (il mercato all'ingrosso dell'energia), dato che i produttori sono già orientati dalle quotazioni dell'energia in tempo reale."
+deep: "Il risultato dipende da come sono costruiti i contratti che fissano il corrispettivo: sarà tanto migliore quanto più seguiranno l'andamento dei prezzi. Ma a quel punto, osserva Stagnaro, non si capisce che senso abbia imitare la borsa elettrica (il mercato all'ingrosso dell'energia), dato che i produttori sono già orientati dalle quotazioni dell'energia in tempo reale."
 image_subjects:
   - it:Centrale idroelettrica
   - it:Centrale idroelettrica a pompaggio
@@ -43,4 +43,4 @@ created: 2026-12-16T00:35:20.877Z
 
 # Un prezzo fisso attenua l'incentivo a produrre bene
 
-A differenza dell'eolico e del fotovoltaico, l'idroelettrico a bacino e a serbatoio è programmabile: entro i vincoli tecnici e idrologici (legati all'acqua disponibile) il gestore sceglie quando produrre. Ha quindi interesse a concentrare la produzione nelle ore in cui l'energia vale di più, cioè quando il sistema elettrico ne ha più bisogno. Gli impianti di pompaggio (che risollevano acqua in un bacino alto per poi produrre energia) possono fare da «batteria», e una parte dei ricavi viene dai servizi al sistema, resi possibili dalla flessibilità. Secondo Carlo Stagnaro, se il corrispettivo riconosciuto al produttore è sostanzialmente indipendente dal valore orario dell'energia immessa, ==il segnale di prezzo si attenua== e l'incentivo a usare l'acqua nei momenti di maggior valore si riduce.
+A differenza dell'eolico e del fotovoltaico, l'idroelettrico a bacino e a serbatoio è programmabile: entro i vincoli tecnici e idrologici (legati all'acqua disponibile) il gestore sceglie quando produrre. Ha quindi interesse a concentrare la produzione nelle ore in cui l'energia vale di più, cioè quando il sistema elettrico ne ha più bisogno. Gli impianti di pompaggio (che risollevano acqua in un bacino alto per poi produrre energia) possono fare da «batteria», e una parte dei ricavi viene dai servizi al sistema elettrico (variazioni rapide della produzione per tenerlo in equilibrio), resi possibili dalla flessibilità. Secondo Carlo Stagnaro, se il corrispettivo riconosciuto al produttore è sostanzialmente indipendente dal valore dell'energia immessa in ogni quarto d'ora, ==il segnale di prezzo si attenua== e l'incentivo a usare l'acqua nei momenti di maggior valore si riduce.

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché Mozzachiodi ha tradotto i testi inclusi nella Ragazza rossa, secondo la sua nota conclusiva?
   a: "Per invidia della vita e del coraggio degli autori tradotti, non per riconoscere la propria voce nella loro: si traduce chi si vorrebbe essere, non come si vorrebbe scrivere."
-deep: Il titolo del libro è rubato, ma con senso assai diverso, a Sorley MacLean, che Mozzachiodi definisce doppiamente insultato perché tradotto di necessità da un'autotraduzione. Tra gli autori tradotti compare anche Ben Maddow, di cui l'autore cita un verso su Madrid del 1937.
+deep: Il titolo del libro è rubato, ma con senso assai diverso, a Sorley MacLean (poeta scozzese di lingua gaelica), che Mozzachiodi definisce doppiamente insultato perché tradotto di necessità da un'autotraduzione. Mozzachiodi suggerisce di leggerlo anche come un romanzo dell'assenza, del fallimento e della lotta, e cita un verso su Madrid scritto nel 1937 da Ben Maddow (poeta e sceneggiatore americano).
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v8

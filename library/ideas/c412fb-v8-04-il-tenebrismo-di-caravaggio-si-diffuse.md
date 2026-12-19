@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Come si manifesta l'influenza di Caravaggio sul Martirio di sant'Andrea di Jusepe de Ribera?
   a: Nella luce dura sul santo, che accentua dramma e realismo del corpo, e nel punto di vista insolito e nella disposizione delle figure, simili alla Crocifissione di san Pietro di Caravaggio.
-deep: "Nella Ruffiana di Honthorst la luce cade forte sulla giovane, una prostituta, e ne mette in risalto la scollatura. Il volto dell'uomo è invece poco illuminato, soprattutto per la sua posizione. La ruffiana cerca di convincerlo a fare un'offerta, e sembra riuscirci: ha già in mano la borsa dei soldi. In Ribera la luce dura accentua il dramma ma anche il realismo del corpo del santo."
+deep: "Ribera arrivò in Italia all'inizio del Seicento e non tornò più in Spagna: dopo un breve soggiorno a Roma si trasferì nel Regno di Napoli, allora territorio spagnolo. Nel Martirio di sant'Andrea la luce dura sul santo accentua il dramma, ma anche il realismo con cui è reso il corpo. La Crocifissione di san Pietro di Caravaggio, del 1601, è a Roma, in Santa Maria del Popolo."
 image_subjects:
   - it:Martirio di sant'Andrea (Ribera)
   - it:Jusepe de Ribera
@@ -44,4 +44,4 @@ created: 2026-12-16T00:35:20.895Z
 
 # Il tenebrismo di Caravaggio si diffuse in tutta Europa
 
-Lo stile di Caravaggio superò presto i confini italiani. I suoi seguaci, i caravaggisti, vennero da Paesi Bassi, Francia e Spagna. A Utrecht si formò un gruppo che dipingeva soprattutto scene di genere, cioè di vita quotidiana, come La ruffiana di Gerard van Honthorst (1625), illuminata da una sola candela. Lo spagnolo Jusepe de Ribera si stabilì in Italia e a Napoli, città dove Caravaggio aveva passato molto tempo. ==Il suo Martirio di sant'Andrea (1628) ricorda la Crocifissione di san Pietro di Caravaggio== nella luce dura sul santo, nel punto di vista insolito e nella disposizione delle figure.
+Lo stile di Caravaggio superò presto i confini italiani. I suoi seguaci, i caravaggisti, vennero da Paesi Bassi, Francia e Spagna. A Utrecht si formò un gruppo che dipingeva soprattutto scene di genere, cioè di vita quotidiana, come un dipinto di Gerard van Honthorst del 1625 con tre figure illuminate da una sola candela. Lo spagnolo Jusepe de Ribera si stabilì a Napoli, città dove anche Caravaggio aveva passato molto tempo. ==Il suo Martirio di sant'Andrea (1628) ricorda la Crocifissione di san Pietro di Caravaggio== nella luce dura sul santo, nel punto di vista insolito e nella disposizione delle figure.

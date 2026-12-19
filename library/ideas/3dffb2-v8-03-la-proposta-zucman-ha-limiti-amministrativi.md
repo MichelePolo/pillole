@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Quali obiezioni di principio muove Gronchi alla soglia di 100 milioni nella proposta di Zucman?
   a: Che la soglia può incentivare a restarne sotto o a nascondere il patrimonio eccedente.
-deep: "Gronchi pone domande ai fondamenti: perché tassare dai 100 milioni in su e non sotto, perché la tassa minima è un terzo del reddito presunto e perché questo è fissato al 6%. I patrimoni, osserva, non dovrebbero poter produrre i redditi che vogliono senza essere puniti se fruttano meno di quanto presunto."
+deep: "Gronchi mette in discussione i fondamenti: perché tassare dai 100 milioni in su e non sotto, perché la tassa minima è un terzo del reddito presunto e perché questo è fissato al 6%. I patrimoni, osserva, dovrebbero essere liberi di produrre i redditi che vogliono, senza essere puniti se fruttano meno di quanto presunto."
 image_subjects:
   - en:Gabriel Zucman
   - it:Gabriel Zucman

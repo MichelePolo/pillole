@@ -2,7 +2,7 @@
 id: d977d0-v8-01-piu-si-conosce-meno-si-raggiunge
 lang: it
 kind: concetto
-context: Wajdi Mouawad, Incendi e la teoria dei grafi
+context: Mouawad, Incendi e la teoria dei grafi
 topics:
   - letteratura
   - filosofia
@@ -19,9 +19,9 @@ source:
 anchor: La matematica come l’avete conosciuta finora si è posta l’obiettivo di giungere a una risposta assoluta e definitiva partendo da problemi assoluti e definitivi.
 anchor_check: exact
 quiz:
-  q: Che cosa suggerisce, in Incendi di Wajdi Mouawad, l'immagine dei cinque personaggi agli angoli di un pentagono irregolare?
+  q: Che cosa suggerisce, in Incendi di Wajdi Mouawad, l'immagine delle cinque persone agli angoli di un pentagono irregolare?
   a: Che ognuno vede una parte diversa e parziale delle cose, e che più si conosce, meno si arriva alle radici prime della verità.
-deep: "Nello spettacolo la verità è nascosta e inconfessabile. Il fratello di Jeanne, Simon, non vuole saperne: gli interessa solo la boxe, e la sua rabbia interiore cerca lo scontro fisico e si esprime in un rifiuto violento delle volontà della madre. Il silenzio di Nawal è seguito ad anni in cui seguiva i processi ai torturatori della guerra in Libano. La ricerca, come nella teoria dei grafi, non offre consolazioni."
+deep: "Nello spettacolo la verità è nascosta e inconfessabile. Il fratello di Jeanne, Simon, non vuole saperne: gli interessa solo la boxe, e la sua rabbia interiore cerca lo scontro fisico e si esprime in un violento rifiuto verbale delle volontà della madre. Il silenzio di Nawal era cominciato dopo anni passati a seguire i processi ai torturatori della guerra in Libano. La ricerca, come nella teoria dei grafi, non offre consolazioni."
 image_subjects:
   - it:Incendi (Mouawad)
   - en:Incendies
@@ -34,4 +34,4 @@ created: 2026-12-18T02:21:06.465Z
 
 # Più si conosce, meno si raggiunge la verità
 
-Nel testo teatrale Incendi di Wajdi Mouawad, la matematica Jeanne apre dicendo che la matematica finora ha cercato risposte assolute e definitive a problemi assoluti e definitivi. La teoria dei grafi, lo studio di reti di punti collegati, tratta invece problemi insolubili che conducono ad altri problemi insolubili: il «paese della solitudine». Se cinque persone stanno agli angoli di un pentagono irregolare, ognuna ha una visione diversa e per lo più parziale. Il critico Massimo Marino ne ricava che ==più si conosce, meno si arriva alle radici prime della verità==, ed è ciò che accade ai figli di Nawal, la madre defunta, quando ricostruiscono la sua vita.
+Nel testo teatrale Incendi di Wajdi Mouawad, la matematica Jeanne apre dicendo che la matematica finora ha cercato risposte assolute e definitive a problemi assoluti e definitivi. Annuncia poi che con la teoria dei grafi, lo studio di reti di punti collegati, tratterà problemi insolubili che conducono ad altri problemi insolubili: è la matematica pura, «il paese della solitudine». Se cinque persone stanno agli angoli di un pentagono irregolare, ognuna ha una visione diversa e per lo più parziale. Il critico Massimo Marino ne ricava che ==più si conosce, meno si arriva alle radici prime della verità==, ed è ciò che accade ai figli di Nawal, la madre defunta, quando ricostruiscono la sua vita.

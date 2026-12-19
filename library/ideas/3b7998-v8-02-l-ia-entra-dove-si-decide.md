@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Francesco Branda, in che cosa l'IA nella scrittura scientifica differisce da strumenti come il word processor?
   a: I vecchi strumenti toglievano attrito materiale lasciando il pensiero all'autore; l'IA può proporre formulazioni e interpretazioni, intervenendo nel processo in cui si decide che cosa dire e mostrare.
-deep: "Un chatbot (un programma con cui si conversa per iscritto) tradizionale sta fuori dal manoscritto: si copia un passaggio, si chiede una modifica e si riporta il risultato nel documento. Prism, l'ambiente di scrittura scientifica di OpenAI basato su LaTeX (un linguaggio per comporre testi tecnici), lasciava lavorare l'IA dentro il progetto, con testo, equazioni, riferimenti, figure e struttura. Così il documento diventa il contesto cognitivo condiviso tra autore e sistema."
+deep: "Un chatbot tradizionale (un programma con cui si conversa per iscritto) sta fuori dal manoscritto: si copia un passaggio, si chiede una modifica e si riporta il risultato nel documento. Prism, l'ambiente di scrittura scientifica di OpenAI basato su LaTeX (un linguaggio per comporre testi tecnici), lasciava lavorare l'IA dentro il progetto, con testo, equazioni, riferimenti, figure e struttura. Così il documento diventa il contesto cognitivo condiviso tra autore e sistema."
 image_subjects:
   - en:Artificial intelligence
   - it:Intelligenza artificiale

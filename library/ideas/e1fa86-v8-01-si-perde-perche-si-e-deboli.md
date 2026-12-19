@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nell'Arte della sconfitta di Mozzachiodi, perché leggere il titolo come elogio degli sconfitti è un fraintendimento?
   a: Perché per l'autore, con Brecht, si perde per debolezza e non per giustizia; considerare virtuosi gli sconfitti implicherebbe che la loro oppressione debba durare per sempre.
-deep: Mozzachiodi indica questo fraintendimento come il primo dei due errori critici che si porta dietro dopo il secondo libro. L'altro è l'etichetta di poeta civile. Sostiene che l'elogio degli oppressi come portatori di virtù intrinseca implica il perdurare eterno della loro oppressione, perché solo restando oppressi conserverebbero quella virtù.
+deep: Mozzachiodi indica questo fraintendimento come il primo dei due errori critici che si porta dietro dopo il secondo libro. L'altro è l'etichetta di poeta civile. Il libro era nato dagli anni della militanza, tra doposcuola con le comunità immigrate delle periferie, volontariato e la casa del popolo che aveva fondato e codiretto a Bologna.
 image_subjects:
   - it:Bertolt Brecht
   - en:Bertolt Brecht
@@ -44,4 +44,4 @@ created: 2026-12-19T02:21:11.337Z
 
 # Si perde perché si è deboli, non giusti
 
-Il titolo della raccolta L'arte della sconfitta (2017) rimanda, per Luca Mozzachiodi, a un doppio senso: l'Arte della guerra e un'arte prodotta in un momento di sconfitta storica. La raccolta si apre con un poemetto che riporta i consigli di un generale sconfitto a un giovane. Molti lettori l'hanno invece presa per un elogio degli sconfitti, più morali e più giusti. Mozzachiodi ricorda che con Brecht (drammaturgo tedesco) per lui è sempre stato chiaro il contrario: ==si perde perché si è deboli, non perché si è giusti==. Se la sconfitta fosse una virtù, l'oppressione dovrebbe durare per sempre, pena la perdita di quella virtù; invece la propria parte può vincere.
+Il titolo della raccolta L'arte della sconfitta (2017) rimanda, per Luca Mozzachiodi, a un doppio senso: l'Arte della guerra e un'arte prodotta in un momento di sconfitta storica. La raccolta si apre con un poemetto che riporta i consigli di un generale sconfitto a un giovane. Il titolo è stato invece inteso come un elogio degli sconfitti, più morali e più giusti. Mozzachiodi ricorda che con Brecht (drammaturgo tedesco) per lui è sempre stato chiaro il contrario: ==si perde perché si è deboli, non perché si è giusti==. Se la sconfitta fosse una virtù, l'oppressione dovrebbe durare per sempre, pena la perdita di quella virtù; invece la propria parte può vincere.

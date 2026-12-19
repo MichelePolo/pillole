@@ -2,7 +2,7 @@
 id: a6d1a1-v8-01-il-clima-e-un-bene-pubblico
 lang: it
 kind: concetto
-context: Piergiuseppe Fortunato, la Cop31 di Antalya
+context: Piergiuseppe Fortunato, il clima come bene pubblico
 topics:
   - economia
 subtopics:
@@ -22,7 +22,7 @@ quiz:
   a: Perché i benefici delle riduzioni di emissioni sono globali mentre molti costi restano nazionali, e perché i paesi differiscono per vulnerabilità, costo del capitale e capacità industriale.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
-deep: Per un'economia indebitata e dipendente dalle importazioni tecnologiche, la decarbonizzazione è un costo di aggiustamento difficilmente sostenibile. Per questo, osserva Fortunato, la cooperazione internazionale richiede meccanismi che rendano la partecipazione conveniente, o almeno praticabile, per paesi in condizioni strutturalmente diverse.
+deep: Con questa chiave Fortunato legge il fallimento della Cop31, la conferenza Onu sul clima chiusa ad Antalya il 22 novembre 2026 senza accordo; la resistenza dei produttori di fossili, l'insoddisfazione dei paesi vulnerabili e l'intransigenza europea ne sono i sintomi, la malattia è non aver deciso chi paga. Per questo, aggiunge, la cooperazione internazionale richiede meccanismi che rendano la partecipazione conveniente, o almeno praticabile, per paesi in condizioni strutturalmente diverse.
 image_subjects:
   - en:UNCTAD
   - en:Conference of the Parties
@@ -44,4 +44,4 @@ created: 2026-12-15T02:21:04.384Z
 
 # Il clima è un bene pubblico, ma i costi sono nazionali
 
-Secondo Piergiuseppe Fortunato, economista dell'UNCTAD (la conferenza dell'ONU su commercio e sviluppo), la stabilità climatica è un bene pubblico globale (un beneficio di cui nessuno può essere escluso): i benefici della riduzione delle emissioni non si fermano ai confini di chi la finanzia, mentre una parte significativa dei costi sì. Ne nasce una divergenza strutturale tra rendimenti nazionali e rendimenti globali della politica climatica, cioè un classico problema di azione collettiva (situazione in cui ciascuno ha interesse a non contribuire). A questo se ne aggiunge uno distributivo: i paesi differiscono per vulnerabilità climatica, costo del capitale e capacità industriale. ==La stessa decarbonizzazione è un'opportunità per chi ha una filiera verde avanzata e un costo difficile da sostenere per un'economia indebitata.==
+Secondo Piergiuseppe Fortunato, economista dell'UNCTAD (la conferenza dell'ONU su commercio e sviluppo), la stabilità climatica è un bene pubblico globale (un beneficio di cui nessuno può essere escluso): i benefici della riduzione delle emissioni non si fermano ai confini di chi la finanzia, mentre una parte significativa dei costi sì. Ne nasce una divergenza strutturale tra rendimenti nazionali e rendimenti globali della politica climatica, cioè un classico problema di azione collettiva (situazione in cui ciascuno ha interesse a non contribuire). A questo se ne aggiunge uno distributivo: i paesi differiscono per vulnerabilità climatica, costo del capitale (quanto costa loro finanziarsi) e capacità industriale. ==La stessa decarbonizzazione è un'opportunità per chi ha una filiera verde avanzata e un costo difficile da sostenere per un'economia indebitata.==

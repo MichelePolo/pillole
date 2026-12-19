@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella dottrina di Qunawi, in che cosa l'emanazione dell'esistenza divina differisce da quella del neoplatonismo classico?
   a: Non è un traboccare automatico dall'Uno, ma un atto di volontà amorevole e misericordioso di Dio, mosso dall'amore.
-deep: "Secondo Qunawi la molteplicità del mondo si percepisce con i sensi, mentre l'unità che la sostiene si conosce con l'intelletto o per intuizione. L'esistenza pura in sé non può essere percepita, perché solo l'Uno può percepire l'Uno: si percepiscono i suoi «effetti» (ahkam), cioè i colori, i lustri e le superfici del mondo fenomenico."
+deep: "Secondo Qunawi la molteplicità del mondo si percepisce con i sensi, mentre l'unità che la sostiene si conosce con l'intelletto o per intuizione. L'esistenza pura in sé non può essere percepita, perché solo l'Uno può percepire l'Uno: si percepiscono i suoi «effetti» (ahkam), cioè i colori, le lucentezze e le superfici del mondo fenomenico."
 image_subjects:
   - en:Sadr al-Din al-Qunawi
   - en:Ibn Arabi

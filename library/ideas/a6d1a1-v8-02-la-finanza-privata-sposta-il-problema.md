@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché per Fortunato la finanza privata non basta a pagare l'adattamento climatico?
   a: Perché molti interventi di adattamento portano grandi benefici sociali ma non generano i flussi di cassa che il mercato richiede, quindi qualcuno deve comunque assorbirne i costi.
-deep: Nei negoziati di Antalya i paesi in via di sviluppo chiedevano più risorse pubbliche per l'adattamento. Un obiettivo di almeno 120 miliardi di dollari l'anno entro il 2035, presente nelle prime bozze del testo, è scomparso dalle versioni successive. L'Unione europea resta uno dei principali donatori climatici, ma mostra disponibilità limitata ad assumere nuovi obblighi finanziari.
+deep: Nei negoziati della Cop31 di Antalya, la conferenza Onu sul clima del novembre 2026, i paesi in via di sviluppo chiedevano più risorse pubbliche per l'adattamento. Un obiettivo di almeno 120 miliardi di dollari l'anno entro il 2035, presente nelle prime bozze del testo, è scomparso dalle versioni successive. L'Unione europea resta uno dei principali donatori climatici, ma mostra disponibilità limitata ad assumere nuovi obblighi finanziari.
 image_subjects:
   - en:Climate finance
   - en:Private equity
@@ -43,4 +43,4 @@ created: 2026-12-15T02:21:04.384Z
 
 # La finanza privata sposta il problema, non lo risolve
 
-Secondo Piergiuseppe Fortunato, invocare la finanza privata per finanziare la transizione climatica non risolve la questione di chi paga: la sposta. Gli investimenti privati seguono rendimenti e rischi, ma molti interventi di adattamento, come la protezione delle coste, la resilienza delle infrastrutture e la sicurezza alimentare, generano benefici sociali enormi senza produrre i flussi di cassa (entrate di denaro al netto delle uscite) che il mercato richiede. ==Anche con garanzie pubbliche e finanza mista, cioè strumenti che combinano risorse pubbliche e private, qualcuno deve assorbire i costi che il mercato non può recuperare.== La questione non è se qualcuno debba farlo, ma chi.
+Secondo Piergiuseppe Fortunato, invocare la finanza privata per finanziare la transizione climatica non risolve la questione di chi paga: la sposta. Gli investimenti privati seguono rendimenti e rischi, ma molti interventi di adattamento, come la protezione delle coste, la resilienza delle infrastrutture e la sicurezza alimentare, generano benefici sociali enormi senza produrre i flussi di cassa (entrate di denaro al netto delle uscite) che il mercato richiede. ==Anche con garanzie pubbliche e finanza mista, cioè strumenti che combinano risorse pubbliche e private, qualcuno deve assorbire i costi che il mercato non può recuperare.==

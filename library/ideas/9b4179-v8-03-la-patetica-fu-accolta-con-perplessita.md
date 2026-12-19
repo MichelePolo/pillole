@@ -2,7 +2,7 @@
 id: 9b4179-v8-03-la-patetica-fu-accolta-con-perplessita
 lang: it
 kind: storia
-context: Tchaikovsky e la Sinfonia n. 6 «Patetica»
+context: Čajkovskij e la Sinfonia n. 6 «Patetica»
 topics:
   - musica
 subtopics:
@@ -33,4 +33,4 @@ created: 2026-12-19T02:21:11.235Z
 
 # La Patetica fu accolta con perplessità, poi si impose
 
-Čajkovskij diresse la prima della Sesta Sinfonia a San Pietroburgo il 28 ottobre 1893, dopo prove che lo avevano innervosito: gli sembrava che l'orchestra non fosse entusiasta. Il pubblico applaudì, ma l'opera non fu un successo immediato. Scrivendo all'editore Pyotr Jurgenson, il compositore notò che con quella sinfonia stava succedendo qualcosa di strano: gli ascoltatori non l'avevano respinta, ne erano rimasti **disorientati**. Dopo la sua morte, il 6 novembre, ==la sinfonia fu riproposta il 18 novembre sotto la direzione di Eduard Nápravník== e, ormai considerata l'ultima grande opera di Čajkovskij, ebbe un'accoglienza molto diversa.
+Čajkovskij diresse la prima della Sesta Sinfonia a San Pietroburgo il 28 ottobre 1893, dopo prove che lo avevano innervosito: gli sembrava che l'orchestra non fosse entusiasta. Il pubblico applaudì, ma l'opera non fu un successo immediato. Scrivendo all'editore Pyotr Jurgenson, il compositore notò che con quella sinfonia stava succedendo qualcosa di strano: gli ascoltatori non l'avevano respinta, ne erano rimasti disorientati. Dopo la sua morte, il 6 novembre, ==la sinfonia fu riproposta il 18 novembre sotto la direzione di Eduard Nápravník== e, ormai considerata l'ultima grande opera di Čajkovskij, ebbe un'accoglienza molto diversa.

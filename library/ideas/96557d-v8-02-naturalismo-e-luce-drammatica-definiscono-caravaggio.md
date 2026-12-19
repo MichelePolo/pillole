@@ -41,4 +41,4 @@ created: 2026-12-16T00:35:20.722Z
 
 # Naturalismo e luce drammatica definiscono Caravaggio
 
-Le opere di Caravaggio si riconoscono da alcuni tratti. C'è il naturalismo, cioè la resa dei soggetti come appaiono nella realtà, senza idealizzarli. L'attenzione va ai personaggi umani, mentre l'ambiente è spesso trascurato: nel Bacco di Bartolomeo Manfredi lo sfondo resta indefinito, come nei dipinti del maestro. Poi c'è il contrasto tra luce e ombra, il chiaroscuro, spinto al massimo nel tenebrismo, dove le figure emergono da un fondo quasi nero. A questo si aggiungono dramma e movimento. ==Poche figure illuminate da un fascio di luce su un fondo scuro.==
+Le opere di Caravaggio si riconoscono da alcuni tratti. C'è il naturalismo, cioè la resa dei soggetti come appaiono nella realtà, senza idealizzarli. L'attenzione va ai personaggi umani, mentre l'ambiente è spesso trascurato: nel Bacco di Bartolomeo Manfredi lo sfondo resta indefinito, come nei dipinti del maestro. Poi c'è il contrasto tra luce e ombra, il chiaroscuro, spinto al massimo nel tenebrismo, dove le figure emergono da un fondo quasi nero. A questo si aggiungono dramma e movimento.

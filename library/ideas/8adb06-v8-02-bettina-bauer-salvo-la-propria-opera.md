@@ -13,7 +13,7 @@ source:
   id: 8adb06614ba7
   lang: en
   title: "Beyond the Woman in Gold: The Story of Adele Bloch-Bauer’s Nieces"
-  author: Guest Author
+  author: Harold van de Laar
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/beyond-the-woman-in-gold-the-story-of-adeles-bloch-bauer-nieces/
 anchor: Records show that Bettina fiercely protected her own career, arranging for her artworks to be shipped to England before escaping to London with Georg in the summer of 1938.

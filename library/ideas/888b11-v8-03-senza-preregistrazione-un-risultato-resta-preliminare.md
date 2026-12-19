@@ -2,7 +2,7 @@
 id: 888b11-v8-03-senza-preregistrazione-un-risultato-resta-preliminare
 lang: it
 kind: concetto
-context: Dan Luu, i limiti di un test non preregistrato
+context: Dan Luu, il test non preregistrato
 topics:
   - matematica
 subtopics:
@@ -11,6 +11,7 @@ source:
   id: 888b11fe7ef8
   lang: en
   title: Randomized trial on gender in Overwatch
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/overwatch-gender/
 anchor: A problem with non-pre-registered trials is that there are a lot of degrees of freedom, both in terms of what we could look at

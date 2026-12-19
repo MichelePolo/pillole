@@ -2,7 +2,7 @@
 id: 3b15f8-v8-02-sessantasei-asteroidi-ruotano-troppo-veloci-per
 lang: it
 kind: dato
-context: Rubin Observatory e i 66 rotatori ultraveloci
+context: Osservatorio Rubin, 66 asteroidi ultraveloci
 topics:
   - fisica
 subtopics:
@@ -18,7 +18,7 @@ anchor: Almost all of them are bigger than 150 meters across.
 anchor_check: exact
 quiz:
   q: Che cosa hanno scoperto i dati iniziali dell'osservatorio Rubin sugli asteroidi che ruotano più in fretta di una volta ogni 2,2 ore?
-  a: "Ne hanno trovati 66, quasi tutti più grandi di 150 metri, due dei quali di oltre 2 chilometri: corpi che, se fossero macerie, dovrebbero disgregarsi."
+  a: "Ne hanno trovati 66, quasi tutti più grandi di 150 metri, due dei quali di circa 2 e 2,5 chilometri: corpi che, se fossero macerie, dovrebbero disgregarsi."
 deep: "Dal colore, gli autori ritengono che i due giganti siano di tipo C, asteroidi ricchi di composti del carbonio e di minerali idrati come le argille. Questi corpi tendono a essere friabili: le sonde atterrate su di essi hanno trovato una consistenza simile alla schiuma del cappuccino. Resta che la maggior parte degli asteroidi è ancora ritenuta un cumulo di macerie."
 image_subjects:
   - en:Vera C. Rubin Observatory

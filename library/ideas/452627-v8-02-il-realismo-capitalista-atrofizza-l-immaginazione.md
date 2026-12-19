@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa intende Mark Fisher con «precorporazione», nel suo discorso sul realismo capitalista?
   a: La programmazione e modellazione preventiva dei desideri e delle aspirazioni da parte della cultura capitalista, per cui anche le culture alternative diventano stili interni alla cultura dominante.
-deep: Per Borrelli Fisher ha saputo dire tutto questo in termini pop, capaci di raggiungere un pubblico più ampio. Il realismo capitalista si lega a quella che chiama «ontologia imprenditoriale», il dogma per cui appare ovvio che ogni cosa, dalla salute all'educazione, vada gestita come un'azienda. Rileggere le domande di Kant è per lui il primo passo per sottrarsi a questo dogma.
+deep: Per Borrelli Fisher ha saputo dire tutto questo in termini pop, capaci di raggiungere un pubblico più ampio. Il realismo capitalista si lega a quella che chiama «ontologia imprenditoriale», il dogma per cui appare ovvio che ogni cosa, dalla salute all'educazione, vada gestita come un'azienda. Rileggere le domande di Kant è per Borrelli il primo passo per sottrarsi a questo dogma.
 image_subjects:
   - en:Capitalist realism
   - en:Capitalism

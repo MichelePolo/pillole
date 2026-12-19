@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché Marco Borrelli rivendica il tempo lento per gli studi letterari?
   a: Per prendere le distanze dalla velocità del capitalismo e perché le idee davvero nuove nascono solo dalla sedimentazione delle conoscenze.
-deep: Il bersaglio è quella che Borrelli chiama la tirannia dell'eterno presente neoliberale, simile alla «fine della Storia» o, con il lessico di Pasolini, alla Nuova Preistoria o al Dopostoria. Insieme alla libera discussione, ad andare sacrificato nell'università misurata sui risultati è per Borrelli l'otium della riflessione, cioè il tempo libero dedicato al pensiero.
+deep: Il bersaglio è quella che Borrelli chiama la tirannia dell'eterno presente neoliberale, simile alla «fine della Storia» o, con il lessico di Pasolini, alla Nuova Preistoria o al Dopostoria, formule con cui Pasolini indicava un'epoca uscita dalla storia. Insieme alla libera discussione, ad andare sacrificato nell'università misurata sui risultati è per Borrelli l'otium della riflessione, cioè il tempo libero dedicato al pensiero.
 image_subjects:
   - en:Slow movement (culture)
   - it:Giovanni Boccaccio
@@ -42,4 +42,4 @@ created: 2026-12-15T02:21:04.438Z
 
 # Il tempo lento serve al pensiero critico
 
-Marco Borrelli chiede agli studi letterari di rivendicare il tempo lento, oggi considerato tempo morto perché non produttivo. Le ragioni sono due. La prima è prendere le distanze dalla velocità che chiama suicida del capitalismo. La seconda è che le idee veramente nuove arrivano solo quando le conoscenze si sono sedimentate. Il senso di vivere a ritmo di countdown, davanti all'ennesima emergenza climatica, energetica o sanitaria o all'ennesimo finanziamento da inseguire, è per lui l'effetto di una strategia mediatica delle élite al potere. Come insegna Boccaccio, ==anche nella crisi più nera lo studioso deve prendersi il tempo di porre domande scomode==.
+Marco Borrelli chiede agli studi letterari di rivendicare il tempo lento, oggi considerato tempo morto perché non produttivo. Le ragioni sono due. La prima è prendere le distanze dalla velocità che chiama suicida del capitalismo. La seconda è che le idee veramente nuove arrivano solo quando le conoscenze si sono sedimentate. Il senso di vivere a ritmo di countdown, davanti all'ennesima emergenza climatica, energetica o sanitaria o all'ennesimo finanziamento da inseguire, è per lui l'effetto di una strategia mediatica delle élite al potere. Come insegna Boccaccio (che ambientò il Decameron durante la peste del 1348), ==anche nella crisi più nera lo studioso deve prendersi il tempo di porre domande scomode==.

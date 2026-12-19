@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Marco Borrelli, perché il nicodemismo può essere una forma di resistenza per gli studiosi di letteratura di oggi?
   a: Perché la dissimulazione, come mostra Ginzburg, non è attesa di tempi migliori ma una strategia di resistenza intima, che fa crescere un nucleo di verità in un contesto ostile.
-deep: Borrelli stesso la ritiene insufficiente. Il protagonista della Vita agra di Bianciardi (romanzo di Luciano Bianciardi, 1962), trasferitosi a Milano con intenti dinamitardi, cioè distruttivi, finisce immerso nel meccanismo della produzione, che corrode ogni resistenza intima. Per Alfonso Berardinelli (critico) la sopravvivenza accademica dipende dal convertire il pensiero critico in tecnica, e lo studioso esiste solo se produce risultati misurabili.
+deep: Borrelli stesso ritiene insufficiente questa resistenza. Il protagonista della Vita agra (romanzo di Luciano Bianciardi, 1962), trasferitosi a Milano con intenti dinamitardi, cioè distruttivi, finisce immerso nel meccanismo della produzione, che corrode ogni resistenza intima. Per Alfonso Berardinelli (critico) la sopravvivenza accademica dipende dal convertire il pensiero critico in tecnica; Borrelli aggiunge che anche lo studioso di letteratura esiste solo se produce risultati misurabili.
 image_subjects:
   - it:Nicodemismo
   - it:Nicodemo

@@ -2,7 +2,7 @@
 id: 8adb06-v8-01-mira-bauer-aiuto-la-famiglia-a
 lang: it
 kind: storia
-context: Mira Bauer, sorella di Bettina
+context: Mira Bauer, nipote di Adele Bloch-Bauer
 topics:
   - arte
   - storia
@@ -13,7 +13,7 @@ source:
   id: 8adb06614ba7
   lang: en
   title: "Beyond the Woman in Gold: The Story of Adele Bloch-Bauer’s Nieces"
-  author: Guest Author
+  author: Harold van de Laar
   site: DailyArt Magazine
   url: https://www.dailyartmagazine.com/beyond-the-woman-in-gold-the-story-of-adeles-bloch-bauer-nieces/
 anchor: Records show that she played a crucial role in helping her family escape.
@@ -28,19 +28,7 @@ image_subjects:
   - it:Mira Bauer
   - en:Adele Bloch-Bauer
   - it:Anschluss
-image:
-  key: 03544d8feb78112472b53d56.webp
-  w: 654
-  h: 1069
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Adele_Bloch-Bauer_vers_1920.jpg
-  article: en:Adele Bloch-Bauer
-  subject: Adele Bloch-Bauer
-  focus:
-    x: 0.48
-    y: 0.18
-  subject_by: model
+image_miss: "Adele Bloch-Bauer, che non è Mira Bauer"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.609Z

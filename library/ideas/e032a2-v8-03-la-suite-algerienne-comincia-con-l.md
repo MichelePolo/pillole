@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa evoca il Prélude d'apertura della Suite algérienne di Saint-Saëns?
   a: Un viaggiatore che si avvicina ad Algeri dal mare, mentre gli edifici bianchi della città appaiono a poco a poco.
-deep: "Il quarto movimento conclude la suite con una marcia militare, che forse riflette la sicurezza delle ambizioni imperiali francesi. È un'interpretazione ipotetica. Secondo Brian Rees, Algeri a quel tempo era lontana dall'essere una roccaforte musulmana: portava l'impronta di una città di provincia francese."
+deep: "Il quarto movimento conclude la suite con una marcia militare, che forse riflette la sicurezza delle ambizioni imperiali francesi. Secondo il biografo Brian Rees, ai tempi della morte del compositore, nel 1921, Algeri era lontana dall'essere una roccaforte musulmana: portava l'impronta di una città di provincia francese."
 image_subjects:
   - it:Camille Saint-Saëns
   - it:Algeri

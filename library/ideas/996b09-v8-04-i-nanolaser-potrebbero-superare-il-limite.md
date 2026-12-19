@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché i coloranti fluorescenti convenzionali limitano il numero di colori distinguibili nei codici a barre biomedici?
   a: Perché i loro spettri di emissione sono larghi e si sovrappongono, quindi si distinguono solo circa 10 colori.
-deep: Il prossimo obiettivo del gruppo è realizzare particelle laser libere, che funzionino senza una superficie continua d'oro. Yun osserva che si comporterebbero otticamente come sorgenti puntiformi dipolari, con un profilo di emissione simile a quello di singole molecole o emettitori quantistici, ma con luminosità e coerenza molto maggiori e una banda più stretta.
+deep: Il prossimo obiettivo del gruppo è realizzare particelle laser libere, che funzionino senza una superficie continua d'oro. Yun osserva che si comporterebbero otticamente come sorgenti puntiformi dipolari (che irradiano come una minuscola antenna), con un profilo di emissione simile a quello di singole molecole o emettitori quantistici, ma con luminosità e coerenza molto maggiori e una banda più stretta.
 image_subjects:
   - en:Nanolaser
   - en:Fluorescence
@@ -42,4 +42,4 @@ created: 2026-12-17T02:23:40.808Z
 
 # I nanolaser potrebbero superare il limite dei 10 colori
 
-Per marcare strutture biologiche in colori diversi, la maggior parte dei metodi usa coloranti fluorescenti. Il problema è che la fluorescenza convenzionale (luce emessa da molecole che hanno assorbito altra luce) produce spettri di emissione (la distribuzione delle lunghezze d'onda emesse) larghi e sovrapposti, e questo limita a circa 10 il numero di colori distinguibili. Secondo Yun, i nanolaser potrebbero estendere molto questo intervallo, perché emettono luce con uno spettro assai più stretto. Potrebbero inoltre permettere di applicare i codici a barre biomedici a strutture subcellulari come gli organelli e a certi tipi di virus, oltre l'etichettatura a livello di cellula oggi possibile.
+Per marcare strutture biologiche in colori diversi, la maggior parte dei metodi usa coloranti fluorescenti. Il problema è che la fluorescenza convenzionale (luce emessa da molecole che hanno assorbito altra luce) produce spettri di emissione (la distribuzione delle lunghezze d'onda emesse) larghi e sovrapposti, e questo limita a circa 10 il numero di colori distinguibili. Secondo Yun, i nanolaser potrebbero estendere molto questo intervallo, perché emettono luce con uno spettro assai più stretto. Potrebbero inoltre permettere di applicare i codici a barre biomedici (etichette di colore che distinguono i componenti biologici) a strutture subcellulari come gli organelli e a certi tipi di virus, oltre l'etichettatura a livello di cellula oggi possibile.

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Sunni Hart, una doula non è neutrale?
   a: Perché il bisogno non soddisfatto che l'ha portata al mestiere, come nel guaritore ferito di Jung, orienta l'assistenza che offre.
-deep: Il rapporto dura da sei a nove mesi ed è tra i più intimi, e ogni cliente riempie il ruolo, non definito, con la propria idea di doula. Uno psicoterapeuta è formato a riconoscere il controtransfert (i sentimenti che il cliente suscita in lui) e ha supervisione; la doula no. Chi ha paura può consegnarle tutto, e Hart è stata di volta in volta madre, esperta, amica, e anche colpevole.
+deep: Il rapporto dura da sei a nove mesi ed è tra i più intimi, e ogni cliente riempie il ruolo, non definito, con la propria idea di doula. Uno psicoterapeuta è formato a riconoscere il controtransfert (i sentimenti che il cliente suscita in lui) e ha supervisione; la doula no. Chi ha paura può consegnarle tutto, e Hart è stata di volta in volta madre, esperta, amica, e anche quella a cui dare la colpa.
 image_subjects:
   - it:Doula
   - en:Doula
@@ -44,4 +44,4 @@ created: 2026-12-19T02:21:11.220Z
 
 # Una doula non è neutrale e orienta senza volerlo
 
-Secondo Sunni Hart, che lavora come doula (accompagnatrice al parto, senza ruolo medico), chi assiste una nascita porta con sé il proprio vissuto. Molte doule arrivano al mestiere dopo un parto vissuto male, e ciò che è mancato a loro tende a diventare vocazione. Carl Jung (psichiatra) chiama questo archetipo il «guaritore ferito»: chi cura negli altri la ferita che porta in sé. Quel bisogno non soddisfatto orienta l'assistenza: il desiderio di salvare, di sfidare il sistema, di offrire agli altri ciò di cui si ha più bisogno. ==Il confine tra curare e orientare non è qualcosa di cui alle doule si insegna a diffidare.==
+Secondo Sunni Hart, che lavora come doula (accompagnatrice al parto, senza ruolo medico), chi assiste una nascita porta con sé il proprio vissuto. Molte delle doule che conosce sono arrivate al mestiere dopo un parto vissuto male, e ciò che è mancato a loro tende a diventare vocazione. Carl Jung (psichiatra) chiama questo archetipo il «guaritore ferito»: chi cura negli altri la ferita che porta in sé. Quel bisogno non soddisfatto orienta l'assistenza: il desiderio di salvare, di sfidare il sistema, di offrire agli altri ciò di cui si ha più bisogno. ==Il confine tra curare e orientare non è qualcosa di cui alle doule si insegna a diffidare.==

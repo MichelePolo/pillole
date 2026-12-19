@@ -17,7 +17,7 @@ source:
 anchor: "Il carcere è pensato per due sole categorie: uomini e donne."
 anchor_check: exact
 quiz:
-  q: Perché, secondo il rapporto di Antigone sulle persone LGBTQIA+ detenute, il carcere espone a discriminazione chi non si riconosce in uomo o donna?
+  q: Perché, secondo il rapporto di Antigone sulle persone LGBTQIA+ detenute, il carcere espone a discriminazione chi non rientra con naturalezza nelle categorie di uomo e donna?
   a: Perché tutta l'organizzazione del carcere (celle, sezioni, perquisizioni, personale, regole sull'aspetto) è costruita su due sole categorie, uomini e donne.
 deep: "Chi entra porta con sé vulnerabilità già pesanti: rifiuto familiare, discriminazione nel lavoro, povertà. In carcere si aggiungono bisogni che l'istituzione non prevede: la prosecuzione delle terapie ormonali, perquisizioni condotte da personale di un sesso accettabile per la persona, il diritto al proprio nome. Per gli uomini trans non esistono sezioni dedicate, come ha ammesso il Ministero della giustizia nell'ottobre 2025."
 image_subjects:

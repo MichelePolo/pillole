@@ -2,7 +2,7 @@
 id: f72dd5-v8-02-nel-verme-la-funzione-sfugge-al
 lang: it
 kind: concetto
-context: Ben de Bivort, circuiti di vermi e moscerini
+context: Ben de Bivort, vermi e moscerini
 topics:
   - biologia
 subtopics:

@@ -2,7 +2,7 @@
 id: 223864-v8-01-gravita-ed-elettricita-seguono-la-stessa
 lang: it
 kind: concetto
-context: Newton e Coulomb, la legge dell'inverso del quadrato
+context: Newton, Coulomb e l'inverso del quadrato
 topics:
   - fisica
 subtopics:

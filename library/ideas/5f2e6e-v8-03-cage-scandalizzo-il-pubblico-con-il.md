@@ -19,7 +19,7 @@ anchor: The audience watched David Tudor sit silently at the piano, opening and 
 anchor_check: exact
 quiz:
   q: Che cosa presentò John Cage al pubblico nella prima di 4′33″, e perché provocò scandalo?
-  a: "Presentò il silenzio: il pubblico, che si aspettava un concerto convenzionale, reagì con confusione, frustrazione e tumulto."
+  a: "Presentò il silenzio: il pubblico, che si aspettava un concerto convenzionale, reagì con confusione, frustrazione e proteste."
 deep: Tudor non suonava, ma scandiva le sezioni del brano aprendo e chiudendo il coperchio della tastiera. Con il procedere dell'esecuzione crebbero frustrazione e confusione, fino alla protesta. L'autore dell'articolo lo presenta come uno shock di genere diverso rispetto a quelli di Schoenberg o Stravinsky, che sfidavano l'ascolto con dissonanza e orchestrazione.
 image_subjects:
   - it:4′33″
@@ -43,4 +43,4 @@ created: 2026-12-15T02:21:04.387Z
 
 # Cage scandalizzò il pubblico con il silenzio
 
-Alla prima di 4′33″ di John Cage, a Woodstock, il pubblico non trovò né dissonanze né un'orchestrazione imponente: trovò il silenzio. Cage presentò l'assenza di suoni al posto della musica, e il pianista David Tudor restò seduto allo strumento senza suonare. Chi era venuto aspettandosi un concerto convenzionale passò dalla confusione alla frustrazione e infine al tumulto. ==Lo scandalo nacque da un pezzo fatto di silenzio, non da un eccesso di suono.==
+Alla prima di 4′33″ di John Cage, a Woodstock, il pubblico non trovò né dissonanze né un'orchestrazione imponente: trovò il silenzio. Cage presentò l'assenza di suoni al posto della musica, e il pianista David Tudor restò seduto allo strumento senza suonare. Chi era venuto aspettandosi un concerto convenzionale passò dalla confusione alla frustrazione e infine alla protesta. ==Lo scandalo nacque da un pezzo fatto di silenzio, non da un eccesso di suono.==

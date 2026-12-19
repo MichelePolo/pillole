@@ -19,22 +19,12 @@ anchor_check: exact
 quiz:
   q: Come rispondono Ibn ʿArabi e i suoi seguaci all'accusa che l'unità dell'esistenza porti al relativismo etico?
   a: "Ritengono assurdo che la dottrina implichi indifferenza verso etica e legge: per praticare le virtù l'uomo deve rimettere il giudizio alla Legge."
-deep: "Ibn ʿArabi fu anche giurista, di orientamento tradizionalista: deduceva la norma da Corano e Hadith più che dall'analogia, insistendo sulla misericordia, sulla «facilità» della legge e sulla liceità di principio di tutte le cose. Sha'rani (sufi egiziano del XVI secolo) elaborò una «bilancia»: ai forti si parla con rigore, ai deboli con indulgenza, secondo il loro grado spirituale."
+deep: "Ibn ʿArabi fu anche giurista, di orientamento tradizionalista: deduceva la norma da Corano e Hadith (i detti attribuiti al Profeta) più che dall'analogia, insistendo sulla misericordia, sulla «facilità» della legge e sulla liceità di principio di tutte le cose. Sha'rani (sufi egiziano del XVI secolo) elaborò una «bilancia»: ai forti si parla con rigore, ai deboli con indulgenza, secondo il loro grado spirituale."
 image_subjects:
   - en:Ibn Arabi
   - en:Sharia
   - en:Sadr al-Din al-Qunawi
-image:
-  key: 4ebac62142780b14b5e04225.webp
-  w: 800
-  h: 407
-  credit: "File:2013 Freedom House world map.svg: * File:2011 Freedom House world map.svg: * File:2010 Freedom House world map.s…"
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Use_of_Sharia_by_country.svg
-  article: it:Shari'a
-  subject: Mappa dell'applicazione della sharia
-  bg: "#ffffff"
-  subject_by: model
+image_miss: "mappa mondiale della sharia per Ibn ʿArabi"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.271Z

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Quali riforme di struttura promosse Riccardo Lombardi nella fase programmatica del centrosinistra?
   a: Tra le altre, la nazionalizzazione dell'energia elettrica con l'ENEL, la scuola media unica con obbligo a 14 anni e la riduzione della leva a 15 mesi.
-deep: Il risultato non durò. Nel luglio 1964 la corrente lombardiana rifiutò di entrare nel secondo governo Moro, denunciando l'involuzione conservatrice del centrosinistra, in particolare dopo il rifiuto della DC di realizzare la riforma urbanistica. Anche i successivi governi organici deludettero Lombardi per il contributo dei socialisti.
+deep: Il risultato non durò. Nel luglio 1964 la corrente lombardiana rifiutò di entrare nel secondo governo Moro, denunciando l'involuzione conservatrice del centrosinistra, in particolare dopo il rifiuto della DC di realizzare la riforma urbanistica. Anche il contributo dei socialisti ai successivi governi «organici», con ministri socialisti nell'esecutivo, deluse Lombardi.
 image_subjects:
   - it:Centro-sinistra
   - it:Riccardo Lombardi
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.457Z
 ---
 
-# Il centrosinistra programmatico nacque dalle riforme di struttura
+# Il primo centrosinistra fu la stagione delle riforme di struttura
 
-Al congresso del PSI di Venezia del 1957 Riccardo Lombardi ottenne una politica volta a spingere a sinistra la maggioranza di governo centrista. Nel 1962 la Democrazia Cristiana ottenne l'astensione socialista sulla fiducia al governo Fanfani: fu l'inizio del centrosinistra. In questa fase «programmatica» Lombardi promosse le «riforme di struttura», espressione da lui introdotta nel linguaggio politico. ==Tra i risultati ci furono la nazionalizzazione dell'energia elettrica con la nascita dell'ENEL (Ente nazionale per l'energia elettrica)==, la scuola media unica con l'obbligo scolastico a 14 anni, la riduzione della leva (il servizio militare obbligatorio) da 18 a 15 mesi e un aumento previdenziale di circa il 30%.
+Al congresso del PSI di Venezia del 1957 Riccardo Lombardi ottenne una politica volta a spingere a sinistra la maggioranza di governo centrista. Nel 1962 la Democrazia Cristiana ottenne l'astensione socialista sulla fiducia al governo Fanfani: fu l'inizio del centrosinistra. In questa fase «programmatica» Lombardi promosse le «riforme di struttura», espressione che lui contribuì a diffondere nel linguaggio politico. ==Tra i risultati ci furono la nazionalizzazione dell'energia elettrica con la nascita dell'ENEL (Ente nazionale per l'energia elettrica)==, la scuola media unica con l'obbligo scolastico a 14 anni, la riduzione della leva (il servizio militare obbligatorio) da 18 a 15 mesi e un aumento previdenziale di circa il 30%.

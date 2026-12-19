@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella Vocazione di san Matteo di Caravaggio, come lavora la luce?
   a: Un raggio da destra, come un faro, illumina la mano di Gesù e il volto di Matteo, lasciando il resto nell'ombra, per chiarire il soggetto e aggiungere drammaticità.
-deep: "Anche se l'episodio è un risveglio spirituale, Caravaggio lo ambienta nella realtà del suo tempo: volti e abiti dei personaggi sono contemporanei al pittore. Questa scelta rendeva il dipinto più facile da capire per i fedeli, per la maggior parte analfabeti. Matteo si riconosce dalla barba rossa, Gesù dalla mano alzata."
+deep: "Anche se l'episodio è un risveglio spirituale, Caravaggio lo ambienta nella realtà del suo tempo: volti e abiti dei personaggi sono contemporanei al pittore. Questa scelta rendeva il dipinto più facile da capire per i fedeli, per la maggior parte analfabeti. Gesù si riconosce dalla mano alzata; Matteo è per tradizione l'uomo con la barba rossa, ma alcuni studiosi lo vedono nel giovane chino sulle monete."
 image_subjects:
   - it:La vocazione di san Matteo (Caravaggio)
   - it:Caravaggio

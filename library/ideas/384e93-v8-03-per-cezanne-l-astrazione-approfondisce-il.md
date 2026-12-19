@@ -2,7 +2,7 @@
 id: 384e93-v8-03-per-cezanne-l-astrazione-approfondisce-il
 lang: it
 kind: concetto
-context: Cézanne, Mondrian e Ellsworth Kelly
+context: Cézanne, Mondrian e l'astrattismo
 topics:
   - arte
 subtopics:
@@ -18,9 +18,9 @@ source:
 anchor: nulla di più astratto del reale
 anchor_check: exact
 quiz:
-  q: In che senso l'astrazione di Mondrian o di Kelly deriva da Cézanne, secondo Martina Frongillo?
+  q: In che senso l'astrazione di Mondrian deriva da Cézanne, secondo Martina Frongillo?
   a: "Come approfondimento della realtà e non come distacco: riduce il soggetto naturale ai rapporti formali essenziali, conservandone la traccia."
-deep: "Ellsworth Kelly, osservando al Metropolitan Museum di New York il Golfo di Marsiglia visto dall'Estaque (circa 1885), isolò la forma azzurra del mare e già nel 1970 la tradusse in una campitura (zona di colore piatto e uniforme) geometrica monocroma: un solo blu, un poligono essenziale. Frongillo cita Giorgio Morandi: non vi è «nulla di più astratto del reale»."
+deep: "Ellsworth Kelly, osservando al Metropolitan Museum di New York il Golfo di Marsiglia visto dall'Estaque di Cézanne (circa 1885), isolò la forma azzurra del mare e già nel 1970 la tradusse in una campitura geometrica monocroma (una zona di colore piatto e uniforme): un solo blu, un poligono essenziale. Frongillo cita Giorgio Morandi: non vi è «nulla di più astratto del reale»."
 image_subjects:
   - it:Piet Mondrian
   - en:Piet Mondrian
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.205Z
 ---
 
-# Per Cézanne l'astrazione approfondisce il reale, non lo abbandona
+# L'astrazione nata da Cézanne approfondisce il reale, non lo abbandona
 
 Cézanne rivendicò sempre l'appartenenza alla tradizione classica e mantenne fino alla fine il riferimento al dato naturale, eppure il suo allontanamento dalla rappresentazione ordinaria ha aperto la strada all'astrattismo (pittura che non riproduce la realtà riconoscibile). Secondo Martina Frongillo l'abbandono della figurazione è l'esito di una ricerca che, penetrando sempre più a fondo nella realtà, interroga gli elementi essenziali del suo manifestarsi. Piet Mondrian, nel Melo in fiore (1912), riduce l'albero alla trama dei rapporti formali che ne costituiscono la struttura. ==L'astrazione conserva la traccia del motivo naturale da cui proviene.==

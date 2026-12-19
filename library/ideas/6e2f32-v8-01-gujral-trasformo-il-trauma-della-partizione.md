@@ -2,7 +2,7 @@
 id: 6e2f32-v8-01-gujral-trasformo-il-trauma-della-partizione
 lang: it
 kind: concetto
-context: Satish Gujral, i dipinti del periodo 1947-1950
+context: Satish Gujral, i dipinti della Partizione
 topics:
   - arte
   - storia
@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Jagtej Kaur Grewal, che cosa fa Satish Gujral nei suoi dipinti dopo la Partizione?
   a: Partendo da una tragedia personale e nazionale, esprime la sofferenza umana universale.
-deep: "Le figure di quegli anni sono grandi e potenti, ma non trovano consolazione: piangono e si rivoltano contro un destino che non comprendono, e l'incomprensione aggrava l'agonia. Grewal vi legge una risposta viscerale alla brutalità che accompagnò l'indipendenza dell'India. Le opere citate vanno dal 1948-50 al 1954."
+deep: "Le figure di quegli anni sono grandi e potenti, ma non trovano consolazione: piangono e si rivoltano contro un destino che non comprendono, e l'incomprensione aggrava l'agonia. Grewal vi legge una risposta viscerale alla brutalità che accompagnò l'indipendenza dell'India. Le opere vanno da Mourning (1948-50) a Snare of Memory e Despair (1954)."
 image_subjects:
   - en:Satish Gujral
   - en:Partition of India
@@ -42,4 +42,4 @@ created: 2026-12-19T02:21:11.348Z
 
 # Gujral trasformò il trauma della Partizione in pittura
 
-Satish Gujral, pittore indiano nato nel 1925, nel 1947 fu costretto ad attraversare con la famiglia il confine appena tracciato tra India e Pakistan (la Partizione) e vide da vicino stragi di enorme portata. Secondo la storica Jagtej Kaur Grewal, i suoi dipinti dal 1947 ai primi anni Cinquanta mostrano figure massicce, con il volto rivolto al cielo, che gridano la propria angoscia. Opere come Morning, Wail, Snare of Memory e Despair parlano di una tragedia insieme personale e collettiva. ==Dal dolore particolare Gujral arriva a dire la sofferenza umana in generale==, sostiene Grewal.
+Satish Gujral, pittore indiano nato nel 1925, nel 1947 fu costretto ad attraversare con la famiglia il confine appena tracciato tra India e Pakistan (la Partizione) e vide da vicino stragi di enorme portata. Secondo la storica Jagtej Kaur Grewal, i suoi dipinti dal 1947 ai primi anni Cinquanta mostrano figure massicce, con il volto rivolto al cielo, che gridano la propria angoscia. Opere come Mourning (Lutto), Wail (Lamento), Snare of Memory (La trappola della memoria) e Despair (Disperazione) parlano di una tragedia insieme personale e collettiva. ==Dal dolore particolare Gujral arriva a dire la sofferenza umana in generale==, sostiene Grewal.

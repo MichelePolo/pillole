@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché Nadia Terranova affianca ai suoi libri tanti altri lavori legati alla scrittura invece di vivere solo di romanzi?
   a: Perché così la sua sussistenza non dipende dai proventi dei libri, che restano liberi dalle aspettative, e lei non rinuncia a nessuna libertà.
-deep: "Terranova non fa l'editor: pur amando il lavoro sui testi, per rendere giustizia alla voce di un altro dovrebbe rinunciare alla propria. Prima di vivere così, scriveva senza firmarsi per mantenersi: bandelle (i risvolti) e quarte di copertina (il testo sul retro) per alcuni editori, poi rubriche di cucina e di oroscopo con pseudonimi diversi."
+deep: "Terranova non fa l'editor (chi rivede e cura i testi altrui per un editore): pur amando il lavoro sui testi, per rendere giustizia alla voce di un altro dovrebbe rinunciare alla propria. Prima di vivere così, scriveva senza firmarsi per mantenersi: bandelle (i risvolti) e quarte di copertina (il testo sul retro) per alcuni editori, poi rubriche di cucina e di oroscopo con pseudonimi diversi."
 image_subjects:
   - it:Nadia Terranova
 image_miss: "immagine troppo piccola (287 px): Nadia_Terranova_2021.png"

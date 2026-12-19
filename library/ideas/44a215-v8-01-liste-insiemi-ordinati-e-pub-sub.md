@@ -2,7 +2,7 @@
 id: 44a215-v8-01-liste-insiemi-ordinati-e-pub-sub
 lang: it
 kind: concetto
-context: Salvatore Sanfilippo, il vuoto tra liste e Pub/Sub in Redis
+context: Redis, il vuoto prima degli stream
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: 44a215c5a2e7
   lang: en
   title: "Streams: a new general purpose data structure in Redis."
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/114
 anchor: There is some kind of gap between Redis lists, sorted sets, and Pub/Sub capabilities.
@@ -34,4 +35,4 @@ created: 2026-12-19T02:21:11.352Z
 
 # Liste, insiemi ordinati e Pub/Sub non bastavano per sequenze di eventi
 
-Prima degli stream, Redis offriva tre strumenti per modellare una sequenza di messaggi, ciascuno con un limite. Gli insiemi ordinati (sorted set) consumano molta memoria, non rappresentano lo stesso messaggio consegnato più volte e non permettono ai client di bloccarsi in attesa di nuovi elementi. Le liste hanno accesso lineare a ciò che sta nel mezzo, non permettono il fan-out (un messaggio a più destinatari) e non hanno un identificatore stabile da cui ripartire. Pub/Sub, il canale di pubblicazione e sottoscrizione, è «fire-and-forget» (invia e dimentica, senza conservare né verificare la consegna): ==non conserva la storia dei messaggi==, utile per rileggerli dopo una disconnessione e per interrogare serie temporali per intervalli.
+Prima degli stream, Redis offriva tre strumenti per modellare una sequenza di messaggi, ciascuno con un limite. Gli insiemi ordinati (sorted set) consumano molta memoria, non rappresentano lo stesso messaggio consegnato più volte e non permettono ai client di bloccarsi in attesa di nuovi elementi. Nelle liste leggere ciò che sta nel mezzo richiede un tempo che cresce con la lunghezza; inoltre le liste non permettono il fan-out (un messaggio a più destinatari) e non hanno un identificatore stabile da cui ripartire. Pub/Sub, il canale di pubblicazione e sottoscrizione, è «fire-and-forget» (invia e dimentica, senza conservare né verificare la consegna): ==non conserva la storia dei messaggi==, utile per rileggerli dopo una disconnessione e per interrogare serie temporali per intervalli.

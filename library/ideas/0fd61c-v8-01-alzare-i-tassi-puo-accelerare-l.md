@@ -2,7 +2,7 @@
 id: 0fd61c-v8-01-alzare-i-tassi-puo-accelerare-l
 lang: it
 kind: concetto
-context: Leonardo Melosi, la stretta della Fed e il debito
+context: Leonardo Melosi, tassi della Fed e debito
 topics:
   - economia
 subtopics:

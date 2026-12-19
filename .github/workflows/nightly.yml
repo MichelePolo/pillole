@@ -36,7 +36,11 @@ defaults:
     shell: bash
 
 jobs:
-  # La riserva: se oggi il giro è già partito (dal Worker o a mano), il cron di GitHub non ne fa un secondo.
+  # La riserva: se il giro è già partito nelle ultime 24 ore (dal Worker o a mano), il cron di GitHub
+  # non ne fa un secondo. Non «oggi»: il 16 dicembre 2026 la riserva del 15 è partita alle 00:31 UTC
+  # del giorno dopo, prima del Worker delle 2:17, e ha fatto un giro in più. Il cron di GitHub
+  # slitta anche di 20 ore, il Worker parte ogni 24: un giro del Worker nelle ultime 24 ore c'è sempre,
+  # se il Worker funziona.
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -45,16 +49,16 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
-      - name: Il giro di oggi è già partito?
+      - name: Il giro è già partito nelle ultime 24 ore?
         id: check
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" != schedule ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          n=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow nightly.yml --event workflow_dispatch --created ">=$(date -u +%F)" --json databaseId --jq length)
+          n=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow nightly.yml --event workflow_dispatch --created ">=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)" --json databaseId --jq length)
           if [ "$n" -gt 0 ]; then
-            echo "::notice::Il giro di oggi è già partito: la riserva di GitHub si ferma qui."
+            echo "::notice::Il giro è già partito nelle ultime 24 ore: la riserva di GitHub si ferma qui."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella metafora della videocassetta della vita di Gould, che cosa accadrebbe riavvolgendo l'evoluzione fino agli organismi di Burgess?
   a: Sarebbe trascurabilmente improbabile che ne uscisse qualcosa di simile all'intelligenza umana, perché l'evoluzione non ha una direzione predeterminata.
-deep: "I teorici della sintesi moderna, che unisce teoria darwiniana e genetica, hanno ridimensionato il ruolo della contingenza: le mutazioni casuali sono spesso vincolate da fattori regolatori, e forse per questo l'evoluzione convergente, cioè la comparsa di caratteri simili di comprovato successo, è più frequente del previsto. L'evoluzione risulta meno aleatoria di quanto ipotizzasse Gould, ma senza un progetto deterministico che porti una specie su un unico binario."
+deep: "I teorici della sintesi moderna, che unisce teoria darwiniana e genetica, hanno ridimensionato il ruolo della contingenza: le mutazioni casuali sono spesso vincolate da fattori regolatori, e forse per questo l'evoluzione convergente, cioè la comparsa indipendente, in linee diverse, di caratteri simili di comprovato successo, è più frequente del previsto. L'evoluzione risulta meno aleatoria di quanto ipotizzasse Gould, ma senza un progetto deterministico che porti una specie su un unico binario."
 image_subjects:
   - en:Wonderful Life (book)
   - it:Stephen Jay Gould

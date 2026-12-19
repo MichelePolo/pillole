@@ -2,7 +2,7 @@
 id: f72dd5-v8-01-il-connettoma-del-verme-non-ha
 lang: it
 kind: concetto
-context: Ben de Bivort, connettoma di Drosophila e del verme
+context: Il connettoma del verme C. elegans
 topics:
   - biologia
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché il connettoma del verme C. elegans, disponibile da 40 anni, non basta a spiegarne il cervello?
   a: Perché per capirlo servono altri strati di meccanismi, come neuropeptidi, compartimentalizzazione, gap junction e interazioni tra corpo e ambiente.
-deep: Secondo Ben de Bivort, l'ottimismo di chi studia il moscerino Drosophila potrebbe riflettere una semplice ebbrezza da novità. Nel verme ogni neurone è già stato oggetto di studi approfonditi, con circa tanti laboratori quanti sono i suoi neuroni, mentre nel moscerino i connettomi rivelano migliaia di neuroni mai studiati in modo mirato.
+deep: "Ben de Bivort valuta anche una spiegazione meno lusinghiera: l'ottimismo di chi studia il moscerino Drosophila potrebbe essere solo ebbrezza da novità. Forse nel verme ogni neurone è già stato studiato a fondo, visto che ci sono circa tanti laboratori quanti sono i suoi neuroni, mentre nel moscerino i connettomi rivelano migliaia di neuroni mai studiati in modo mirato. Lui però ritiene più probabile una reale differenza biologica tra le due specie nel legame tra struttura e funzione del cervello."
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 image_subjects:
@@ -44,4 +44,4 @@ created: 2026-12-15T02:21:04.412Z
 
 # Il connettoma del verme non ha risolto il suo cervello
 
-Il connettoma, la mappa dettagliata dei collegamenti tra i neuroni di un animale, è un elenco di parti prezioso, ma non basta a spiegare come funziona un cervello. Il nematode Caenorhabditis elegans ha il suo connettoma da 40 anni, eppure i ricercatori ammettono di non aver «risolto» un cervello molto più piccolo di quello del moscerino. Decenni di studi hanno mostrato che servono altri strati di meccanismi biologici: neuropeptidi (piccole proteine usate come segnali chimici dai neuroni), compartimentalizzazione dei neuroni (suddivisione fisiologica del neurone in zone separate), gap junction (giunzioni che collegano direttamente due cellule) e interazioni tra corpo e ambiente. ====
+Il connettoma, la mappa dettagliata dei collegamenti tra i neuroni di un animale, è un elenco di parti prezioso, ma non basta a spiegare come funziona un cervello. Il nematode Caenorhabditis elegans ha il suo connettoma da 40 anni, eppure ==i ricercatori ammettono di non aver «risolto» un cervello molto più piccolo di quello del moscerino==. Decenni di studi hanno mostrato che servono altri strati di meccanismi biologici: neuropeptidi (piccole proteine usate come segnali chimici dai neuroni), compartimentalizzazione dei neuroni (suddivisione fisiologica del neurone in zone separate), gap junction (giunzioni che collegano direttamente due cellule) e interazioni tra corpo e ambiente.

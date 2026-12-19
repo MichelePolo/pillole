@@ -12,6 +12,7 @@ source:
   id: 7c09c66c2c74
   lang: en
   title: "Redis Lua scripting: several security vulnerabilities fixed"
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/119
 anchor: This is an example where an HMAC is absolutely needed in order to make sure that we read what we previously stored.

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che cosa mostra Guido Cappelli in Filologia dell'emergenza a proposito del tecnicismo negli studi letterari?
   a: "Che il tecnicismo e l'isolamento specialistico rispecchiano l'individuo ridotto a monade: senza tessuto relazionale gli studiosi rischiano di scrivere per un mercato autoreferenziale."
-deep: Borrelli precisa che il rischio non esclude chi scrive. Il decostruzionismo, con la sua fiducia nel portare alla luce verità nascoste sotto le impalcature ideologiche, ha perso gran parte della carica eversiva. La parcellizzazione depotenzia così gli strumenti che la letteratura offre da sempre per leggere il mondo in modo organico.
+deep: Borrelli precisa che il rischio riguarda anche lui. Il decostruzionismo, con la sua fiducia nel portare alla luce verità nascoste sotto le impalcature ideologiche, ha perso gran parte della carica eversiva. La parcellizzazione depotenzia così gli strumenti che la letteratura offre da sempre per leggere il mondo in modo organico.
 image_subjects:
   - it:Monade
   - it:Gottfried Wilhelm Leibniz

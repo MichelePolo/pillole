@@ -2,7 +2,7 @@
 id: 2a44c2-v8-05-quasi-tutti-i-reclutati-erano-gia
 lang: it
 kind: dato
-context: Balch e Taylor, i reclutati di Heaven's Gate
+context: Balch e Taylor su Heaven's Gate
 topics:
   - psicologia
   - storia
@@ -34,4 +34,4 @@ created: 2026-12-18T02:21:06.632Z
 
 # Quasi tutti i reclutati erano già cercatori spirituali
 
-Nel 1975 i sociologi Robert Balch e David Taylor viaggiarono per settimane sotto copertura con Heaven's Gate, gruppo religioso fondato da Marshall Applewhite e Bonnie Lu Nettles. Scoprirono che quasi tutti i reclutati erano cercatori spirituali di lunga data, già passati per altri movimenti. Molti, ipotizzarono, avrebbero lasciato anche questo per cercarne un altro, e così fecero in gran parte. ==Chi entrava in un gruppo del genere cercava già altrove==, e la maggior parte non rimase. Secondo i King, ex membri, durante la fase nomade il gruppo scese da circa 120 a 50 persone.
+Nel 1975 i sociologi Robert Balch e David Taylor viaggiarono per settimane sotto copertura con il gruppo religioso che sarebbe diventato Heaven's Gate, fondato da Marshall Applewhite e Bonnie Lu Nettles. Scoprirono che quasi tutti i reclutati erano cercatori spirituali di lunga data, già passati per altri movimenti. Molti, ipotizzarono, avrebbero lasciato anche questo per cercarne un altro, e così fecero in gran parte. ==Chi entrava in un gruppo del genere cercava già altrove==, e la maggior parte non rimase. Secondo i King, ex membri, durante la fase nomade il gruppo scese da circa 120 a 50 persone.

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che posto occupa la Sonata per viola di Shostakovich nella sua produzione?
   a: "È la sua ultima opera completata: la finì nel luglio 1975, un mese prima di morire."
-deep: Il primo movimento si apre con il pizzicato, cioè le corde pizzicate con le dita, della viola sola. Il secondo riusa musica da The Gamblers, un'opera che Shostakovich abbandonò nel 1942. Secondo il musicologo Ivan Sokolov, nel finale ci sono anche allusioni a ciascuna delle quindici sinfonie. L'esecuzione privata si tenne il 25 settembre, giorno in cui avrebbe compiuto 69 anni.
+deep: Il primo movimento si apre con il pizzicato, cioè le corde pizzicate con le dita, della viola sola. Il secondo riusa musica da I giocatori, un'opera che Shostakovich abbandonò nel 1942. Secondo il musicologo Ivan Sokolov, nel finale ci sono anche allusioni a ciascuna delle quindici sinfonie. L'esecuzione privata si tenne il 25 settembre, giorno in cui avrebbe compiuto 69 anni.
 image_subjects:
   - it:Dmitrij Dmitrievič Šostakovič
   - en:Dmitri Shostakovich
@@ -45,4 +45,4 @@ created: 2026-12-19T02:21:11.213Z
 
 # L'ultima opera di Shostakovich è una sonata per viola
 
-Dmitri Shostakovich scrisse la sua sonata per viola per Fyodor Druzhinin, violista del Quartetto Beethoven, che aveva presentato in prima esecuzione quasi tutti i suoi quartetti d'archi. La compose in un periodo di salute molto compromessa e la concluse il 5 luglio 1975. Morì il 9 agosto, un mese dopo: è la sua ultima opera completata. Il finale è un Adagio, un movimento lento, in memoria di Beethoven, costruito su allusioni alla sonata «Al chiaro di luna». ====
+Dmitri Shostakovich scrisse la sua sonata per viola per Fyodor Druzhinin, violista del Quartetto Beethoven, che aveva presentato in prima esecuzione quasi tutti i suoi quartetti d'archi. La compose in un periodo di salute molto compromessa e la concluse il 5 luglio 1975. Morì il 9 agosto, un mese dopo: è la sua ultima opera completata. Il finale è un Adagio, un movimento lento, in memoria di Beethoven, costruito su allusioni alla sonata «Al chiaro di luna».

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa significa per Mozzachiodi che la sua poesia si dichiara come sintomo?
   a: Che rappresenta sconfitta e marginalizzazione allo stesso livello di chi le vive, senza che il poeta si attribuisca un mandato o una posizione più avanzata degli altri.
-deep: Mozzachiodi non vuole resuscitare il modello dell'intellettuale poeta, che a suo dire in Italia si è estinto trenta o quarant'anni fa. Non si fa illusioni sul proprio regime di separatezza e si colloca tra i senza classe, un'espressione che dà anche il titolo a una sezione del libro, Lettere ai senza classe. Per questo evita spesso di dire che scrive poesie.
+deep: Mozzachiodi non vuole resuscitare il modello dell'intellettuale poeta, che a suo dire in Italia si è estinto trenta o quarant'anni fa. Non si fa illusioni sul proprio regime di separatezza, cioè sulla distanza che lo separa, da intellettuale, dalle masse, e si colloca tra i senza classe, un'espressione che dà anche il titolo a una sua sezione di poesie, Lettere ai senza classe. Per questo evita spesso di dire che scrive poesie.
 image_subjects: []
 image_miss: nessun soggetto adatto
 prompt_version: v8

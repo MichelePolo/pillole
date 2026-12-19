@@ -2,7 +2,7 @@
 id: f50a9a-v8-01-meno-ferro-ha-una-stella-piu
 lang: it
 kind: concetto
-context: Le prime stelle e l'origine degli elementi pesanti
+context: Il ferro nelle stelle antiche
 topics:
   - fisica
 subtopics:
@@ -41,4 +41,4 @@ created: 2026-12-19T02:21:11.325Z
 
 # Meno ferro ha una stella, più è antica
 
-Le prime stelle dell'universo erano fatte quasi solo di idrogeno ed elio, i due elementi disponibili dopo il Big Bang. Gli elementi più pesanti, come carbonio, ossigeno e ferro, si sono formati nei nuclei delle stesse stelle primordiali, che sono finite in esplosioni di supernova (la morte violenta di una stella massiccia) e hanno disperso questi elementi nello spazio. Le stelle nate dopo ne hanno incorporato una parte. ==Più una stella è povera di ferro, più è antica la sua epoca di formazione==, perché si è formata prima che il gas si arricchisse di elementi pesanti.
+Le prime stelle dell'universo erano fatte quasi solo di idrogeno ed elio, i principali elementi disponibili dopo il Big Bang. Gli elementi più pesanti, come carbonio, ossigeno e ferro, si sono formati nei nuclei delle stesse stelle primordiali, che sono finite in esplosioni di supernova (la morte violenta di una stella massiccia) e hanno disperso questi elementi nello spazio. Le stelle nate dopo ne hanno incorporato una parte. ==Più una stella è povera di ferro, più è antica la sua epoca di formazione==, perché si è formata prima che il gas si arricchisse di elementi pesanti.

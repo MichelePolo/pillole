@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che cosa intendeva Hermeto Pascoal con l'espressione musica universal brasileira?
   a: Una musica che attinge a molte tradizioni, dalle forme brasiliane come baião, frevo e samba fino a blues, jazz e musica da concerto.
-deep: Le epigrafi che chiudono ogni pezzo mostrano anche la vita quotidiana dietro la musica. Nel volume di maggio, «5 de maio» riguarda la sua insegnante Zélia Gaio, «10 de maio» gli animali da fattoria e i mandriani, «25 de maio» il mais e i fagioli di un raccolto all'alba. Barreto nota inoltre i percorsi tortuosi e imprevisti della sua armonia.
+deep: Le epigrafi che chiudono ogni pezzo mostrano anche la vita quotidiana dietro la musica. Nel volume di maggio, «5 de maio» riguarda la sua insegnante Zélia Gaio, «10 de maio» gli animali da fattoria e i mandriani, «25 de maio» il mais e i fagioli di un raccolto all'alba.
 image_subjects:
   - it:Hermeto Pascoal
   - en:Hermeto Pascoal
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-17T02:23:40.903Z
 ---
 
-# Pascoal univa tradizioni diverse nella «musica universale brasileira»
+# Pascoal univa tradizioni diverse nella «musica universal brasileira»
 
-I brani del Calendário do Som attingono a un'ampia gamma di tradizioni. Da una parte le forme brasiliane come aboio (canto dei mandriani), baião, frevo, choro, maxixe e samba; dall'altra il blues, il jazz e la musica da concerto. Pascoal chiamava tutto ciò musica universal brasileira. Il pianista Uaná Barreto ammira la libertà con cui il compositore passa da un genere all'altro, e dice che lavorare alla raccolta lo ha spinto ad affrontare in modo nuovo la propria musica. ====
+I brani del Calendário do Som attingono a un'ampia gamma di tradizioni. Da una parte le forme brasiliane come aboio (canto dei mandriani), baião, frevo, choro, maxixe e samba; dall'altra il blues, il jazz e la musica da concerto. Pascoal chiamava tutto ciò musica universal brasileira, «musica universale brasiliana». Il pianista Uaná Barreto ammira la libertà con cui il compositore passa da un genere all'altro, e dice che lavorare alla raccolta lo ha spinto ad affrontare in modo nuovo la propria musica.

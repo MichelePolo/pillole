@@ -2,7 +2,7 @@
 id: 4b8028-v8-01-un-overflow-in-lettura-si-vede
 lang: it
 kind: concetto
-context: Salvatore Sanfilippo (antirez), il bug nel radix tree di Redis
+context: Redis, un overflow nel radix tree
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: 4b8028f2fbc1
   lang: en
   title: A short tale of a read overflow
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/117
 anchor: "You can never detect a read overflow otherwise: it will just access data outside your structure, but inside mapped memory"
@@ -44,4 +45,4 @@ created: 2026-12-16T02:21:19.491Z
 
 # Un overflow in lettura si vede solo ai bordi della memoria
 
-Un overflow in lettura (read overflow, cioè la lettura di byte oltre la fine di un buffer) di norma è silenzioso: il programma legge dati fuori dalla propria struttura, ma ancora dentro memoria mappata, e non succede nulla. Secondo antirez, il creatore di Redis, l'unico caso in cui il difetto emerge è quando l'operazione avviene sul bordo estremo dell'area mappata. Lì il primo indirizzo non mappato funziona come una guardia: l'accesso provoca un crash (segnale 11). Alcuni strumenti di controllo della memoria in C sfruttavano proprio questa tecnica, fornendo una malloc() (la funzione che alloca memoria) sostitutiva che alloca i blocchi al margine di una pagina inaccessibile. ==Un bug così non compare in nessun altro punto del programma.==
+Un overflow in lettura (read overflow, cioè la lettura di byte oltre la fine dell'area di memoria riservata a un dato) di norma è silenzioso: il programma legge dati fuori dalla propria struttura, ma ancora dentro memoria mappata (cioè assegnata al processo), e non succede nulla. Secondo antirez, il creatore di Redis, l'unico caso in cui il difetto emerge è quando l'operazione avviene sul bordo estremo dell'area mappata. Lì il primo indirizzo non mappato funziona come una guardia: l'accesso provoca un crash (segnale 11, la violazione di memoria). Alcuni strumenti di controllo della memoria in C sfruttavano proprio questa tecnica, fornendo un sostituto di malloc() (la funzione che alloca memoria) che colloca i blocchi al margine di una zona di memoria inaccessibile. ==Nel bug studiato da antirez, Redis andava in crash solo eliminando un elemento che stava in fondo alla memoria allocata.==

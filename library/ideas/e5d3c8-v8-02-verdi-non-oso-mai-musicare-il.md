@@ -2,7 +2,7 @@
 id: e5d3c8-v8-02-verdi-non-oso-mai-musicare-il
 lang: it
 kind: storia
-context: Giuseppe Verdi e il Re Lear mai musicato
+context: Giuseppe Verdi e il Re Lear
 topics:
   - musica
   - letteratura
@@ -43,4 +43,4 @@ created: 2026-12-15T02:21:04.466Z
 
 # Verdi non osò mai musicare il Re Lear
 
-Giuseppe Verdi lesse Shakespeare in traduzione italiana fin dalla giovinezza e con Macbeth (1847), la sua decima opera, portò per la prima volta Shakespeare in teatro. Nel 1849 compilò un elenco di drammi da adattare, tra cui Re Lear, Amleto e La tempesta, e l'anno dopo iniziò i preparativi per il Lear. Ma più ci pensava, più si sentiva intimidito: il primo librettista morì, il sostituto finì un libretto (il testo cantato dell'opera) che Verdi non mise mai in musica. ==Non si sentì mai all'altezza della scena di Lear sulla brughiera.== Tornò a Shakespeare solo con Otello (1887) e Falstaff (1893).
+Giuseppe Verdi lesse Shakespeare in traduzione italiana fin dalla giovinezza e con Macbeth (1847), la sua decima opera, affrontò per la prima volta Shakespeare in un'opera. Nel 1849 compilò un elenco di drammi da adattare, tra cui Re Lear, Amleto e La tempesta, e l'anno dopo iniziò i preparativi per il Lear. Ma più ci pensava, più si sentiva intimidito: il primo librettista morì, il sostituto finì un libretto (il testo cantato dell'opera) che Verdi non mise mai in musica. ==Non si sentì mai all'altezza della scena di Lear sulla brughiera.== Tornò a Shakespeare solo con Otello (1887) e Falstaff (1893).

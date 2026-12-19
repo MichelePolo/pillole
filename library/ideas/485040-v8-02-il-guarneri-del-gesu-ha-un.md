@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Come suonano di solito i violini di Guarneri «del Gesù», per cui i solisti li considerano rivali di quelli di Stradivari?
   a: Hanno un suono più scuro e ruvido e risultano più potenti nelle sale grandi.
-deep: Lo strumento appartenne al virtuoso belga Henri Vieuxtemps ed è un del Gesù del 1739, da non confondere con quello del 1741 venduto in forma privata. Nel 2023 ha stabilito il record di vendita pubblica all'asta per un Guarneri; da allora è in mani private e non è visibile al pubblico.
+deep: Un suo violino del 1739 appartenne al virtuoso belga Henri Vieuxtemps (da non confondere con il del Gesù del 1741, venduto in forma privata). Nel 2023 ha stabilito il record di vendita pubblica all'asta per un Guarneri; da allora è in mani private e non è visibile al pubblico.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects:
@@ -47,4 +47,4 @@ created: 2026-12-18T02:21:06.650Z
 
 # Il Guarneri del Gesù ha un suono più scuro e ruvido
 
-Giuseppe Guarneri, detto «del Gesù», è spesso considerato un rivale di Antonio Stradivari dai solisti, cioè i violinisti che suonano da protagonisti con l'orchestra. I suoi violini hanno in genere un timbro, cioè il colore del suono, più scuro e più ruvido, e nelle sale grandi risultano più potenti. ==Scuro, ruvido e potente nelle sale grandi: così suonano di solito i suoi violini.==
+Giuseppe Guarneri, detto «del Gesù», è spesso considerato un rivale di Antonio Stradivari dai solisti, cioè i violinisti che suonano da protagonisti con l'orchestra. ==I suoi violini hanno in genere un timbro, cioè il colore del suono, più scuro e più ruvido==, e nelle sale grandi risultano più potenti.

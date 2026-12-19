@@ -33,4 +33,4 @@ created: 2026-12-16T02:21:19.508Z
 
 # Il sitar può imitare la voce umana
 
-Shujaat Khan, nato a Calcutta nel 1960 e appartenente alla scuola (gharana) Imdadkhani, suona il sitar nello stile detto «gayaki ang», che imita le sfumature della voce umana. Al centro di questo stile ci sono improvvisazioni con glissati d'intonazione, cioè passaggi continui da una nota all'altra come nel canto. A sostenerlo ci sono due suonatori di tabla, i tamburi che danno la base ritmica, mentre il mridangam, tamburo associato alla musica carnatica del Sud dell'India, aggiunge un altro colore percussivo. ====
+Shujaat Khan, nato a Calcutta nel 1960 e appartenente alla scuola (gharana) Imdadkhani, suona il sitar nello stile detto «gayaki ang», che imita le sfumature della voce umana. Al centro di questo stile ci sono improvvisazioni con glissati d'intonazione, cioè passaggi continui da una nota all'altra come nel canto. A sostenerlo ci sono due suonatori di tabla, i tamburi che danno la base ritmica, mentre il mridangam, tamburo associato alla musica carnatica del Sud dell'India, aggiunge un altro colore percussivo.

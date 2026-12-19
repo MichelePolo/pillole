@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che cosa riprende Georges de La Tour da Caravaggio, e in che cosa se ne distingue?
   a: Riprende la luce, spesso quella di una candela, ma rappresenta i personaggi in modo più semplificato rispetto ai dettagli di Caravaggio.
-deep: A differenza di molti artisti del suo tempo, de La Tour rimase per lo più fermo nello stesso luogo, lavorando su commissione per famiglie reali e ricche nell'attuale Lorena, nel nord della Francia. Il caravaggismo fu dunque per lui uno dei registri che usava, non l'unico.
+deep: A differenza di molti artisti del suo tempo, de La Tour rimase per lo più fermo nello stesso luogo, lavorando su commissione per famiglie reali e ricche nell'attuale Lorena, nel nord della Francia. Il caravaggismo fu per lui uno dei registri che usava, non l'unico.
 image_subjects:
   - it:Giuseppe falegname
   - it:Georges de La Tour
@@ -44,4 +44,4 @@ created: 2026-12-16T02:21:19.512Z
 
 # La Tour: luce caravaggesca, figure semplificate
 
-Georges de La Tour (1593–1652), pittore barocco (stile artistico del Seicento) francese, è noto soprattutto per le scene a lume di candela. La sua luce rimanda con chiarezza al caravaggismo (lo stile del pittore Caravaggio e dei suoi seguaci), ma non dipinse solo in questo modo. In Giuseppe falegname (1642) un Gesù bambino regge una candela per aiutare il padre, che sta forando un pezzo di legno. La fonte di luce è caravaggesca, mentre i personaggi sono resi in modo molto più semplificato rispetto allo stile dettagliato di Caravaggio. I suoi soggetti principali erano religiosi, con qualche scena di genere (di vita quotidiana).
+Georges de La Tour (1593–1652), pittore francese del barocco (lo stile artistico del Seicento), è noto soprattutto per le scene a lume di candela. La sua luce rimanda con chiarezza al caravaggismo (lo stile del pittore Caravaggio e dei suoi seguaci), ma non dipinse solo in questo modo. In Giuseppe falegname (1642) un Gesù bambino regge una candela per aiutare il padre, che sta forando un pezzo di legno. La fonte di luce è caravaggesca, mentre i personaggi sono resi in modo molto più semplificato rispetto allo stile dettagliato di Caravaggio. I suoi soggetti principali erano religiosi, con qualche scena di genere (di vita quotidiana).

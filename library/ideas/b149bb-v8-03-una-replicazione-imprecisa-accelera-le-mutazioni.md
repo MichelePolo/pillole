@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Come funziona il sistema T7-ORACLE della Scripps Research per accelerare l'evoluzione dei batteri Escherichia coli?
   a: Aggiunge un secondo sistema di replicazione del DNA con una polimerasi volutamente imprecisa, che produce mutazioni casuali molto più in fretta del normale.
-deep: "Il nome sta per Orthogonal Replication for Accelerated Continuous Laboratory Evolution. Peter Schultz, presidente della Scripps Research, lo ha descritto come mettere il tasto avanti veloce all'evoluzione. La piattaforma di biologia sintetica, ibrido di virus e batteri, è pensata con la speranza di applicazioni terapeutiche contro il cancro e le malattie neurodegenerative: per la fonte è una speranza dei ricercatori."
+deep: "Il nome sta per Orthogonal Replication for Accelerated Continuous Laboratory Evolution. Peter Schultz, presidente della Scripps Research, lo ha descritto come mettere il tasto avanti veloce all'evoluzione. La piattaforma di biologia sintetica, ibrido di virus e batteri, è pensata nella speranza, per ora solo dei ricercatori, di arrivare ad applicazioni terapeutiche contro il cancro e le malattie neurodegenerative."
 image_subjects:
   - it:Escherichia coli
   - it:Batteriofago T7

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Quali tre assunzioni devono essere almeno approssimativamente vere perché una simulazione del connettoma del moscerino sia significativa?
   a: Che le regole semplificate dei neuroni riflettano la biofisica reale, che gli input digitali corrispondano a input veri e che il cablaggio determini il calcolo dei circuiti.
-deep: Il rapporto tra struttura e funzione varia anche tra circuiti. Gli strati sempre più larghi che rappresentano gli odori nel lobo antennale e nel corpo fungiforme, e le operazioni vettoriali del complesso centrale, sono evidenti nei diagrammi di cablaggio. Le regioni a connettività ad alta entropia e poca organizzazione evidente potrebbero invece avere un legame debole con la funzione.
+deep: Il rapporto tra struttura e funzione varia anche tra circuiti. Gli strati sempre più larghi che rappresentano gli odori nel lobo antennale e nel corpo fungiforme, utili alla specificità della memoria, e le operazioni vettoriali del complesso centrale, che aiutano la navigazione, sono evidenti nei diagrammi di cablaggio. Le regioni a connettività ad alta entropia, cioè disordinata e senza un'organizzazione evidente, potrebbero invece avere un legame debole con la funzione.
 image_subjects:
   - en:Connectome
   - en:Drosophila melanogaster

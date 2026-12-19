@@ -5,7 +5,6 @@ kind: dato
 context: Antiveleni da proteine di altri animali
 topics:
   - biologia
-  - psicologia
 subtopics:
   - altro
 source:

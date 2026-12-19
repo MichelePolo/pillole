@@ -44,4 +44,4 @@ created: 2026-12-19T02:21:11.349Z
 
 # In Messico Gujral scoprì il valore del murale
 
-Negli anni Cinquanta Satish Gujral ottenne una borsa di studio per il Messico, dove frequentò artisti come David Siqueiros, Diego Rivera e Frida Kahlo. Lì affinò un linguaggio espressionista potente, cioè una pittura che deforma le forme per rendere l'intensità dell'emozione. Imparò anche ad apprezzare i murali e le strutture permanenti come forme d'arte durature. Questa lezione lo accompagnò oltre la pittura: lavorò con sculture, murali, tappeti e, più tardi, come architetto progettò edifici considerati grandi opere d'arte.
+Negli anni Cinquanta Satish Gujral ottenne una borsa di studio per il Messico, dove frequentò artisti come David Siqueiros, Diego Rivera e Frida Kahlo. Lì affinò un linguaggio espressionista potente, cioè una pittura che deforma figure e oggetti per rendere l'intensità dell'emozione. Imparò anche ad apprezzare i murali e le strutture permanenti come forme d'arte durature. Questa lezione lo accompagnò oltre la pittura: lavorò con sculture, murali, tappeti e, più tardi, come architetto progettò edifici considerati grandi opere d'arte.

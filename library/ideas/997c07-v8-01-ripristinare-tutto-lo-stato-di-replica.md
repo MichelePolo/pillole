@@ -12,6 +12,7 @@ source:
   id: 997c07939236
   lang: en
   title: Redis PSYNC2 bug post mortem
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/115
 anchor: failing to restore certain bits of the state, does not result in evident bugs most of the times
@@ -31,4 +32,4 @@ created: 2026-12-18T02:21:06.473Z
 
 # Ripristinare tutto lo stato di replica è insidioso
 
-Con PSYNC2, il protocollo di replicazione di Redis 4.0, una replica (nel testo slave) riavviata può chiedere al master solo le differenze accumulate durante la disconnessione, perché il file RDB (l'istantanea dei dati su disco) contiene anche i metadati di replicazione. Il problema è che ricostruire tutto lo stato della replica dopo un riavvio è più complicato di quanto sembri. ==Uno stato ripristinato male spesso non produce bug evidenti==, e i test di integrazione, cioè quelli che provano più componenti insieme, lo individuano con difficoltà: l'errore compare solo quando si verificano condizioni specifiche.
+Con PSYNC2, il protocollo di replicazione di Redis 4.0, una replica riavviata può chiedere al master (il server da cui copia i dati) solo le differenze accumulate durante la disconnessione, perché il file RDB (l'istantanea dei dati su disco) contiene anche i metadati di replicazione. Il problema è che ricostruire tutto lo stato della replica dopo un riavvio è più complicato di quanto sembri. ==Uno stato ripristinato male spesso non produce bug evidenti==, e i test di integrazione, cioè quelli che provano più componenti insieme, lo individuano con difficoltà: l'errore compare solo quando si verificano condizioni specifiche.

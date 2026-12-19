@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nel Migrant Child di Banksy a Venezia, come interviene l'ambiente nel significato dell'opera?
   a: Con l'alta marea l'acqua sale intorno al bambino in giubbotto di salvataggio, che appare sul punto di annegare.
-deep: "L'articolo colloca l'opera nel contesto italiano: la migrazione ha toccato profondamente l'Italia per tutti gli anni 2010. Il lavoro è ancora ben visibile a Venezia."
+deep: "L'opera si inserisce nel contesto italiano: per tutti gli anni 2010 la migrazione ha toccato profondamente l'Italia."
 image_subjects:
   - it:Biennale di Venezia
   - it:Banksy
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.288Z
 ---
 
-# A Venezia l'alta marea fa annegare il bambino di Banksy
+# A Venezia l'acqua alta entra nell'opera di Banksy
 
-Durante la Biennale di Venezia del 2019 Banksy realizzò Migrant Child nel sestiere di Dorsoduro: un bambino con un giubbotto di salvataggio che regge un razzo di segnalazione rosa. Il graffito è dipinto in basso su un muro, e quando c'è l'acqua alta il bambino sembra sul punto di annegare. ==L'acqua reale della città completa l'immagine e la rende un'immagine di pericolo.== Secondo l'articolo, l'opera ricorda che tra i rifugiati ci sono molti bambini, in fuga da guerre e da condizioni di vita impossibili.
+Durante la Biennale di Venezia del 2019 Banksy realizzò Migrant Child nel sestiere di Dorsoduro: un bambino con un giubbotto di salvataggio che regge un razzo di segnalazione rosa. Il graffito è dipinto in basso su un muro, e quando c'è l'acqua alta il bambino sembra sul punto di annegare. ==L'acqua reale della città completa l'immagine e la rende un'immagine di pericolo.== Secondo Camilla de Laurentis, l'opera ricorda che tra i rifugiati ci sono molti bambini, in fuga da guerre e da condizioni di vita impossibili.

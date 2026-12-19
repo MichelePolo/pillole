@@ -2,7 +2,7 @@
 id: dfb9ec-v8-01-il-masking-usato-troppo-largo-non
 lang: it
 kind: concetto
-context: Ben Lovett, il masking di autismo e ADHD
+context: Ben Lovett, il masking nell'autismo e nell'ADHD
 topics:
   - psicologia
 subtopics:
@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.685Z
 ---
 
-# Il masking, usato troppo largo, non si può smentire
+# Il masking, inteso in senso troppo largo, non si può smentire
 
-Lo psicologo e diagnosta Ben Lovett osserva che l'idea popolare di masking (mascheramento: sforzarsi di nascondere i sintomi psichiatrici dietro un buon funzionamento apparente) porta a conseguenze paradossali. Arrivare in ritardo agli appuntamenti è un sintomo atteso dell'ADHD (disturbo da deficit di attenzione e iperattività), ma per chi sostiene il masking lo è anche arrivare troppo presto: sarebbe ADHD «mascherato». Lo stesso vale per l'autismo, se una persona pensa di continuo all'impressione che fa sugli altri. ==Se ogni comportamento sano può essere letto come sintomo nascosto, nessun dato può smentire la diagnosi.== Con questa logica, scrive Lovett, quasi nessun cliente uscirebbe dal colloquio senza una diagnosi.
+Lo psicologo e diagnosta Ben Lovett osserva che l'idea popolare di masking (mascheramento: sforzarsi di nascondere i sintomi psichiatrici dietro un buon funzionamento apparente) porta a conseguenze paradossali. Arrivare in ritardo agli appuntamenti è un sintomo atteso dell'ADHD (disturbo da deficit di attenzione e iperattività), ma per chi sostiene il masking lo è anche arrivare troppo presto: sarebbe ADHD «mascherato». Lo stesso vale per l'autismo, che ha tra i sintomi centrali una scarsa consapevolezza sociale: anche pensare di continuo all'impressione che si fa sugli altri diventa autismo «mascherato». ==Se ogni comportamento sano può essere letto come sintomo nascosto, nessun dato può smentire la diagnosi.== Con questa logica, scrive Lovett, quasi nessun cliente uscirebbe dal colloquio senza una diagnosi.

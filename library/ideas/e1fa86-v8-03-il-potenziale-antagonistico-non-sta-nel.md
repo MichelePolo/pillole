@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Mozzachiodi, citando Sánchez Vázquez, dove si trova il potenziale antagonistico di un'opera?
   a: Non nel contenuto, ma nel suo essere un lavoro liberamente oggettivante che resiste alla valorizzazione, cioè alla trasformazione in merce.
-deep: Mozzachiodi ricorda che l'editore del secondo libro premeva per normalizzare il testo, mentre lui resisteva al ridurlo a merce e voleva renderne il consumo difficile per ragioni politiche, senza rinunciare alla molteplicità dei significati. Da quella tensione nacque la Poetica in forma di congedo. Lui stesso ammette che la sua impressione sul mondo poetico potrebbe essere erronea.
+deep: Mozzachiodi ricorda che l'editore del secondo libro premeva per normalizzare il testo, mentre lui resisteva al ridurlo a merce e voleva renderne il consumo difficile per ragioni politiche, senza rinunciare alla molteplicità dei significati. Da quella tensione nacque la Poetica in forma di congedo, il testo che considera una chiave della sua scrittura. Lui stesso ammette che la sua impressione sul mondo poetico potrebbe essere erronea.
 image_subjects:
   - en:Marxism
 image:

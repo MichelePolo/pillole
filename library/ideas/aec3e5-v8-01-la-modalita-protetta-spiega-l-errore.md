@@ -2,7 +2,7 @@
 id: aec3e5-v8-01-la-modalita-protetta-spiega-l-errore
 lang: it
 kind: concetto
-context: Salvatore Sanfilippo (antirez), la modalità protetta di Redis
+context: Redis, la modalità protetta
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: aec3e5f54673
   lang: en
   title: Clarifications on the Incapsula Redis security report
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/118
 anchor: The idea of protected mode is to listen to every address, but if the connection is not local, the server replies with an error explaining *why* it is not working as expected

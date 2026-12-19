@@ -11,7 +11,7 @@ source:
   id: ce62cb0e13c0
   lang: it
   title: "Plusvalenze sulle seconde case: un'esenzione fiscale da rivedere | A. Balestrino e S. Castriota"
-  author: Alessandro Balestrino
+  author: Alessandro Balestrino, Stefano Castriota
   site: Lavoce.info
   url: https://lavoce.info/archives/116762/plusvalenze-sulle-seconde-case-unesenzione-fiscale-da-rivedere/
 anchor: il vero motore economico dell’investimento in una seconda casa spesso non è il flusso di cassa operativo
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo Balestrino e Castriota, su che cosa punta davvero chi investe in una seconda casa, visto il basso rendimento da affitto?
   a: Sull'acquisto a debito con la leva finanziaria in fasi di tassi bassi e sulla rivalutazione del capitale nel lungo periodo, più che sul flusso di cassa degli affitti.
-deep: "È proprio su questo guadagno in conto capitale, cioè sull'aumento di valore del bene, che interviene l'esenzione: lo stato riserva al settore immobiliare un trattamento più favorevole di quello delle azioni. Secondo gli autori il regime rischia di accentuare la crisi abitativa e la disuguaglianza, perché gli immobili diversi dalla prima casa sono concentrati tra le fasce più abbienti."
+deep: "È proprio su questo guadagno in conto capitale, cioè sull'aumento di valore del bene, che interviene l'esenzione fiscale delle seconde case vendute dopo cinque anni: lo stato riserva al settore immobiliare un trattamento più favorevole di quello delle azioni. Secondo gli autori il regime rischia di accentuare la crisi abitativa e la disuguaglianza, perché gli immobili diversi dalla prima casa sono concentrati tra le fasce più abbienti."
 image_subjects:
   - it:Agenzia delle entrate
   - it:Imposta municipale sugli immobili

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nel film d'animazione Il Corsetto di Louis Clichy, a che cosa servono le pennellate ad acquerello?
   a: A contrapporre il crudo realismo della vita rurale ai voli di fantasia poetici di Christophe, che aggiungono lirismo a un'esistenza dura.
-deep: "Secondo Mastropietro l'essenzialità dell'acquerello non impedisce al film di affrontare questioni pesanti: il rapporto tra padre e figlio e la crisi aziendale che colpisce la fattoria di famiglia, causata da pratiche cinicamente spregiudicate del mercato agricolo."
+deep: "Secondo Mastropietro l'essenzialità dell'acquerello non impedisce al film di affrontare questioni pesanti: il rapporto tra padre e figlio e la crisi aziendale che colpisce la fattoria di famiglia, causata da pratiche ciniche del mercato agricolo."
 image_subjects:
   - it:Il corsetto
   - it:Louis Clichy
@@ -45,4 +45,4 @@ created: 2026-12-16T00:35:20.821Z
 
 # L'acquerello contrappone realismo rurale e voli poetici
 
-In Il Corsetto, esordio alla regia di Louis Clichy, l'animazione è in 2D e dipinta a mano ad acquerello: le immagini sono semplici, essenziali, e per la recensora Paola Mastropietro mostrano una purezza che svela una poesia insieme celestiale e terrena. Le pennellate servono a un contrasto preciso. Da una parte c'è il crudo realismo della campagna francese, con la sua vita dura e severa; dall'altra i voli di fantasia che si aprono ogni volta che il protagonista Christophe evade dal suo mondo e trova la propria voce. ==Il colpo da maestro del film è questo scarto tra la durezza rurale e il lirismo.== Quel lirismo non cancella però i temi seri.
+In Il Corsetto, primo film che Louis Clichy firma da solo, l'animazione è in 2D e dipinta a mano ad acquerello: le immagini sono semplici, essenziali, e per la recensora Paola Mastropietro mostrano una purezza che svela una poesia insieme celestiale e terrena. Le pennellate servono a un contrasto preciso. Da una parte c'è il crudo realismo della campagna francese, con la sua vita dura e severa; dall'altra i voli di fantasia che si aprono ogni volta che il protagonista Christophe evade dal suo mondo e trova la propria voce. ==Per Mastropietro il colpo da maestro del film sono proprio questi voli di fantasia, che danno lirismo a un'esistenza altrimenti dura.== Quel lirismo non cancella però i temi seri.

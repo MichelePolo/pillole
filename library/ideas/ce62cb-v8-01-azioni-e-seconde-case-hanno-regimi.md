@@ -2,7 +2,7 @@
 id: ce62cb-v8-01-azioni-e-seconde-case-hanno-regimi
 lang: it
 kind: concetto
-context: Balestrino e Castriota, plusvalenze su azioni e seconde case
+context: Balestrino e Castriota, plusvalenze e seconde case
 topics:
   - economia
 subtopics:
@@ -11,7 +11,7 @@ source:
   id: ce62cb0e13c0
   lang: it
   title: "Plusvalenze sulle seconde case: un'esenzione fiscale da rivedere | A. Balestrino e S. Castriota"
-  author: Alessandro Balestrino
+  author: Alessandro Balestrino, Stefano Castriota
   site: Lavoce.info
   url: https://lavoce.info/archives/116762/plusvalenze-sulle-seconde-case-unesenzione-fiscale-da-rivedere/
 anchor: Il guadagno sulla vendita di azioni è tassato al 26 per cento.

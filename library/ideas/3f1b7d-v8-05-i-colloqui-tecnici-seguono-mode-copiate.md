@@ -13,6 +13,7 @@ source:
   id: 3f1b7d10cd8f
   lang: en
   title: "Algorithms interviews: theory vs. practice"
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/algorithms-interviews/
 anchor: Either we've finally found the real secret to interviewing effectively and have reasoned our way past whatever roadblocks were causing everybody in the past to use obviously bogus fad interview techniques, or we're in the middle of another fad
@@ -33,4 +34,4 @@ created: 2026-12-16T00:35:20.759Z
 
 # I colloqui tecnici seguono mode copiate dai più prestigiosi
 
-Secondo Dan Luu, i colloqui per programmatori hanno attraversato decenni di mode, ognuna ridicola col senno di poi. Un tempo dominavano le domande a trabocchetto su dettagli tecnici, poi gli indovinelli (perché i tombini sono rotondi) e i problemi di Fermi (stime approssimate di grandezze difficili da misurare), quando era Microsoft a fare da modello. Oggi sono i quiz di algoritmi, mutuati da Google. ==Il meccanismo è sempre lo stesso: si copia la tecnica dall'azienda più prestigiosa del momento==, senza verificare che funzioni. Copiare le pratiche di un'azienda di successo non porta al suo successo, che dipendeva da pochi fattori ed effetti di rete.
+Secondo Dan Luu, i colloqui per programmatori hanno attraversato decenni di mode, ognuna ridicola col senno di poi. Un tempo dominavano le domande nozionistiche su dettagli tecnici, poi gli indovinelli (perché i tombini sono rotondi) e i problemi di Fermi (stime approssimate di grandezze difficili da misurare), quando era Microsoft a fare da modello. Oggi sono i quiz di algoritmi, mutuati da Google. ==Il meccanismo è sempre lo stesso: si copia la tecnica dall'azienda più prestigiosa del momento==, senza verificare che funzioni. Copiare le pratiche di Microsoft non portava al suo successo, che dipendeva da pochi fattori chiave e dagli effetti di rete (il vantaggio che cresce con il numero di utenti).

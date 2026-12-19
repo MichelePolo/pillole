@@ -2,7 +2,7 @@
 id: 7d7321-v8-02-per-calmare-la-rabbia-serve-attivazione
 lang: it
 kind: dato
-context: La meta-analisi del 2024 sulla gestione della rabbia
+context: La meta-analisi del 2024 sulla rabbia
 topics:
   - psicologia
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Secondo la meta-analisi del 2024 sulla gestione della rabbia, quali attività aiutano a placarla e quali no?
   a: Aiutano quelle a bassa attivazione, come la respirazione profonda; non aiutano quelle ad alta attivazione, come colpire un sacco o urlare in un cuscino.
-deep: "Il meccanismo proposto dai ricercatori è un'ipotesi: ranting (lunga sfuriata a parole) e colpi tengono l'organismo \"su di giri\" e il pensiero rivolto allo stimolo irritante, quindi la rabbia non ha modo di spegnersi. La respirazione profonda fa il contrario, abbassa l'attivazione. Un esempio dalla fonte: invece di inveire contro chi gli si accosta troppo in autostrada, l'autrice descrive il marito che fa una pausa, respira, cambia corsia."
+deep: "Il meccanismo proposto dai ricercatori è un'ipotesi: ranting (lunga sfuriata a parole) e colpi tengono l'organismo \"su di giri\" e il pensiero rivolto allo stimolo irritante, quindi la rabbia non ha modo di spegnersi. La respirazione profonda fa il contrario, abbassa l'attivazione. Amy Arthur racconta che suo marito, invece di inveire contro chi gli si accosta troppo in autostrada, ha imparato a fare una pausa, respirare e cambiare corsia."
 image_subjects:
   - it:Sacco da boxe
   - it:Respirazione

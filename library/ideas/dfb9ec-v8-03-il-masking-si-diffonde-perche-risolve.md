@@ -2,7 +2,7 @@
 id: dfb9ec-v8-03-il-masking-si-diffonde-perche-risolve
 lang: it
 kind: concetto
-context: Ben Lovett, perché il masking si è diffuso
+context: Ben Lovett, la diffusione del masking
 topics:
   - psicologia
 subtopics:
@@ -32,4 +32,4 @@ created: 2026-12-18T02:21:06.687Z
 
 # Il masking si diffonde perché risolve dilemmi diagnostici
 
-Secondo Lovett la discussione sul masking (mascheramento: sforzarsi di nascondere i sintomi psichiatrici dietro un buon funzionamento apparente) si è concentrata sui disturbi sbagliati, quelli i cui sintomi sono carenze di abilità, per tre ragioni. Primo, con le diagnosi agli adulti hanno preso peso i questionari di autodescrizione, al posto delle osservazioni e dei test oggettivi: quando i dati indicano buon funzionamento ma la persona dice di faticare, il masking scioglie il dilemma. Secondo, per ridurre lo stigma si citano persone di successo con una diagnosi, anche postuma: Einstein (il fisico) è descritto come ADHD (disturbo da deficit di attenzione e iperattività) e dislessico, benché fosse molto attento e lettore vorace. Terzo, tendiamo a sottovalutare le fatiche altrui, e una diagnosi può dare senso alle proprie.
+Secondo lo psicologo Ben Lovett la discussione sul masking (mascheramento: sforzarsi di nascondere i sintomi psichiatrici dietro un buon funzionamento apparente) si è concentrata sui disturbi sbagliati, quelli i cui sintomi sono carenze di abilità, per tre ragioni. Primo, con le diagnosi agli adulti hanno preso peso i questionari di autodescrizione, al posto delle osservazioni e dei test oggettivi: quando i dati indicano buon funzionamento ma la persona dice di faticare, il masking scioglie il dilemma. Secondo, per ridurre lo stigma si citano persone di successo con una diagnosi, anche postuma: Albert Einstein è descritto come affetto da ADHD (disturbo da deficit di attenzione e iperattività) e da dislessia, benché fosse molto attento e lettore vorace. Terzo, tendiamo a sottovalutare le fatiche altrui, e una diagnosi può dare senso alle proprie.

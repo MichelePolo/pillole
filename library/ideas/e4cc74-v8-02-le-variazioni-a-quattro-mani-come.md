@@ -19,8 +19,8 @@ anchor: The variation set WoO 74 for piano four hands has a distinctly autobiogr
 anchor_check: exact
 quiz:
   q: Perché le Sei variazioni WoO 74 di Beethoven per quattro mani sono considerate autobiografiche?
-  a: Perché partono da una sua canzone su testo di Goethe, «Penso a te», e sono dedicate a Therese von Brunsvik, l'«eterna amata», e alla sorella Josephine.
-deep: "Non serve una descrizione dettagliata delle note per cogliere lo stile intimo e dichiaratamente romantico dell'opera: basta ascoltare come i due pianisti si passano la linea del canto. Il Lied è la canzone per voce e pianoforte su testo poetico, e qui la melodia vocale passa da una mano all'altra."
+  a: Perché partono da una sua canzone su testo di Goethe, «Penso a te», e sono dedicate alle sorelle Therese e Josephine von Brunsvik; a Josephine scrisse poi lettere d'amore.
+deep: Il tema viene dal Lied «Ich denke dein», sui versi con cui comincia la poesia di Goethe «Nähe des Geliebten» («Vicinanza dell'amato»). Nelle variazioni la melodia del canto passa da un pianista all'altro, e basta ascoltare questo scambio per cogliere lo stile intimo e apertamente romantico dell'opera.
 image_subjects:
   - it:Sei variazioni su «Ich denke dein» WoO 74
   - en:Ich denke dein, WoO 74
@@ -33,4 +33,4 @@ created: 2026-12-17T02:23:40.827Z
 
 # Le variazioni a quattro mani come lettera d'amore
 
-Le Sei variazioni WoO 74 di Beethoven per pianoforte a quattro mani hanno un carattere autobiografico. Il tema è una sua intonazione di un testo di Goethe che comincia con «Penso a te». La dedica rivela a chi pensa: tema e variazioni 1, 2, 5 e 6 sono per la contessa Therese von Brunsvik, l'«eterna amata», le variazioni 3 e 4 per la sorella Josephine Deym. Quattro variazioni e il tema risalgono al 1799, le altre due furono aggiunte nel 1803, e la pubblicazione è del 1805. ==I due esecutori si scambiano il ruolo di cantante e di accompagnatore==, in uno stile vicino al Lied (canzone per voce e pianoforte su testo poetico) originale.
+Le Sei variazioni WoO 74 di Beethoven per pianoforte a quattro mani hanno un carattere autobiografico. Il tema è una sua canzone su un testo di Goethe che comincia con «Penso a te». La dedica rivela a chi pensa: tema e variazioni 1, 2, 5 e 6 sono per la contessa Therese von Brunsvik, le variazioni 3 e 4 per la sorella Josephine Deym, a cui pochi anni dopo Beethoven scrisse lettere d'amore. Quattro variazioni e il tema risalgono al 1799, le altre due furono aggiunte nel 1803, e la pubblicazione è del 1805. ==I due esecutori si scambiano il ruolo di cantante e di accompagnatore==, in uno stile vicino a quello della canzone originale, un Lied (brano per voce e pianoforte su testo poetico).

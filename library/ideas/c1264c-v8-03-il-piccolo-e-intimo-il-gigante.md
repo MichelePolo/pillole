@@ -2,7 +2,7 @@
 id: c1264c-v8-03-il-piccolo-e-intimo-il-gigante
 lang: it
 kind: concetto
-context: Susan Stewart, On Longing (1992)
+context: Susan Stewart, On Longing (1984)
 topics:
   - letteratura
   - filosofia
@@ -33,4 +33,4 @@ created: 2026-12-17T02:23:40.843Z
 
 # Il piccolo è intimo, il gigante è pubblico
 
-Nel suo libro On Longing, Susan Stewart (critica letteraria e culturale) considera la scala tutt'altro che neutra. La miniatura è per lei una metafora dello spazio e del tempo interiori del soggetto borghese; il gigantesco, invece, della autorità astratta dello Stato e della vita collettiva e pubblica. A fare da misura è il corpo: è il nostro modo di percepire la scala, e anche il nostro modo di contrapporre, da una parte, convenzioni di simmetria ed equilibrio e, dall'altra, il grottesco e lo sproporzionato. ====
+Nel suo libro On Longing, Susan Stewart (critica letteraria e culturale) considera la scala tutt'altro che neutra. ==La miniatura è per lei una metafora dello spazio e del tempo interiori del soggetto borghese; il gigantesco, invece, dell'autorità astratta dello Stato e della vita collettiva e pubblica.== A fare da misura è il corpo: è il nostro modo di percepire la scala, e anche il nostro modo di contrapporre, da una parte, convenzioni di simmetria ed equilibrio e, dall'altra, il grottesco e lo sproporzionato.

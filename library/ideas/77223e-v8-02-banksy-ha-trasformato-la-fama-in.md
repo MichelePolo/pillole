@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Che cosa fece Banksy nel 2020 con la nave Louise Michel per aiutare i migranti?
   a: Acquistò una ex nave della marina francese e la donò alla capitana Pia Klemp, che con 10 attivisti soccorse migranti nel Mediterraneo.
-deep: "La barca era anche un'opera: Banksy la dipinse prima di donarla, con ampie zone rosa e la scritta RESCUE, e sulla fiancata stampò con una maschera una bambina in giubbotto di salvataggio che tende la mano verso un salvagente a forma di cuore. Raggiunge i 27 nodi, una velocità sufficiente a superare la maggior parte delle imbarcazioni delle autorità."
+deep: "La barca era anche un'opera: Banksy la dipinse prima di donarla, con ampie zone rosa e la scritta RESCUE, e sulla fiancata stampò con una maschera una bambina in giubbotto di salvataggio che tende la mano verso un salvagente a forma di cuore. Raggiunge i 27 nodi (circa 50 km/h), una velocità sufficiente a superare la maggior parte delle imbarcazioni delle autorità."
 image_subjects:
   - en:Louise Michel (ship)
   - it:Sea Watch

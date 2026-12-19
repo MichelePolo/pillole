@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché Beethoven non accettò la trascrizione a quattro mani della Grande Fuga fatta da Anton Halm?
   a: Perché Halm aveva evitato l'incrocio delle mani dividendo le voci in modo diverso tra i due pianisti, mentre Beethoven voleva conservare l'intera complessità dell'originale.
-deep: "Nella versione di Beethoven le mani si incrociano di continuo, perché ogni voce del discorso musicale deve restare al suo posto. La fonte ne trae la ragione per cui un duo di sorelle pianiste non l'aveva mai eseguita: non è un brano da suonare con leggerezza in un pomeriggio tranquillo di musica a quattro mani."
+deep: "Nella versione di Beethoven le mani si incrociano di continuo, perché ogni voce del discorso musicale deve restare al suo posto. Per questo, osserva Hermione Lai, non è un brano da suonare con leggerezza in un pomeriggio tranquillo di musica a quattro mani."
 image_subjects:
   - it:Grande fuga
   - en:Grosse Fuge
@@ -42,4 +42,4 @@ created: 2026-12-17T02:23:40.828Z
 
 # Beethoven rifiutò di semplificare la Grande Fuga
 
-Beethoven rifiutò sempre di trascrivere per pianoforte le proprie opere sinfoniche, con disappunto degli editori, per i quali queste riduzioni erano tra i migliori affari. Quando la Grande Fuga (brano in cui più voci imitano lo stesso tema), in origine finale del Quartetto per archi op. 130, uscì come opera separata (op. 133), l'editore Artaria ricevette richieste di una versione a quattro mani. L'incarico andò ad Anton Halm, ma Beethoven non fu soddisfatto: Halm aveva evitato l'incrocio delle mani ripartendo le voci in modo diverso tra i due esecutori. Artaria comprò anche la versione di Beethoven, ==notoriamente difficile==, che conserva l'intera complessità dell'originale senza concessioni all'esecutore.
+Beethoven si rifiutò quasi sempre di trascrivere per pianoforte le proprie opere sinfoniche, con disappunto degli editori, per i quali queste riduzioni erano tra i migliori affari. Quando la Grande Fuga (brano in cui più voci imitano lo stesso tema), in origine finale del Quartetto per archi op. 130, uscì come opera separata (op. 133), l'editore Artaria ricevette richieste di una versione a quattro mani. L'incarico andò ad Anton Halm, ma Beethoven non fu soddisfatto: Halm aveva evitato l'incrocio delle mani ripartendo le voci in modo diverso tra i due esecutori. Artaria comprò anche la versione di Beethoven, ==notoriamente difficile==, che conserva l'intera complessità dell'originale senza concessioni all'esecutore.

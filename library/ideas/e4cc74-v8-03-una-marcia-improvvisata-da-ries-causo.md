@@ -17,9 +17,9 @@ source:
 anchor: Beethoven initially seemed annoyed, and went on to write a set of Three Marches, commissioned by the Count and dedicated to Princess Esterházy.
 anchor_check: exact
 quiz:
-  q: Come nacquero, secondo il racconto, le Tre marce op. 45 di Beethoven a quattro mani?
+  q: Come nacquero, secondo un aneddoto, le Tre marce op. 45 di Beethoven a quattro mani?
   a: Ries improvvisò una marcia spacciandola per beethoveniana; il pubblico la apprezzò e Beethoven, dopo un'irritazione iniziale, ne scrisse tre su commissione del conte.
-deep: Secondo la fonte alcune marce sembrano risalire al periodo di Bonn. L'episodio è riferito come racconto tramandato («apparently», «so it is told»), quindi non va preso come cronaca certa. Il Trio, sezione centrale contrastante che di solito interrompe la marcia, manca nella terza, e questo spiega la sua brevità.
+deep: Alcune marce sembrano risalire al periodo di Bonn. L'episodio di Ries è tramandato come aneddoto, quindi non va preso come cronaca certa. Il Trio, sezione centrale contrastante che di solito interrompe la marcia, manca nella terza, e questo spiega la sua brevità.
 image_subjects:
   - it:Tre marce op. 45 (Beethoven)
   - en:Piano Trio No. 4 (Beethoven)
@@ -32,4 +32,4 @@ created: 2026-12-17T02:23:40.827Z
 
 # Una marcia improvvisata da Ries causò le Tre marce
 
-Nel 1802 il conte Browne-Camus, a Baden, chiese al suo pianista Ferdinand Ries, raccomandato da Beethoven, di suonare Beethoven giorno e notte. Ries si stancò e, per divertire gli ospiti, improvvisò una marcia attribuendola al maestro: il pubblico la apprezzò. Il giorno dopo arrivò Beethoven in persona e a Ries fu chiesto di ripeterla. Beethoven, all'inizio infastidito, scrisse poi le Tre marce op. 45 su commissione del conte, dedicandole alla principessa Esterházy. ==Sono prive di evidenti richiami militari==, e la terza, senza Trio (sezione centrale contrastante della marcia), è così breve che lui la chiamava la «marcia a tre passi».
+Nel 1802 il conte Browne-Camus, a Baden, chiese al suo pianista Ferdinand Ries, raccomandato da Beethoven, di suonare Beethoven giorno e notte. Secondo un aneddoto tramandato, Ries si stancò e, per divertire gli ospiti, improvvisò una marcia attribuendola al maestro: il pubblico la apprezzò. Il giorno dopo arrivò Beethoven in persona e a Ries fu chiesto di ripeterla. Beethoven, all'inizio infastidito, scrisse poi le Tre marce op. 45 su commissione del conte, dedicandole alla principessa Esterházy. ==Sono prive di evidenti richiami militari==, e la terza, senza Trio (sezione centrale contrastante della marcia), è così breve che lui la chiamava la «marcia a tre passi».

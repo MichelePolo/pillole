@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché nell'ONEM non si hanno i danni da elettroni tipici della microscopia elettronica tradizionale?
   a: Perché il campione è illuminato solo con luce e non viene mai esposto al fascio di elettroni, che si forma nel fotocatodo.
-deep: "Le prime applicazioni mostrate sono tre: i modi di plasmone (oscillazioni collettive di elettroni) nelle nanostrutture metalliche, che dipendono dalla polarizzazione della luce; l'orientamento tridimensionale di batteri vivi in liquido; la deposizione elettrochimica di nanocluster di rame da una soluzione. Il gruppo spera di studiare in tempo reale corrosione, placcatura e processi molecolari nei doppi strati lipidici (membrane formate da due strati di molecole grasse), ma servono fotocatodi migliori."
+deep: "Le prime applicazioni mostrate sono tre: i modi di plasmone (oscillazioni collettive di elettroni) nelle nanostrutture metalliche, che dipendono dalla polarizzazione della luce; l'orientamento tridimensionale di batteri vivi in liquido; la deposizione elettrochimica di nanocluster di rame (minuscoli aggregati di atomi) da una soluzione. Il gruppo spera di studiare in tempo reale corrosione, placcatura e processi molecolari nei doppi strati lipidici (membrane formate da due strati di molecole grasse), ma servono fotocatodi migliori."
 image_subjects:
   - it:Microscopio elettronico
   - it:Fotocatodo
@@ -43,4 +43,4 @@ created: 2026-12-17T02:23:40.955Z
 
 # Nell'ONEM il campione vede solo luce, mai elettroni
 
-La microscopia elettronica tradizionale può danneggiare i campioni, perché li espone a un fascio di elettroni. Nell'ONEM, la microscopia ottica a elettroni del campo vicino, il campione è illuminato solo con luce: gli elettroni nascono nel fotocatodo (materiale che emette elettroni quando è colpito dalla luce), a circa 30 nm di distanza, e servono soltanto a formare l'immagine. Secondo Thomas Juffmann, dell'Università di Vienna, ==non c'è dunque alcun danno indotto dagli elettroni==. Il metodo, inoltre, non richiede etichette. Questo permette di osservare campioni delicati: in prova, batteri vivi in liquido erano ancora vivi dopo ore di osservazione.
+La microscopia elettronica tradizionale può danneggiare i campioni, perché li espone a un fascio di elettroni. Nell'ONEM, la microscopia ottica a elettroni del campo vicino, il campione è illuminato solo con luce: gli elettroni nascono nel fotocatodo (materiale che emette elettroni quando è colpito dalla luce), a circa 30 nm di distanza, e servono soltanto a formare l'immagine. Secondo Thomas Juffmann, dell'Università di Vienna, ==non c'è dunque alcun danno indotto dagli elettroni==. Il metodo, inoltre, non richiede etichette fluorescenti. Questo permette di osservare campioni delicati: in prova, batteri vivi in liquido erano ancora vivi dopo ore di osservazione.

@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che differenza c'è tra il rapporto di Orazio Gentileschi e quello di sua figlia Artemisia con lo stile di Caravaggio?
   a: Orazio cambiò stile dopo aver incontrato Caravaggio, mentre Artemisia lo prese a modello solo all'inizio e poi sviluppò uno stile proprio.
-deep: Artemisia fu una delle artiste più dotate della sua generazione e lavorò soprattutto in Italia, nelle corti di Roma, Napoli e Firenze, con un breve periodo in Inghilterra presso Carlo I. Mantenne a lungo l'attenzione ai personaggi e lo sfondo scuro e sobrio, e preferì episodi biblici.
+deep: Artemisia fu una delle artiste più dotate della sua generazione e lavorò soprattutto in Italia, nelle corti di Roma, Napoli e Firenze, con un breve periodo in Inghilterra presso Carlo I. Usò spesso, come Caravaggio, l'attenzione ai personaggi e lo sfondo scuro e sobrio, e preferì episodi biblici.
 image_subjects:
   - it:Orazio Gentileschi
   - it:Artemisia Gentileschi
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T02:21:19.512Z
 ---
 
-# Per Orazio Caravaggio fu svolta, per Artemisia partenza
+# Per Orazio, Caravaggio fu una svolta; per Artemisia, un punto di partenza
 
-Quando Caravaggio (pittore vissuto a cavallo tra Cinquecento e Seicento) emerse sulla scena romana, Orazio Gentileschi era già un artista affermato, molto più anziano di lui. Fino ad allora aveva lavorato spesso in collaborazione, decorando residenze aristocratiche e chiese di Roma. Dopo l'incontro con Caravaggio cambiò stile e la sua arte fiorì. In Amore e Psiche (fine anni 1610) la luce arriva da fuori dal quadro e cade sui tratti molto dettagliati dei protagonisti, che escono da uno sfondo scuro. La figlia Artemisia (1593–c. 1656) si ispirò a Caravaggio nei primi anni, poi sviluppò uno stile personale nel Barocco, lo stile artistico dell'epoca.
+Quando Caravaggio (pittore vissuto a cavallo tra Cinquecento e Seicento) emerse sulla scena romana, Orazio Gentileschi era già un artista affermato, molto più anziano di lui. Fino ad allora aveva lavorato spesso in collaborazione, decorando residenze aristocratiche e chiese di Roma. Dopo l'incontro con Caravaggio cambiò stile e la sua arte fiorì. In Amore e Psiche (fine degli anni Dieci del Seicento) la luce arriva da fuori dal quadro e cade sui tratti molto dettagliati dei protagonisti, che escono da uno sfondo scuro. La figlia Artemisia (1593–c. 1656) si ispirò a Caravaggio nei primi anni, poi sviluppò uno stile personale nel Barocco, lo stile artistico dell'epoca.

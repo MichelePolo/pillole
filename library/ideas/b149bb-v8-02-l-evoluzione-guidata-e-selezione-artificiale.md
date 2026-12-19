@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Come procede un ciclo di evoluzione guidata, il metodo che ha portato Frances Arnold al Nobel per la chimica?
   a: Si mutano dei geni, si scelgono le varianti più promettenti, si coltiva quella prescelta e si ricomincia, replicando in laboratorio la selezione naturale.
-deep: I metodi ricombinatori mescolano frammenti di DNA con molta più facilità dell'incrocio classico, dove le chimere, cioè le nuove specie nate dall'incrocio di specie diverse, sono rare e spesso non fertili. Se si aggiungono modelli di machine learning (sistemi che apprendono dai dati) che prevedono quali mutazioni, tra migliaia, siano più utili, i cicli di mutazione e selezione diventano automatizzati.
+deep: I metodi ricombinatori mescolano frammenti di DNA con molta più facilità dell'incrocio classico, dove gli ibridi tra specie diverse sono rari e spesso sterili. Se si aggiungono modelli di machine learning (sistemi che apprendono dai dati) che prevedono quali mutazioni, tra migliaia, siano più utili, i cicli di mutazione e selezione diventano automatizzati.
 image_subjects:
   - en:Frances Arnold
   - it:Citocromo P450
@@ -45,4 +45,4 @@ created: 2026-12-15T02:21:04.398Z
 
 # L'evoluzione guidata è selezione artificiale a velocità molto maggiore
 
-L'evoluzione guidata (directed evolution) replica in laboratorio la selezione naturale con l'obiettivo di produrre nuove proteine: si sottopongono i geni a round successivi di mutazione, si selezionano le varianti più promettenti, si amplifica quella prescelta coltivandola e il ciclo ricomincia. Concettualmente non è lontana dalla selezione artificiale di piante e animali, tanto che Frances Arnold, Nobel per la chimica 2018, parla di molecular breeding, incrocio molecolare. ==La differenza è la velocità==: la selezione artificiale richiede anni o secoli, l'evoluzione guidata giorni. Arnold ha migliorato in poche settimane il citocromo P450, enzima del fegato che metabolizza farmaci e tossine, messo a punto dalla natura in decine di milioni di anni.
+L'evoluzione guidata (directed evolution) replica in laboratorio la selezione naturale con l'obiettivo di produrre nuove proteine: si sottopongono i geni a cicli successivi di mutazione, si selezionano le varianti più promettenti, si amplifica quella prescelta coltivandola e il ciclo ricomincia. Concettualmente non è lontana dalla selezione artificiale di piante e animali, tanto che Frances Arnold, Nobel per la chimica 2018, parla di molecular breeding, incrocio molecolare. ==La differenza è la velocità==: la selezione artificiale richiede anni o secoli, l'evoluzione guidata giorni. Arnold ha migliorato in poche settimane il citocromo P450, un tipo di enzima che, per esempio nel fegato, metabolizza farmaci e tossine, messo a punto dalla natura in decine di milioni di anni.

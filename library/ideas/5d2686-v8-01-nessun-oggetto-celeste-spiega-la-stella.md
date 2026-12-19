@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Che cosa ha mostrato lo studio di Aaron Adair sulla Stella di Betlemme simulando centinaia di milioni di orbite?
   a: "Nessuna delle orbite simulate corrispondeva alla descrizione biblica: erano troppo lente, nella direzione sbagliata o non si fermavano nel luogo giusto."
-deep: Adair ha lavorato anche su testi greci antichi per stabilire che cosa il racconto richiedesse a un oggetto celeste lungo il percorso tra Gerusalemme e Betlemme. Dal risultato delle simulazioni ricava che la descrizione biblica va forse intesa come espediente narrativo e non come cronaca di un evento astronomico reale. È una lettura dei risultati, non una prova.
+deep: Adair ha analizzato anche testi greci antichi e ha considerato gli oggetti che sarebbero stati visibili lungo il percorso tra Gerusalemme e Betlemme. Dal risultato delle simulazioni ricava che la descrizione biblica va forse intesa come espediente narrativo e non come cronaca di un evento astronomico reale. È una lettura dei risultati, non una prova.
 image_subjects:
   - it:Stella di Betlemme
   - en:Massachusetts Institute of Technology
@@ -43,4 +43,4 @@ created: 2026-12-19T02:21:11.345Z
 
 # Nessun oggetto celeste spiega la Stella di Betlemme
 
-Per spiegare la Stella di Betlemme, che nella Bibbia guida i Magi da Gerusalemme a Betlemme e poi si ferma sul luogo dove si trova Gesù, sono state proposte comete, congiunzioni planetarie (due pianeti che appaiono vicini nel cielo) e novae (improvvisi aumenti di luminosità di una stella). Nessuna ha però soddisfatto tutti gli aspetti del racconto. Il fisico Aaron Adair, al Massachusetts Institute of Technology, ha modellato circa 529 milioni di possibili configurazioni orbitali (i possibili percorsi di comete e pianeti nel cielo) tra il 12 e il 1 a.C., comprese comete e pianeti. ==Nessuna simulazione ha corrisposto in modo adeguato alla descrizione biblica==: le orbite erano troppo lente, andavano nella direzione sbagliata o non si fermavano nel punto giusto.
+Per spiegare la Stella di Betlemme, che nella Bibbia guida i Magi da Gerusalemme a Betlemme e poi si ferma sul luogo dove si trova Gesù, sono state proposte comete, congiunzioni planetarie (due pianeti che appaiono vicini nel cielo) e novae (improvvisi aumenti di luminosità di una stella). Nessuna ha però soddisfatto tutti gli aspetti del racconto. Il fisico Aaron Adair, al Massachusetts Institute of Technology, ha modellato circa 529 milioni di possibili configurazioni orbitali (i possibili percorsi di comete e pianeti nel cielo) tra il 12 e l'1 a.C. ==Nessuna simulazione ha corrisposto in modo adeguato alla descrizione biblica==: le orbite erano troppo lente, andavano nella direzione sbagliata o non si fermavano nel punto giusto.

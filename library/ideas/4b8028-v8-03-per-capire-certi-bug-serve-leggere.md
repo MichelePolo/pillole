@@ -2,7 +2,7 @@
 id: 4b8028-v8-03-per-capire-certi-bug-serve-leggere
 lang: it
 kind: metodo
-context: Salvatore Sanfilippo, leggere l'assembler per i bug difficili
+context: Salvatore Sanfilippo e l'assembler AMD64
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: 4b8028f2fbc1
   lang: en
   title: A short tale of a read overflow
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/117
 anchor: This is often the only way to understand what is happening during an heisenbug. Debuggers won’t help much.
@@ -32,4 +33,4 @@ created: 2026-12-16T02:21:19.492Z
 
 # Per capire certi bug serve leggere l'assembler
 
-Secondo antirez, chi vuole fare programmazione di sistema dovrebbe imparare l'assembler AMD64 (il linguaggio che descrive le istruzioni eseguite dal processore), almeno per leggere il codice che il compilatore produce. Con le ottimizzazioni attive, i compilatori moderni generano un codice difficile da ricondurre al sorgente C, e questo rende più ostico il debug degli heisenbug, cioè i bug che cambiano comportamento o scompaiono quando li si osserva. In un caso del genere i debugger aiutano poco: GDB (il debugger del progetto GNU) indicava come punto del crash l'istruzione parent->size--, che non poteva essere la causa. ==Spesso solo l'assembler mostra cosa sta davvero eseguendo la macchina.==
+Secondo antirez, chi vuole fare programmazione di sistema dovrebbe imparare l'assembler AMD64 (il linguaggio che descrive le istruzioni eseguite dal processore), almeno per leggere il codice che il compilatore produce. Con le ottimizzazioni attive, i compilatori moderni generano un codice difficile da ricondurre al sorgente C, e questo rende più ostico il debug degli heisenbug, cioè i bug che cambiano comportamento o scompaiono quando li si osserva. In un caso del genere i debugger (i programmi che seguono l'esecuzione passo per passo) aiutano poco: GDB (il debugger del progetto GNU) indicava come punto del crash l'istruzione parent->size--, che non poteva essere la causa. ==Spesso solo l'assembler mostra cosa sta davvero eseguendo la macchina.==

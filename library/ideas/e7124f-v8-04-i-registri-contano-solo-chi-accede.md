@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché i registri italiani sulla PMA non permettono di conoscere le dimensioni reali del desiderio di genitorialità?
   a: "Perché registrano solo chi accede ai trattamenti in Italia: gli esclusi, chi rinuncia, chi non può permetterselo e chi va all'estero non compaiono."
-deep: "Per Federica Salamino, che riporta la ricerca, l'assenza di questi dati è coerente con la legge: ciò che la norma non prevede non viene nemmeno contato. Il quadro che ne risulta suggerisce che, per il paese, il desiderio di genitorialità abbia sempre e solo un'unica forma riconosciuta."
+deep: "Per Federica Salamino, che riporta la ricerca, questo vuoto di dati dà l'idea di quanto, per il paese, il desiderio di genitorialità abbia sempre e solo un'unica forma. La ricerca è citata a sostegno di «PMA per tutte», la proposta di legge di iniziativa popolare dell'Associazione Luca Coscioni per estendere la procreazione assistita alle donne single e alle coppie di donne."
 image_subjects:
   - it:Procreazione medicalmente assistita
   - it:Registro

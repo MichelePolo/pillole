@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Qual è il compromesso di un antiveleno polivalente rispetto a uno specifico?
   a: Copre più specie con una sola fiala, ma è meno efficace di uno dedicato a un solo veleno.
-deep: "Lo schema spiega perché si cerca un antiveleno sintetico o universale. Un antiveleno polivalente è un compromesso logistico: costa meno tenere poche scorte che molte, ma una parte dei pazienti non è salvata. I produttori non possono d'altra parte preparare ogni antiveleno per ogni singola specie e per ogni regione."
+deep: "Per questo l'obiettivo della ricerca sono antiveleni sintetici o universali. Il polivalente resta un compromesso: semplifica le scorte dei centri antiveleni, ma non salva una parte dei pazienti."
 image_subjects:
   - it:Mamba nero
   - en:Black mamba
@@ -41,4 +41,4 @@ created: 2026-12-15T02:21:04.382Z
 
 # Gli antiveleni polivalenti coprono più specie ma funzionano meno
 
-Un antiveleno comune è specifico per il veleno di una sola specie. Per ottenerne uno efficace contro più specie, i produttori iniettano a un grande animale più veleni insieme: è l'antiveleno polivalente. Secondo la giornalista scientifica Christen Brownlee, i centri antiveleni li tengono in magazzino invece di avere fiale per ogni specie della zona. Ma un polivalente è meno efficace di uno dedicato a un solo veleno: uno molto usato in Africa non salva un morso su sette di mamba nero (serpente velenoso africano). ==La comodità di coprire più specie ha un costo in efficacia.==
+Un antiveleno comune è specifico per il veleno di una sola specie. Per ottenerne uno efficace contro più specie, i produttori iniettano a un grande animale più veleni insieme: è l'antiveleno polivalente. Secondo la giornalista scientifica Christen Brownlee, i centri antiveleni li tengono in magazzino invece di avere fiale per ogni specie della zona. Ma un polivalente è meno efficace di uno dedicato a un solo veleno: uno molto usato in Africa non salva una vittima su sette del mamba nero (serpente velenoso africano). ==La comodità di coprire più specie ha un costo in efficacia.==

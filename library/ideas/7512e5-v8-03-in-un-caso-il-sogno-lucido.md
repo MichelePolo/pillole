@@ -2,7 +2,7 @@
 id: 7512e5-v8-03-in-un-caso-il-sogno-lucido
 lang: it
 kind: storia
-context: Lyndsey Garrett, quando il sogno invade la veglia
+context: Lyndsey Garrett, sogni lucidi e veglia
 topics:
   - psicologia
 subtopics:
@@ -44,4 +44,4 @@ created: 2026-12-19T02:21:11.227Z
 
 # In un caso, il sogno lucido ha eroso la veglia
 
-Dopo anni di pratica, Lyndsey Garrett racconta che il confine tra sogno e veglia si era assottigliato. Si svegliava, andava al lavandino, poi si accorgeva sulle scale di stare ancora sognando: la giornata crollava e ricominciava, più volte di seguito. Anche da sveglia diffidava del mondo e si aspettava di trovare sei dita su una mano o sette mani su un orologio. Per lei la coscienza non si crea, si prende in prestito, e lei ne aveva presa troppa: ==spingerla così a fondo nel sonno ne lasciava meno al risveglio==. Il racconto riguarda l'esperienza di una sola persona.
+Dopo anni di pratica, Lyndsey Garrett racconta che il confine tra sogno e veglia si era assottigliato. Si svegliava, andava al lavandino, poi si accorgeva sulle scale di stare ancora sognando: la giornata crollava e ricominciava, più volte di seguito. Anche da sveglia diffidava del mondo e si aspettava di trovare sei dita su una mano o sette lancette su un orologio. Per lei la coscienza non si crea, si prende in prestito, e lei ne aveva presa troppa: ==spingerla così a fondo nel sonno ne lasciava meno al risveglio==. Il racconto riguarda l'esperienza di una sola persona.

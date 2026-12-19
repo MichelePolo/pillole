@@ -20,8 +20,8 @@ anchor: Since she cannot expect the other farmer to return her aid when the time
 anchor_check: exact
 quiz:
   q: Nel dilemma dei contadini di Hume, perché nessuno dei due aiuta l'altro, anche se la cooperazione gioverebbe a entrambi?
-  a: Perché chi raccoglie per secondo non avrebbe più motivo di ricambiare, e il primo, prevedendolo, non ha motivo di aiutare.
-deep: Il ragionamento richiede conoscenza reciproca di razionalità e di struttura del gioco, e valutazioni di condizionali controfattuali del tipo «se io aiutassi, l'altro non aiuterebbe». Nel gioco del millepiedi (in cui a ogni turno si può proseguire o fermarsi), con più mosse, i livelli di conoscenza necessari crescono con la lunghezza della partita, fino al quarto ordine nell'esempio della fonte.
+  a: Perché chi raccoglie per primo, una volta aiutato, non avrebbe più motivo di ricambiare, e l'altro, prevedendolo, non lo aiuta.
+deep: Il ragionamento richiede che ciascuno sappia che l'altro è razionale e conosce la struttura del gioco, e richiede valutazioni di condizionali controfattuali del tipo «se io aiutassi, l'altro non aiuterebbe». Nel gioco del millepiedi (in cui a ogni turno si può proseguire o fermarsi), con più mosse, i livelli di conoscenza necessari crescono con la lunghezza della partita, fino al quarto ordine in una partita di quattro mosse.
 image_subjects:
   - en:Backward induction
   - en:David Hume
@@ -46,4 +46,4 @@ created: 2026-12-15T02:21:04.336Z
 
 # L'induzione a ritroso porta i contadini a non cooperare
 
-Hume immagina due contadini vicini, i cui raccolti maturano in momenti diversi: si salverebbero entrambi aiutandosi a vicenda. Ma chi raccoglie per secondo ragiona che, una volta ricevuto l'aiuto, l'altro non avrebbe più motivo di restituirlo. Quindi il secondo non aiuterà, e perciò il primo non ha motivo di aiutare. Questo è il ragionamento per induzione a ritroso (un'analisi che procede dall'ultima mossa all'indietro): si escludono prima le mosse non vantaggiose dell'ultimo giocatore, poi del penultimo, e così via. ==Due agenti razionali finiscono in un esito peggiore per entrambi di quello cooperativo==, perché si aspettano l'uno la razionalità dell'altro.
+Hume immagina due contadini vicini, i cui raccolti maturano in momenti diversi: salverebbero entrambi il raccolto aiutandosi a vicenda. Ma chi raccoglie per secondo ragiona che, una volta ricevuto l'aiuto, l'altro non avrebbe più motivo di restituirlo. Quindi il secondo non aiuterà, e perciò il primo non ha motivo di aiutare. Questo è il ragionamento per induzione a ritroso (un'analisi che procede dall'ultima mossa all'indietro): si escludono prima le mosse non vantaggiose dell'ultimo giocatore, poi del penultimo, e così via. ==Due agenti razionali finiscono in un esito peggiore per entrambi di quello cooperativo==, perché si aspettano l'uno la razionalità dell'altro.

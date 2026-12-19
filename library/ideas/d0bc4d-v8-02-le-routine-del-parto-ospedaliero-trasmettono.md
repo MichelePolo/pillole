@@ -24,16 +24,7 @@ image_subjects:
   - it:Parto
   - en:Childbirth
   - it:Robbie Davis-Floyd
-image:
-  key: 91f8bccb24918ebfb4236f51.webp
-  w: 800
-  h: 1156
-  credit: Graham Richter
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Infant_at_Childbirth.jpg
-  article: it:Parto
-  subject: Neonato al momento del parto
-  subject_by: model
+image_miss: "foto cruda di un parto"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.219Z

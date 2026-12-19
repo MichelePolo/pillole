@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.225Z
 ---
 
-# Nel sogno lucido, più controlli e meno comandi
+# Nel sogno lucido, più si controlla meno si comanda
 
 Nel racconto pubblicato su Psyche, Lyndsey Garrett descrive anni di sogni lucidi, cioè sogni in cui si è consapevoli di sognare. Il controllo era graduale: se riusciva a sollevarsi solo di pochi centimetri era semi-lucida, consapevole ma senza influenza sulla trama; se il volo era immediato aveva piena autorialità. Le piccole modifiche, come evocare un'onda con un gesto, riuscivano; le imprese enormi, come aprire il mare, no: l'acqua si divideva per un istante e poi si richiudeva, come se il sogno si correggesse. ==Più cercava di dominare ciò che aveva davanti, meno ne aveva il comando.== Il resoconto è quello di una sola persona.

@@ -2,7 +2,7 @@
 id: dac00a-v8-01-brahms-riscrisse-per-la-viola-le
 lang: it
 kind: storia
-context: Brahms, la Sonata in fa minore op. 120 n. 1
+context: Brahms, le sonate per viola op. 120
 topics:
   - musica
 subtopics:
@@ -47,4 +47,4 @@ created: 2026-12-19T02:21:11.212Z
 
 # Brahms riscrisse per la viola le sonate per clarinetto
 
-Nel 1891 Brahms, che parlava di smettere di comporre, sentì il clarinettista Richard Mühlfeld e ne rimase affascinato. Per lui scrisse quattro opere, tra cui due sonate, poi pubblicate come op. 120 n. 1 e n. 2. Brahms notò che estensione e timbro del clarinetto somigliano a quelli della viola e ne ricavò una versione per viola. Non si limitò a trasportare la linea del clarinetto, cioè a ripeterla più in alto o più in basso: ==riscrisse alcuni passaggi per adattarli alla viola==, sfruttando la sua corda più grave. Nel 1895 l'editore Simrock pubblicò entrambe le versioni.
+Nel 1891 Brahms, che parlava di smettere di comporre, sentì il clarinettista Richard Mühlfeld e ne rimase affascinato. Per lui scrisse quattro opere, tra cui due sonate, poi pubblicate come op. 120 n. 1 e n. 2. Brahms notò che estensione e timbro del clarinetto somigliano a quelli della viola e ne ricavò una versione per viola. Non si limitò a trasportare la linea del clarinetto, cioè a spostarla tale e quale più in alto o più in basso: ==riscrisse alcuni passaggi per adattarli alla viola==, sfruttando la sua corda più grave. Nel 1895 l'editore Simrock pubblicò entrambe le versioni.

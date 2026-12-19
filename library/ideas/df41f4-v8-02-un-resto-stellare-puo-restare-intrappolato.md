@@ -2,7 +2,7 @@
 id: df41f4-v8-02-un-resto-stellare-puo-restare-intrappolato
 lang: it
 kind: concetto
-context: Le extreme mass ratio inspiral attorno ai buchi neri
+context: Le extreme mass ratio inspiral
 topics:
   - fisica
 subtopics:
@@ -19,7 +19,7 @@ anchor: l’orbita di un oggetto relativamente leggero attorno a uno molto più 
 anchor_check: exact
 quiz:
   q: Che cos'è una extreme mass ratio inspiral (Emri)?
-  a: È l'orbita di un oggetto relativamente leggero, come un resto stellare, attorno a un buco nero supermassiccio molto più massiccio.
+  a: È l'orbita di un oggetto relativamente leggero, come un resto stellare, attorno a un oggetto molto più massiccio, come un buco nero supermassiccio.
 deep: "Il nome indica il rapporto estremo tra le masse dei due corpi: l'oggetto che orbita è molto più leggero di quello centrale. Per Zhu, lo studio delle eruzioni potrebbe fungere da ponte tra diverse specializzazioni dell'astronomia e aiutare a comprendere meglio le Emri stesse, che finora restano oggetti di cui si sa poco."
 warnings:
   - titolo di 11 parole (avviso oltre 10)

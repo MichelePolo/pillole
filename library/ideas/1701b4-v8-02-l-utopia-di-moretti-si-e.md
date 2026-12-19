@@ -2,7 +2,7 @@
 id: 1701b4-v8-02-l-utopia-di-moretti-si-e
 lang: it
 kind: concetto
-context: Nanni Moretti, dall'Autarchico al Sol dell'avvenire
+context: Nanni Moretti, da Bianca al Sol dell'avvenire
 topics:
   - cinema
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Gianluca De Santis, come evolve nei film di Nanni Moretti la ricerca dell'utopia?
   a: Passa da toni disperati e rabbiosi a toni più sereni, ma non si pacifica mai.
-deep: "Nel Sol dell'avvenire il Pci cambia posizione davanti all'invasione sovietica dell'Ungheria e l'immagine di Stalin sparisce dalle sezioni. Secondo De Santis, dietro il finale festoso, alla maniera di Fellini (regista), resta una malinconia: la strada verso l'ideale è tutt'altro che pacifica, e il traguardo ha qualcosa del sogno, come in una commedia di Frank Capra (regista americano)."
+deep: "Nel Sol dell'avvenire il Pci (Partito comunista italiano) cambia posizione davanti all'invasione sovietica dell'Ungheria e l'immagine di Stalin sparisce dalle sezioni. Secondo De Santis, dietro il finale festoso, alla maniera di Fellini (regista), resta una malinconia: la strada verso l'ideale è tutt'altro che pacifica, e il traguardo ha qualcosa del sogno, come in una commedia di Frank Capra (regista americano)."
 image_subjects:
   - it:Il sol dell'avvenire
   - it:Palombella rossa

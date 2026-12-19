@@ -45,4 +45,4 @@ created: 2026-12-15T02:21:04.388Z
 
 # Reich fece della ripetizione il centro dell'opera
 
-Steve Reich, uno dei padri del minimalismo, la corrente che costruisce la musica su materiali ridotti e ripetuti, fece della ripetizione l'elemento centrale della composizione. In Four Organs, eseguita alla Carnegie Hall, un accordo ripetuto di continuo e graduali processi ritmici producevano un ascolto sempre più ipnotico e, per una parte del pubblico, sgradevole. Le reazioni principali furono fischi e grida di frustrazione. ==Con Reich la ripetizione smise di essere un mezzo e diventò il centro dell'opera.==
+Steve Reich, uno dei padri del minimalismo, la corrente che costruisce la musica su materiali ridotti e ripetuti, ==fece della ripetizione l'elemento centrale della composizione==. In Four Organs, eseguita alla Carnegie Hall, un accordo ripetuto di continuo e graduali processi ritmici producevano un ascolto sempre più ipnotico e, per una parte del pubblico, sgradevole. Le reazioni principali furono fischi e grida di frustrazione.

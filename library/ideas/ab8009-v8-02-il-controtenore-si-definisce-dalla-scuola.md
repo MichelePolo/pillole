@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Franco Fagioli, che cosa distingue un controtenore da un soprano o da un mezzosoprano?
   a: La scuola di canto seguita e il repertorio cantato, non l'estensione della voce.
-deep: "Fagioli porta l'esempio di Farinelli (Carlo Broschi, cantante evirato da bambino, il più celebre del Settecento): in una sua stessa partitura compaiono tre chiavi, cioè i segni che fissano le altezze sul rigo, di soprano, di mezzosoprano e di baritono. Non servivano a facilitare la lettura, ma perché ci si aspettava che usasse tutta la voce. Scoprendo che mezzosoprani come Jennifer Larmore cantavano ruoli da castrato, iniziò ad ascoltarle: gli piaceva quel suono più di quello dei controtenori di allora."
+deep: "Fagioli porta l'esempio di Farinelli (Carlo Broschi, il più celebre castrato del Settecento, cioè un cantante che conservava da adulto la voce acuta dell'infanzia): in una sua stessa partitura compaiono tre chiavi, cioè i segni che fissano le altezze sul rigo, di soprano, di mezzosoprano e di baritono. Non servivano a facilitare la lettura, ma perché ci si aspettava che usasse tutta la voce. Scoprendo che mezzosoprani come Jennifer Larmore cantavano ruoli da castrato, iniziò ad ascoltarle: gli piaceva quel suono più di quello dei controtenori di allora."
 image_subjects:
   - it:Controtenore
   - it:Belcanto

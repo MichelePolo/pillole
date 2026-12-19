@@ -2,7 +2,7 @@
 id: 1701b4-v8-01-ogni-film-di-moretti-e-un
 lang: it
 kind: concetto
-context: Gianluca De Santis, il cinema di Nanni Moretti
+context: Il cinema di Nanni Moretti
 topics:
   - cinema
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Gianluca De Santis, che cosa lega le crisi dei personaggi nei film di Nanni Moretti?
   a: In ogni film la crisi creativa, politica o spirituale è anche una crisi affettiva, un amore spezzato e difficile da ricomporre.
-deep: Nel Sol dell'avvenire il regista interpretato da Moretti fa il suggeritore (chi sussurra le battute dalle quinte) ai giovani attori che rimettono in scena l'amore sfumato della giovinezza. In Succederà questa notte, invece, la sua parte da attore è la più marginale tra i film che ha diretto, come se guardasse da lontano, con partecipazione e un po' di rimpianto, una storia che è anche la sua.
+deep: Nel Sol dell'avvenire il regista interpretato da Moretti fa il suggeritore (chi sussurra le battute dalle quinte) ai giovani attori che rimettono in scena l'amore sfumato della giovinezza. Allo stesso modo, in Succederà questa notte la sua parte da attore è la più marginale tra i film che ha diretto, come se guardasse da lontano, con partecipazione e un po' di rimpianto, una storia che è anche la sua.
 image_subjects:
   - it:Nanni Moretti
   - it:Succederà questa notte

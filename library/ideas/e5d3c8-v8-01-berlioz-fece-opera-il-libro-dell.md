@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.466Z
 ---
 
-# Berlioz fece opera il libro dell'infanzia
+# Berlioz trasse un'opera dal libro dell'infanzia
 
 Hector Berlioz studiò da ragazzo in casa con il padre Louis, medico, che gli assegnò l'Eneide di Virgilio (poema epico latino sulla fuga di Enea da Troia). Negli anni 1850 parlò dell'idea di trarne un'opera alla principessa Carolyne zu Sayn-Wittgenstein, compagna di Liszt, che gli disse di non presentarsi più da lei se avesse rinunciato. Scrisse da solo il libretto (il testo che i cantanti eseguono) nell'estate 1856 e finì la musica nell'aprile 1858: nacque Les Troyens. ==Il libro della sua infanzia diventò un'opera enorme.== Berlioz non poté mai ascoltarla intera in vita; gli ultimi tre atti furono eseguiti nel 1863, con un successo modesto.

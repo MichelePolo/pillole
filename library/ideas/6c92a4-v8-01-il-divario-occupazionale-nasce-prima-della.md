@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nell'analisi di Giovanni Carnazza sul lavoro delle persone con disabilità in Italia, perché ridurre la disoccupazione non basta a colmare il divario occupazionale?
   a: "Perché solo circa l'8 per cento del divario dipende dalla disoccupazione: il restante 92 per cento deriva dalla minore partecipazione al mercato del lavoro."
-deep: "Nel 2024 partecipava al mercato del lavoro il 42,6 per cento delle persone con disabilità tra 20 e 64 anni, contro il 56,2 per cento nell'Unione europea. I dati non spiegano il perché: possono pesare salute, responsabilità familiari, scoraggiamento o difficoltà di accesso. Non tutte le persone inattive possono lavorare. Eurostat, l'istituto statistico europeo, misura la disabilità con le limitazioni di lunga durata dichiarate, non con l'invalidità civile (il riconoscimento ufficiale dello Stato)."
+deep: "Nel 2024 partecipava al mercato del lavoro il 42,6 per cento delle persone con disabilità tra 20 e 64 anni, contro il 56,2 per cento nell'Unione europea. I dati non spiegano il perché: possono pesare salute, responsabilità familiari, scoraggiamento o difficoltà di accesso. Non tutte le persone inattive possono lavorare. Eurostat, l'istituto statistico europeo, misura la disabilità con le limitazioni di lunga durata dichiarate, non con l'invalidità civile (il riconoscimento ufficiale di una disabilità da parte dello Stato)."
 image_subjects:
   - it:Disabilità
   - en:Disability employment

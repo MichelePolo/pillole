@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che tipo di estetica, secondo Pagetti, caratterizza il linguaggio di Harrison in The End of Everything, al posto di allegoria o satira?
   a: Un'estetica barocca del riciclaggio, che rimescola di continuo la trama e frammenti di tradizioni letterarie e pittoriche, destabilizzando le aspettative dei lettori.
-deep: Olivia Laing ha definito la prosa di Harrison «anello mancante evoluzionistico» tra William Burroughs e Virginia Woolf. Pagetti la trova una battuta stravagante, plausibile pensando a Orlando di Woolf, e preferirebbe l'anello tra Lovecraft e Vonnegut o Pynchon, se non fosse per la marcata Englishness (il tratto distintamente inglese) dello scrittore.
+deep: La scrittrice inglese Olivia Laing ha definito la prosa di Harrison «anello mancante evoluzionistico» tra William Burroughs e Virginia Woolf. Pagetti lo considera un complimento stravagante, plausibile pensando a Orlando di Woolf, e preferirebbe l'anello tra Lovecraft e Vonnegut o Pynchon, se non fosse per la marcata Englishness (il tratto distintamente inglese) dello scrittore.
 image_subjects:
   - en:H. R. Giger
   - it:René Magritte
@@ -45,4 +45,4 @@ created: 2026-12-19T02:21:11.364Z
 
 # Harrison rifiuta allegoria e satira per il riciclaggio
 
-Secondo Carlo Pagetti, The End of Everything può essere letto anche come favola ecologica sul collasso del capitalismo, ma M. John Harrison evita l'allegoria (una storia che rappresenta un altro significato) e la satira. Il suo linguaggio tende a un'estetica barocca del riciclaggio: rimescola di continuo la trama e disorienta le aspettative dei lettori. Il romanzo è un labirinto di echi letterari e pittorici, da T.S. Eliot a Magritte, da Lovecraft a H.R. Giger. Sono frammenti di una tradizione ancora riconoscibile ma destinata a scomparire, insieme agli aspetti più banali della civiltà dei consumi. ====
+Secondo Carlo Pagetti, The End of Everything può essere letto anche come favola ecologica sul collasso del capitalismo, ma M. John Harrison evita l'allegoria (una storia che rappresenta un altro significato) e la satira. ==Il suo linguaggio tende a un'estetica barocca del riciclaggio==: rimescola di continuo la trama e disorienta le aspettative dei lettori. Il romanzo è un labirinto di echi letterari e pittorici, da T.S. Eliot a Magritte, da Lovecraft a H.R. Giger. Sono frammenti di una tradizione ancora riconoscibile ma destinata a scomparire, insieme agli aspetti più banali della civiltà dei consumi.

@@ -2,7 +2,7 @@
 id: dfb9ec-v8-02-il-masking-ha-senso-per-la
 lang: it
 kind: concetto
-context: Ben Lovett, tratti di abilità e di personalità
+context: Ben Lovett, tratti di abilità e personalità
 topics:
   - psicologia
 subtopics:
@@ -34,4 +34,4 @@ created: 2026-12-18T02:21:06.686Z
 
 # Il masking ha senso per la personalità, non per le abilità
 
-Lovett riprende una vecchia distinzione tra tratti di abilità e tratti di personalità. I primi dicono che cosa si è in grado di fare: intelligenza, attenzione, memoria, lettura. Si misurano con test dalle risposte giuste e sbagliate, e chi si impegna non può ottenere un punteggio più alto di quello che merita. I secondi descrivono tendenze e schemi di comportamento, come estroversione, ansia o depressione, e si misurano con questionari in cui la persona si descrive: qui la disonestà può falsare il risultato in entrambe le direzioni. Per questo ==nascondere i sintomi è plausibile nei disturbi di tipo personalità, ma poco sensato in quelli definiti da abilità==, come la dislessia (difficoltà specifica nella lettura): chi legge come i coetanei non è dislessico.
+Lo psicologo Ben Lovett riprende una vecchia distinzione tra tratti di abilità e tratti di personalità. I primi dicono che cosa si è in grado di fare: intelligenza, attenzione, memoria, lettura. Si misurano con test dalle risposte giuste e sbagliate, e nessuno può manipolare le risposte per ottenere un punteggio più alto di quello che merita. I secondi descrivono tendenze e schemi di comportamento, come estroversione, ansia o depressione, e si misurano con questionari in cui la persona si descrive: qui la disonestà può falsare il risultato in entrambe le direzioni. Per questo ==nascondere i sintomi è plausibile nei disturbi definiti da tendenze, come ansia e depressione, ma poco sensato in quelli definiti da abilità==, come la dislessia (difficoltà specifica nella lettura): chi legge come i coetanei non è dislessico.

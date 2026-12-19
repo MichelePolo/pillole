@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché secondo Uaná Barreto interpretare i brani di Pascoal somiglia a studiare un Preludio e fuga di Bach?
   a: Perché in entrambi i casi la partitura dà solo tonalità e note, senza indicazioni di dinamica, tempo o carattere, lasciando le scelte all'interprete.
-deep: Lavorare sui manoscritti originali è essenziale ma difficile. Pascoal vedeva poco e scriveva con un pennarello a punta morbida, quindi le pagine sono piene di cancellature e correzioni. Ogni brano sta su una sola pagina e, in tempi come il 7/4, la scrittura diventa molto fitta. Barreto trascrive a mano gli arrangiamenti, poi li porta in Sibelius, un programma di notazione.
+deep: Per Barreto lavorare direttamente sui manoscritti originali è essenziale. Ne trascrive a mano gli arrangiamenti mentre li studia, poi li porta in Sibelius, un programma di notazione musicale, controlla le partiture, prova i brani e va a registrarli a Recife, in sessioni di tre o quattro ore.
 image_subjects:
   - it:Hermeto Pascoal
   - en:Hermeto Pascoal
@@ -45,4 +45,4 @@ created: 2026-12-17T02:23:40.902Z
 
 # Le partiture di Pascoal lasciano all'interprete le scelte
 
-Hermeto Pascoal indicava di rado dinamiche (il volume, forte o piano), tempo, articolazione (il modo di attaccare e legare le note) o carattere del brano. Per il pianista Uaná Barreto è come studiare un Preludio e fuga (coppia di brani per tastiera: un preludio libero e una fuga) di Bach, di cui si hanno la tonalità e le note e nient'altro. Questa assenza lascia all'esecutore la libertà di dare al pezzo la propria impronta. Per capire ciascun brano, Barreto usa due indizi: i ritmi delle melodie, che suggeriscono lo stile, e le epigrafi che Pascoal metteva in fondo a ogni pezzo, spesso rivelatrici dell'ispirazione.
+Hermeto Pascoal indicava di rado dinamiche (il volume, forte o piano), tempo, articolazione (il modo di attaccare e legare le note) o carattere del brano. Per il pianista Uaná Barreto è come studiare un Preludio e fuga di Bach (un brano libero seguito da una fuga, in cui più voci imitano lo stesso tema), di cui si hanno la tonalità e le note e nient'altro. Questa assenza lascia all'esecutore la libertà di dare al pezzo la propria impronta. Per capire ciascun brano, Barreto usa due indizi: i ritmi delle melodie, che suggeriscono lo stile, e le epigrafi che Pascoal metteva in fondo a ogni pezzo, spesso rivelatrici dell'ispirazione.

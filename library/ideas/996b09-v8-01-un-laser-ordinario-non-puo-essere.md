@@ -2,7 +2,7 @@
 id: 996b09-v8-01-un-laser-ordinario-non-puo-essere
 lang: it
 kind: concetto
-context: Il laser a cavità da 115 nm di Seok-Hyun Yun
+context: Le cavità ottiche dei laser
 topics:
   - fisica
 subtopics:
@@ -17,7 +17,7 @@ source:
 anchor: To form and amplify light at a given wavelength, the cavity’s length needs to be equivalent to an integer multiple of half that wavelength.
 anchor_check: exact
 quiz:
-  q: Perché la maggior parte delle cavità laser è molto più lunga della luce che producono?
+  q: Perché la maggior parte delle cavità laser è molto più lunga della lunghezza d'onda della luce che producono?
   a: Perché la cavità deve misurare un multiplo intero della metà della lunghezza d'onda, e di solito il multiplo è ben superiore a uno.
 deep: "Il vincolo riguarda la risonanza: solo le lunghezze d'onda che entrano nella cavità un numero intero di mezze onde vengono amplificate. Il caso limite è la risonanza fondamentale di mezza onda, in cui la cavità è lunga appena metà della lunghezza d'onda. Il laser di Yun del 2025, di circa 190 nm, funzionava proprio in questo regime."
 warnings:
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-17T02:23:40.804Z
 ---
 
-# Un laser ordinario non può essere più corto della luce
+# Una cavità laser non scende sotto mezza lunghezza d'onda
 
-In un laser la luce rimbalza avanti e indietro in una cavità ottica, di norma un mezzo di guadagno (il materiale che amplifica la luce e stimola nuove emissioni) posto tra due specchi. Per formare e amplificare luce a una data lunghezza d'onda, la cavità deve avere una lunghezza pari a un multiplo intero della metà di quella lunghezza d'onda. ==Questo vincolo rende la maggior parte delle cavità laser molto più lunghe della luce che producono==, troppo grandi per molte applicazioni emergenti. Per questo, per rimpicciolire i laser, si cerca di sostituire le cavità convenzionali con strutture di tipo diverso.
+In un laser la luce rimbalza avanti e indietro in una cavità ottica, di norma un mezzo di guadagno (il materiale che amplifica la luce e stimola nuove emissioni) posto tra due specchi. Per formare e amplificare luce a una data lunghezza d'onda, la cavità deve avere una lunghezza pari a un multiplo intero della metà di quella lunghezza d'onda. ==Questo vincolo rende la maggior parte delle cavità laser molto più lunghe della lunghezza d'onda della luce che producono==, troppo grandi per molte applicazioni emergenti. Per questo, per rimpicciolire i laser, si cerca di sostituire le cavità convenzionali con strutture di tipo diverso.

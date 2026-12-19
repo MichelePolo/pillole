@@ -30,4 +30,4 @@ created: 2026-12-17T02:23:40.962Z
 
 # Il vero lusso oggi è poter non essere visibili
 
-Per Nadia Terranova il lusso di questi tempi non è la visibilità ma la possibilità di sottrarvisi. Ha chiuso tutti i suoi account sui social network: i lettori possono trovarla nei suoi libri, negli articoli e negli incontri in presenza. Non ha interesse a esporsi, e le fa piacere che le sue parole viaggino da sole. ==Scrivere significa lasciare che siano le parole a circolare per conto proprio==, mentre chi le ha scritte può indugiare altrove: in una casa, in una biblioteca, dentro una ricerca.
+Per Nadia Terranova il lusso di questi tempi non è la visibilità ma la possibilità di sottrarvisi. Ha chiuso tutti i suoi account sui social network: i lettori possono trovarla nei suoi libri, negli articoli e negli incontri in presenza. Non ha interesse a esporsi, e le fa piacere che le sue parole viaggino da sole. Come riassume Roberto Gerace, che l'ha intervistata, per lei ==scrivere significa lasciare che siano le parole a circolare per conto proprio==, mentre chi le ha scritte può indugiare altrove: in una casa, in una biblioteca, dentro una ricerca.

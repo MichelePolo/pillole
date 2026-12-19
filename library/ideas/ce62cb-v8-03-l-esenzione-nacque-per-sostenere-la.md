@@ -13,7 +13,7 @@ source:
   id: ce62cb0e13c0
   lang: it
   title: "Plusvalenze sulle seconde case: un'esenzione fiscale da rivedere | A. Balestrino e S. Castriota"
-  author: Alessandro Balestrino
+  author: Alessandro Balestrino, Stefano Castriota
   site: Lavoce.info
   url: https://lavoce.info/archives/116762/plusvalenze-sulle-seconde-case-unesenzione-fiscale-da-rivedere/
 anchor: Le ragioni dell’esenzione sulle plusvalenze immobiliari risalgono a scelte politiche precise del secondo dopoguerra

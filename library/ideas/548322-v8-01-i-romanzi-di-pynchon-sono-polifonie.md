@@ -2,7 +2,7 @@
 id: 548322-v8-01-i-romanzi-di-pynchon-sono-polifonie
 lang: it
 kind: concetto
-context: Thomas Pynchon, Il caso ombra (2026)
+context: Thomas Pynchon e la polifonia dei temi
 topics:
   - letteratura
 subtopics:

@@ -24,16 +24,7 @@ deep: Palacios ammette che nessuna delle due ipotesi ha una risposta definitiva 
 image_subjects:
   - en:Brownian motion
   - en:Patricia Palacios
-image:
-  key: 5bfeb1768e47aa01175c0b5d.webp
-  w: 606
-  h: 442
-  credit: Toshiyouri
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:2d_random_walk_ag_adatom_ag111.gif
-  article: en:Brownian motion
-  subject: Passeggiata casuale di un adatomo d'argento
-  subject_by: model
+image_miss: "moto browniano che si vede come un riquadro grigio"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.344Z
@@ -41,4 +32,4 @@ created: 2026-12-19T02:21:11.344Z
 
 # Le analogie tra equazioni: coincidenza o astrazione dei modelli
 
-Perché sistemi diversi hanno equazioni simili? Secondo il filosofo della scienza James Weatherall la coincidenza sembra la risposta giusta: il moto browniano della polvere colpita dalle molecole d'aria, per esempio, ha la stessa equazione delle oscillazioni dei prezzi in borsa, e ciò esclude un'unità fondamentale. Patricia Palacios, dell'Università di Salisburgo, indica anche un'altra possibilità: i modelli omettono i dettagli che distinguono i singoli sistemi per isolare uno schema, e così **è naturale** trovare somiglianze. ==Non è ancora chiaro se le analogie rivelino qualcosa del mondo o solo il modo in cui lo semplifichiamo.==
+Perché sistemi diversi hanno equazioni simili? Secondo il filosofo della scienza James Weatherall la coincidenza sembra la risposta giusta: il moto browniano della polvere colpita dalle molecole d'aria, per esempio, ha la stessa equazione delle oscillazioni dei prezzi in borsa, e questo fa pensare che le somiglianze non nascano da un'unità profonda della natura. Patricia Palacios, dell'Università di Salisburgo, indica anche un'altra possibilità: i modelli omettono i dettagli che distinguono i singoli sistemi per isolare uno schema, e così è naturale trovare somiglianze. ==Non è ancora chiaro se le analogie rivelino qualcosa del mondo o solo il modo in cui lo semplifichiamo.==

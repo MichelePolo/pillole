@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Per Franco Fagioli, che cosa distingue il cantare dal semplice leggere parole e note?
   a: "Cantare significa portare le parole in un'altra dimensione, dando loro vita con il respiro: è un parlare ingrandito."
-deep: "La svolta avvenne in un'aula dell'Instituto Superior de Arte del Teatro Colón, scuola d'opera di tradizione italiana, mentre leggeva i recitativi, le parti cantate vicine al parlato, del personaggio di Cherubino. Fagioli la descrive come una trasformazione alchemica tra parole e aria: tra i modi di essere musicista c'è quello del cantante, perché un personaggio ha un'anima e un corpo."
+deep: "La svolta avvenne in un'aula dell'Instituto Superior de Arte del Teatro Colón, scuola d'opera di tradizione italiana, mentre leggeva i recitativi, le parti cantate vicine al parlato, di Cherubino, il paggio delle Nozze di Figaro di Mozart. Fagioli la descrive come una trasformazione alchemica tra parole e aria: tra i modi di essere musicista c'è quello del cantante, perché un personaggio ha un'anima e un corpo."
 image_subjects:
   - it:Franco Fagioli
   - it:Canto lirico

@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Che scopo aveva Hermeto Pascoal componendo un brano per ogni giorno dell'anno nel Calendário do Som?
   a: Celebrare tutte le persone del mondo nel giorno del loro compleanno, senza distinzioni.
-deep: "Il progetto di registrazione, promosso dall'Instituto Piano Brasileiro, procede in volumi mensili: gennaio ha aperto la serie, uscito nel maggio 2025 come primo disco della nuova etichetta, e maggio è il quinto. Barreto registra a gruppi di 20 pezzi in ordine cronologico. Include anche un brano legato al compleanno della sua nonna materna, il 7 marzo."
+deep: "Il progetto di registrazione, promosso dall'Instituto Piano Brasileiro, procede in volumi mensili: il volume di gennaio, uscito nel maggio 2025 come primo disco della nuova etichetta, ha aperto la serie, e quello di maggio è il quinto. Barreto registra a gruppi di 20 pezzi in ordine cronologico. Tra i brani gli è particolarmente caro «7 de Março», un valzer semplice e lirico, perché il 7 marzo era il compleanno della sua nonna materna, scomparsa."
 image_subjects:
   - it:Hermeto Pascoal
   - en:Hermeto Pascoal
@@ -44,4 +44,4 @@ created: 2026-12-17T02:23:40.902Z
 
 # Un brano per ogni giorno, per festeggiare chiunque
 
-Tra giugno 1996 e giugno 1997 il compositore brasiliano Hermeto Pascoal scrisse un brano per ogni giorno dell'anno, compreso il 29 febbraio: 366 pezzi in tutto, riuniti nel Calendário do Som (Calendario del suono). Lo scopo era celebrare ogni persona al mondo nel giorno del suo compleanno, senza fare distinzioni. Ogni composizione, dunque, appartiene a una data e a chiunque sia nato quel giorno. ==L'opera è un omaggio indiscriminato all'intera umanità, giorno dopo giorno.== Il pianista Uaná Barreto la trova un concetto molto attraente, e ne sta registrando l'intero ciclo per pianoforte solo.
+Tra giugno 1996 e giugno 1997 il compositore brasiliano Hermeto Pascoal scrisse un brano per ogni giorno dell'anno, compreso il 29 febbraio: 366 pezzi in tutto, riuniti nel Calendário do Som (Calendario del suono). Lo scopo era celebrare ogni persona al mondo nel giorno del suo compleanno, senza fare distinzioni. Ogni composizione, dunque, appartiene a una data e a chiunque sia nato quel giorno. ==L'opera è un omaggio all'intera umanità, giorno dopo giorno.== Il pianista Uaná Barreto la trova un concetto molto attraente, e ne sta registrando l'intero ciclo per pianoforte solo.

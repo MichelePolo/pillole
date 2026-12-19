@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo le critiche riportate da Gronchi, una tassa sul patrimonio equivale a una seconda imposta sul reddito?
   a: Perché viene pagata con i frutti del patrimonio, finché bastano, invece che cedendo porzioni del patrimonio stesso.
-deep: "Le obiezioni sono attribuite a economisti diversi: Friedman (redditi già tassati), Mankiw (consumo contro risparmio), Einaudi (imposta bis), Summers (elusione), Feldstein (espatrio dei capitali). Le valutazioni sono difficili anche per gli immobili, metà della ricchezza delle famiglie: nell'Osservatorio dell'Agenzia delle entrate i valori minimo e massimo di zona (quotazioni medie al metro quadro per zona) possono differire del 50 per cento."
+deep: "Le obiezioni sono attribuite a economisti diversi: Friedman (redditi già tassati), Mankiw (consumo contro risparmio), Einaudi (imposta bis), Summers (elusione), Feldstein (espatrio dei capitali). Le valutazioni sono difficili anche per gli immobili, metà della ricchezza delle famiglie: nell'Osservatorio dell'Agenzia delle entrate i valori minimo e massimo di zona (la forbice di prezzi al metro quadro indicata per ogni zona) possono differire del 50 per cento."
 image_subjects:
   - it:Patrimoniale
   - it:Sandro Gronchi

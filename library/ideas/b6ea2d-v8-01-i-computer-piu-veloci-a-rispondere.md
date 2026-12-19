@@ -2,7 +2,7 @@
 id: b6ea2d-v8-01-i-computer-piu-veloci-a-rispondere
 lang: it
 kind: dato
-context: Dan Luu, la latenza dell'Apple 2e
+context: Dan Luu, la latenza dei computer dal 1977
 topics:
   - tecnologia
 subtopics:
@@ -12,6 +12,7 @@ source:
   id: b6ea2dc5180b
   lang: en
   title: "Computer latency: 1977-2017"
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/input-lag/
 anchor: “normal” modern computers can’t compete with thirty to forty year old machines.
@@ -19,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nelle misure di Dan Luu sulla latenza tra tasto e schermo, come si collocano i computer comuni di oggi rispetto a quelli di trenta o quarant'anni fa?
   a: "Sono più lenti: i computer comuni attuali non reggono il confronto con le macchine di quell'epoca, nonostante la maggiore potenza."
-deep: "Per renderlo evidente Luu ha colorato le colonne della tabella: se i dispositivi vecchi fossero più lenti, anno, frequenza di clock e transistor scurirebbero scendendo lungo la classifica, e invece accade semmai il contrario. Un gioco moderno con processore a 500.000 volte i transistor dell'Apple 2 (computer del 1977) può al massimo eguagliarne la latenza, e solo con codice scritto con grande cura."
+deep: "Per renderlo evidente Luu ha colorato le colonne della tabella: se i dispositivi vecchi fossero più lenti, anno, frequenza di clock (la velocità del processore) e transistor scurirebbero scendendo lungo la classifica, e invece accade semmai il contrario. Un computer da gioco moderno, con un processore che ha 500.000 volte i transistor dell'Apple 2 (computer del 1977), può al massimo eguagliarne la latenza, e solo con codice scritto con grande cura."
 image_subjects:
   - en:Apple II
   - en:Computer terminal

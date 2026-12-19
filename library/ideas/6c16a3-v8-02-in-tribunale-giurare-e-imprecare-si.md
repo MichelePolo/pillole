@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nella scena del tribunale di I Swear, come il doppio senso del verbo to swear cambia ciò che lo spettatore desidera da John?
   a: Dopo aver atteso l'insulto, lo spettatore vuole che John riesca a finire il giuramento, mentre il giudice ha già smesso di ascoltarlo.
-deep: Nella scena compare anche Tommy Trotter, il custode del centro ricreativo di Galashiels, interpretato da Peter Mullan. Testimone sotto giuramento, elogia con gravità il tè che John gli aveva preparato al colloquio d'assunzione. Quando un'oscenità di John interrompe una sua frase, la riprende con l'aria assorta di chi si sia attardato lui a cercare la parola.
+deep: Nella scena compare anche Tommy Trotter, il custode del centro ricreativo di Galashiels, interpretato da Peter Mullan. Testimone sotto giuramento, elogia con gravità il tè che John gli aveva preparato al colloquio d'assunzione. Nel film, quando un'oscenità di John interrompe una sua frase, la riprende con l'aria assorta di chi si sia attardato lui a cercare la parola.
 image_subjects:
   - en:I Swear (film)
   - en:Tourette syndrome

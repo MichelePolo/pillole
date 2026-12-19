@@ -2,7 +2,7 @@
 id: 5d2686-v8-02-i-cervi-dalla-coda-bianca-brillano
 lang: it
 kind: dato
-context: Il cervo dalla coda bianca sotto luce ultravioletta
+context: I cervi dalla coda bianca all'ultravioletto
 topics:
   - biologia
 subtopics:

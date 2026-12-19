@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Che tipo di spazio-tempo esplorano, secondo Giacomo Ferrara, i romanzi di Thomas Pynchon?
   a: Un luogo e un'epoca in stato di emergenza, in trasformazione, non ancora cartografati e contesi da forze diverse, come la frontiera americana o la Zona tedesca postbellica.
-deep: "Ferrara avvicina Pynchon alle Tesi di filosofia della storia (saggio di Benjamin, noto anche come Sul concetto di storia) di Benjamin: come lo storico materialista di cui parla il filosofo, anche lo scrittore passerebbe la storia a contropelo e si impadronirebbe di un ricordo nell'istante in cui balena nel pericolo. Il suo è un tentativo di cogliere la portata rivoluzionaria dei momenti storici, anche se spesso il tentativo di ribellarsi all'ordine borghese è destinato al fallimento."
+deep: "Ferrara avvicina Pynchon alle Tesi di filosofia della storia di Benjamin (saggio noto anche come Sul concetto di storia): come il materialista storico (lo storico di impostazione marxista) di cui parla il filosofo, anche lo scrittore passerebbe la storia a contropelo e si impadronirebbe di un ricordo nell'istante in cui balena nel pericolo. Il suo è un tentativo di cogliere la portata rivoluzionaria dei momenti storici, anche se, come si legge in un passo che Ferrara cita, «qualsiasi tentativo di ribellarsi all'ordine liberale borghese è destinato a fallire»."
 image_subjects:
   - it:Thomas Pynchon
   - it:Mason & Dixon

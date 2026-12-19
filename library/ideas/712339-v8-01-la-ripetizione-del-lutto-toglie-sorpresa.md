@@ -31,4 +31,4 @@ created: 2026-12-18T02:21:06.604Z
 
 # La ripetizione del lutto toglie sorpresa all'emozione
 
-Secondo il critico Enrico Azzano, Avengers: Doomsday cerca di rifare lo tsunami emotivo dei film precedenti, Avengers: Infinity War e Avengers: Endgame, ma lo fa con ingranaggi troppo visibili. Quando una storia a puntate ripropone lutti, addii e sacrifici, lo spettatore sa già che cosa sta per accadere: si commuove, ma non è mai preso alla sprovvista né travolto dallo stupore. Azzano lo chiama «effetto Crilin», dal personaggio di Dragon Ball (celebre manga e anime giapponese) di cui si piange la morte più volte. ====
+Secondo il critico Enrico Azzano, Avengers: Doomsday cerca di rifare lo tsunami emotivo dei film precedenti, Avengers: Infinity War e Avengers: Endgame, ma lo fa con ingranaggi troppo visibili. Quando una storia a puntate ripropone lutti, addii e sacrifici, ==lo spettatore sa già che cosa sta per accadere==: si commuove, ma non è mai preso alla sprovvista né travolto dallo stupore. Azzano lo chiama «effetto Crilin», dal personaggio di Dragon Ball (celebre manga e anime giapponese) di cui si piange la morte più volte.

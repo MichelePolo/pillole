@@ -12,6 +12,7 @@ source:
   id: b6ea2dc5180b
   lang: en
   title: "Computer latency: 1977-2017"
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/input-lag/
 anchor: the solution to poor performance caused by “excess” complexity is often to add more complexity.
@@ -19,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Perché, secondo Dan Luu, è difficile ridurre la latenza dei computer semplicemente eliminando la complessità?
   a: Perché molta complessità porta benefici (personalizzazione, multitasking, costi bassi) e le soluzioni per tornare veloci hanno richiesto ancora più complessità.
-deep: L'iPad Pro è veloce perché si è lavorato su frequenza di aggiornamento in ingresso e in uscita ed evitando buffer superflui. Lo stesso vale per la cache (una copia rapida dei dati), che abbassa la latenza ma rende il sistema più complicato. Le implementazioni RoCE (accesso remoto ai dati) portano la latenza da millisecondi a microsecondi, ma le prime su grande scala richiesero decine di anni-persona (anni di lavoro di una persona).
+deep: L'iPad Pro è veloce perché si è lavorato sulla frequenza di aggiornamento in ingresso e in uscita e si sono eliminati i buffer superflui, le memorie intermedie in cui i dati attendono. Lo stesso vale per la cache (una copia rapida dei dati), che abbassa la latenza ma rende il sistema più complicato. Le implementazioni RoCE (accesso remoto ai dati) portano la latenza da millisecondi a microsecondi, ma le prime su grande scala richiesero decine di anni-persona (anni di lavoro di una persona).
 image_subjects:
   - en:Operating system
   - en:Apple II

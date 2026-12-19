@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Nella Maddalena penitente di Georges de la Tour, a che cosa serve il forte contrasto di luce di candela?
   a: A creare un'atmosfera di contemplazione silenziosa, non ad aggiungere dramma.
-deep: Questo caso mostra che lo stesso mezzo, il contrasto estremo, può servire fini diversi. Nella Ruffiana di Honthorst, pure illuminata da una sola candela, la luce metteva in evidenza i personaggi di una scena di mercato. In de la Tour la fiamma accompagna invece un momento di raccoglimento.
+deep: Lo stesso mezzo, il contrasto estremo, può servire fini diversi. Nella Vocazione di san Matteo di Caravaggio un raggio di sole illumina come un faro la mano di Gesù e il volto di Matteo per aggiungere dramma; in de la Tour la fiamma accompagna invece un momento di raccoglimento.
 image_subjects:
   - it:Maddalena penitente (Georges de La Tour)
   - it:Georges de La Tour

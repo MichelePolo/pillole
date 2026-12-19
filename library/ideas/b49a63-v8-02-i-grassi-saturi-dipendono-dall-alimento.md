@@ -18,7 +18,7 @@ anchor_check: exact
 quiz:
   q: Perché valutare un alimento solo dai macronutrienti può essere fuorviante, per esempio per i grassi saturi?
   a: "Perché contano anche l'organizzazione e le interazioni delle sostanze: i grassi saturi possono avere effetti diversi nel latte, nel formaggio o nel burro, e vanno valutati insieme all'alimento."
-deep: Alcuni studi hanno associato la presenza nel sangue di acidi grassi tipici dei latticini a un minor rischio di diabete di tipo 2. È un'associazione, non la prova di un effetto protettivo diretto. Per abbassare il colesterolo LDL (quello “cattivo”) e ridurre il rischio cardiovascolare resta più efficace sostituire i grassi saturi con quelli insaturi.
+deep: Alcuni studi hanno associato la presenza nel sangue di acidi grassi tipici dei latticini a un minor rischio di diabete di tipo 2. È un'associazione, non la prova di un effetto protettivo diretto. Per abbassare il colesterolo LDL (quello “cattivo”) e ridurre il rischio cardiovascolare la strategia più efficace resta sostituire i grassi saturi con quelli insaturi.
 image_subjects:
   - en:Saturated fat
   - it:Formaggio
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.447Z
 ---
 
-# I grassi saturi dipendono dall'alimento che li contiene
+# L'effetto dei grassi saturi dipende dall'alimento che li contiene
 
-Gli alimenti si valutano spesso dai macronutrienti, cioè dalla quantità di grassi, proteine e carboidrati. Conta però anche il modo in cui queste sostanze sono organizzate e interagiscono. I grassi saturi non producono necessariamente gli stessi effetti nel latte, nel formaggio o nel burro, perché molto dipende dalla struttura dell'alimento che li contiene. Ciò non li rende irrilevanti: ==vanno valutati insieme al resto dell'alimento==, non separati da esso. Più che la singola bottiglia di latte, per la salute conta l'equilibrio complessivo della dieta.
+Gli alimenti si valutano spesso dai macronutrienti, cioè dalla quantità di grassi, proteine e carboidrati. Conta però anche il modo in cui queste sostanze sono organizzate e interagiscono. I grassi saturi non producono necessariamente gli stessi effetti nel latte, nel formaggio o nel burro, perché molto dipende dalla struttura dell'alimento che li contiene. Ciò non li rende irrilevanti: ==vanno valutati insieme al resto dell'alimento==, non separati da esso.

@@ -2,7 +2,7 @@
 id: 9ed137-v8-02-anche-nuclei-leggeri-come-il-litio
 lang: it
 kind: dato
-context: Lo studio di Faraday e Horowitz sul litio-6
+context: Il jet quenching nei nuclei leggeri
 topics:
   - fisica
 subtopics:
@@ -41,4 +41,4 @@ created: 2026-12-15T02:21:04.435Z
 
 # Anche nuclei leggeri come il litio-6 potrebbero mostrare il plasma
 
-Secondo fisici sudafricani e tedeschi, il jet quenching (la perdita di energia dei getti di particelle nel plasma) dovrebbe essere misurabile al Large Hadron Collider (LHC) del CERN anche con nuclei leggerissimi. Le loro previsioni riguardano boro-10, litio-6, elio-4 ed elio-3. Il litio-6 è il più promettente: offrirebbe circa il 70% della sensibilità delle collisioni di ossigeno con meno della metà di protoni e neutroni. Anche l'elio-3 è adatto, perché la disposizione di quark e gluoni (particelle elementari che stanno dentro protoni e neutroni) al suo interno è stata già determinata sperimentalmente. Sorprendentemente l'elio-4, più comune, è il caso peggiore, perché per il suo nucleo più legato la previsione di riferimento è meno certa.
+Secondo fisici sudafricani e tedeschi, il jet quenching (la perdita di energia dei getti di particelle nel plasma di quark e gluoni) dovrebbe essere misurabile al Large Hadron Collider (LHC) del CERN anche con nuclei leggerissimi. Le loro previsioni riguardano boro-10, litio-6, elio-4 ed elio-3. Il litio-6 è il più promettente: offrirebbe circa il 70% della sensibilità delle collisioni di ossigeno con meno della metà di protoni e neutroni. Anche l'elio-3 è adatto, perché la disposizione di quark e gluoni (particelle elementari che stanno dentro protoni e neutroni) al suo interno è stata già determinata sperimentalmente. Sorprendentemente l'elio-4, più comune, è il caso peggiore, perché per il suo nucleo più legato la previsione di riferimento è meno certa.

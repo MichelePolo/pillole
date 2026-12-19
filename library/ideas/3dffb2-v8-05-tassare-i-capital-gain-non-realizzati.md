@@ -21,7 +21,7 @@ quiz:
   a: Con la rateizzazione dell'imposta per i problemi di liquidità e con crediti d'imposta per la tassazione negativa dei capital loss.
 warnings:
   - titolo di 12 parole (avviso oltre 10)
-deep: "Il modello Zucman avrebbe due vantaggi: evita crisi di liquidità dovute a plusvalenze improvvise e molto alte, e gestisce la tassazione negativa dei capital loss (minusvalenze, cioè perdite di valore sui titoli). Per Gronchi anche questi si risolvono: il primo problema con la rateizzazione dell'imposta dovuta, il secondo con crediti d'imposta altrettanto semplici."
+deep: "Il modello Zucman avrebbe due vantaggi: evita crisi di liquidità dovute a plusvalenze improvvise e molto alte, e gestisce la tassazione negativa dei capital loss (minusvalenze, cioè perdite di valore sui titoli). Per Gronchi però sono difficoltà facili da superare: la prima con la rateizzazione dell'imposta dovuta, la seconda con crediti d'imposta altrettanto semplici."
 image_subjects:
   - it:Capital gain
   - it:Riforma Visco
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.621Z
 ---
 
-# Tassare i capital gain non realizzati rende di più della tassa Zucman
+# Tassare i capital gain non realizzati può rendere più della tassa Zucman
 
 Zucman indica i capital gain non realizzati, cioè gli aumenti di valore di un titolo mai venduto, come lo strumento principale con cui i super-ricchi eludono le imposte sul reddito. Sandro Gronchi propone di includerli nella base dell'imposta sostitutiva (imposta con aliquota fissa che sostituisce l'Irpef), come l'Italia aveva tentato con la riforma Visco del 1998, poi abolita a favore del principio di realizzazione, che tassa solo al momento della vendita. In un esempio numerico su un titolo che sale del 7% annuo per vent'anni, con imposta al 26%, ==questo modello dà un gettito leggermente superiore al modello Zucman==.

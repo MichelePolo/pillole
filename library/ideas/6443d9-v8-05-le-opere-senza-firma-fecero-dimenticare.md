@@ -44,4 +44,4 @@ created: 2026-12-16T02:21:19.513Z
 
 # Le opere senza firma fecero dimenticare de Coster
 
-Adam de Coster (c. 1586–1643) fu uno dei caravaggisti (pittori che seguirono lo stile del pittore Caravaggio) di Anversa. Aveva l'abitudine di lasciare molte opere senza firma e senza data, e per questo il suo nome fu in gran parte dimenticato fino alla riscoperta nel Novecento. Oggi la stessa abitudine rende difficile dire con sicurezza quali dipinti siano suoi e quali vadano attribuiti ad altri caravaggisti. Si specializzò quasi solo nella pittura di genere, cioè le scene di vita quotidiana, con una preferenza per i temi musicali.
+Adam de Coster (c. 1586–1643) fu, ad Anversa, uno dei caravaggisti (pittori che seguirono lo stile di Caravaggio). Aveva l'abitudine di lasciare molte opere senza firma e senza data, e per questo il suo nome fu in gran parte dimenticato fino alla riscoperta nel Novecento. Oggi la stessa abitudine rende difficile dire con sicurezza quali dipinti siano suoi e quali vadano attribuiti ad altri caravaggisti. Si specializzò quasi solo nella pittura di genere, cioè le scene di vita quotidiana, con una preferenza per i temi musicali.

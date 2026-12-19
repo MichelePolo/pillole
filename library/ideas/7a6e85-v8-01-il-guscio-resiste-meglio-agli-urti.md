@@ -2,7 +2,7 @@
 id: 7a6e85-v8-01-il-guscio-resiste-meglio-agli-urti
 lang: it
 kind: concetto
-context: Lo studio su Nature sui gusci d'uovo di emù
+context: Uova di emù, lo studio su Nature
 topics:
   - biologia
   - fisica
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.704Z
 ---
 
-# Il guscio resiste meglio agli urti esterni che alla spinta interna
+# La parte calcificata del guscio è più debole da fuori
 
 Secondo uno studio pubblicato su Nature, nel guscio delle uova di emù la parte calcificata è più debole se sollecitata dall'esterno che dall'interno. Il motivo sta nella distribuzione delle tensioni. Dall'esterno si concentrano negli spazi tra i coni mammillari, piccole protuberanze di calcite sul lato interno del guscio: le crepe nascono e si allargano lì, lasciando i coni interi. Dall'interno, invece, le crepe possono attraversare e rompere anche i coni. Ling Li, uno degli autori, parla di un design controintuitivo, perché ci si aspetterebbe più fragilità quando la pressione viene da dentro. ==La direzione della forza decide come si propaga la rottura.==

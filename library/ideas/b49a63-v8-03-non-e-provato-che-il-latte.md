@@ -18,7 +18,7 @@ anchor_check: exact
 quiz:
   q: Perché il maggior contenuto calorico del latte intero non basta a concludere che faccia ingrassare?
   a: Perché i grassi rallentano lo svuotamento dello stomaco e prolungano la sazietà, e gli studi sui consumatori abituali non mostrano una relazione lineare con il peso; non è noto se la compensazione basti.
-deep: "Valutare gli effetti di un singolo alimento sulla salute di una persona è molto difficile, ed è per questo che i dati disponibili non permettono conclusioni in nessuna delle due direzioni. Il meccanismo della sazietà resta un'ipotesi plausibile: la fonte non dice quanto compensi, solo che il tema è aperto."
+deep: "Valutare gli effetti di un singolo alimento sulla salute di una persona è molto difficile, ed è per questo che i dati disponibili non permettono conclusioni in nessuna delle due direzioni. Il meccanismo della sazietà resta un'ipotesi plausibile, non una prova."
 image_subjects:
   - it:Latte
   - en:Whole milk

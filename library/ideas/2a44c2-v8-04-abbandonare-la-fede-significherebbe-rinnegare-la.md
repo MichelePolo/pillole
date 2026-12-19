@@ -2,7 +2,7 @@
 id: 2a44c2-v8-04-abbandonare-la-fede-significherebbe-rinnegare-la
 lang: it
 kind: concetto
-context: Steven Hassan, gli ex membri di Heaven's Gate
+context: Steven Hassan sui custodi di Heaven's Gate
 topics:
   - psicologia
 subtopics:

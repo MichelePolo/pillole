@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché Gustavo Gozzi considera inadeguata la lettura realistica del diritto internazionale?
   a: "Perché ignora la discontinuità del 1945: un ordinamento giuridico, con Norimberga, ha ridefinito la sovranità statale e il rapporto tra potere e legalità."
-deep: Secondo l'articolo, l'idea che per ordinare un mondo in disordine servano visioni imperiali e una regionalizzazione militarizzata del pianeta non svela la dura realtà, ma attacca l'ambizione di contenere l'arbitrio, marginalizzando le armi e puntando sul dialogo. Gozzi, citando Kant, parla di un avvicinamento progressivo all'ideale irraggiungibile della pace.
+deep: Per il recensore Simone Cosimelli, l'idea che per ordinare un mondo in disordine servano visioni imperiali e una regionalizzazione militarizzata del pianeta non svela la dura realtà, ma attacca l'ambizione di contenere l'arbitrio, marginalizzando le armi e puntando sul dialogo. Gozzi, citando Kant, parla di un avvicinamento progressivo all'ideale irraggiungibile della pace.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 image_subjects:

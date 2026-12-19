@@ -2,7 +2,7 @@
 id: 7d7321-v8-01-sfogarsi-colpendo-un-sacco-alimenta-la
 lang: it
 kind: dato
-context: Lo studio del 2002 sul sacco da boxe
+context: L'esperimento del 2002 col sacco da boxe
 topics:
   - psicologia
 subtopics:
@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nell'esperimento del 2002 sul sacco da boxe, che effetto ha avuto lo sfogo fisico sulla rabbia dei partecipanti?
   a: Ha mantenuto o amplificato la rabbia e ha reso i partecipanti più aggressivi subito dopo, rispetto a chi era rimasto seduto.
-deep: "Nell'esperimento il confronto era tra chi colpiva il sacco e chi stava semplicemente seduto per due minuti: il riposo senza fare nulla ha funzionato meglio dello sfogo. Per questo non basta dire che lo sfogo \"non aiuta\": in quel caso ha peggiorato la situazione, rendendo i partecipanti più aggressivi nel comportamento successivo."
+deep: "La catarsi resta popolare perché sul momento dà sollievo. Amy Arthur racconta che suo marito, davanti a piccole irritazioni come un'auto che gli taglia la strada o il meteo imprevedibile, si sfoga a parole finché non si sente meglio, convinto che sia meglio che tenersi tutto dentro. Tra le attività «catartiche» Arthur cita anche prendere a pugni un cuscino o guardare un incontro di wrestling per provare emozioni forti per interposta persona."
 image_subjects:
   - it:Sacco da boxe
   - en:Punching bag
@@ -44,4 +44,4 @@ created: 2026-12-17T02:23:40.845Z
 
 # Sfogarsi colpendo un sacco alimenta la rabbia
 
-L'idea della catarsi, cioè che esprimere la rabbia con un gesto fisico o a parole la faccia sfogare e scaricare, è molto diffusa e dà soddisfazione sul momento. Un esperimento del 2002 l'ha messa alla prova: alcuni partecipanti arrabbiati hanno potuto sfogarsi su un sacco da boxe, altri sono rimasti seduti fermi per due minuti. ==Colpire il sacco ha mantenuto o perfino aumentato la rabbia==, e i partecipanti si sono poi comportati in modo più aggressivo. Lo sfogo fisico, dunque, non dissolve l'irritazione. Si tratta di un singolo studio, ma i suoi risultati sono confermati da una revisione più ampia.
+L'idea della catarsi, cioè che esprimere la rabbia con un gesto fisico o a parole la faccia sfogare e scaricare, è molto diffusa e dà soddisfazione sul momento. Un esperimento del 2002 l'ha messa alla prova: alcuni partecipanti arrabbiati hanno potuto sfogarsi su un sacco da boxe, altri sono rimasti seduti fermi per due minuti. ==Colpire il sacco ha mantenuto o perfino aumentato la rabbia==, e i partecipanti si sono poi comportati in modo più aggressivo. Lo sfogo fisico, dunque, non dissolve l'irritazione. Si tratta di un singolo studio, ma una revisione più ampia, del 2024, conferma che le attività di sfogo non placano la rabbia.

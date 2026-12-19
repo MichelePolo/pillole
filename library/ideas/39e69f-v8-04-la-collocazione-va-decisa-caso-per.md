@@ -2,7 +2,7 @@
 id: 39e69f-v8-04-la-collocazione-va-decisa-caso-per
 lang: it
 kind: metodo
-context: Il CPT e la collocazione delle persone trans
+context: Gli standard del CPT sulle persone trans
 topics:
   - filosofia
 subtopics:

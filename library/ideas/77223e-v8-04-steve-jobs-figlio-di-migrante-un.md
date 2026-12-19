@@ -2,7 +2,7 @@
 id: 77223e-v8-04-steve-jobs-figlio-di-migrante-un
 lang: it
 kind: concetto
-context: Banksy, The Son of a Migrant from Syria a Calais
+context: Banksy, Steve Jobs a Calais
 topics:
   - arte
 subtopics:
@@ -45,4 +45,4 @@ created: 2026-12-19T02:21:11.287Z
 
 # Steve Jobs figlio di migrante, un murale a Calais
 
-Nel 2015, nel campo profughi di Calais detto «la Giungla», Banksy dipinse Steve Jobs con maglione nero, jeans e scarpe da ginnastica, ma con uno zaino sulle spalle e un vecchio computer Apple in mano. Jobs era figlio biologico di un uomo emigrato dalla Siria negli Stati Uniti, poi adottato da una coppia americana. Il murale dice due cose: molte persone famose sono state migranti, e i migranti possono avere valore e integrarsi, perfino eccellere. ==Allo stesso tempo denuncia il trattamento riservato ai migranti nei campi.==
+Nel 2015, nel campo profughi di Calais detto «la Giungla», Banksy dipinse Steve Jobs con maglione nero, jeans e scarpe da ginnastica, ma con uno zaino sulle spalle e un vecchio computer Apple in mano. Jobs, figlio biologico di un uomo emigrato dalla Siria negli Stati Uniti, fu poi adottato da una coppia americana. Il murale dice due cose: molte persone famose sono state migranti, e i migranti possono avere valore e integrarsi, perfino eccellere. ==Allo stesso tempo denuncia il trattamento riservato ai migranti nei campi.==

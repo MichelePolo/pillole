@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché acqua e neodimio hanno lo stesso esponente critico alle rispettive transizioni di fase?
   a: Perché vicino al punto critico contano solo il numero di dimensioni spaziali e la simmetria della proprietà che cambia, e per i due sistemi queste coincidono.
-deep: "Questo fenomeno si chiama universalità delle transizioni di fase (passaggi da uno stato della materia all'altro). Per l'autrice, Natalie Wolchover, era la rima più difficile da liquidare come coincidenza, perché ripete un numero preciso in due sistemi diversi. La spiegazione la rende comprensibile: sistemi molto differenti appartengono alla stessa classe quando dimensioni e simmetria coincidono."
+deep: "Questo fenomeno si chiama universalità delle transizioni di fase (passaggi da uno stato della materia all'altro). Per l'autrice, Natalie Wolchover, era l'analogia tra equazioni più difficile da liquidare come coincidenza, perché ripete un numero preciso in due sistemi diversi. La spiegazione la rende comprensibile: sistemi molto differenti appartengono alla stessa classe quando dimensioni e simmetria coincidono."
 image_subjects:
   - en:Critical point (thermodynamics)
   - en:Critical exponent
@@ -41,4 +41,4 @@ created: 2026-12-19T02:21:11.343Z
 
 # Vicino al punto critico i dettagli microscopici smettono di contare
 
-Al punto critico dell'acqua, dove liquido e gas diventano indistinguibili, la differenza di densità tra le due fasi si annulla con un esponente (numero che descrive come la grandezza varia vicino al punto critico) di circa 0,326419. Lo stesso esponente compare in un blocco di neodimio, un metallo delle terre rare con un solo asse di magnetizzazione, scaldato fino alla temperatura in cui perde il magnetismo. Spiegata dai fisici negli anni Sessanta e Settanta, la coincidenza dipende dal fatto che durante queste transizioni i dettagli microscopici non contano. Il comportamento dipende solo dal numero di dimensioni spaziali e dalla simmetria della proprietà che cambia: ==entrambi i sistemi sono tridimensionali e la loro grandezza può oscillare solo in due versi, su o giù.==
+Al punto critico dell'acqua, dove liquido e gas diventano indistinguibili, la differenza di densità tra le due fasi si annulla con un esponente di circa 0,326419 (un numero che descrive come la grandezza varia vicino al punto critico). Lo stesso esponente compare in un blocco di neodimio, un metallo delle terre rare con un solo asse di magnetizzazione, scaldato fino alla temperatura in cui perde il magnetismo. Spiegata dai fisici negli anni Sessanta e Settanta, la coincidenza dipende dal fatto che durante queste transizioni i dettagli microscopici non contano. Il comportamento dipende solo dal numero di dimensioni spaziali e dalla simmetria della proprietà che cambia: ==entrambi i sistemi sono tridimensionali e la loro grandezza può oscillare solo in due versi, su o giù.==

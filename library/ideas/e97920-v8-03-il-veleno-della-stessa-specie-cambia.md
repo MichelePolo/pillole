@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo i Whitaker, perché un antiveleno può fallire in certe regioni dell'India anche contro la specie giusta?
   a: Perché composizione e quantità del veleno di una stessa specie variano da una regione all'altra, quindi l'antiveleno può essere quasi inefficace dove il veleno è diverso.
-deep: Il problema è grave in India, dove la Million Death Study (un'ampia indagine sulle cause di morte in India) del 2010 stima circa 50.000 morti all'anno per morso di serpente. Tra i serpenti di rilevanza medica ci sono almeno due specie di cobra, quattro di krait e due di vipera. Secondo i Whitaker, mancano dati affidabili sui casi di perdita di arti e altre disabilità gravi.
+deep: Il problema è grave in India, dove la Million Death Study del 2010 (un'ampia indagine sulle cause di morte nel paese) stima circa 50.000 morti all'anno per morso di serpente. Tra i serpenti di rilevanza medica ci sono almeno due specie di cobra, quattro di krait (serpenti asiatici parenti dei cobra) e due di vipera. Secondo i Whitaker, mancano dati affidabili sui casi di perdita di arti e altre disabilità gravi.
 image_subjects:
   - en:Russell's viper
   - it:Vipera di Russell

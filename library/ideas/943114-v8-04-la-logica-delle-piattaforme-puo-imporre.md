@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nella recensione di Federico Di Renzo a Cambiare l'acqua ai fiori, in che modo la logica delle piattaforme avrebbe influito sul film?
   a: "Avrebbe imposto criteri su ganci e distanza tra i picchi narrativi, con troppi momenti di sorpresa ravvicinati: una misura più adatta a una miniserie che a un lungometraggio."
-deep: "Il critico non esclude un'altra ipotesi, più dolorosa: la colpa non sarebbe della piattaforma, accusata troppo facilmente di sprecare materiali narrativi vividi, ma del tempo che anche ai grandi registi impone uno stop. Per Di Renzo Jeunet è al secondo film non all'altezza dopo Bigbug, e Netflix è presente in entrambi."
+deep: "Il critico non esclude un'altra ipotesi, più dolorosa: la colpa non sarebbe della piattaforma, accusata troppo facilmente di sprecare materiali narrativi vividi, ma del tempo che anche ai grandi registi impone uno stop. Per Di Renzo, Jeunet è al secondo film non all'altezza dopo Bigbug (fantascienza del 2022), e Netflix è presente in entrambi."
 image_subjects:
   - it:Il sol dell'avvenire
   - it:Nanni Moretti

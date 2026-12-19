@@ -13,6 +13,7 @@ source:
   id: 3f1b7d10cd8f
   lang: en
   title: "Algorithms interviews: theory vs. practice"
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/algorithms-interviews/
 anchor: Trying to get people to solve algorithms problems on the job by asking algorithms questions in interviews doesn't work.
@@ -20,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Dan Luu, perché i quiz di algoritmi nei colloqui non garantiscono che sul lavoro si risolvano i problemi di efficienza?
   a: Perché le aziende selezionano chi sa risolvere quei problemi, ma incentivano gli sviluppatori a non applicare quel tipo di ragionamento, e le inefficienze restano per anni.
-deep: Luu porta tre casi. Un array ridimensionabile che aggiungeva un numero costante di elementi a ogni ampliamento, invece di ammortizzare (spalmare il costo di ogni ampliamento su molte operazioni) i costi, produceva circa l'1% della pressione sul garbage collector (la gestione automatica della memoria) di tutto il codice JVM (la macchina virtuale di Java) aziendale. Una conversione inutile da long a byte array era la prima fonte di allocazioni. Una configurazione di filtri di Bloom (strutture dati compatte per verificare se un elemento è presente) nel motore di ricerca BitFunnel si risolveva moltiplicando probabilità.
+deep: Luu porta tre casi. Un array ridimensionabile che aggiungeva un numero costante di elementi a ogni ampliamento, invece di ammortizzare i costi, cioè spalmare il costo di ogni ampliamento su molte operazioni, produceva circa l'1% della pressione sul garbage collector (la gestione automatica della memoria) di tutto il codice aziendale per la JVM (la macchina virtuale di Java). Una conversione inutile di coppie di interi lunghi (long) in sequenze di byte era la prima fonte di allocazioni, cioè di richieste di nuova memoria. Una configurazione di filtri di Bloom (strutture dati compatte per verificare se un elemento è presente) in BitFunnel, un indice di ricerca usato da Bing, si risolveva moltiplicando probabilità.
 image_subjects:
   - en:Job interview
   - en:Big O notation

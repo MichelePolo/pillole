@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché un sitar può avere fino a 21 corde se se ne suonano solo sei o sette?
   a: Le altre sono corde simpatiche, che non si pizzicano ma vibrano per risonanza quando suonano quelle principali.
-deep: La corda principale su cui si suona è accordata una quarta giusta sopra la tonica, cioè la nota di riferimento del brano. Da questo punto fermo l'accordatura varia molto da una scuola all'altra, e la fonte sottolinea che la variabilità stilistica è ampia.
+deep: La corda principale su cui si suona è accordata una quarta giusta sopra la tonica, cioè la nota di riferimento del brano (come un fa rispetto a un do). Da questo punto fermo l'accordatura varia molto da una scuola e da un artista all'altro.
 image_subjects:
   - it:Sitar
   - it:Corda simpatica

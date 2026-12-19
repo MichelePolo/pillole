@@ -2,7 +2,7 @@
 id: 91db20-v8-01-senza-metalli-le-prime-stelle-erano
 lang: it
 kind: concetto
-context: Le prime stelle e il raffreddamento delle nubi
+context: Carbonio, ossigeno e le prime stelle
 topics:
   - fisica
 subtopics:
@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché si ritiene che le prime stelle dell'universo fossero più massicce di quelle attuali?
   a: Perché senza carbonio e ossigeno le nubi di gas si raffreddano poco e si frammentano meno, quindi formano soprattutto stelle di grande massa.
-deep: Prima delle stelle la materia ordinaria era fatta quasi solo di idrogeno ed elio. I metalli sono arrivati dopo e sono stati dispersi nello spazio durante l'evoluzione stellare e, per le stelle di grande massa, con le esplosioni di supernova (la morte violenta di una stella massiccia). La teoria prevede una soglia critica di abbondanza, sotto la quale questo effetto si fa sentire.
+deep: Prima delle stelle la materia ordinaria era fatta quasi solo di idrogeno ed elio. I metalli, cioè gli elementi più pesanti, sono arrivati dopo e sono stati dispersi nello spazio durante l'evoluzione stellare e, per le stelle di grande massa, con le esplosioni di supernova (la morte violenta di una stella massiccia). La teoria prevede una soglia critica di abbondanza, sotto la quale questo effetto si fa sentire.
 image_subjects:
   - en:Population III star
   - en:Metallicity

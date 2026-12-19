@@ -13,6 +13,7 @@ source:
   id: 888b11fe7ef8
   lang: en
   title: Randomized trial on gender in Overwatch
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/overwatch-gender/
 anchor: the two arms of the experiment might be different in some way that wasn't randomized
@@ -42,4 +43,4 @@ created: 2026-12-17T02:23:40.887Z
 
 # La randomizzazione non basta se i due gruppi differiscono
 
-Anche in un esperimento randomizzato (in cui i gruppi sono assegnati a caso) i due gruppi possono differire in qualcosa che non è stato assegnato a caso. In Overwatch non si può cambiare nome spesso, quindi Dan Luu ha usato due account, e quello maschile aveva nella modalità competitiva un punteggio di partenza più alto: affrontava giocatori più forti e andava peggio. Col tempo i punteggi si equilibrano, ma la maggior parte delle partite era in modalità veloce e non c'è stato modo. Con l'account femminile Luu ha quindi vinto di più e giocato meglio. Ci si aspetterebbe che chi gioca male riceva più consigli, perciò ==la differenza osservata sarebbe sottostimata==.
+Anche in un esperimento randomizzato (in cui i gruppi sono assegnati a caso) i due gruppi possono differire in qualcosa che non è stato assegnato a caso. In Overwatch non si può cambiare nome spesso, quindi Dan Luu ha usato due account, e quello maschile aveva nella modalità competitiva un punteggio di partenza più alto: affrontava giocatori più forti e andava peggio. Col tempo i punteggi si equilibrano, ma la maggior parte delle partite era in modalità veloce e in quella competitiva non ce n'è stato il tempo. In competitiva, con l'account femminile, Luu ha quindi vinto di più e giocato partite migliori. Ci si aspetterebbe che chi gioca male riceva più consigli, perciò ==la differenza osservata sarebbe sottostimata==.

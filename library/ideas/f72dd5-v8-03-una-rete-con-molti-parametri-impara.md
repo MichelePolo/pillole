@@ -2,7 +2,7 @@
 id: f72dd5-v8-03-una-rete-con-molti-parametri-impara
 lang: it
 kind: dato
-context: I video di moscerini «che giocano a Doom»
+context: Moscerini virtuali che «giocano a Doom»
 topics:
   - ai
   - biologia
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.413Z
 ---
 
-# Una rete con molti parametri impara qualsiasi cablaggio
+# Una rete con molti parametri impara con qualsiasi cablaggio
 
-Molte simulazioni di connettomi inizializzano una rete neurale ricorrente, cioè una rete i cui nodi usano come input i propri valori precedenti, con il cablaggio misurato. La collegano a un corpo virtuale tramite un «decoder», che traduce l'attività in movimento, e poi addestrano tutto con la backpropagation, il metodo che regola i parametri. Il problema è che una rete con abbastanza parametri modificabili impara quasi qualsiasi compito, qualunque sia il cablaggio di partenza. Un connettoma di C. elegans (un piccolo verme), con un decoder da 1.000 parametri, ha imparato a camminare come un moscerino, e lo stesso vale per reti con cablaggio casuale. ==I video di moscerini che giocano a Doom (sparatutto in prima persona) dicono molto sulla backpropagation e quasi nulla sulla biologia.==
+Molte simulazioni di connettomi (mappe dei collegamenti tra neuroni) inizializzano una rete neurale ricorrente, cioè una rete i cui nodi usano come input i propri valori precedenti, con il cablaggio misurato. La collegano a un corpo virtuale tramite un «decoder», che traduce l'attività in movimento, e poi addestrano tutto con la backpropagation, il metodo che regola i parametri. Il problema è che una rete con abbastanza parametri modificabili impara quasi qualsiasi compito, qualunque sia il cablaggio di partenza. Un connettoma di C. elegans (un piccolo verme), con un decoder da 1.000 parametri, ha imparato a camminare come un moscerino, e lo stesso vale per reti con cablaggio casuale. ==Per Ben de Bivort, i video di moscerini che giocano a Doom (sparatutto in prima persona) dicono molto sulla backpropagation e quasi nulla sulla biologia.==

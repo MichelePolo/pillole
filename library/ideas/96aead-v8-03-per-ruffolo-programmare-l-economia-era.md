@@ -21,7 +21,7 @@ anchor_check: near
 quiz:
   q: Che rapporto vedeva Giorgio Ruffolo tra programmazione economica e politica ambientale?
   a: Riteneva che programmare l'economia fosse già di per sé fare politica ambientale, perché le risorse sono un patrimonio condiviso e non oggetto di rapina.
-deep: Secondo l'autore dell'articolo, l'ambientalismo socialista italiano nasce solo in parte dalla contestazione ecologista dei Settanta. Ha una radice fondativa nella cultura della programmazione democratica e nella critica lombardiana del capitalismo della rendita. Ruffolo lavorò in questa direzione con l'economista cattolico Pasquale Saraceno, per ridurre il divario tra Nord e Sud anche tutelando il territorio.
+deep: Ruffolo apparteneva a un gruppo di giovani economisti socialisti, con Giorgio Fuà, Paolo Sylos Labini, Francesco Forte e Luigi Spaventa, che discutevano di programmazione con Lombardi e Antonio Giolitti. Come segretario generale della Programmazione economica al Ministero del Bilancio lavorò con l'economista cattolico Pasquale Saraceno, per ridurre il divario tra Nord e Sud anche tutelando il territorio.
 image_subjects:
   - it:Giorgio Ruffolo
   - en:Giorgio Ruffolo
@@ -33,4 +33,4 @@ created: 2026-12-18T02:21:06.456Z
 
 # Per Ruffolo programmare l'economia era già politica ambientale
 
-Giorgio Ruffolo, economista socialista vicino a Lombardi e poi ministro dell'Ambiente dal 1987 al 1992, scrisse nel Libro dei sogni di aver sempre creduto che fare programmazione significasse già di per sé fare politica ambientale. Il filo rosso del suo impegno era l'idea delle risorse come patrimonio condiviso e non oggetto di rapina. Già nel «Progetto '80» (il rapporto preliminare al secondo programma economico nazionale), elaborato tra il 1968 e il 1969 presso il Ministero del Bilancio, la programmazione economica era integrata con pianificazione territoriale, tutela del paesaggio e protezione delle aree naturali. ==L'ambientalismo socialista italiano ha radici nella programmazione democratica==, non solo nelle contestazioni ecologiste degli anni Settanta.
+Giorgio Ruffolo, economista socialista vicino a Lombardi e poi ministro dell'Ambiente dal 1987 al 1992, scrisse nel Libro dei sogni di aver sempre creduto che fare programmazione significasse già di per sé fare politica ambientale. Il filo rosso del suo impegno era l'idea delle risorse come patrimonio condiviso e non oggetto di rapina. Già nel «Progetto '80» (il rapporto preliminare al secondo programma economico nazionale), elaborato tra il 1968 e il 1969 dall'Ufficio del programma che Ruffolo coordinava al Ministero del Bilancio, la programmazione economica era integrata con pianificazione territoriale, tutela del paesaggio e protezione delle aree naturali. Secondo Francesco Lauria, ==l'ambientalismo socialista italiano ha radici nella programmazione democratica==, non solo nelle contestazioni ecologiste degli anni Settanta.

@@ -2,7 +2,7 @@
 id: 6443d9-v8-02-ter-brugghen-porto-caravaggio-nella-vita
 lang: it
 kind: concetto
-context: Hendrick ter Brugghen, Il concerto (1627)
+context: Hendrick ter Brugghen e i caravaggisti di Utrecht
 topics:
   - arte
 subtopics:
@@ -44,4 +44,4 @@ created: 2026-12-16T02:21:19.511Z
 
 # Ter Brugghen portò Caravaggio nella vita quotidiana
 
-Gli Utrecht Caravaggisti erano un gruppo di pittori olandesi che a Roma studiarono Caravaggio (pittore vissuto a cavallo tra Cinquecento e Seicento) e portarono ciò che avevano imparato nei Paesi Bassi, stabilendosi a Utrecht. Il più noto è Hendrick ter Brugghen (1588–1629), che preferiva la pittura di genere, cioè le scene di vita quotidiana: persone che ridono, bevono e cantano. Nel Concerto, del 1627, un gruppo di musicisti suona i propri strumenti, e la luce e il buio mettono in risalto i lineamenti senza mostrarli del tutto. ====
+I caravaggisti di Utrecht erano un gruppo di pittori olandesi che a Roma studiarono Caravaggio (pittore vissuto a cavallo tra Cinquecento e Seicento) e portarono ciò che avevano imparato nei Paesi Bassi, stabilendosi a Utrecht. Tra i più noti c'è Hendrick ter Brugghen (1588–1629), che preferiva la pittura di genere, cioè le scene di vita quotidiana: persone che ridono, bevono e cantano. Nel Concerto, del 1626 circa, un gruppo di musicisti suona i propri strumenti, e la luce e il buio mettono in risalto i lineamenti senza mostrarli del tutto.

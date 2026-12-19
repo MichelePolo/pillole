@@ -11,6 +11,7 @@ source:
   id: 888b11fe7ef8
   lang: en
   title: Randomized trial on gender in Overwatch
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/overwatch-gender/
 anchor: The model used probability of a comment happening in a game to avoid the problem that Kasumovic et al. ran into
@@ -40,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-17T02:23:40.884Z
 ---
 
-# Contare le partite con commenti evita che un solo giocatore distorca
+# Contare le partite con commenti limita il peso di un solo giocatore
 
-Per confrontare le partite Dan Luu usa la probabilità che in una partita compaia almeno un commento di un certo tipo, non il numero totale di commenti. Così un giocatore che inveisce per tutta la partita non gonfia i conteggi, problema in cui è incappato lo studio di Kasumovic e colleghi, che lo risolsero eliminando i valori anomali (outlier). Contare i giocatori che commentano non basta: i loro comportamenti non sono indipendenti, perché quando uno diventa negativo cresce la probabilità che lo facciano anche altri, e quattro partite con un solo negativo varrebbero quanto una con quattro. ==Un modello più sofisticato aggiungerebbe parametri liberi (quantità che il ricercatore regola a piacere), dove può infiltrarsi il bias.==
+Per confrontare le partite Dan Luu usa la probabilità che in una partita compaia almeno un commento di un certo tipo, non il numero totale di commenti. Così un giocatore che inveisce per tutta la partita non gonfia i conteggi, problema in cui è incappato lo studio di Kasumovic e colleghi, che lo risolsero eliminando i valori anomali (outlier). Contare i giocatori che commentano non basta: i loro comportamenti non sono indipendenti, perché quando uno diventa negativo cresce la probabilità che lo facciano anche altri, e quattro partite con un solo negativo varrebbero quanto una con quattro. ==Un modello più sofisticato aggiungerebbe parametri liberi (quantità che il ricercatore regola a piacere), dove possono infiltrarsi distorsioni.==

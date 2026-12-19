@@ -2,7 +2,7 @@
 id: 3b15f8-v8-01-un-limite-di-rotazione-indicava-che
 lang: it
 kind: concetto
-context: Il limite di rotazione di 2,2 ore
+context: Asteroidi, il limite delle 2,2 ore
 topics:
   - fisica
 subtopics:

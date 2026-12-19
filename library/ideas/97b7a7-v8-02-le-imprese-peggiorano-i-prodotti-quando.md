@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Cory Doctorow, perché le imprese digitali peggiorano i loro prodotti?
   a: Perché lo fanno quando possono, cioè quando vengono meno concorrenza, regole, interoperabilità e potere dei lavoratori.
-deep: Per Doctorow le barriere sono cadute una dopo l'altra, dall'antitrust (le norme contro i monopoli) addomesticato dall'amministrazione Carter alla sezione 1201 del Digital Millennium Copyright Act, la norma statunitense del 1998 che rende reato modificare un dispositivo che si possiede. Lo sviluppatore Jay Freeman l'ha ribattezzata «reato di oltraggio al modello aziendale». La cura è ripristinare le quattro forze.
+deep: Per Doctorow le barriere sono cadute una dopo l'altra, dall'antitrust (le norme contro i monopoli) addomesticato a partire dall'amministrazione Carter alla sezione 1201 del Digital Millennium Copyright Act, la norma statunitense del 1998 che rende reato modificare un dispositivo che si possiede. Lo sviluppatore Jay Freeman l'ha ribattezzata «reato di oltraggio al modello aziendale». La cura è ripristinare le quattro forze.
 image_subjects:
   - en:Cory Doctorow
   - en:Enshittification
@@ -45,4 +45,4 @@ created: 2026-12-16T00:35:20.729Z
 
 # Le imprese peggiorano i prodotti quando possono
 
-Cory Doctorow scarta spiegazioni come la fine dei tassi di interesse a zero o il tramonto dei fondatori visionari. Sostiene che le imprese peggiorano i prodotti quando vengono meno quattro forze che le frenano: la concorrenza, la regolamentazione, l'interoperabilità (la possibilità di aggirare un blocco con un adblocker, una cartuccia compatibile o un'app di terze parti) e il potere dei lavoratori del settore. L'immagine è una leva con scritto «enshittification», che i dirigenti hanno sempre tirato con tutte le forze: bloccata per decenni da quei vincoli, una volta rimossi è bastato sfiorarla. ==Gli stessi uomini, con gli stessi difetti, ottengono oggi risultati peggiori.==
+Cory Doctorow scarta spiegazioni come la fine dei tassi di interesse a zero o il tramonto dei fondatori visionari. Sostiene che le imprese peggiorano i prodotti quando vengono meno quattro forze che le frenano: la concorrenza, la regolamentazione, l'interoperabilità (la possibilità di aggirare un blocco con un adblocker (un programma che blocca la pubblicità), una cartuccia compatibile o un'app di terze parti) e il potere dei lavoratori del settore. L'immagine è una leva con scritto «enshittification», il suo termine per il degrado delle piattaforme. I dirigenti l'hanno sempre tirata con tutte le forze: bloccata per decenni da quei vincoli, una volta rimossi è bastato sfiorarla. ==Gli stessi uomini, con gli stessi difetti, ottengono oggi risultati peggiori.==

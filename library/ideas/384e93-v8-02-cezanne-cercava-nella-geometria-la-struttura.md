@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Perché Cézanne invitava a trattare la natura con cilindro, sfera e cono?
   a: Per cogliere la consistenza e la struttura interna degli oggetti, andando oltre la somiglianza immediata e l'impressione istantanea.
-deep: "Alla retrospettiva postuma del 1907 Braque e Picasso videro nella costruzione geometrica di Cézanne una via per superare la somiglianza immediata e cogliere la struttura del dato naturale: da qui il cubismo (movimento pittorico che scompone gli oggetti in forme geometriche). Picasso lo definì «il padre di tutti noi». Nelle Grandi bagnanti i corpi si fondono col paesaggio e acquistano volume attraverso i rapporti cromatici, non attraverso contorni prestabiliti."
+deep: "Alla retrospettiva postuma del 1907 Braque e Picasso videro nella costruzione geometrica di Cézanne una via per superare la somiglianza immediata e cogliere la struttura del dato naturale: da qui il cubismo (movimento pittorico che scompone gli oggetti in forme geometriche). Picasso definì Cézanne «il padre di tutti noi». Nelle Grandi bagnanti i corpi si fondono col paesaggio e acquistano volume attraverso i rapporti cromatici, non attraverso contorni prestabiliti."
 image_subjects:
   - it:Paul Cézanne
   - en:Paul Cézanne

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Gustavo Gozzi, come si conciliavano in John Locke i diritti naturali e l'espropriazione delle terre extraeuropee?
   a: Il diritto al possesso dipendeva dall'efficienza nell'accrescere la ricchezza, perciò l'espropriazione dei nativi fu presentata come un servizio al bene comune contro lo spreco.
-deep: "Locke non visse questa contraddizione come un'anomalia o una stortura: per Gozzi essa emerge con nitidezza già nella sua prosa, nel Seicento. Il nodo è il criterio dell'efficienza produttiva, che rendeva la terra dei nativi americani qualcosa di improduttivo, sprecato e quindi legittimamente sottraibile. L'universalismo fu criticato anche dall'interno dell'Occidente, ma nacque con questo limite."
+deep: "Locke non visse questa contraddizione come un'anomalia o una stortura: per Gozzi essa emerge con nitidezza già nella sua prosa, nel Seicento. È l'aporia (una contraddizione senza via d'uscita) di «una grande civiltà del diritto e dei diritti» che per secoli ha negato quegli stessi diritti alle culture non occidentali, soprattutto in Asia, Africa e America Latina. La contestazione di questo primato, con la spinta all'uguaglianza tra i popoli, è diventata una delle forze motrici del mutamento globale."
 image_subjects:
   - it:John Locke
   - en:John Locke

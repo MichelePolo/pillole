@@ -2,7 +2,7 @@
 id: b49a63-v8-01-la-scrematura-toglie-piu-del-solo
 lang: it
 kind: dato
-context: Il latte intero e la membrana dei globuli di grasso
+context: Latte scremato e globuli di grasso
 topics:
   - biologia
 subtopics:
@@ -42,4 +42,4 @@ created: 2026-12-15T02:21:04.447Z
 
 # La scrematura toglie più del solo grasso
 
-Il latte intero, parzialmente scremato e scremato differiscono per il contenuto di grasso: almeno il 3,5 per cento nell'intero, tra l'1,5 e l'1,8 nel parzialmente scremato, al massimo lo 0,5 nello scremato (regole dell'Unione Europea). Proteine, lattosio e calcio restano pressoché invariati, perciò si pensava che la differenza fosse trascurabile. Alcuni studi segnalano però che nel latte scremato sono meno presenti i fosfolipidi e gli sfingolipidi, lipidi che compongono la membrana attorno ai globuli di grasso. ==La scrematura rimuove anche sostanze legate alla componente grassa.== Si tratta però di risultati preliminari.
+Il latte intero, parzialmente scremato e scremato differiscono per il contenuto di grasso: almeno il 3,5 per cento nell'intero, tra l'1,5 e l'1,8 nel parzialmente scremato, al massimo lo 0,5 nello scremato (regole dell'Unione Europea). Proteine, lattosio e calcio restano pressoché invariati, perciò si pensava che la differenza fosse trascurabile. Alcuni studi segnalano però che nel latte scremato sono meno presenti i fosfolipidi e gli sfingolipidi, lipidi che compongono la membrana attorno ai globuli di grasso. ==La scrematura rimuove anche sostanze legate alla componente grassa.== I loro possibili effetti sulla salute, però, sono ancora oggetto di studi preliminari.

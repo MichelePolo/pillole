@@ -32,4 +32,4 @@ created: 2026-12-17T02:23:40.903Z
 
 # Pascoal scriveva la musica con giocosa invenzione
 
-Nei manoscritti del Calendário do Som la notazione stessa rivela un approccio giocoso. Per indicare i ritornelli, cioè le parti da ripetere, Hermeto Pascoal disegnava degli uccelli invece dei consueti segni. Usava poi un sistema di scrittura degli accordi inventato da lui. Il pianista Uaná Barreto, che ne studia le pagine, le considera scoperte affascinanti, insieme ai percorsi tortuosi e inattesi dell'armonia (il modo in cui gli accordi si susseguono). ====
+Nei manoscritti del Calendário do Som la notazione stessa rivela un approccio giocoso. Per indicare i ritornelli, cioè le parti da ripetere, Hermeto Pascoal disegnava degli uccelli invece dei consueti segni. Usava poi un sistema di scrittura degli accordi inventato da lui. Il pianista Uaná Barreto, che ne studia le pagine, considera queste trovate scoperte affascinanti, insieme ai percorsi tortuosi e inattesi dell'armonia (il modo in cui gli accordi si susseguono).

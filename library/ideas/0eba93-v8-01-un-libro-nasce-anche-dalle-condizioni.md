@@ -2,7 +2,7 @@
 id: 0eba93-v8-01-un-libro-nasce-anche-dalle-condizioni
 lang: it
 kind: concetto
-context: Roberto Gerace, la rubrica Le opere e i giorni
+context: Roberto Gerace, «Le opere e i giorni»
 topics:
   - letteratura
 subtopics:
@@ -42,4 +42,4 @@ created: 2026-12-17T02:23:40.961Z
 
 # Un libro nasce anche dalle condizioni materiali
 
-Nella rubrica Le opere e i giorni, che riprende il titolo del poema di Esiodo sul lavoro dei campi, Roberto Gerace guarda alla scrittura come a un lavoro: ore, pause, ripetizioni, tempi morti, strumenti, spese, sacrifici. Il suo interesse non è l'ispirazione ma l'infrastruttura, cioè ciò che nei libri non si vede e che ne permette l'esistenza: tempo, spazio, energie, denaro. Non chiede come si scrive un romanzo, ma quando e in quali condizioni. ==Ogni opera d'ingegno è anche il 730 che l'ha resa possibile==, cioè la dichiarazione dei redditi di chi l'ha scritta.
+Nella rubrica Le opere e i giorni, che riprende il titolo del poema di Esiodo sul lavoro dei campi, Roberto Gerace guarda alla scrittura come a un lavoro: ore, pause, ripetizioni, tempi morti, strumenti, spese, sacrifici. Gli interessa l'ispirazione, ma soprattutto l'infrastruttura, cioè ciò che nei libri non si vede e che ne permette l'esistenza: tempo, spazio, energie, denaro. Non chiede come si scrive un romanzo, ma quando e in quali condizioni. ==Ogni opera d'ingegno è anche il 730 che l'ha resa possibile==, cioè la dichiarazione dei redditi di chi l'ha scritta.

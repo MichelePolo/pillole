@@ -7,7 +7,6 @@ topics:
   - arte
 subtopics:
   - pittura-scultura
-  - storia-della-musica
 source:
   id: 384e93e51c97
   lang: it

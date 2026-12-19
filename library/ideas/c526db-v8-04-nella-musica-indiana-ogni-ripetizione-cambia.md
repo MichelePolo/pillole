@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Nella musica indiana del programma di Shujaat Khan, in che senso la ripetizione non è una ripetizione vera e propria?
   a: A ogni ritorno dello stesso materiale melodico compaiono nuovi abbellimenti o un diverso accento ritmico.
-deep: Nel concerto descritto, il sitar di Shujaat Khan è accompagnato da due tabla (coppia di tamburi a mano) e da un mridangam (tamburo a due pelli). Il mridangam è tradizionalmente legato alla musica carnatica, del Sud dell'India, e il suo inserimento in un contesto hindustani, del Nord, rende interessante l'unione tra tradizioni percussive diverse.
+deep: Nel concerto del 23 maggio 2026 alla Pierre Boulez Saal di Berlino, il sitar di Shujaat Khan è accompagnato da due tabla (coppia di tamburi a mano) e da un mridangam (tamburo a due pelli). Il mridangam è tradizionalmente legato alla musica carnatica, del Sud dell'India, e il suo inserimento in un contesto hindustani, del Nord, rende interessante l'unione tra tradizioni percussive diverse.
 image_subjects:
   - it:Musica classica indiana
   - it:Raga
@@ -42,4 +42,4 @@ created: 2026-12-16T02:21:19.509Z
 
 # Nella musica indiana ogni ripetizione cambia qualcosa
 
-Per l'orecchio occidentale, nota Georg Predota, l'aspetto più affascinante di questo programma è che un intero universo musicale nasce da poche idee melodiche. La ripetizione, però, non è ripetizione nel senso convenzionale: a ogni ritorno dello stesso materiale compaiono nuovi abbellimenti, cioè piccole figure decorative attorno alle note, oppure un diverso accento ritmico. ==Le stesse idee melodiche tornano ogni volta trasformate.== Chi ascolta può così seguire come un nucleo ristretto di note venga variato di continuo, invece di aspettarsi nuovi temi.
+Per l'orecchio occidentale, nota Georg Predota, l'aspetto più affascinante del concerto di Shujaat Khan a Berlino è che un intero universo musicale nasce da poche idee melodiche. La ripetizione, però, non è ripetizione nel senso convenzionale: a ogni ritorno dello stesso materiale compaiono nuovi abbellimenti, cioè piccole figure decorative attorno alle note, oppure un diverso accento ritmico. ==Le stesse idee melodiche tornano ogni volta trasformate.==

@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.448Z
 ---
 
-# Il latte scremato nacque contro i grassi saturi
+# Il latte scremato si diffuse contro i grassi saturi
 
 Nella seconda metà del Novecento divenne chiaro che i grassi saturi, presenti naturalmente nel latte, possono far aumentare il colesterolo LDL (quello “cattivo”), che in concentrazioni elevate contribuisce al rischio di malattie cardiovascolari. Le raccomandazioni nutrizionali indicarono di ridurne il consumo, e il latte scremato, come altri prodotti a basso contenuto di grassi saturi, si diffuse nei supermercati come alternativa più sana. Era una scelta utile per chi voleva ridurre calorie o grassi saturi. ==Ma non era necessariamente la scelta migliore per tutti.==

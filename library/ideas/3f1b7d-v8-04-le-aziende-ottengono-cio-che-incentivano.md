@@ -13,6 +13,7 @@ source:
   id: 3f1b7d10cd8f
   lang: en
   title: "Algorithms interviews: theory vs. practice"
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/algorithms-interviews/
 anchor: But, on average, companies get what they incentivize.
@@ -43,4 +44,4 @@ created: 2026-12-16T00:35:20.758Z
 
 # Le aziende ottengono ciò che incentivano, anche sulla formazione
 
-Secondo Dan Luu, anche la formazione interna è sottoincentivata. Se nessuno è premiato per cercare risparmi di efficienza, gli sviluppatori non hanno esperienza e la cosa sembra più difficile di quanto sia: così non si accorgono che una giornata di lavoro può rendere circa 1 milione di dollari l'anno. Scrivere materiali formativi è la soluzione, ma è ancora più difficile ottenerne riconoscimento. Luu ha scritto un tutorial di 4500 parole su profilatori (strumenti che misurano dove un programma spende tempo), regolazione del garbage collector (la gestione automatica della memoria) e strumenti per trovare inefficienze: ==pesa come
+Secondo Dan Luu, anche la formazione interna è sottoincentivata. Se nessuno è premiato per cercare risparmi di efficienza, gli sviluppatori non hanno esperienza e la cosa sembra più difficile di quanto sia: così non si accorgono che una giornata di lavoro può rendere circa 1 milione di dollari l'anno. Scrivere materiali formativi è una soluzione, ma è ancora più difficile ottenerne riconoscimento. Luu ha scritto un tutorial di 4500 parole su profilatori (strumenti che misurano dove un programma spende tempo), regolazione del garbage collector (la gestione automatica della memoria) e strumenti per trovare inefficienze: ==nelle valutazioni conta al massimo come un piccolo «credito extra»==.

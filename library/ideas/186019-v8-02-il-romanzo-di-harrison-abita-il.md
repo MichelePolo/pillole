@@ -44,4 +44,4 @@ created: 2026-12-19T02:21:11.363Z
 
 # Il romanzo di Harrison abita il tempo di mezzo
 
-Nel romanzo The End of Everything di M. John Harrison, che ripete la frase «il mondo è finito, ben presto un altro sarà con noi», la storia si svolge in-between, in una terra di nessuno temporale. Secondo Carlo Pagetti, le vecchie strutture cognitive e le abitudini consolidate si sono dissolte, ma non si sono ancora rapprese in una nuova forma di esistenza, intesa sia come nuovo corpo sia come nuova percezione del reale. Gli alieni sono arrivati a Londra e il Paese è separato da un'Europa diventata «continente perduto». ====
+Nel romanzo The End of Everything di M. John Harrison, che ripete la frase «il mondo è finito, ben presto un altro sarà con noi», la storia si svolge in-between, in una terra di nessuno temporale. Secondo Carlo Pagetti, ==le vecchie strutture cognitive e le abitudini consolidate si sono dissolte, ma non si sono ancora rapprese in una nuova forma di esistenza==, intesa sia come nuovo corpo sia come nuova percezione del reale. Gli alieni sono arrivati a Londra e il Paese è separato da un'Europa diventata «continente perduto».

@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Perché per Riccardo Lombardi la crescita del PIL non bastava a misurare il progresso?
   a: "Perché la crescita non coincide necessariamente con il progresso sociale: la produzione va valutata anche per i costi collettivi e la qualità della vita."
-deep: "Questa impostazione si legò alla sua battaglia per una nuova legge urbanistica, sostenuta insieme al progetto del ministro democristiano Fiorentino Sullo, contro rendita fondiaria (guadagni dalla sola proprietà del suolo) e speculazione edilizia. Il territorio diventava così un bene su cui si esercita una responsabilità pubblica, non una merce disponibile senza limiti: per l'autore, un'anticipazione di una concezione ecologica della politica."
+deep: "Questa impostazione si legò alla sua battaglia per una nuova legge urbanistica, in cui sostenne anche il progetto di riforma del ministro democristiano Fiorentino Sullo, contro rendita fondiaria (guadagni dalla sola proprietà del suolo) e speculazione edilizia. Il territorio diventava così un bene su cui si esercita una responsabilità pubblica, non una merce disponibile senza limiti: per Francesco Lauria, un'anticipazione di una concezione ecologica della politica."
 image_subjects:
   - it:Riccardo Lombardi
   - en:Riccardo Lombardi

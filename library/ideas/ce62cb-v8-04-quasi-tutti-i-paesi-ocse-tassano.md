@@ -11,7 +11,7 @@ source:
   id: ce62cb0e13c0
   lang: it
   title: "Plusvalenze sulle seconde case: un'esenzione fiscale da rivedere | A. Balestrino e S. Castriota"
-  author: Alessandro Balestrino
+  author: Alessandro Balestrino, Stefano Castriota
   site: Lavoce.info
   url: https://lavoce.info/archives/116762/plusvalenze-sulle-seconde-case-unesenzione-fiscale-da-rivedere/
 anchor: Su 38 paesi considerati dall’Ocse, 33 applicano imposte sulle plusvalenze derivanti dalla compravendita di immobili secondari
@@ -43,4 +43,4 @@ created: 2026-12-18T02:21:06.482Z
 
 # Quasi tutti i paesi Ocse tassano le plusvalenze sulle seconde case
 
-Secondo l'articolo di Balestrino e Castriota, su 38 paesi dell'Ocse (Organizzazione per la cooperazione e lo sviluppo economico) 33 applicano imposte sulle plusvalenze della vendita di immobili secondari, e nove prevedono esenzioni totali legate a requisiti temporali: l'Italia è tra questi, con un termine di cinque anni. In Francia il prelievo ordinario iniziale è del 36,2 per cento, prima degli abbattimenti (riduzioni progressive della base su cui si calcola l'imposta), e l'esenzione totale dall'imposta sul reddito arriva solo dopo 22 anni. In Germania i guadagni sono imponibili se la vendita avviene entro 10 anni dall'acquisto (Spekulationsfrist), il doppio del termine italiano. ==L'Italia è fra i paesi più generosi verso le plusvalenze immobiliari da investimento.==
+Secondo Balestrino e Castriota, su 38 paesi dell'Ocse (Organizzazione per la cooperazione e lo sviluppo economico) 33 applicano imposte sulle plusvalenze della vendita di immobili secondari, e nove prevedono esenzioni totali legate a requisiti temporali: l'Italia è tra questi, con un termine di cinque anni. In Francia il prelievo ordinario iniziale è del 36,2 per cento, prima degli abbattimenti (riduzioni progressive della base su cui si calcola l'imposta), e l'esenzione totale dall'imposta sul reddito arriva solo dopo 22 anni. In Germania i guadagni sono imponibili se la vendita avviene entro 10 anni dall'acquisto (Spekulationsfrist, letteralmente «termine di speculazione»), il doppio del termine italiano. ==L'Italia è fra i paesi più generosi verso le plusvalenze immobiliari da investimento.==
