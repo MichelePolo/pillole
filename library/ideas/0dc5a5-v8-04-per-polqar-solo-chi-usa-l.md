@@ -20,7 +20,7 @@ anchor_check: exact
 quiz:
   q: Secondo Polqar, chi possiede davvero la libertà di scelta e quale paradosso ne deriva?
   a: Solo gli intellettuali, che attuano l'intelletto; ma se seguono sempre la ragione sono guidati da essa, quindi la loro libertà non è incondizionata.
-deep: "Per sostenere la tesi Polqar cita il Talmud (la raccolta di discussioni giuridiche dei rabbini) (Shabbat 156a): «Israele non è soggetto al fato». Il suo argomento è che l'anima razionale, da cui nascono desiderio e volontà, è separata dalla materia e simile agli agenti superiori, quindi un corpo materiale non può agirvi. Secondo Haliva, Polqar riterrebbe comunque che seguire l'intelletto porti a decisioni razionali, il modo giusto di vivere."
+deep: "Per sostenere la tesi Polqar cita il Talmud (la raccolta di discussioni giuridiche dei rabbini, Shabbat 156a): «Israele non è soggetto al fato». Il suo argomento è che l'anima razionale, da cui nascono desiderio e volontà, è separata dalla materia e simile agli agenti superiori, quindi un corpo materiale non può agirvi. Secondo Haliva, Polqar riterrebbe comunque che seguire l'intelletto porti a decisioni razionali, il modo giusto di vivere."
 image_subjects:
   - it:Libero arbitrio
   - en:Free will
@@ -45,4 +45,4 @@ created: 2026-12-21T02:20:29.057Z
 
 # Per Polqar solo chi usa l'intelletto è libero
 
-Polqar non attribuisce la libertà di scelta a tutti gli uomini. Chi non attua il proprio intelletto non si distingue da un animale che agisce per puro istinto: la maggior parte degli esseri umani, schiavi dei propri desideri, ne è privata. Libera è solo la minoranza che chiama «Israele», cioè gli intellettuali, che usano la parte non materiale dell'anima per conoscere Dio. Racheli Haliva nota però un paradosso: se questi seguono sempre la ragione, sono guidati da essa come gli intelletti separati (intelligenze immateriali, senza corpo) e non scelgono davvero. Vivere secondo l'intelletto non garantisce quindi una libertà incondizionata.
+Polqar non attribuisce la libertà di scelta a tutti gli uomini. Chi non attua il proprio intelletto non si distingue da un animale che agisce per puro istinto: la maggior parte degli esseri umani, schiavi dei propri desideri, ne è privata. Libera è solo la minoranza che chiama «Israele», cioè gli intellettuali, che usano la parte non materiale dell'anima per conoscere Dio. Racheli Haliva nota però un paradosso: ==se questi seguono sempre la ragione, sono guidati da essa== come gli intelletti separati (intelligenze immateriali, senza corpo) e non scelgono davvero. Vivere secondo l'intelletto non garantisce quindi una libertà incondizionata.

@@ -12,6 +12,7 @@ source:
   id: 798f7e5411a1
   lang: en
   title: How out of date are Android devices?
+  author: Dan Luu
   site: danluu.com
   url: https://danluu.com/android-updates/
 anchor: That data shows marketshare of devices that have visited in the Play Store in the last 7 days.
@@ -38,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.068Z
 ---
 
-# I dati sulle versioni di Android sottostimano l'obsolescenza
+# Quali telefoni sfuggivano alle statistiche di Android?
 
-Secondo l'articolo di Dan Luu, le statistiche pubbliche di Google fanno sembrare i dispositivi Android più aggiornati di quanto siano. Sono raggruppate per versione dell'API (l'interfaccia con cui le app parlano al sistema): finché non esce una nuova versione maggiore, un dispositivo conta come aggiornato, anche se non riceve gli aggiornamenti intermedi, e questo vale forse per la maggior parte dei dispositivi. Inoltre i dati vengono dal Play Store e comprendono solo i dispositivi che lo hanno visitato negli ultimi 7 giorni. ==È ragionevole che chi lo visita sia più aggiornato di chi non lo fa==, come i dispositivi mobili usati al posto dei terminali di cassa.
+Nel 2017 Dan Luu osservò che le statistiche di Google sulla diffusione delle versioni di Android contavano soltanto i dispositivi che avevano visitato il Play Store nei sette giorni precedenti. Un telefono usato come terminale di cassa poteva funzionare ogni giorno senza aprire il negozio. Se quei dispositivi ricevevano meno aggiornamenti, ==il campione faceva apparire più aggiornato il parco di telefoni==. Inoltre i dati raggruppavano i dispositivi per versione principale: due telefoni nella stessa categoria potevano avere aggiornamenti intermedi diversi.

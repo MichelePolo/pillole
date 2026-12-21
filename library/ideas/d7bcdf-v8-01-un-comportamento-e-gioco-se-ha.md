@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.107Z
 ---
 
-# Un comportamento è gioco se ha cinque caratteristiche
+# Cinque indizi per riconoscere il gioco negli animali
 
 Definire il gioco negli animali è difficile, perché prende forme diversissime. Secondo una delle definizioni più usate, proposta dallo psicologo Gordon Burghardt circa vent'anni fa, un comportamento è ludico se possiede cinque caratteristiche. Non è funzionale: si gioca per giocare, non per ottenere uno scopo preciso in quel momento. È volontario. Avviene in condizioni di benessere fisico e psicologico. È esagerato. Infine consiste in azioni ripetute ma non stereotipate, cioè non rigide e sempre uguali. ==Il gioco si riconosce da come è fatto, non dallo scopo che persegue.==

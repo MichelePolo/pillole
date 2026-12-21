@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.087Z
 ---
 
-# Nei pastori di Lotto si riconoscono i committenti
+# I pastori di Lotto potrebbero ritrarre i committenti
 
-Nell'Adorazione dei pastori, dipinta da Lorenzo Lotto nel 1530, i due pastori a destra hanno volti molto simili, come di fratelli o cugini, e tratti così individuali da sembrare ritratti. Era il genere in cui Lotto era famoso. Per questo si ipotizza che siano i committenti (chi commissiona e paga l'opera) del dipinto, inseriti con ingegno nella scena sacra. Se è vero, la loro condizione sociale si legge nei dettagli: barbe curate e una camicia bianca e nitida, con le maniche pulite. ==Sono troppo realistici e individuali per essere pastori generici.== La loro identità resta però un'ipotesi.
+Nell'Adorazione dei pastori, dipinta da Lorenzo Lotto nel 1530, i due pastori a destra hanno volti molto simili, come di fratelli o cugini, e tratti così individuali da sembrare ritratti. Era il genere in cui Lotto era famoso. Per questo si ipotizza che siano i committenti (chi commissiona e paga l'opera) del dipinto, inseriti con ingegno nella scena sacra. Se è vero, la loro condizione sociale si legge nei dettagli: barbe curate e una camicia bianca e nitida, con le maniche pulite. ==L’individualità dei volti suggerisce un ritratto, ma non basta a identificare i due uomini.==

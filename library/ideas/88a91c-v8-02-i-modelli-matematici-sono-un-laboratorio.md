@@ -26,17 +26,7 @@ image_subjects:
   - it:Modello matematico
   - en:Mathematical model
   - it:Dinamica di popolazione
-image:
-  key: 6600d2aba36795d49c5decbb.webp
-  w: 800
-  h: 597
-  credit: G YassineMrabet Talk ✉
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Maxwell%27sEquations.svg
-  article: it:Modello matematico
-  subject: Equazioni di Maxwell in forma differenziale
-  bg: "#ffffff"
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:28.972Z

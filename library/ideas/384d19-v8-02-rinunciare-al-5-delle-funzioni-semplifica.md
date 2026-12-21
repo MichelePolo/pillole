@@ -11,6 +11,7 @@ source:
   id: 384d1914ba7f
   lang: en
   title: The mythical 10x programmer
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/112
 anchor: by providing just best-effort ordering for the messages, all the other aspects of the project could be substantially improved
@@ -28,6 +29,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.075Z
 ---
 
-# Rinunciare al 5% delle funzioni semplifica il resto
+# Disque semplifica le code rinunciando all’ordine garantito
 
 Secondo antirez la complessità di un progetto nasce spesso dal rifiuto di ammettere che un obiettivo non fondamentale pesa moltissimo sul progetto, o ostacola uno più importante. Bisogna riconoscere le parti in cui sforzo e vantaggio non sono proporzionati e sacrificarle. Progettando Disque, un message broker (un sistema che smista messaggi tra programmi), antirez capì che garantire solo un ordinamento dei messaggi "best effort", cioè fatto al meglio senza promesse rigide, permetteva di migliorare molto tutto il resto. ==Rinunciare a una funzione secondaria rende più semplice la parte che conta.==

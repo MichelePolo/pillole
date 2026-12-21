@@ -26,19 +26,7 @@ image_subjects:
   - it:Metastasi
   - en:Metastasis
   - it:Equazione di trasporto
-image:
-  key: 75ac02eac218eae1e5802b6c.webp
-  w: 400
-  h: 636
-  credit: Emmanuelm di Wikipedia in inglese
-  license: CC BY 3.0
-  page: https://commons.wikimedia.org/wiki/File:Bone_metastasis.jpg
-  article: it:Metastasi
-  subject: Metastasi ossea nell'omero
-  focus:
-    x: 0.52
-    y: 0.45
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:28.974Z

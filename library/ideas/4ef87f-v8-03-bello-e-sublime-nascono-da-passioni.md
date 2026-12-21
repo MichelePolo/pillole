@@ -2,7 +2,7 @@
 id: 4ef87f-v8-03-bello-e-sublime-nascono-da-passioni
 lang: it
 kind: concetto
-context: Edmund Burke, Inchiesta sul sublime e il bello (1757)
+context: "Edmund Burke, bello e sublime"
 topics:
   - filosofia
 subtopics:
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.100Z
 ---
 
-# Bello e sublime nascono da passioni opposte
+# Per Burke il bello e il sublime nascono da passioni diverse
 
 Nell'Inchiesta sul sublime e il bello (1757) Edmund Burke divide le passioni in due classi: quelle legate alla società, che ruotano attorno al piacere, e quelle legate all'autoconservazione (istinto di difesa della propria vita), che ruotano attorno al dolore. Il bello suscita l'amore, passione sociale desiderabile. Il sublime suscita lo stupore, passione di autoconservazione che nasce quando un pericolo minaccia ma da una distanza relativamente sicura. Perciò i loro fondamenti sono opposti: il bello tende al piccolo, al liscio, al delicato, al chiaro; il sublime al grande, all'uniforme, al potente, all'oscuro. ==Riunirli nello stesso oggetto indebolisce l'uno o l'altro.==

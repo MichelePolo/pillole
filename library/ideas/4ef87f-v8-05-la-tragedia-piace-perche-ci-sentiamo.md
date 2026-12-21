@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.103Z
 ---
 
-# La tragedia piace perché ci sentiamo al sicuro
+# Per Addison la tragedia piace anche perché siamo al sicuro
 
 Joseph Addison (scrittore inglese), negli articoli sui piaceri dell'immaginazione apparsi sullo Spectator (rivista londinese) nel 1712, affronta un problema: se amiamo le rappresentazioni di ciò che è gradevole, perché ci attirano le tragedie? La sua risposta è il contrasto. Davanti a una rappresentazione spaventosa sappiamo che ciò che vediamo è insieme terribile e innocuo, e il piacere nasce dal paragone con la nostra situazione, comparativamente piacevole. ==Più l'oggetto appare orribile, maggiore è il piacere che ci dà il senso della nostra sicurezza.==

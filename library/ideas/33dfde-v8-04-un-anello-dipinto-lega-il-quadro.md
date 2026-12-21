@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.088Z
 ---
 
-# Un anello dipinto lega il quadro a Perugia
+# L’anello di Lotto suggerisce un legame con Perugia
 
 Nell'Adorazione dei pastori di Lorenzo Lotto c'è un dettaglio minuscolo: un anello sulla mano della Vergine. Molti storici dell'arte lo collegano al Santo Anello, una reliquia (oggetto sacro venerato dai fedeli) conservata nella cattedrale di Perugia. Da questo legame visivo si deduce che il dipinto sia stato realizzato per quella cattedrale. Si può anche supporre che i due pastori-committenti (chi commissiona e paga l'opera) l'abbiano fatto collocare lì. ==Un particolare quasi invisibile può indicare la destinazione di un'opera.== Resta comunque una teoria, plausibile ma non dimostrata.

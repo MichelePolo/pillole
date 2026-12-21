@@ -5142,3 +5142,74 @@
 {"id":"ba8e8b-v8-03-i-deliri-della-mente-portano-il","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Il trauma si esprime con le immagini della sua epoca»: Ripete la tesi di «Il trauma si esprime con le immagini della sua epoca» che deliri e illusioni portano il segno della propria epoca e dei suoi strumenti; l'aggiunta sull'etica di cura che cambia nel tempo è un'osservazione accessoria e non cambia l'affermazione centrale.","by":"auto","duplicate_of":"ac8c98-v3-02-il-trauma-si-esprime-con-le","at":"2026-12-20T02:21:52.417Z"}
 {"id":"89b660-v8-02-la-crittografia-post-quantistica-si-prepara","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «La crittografia post-quantistica gira su computer ordinari»: Ripete l'affermazione di «La crittografia post-quantistica gira su computer ordinari» che la crittografia post-quantistica gira su computer ordinari, con gli stessi standard NIST del 2024 e ML-KEM e ML-DSA; aggiunge solo la motivazione del 'harvest now, decrypt later', che è un'affermazione diversa e non presente in «La crittografia post-quantistica gira su computer ordinari»-«La chiave pubblica poggia su problemi matematici» come tesi centrale, ma il nucleo 'non serve un computer quantistico' è già detto da «La crittografia post-quantistica gira su computer ordinari» con gli stessi dettagli.","by":"auto","duplicate_of":"9bdf9e-v8-05-la-crittografia-post-quantistica-gira-su","at":"2026-12-21T02:21:58.858Z"}
 {"id":"9dd7e3-v8-01-si-intercettano-oggi-dati-da-decifrare","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Il rischio quantistico è già attuale per i dati sensibili»: L'affermazione centrale, intercettare e conservare oggi dati cifrati per decifrarli dopo, è già detta in «Il rischio quantistico è già attuale per i dati sensibili»; le aggiunte (attribuzione a NSA e CISA, decifrazione con IA) non cambiano il nucleo.","by":"auto","duplicate_of":"404678-v3-02-il-rischio-quantistico-e-gia-attuale","at":"2026-12-21T02:22:10.962Z"}
+{"id":"0401a8-v8-01-giotto-isola-la-maesta-dal-modello","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0401a8-v8-02-giotto-crea-lo-spazio-coprendo-i","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0401a8-v8-03-giotto-da-volume-ai-corpi-con","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"044d23-v8-01-per-mauri-l-arte-politica-approfondisce","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"La definizione generale di arte politica è sviluppata meglio nelle due installazioni descritte nelle schede successive."}
+{"id":"044d23-v8-02-per-mauri-proiettiamo-la-nostra-cultura","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"044d23-v8-03-un-oggetto-comune-diventa-ideologico-se","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"044d23-v8-04-mauri-trasformo-l-aula-in-laboratorio","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0dc5a5-v8-01-per-polqar-una-religione-vera-non","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0dc5a5-v8-02-i-racconti-dei-sapienti-valgono-solo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0dc5a5-v8-03-senza-scelta-l-anima-non-si","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0dc5a5-v8-04-per-polqar-solo-chi-usa-l","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"0dc5a5-v8-05-polqar-nasconde-le-sue-idee-piu","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"33dfde-v8-01-nei-pastori-di-lotto-si-riconoscono","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"33dfde-v8-02-lotto-dipinge-un-gesu-bambino-vivace","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"33dfde-v8-03-lotto-addolcisce-lo-stile-del-maestro","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Il confronto si limita a giudicare lo stile più morbido e coinvolgente."}
+{"id":"33dfde-v8-04-un-anello-dipinto-lega-il-quadro","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"384d19-v8-01-programmare-e-progettare-e-le-abilita","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"La metafora delle abilità moltiplicative non offre un criterio per distinguerle o misurarle."}
+{"id":"384d19-v8-02-rinunciare-al-5-delle-funzioni-semplifica","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"384d19-v8-03-un-errore-di-progetto-genera-altra","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"banale","note":"Il circolo della complessità è descritto senza un esempio; il compromesso concreto di Disque è già nel lotto."}
+{"id":"384d19-v8-04-il-perfezionismo-rallenta-e-distorce-i","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Consiglio sul perfezionismo privo di un caso concreto."}
+{"id":"384d19-v8-05-contano-le-ore-di-concentrazione-non","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"banale","note":"Consiglio generico sulla concentrazione."}
+{"id":"3e3985-v8-01-wirkola-riscrive-nel-genere-figure-simbolo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"3e3985-v8-02-nel-seguito-di-wirkola-i-personaggi","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Giudizio sul seguito che si limita a contrapporre azione e introspezione."}
+{"id":"4ef87f-v8-01-per-shaftesbury-la-bellezza-vive-solo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"4ef87f-v8-02-anche-se-soggettivo-il-gusto-puo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"4ef87f-v8-03-bello-e-sublime-nascono-da-passioni","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"4ef87f-v8-04-ci-piace-cio-che-richiede-la","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"4ef87f-v8-05-la-tragedia-piace-perche-ci-sentiamo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"4ef87f-v8-06-per-hutcheson-il-bello-ci-premia","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"57b3b8-v8-01-il-solstizio-e-un-istante-non","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"57b3b8-v8-02-le-stagioni-non-dipendono-dalla-distanza","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"57b3b8-v8-03-il-perielio-scorre-lungo-l-anno","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"5fbb24-v8-01-una-gita-scolastica-diventa-un-microcosmo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"5fbb24-v8-02-il-mito-personale-di-toni-crolla","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Riassume la rivelazione narrativa sul passato del protagonista."}
+{"id":"5fbb24-v8-03-la-camera-addosso-ai-volti-imita","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"6b469e-v8-01-ripper-evoca-il-carnevale-senza-citare","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"6b469e-v8-02-cismas-contrappone-buio-cromatico-e-luce","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"6b469e-v8-03-vieira-usa-la-firma-di-sostakovic","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"6b469e-v8-04-le-trascrizioni-hanno-radicato-un-opera","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"798f7e-v8-01-i-dati-sulle-versioni-di-android","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"798f7e-v8-02-android-oltre-un-miliardo-di-dispositivi","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"effimero","note":"Il titolo presenta come attuali stime risalenti al 2017."}
+{"id":"798f7e-v8-03-l-adozione-delle-nuove-versioni-android","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"effimero","note":"La tendenza riportata riguarda un campione storico e non ne distingue le possibili cause."}
+{"id":"798f7e-v8-04-aggiornare-android-richiedeva-lavoro-specifico-per","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"798f7e-v8-05-rispetto-a-windows-xp-android-pesa","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"effimero","note":"Il paragone dipende dal numero di installazioni e dalle versioni in circolazione nel 2017."}
+{"id":"7fc24e-v8-01-per-le-povere-l-aborto-era","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"7fc24e-v8-02-un-piano-sequenza-lascia-la-ragazza","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"7fc24e-v8-03-il-film-altera-la-cronaca-per","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"7fc24e-v8-04-una-causa-pubblica-non-cancella-il","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"88a91c-v8-01-nei-sistemi-complessi-conta-l-interazione","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"88a91c-v8-02-i-modelli-matematici-sono-un-laboratorio","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"88a91c-v8-03-riformulare-l-equazione-rende-il-calcolo","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"88a91c-v8-04-l-ia-permette-di-porre-domande","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Invito a porsi domande ambiziose senza un risultato o meccanismo specifico."}
+{"id":"88a91c-v8-05-condividere-il-codice-rende-i-risultati","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"banale","note":"L’utilità del codice condiviso è formulata come principio generale."}
+{"id":"89b660-v8-01-il-calcolo-quantistico-in-azienda-funziona","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Resoconto aziendale senza un esempio di beneficio verificato."}
+{"id":"89b660-v8-03-la-qkd-non-sostituisce-la-crittografia","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"89b660-v8-04-simulare-un-circuito-quantistico-non-e","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"effimero","note":"Il caso aziendale descrive un annuncio; il confronto fra simulazione ed esecuzione resta introduttivo."}
+{"id":"9bb116-v8-01-la-filosofia-ha-costruito-gli-universali","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"9bb116-v8-02-nelle-fiabe-le-filosofe-interrogano-senza","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"9bb116-v8-03-il-pensiero-delle-donne-nasce-dall","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"9dd7e3-v8-02-la-qkd-rivela-chi-tenta-di","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"forma","note":"Il titolo promette di identificare una persona, mentre la fonte parla di indizi statistici nel canale."}
+{"id":"9dd7e3-v8-03-qkd-e-crittografia-post-quantistica-si","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Riprende il confronto fra tecnologie dando soprattutto il punto di vista dei fornitori."}
+{"id":"cfd30d-v8-01-l-ingresso-della-cina-nell-omc","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"cfd30d-v8-02-il-nuovo-shock-cinese-colpisce-i","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"effimero","note":"La tesi sul nuovo shock dipende dalla congiuntura commerciale."}
+{"id":"d7bcdf-v8-01-un-comportamento-e-gioco-se-ha","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"d7bcdf-v8-02-il-gioco-serve-a-piu-cose","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"d7bcdf-v8-03-il-gioco-accomuna-specie-lontanissime-tra","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"d8a235-v8-01-un-nucleo-potrebbe-decadere-alfa-e","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"d8a235-v8-02-dividersi-l-energia-fra-alfa-e","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"d8a235-v8-03-il-decadimento-alfa-beta-non-ha","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Ripete il carattere ipotetico già esplicitato nelle due schede sullo stesso modello."}
+{"id":"ff9448-v8-01-una-saga-troppo-intrecciata-parla-ai","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"La difficoltà di seguire una saga è esposta in termini generici."}
+{"id":"ff9448-v8-02-nell-mcu-l-interesse-si-sposta","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}

@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.101Z
 ---
 
-# Ci piace ciò che richiede la giusta fatica
+# Per Gerard lo sforzo può dare piacere
 
 Per Alexander Gerard (filosofo scozzese del Settecento) gli oggetti non sono piacevoli per natura: lo diventano per associazione. La mente prova un piacere naturale quando mette in moto le proprie forze per superare una difficoltà e quando si accorge di esserci riuscita, e trasferisce quel piacere all'oggetto. ==Dà piacere ciò che è abbastanza difficile da richiedere sforzo, ma non tanto da impedire il successo.== Così Gerard spiega il novum (la novità), che per la sua estraneità è appena difficile da concepire; il sublime, per la sua scala; l'imitazione, in cui si cercano somiglianze con l'originale; il ridicolo, in cui si coglie un'incongruenza tra gli elementi.

@@ -23,19 +23,7 @@ deep: Gli angeli inginocchiati ai piedi del trono offrono vasi di rose e gigli, 
 image_subjects:
   - it:Madonna di Ognissanti
   - it:Giotto di Bondone
-image:
-  key: 2d69158e1ffe2a78715e6ac2.webp
-  w: 800
-  h: 1188
-  credit: Forse Paolo Uccello / scuola fiorentina
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Cinque_maestri_del_rinascimento_fiorentino,_XVI_sec,_giotto.JPG
-  article: it:Giotto
-  subject: Cinque maestri del Rinascimento fiorentino
-  focus:
-    x: 0.54
-    y: 0.37
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.093Z
@@ -43,4 +31,4 @@ created: 2026-12-21T02:20:29.093Z
 
 # Giotto crea lo spazio coprendo i santi
 
-Nella Madonna di Ognissanti i santi sono in parte nascosti dall'architettura del trono e dalle aureole che si sovrappongono. Questo dettaglio suggerisce che le figure stiano dentro uno spazio solido, e non su un fondo piatto. Intorno al trono c'è un tabernacolo (una struttura architettonica che sormonta il trono) a punta, con intarsi di marmi colorati, che ricorda l'architettura gotica di moda nel Trecento. I volti sono individualizzati e dipinti in modo realistico, seri e concentrati nell'adorazione. Chi guarda ha l'impressione di figure che spuntano da dietro il trono, un po' come curiosi che sbirciano.
+Nella Madonna di Ognissanti ==i santi sono in parte nascosti dall'architettura del trono e dalle aureole che si sovrappongono==. Questo dettaglio suggerisce che le figure stiano dentro uno spazio solido, e non su un fondo piatto. Intorno al trono c'è un tabernacolo (una struttura architettonica che sormonta il trono) a punta, con intarsi di marmi colorati, che ricorda l'architettura gotica di moda nel Trecento. I volti sono individualizzati e dipinti in modo realistico, seri e concentrati nell'adorazione. Chi guarda ha l'impressione di figure che spuntano da dietro il trono, un po' come curiosi che sbirciano.

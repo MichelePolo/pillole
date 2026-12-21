@@ -41,4 +41,4 @@ created: 2026-12-21T02:20:29.066Z
 
 # Le trascrizioni hanno radicato un'opera nel repertorio
 
-Le 5 Miniaturas Brasileiras di Edmundo Villani-Côrtes, composte nel 1978, nacquero in cinque movimenti per flauto e pianoforte. Furono però trascritte subito per altri organici, cioè adattate per altre combinazioni di strumenti, e finora le versioni sono 17. Secondo la recensione, questa disponibilità ha contribuito a dare all'opera un posto saldo nel repertorio brasiliano. ====
+Le 5 Miniaturas Brasileiras di Edmundo Villani-Côrtes, composte nel 1978, nacquero in cinque movimenti per flauto e pianoforte. Furono però trascritte subito per altri organici, cioè adattate per altre combinazioni di strumenti, e finora le versioni sono 17. Secondo la recensione, ==questa disponibilità ha contribuito a dare all'opera un posto saldo nel repertorio brasiliano==.

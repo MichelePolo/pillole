@@ -24,16 +24,7 @@ image_subjects:
   - it:Decadimento radioattivo
   - en:Radioactive decay
   - it:Decadimento alfa
-image:
-  key: d2ab3af72d5ec4c5487000af.webp
-  w: 800
-  h: 699
-  credit: MaxxL
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:ISO_7010_W003.svg
-  article: it:Radioattività
-  subject: Segnale di sostanze radioattive
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:28.983Z

@@ -24,19 +24,7 @@ image_subjects:
   - it:Averroè
   - en:Averroes
   - it:Abner di Burgos
-image:
-  key: 8cf7564888d7b84727978f5f.webp
-  w: 800
-  h: 862
-  credit: Sailko
-  license: CC BY 3.0
-  page: https://commons.wikimedia.org/wiki/File:Andrea_di_bonaiuto,_apoteosi_di_san_tommaso_d%27aquino,_11_averro%C3%A8.jpg
-  article: it:Averroè
-  subject: Trionfo di san Tommaso d'Aquino
-  focus:
-    x: 0.45
-    y: 0.21
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.053Z

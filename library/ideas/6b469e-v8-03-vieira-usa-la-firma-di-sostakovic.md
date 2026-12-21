@@ -43,4 +43,4 @@ created: 2026-12-21T02:20:29.066Z
 
 # Vieira usa la firma di Šostakovič come filo nascosto
 
-In Fronteiras (Frontiers, 1999), José Carlos Amaral Vieira prende dal compositore russo Dmitrij Šostakovič la sua firma musicale, un motivo di quattro note: re, mi bemolle, do, si (in notazione tedesca D-Es-C-H, dalle iniziali del nome). La sequenza non domina il brano. Attraversa la musica a tratti, come un «osservatore silenzioso», e allarga la percezione di chi ascolta rispetto al materiale espressivo su cui si fonda l'intera opera. ====
+In Fronteiras (Frontiers, 1999), José Carlos Amaral Vieira prende dal compositore russo Dmitrij Šostakovič la sua firma musicale, un motivo di quattro note: re, mi bemolle, do, si (in notazione tedesca D-Es-C-H, dalle iniziali del nome). La sequenza non domina il brano. ==Attraversa la musica a tratti, come un «osservatore silenzioso»==, e allarga la percezione di chi ascolta rispetto al materiale espressivo su cui si fonda l'intera opera.

@@ -24,19 +24,7 @@ deep: Anche la vita dell'insegnante di latino, madame Mercier, è seguita da vic
 image_subjects:
   - it:La Gradiva
   - it:Abdellatif Kechiche
-image:
-  key: 2337d2f1347c0bb283dd219e.webp
-  w: 566
-  h: 800
-  credit: Georges Biard
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Abdellatif_Kechiche_Cannes_2013.jpg
-  article: it:Abdellatif Kechiche
-  subject: Abdellatif Kechiche
-  focus:
-    x: 0.55
-    y: 0.43
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.072Z

@@ -29,6 +29,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.100Z
 ---
 
-# Anche se soggettivo, il gusto può sbagliare
+# Per Hume anche il gusto si affina con la pratica
 
 Hume ritiene la bellezza soggettiva: non esiste fuori dalla mente che la contempla, come i colori. Eppure distinguiamo giudizi di gusto corretti e scorretti. Il paragone con il colore mostra come: un oggetto è giudicato rosso nel modo giusto quando appare alla luce del giorno a un occhio sano. Allo stesso modo la bellezza si mostra com'è quando a sentirla è chi ha un gusto delicato, si è esercitato, ha fatto confronti, non ha pregiudizi e ha un intelletto sano. ==Il giudizio è giusto quando il sentimento adatto nasce da un oggetto colto correttamente.==

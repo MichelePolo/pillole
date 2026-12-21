@@ -11,7 +11,7 @@ source:
   id: 57b3b8fb33a0
   lang: en
   title: Winter solstice
-  author: John
+  author: John D. Cook
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/20/winter-solstice/
 anchor: But that would imply that the northern and southern hemisphere would have the same seasons, since both hemispheres are the same distance from the sun.

@@ -25,16 +25,7 @@ deep: "L'insegnamento non fu il primo di Mauri. Dopo la crisi psichica seguita a
 image_subjects:
   - it:Accademia di belle arti dell'Aquila
   - it:Fabio Mauri
-image:
-  key: 3ed7cbf79dfc835048440587.webp
-  w: 800
-  h: 843
-  credit: Accademia di Belle Arti L'Aquila
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Logo_ABAQ_Accademia_di_Belle_Arti_L%27Aquila.png
-  article: it:Accademia di belle arti dell'Aquila
-  subject: Logo dell'Accademia di belle arti dell'Aquila
-  subject_by: model
+image_miss: revisione editoriale — immagine non pertinente o inadatta alla scheda
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.085Z

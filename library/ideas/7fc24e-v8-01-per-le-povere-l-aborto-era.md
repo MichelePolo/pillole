@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-21T02:20:29.113Z
 ---
 
-# Per le povere l'aborto era un reato, per le ricche no
+# A Bobigny, Halimi denuncia il costo sociale del divieto
 
 Nel film Il caso Marie-Claire, nell'arringa del processo di Bobigny del 1972, l'avvocata Gisèle Halimi volge al plurale il cognome dell'imputata: sono sempre le signore Chevalier a essere condannate in Francia per aborto. Se si prendessero a caso cento sentenze, dai mestieri delle imputate verrebbe fuori un paese in cui la libertà di interrompere una gravidanza esisteva già, ma per chi poteva pagarsela. Una segretaria di direzione aveva conoscenze e un telefono, una dattilografa o una donna più povera restava sola. ==Il divieto colpiva soprattutto chi non aveva mezzi.== Per questo Halimi chiede a Michèle Chevalier di non invocare l'indulgenza dei giudici e di mettere sotto accusa la legge stessa.
