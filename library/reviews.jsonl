@@ -5202,3 +5202,4 @@
 {"id":"d8a235-v8-03-il-decadimento-alfa-beta-non-ha","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"Ripete il carattere ipotetico già esplicitato nelle due schede sullo stesso modello."}
 {"id":"ff9448-v8-01-una-saga-troppo-intrecciata-parla-ai","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"La difficoltà di seguire una saga è esposta in termini generici."}
 {"id":"ff9448-v8-02-nell-mcu-l-interesse-si-sposta","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
+{"id":"f34d87-v8-01-quale-mare-ti-sembra-normale","prompt_version":"v8","verdict":"keep","at":"2026-12-22T06:34:39.603Z"}
