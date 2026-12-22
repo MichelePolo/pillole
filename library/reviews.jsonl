@@ -5203,3 +5203,6 @@
 {"id":"ff9448-v8-01-una-saga-troppo-intrecciata-parla-ai","prompt_version":"v8","verdict":"discard","at":"2026-12-21T12:41:13.278+00:00","reason":"vago","note":"La difficoltà di seguire una saga è esposta in termini generici."}
 {"id":"ff9448-v8-02-nell-mcu-l-interesse-si-sposta","prompt_version":"v8","verdict":"keep","at":"2026-12-21T12:41:13.278+00:00"}
 {"id":"f34d87-v8-01-quale-mare-ti-sembra-normale","prompt_version":"v8","verdict":"keep","at":"2026-12-22T06:34:39.603Z"}
+{"id":"801cbe-v8-01-quanto-bosco-vede-un-gufo-con","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
+{"id":"c43484-v8-01-un-barbagianni-vede-una-figura-nascosta","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
+{"id":"56e6de-v8-01-perche-il-barbagianni-bianco-caccia-rivolto","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
