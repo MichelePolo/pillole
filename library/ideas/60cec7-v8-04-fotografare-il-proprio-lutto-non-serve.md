@@ -22,6 +22,22 @@ quiz:
   q: Che scopo dà Sobekwa al progetto I carry Her photo with Me sulla sorella scomparsa?
   a: "Non cerca guarigione né risposte sulla scomparsa, ma ritrovare qualcosa che aveva perso dentro di sé: una forma di riappropriazione."
 deep: Il lavoro nasce da un diario in cui Sobekwa processava le proprie emozioni; solo dopo il sostegno dei Magnum Foundation Social Justice Fellows lo rese pubblico. Segna una svolta rispetto a Cole (autore di House of Bondage) e ai fotografi delle generazioni precedenti, che guardavano all'esterno. Alcuni luoghi, dice, erano troppo dolorosi anche solo da guardare, e parlarne lo fa ancora crollare.
+image_subjects:
+  - it:Thokoza
+  - en:Lindokuhle Sobekwa
+image:
+  key: 21d9e3ca817a9f1bef378008.webp
+  w: 800
+  h: 1198
+  credit: Marlene Landu
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Lindokuhle_Sobekwa_(cropped).jpg
+  article: en:Lindokuhle Sobekwa
+  subject: Lindokuhle Sobekwa
+  focus:
+    x: 0.49
+    y: 0.4
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.555Z

@@ -22,6 +22,9 @@ quiz:
   q: Che cosa si sa con certezza sui 22 dipinti Schloss finiti a Jean-François Lefranc?
   a: Che Lefranc li vendette, ma l'identità dell'acquirente, un presunto mercante olandese, non è mai stata confermata.
 deep: Insieme ai 22 dipinti passarono a Lefranc opere della collezione di Prosper Émile Weil rifiutate dai nazisti perché considerate «arte degenerata» (etichetta nazista per opere ritenute indesiderabili). Negli interrogatori del dopoguerra Lefranc attribuì il versamento alla vendita di un'opera della collezione Bonn, ma non ricordò chi fosse l'acquirente.
+image_subjects:
+  - en:Vichy France
+image_miss: "licenza non ammessa (PD): Flag_of_France.svg"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.674Z

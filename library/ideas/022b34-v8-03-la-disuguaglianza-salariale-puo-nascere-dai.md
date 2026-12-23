@@ -20,6 +20,10 @@ quiz:
   q: Che cosa hanno mostrato Devicienti, Fanfani e Maida sui dati del Veneto tra il 1982 e il 2001 riguardo alla crescita della disuguaglianza salariale?
   a: Che è spiegata quasi interamente dalla dispersione tra i livelli di inquadramento dei contratti, non dalle politiche salariali delle singole imprese.
 deep: I minimi tabellari sono solo una parte della busta paga, su cui incidono anche scatti di anzianità, superminimi e contrattazione di secondo livello. Sono inoltre solo una parte del trattamento economico complessivo, che comprende pure mensilità aggiuntive, indennità fisse e welfare contrattuale (prestazioni come assistenza sanitaria o previdenza integrativa previste dal contratto). L'analisi della griglia contrattuale non descrive quindi per intero ciò che i lavoratori percepiscono.
+image_subjects:
+  - it:Contratto collettivo nazionale di lavoro
+  - it:Confederazione generale italiana del lavoro
+image_miss: "it:Contratto collettivo nazionale di lavoro: immagine già usata da un'idea della stessa fonte · it:Confederazione generale italiana del lavoro: immagine già usata da un'idea della stessa fonte"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.437Z

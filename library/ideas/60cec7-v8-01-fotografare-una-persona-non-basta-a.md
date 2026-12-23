@@ -20,6 +20,10 @@ quiz:
   q: Che cosa rimproverò Santu Mofokeng alle prime foto di Sobekwa sui giovani tossicodipendenti di Thokoza?
   a: Di mostrare quei giovani solo attraverso la droga, senza chiedersi chi fossero oltre a questo e quale responsabilità avesse il fotografo nel rappresentarli.
 deep: "Mofokeng apprezzava un modo di guardare di lato, con giochi di luce e ombra, che evitasse di ridurre la vita nelle township (quartieri periferici per la popolazione nera) a una «lotta» perpetua contro il regime, come accadeva in molte immagini sudafricane della fine degli anni Ottanta. Gli diede anche vecchi giornali da portare a casa: voleva vedere che cosa avrebbe scritto, perché un fotografo deve saper scrivere della propria pratica."
+image_subjects:
+  - en:Santu Mofokeng
+  - it:Thokoza
+image_miss: "voce senza immagine libera: en:Santu Mofokeng · voce inesistente: it:Thokoza"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.553Z

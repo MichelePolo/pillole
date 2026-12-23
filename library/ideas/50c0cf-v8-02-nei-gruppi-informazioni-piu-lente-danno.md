@@ -22,6 +22,21 @@ quiz:
   q: Nell'esperimento di Damon Centola sui gruppi di specialisti, perché una circolazione più lenta delle informazioni dava risultati migliori?
   a: Perché lasciava a ciascuna intelligenza più tempo per esplorare strade diverse prima di convergere sulla stessa.
 deep: "Il risultato è riportato da Barbera, che cita il libro di Centola Goodthink, pubblicato quest'anno da MIT Press. Barbera lo usa per una domanda più ampia: se l'intelligenza individuale non protegge dalla stupidità, che cosa accade quando se ne riuniscono molte? Qui la risposta dipende dalla struttura della comunicazione e non dal numero di persone."
+image_subjects:
+  - en:Damon Centola
+image:
+  key: a0ed4641b6f0534a4b6dadd9.webp
+  w: 800
+  h: 800
+  credit: University of Pennsylvania
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Damon_Centola.jpg
+  article: en:Damon Centola
+  subject: Damon Centola
+  focus:
+    x: 0.52
+    y: 0.47
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.665Z

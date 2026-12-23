@@ -23,6 +23,21 @@ quiz:
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 deep: Per Churchland il lavoro dà nuova vita a un'idea vecchia e importante, la codifica efficiente (rappresentare le informazioni riducendo al minimo le risorse necessarie) nel sistema visivo. Oggi esiste un quadro teorico per trattarla con rigore e cominciano a esserci sensori capaci di misurare davvero il dispendio energetico nei sistemi neurali. Il confronto con le reti artificiali, molto più avide di energia, rende il divario sempre più difficile da ignorare.
+image_subjects:
+  - it:Adattamento (fisiologia)
+  - it:Visione
+  - it:Neurone
+image:
+  key: 2793ccd229feb0ee8b99669d.webp
+  w: 800
+  h: 431
+  credit: Mauro Lanari di Wikimedia Commons in
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Neuron_Hand-tuned2.svg
+  article: it:Neurone
+  subject: Schema di un neurone
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.681Z

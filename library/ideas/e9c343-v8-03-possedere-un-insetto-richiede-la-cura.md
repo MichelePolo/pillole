@@ -24,6 +24,23 @@ quiz:
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 deep: "La conservazione corretta ha una prassi precisa: gli insetti secchi viaggiano spillati o fissati su cartoncino per evitare vibrazioni, oppure in bustine su un letto di cotone, coperti di cellophane con un cartellino che reca luogo, data e nome binomiale linneano (genere e specie, secondo il sistema di Linneo). Lisa si interroga anche sul confine tra passione sana e accumulo compulsivo."
+image_subjects:
+  - it:Coleoptera
+  - it:Pierre Bergounioux
+  - it:Scatola
+image:
+  key: a218073cadd78692c0641b14.webp
+  w: 800
+  h: 991
+  credit: Pkobel
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Pierre_Bergougnioux.jpg
+  article: it:Pierre Bergounioux
+  subject: Pierre Bergounioux
+  focus:
+    x: 0.43
+    y: 0.37
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.680Z

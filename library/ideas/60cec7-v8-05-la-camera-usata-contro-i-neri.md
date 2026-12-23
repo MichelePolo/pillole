@@ -22,6 +22,22 @@ quiz:
   q: Che cautela raccomanda Sobekwa ai fotografi neri riguardo alla camera, nel saggio «The Coles of Tomorrow»?
   a: Di non usarla come fu usata contro di loro, cioè per sfruttare i corpi neri, e di cercare immagini che contino, osservando il mondo con occhio critico.
 deep: La questione nasce dal domandarsi quale ruolo spetti oggi ai fotografi neri, se un tempo, come disse il curatore nigeriano Okwui Enwezor, fotografi come Cole (autore di House of Bondage) documentavano e insieme smontavano l'apartheid. Sobekwa indica come esempio Cole, che fotografò il Sudafrica senza esibire la rabbia contro il sistema, ma con compassione.
+image_subjects:
+  - en:Lindokuhle Sobekwa
+  - it:Fotografia
+image:
+  key: 22f9bf3e623c122de18a8fc0.webp
+  w: 800
+  h: 1012
+  credit: J. Malcolm Greany
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg
+  article: it:Fotografia
+  subject: Ansel Adams
+  focus:
+    x: 0.46
+    y: 0.23
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.555Z

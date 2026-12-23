@@ -22,6 +22,23 @@ quiz:
   q: Dopo la confutazione di ETH, che cosa dimostra un algoritmo subesponenziale per 3SAT sulla difficoltà di molti problemi collegati?
   a: "Per molti non dimostra niente, in un senso o nell'altro: elimina soltanto la ragione più forte per crederli difficili."
 deep: I nuovi algoritmi non sono abbastanza efficienti da confutare l'ipotesi che P sia diverso da NP (i problemi risolvibili in fretta non coincidono con quelli verificabili in fretta), ma mostrano che certi problemi sono più facili del previsto. Per Lokshtanov la probabilità che P sia uguale a NP è passata da «mai, nemmeno tra un milione di anni» ad almeno l'1 per cento. Se fosse vero, molti metodi di cifratura moderni probabilmente si romperebbero.
+image_subjects:
+  - it:Crittografia
+  - en:Integer factorization
+  - en:Lattice-based cryptography
+image:
+  key: d113b72949b6281a934748fa.webp
+  w: 800
+  h: 594
+  credit: Autore sconosciuto
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg
+  article: it:Crittografia
+  subject: Macchina Lorenz SZ42
+  focus:
+    x: 0.49
+    y: 0.41
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.658Z

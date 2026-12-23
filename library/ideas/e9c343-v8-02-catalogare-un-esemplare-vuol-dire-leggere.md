@@ -22,6 +22,20 @@ quiz:
   q: Che cosa fa Tommaso Lisa quando cataloga i coleotteri filippini, e quale idea di Leibniz gli illustra?
   a: Verifica località e determinazioni e vi legge il carattere di un luogo; capisce così che ogni forma vivente rispecchia l'intero universo.
 deep: "Lisa va oltre: gli esemplari gli sembrano miniature intagliate nel corno, nella giada e nell'avorio, impreziosite con ideogrammi. Per lui le cose lontane si accordano come parole di significato diverso nella rima, e il mondo si compone in una scrittura della Natura. È un'interpretazione poetica dell'autore, non una tesi scientifica."
+image_subjects:
+  - it:Coleoptera
+  - it:Leibniz
+  - it:Mindanao
+image:
+  key: f8ae85aa7753c1241879c69d.webp
+  w: 720
+  h: 1012
+  credit: Termininja
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Coleoptera_Diversity.jpg
+  article: it:Coleoptera
+  subject: Diversità dei coleotteri
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.680Z

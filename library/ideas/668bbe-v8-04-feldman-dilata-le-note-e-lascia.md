@@ -21,6 +21,22 @@ quiz:
   q: Come ottiene Morton Feldman che il silenzio prenda spazio nella sua musica?
   a: Dilatando il tempo e i valori delle note, che risuonano per intero e svaniscono naturalmente, il che altera anche la percezione del tempo.
 deep: "La tecnica è quella che Doug Thomas indica come firma di Feldman: dare alle note una durata più lunga del normale e permetterne il decadimento naturale. L'effetto sull'ascoltatore non è un contenuto da capire, ma una diversa esperienza del tempo, perché manca la scansione di un ritmo riconoscibile."
+image_subjects:
+  - it:Morton Feldman
+  - en:Morton Feldman
+image:
+  key: e815fc4fc712fc37736e3054.webp
+  w: 800
+  h: 1205
+  credit: Rob Bogaerts per Anefo
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Persconferentie_componist_Morton_Feldman_in_concertgebouw_Amsterdam_in_verband_m,_Bestanddeelnr_928-6142.jpg
+  article: it:Morton Feldman
+  subject: Morton Feldman
+  focus:
+    x: 0.47
+    y: 0.45
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.431Z

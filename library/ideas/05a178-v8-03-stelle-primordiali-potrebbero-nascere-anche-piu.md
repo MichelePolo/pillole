@@ -20,6 +20,10 @@ quiz:
   q: Perché stelle di Popolazione III potrebbero formarsi anche dopo le prime generazioni stellari?
   a: Perché le prime stelle e galassie probabilmente non hanno arricchito di elementi pesanti tutto il gas primordiale, e regioni incontaminate possono essere sopravvissute a lungo.
 deep: "Hebe potrebbe orbitare attorno a GN-z11, come alcune galassie nane ultradeboli (galassie piccolissime e poco luminose) orbitano attorno alla Via Lattea. Le analisi indicano che le sue stelle primordiali siano giovanissime, circa due milioni di anni, e distribuite in due ammassi: un riscontro alla previsione teorica che anche le prime stelle si formassero in ammassi."
+image_subjects:
+  - en:GN-z11
+  - it:Popolazione III (stelle)
+image_miss: "licenza non ammessa (Public domain): Distant_galaxy_GN-z11_in_GOODS-N_image_by_HST.jpg · voce inesistente: it:Popolazione III (stelle)"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.558Z

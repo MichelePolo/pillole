@@ -23,6 +23,21 @@ quiz:
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
 deep: "Il ringdown dura pochissimo. Secondo Richard Dyer, dell'Università di Cambridge, somiglia meno a una campana e più a un tonfo: un minuscolo frammento di dati alla fine della collisione, da cui si può però ricavare molta fisica. Misurarne con precisione le frequenze permette di mettere alla prova la relatività generale (la teoria della gravità) di Einstein nelle condizioni più estreme dell'universo."
+image_subjects:
+  - it:Buco nero
+  - it:Onde gravitazionali
+  - en:GW150914
+image:
+  key: 7191602dd4f9a44c097f877b.webp
+  w: 660
+  h: 291
+  credit: "Johnstone di Wikipedia in inglese Testo originale: Created by User Johnstone using a 3D CAD software package and an i…"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Spacetime_curvature.png
+  article: it:Onda gravitazionale
+  subject: Schema della curvatura dello spaziotempo
+  bg: "#000000"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.650Z

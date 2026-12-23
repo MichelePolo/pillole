@@ -25,6 +25,23 @@ quiz:
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 deep: I test commerciali di ascendenza, come il Neanderthal Ancestry Report di 23andMe (azienda statunitense di test genetici), indicarono a milioni di clienti la quota di DNA neanderthaliano e tratti piuttosto neutri, per esempio arrossire facilmente o starnutire dopo il cioccolato fondente. Sui social l'ascendenza neanderthaliana divenne insieme un vanto e un insulto, spesso in tono ironico, legato a stereotipi di rozzezza e stupidità.
+image_subjects:
+  - en:Svante Pääbo
+  - it:Neanderthal
+  - en:Neanderthal genome
+image:
+  key: 4e350364bfdb0a82069b06d9.webp
+  w: 707
+  h: 727
+  credit: Duncan.Hull
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Professor_Svante_Paabo_ForMemRS_(cropped)_(cropped).jpg
+  article: en:Svante Pääbo
+  subject: Svante Pääbo
+  focus:
+    x: 0.5
+    y: 0.47
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.542Z

@@ -22,6 +22,22 @@ quiz:
   q: Su quali due principi si fonda lo stile tintinnabuli di Arvo Pärt?
   a: Sul silenzio e sulla semplicità, con ogni silenzio scritto valorizzato quanto le note vicine.
 deep: "Il decennio di ritiro è una forma di silenzio compositivo, imposto dalla censura sovietica del «Credo»: il silenzio di Pärt non è dunque solo estetico, ma anche biografico. Il testo lo presenta come uno dei compositori più recenti ad avere sfruttato il valore del silenzio nella musica."
+image_subjects:
+  - it:Arvo Pärt
+  - en:Arvo Pärt
+image:
+  key: 77e3ded9a35ed7d47c38a2b4.webp
+  w: 800
+  h: 999
+  credit: Woesinger
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Arvo_P%C3%A4rt.jpg
+  article: it:Arvo Pärt
+  subject: Arvo Pärt
+  focus:
+    x: 0.43
+    y: 0.5
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.432Z

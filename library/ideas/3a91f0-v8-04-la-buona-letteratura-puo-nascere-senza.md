@@ -21,6 +21,10 @@ quiz:
   q: Che cosa pensa Gertrude Stein del rapporto tra buona letteratura e infelicità dello scrittore?
   a: "Che la buona letteratura non ha bisogno di dolore o di un'infanzia infelice: può nascere dal divertimento, dalla sperimentazione e dal gioco con il linguaggio."
 deep: "Nell'opera Lifting Belly Stein scrive che in mezzo alla scrittura c'è gioia: per lei la scrittura è un piacere profondo, per chi la pratica e per chi la legge. Levy non è sempre d'accordo con Stein, ma sente il bisogno di difenderla, perché i debiti verso chi ci ha ispirato si riconoscono anche quando non ci somigliano."
+image_subjects:
+  - en:Everybody's Autobiography
+  - it:Gertrude Stein
+image_miss: "voce senza immagine libera: en:Everybody's Autobiography · licenza non ammessa (Public domain): Gertrude_Stein_1935-01-04.jpg"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.662Z

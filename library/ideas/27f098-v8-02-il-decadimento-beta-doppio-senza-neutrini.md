@@ -23,6 +23,10 @@ quiz:
 warnings:
   - titolo di 11 parole (avviso oltre 10)
 deep: AMoRE-II ospita nuclei di molibdeno-100 in un rivelatore di 160 kg fatto di cristalli scintillanti a base di molibdato, mantenuti a temperature criogeniche (molto basse, vicine allo zero assoluto) di circa 10 mK. La difficoltà maggiore è garantire una radioattività di fondo quasi nulla nei cristalli per tutti i cinque anni previsti per l'esperimento.
+image_subjects:
+  - en:AMoRE
+  - it:Decadimento beta doppio
+image_miss: "voce inesistente: en:AMoRE · voce inesistente: it:Decadimento beta doppio"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.560Z

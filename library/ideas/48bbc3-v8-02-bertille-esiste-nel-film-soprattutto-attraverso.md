@@ -21,6 +21,10 @@ quiz:
   q: Nel film Lei che brilla nella battaglia, in che modo il personaggio di Bertille resta presente anche quando esce dall'inquadratura?
   a: Con la sua voce, che la rende riconoscibile e seguibile a orecchio per tutta la casa.
 deep: A tavola Marion interroga la madre sulle frontiere in un'economia mondializzata. Le due attendono che si esaurisca un lungo vocalizzo di Bertille e poi si affrettano a concludere il ragionamento prima del successivo. Secondo Puma sembra che a distribuire le battute abbia provveduto l'unica commensale per cui Japy e il cosceneggiatore Olivier Torres non ne hanno scritta neppure una.
+image_subjects:
+  - it:Lei che brilla nella battaglia
+  - en:Sarah Pachoud
+image_miss: "voce inesistente: it:Lei che brilla nella battaglia · voce inesistente: en:Sarah Pachoud"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.535Z

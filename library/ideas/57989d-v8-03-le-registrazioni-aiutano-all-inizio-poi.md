@@ -20,6 +20,11 @@ quiz:
   q: Come è cambiato nel tempo il rapporto di Faliks e Schlosberg con le registrazioni orchestrali della Sesta di Mahler?
   a: All'inizio le ascoltavano e confrontavano i tempi dei direttori; con la familiarità con la partitura se ne sono affidati sempre meno, sviluppando una propria interpretazione.
 deep: "I due pianisti vivono in città diverse, Faliks a Los Angeles e Schlosberg a Chicago, e per suonare insieme serve organizzazione. Li aiuta una lunga amicizia che precede la collaborazione: conoscersi bene permette di discutere con franchezza delle scelte interpretative, anche quando le opinioni non coincidono."
+image_subjects:
+  - en:Symphony No. 6 (Mahler)
+  - en:Gustav Mahler
+  - it:Pianoforte
+image_miss: "en:Symphony No. 6 (Mahler): immagine già usata da un'idea della stessa fonte · en:Gustav Mahler: immagine già usata da un'idea della stessa fonte · it:Pianoforte: immagine già usata da 3 idee"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.640Z

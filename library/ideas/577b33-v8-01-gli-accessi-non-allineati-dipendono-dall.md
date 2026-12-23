@@ -20,6 +20,19 @@ quiz:
   q: Perché un programma che funziona su x86 può andare in crisi su un'altra architettura per gli accessi non allineati alla memoria?
   a: Perché x86 gestisce gli accessi non allineati in modo trasparente e ormai veloce, mentre altre architetture generano eccezioni o risultati strani.
 deep: "Nei processori ARM fino alla versione 5 un accesso non allineato dava risultati inattesi: la documentazione ufficiale dice che l'istruzione LDR restituisce un risultato ruotato invece di un vero caricamento non allineato. L'ARM v6 del Raspberry Pi originale gestisce le parole singole non allineate, con una penalità di prestazioni, ma le istruzioni su più parole generano un'eccezione."
+image_subjects:
+  - en:Data structure alignment
+  - en:X86
+image:
+  key: c1ecd0627da25dca5819e3b6.webp
+  w: 800
+  h: 450
+  credit: © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Pentium_II_300_Deschutes_-_SL2W8-4428.jpg
+  article: it:Architettura x86
+  subject: Processore Pentium II
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.668Z

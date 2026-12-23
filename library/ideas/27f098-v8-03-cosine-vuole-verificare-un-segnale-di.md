@@ -21,6 +21,11 @@ quiz:
   q: Perché l'esperimento COSINE deve ridurre la radioattività dei propri cristalli di ioduro di sodio?
   a: Per eguagliare o superare il basso fondo radioattivo dei cristalli di DAMA/LIBRA e poter confermare o smentire in modo conclusivo il suo segnale di modulazione annuale.
 deep: Gli ultimi controlli sul risultato di DAMA/LIBRA sono già stati fatti, ma i cristalli di COSINE hanno una radioattività di fondo circa doppia rispetto a quelli del Gran Sasso. Nella fase COSINE-200 si perfezionano quindi tecniche di crescita dei cristalli per eliminare le impurità di potassio-40 e piombo-210 e il trizio (isotopo radioattivo dell'idrogeno) prodotto dai raggi cosmici in superficie, per raggiungere o superare i livelli di DAMA/LIBRA.
+image_subjects:
+  - en:DAMA/LIBRA
+  - en:COSINE-100
+  - it:Materia oscura
+image_miss: "voce senza immagine libera: en:DAMA/LIBRA, e voce senza immagine libera: it:DAMA/LIBRA · voce inesistente: en:COSINE-100 · licenza non ammessa (): Mappa_3D_materia_oscura.jpg"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.561Z

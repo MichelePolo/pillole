@@ -20,6 +20,11 @@ quiz:
   q: Come l'approccio di OpenAI per 3SAT usa l'interpolazione polinomiale per calcolare il permanente di una matrice?
   a: Cerca un polinomio che vale il permanente voluto in x = 0 e passa per valori facili da calcolare in altri punti; da questi lo ricostruisce e lo valuta in 0.
 deep: "Gli algoritmi non si limitano a decidere se un'istanza di 3SAT abbia soluzione: ne contano anche le soluzioni, un problema che O'Donnell definisce molto più difficile. Gli ingredienti erano noti da tempo, ma sono migliaia, e come il modello di OpenAI abbia trovato la combinazione giusta è per Daniel Lokshtanov la parte che sembra disumana. L'algoritmo di Anthropic ha punti in comune con questo, ma anche differenze importanti."
+image_subjects:
+  - en:Boolean satisfiability problem
+  - en:Polynomial interpolation
+  - en:Permanent (mathematics)
+image_miss: "voce senza immagine libera: en:Boolean satisfiability problem, e voce senza immagine libera: it:Soddisfacibilità booleana · voce senza immagine libera: en:Polynomial interpolation, e voce senza immagine libera: it:Interpolazione polinomiale · voce senza immagine libera: en:Permanent (mathematics), e voce senza immagine libera: it:Permanente (matematica)"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.657Z

@@ -22,6 +22,19 @@ quiz:
   q: Perché i dipinti Schloss custoditi nel Führerbau di Monaco andarono perduti nel 1945?
   a: Nel caos tra il crollo del Terzo Reich e l'arrivo degli Alleati l'edificio fu saccheggiato e le opere sparirono senza lasciare traccia.
 deep: "Molte opere restituite furono poi rivendute dagli eredi: la galleria Charpentier tenne un'asta di 70 dipinti nel maggio 1949 e altre due vendite nel dicembre 1951 e nel dicembre 1954. L'ultimo capitolo noto è la vendita di otto dipinti da Christie's Parigi il 12 giugno 2025."
+image_subjects:
+  - it:Führerbau
+  - it:Monaco di Baviera
+image:
+  key: 8dddacc2680048528197266a.webp
+  w: 800
+  h: 450
+  credit: © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hochschule_f%C3%BCr_Musik_und_Theater_M%C3%BCnchen-7617.jpg
+  article: it:Führerbau
+  subject: Accademia di musica e teatro di Monaco
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.674Z

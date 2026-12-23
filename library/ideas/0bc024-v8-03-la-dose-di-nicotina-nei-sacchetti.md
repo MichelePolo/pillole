@@ -20,6 +20,20 @@ quiz:
   q: Che cosa emerge da un'analisi su 44 sacchetti di nicotina di 20 produttori sul loro contenuto di nicotina?
   a: Il contenuto varia moltissimo, da meno di 2 a oltre 47 milligrammi per sacchetto, anche tra prodotti della stessa marca.
 deep: Il mentolo, osserva Silvano Gallus, anestetizza la lingua e nasconde il rischio, perché permette di sopportare quantità di nicotina molto alte. In Italia il limite massimo è di 16,6 milligrammi per sacchetto, valore indicato nel 2022 dall'Istituto federale tedesco per la valutazione del rischio (BfR) per evitare l'intossicazione da nicotina; non è però una soglia sicura al di là di ogni dubbio, soprattutto per i gruppi più a rischio.
+image_subjects:
+  - it:Nicotina
+  - it:Sigaretta elettronica
+  - it:Tabacco
+image:
+  key: e1ff57507059be30de18fc32.webp
+  w: 800
+  h: 638
+  credit: Harbin
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nicotine.svg
+  article: it:Nicotina
+  subject: Formula di struttura della nicotina
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.676Z

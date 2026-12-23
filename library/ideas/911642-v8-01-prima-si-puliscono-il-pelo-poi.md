@@ -20,18 +20,20 @@ quiz:
   q: Quale comportamento anticipava la condivisione del pasto tra estranei?
   a: Aumentava la pulizia sociale del pelo proprio tra gli individui che avrebbero poi condiviso il cibo.
 deep: Seguire animali estranei fin dal primo incontro ha permesso di ricostruire la sequenza. Osservando soltanto una coppia già affiatata si vedrebbero sia la pulizia del pelo sia lo scambio di cibo, senza sapere quale comportamento fosse comparso per primo.
+image_subjects:
+  - en:Common vampire bat
+  - en:Vampire bat
 image:
-  key: 1aa3844b256dcf44021d2287.webp
+  key: 399e99e7427e4f97c595c167.webp
   w: 800
-  h: 761
-  credit: Acatenazzi di Wikipedia in inglese
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Desmodus_rotundus_A_Catenazzi.jpg
-  article: it:Desmodus rotundus
-  subject: Vampiro comune
-  focus:
-    x: 0.57
-    y: 0.54
+  h: 664
+  credit: Uwe Schmidt
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Desmo-Flug-01.jpg
+  article: en:Common vampire bat
+  subject: Vampiro comune in volo
+  bg: "#010b01"
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.170Z

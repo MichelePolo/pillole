@@ -21,6 +21,10 @@ quiz:
 deep: Le correzioni sono nate dai test di Redis, che avevano rivelato crash nelle operazioni sui bit e nelle funzioni di hash, anche se il programma sembrava funzionare in modo superficiale. Dopo le correzioni, su due Raspberry Pi (un modello B e un Pi 3) i test passavano tutti, salvo uno sulla generazione delle tracce di chiamata nei rapporti di crash.
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Memcpy
+  - en:Redis
+image_miss: "voce senza immagine libera: en:C string handling · voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.669Z

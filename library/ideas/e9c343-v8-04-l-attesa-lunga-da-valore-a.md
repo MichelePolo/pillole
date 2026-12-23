@@ -22,6 +22,20 @@ quiz:
   q: Perché Tommaso Lisa si dice lieto dei cinque mesi di attesa di un pacco dalle Filippine durante il Covid?
   a: "Perché gli ha fatto riscoprire la lontananza: l'attesa lunga prepara la gioia dell'apertura."
 deep: Il contrasto è con l'epoca in cui la posta arrivava quasi subito dopo l'ordine. Lisa nota anche che il pacco filippino era un lotto acquistato su eBay, con curculionidi, piccoli coleotteri micetofagi e lucanidi confezionati come in blister e presentati con un'eleganza che, a suo dire, in Europa non si eguaglia.
+image_subjects:
+  - it:Pacco postale
+  - it:Pandemia di COVID-19
+  - it:Filippine
+image:
+  key: 2ea1df10e065546f74dd4949.webp
+  w: 800
+  h: 411
+  credit: "Various Commons editors. See file history for latest ones. Older versions: Svenskbygderna (original author); Ratherou…"
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:COVID-19_Outbreak_World_Map.svg
+  article: it:Pandemia di COVID-19
+  subject: Mappa della pandemia di COVID-19
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.680Z

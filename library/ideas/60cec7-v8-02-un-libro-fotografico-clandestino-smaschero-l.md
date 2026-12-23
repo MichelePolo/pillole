@@ -22,6 +22,10 @@ quiz:
   q: Come riuscì Ernest Cole a documentare l'apartheid e a far uscire le sue immagini dal Sudafrica?
   a: Fotografò di nascosto con una macchina celata in un sacchetto di carta e fece espatriare di nascosto stampe e provini, da cui nacque House of Bondage.
 deep: Cole sapeva di rischiare la vita solo per raccogliere il materiale, e la polizia di sicurezza si accorse di lui. Emigrato a New York nel 1966, non riuscì a mantenersi e morì di cancro al pancreas pochi giorni dopo la liberazione di Nelson Mandela, nel 1990. Il libro è considerato uno spartiacque nella fotografia documentaria.
+image_subjects:
+  - en:Ernest Cole
+  - it:Apartheid
+image_miss: "pagina di disambiguazione: en:Ernest Cole · voce senza immagine libera: it:Apartheid, e voce senza immagine libera: en:Apartheid"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.554Z

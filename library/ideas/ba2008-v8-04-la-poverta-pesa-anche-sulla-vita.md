@@ -22,6 +22,19 @@ quiz:
   q: Che differenza mostra l'OCSE nella solitudine tra il quinto più povero e il quinto più ricco della popolazione?
   a: Si sente solo quasi sempre il 13% dei più poveri contro il 2% dei più ricchi; tra i poveri è anche più frequente non avere nessuno su cui contare.
 deep: "Anche restare nel quartiere in cui si sono formati i propri legami può rivelarsi economicamente insostenibile. Il costo degli incontri è soltanto uno dei modi in cui le condizioni economiche incidono: i legami durevoli richiedono un lavoro continuo di scambi e attenzioni, fatto di tempo ed energie che non sono distribuiti in modo equo."
+image_subjects:
+  - it:Organizzazione per la cooperazione e lo sviluppo economico
+  - it:Eurostat
+image:
+  key: bd30dd090b69d18cf885b3c7.webp
+  w: 800
+  h: 534
+  credit: patrick janicek, postprocessed by the uploader (perspective correction, removal of an obstructing roof)
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_2012.jpg
+  article: it:Organizzazione per la cooperazione e lo sviluppo economico
+  subject: Château de la Muette
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.549Z

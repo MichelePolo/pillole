@@ -22,6 +22,22 @@ quiz:
   q: Secondo Alex Kontorovich, perché i laboratori di AI puntano a dimostrare teoremi con i loro modelli?
   a: Perché i teoremi nuovi e verificabili sono materiale genuinamente nuovo per addestrare i modelli, mentre i dati generati dai modelli stessi peggiorano i risultati.
 deep: "La tesi è un'interpretazione, non un fatto accertato: Maurizio Codogno, che la riporta, dichiara di non essere convinto che il meccanismo serva davvero. Ciò che distingue la matematica dagli altri campi è la verificabilità: una dimostrazione corretta si può controllare formalmente, mentre per il testo sintetico di altro genere un controllo equivalente non è citato."
+image_subjects:
+  - en:Alex Kontorovich
+  - it:Lean (linguaggio di programmazione)
+image:
+  key: 25ab0499acdbb14916bafd0f.webp
+  w: 800
+  h: 600
+  credit: Katrin Schmid
+  license: CC BY-SA 2.0 de
+  page: https://commons.wikimedia.org/wiki/File:Kontorovich_2011.jpg
+  article: en:Alex Kontorovich
+  subject: Alex Kontorovich
+  focus:
+    x: 0.62
+    y: 0.28
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.633Z

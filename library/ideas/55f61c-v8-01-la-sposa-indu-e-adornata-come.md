@@ -22,6 +22,23 @@ quiz:
   q: Nella tradizione del Solah Shringar, perché la sposa indù adornata è vista come portatrice di prosperità?
   a: Perché è considerata un'incarnazione terrena della dea Lakshmi, che porta fortuna, fertilità e buon auspicio nella nuova casa.
 deep: "Il racconto di Rati è presentato come tradizione popolare, non come fatto storico. Il rito inoltre non si riduce al gioiello: prima degli ornamenti la sposa viene purificata. I capelli sono massaggiati con oli aromatici e lavati con miscele ayurvediche (della medicina tradizionale indiana) di amla, shikakai e bhringraj. La pelle è trattata con l'ubtan, una pasta dorata di curcuma, sandalo, farina di ceci e olio."
+image_subjects:
+  - en:Solah Shringar
+  - it:Lakshmi
+  - en:Hindu wedding
+image:
+  key: 951f8b8446fd42efb7b786af.webp
+  w: 636
+  h: 900
+  credit: Raja Ravi Varma
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Ravi_Varma-Lakshmi.jpg
+  article: it:Lakṣmī
+  subject: Lakṣmī con un elefante
+  focus:
+    x: 0.47
+    y: 0.24
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.643Z

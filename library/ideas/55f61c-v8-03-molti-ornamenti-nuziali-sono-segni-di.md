@@ -22,6 +22,23 @@ quiz:
   q: Nel Solah Shringar, che cosa significano il sindoor e il mangalsutra?
   a: Il sindoor simboleggia il matrimonio e si crede assicuri lunga vita al marito; il mangalsutra, dono dello sposo, indica impegno coniugale e protezione.
 deep: "Anche la mehendi, il disegno di henné su mani e piedi, ha un valore simbolico: una macchia rossa intensa è considerata segno di amore, fertilità e buon auspicio. Gli ornamenti scambiati o applicati dallo sposo, come sindoor e mangalsutra, legano il gesto rituale alla coppia e non soltanto alla sposa."
+image_subjects:
+  - en:Bindi (decoration)
+  - en:Sindoor
+  - en:Mangalsutra
+image:
+  key: b257163e1f992afbaa32f104.webp
+  w: 800
+  h: 1170
+  credit: ellen reitman
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Kullu_Himachal_Pradesh_India_Woman.jpg
+  article: en:Bindi
+  subject: Donna indiana con bindi
+  focus:
+    x: 0.49
+    y: 0.43
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.645Z

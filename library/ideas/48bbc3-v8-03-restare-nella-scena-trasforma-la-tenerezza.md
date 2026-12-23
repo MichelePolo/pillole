@@ -21,6 +21,10 @@ quiz:
   q: Nella scena del ristorante di Lei che brilla nella battaglia, perché la regista fa restare la cinepresa anche dopo il momento commovente di Gilles?
   a: "Perché la confessione successiva, di aver taciuto per la carriera, trasforma la tenerezza di un padre in dolore: per quindici anni Marion è stata figlia unica per l'amico."
 deep: Il film dà a Pierre-Yves Cardinal, che interpreta Gilles, più di un'occasione per smentire il giudizio che ci si era fatti di lui. All'aeroporto di Roma Gilles perde il volo per Nizza e nasce il sospetto che sia stato il desiderio di restare ancora un poco seduto. Madeleine, la moglie, scopre così che a uno solo dei due era consentito perdere un aereo per riposarsi.
+image_subjects:
+  - it:Lei che brilla nella battaglia
+  - en:Joséphine Japy
+image_miss: "voce inesistente: it:Lei che brilla nella battaglia · en:Joséphine Japy: immagine già usata da un'idea della stessa fonte"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.535Z

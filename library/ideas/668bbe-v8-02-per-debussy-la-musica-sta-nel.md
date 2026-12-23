@@ -21,6 +21,22 @@ quiz:
   q: Che cosa intendeva Debussy dicendo che la musica è il silenzio tra le note, secondo l'uso che ne faceva?
   a: Che pause e quiete danno peso emotivo e incertezza alla melodia, e contribuiscono a plasmare tensione e risoluzione.
 deep: "Doug Thomas collega questa visione a un'evoluzione più ampia: man mano che la musica occidentale si sviluppa, i compositori prestano al silenzio sempre più attenzione e imparano a usarlo in modo efficace. Debussy si colloca decenni dopo Beethoven e prepara il passaggio verso un uso più radicale del silenzio."
+image_subjects:
+  - it:Claude Debussy
+  - en:Claude Debussy
+image:
+  key: 04a103c284f241f05a393a87.webp
+  w: 800
+  h: 1118
+  credit: Adam Cuerden
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg
+  article: it:Claude Debussy
+  subject: Claude Debussy
+  focus:
+    x: 0.53
+    y: 0.34
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.429Z

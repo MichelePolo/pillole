@@ -22,6 +22,19 @@ quiz:
   q: Perché la collezione Schloss, di pittura olandese e fiamminga, interessava tanto ai nazisti?
   a: Per il suo valore estetico, in linea con l'idea nazista della superiorità dell'arte nordeuropea, e perché apparteneva a una famiglia ebrea, bersaglio delle spoliazioni.
 deep: Secondo Javier Abel Miguel, il caso Schloss è diventato emblematico perché mostra i meccanismi, le giustificazioni e le alleanze di convenienza con cui furono espropriati i beni culturali ebraici in Francia. L'arte divenne così un campo di battaglia che rifletteva correnti ideologiche e politiche più ampie dell'Europa in guerra.
+image_subjects:
+  - en:Führermuseum
+  - it:Adolf Hitler
+image:
+  key: fb767ea711675fdde0956207.webp
+  w: 743
+  h: 409
+  credit: Bundesarchiv, Bild 146-1990-073-26 / CC-BY-SA 3.0
+  license: CC BY-SA 3.0 de
+  page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-073-26,_M%C3%BCnchen,_Haus_der_Deutschen_Kunst_crop.jpg
+  article: en:Führermuseum
+  subject: Casa dell'arte tedesca a Monaco
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.673Z

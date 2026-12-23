@@ -22,6 +22,21 @@ quiz:
   q: Nei pacchetti entomologici di Tommaso Lisa, che ruolo ha l'involucro secondo il richiamo a Barthes?
   a: "Non serve solo a proteggere o nascondere: esalta il valore dell'oggetto attraverso la cura della forma, ed è esso stesso parte del dono."
 deep: "Lisa ricorda i pacchi ricevuti da ragazzo: parallelepipedi di carta avana legati con spago, leggerissimi perché pieni di cotone, carta di giornale o polistirolo a proteggere gli esemplari secchi. Lo stesso valeva per la lettera di accompagnamento, inserita tra gli strati e da leggere subito ad alta voce, poi di nuovo con calma, a entusiasmo spento."
+image_subjects:
+  - it:Pacco regalo
+  - it:Roland Barthes
+  - it:Giappone
+image:
+  key: 93a65027273e78a506c1f2e0.webp
+  w: 800
+  h: 533
+  credit: Various
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg
+  article: it:Giappone
+  subject: Bandiera del Giappone
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.679Z

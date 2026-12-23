@@ -20,6 +20,20 @@ quiz:
   q: Nella tecnica «grind and bind» sviluppata da Joseph Coyle nel laboratorio di Solomon Snyder, come si individua dove si legano neurotrasmettitori o farmaci?
   a: "Si omogeneizza tessuto cerebrale, vi si fanno scorrere neurotrasmettitori o farmaci marcati con radioattività e si filtra l'eccesso: resta ciò che si è legato."
 deep: "Con questa tecnica Snyder, ricorda Coyle, «marciò attraverso il sistema nervoso»: marcò con radioattività tutti i ligandi che incontrava, cioè le molecole che si legano a un recettore, e caratterizzò recettore dopo recettore. Tra i neurotrasmettitori studiati ci furono glicina, dopamina, serotonina e GABA. Snyder scoprì così, tra l'altro, il recettore della dopamina."
+image_subjects:
+  - it:Recettore (biochimica)
+  - it:Neurotrasmettitore
+  - it:Neuroscienze
+image:
+  key: 1306291bfa553033c5c5d6d1.webp
+  w: 800
+  h: 450
+  credit: scientificanimations.com
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Neurotransmitters.jpg
+  article: it:Neurotrasmettitore
+  subject: Rilascio di neurotrasmettitori nella sinapsi
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.683Z

@@ -21,6 +21,23 @@ quiz:
   q: Nell'interpretazione della Sesta di Mahler nella trascrizione di Zemlinsky per pianoforte a quattro mani, perché i pianisti cambiano il modo di far muovere certi passaggi?
   a: Perché al pianoforte mancano il respiro dell'orchestra e l'acustica della sala, quindi certi passaggi devono muoversi diversamente perché la musica funzioni sullo strumento.
 deep: Il lavoro non è finito con la trascrizione. Nel passare da un'intera orchestra a quattro mani, dice Schlosberg, vengono continuamente nuove idee su che cosa mettere in evidenza, soprattutto nell'ultimo movimento, molto denso. Per questo la partitura, anche dopo anni di esecuzioni, offre sempre qualcosa da esplorare.
+image_subjects:
+  - en:Symphony No. 6 (Mahler)
+  - en:Gustav Mahler
+  - en:Alexander von Zemlinsky
+image:
+  key: 6e89e9476fb136c2ddf01c25.webp
+  w: 800
+  h: 955
+  credit: Moritz Nähr
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
+  article: en:Symphony No. 6 (Mahler)
+  subject: Gustav Mahler
+  focus:
+    x: 0.57
+    y: 0.27
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.638Z

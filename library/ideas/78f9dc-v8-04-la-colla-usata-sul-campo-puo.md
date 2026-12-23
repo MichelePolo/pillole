@@ -21,6 +21,20 @@ quiz:
   q: Perché la colla applicata sul fossile di Meilynodraco ha creato problemi alle scansioni con i neutroni?
   a: La colla contiene idrogeno, al quale i neutroni sono molto sensibili, e questo ha impedito di ricostruire tre vertebre del collo dai dati neutronici.
 deep: "Il problema si vede nelle scansioni confrontate dello stesso blocco di arenaria: i neutroni mostrano le ossa molto più nitidamente dei raggi X, ma evidenziano anche la colla nella crepa."
+image_subjects:
+  - en:Neutron imaging
+  - en:Paul Scherrer Institute
+  - it:Neutrone
+image:
+  key: 4bb065d5d6aaa2c8fe37b282.webp
+  w: 800
+  h: 330
+  credit: Paul Scherrer Institute
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Paul_Scherrer_Institute_Logo.svg
+  article: en:Paul Scherrer Institute
+  subject: Logo dell'Istituto Paul Scherrer
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.653Z

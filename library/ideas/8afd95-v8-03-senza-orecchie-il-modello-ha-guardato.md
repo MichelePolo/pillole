@@ -21,6 +21,10 @@ quiz:
   q: Come ha aggirato Claude Opus 5.6 l'impossibilità di ascoltare il suono che generava con il codice?
   a: Ha trasformato il suono in un'immagine, così da usare la visione per stimare se i livelli fossero corretti.
 deep: Il confronto era con GPT-6.3 Astra, che ha un ingresso audio e può valutare direttamente il proprio lavoro sonoro, e che poteva usare il modello di immagini di ChatGPT per creare le risorse grafiche. Claude ha dovuto generare tutto con il codice. Ha lavorato per 50 minuti prima di consegnare il video.
+image_subjects:
+  - en:Simon Willison
+  - it:Anthropic
+image_miss: "en:Simon Willison: immagine già usata da un'idea della stessa fonte · it:Anthropic: immagine già usata da un'idea della stessa fonte"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.532Z

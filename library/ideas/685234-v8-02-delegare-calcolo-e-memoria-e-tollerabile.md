@@ -22,6 +22,21 @@ quiz:
   q: Perché Maurizio Codogno accetta di delegare alle macchine calcolo e memoria, ma non le operazioni logiche?
   a: Perché perdere calcolo e memoria è un limite tollerabile per esseri limitati, mentre il pensiero logico è uno dei pochi modi per definirci umani e perderlo significherebbe perdere l'umanità.
 deep: "Il timore nasce dalla matematica prodotta dall'intelligenza artificiale: la logica è ciò che la matematica pratica da duemilacinquecento anni. Il confine tracciato passa tra funzioni che già affidiamo a strumenti e una funzione che ci definirebbe. Codogno la presenta come previsione personale, non come dimostrazione, e aggiunge di sperare di sbagliarsi."
+image_subjects:
+  - it:Calcolatrice
+  - it:Logica matematica
+  - it:Logica
+image:
+  key: ba47b34506e17b54fc5e19fb.webp
+  w: 800
+  h: 1160
+  credit: Christian " VisualBeo " Horvat
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:Casio_fx-85WA_20050529.jpg
+  article: it:Calcolatrice
+  subject: Calcolatrice Casio fx-85WA
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.634Z

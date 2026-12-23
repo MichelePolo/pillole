@@ -21,6 +21,22 @@ quiz:
   q: Quale doppia lettura dà Simon Willison del blocco di Anthropic sulla ricerca sul pretraining?
   a: Anthropic lo presenta come una misura di sicurezza, ma per Willison impedisce anche ai ricercatori esterni di usare Claude per recuperare terreno, mentre i modelli interni restano senza limiti.
 deep: "Willison colloca la questione nel miglioramento ricorsivo di sé (RSI, recursive self-improvement): modelli che contribuiscono a migliorare i modelli successivi. Scrive che Anthropic ottiene già aumenti significativi nella propria ricerca grazie all'assistenza del modello. Chi sviluppa il modello ne trae quindi un vantaggio che chi sta fuori non può replicare."
+image_subjects:
+  - it:Anthropic
+  - en:Simon Willison
+image:
+  key: 4efc93679d137bfe82cdbf4c.webp
+  w: 800
+  h: 889
+  credit: Paul Downey from Berkhamsted, UK
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Simon_Willison_(2929211382)_(cropped).jpg
+  article: en:Simon Willison
+  subject: Simon Willison
+  focus:
+    x: 0.46
+    y: 0.52
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.532Z

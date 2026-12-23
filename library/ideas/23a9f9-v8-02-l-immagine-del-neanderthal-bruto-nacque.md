@@ -22,6 +22,23 @@ quiz:
   q: Quale modello di estinzione, preso in prestito dall'impero, orientò la scienza sui Neanderthal tra Otto e Novecento?
   a: "L'idea di «sostituzione»: una conquista coloniale dei Cro-Magnon «superiori» sui Neanderthal «inferiori», in pratica una guerra di razza."
 deep: "Nel 1915 Arthur Keith scrisse che una forma «più virile» aveva estinto i Neanderthal, paragonando la conquista dei Cro-Magnon a quella europea delle Americhe. Boule formulò una «legge paleontologica»: due specie su rami separati, una vigorosa, l'altra un ramoscello secco schiacciato. Musei e murales a New York e Chicago diffusero l'immagine per decenni, con una ricostruzione dai capelli ispirati agli aborigeni australiani."
+image_subjects:
+  - it:Homo neanderthalensis
+  - it:Marcellin Boule
+  - en:Marcellin Boule
+image:
+  key: f268641936cca74f58575afc.webp
+  w: 800
+  h: 1067
+  credit: Georges Chevalier
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:1929_Marcellin_Boule.jpg
+  article: en:Marcellin Boule
+  subject: Marcellin Boule
+  focus:
+    x: 0.47
+    y: 0.22
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.542Z

@@ -20,6 +20,21 @@ quiz:
   q: Che cosa stabilì l'articolo di Bredt e Snyder sul ruolo dell'ossido nitrico nel sistema nervoso?
   a: Che l'ossido nitrico è un neurotrasmettitore gassoso che regola i secondi messaggeri.
 deep: Bredt era al primo anno di dottorato quando portò a Snyder alcune figure e qualche pubblicazione. Snyder guardò le immagini, scorse gli abstract, fece qualche domanda e dettò subito l'intero articolo al dittafono. Faceva così per tutte le sue oltre mille pubblicazioni, che un'assistente poi trascriveva, e dettò una bozza completa a ogni nuovo passo del lavoro.
+image_subjects:
+  - it:Ossido nitrico
+  - it:Solomon Snyder
+  - it:Johns Hopkins University
+image:
+  key: c4de0532113be081409c3e5e.webp
+  w: 800
+  h: 632
+  credit: Benjah-bmm27
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Nitric-oxide-3D-vdW.png
+  article: it:Monossido di azoto
+  subject: Modello molecolare del monossido di azoto
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.683Z

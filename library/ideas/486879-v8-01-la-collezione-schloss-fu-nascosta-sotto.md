@@ -22,6 +22,10 @@ quiz:
   q: Perché i dipinti della collezione Schloss furono spediti al Château de Chambon in casse a nome di Paul-Émile Weil?
   a: Per nascondere l'identità dei veri proprietari, la famiglia Schloss, che era ebrea.
 deep: Il raid del 24 luglio 1940, a poche settimane dalla resa della Francia, fu la prima azione congiunta tra occupanti tedeschi e collaborazionisti francesi. Nessuno sapeva che la collezione era stata spostata mesi prima. Da quel momento agenzie tedesche, polizia francese, informatori e mercanti d'arte si lanciarono nella ricerca, attratti da commissioni, favori e prestigio.
+image_subjects:
+  - en:Adolphe Schloss
+  - it:Tulle
+image_miss: "voce senza immagine libera: en:Adolphe Schloss · pagina di disambiguazione: it:Tulle"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.672Z

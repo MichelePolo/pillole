@@ -21,6 +21,19 @@ quiz:
   q: Perché il laboratorio Yemilab è costruito quasi a 1 km di profondità?
   a: Perché la roccia sovrastante scherma i muoni generati dai raggi cosmici, che altrimenti sarebbero un enorme rumore di fondo negli esperimenti sulle particelle ignote.
 deep: "La roccia però non basta. Ogni materiale da costruzione contiene tracce di elementi radioattivi che producono rumore, perciò le materie prime di Yemilab sono state valutate una a una e ammesse solo se rispettavano standard rigorosi. Sottoterra, inoltre, l'aria non circola: servono sistemi di ricircolo e filtraggio, che mantengono il radon (gas radioattivo) a livelli 300 volte inferiori a quelli in superficie."
+image_subjects:
+  - en:Yemilab
+  - it:Raggio cosmico
+image:
+  key: ecaa5513a1010e349050bbde.webp
+  w: 720
+  h: 960
+  credit: Rickinasia
+  license: CC0
+  page: https://commons.wikimedia.org/wiki/File:Yemilab_surface_office.jpg
+  article: en:Yemilab
+  subject: Ufficio di Yemilab in superficie
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.559Z

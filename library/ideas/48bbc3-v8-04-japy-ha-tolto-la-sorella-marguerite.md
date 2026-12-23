@@ -21,6 +21,10 @@ quiz:
   q: Perché, scrivendo Lei che brilla nella battaglia, Joséphine Japy ha dovuto immaginare la propria adolescenza?
   a: Perché la sorella Marguerite le ha suggerito di non comparire nel racconto, e Japy ha dovuto inventare come sarebbe stata la sua adolescenza.
 deep: "Secondo Puma, in più momenti si desidera per Marion la compagnia di qualcuno a cui poter dire di averne fin sopra i capelli di Bertille, certi di essere creduti anche quando un minuto dopo si confessa di volerle più bene che a se stessi: ci vorrebbe una sorella. Verso la fine, nell'offerta di compagnia di un'amica, si ritrova qualcosa di Marguerite."
+image_subjects:
+  - en:Joséphine Japy
+  - it:Lei che brilla nella battaglia
+image_miss: "en:Joséphine Japy: immagine già usata da un'idea della stessa fonte · voce inesistente: it:Lei che brilla nella battaglia"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.536Z

@@ -22,6 +22,23 @@ quiz:
   q: Che cosa mostra il confronto tra i romanzi sui Neanderthal di Golding e di Auel, secondo Peter Sahlins?
   a: "Che documentarsi non garantisce un'immagine corretta: Golding umanizzò i Neanderthal senza studiare la scienza, Auel si documentò ma riprodusse vecchi pregiudizi."
 deep: "Kurtén descrive il suo racconto come una revisione del vecchio modello imperiale: i figli nati dall'incontro tra i due popoli sono sterili, e Sahlins vi legge una anticipazione della genomica (lo studio dell'intero DNA di un organismo) successiva. Fu il romanzo più rigoroso, ma Auel vinse la battaglia delle vendite. Golding, a sua volta, ebbe un'eco duratura nella divulgazione, pur senza basi antropologiche."
+image_subjects:
+  - it:I Superstiti (romanzo)
+  - en:The Inheritors
+  - it:William Golding
+image:
+  key: 59b1b73e9cf73e29b659477e.webp
+  w: 800
+  h: 1078
+  credit: Autore sconosciuto
+  license: CC BY-SA 3.0 nl
+  page: https://commons.wikimedia.org/wiki/File:William_Golding_1983.jpg
+  article: it:William Golding
+  subject: William Golding
+  focus:
+    x: 0.5
+    y: 0.39
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.542Z

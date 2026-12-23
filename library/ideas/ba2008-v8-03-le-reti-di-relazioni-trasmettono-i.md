@@ -22,6 +22,22 @@ quiz:
   q: Perché per Bourdieu le reti di relazioni possono riprodurre le disuguaglianze economiche?
   a: Perché alimentare una rete costa tempo, energie e denaro, e chi ha più risorse ottiene più vantaggi dai propri contatti e costruisce più facilmente nuovi legami.
 deep: "Bourdieu cita come esempio i circoli esclusivi, dove l'accesso è regolato per riservare ai soci i vantaggi del conoscersi e aiutarsi. Lo stesso accade nelle occasioni sociali, come cene, feste o eventi privati, a cui si partecipa solo se qualcuno invita: entrare in contatto con persone fuori dalla propria cerchia dipende dalle relazioni che si hanno già."
+image_subjects:
+  - it:Pierre Bourdieu
+  - it:Capitale sociale
+image:
+  key: fdfef4e05c72e6c4d3372d70.webp
+  w: 800
+  h: 1154
+  credit: Bernard Lambert
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg
+  article: it:Pierre Bourdieu
+  subject: Pierre Bourdieu
+  focus:
+    x: 0.44
+    y: 0.46
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.548Z

@@ -20,6 +20,23 @@ quiz:
   q: Nella trascrizione di Zemlinsky della Sesta di Mahler, come hanno trattato il colpo di martello Faliks e Schlosberg?
   a: "Hanno deciso di non riprodurlo: dopo aver considerato espedienti e un percussionista, hanno ritenuto che il dramma e la struttura fossero già nella versione per pianoforte."
 deep: "Per Faliks la scelta è coerente con lo strumento: la versione è scritta per il pianoforte, e il dramma e la struttura sono già nella musica. Schlosberg aggiunge che i colpi di martello sono solo un elemento di un quadro molto più ampio, fatto della portata emotiva dell'opera, del bellissimo movimento lento e della natura caleidoscopica del finale."
+image_subjects:
+  - en:Symphony No. 6 (Mahler)
+  - en:Gustav Mahler
+  - en:Alexander von Zemlinsky
+image:
+  key: 98e75dc718c181bdfbcb0608.webp
+  w: 575
+  h: 700
+  credit: "The original uploader was Eaaumi at German Wikipedia. (Original text: nicht bekannt)"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Zemlinsky.jpg
+  article: en:Alexander von Zemlinsky
+  subject: Alexander von Zemlinsky
+  focus:
+    x: 0.53
+    y: 0.29
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.639Z

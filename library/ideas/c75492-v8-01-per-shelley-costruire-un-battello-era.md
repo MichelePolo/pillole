@@ -22,6 +22,23 @@ quiz:
   q: Perché Shelley voleva costruire un battello a vapore, secondo John Gardner?
   a: Perché vedeva nella nave a vapore un mezzo, come l'editore, per amplificare e diffondere la sua poesia politica radicale, in analogia con il lavoro del poeta.
 deep: "L'idea della leva viene da Archimede, e Shelley la applicava alla letteratura. Già da giovane affidava i suoi messaggi a mezzi insoliti: nel 1812 lanciò nel canale di Bristol bottiglie piene di «conoscenza», in un sonetto sperava che ispirassero all'azione, e fece partire con un pallone il suo opuscolo anarchico Declaration of Rights."
+image_subjects:
+  - it:Percy Bysshe Shelley
+  - it:Livorno
+  - it:Battello a ruote
+image:
+  key: 5ca13da56d12aa59f2b5cbd1.webp
+  w: 800
+  h: 983
+  credit: Da Amelia Curran
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Percy_Bysshe_Shelley_by_Alfred_Clint.jpg
+  article: it:Percy Bysshe Shelley
+  subject: Percy Bysshe Shelley
+  focus:
+    x: 0.48
+    y: 0.36
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.684Z

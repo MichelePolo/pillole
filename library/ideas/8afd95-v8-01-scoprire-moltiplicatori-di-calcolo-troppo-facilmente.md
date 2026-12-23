@@ -20,6 +20,19 @@ quiz:
   q: Perché Sam McCandlish di Anthropic vuole bloccare l'aiuto di Claude alla ricerca sul pretraining?
   a: Perché i modelli scoprono sempre meglio algoritmi che danno più potenza con lo stesso calcolo, e se fosse banale trovarli i rischi dell'IA potente si diffonderebbero in fretta.
 deep: "Oltre ai rischi già detti, McCandlish cita altri due scenari che non vuole alimentare: un'esplosione di intelligenza, cioè un salto di capacità a catena, che gli esseri umani non riescano più a controllare, e governi autoritari che colmino il divario con le democrazie."
+image_subjects:
+  - it:Anthropic
+  - en:Anthropic
+image:
+  key: 9f0174bc6d3c618f598af31c.webp
+  w: 800
+  h: 824
+  credit: HaeB
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg
+  article: en:Anthropic
+  subject: Uffici di Slack a San Francisco
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.531Z

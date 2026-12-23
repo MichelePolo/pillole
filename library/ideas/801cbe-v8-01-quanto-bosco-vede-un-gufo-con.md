@@ -20,18 +20,20 @@ quiz:
   q: Come cambia la zona vista da entrambi gli occhi tra i gufi degli spazi aperti e quelli della vegetazione fitta?
   a: Nelle specie della vegetazione fitta è mediamente più larga. Nel punto di massima sovrapposizione arriva a circa 50 gradi, contro i 41 delle specie degli spazi aperti.
 deep: Anche la dieta conta. Le specie che si nutrono di invertebrati avevano un campo binoculare più ampio di quelle che cacciano vertebrati, soprattutto mammiferi. Una possibile spiegazione riguarda l’udito. Un rapace che cerca un roditore può orientarsi sul rumore della preda persino quando la neve la nasconde alla vista.
+image_subjects:
+  - it:Gufo
+  - it:Campo visivo
+  - it:Visione binoculare
 image:
-  key: 30dca02671c65f4d3e0d17af.webp
+  key: fa341cb259b747ae2249b443.webp
   w: 800
-  h: 1067
-  credit: BS Thurner Hof
+  h: 515
+  credit: Created by w:User:Zyxwv99 Derivative work (translation to Italian) Ciao57
   license: CC BY-SA 3.0
-  subject: Gufo comune allo zoo di Colonia
-  article: it:Asio otus
-  focus:
-    x: 0.51
-    y: 0.38
-  page: https://commons.wikimedia.org/wiki/File:Asio_otus.jpg
+  page: https://commons.wikimedia.org/wiki/File:Field_of_view_it.svg
+  article: it:Campo visivo
+  subject: Campo visivo di entrambi gli occhi
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T10:19:13.052Z

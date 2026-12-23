@@ -20,18 +20,22 @@ quiz:
   q: Come cambiava il comportamento delle compagne davanti a una lesione della tibia?
   a: Dedicavano più tempo alla cura locale della ferita e lasciavano la zampa al suo posto.
 deep: Il punto della ferita conta anche per la circolazione. Le immagini anatomiche mostrano che gran parte dei muscoli coinvolti nel movimento dell’emolinfa, il liquido circolante degli insetti, si trova nel femore. Gli autori ipotizzano che una lesione in quel punto rallenti il flusso e lasci più tempo per il soccorso.
+image_subjects:
+  - en:Camponotus floridanus
+  - en:Carpenter ant
 image:
   key: 8a19631dbfff9afedccf47a8.webp
   w: 800
   h: 629
-  credit: April Nobile / AntWeb.org
-  license: CC BY-SA 3.0
+  credit: The photographer and www.AntWeb.org
+  license: CC BY 4.0
   page: https://commons.wikimedia.org/wiki/File:Camponotus_floridanus_casent0103673_profile_1.jpg
   article: en:Camponotus floridanus
-  subject: Formica carpentiera della Florida
+  subject: Formica Camponotus floridanus
   focus:
     x: 0.25
     y: 0.4
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.182Z

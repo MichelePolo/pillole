@@ -21,6 +21,20 @@ quiz:
   q: In Dune - Parte tre, che cosa esprime il passaggio dalla luce del deserto ai palazzi bui, secondo il critico Davide De Marco?
   a: "Esprime lo spaesamento di Paul e Alia, per cui il futuro non è più leggibile: la fotografia riflette la psiche di Paul."
 deep: Paul è ovunque nelle parole dei sudditi, ma di fatto invisibile. La moglie Irulan, per trovarlo, supera prove simili a un labirinto e lo scopre in un'enorme sala senza luce, accovacciato come un mendicante a leggere un testo sacro a lume di candela. Così l'impostazione politica dei primi due capitoli diventa introspettiva.
+image_subjects:
+  - it:Dune - Parte tre
+  - it:Denis Villeneuve
+  - it:Caravaggio
+image:
+  key: 11c93237873d1896c7f7b9b4.webp
+  w: 768
+  h: 413
+  credit: Legendary Pictures
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Dune_part_three_title_with_orange_awesome_background.jpg
+  article: it:Dune - Parte tre
+  subject: Logo di Dune - Parte tre
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.686Z

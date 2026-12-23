@@ -21,6 +21,11 @@ quiz:
   q: Che cosa dimostrò l'esperimento di Richard Wright con gli operai su Melanctha di Gertrude Stein?
   a: Che la prosa di Stein, pur sperimentale, letta ad alta voce è comprensibile anche a persone semianalfabete, perché vicina al parlato.
 deep: L'episodio è raccontato da Fernanda Pivano nel saggio Gertrude Stein, pioniera di un secolo. Dopo l'esperimento, Wright disse che la fascinazione per la prosa di Stein non lo spaventava più. Nella lettura silenziosa, invece, il suo stile suscita fastidio e attrazione insieme e chiede al lettore pazienza. Stein stessa diceva che le frasi non sono emotive, i paragrafi sì.
+image_subjects:
+  - it:Richard Wright
+  - en:Three Lives
+  - it:Gertrude Stein
+image_miss: "pagina di disambiguazione: it:Richard Wright · pagina di disambiguazione: en:Three Lives · licenza non ammessa (Public domain): Gertrude_Stein_1935-01-04.jpg"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.661Z

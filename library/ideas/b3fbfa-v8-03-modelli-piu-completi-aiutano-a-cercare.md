@@ -20,6 +20,23 @@ quiz:
   q: Perché includere nei modelli del ringdown l'onda diretta, pur non sondando l'orizzonte, serve a mettere alla prova la relatività generale?
   a: Perché un modello che tiene conto di ogni componente del segnale rende più facile riconoscere eventuali deviazioni dalle previsioni di Einstein.
 deep: L'onda diretta ha un'ampiezza circa dieci volte inferiore a quella del modo fondamentale, la nota principale del ringdown, ed è risultata stabile. Nel caso principale, una fusione di due buchi neri di massa uguale e in rapida rotazione, è stata identificata con una significatività statistica di circa 4 sigma. Risultati analoghi emergono dalle altre simulazioni del catalogo.
+image_subjects:
+  - it:Relatività generale
+  - it:Albert Einstein
+  - en:Gravitational wave
+image:
+  key: 368cccd0b28ef49812daa3c6.webp
+  w: 800
+  h: 998
+  credit: Ferdinand Schmutzer (1870-1928)
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Einstein1921_by_F_Schmutzer_4.jpg
+  article: it:Relatività generale
+  subject: Albert Einstein
+  focus:
+    x: 0.46
+    y: 0.4
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.651Z

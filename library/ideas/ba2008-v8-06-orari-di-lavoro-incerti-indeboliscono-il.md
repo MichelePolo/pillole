@@ -22,6 +22,20 @@ quiz:
   q: Perché negli Stati Uniti gli orari di lavoro incerti nei servizi indeboliscono il sostegno sociale?
   a: Perché turni imprevedibili rendono difficile coltivare i rapporti e ricambiare l'aiuto, minando la reciprocità su cui si fondano molte relazioni.
 deep: Il tempo è scandito dagli orari di lavoro, dagli spostamenti quotidiani e dalle responsabilità domestiche e di cura, ancora distribuite in modo diseguale tra uomini e donne. Per questo gli esperti suggeriscono di valutare le regole sugli orari anche in base al tempo che resta alle persone e alla possibilità di condividerlo con altri.
+image_subjects:
+  - it:Settore terziario
+  - it:Tempo libero
+image:
+  key: bad4bbbbbb4e21adaa3e1289.webp
+  w: 689
+  h: 613
+  credit: National Institute of Standards and Technology’s Manufacturing Engineering
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Product%E2%80%99s_lifecycle.jpg
+  article: en:Tertiary sector
+  subject: Schema del ciclo di vita del prodotto
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.549Z

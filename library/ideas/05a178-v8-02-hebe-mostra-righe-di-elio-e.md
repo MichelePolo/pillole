@@ -20,6 +20,10 @@ quiz:
   q: Quale combinazione di righe nello spettro della galassia Hebe fa pensare a stelle primordiali?
   a: Intense righe di idrogeno ed elio ionizzato, senza righe di elementi più pesanti (metalli), che è ciò che ci si aspetta da stelle primordiali massicce e ultraviolette.
 deep: "I ricercatori hanno considerato spiegazioni alternative: stelle di Wolf-Rayet (stelle massicce in fase avanzata, che hanno perso gli strati esterni), estremamente calde e luminose, un buco nero di piccola massa in accrescimento, o la radiazione del buco nero supermassiccio attivo al centro della vicina GN-z11. Nessuno scenario ha riprodotto in modo soddisfacente tutte le proprietà osservate. I modelli teorici dell'Università di Firenze sono serviti anche a escludere galassie ordinarie a bassa metallicità (poca presenza di elementi pesanti)."
+image_subjects:
+  - en:Webb (telescopio spaziale)
+  - it:Popolazione III (stelle)
+image_miss: "voce inesistente: en:Webb (telescopio spaziale) · voce inesistente: it:Popolazione III (stelle)"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.557Z

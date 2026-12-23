@@ -21,6 +21,23 @@ quiz:
   q: Nello studio di Dyer, Chung e Moore sulle simulazioni di fusioni di buchi neri, perché l'onda diretta non si rivela uno strumento per sondare l'orizzonte?
   a: Perché la sua frequenza, pur restando vicina al valore dell'orizzonte, oscilla del 10-20 per cento nel tempo e non converge verso di esso.
 deep: "Le simulazioni, tratte dal catalogo pubblico della collaborazione Sxs, contengono pochissimo rumore e sono perciò adatte a isolare un segnale così debole. Gli autori notano che in parte il comportamento è atteso: per un osservatore lontano l'oggetto in caduta si avvicina all'orizzonte senza mai raggiungerlo, e la frequenza dell'orizzonte è solo un valore limite. Dyer non esclude altre vie."
+image_subjects:
+  - it:Buco nero
+  - it:Onde gravitazionali
+  - en:Black hole
+image:
+  key: bcb1eeb1f5c7b18897c20316.webp
+  w: 800
+  h: 800
+  credit: ESO
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg
+  article: en:Black hole
+  subject: Il buco nero della galassia M87
+  focus:
+    x: 0.48
+    y: 0.4
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.651Z

@@ -20,6 +20,9 @@ quiz:
   q: Secondo Gertrude Stein, che cosa richiede l'essere un genio?
   a: Molto tempo passato seduti in giro senza fare niente.
 deep: Levy osserva che la parola genio non ha una declinazione al femminile, e che così il privilegio di fregiarsene spettava solo a una parte dell'umanità. Per questo scrive che Stein era il genio di casa, non l'angelo del focolare. Stein riconobbe il genio in sé e non nel fratello Leo, e questo bastò a sancire la rottura tra loro.
+image_subjects:
+  - it:Gertrude Stein
+image_miss: "licenza non ammessa (Public domain): Gertrude_Stein_1935-01-04.jpg"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.662Z

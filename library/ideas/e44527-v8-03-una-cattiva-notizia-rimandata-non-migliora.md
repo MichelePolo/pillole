@@ -21,6 +21,9 @@ quiz:
   q: Che cosa imparò Deborah Sarvis dal marito Ronz sul dire le cose difficili?
   a: Imparò che conviene dirle subito, perché le cattive notizie non migliorano col tempo, e che la verità non porta necessariamente le persone ad andarsene.
 deep: "L'onestà di Ronz era a volte quasi brutale, e per Sarvis imparare a non temerla richiese tempo. Ancora oggi sente la sua voce quando evita qualcosa di difficile. Quando voleva sottrarsi a un impegno preso, lui diceva invece, con un sorriso: «A volte la verità cambia»."
+image_subjects:
+  - it:Matrimonio
+image_miss: "it:Matrimonio: immagine già usata da un'idea della stessa fonte"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.528Z

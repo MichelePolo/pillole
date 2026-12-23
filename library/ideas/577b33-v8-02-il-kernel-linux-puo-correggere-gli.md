@@ -22,6 +22,20 @@ quiz:
 deep: "Il comportamento è regolato da /proc/cpu/alignment, dove contatori separati contano le correzioni in spazio utente e nel kernel. L'istruzione che fallisce nell'esempio è VLDR, che carica un registro per la matematica in virgola mobile: dmesg segnala che non viene riconosciuta. Antirez suppone che l'implementazione del kernel sia semplicemente incompleta."
 warnings:
   - titolo di 11 parole (avviso oltre 10)
+image_subjects:
+  - en:Linux kernel
+  - en:ARM architecture family
+image:
+  key: b33b05d5a119acafee857406.webp
+  w: 800
+  h: 683
+  credit: "Logo-rework as vector-graphic: Smartcom5 Idea: Arm, Ltd., 2011 for ARMv8"
+  license: CC BY-SA 3.0
+  page: https://commons.wikimedia.org/wiki/File:AArch64_logo.svg
+  article: en:ARM architecture family
+  subject: Logo di AArch64
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.668Z

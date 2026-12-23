@@ -20,6 +20,19 @@ quiz:
   q: Nello studio di Bruno, Casalone e Ghinetti sui contratti collettivi, in quale punto della griglia retributiva i contratti firmati da Cgil, Cisl e Uil si distinguono dagli altri?
   a: Al livello di inquadramento più basso, dove il minimo è più alto di circa il 15 per cento a parità di settore; al vertice non c'è differenza, quindi la griglia è più compressa.
 deep: "La compressione è misurata con il coefficiente di variazione (rapporto tra deviazione standard e media) dei minimi, che vale in media 0,178: più è basso, più i minimi dello stesso contratto sono ravvicinati. Nei contratti dei confederali è inferiore del 23 per cento. La differenza vale a parità di settore, quindi non dipende dal fatto che i confederali firmino in comparti con minimi già più alti."
+image_subjects:
+  - it:Confederazione generale italiana del lavoro
+  - it:Cgil
+image:
+  key: f1ebe64e56d1ed0f7d9128d7.webp
+  w: 800
+  h: 1099
+  credit: "Originale: Antonio Romano Vettoriale: NiloGlock"
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:CGIL.svg
+  article: it:Confederazione Generale Italiana del Lavoro
+  subject: Logo della CGIL
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.435Z

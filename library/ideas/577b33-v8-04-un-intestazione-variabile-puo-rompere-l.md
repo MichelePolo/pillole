@@ -20,6 +20,10 @@ quiz:
   q: Perché in Redis 3.2 la funzione di hash delle chiavi ha cominciato a fare accessi non allineati?
   a: Perché l'intestazione delle stringhe SDS è diventata di dimensione variabile, e quindi i dati da elaborare non partono più sempre da indirizzi allineati.
 deep: Il passaggio a SipHash è anche una correzione di sicurezza contro gli attacchi HashDoS, che sfruttano le collisioni dell'hash per rallentare il programma. Redis usa la variante SipHash1-2, con meno round, per evitare un rallentamento notevole. Secondo antirez non risultano attacchi pratici, e resta più sicura di Murmurhash2, dove si possono generare collisioni indipendenti dal seed.
+image_subjects:
+  - en:Redis
+  - en:SipHash
+image_miss: "voce senza immagine libera: en:Redis, e voce senza immagine libera: it:Redis · voce senza immagine libera: en:SipHash"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.669Z

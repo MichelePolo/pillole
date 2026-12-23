@@ -22,6 +22,20 @@ quiz:
   q: Perché Maurizio Codogno ritiene che la matematica prodotta dai modelli di frontiera renderebbe irrilevanti i matematici?
   a: Perché resterebbe inconoscibile, tenuta segreta per non favorire la concorrenza, e cancellerebbe il lavoro umano di millenni senza lasciare ai matematici nulla da fare.
 deep: L'Advisory Group on Mathematics and Artificial Intelligence ha chiesto di pubblicare i sorgenti Lean non oscurati, con una versione leggibile e una dimostrazione in linguaggio naturale. Chiede anche di indicare modelli, prompt e risorse usati, e di annunciare i risultati solo insieme alle dimostrazioni, nei repository standard e non sui social.
+image_subjects:
+  - en:Lean (proof assistant)
+  - en:Automated theorem proving
+  - en:Large language model
+image:
+  key: 6196585deb6f771ba95fb6c8.webp
+  w: 800
+  h: 384
+  credit: Lean
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Lean_logo2.svg
+  article: en:Lean (proof assistant)
+  subject: Logo di Lean
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.635Z

@@ -20,6 +20,22 @@ quiz:
   q: Nello studio di Bruno, Casalone e Ghinetti sui contratti collettivi, su quali aspetti della griglia retributiva incide il settore e su quale poco?
   a: Il settore incide soprattutto sull'altezza dei minimi e sul numero di livelli del contratto, mentre incide poco sulla compressione, cioè sulla distanza tra un livello e l'altro.
 deep: "Dal lato datoriale non emerge nulla di robusto: la presenza tra i firmatari di una delle sette maggiori associazioni datoriali (che rappresentano le imprese), Confindustria inclusa, non ha effetti significativi su nessuna delle grandezze considerate. Solo Confindustria, presa da sola, risulta associata a minimi più alti, tranne che al livello più basso, e a distanze maggiori tra i livelli."
+image_subjects:
+  - it:Contratto collettivo nazionale di lavoro
+  - it:Confederazione generale italiana del lavoro
+image:
+  key: 63c662cdc7b44add27d6f43f.webp
+  w: 800
+  h: 354
+  credit: Javierme Javier Mediavila Ezquibela
+  license: CC BY 3.0
+  page: https://commons.wikimedia.org/wiki/File:2013_06_11_Bilbao_OTA_Moyua.jpg
+  article: en:Collective agreement
+  subject: Manifestazione dei dipendenti OTA a Bilbao
+  focus:
+    x: 0.46
+    y: 0.38
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.436Z

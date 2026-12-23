@@ -22,6 +22,20 @@ quiz:
 deep: Antirez attribuisce la differenza tra i due modelli a una gestione poco efficiente delle chiamate di sistema come write e read, che richiedono un cambio di contesto. I numeri del modello B restano per lui sufficienti per la maggior parte delle applicazioni, perché Redis non serve di solito client esterni e il pipelining è semplice da usare nei registri ad alto carico.
 warnings:
   - occhiello di 9 parole (avviso oltre 8)
+image_subjects:
+  - it:Raspberry Pi
+  - en:Redis
+image:
+  key: f21c2951616fb5e087f963f7.webp
+  w: 800
+  h: 533
+  credit: SimonWaldherr
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_5,_Pi_400,_Pico_and_Zero_2.jpg
+  article: it:Raspberry Pi
+  subject: Vari modelli di Raspberry Pi
+  bg: "#f5f6f9"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.669Z
