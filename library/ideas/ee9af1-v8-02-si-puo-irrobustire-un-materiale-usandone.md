@@ -1,0 +1,35 @@
+---
+id: ee9af1-v8-02-si-puo-irrobustire-un-materiale-usandone
+lang: it
+kind: concetto
+context: Claire Dancer, materiali per atterraggi spaziali
+topics:
+  - fisica
+  - tecnologia
+subtopics:
+  - altro
+source:
+  id: ee9af178864e
+  lang: en
+  title: "Metamaterials: engineering sound, strength and invisibility"
+  author: James Dacey
+  site: Physics World
+  url: https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/
+anchor: high-performance materials could be modified to stay strong while using far less material, making them ideal for extreme applications such as spacecraft landings
+anchor_check: exact
+quiz:
+  q: Secondo Claire Dancer, quale vantaggio offre la modifica strutturale dei materiali ad alte prestazioni?
+  a: Restano resistenti usando molto meno materiale, e sono quindi adatti ad applicazioni estreme come gli atterraggi spaziali.
+deep: Dancer parla di metamateriali costruiti con ceramiche, metalli e polimeri, e indica la difficoltà di unire resistenza e proprietà funzionali. Un'altra sfida da affrontare, insieme a Gianluca Memoli, è il passaggio dalla produzione di laboratorio alla produzione di massa.
+image_subjects:
+  - en:Metamaterial
+  - en:Claire Dancer
+image_miss: "en:Metamaterial: immagine già usata da un'idea della stessa fonte · voce inesistente: en:Claire Dancer"
+prompt_version: v8
+model: claude-sonnet-5-5
+created: 2026-12-20T02:20:54.422Z
+---
+
+# Come alleggerire un materiale che deve reggere un urto
+
+Per un veicolo spaziale anche la struttura che assorbe le sollecitazioni dell’atterraggio pesa sul carico da trasportare. La ricercatrice Claire Dancer studia materiali in cui si può cambiare la disposizione interna della materia. ==Una struttura ben scelta può conservare la resistenza richiesta usando meno materiale.== Una delle difficoltà è riprodurre su larga scala ciò che funziona in laboratorio.
