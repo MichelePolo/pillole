@@ -5216,3 +5216,22 @@
 {"id":"05a178-v8-01-senza-metalli-le-stelle-nascono-piu","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Senza metalli le prime stelle erano più massicce»: Ripete l'affermazione di «Senza metalli le prime stelle erano più massicce»: senza metalli le stelle nascono più massicce perché il raffreddamento è meno efficace, con la stessa spiegazione sulla frammentazione della nube; aggiunge solo dettagli sulla vita breve e sulla Popolazione III, che non cambiano il nucleo.","by":"auto","duplicate_of":"91db20-v8-01-senza-metalli-le-prime-stelle-erano","at":"2026-12-22T02:20:34.521Z"}
 {"id":"45a6ab-v8-01-in-np-le-soluzioni-si-controllano","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «P e NP distinguono problemi facili da risolvere e da verificare»: La tesi che P contiene problemi facili da risolvere, che NP contiene problemi facili da verificare e che resta aperta la questione se le classi coincidano è già detta in «P e NP distinguono problemi facili da risolvere e da verificare»; l'esempio della valigia è solo un'analogia.","by":"auto","duplicate_of":"c5f2c4-v3-01-p-e-np-distinguono-problemi-facili","at":"2026-12-22T02:21:08.652Z"}
 {"id":"45a6ab-v8-02-3sat-traduce-in-se-ogni-problema","prompt_version":"v8","verdict":"discard","reason":"duplicato","note":"scartata in automatico, ripete «Un problema NP-completo racchiude tutti quelli di NP»: L'affermazione centrale, cioè che 3SAT è NP-completo e che un algoritmo veloce per esso risolverebbe tutta NP, è già espressa in «Un problema NP-completo racchiude tutti quelli di NP», che cita esplicitamente 3-SAT; l'aggiunta di Karp e della spiegazione con gli interruttori non introduce una tesi nuova.","by":"auto","duplicate_of":"79eed7-v3-04-un-problema-np-completo-racchiude-tutti","at":"2026-12-22T02:21:08.653Z"}
+{"id":"f34d87-v8-01-quale-mare-ti-sembra-normale","prompt_version":"v8","verdict":"keep","at":"2026-12-22T06:34:39.603Z"}
+{"id":"801cbe-v8-01-quanto-bosco-vede-un-gufo-con","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
+{"id":"c43484-v8-01-un-barbagianni-vede-una-figura-nascosta","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
+{"id":"56e6de-v8-01-perche-il-barbagianni-bianco-caccia-rivolto","prompt_version":"v8","verdict":"keep","at":"2026-12-22T10:19:13.940Z"}
+{"id":"1cd0c1-v8-01-il-gatto-nota-quando-la-tua","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"206005-v8-01-gli-stessi-squali-si-ritrovano-per","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"7494aa-v8-01-il-drago-di-komodo-ha-denti","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"1847da-v8-01-il-pangolino-scava-gli-uccelli-usano","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"15aa70-v8-01-come-si-capisce-se-una-medusa","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"911642-v8-01-prima-si-puliscono-il-pelo-poi","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"fae489-v8-01-quando-tutto-il-nido-entra-in","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"17de59-v8-01-la-taglia-di-un-gorilla-si","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"b21fd5-v8-01-prima-del-bambu-il-falso-pollice","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"8e4a14-v8-01-il-furetto-segue-il-dito-anche","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"431e74-v8-01-il-geco-sente-il-terreno-con","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"226899-v8-01-un-alga-produce-ossigeno-nell-uovo","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"bb6cd8-v8-01-le-formiche-cambiano-soccorso-in-base","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"573f3a-v8-01-anche-la-danza-delle-api-richiede","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
+{"id":"585dca-v8-01-la-vespa-samurai-preferisce-le-uova","prompt_version":"v8","verdict":"keep","at":"2026-12-22T12:47:17.186Z"}
