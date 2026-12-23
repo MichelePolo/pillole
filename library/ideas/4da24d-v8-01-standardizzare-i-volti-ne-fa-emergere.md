@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.643Z
 ---
 
-# Standardizzare i volti ne fa emergere la singolarità
+# Le fototessere dei marinai prima dei ritratti di Avedon
 
-Durante la seconda guerra mondiale Richard Avedon, assegnato alla Marina mercantile americana, fece migliaia di fotografie d'identità di marinai: circa centomila volti, secondo il suo ricordo, ripresi in condizioni quasi identiche. Secondo Pino Musi, quell'esperienza contiene già una questione di tutta la sua opera, il rapporto tra identità di una persona e sua rappresentazione. Un dispositivo pensato per identificare e classificare finisce per mostrare ciò che non si lascia classificare: con la stessa inquadratura, la stessa luce e la stessa distanza, i volti non producono immagini equivalenti. ==Più la procedura si standardizza, più emerge ciò che resiste a ogni standard.==
+Durante la seconda guerra mondiale Richard Avedon fotografò per i documenti d’identità i marinai della marina mercantile americana. La procedura cambiava poco da una persona all’altra. Il fotografo e critico Pino Musi vi riconosce una premessa dei suoi celebri ritratti su fondo bianco. ==Quando luce, distanza e inquadratura restano uguali, anche una piccola differenza tra due volti risalta.==

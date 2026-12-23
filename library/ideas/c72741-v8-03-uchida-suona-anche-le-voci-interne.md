@@ -23,21 +23,12 @@ deep: "La notorietà internazionale arrivò nel 1982 con cicli di concerti a Lon
 image_subjects:
   - it:Mitsuko Uchida
   - it:Seconda scuola di Vienna
-image:
-  key: 32ab486f40ae4f6a62bc8d6e.webp
-  w: 800
-  h: 501
-  credit: Phintias
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Music_lesson_Staatliche_Antikensammlungen_2421.jpg
-  article: it:Seconda scuola di Vienna
-  subject: Lezione di musica su anfora attica
-  subject_by: model
+image_miss: Immagine generata dalla ricerca poco pertinente al soggetto della scheda.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.512Z
 ---
 
-# Uchida suona anche le voci interne della musica
+# Le melodie che Mitsuko Uchida ascolta nel mezzo
 
-Mitsuko Uchida è nota per la dedizione ai classici viennesi, Mozart, Beethoven, Schubert, e alla Seconda scuola di Vienna, il gruppo di compositori intorno ad Arnold Schönberg. Le sue esecuzioni sono spesso intime e raccolte: un suono limpido e intenso, dinamiche, cioè i passaggi tra piano e forte, graduate con finezza e un'attenta distinzione delle voci. Alla precisione unisce una cura estrema per i dettagli della partitura. ==Non cura soltanto le voci esterne, ma anche le linee interne (le voci intermedie, fra la più acuta e la più grave) che definiscono l'architettura di un brano==, e così porta il pubblico nel suo mondo.
+Al pianoforte si seguono facilmente la melodia più acuta e il basso. Fra questi due estremi si muovono altre linee, a volte quasi nascoste. Nelle interpretazioni di Mitsuko Uchida, osserva Maureen Buja, si può seguire anche il loro percorso. ==Variando il peso di ciascuna voce, la pianista fa sentire come il brano è costruito.==

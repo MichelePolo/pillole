@@ -17,18 +17,14 @@ source:
 anchor: hanno rivelato intense righe di emissione dell’idrogeno e dell’elio ionizzato, senza evidenziare quelle di elementi più pesanti
 anchor_check: exact
 quiz:
-  q: Quale combinazione di righe nello spettro della galassia Hebe fa pensare a stelle primordiali?
-  a: Intense righe di idrogeno ed elio ionizzato, senza righe di elementi più pesanti (metalli), che è ciò che ci si aspetta da stelle primordiali massicce e ultraviolette.
-deep: "I ricercatori hanno considerato spiegazioni alternative: stelle di Wolf-Rayet (stelle massicce in fase avanzata, che hanno perso gli strati esterni), estremamente calde e luminose, un buco nero di piccola massa in accrescimento, o la radiazione del buco nero supermassiccio attivo al centro della vicina GN-z11. Nessuno scenario ha riprodotto in modo soddisfacente tutte le proprietà osservate. I modelli teorici dell'Università di Firenze sono serviti anche a escludere galassie ordinarie a bassa metallicità (poca presenza di elementi pesanti)."
-image_subjects:
-  - en:Webb (telescopio spaziale)
-  - it:Popolazione III (stelle)
-image_miss: "voce inesistente: en:Webb (telescopio spaziale) · voce inesistente: it:Popolazione III (stelle)"
+  q: "Quale caratteristica dello spettro di Hebe suggerisce la presenza di stelle primordiali?"
+  a: "Le righe intense di idrogeno ed elio ionizzato, insieme alla mancata rilevazione delle righe di elementi più pesanti."
+deep: "Il gruppo ha valutato anche altre possibili sorgenti della radiazione, fra cui stelle molto calde in fase evoluta e un buco nero in accrescimento. I modelli confrontano queste ipotesi con più righe dello spettro e con i limiti superiori per gli elementi più pesanti."
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.557Z
 ---
 
-# Hebe mostra righe di elio e nessun metallo
+# Che cosa ha visto Webb nella galassia Hebe?
 
-Lo spettro della galassia Hebe, osservata da Webb con lo strumento NirSpec quando l'universo aveva 440 milioni di anni, mostra intense righe di emissione dell'idrogeno e dell'elio ionizzato (privato di elettroni), ma nessuna riga di metalli, cioè di elementi più pesanti. È la combinazione attesa da stelle primordiali molto massicce, che emettono un'intensa radiazione ultravioletta. Secondo Stefania Salvadori, i limiti molto stringenti su carbonio, ossigeno e neon rendono difficile attribuire i segnali alle stelle ordinarie; i modelli indicano che più della metà della popolazione stellare ha composizione primordiale. Per Giovanni Cresci è la miglior evidenza finora ottenuta di stelle di Popolazione III (prime stelle, nate da gas senza elementi pesanti).
+La luce di Hebe ci raggiunge da quando l’universo aveva circa 440 milioni di anni. Nel suo spettro Webb ha rilevato righe intense dell’idrogeno e dell’elio ionizzato. Carbonio, ossigeno e neon sono invece rimasti sotto i limiti di rilevazione. ==È una combinazione che gli astronomi si aspettano da stelle nate da gas primordiale.== Quanto siano stringenti quei limiti permette di mettere alla prova anche altre spiegazioni.

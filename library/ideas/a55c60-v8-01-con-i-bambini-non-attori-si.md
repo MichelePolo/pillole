@@ -19,7 +19,7 @@ anchor_check: exact
 quiz:
   q: Come lavora Kazuya Murayama in The Ballet Lesson con i due bambini che non avevano mai recitato?
   a: Adatta la sceneggiatura sul set, taglia le battute lunghe e propone scene non scritte, in modo che i bambini giochino invece di recitare.
-deep: "Murayama racconta che il suo aiuto regista, molto più anziano di lui, nei giorni senza riprese portava i bambini all'acquario per metterli di buonumore. I due frequentano una normale scuola elementare in Giappone, dove sono isolati perché hanno tratti occidentali tra compagni asiatici: la solitudine che vivono nel film è anche la loro."
+deep: "Nei giorni senza riprese, racconta Murayama, il suo aiuto regista accompagnava i bambini all’acquario. Il tempo passato insieme lontano dalla macchina da presa faceva parte del lavoro con i giovani interpreti."
 image_subjects:
   - en:The Ballet Lesson
   - en:Kazuya Murayama
@@ -29,6 +29,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.657Z
 ---
 
-# Con i bambini non attori si gioca, non si recita
+# La scena improvvisata sul tetto dell’auto in The Ballet Lesson
 
-The Ballet Lesson è un road movie (film di viaggio) con due fratelli nippo-russi, Nikita e Nina, che non avevano mai recitato. Il regista Kazuya Murayama aveva scritto una sceneggiatura, ma sul set ne ha cambiato molte parti e ha tagliato le battute più lunghe, troppo difficili da memorizzare per dei bambini. Ha anche girato scene non previste, come quella in cui i due bevono il latte sul tetto dell'automobile, proposta senza alcun copione. ==Ai piccoli interpreti non chiede di recitare, ma di giocare.== Il metodo funziona anche perché i due sono fratelli molto legati tra loro.
+Nikita e Nina, i due fratelli protagonisti di The Ballet Lesson, non avevano mai recitato. Sul set Kazuya Murayama tagliò le battute difficili da ricordare e lasciò spazio a piccoli giochi. In una scena i bambini bevono il latte sul tetto di un’auto. ==Il gesto nacque sul set, senza battute da imparare.== La confidenza tra i due fratelli entrò così nel film.

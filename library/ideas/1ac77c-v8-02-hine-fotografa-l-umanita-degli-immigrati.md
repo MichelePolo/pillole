@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.487Z
 ---
 
-# Hine fotografa l'umanità degli immigrati, non una minaccia
+# Due valigie sulla scalinata di Ellis Island
 
-Ellis Island, l'isola nel porto di New York, all'inizio del Novecento accolse milioni di immigrati, che vi passavano controlli e registrazione prima di cominciare una nuova vita negli Stati Uniti. Nel 1905 Lewis Hine vi scattò Climbing into the Promised Land. Secondo l'articolo di DailyArt Magazine, andò sull'isola per cogliere l'umanità di famiglie e singole persone, contrastando la convinzione che gli immigrati fossero stranieri nocivi. Nella foto due uomini con le valigie guardano incerti verso la macchina fotografica.
+Nel 1905 Lewis Hine fotografò due uomini con le valigie sulla scalinata di Ellis Island. Guardano verso l’obiettivo mentre, attorno a loro, altri viaggiatori aspettano. Il titolo della fotografia, Climbing into the Promised Land, promette un arrivo. I volti lasciano aperta la domanda su che cosa verrà dopo. ==Hine scelse di raccontare l’immigrazione attraverso l’esperienza di chi arrivava nel porto di New York.==

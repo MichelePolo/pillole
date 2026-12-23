@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.422Z
 ---
 
-# Si può irrobustire un materiale usandone meno
+# Come alleggerire un materiale che deve reggere un urto
 
-Secondo Claire Dancer, dell'Università di Birmingham, i materiali ad alte prestazioni possono essere modificati nella struttura in modo da restare resistenti pur impiegando molto meno materiale. Il vantaggio è la leggerezza: a parità di robustezza serve meno massa. Per questo tali metamateriali sono adatti ad applicazioni estreme, come gli atterraggi di veicoli spaziali, dove ogni chilogrammo pesa e la struttura deve comunque reggere sollecitazioni violente. ==Ripensare la forma interna permette di togliere materia senza perdere resistenza.==
+Per un veicolo spaziale anche la struttura che assorbe le sollecitazioni dell’atterraggio pesa sul carico da trasportare. La ricercatrice Claire Dancer studia materiali in cui si può cambiare la disposizione interna della materia. ==Una struttura ben scelta può conservare la resistenza richiesta usando meno materiale.== Una delle difficoltà è riprodurre su larga scala ciò che funziona in laboratorio.

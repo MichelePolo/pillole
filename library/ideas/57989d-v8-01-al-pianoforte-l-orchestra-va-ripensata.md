@@ -18,31 +18,14 @@ source:
 anchor: Rather than just transcribing the orchestra, they let the piano be the instrument it is and inform their approach.
 anchor_check: exact
 quiz:
-  q: Nell'interpretazione della Sesta di Mahler nella trascrizione di Zemlinsky per pianoforte a quattro mani, perché i pianisti cambiano il modo di far muovere certi passaggi?
-  a: Perché al pianoforte mancano il respiro dell'orchestra e l'acustica della sala, quindi certi passaggi devono muoversi diversamente perché la musica funzioni sullo strumento.
-deep: Il lavoro non è finito con la trascrizione. Nel passare da un'intera orchestra a quattro mani, dice Schlosberg, vengono continuamente nuove idee su che cosa mettere in evidenza, soprattutto nell'ultimo movimento, molto denso. Per questo la partitura, anche dopo anni di esecuzioni, offre sempre qualcosa da esplorare.
-image_subjects:
-  - en:Symphony No. 6 (Mahler)
-  - en:Gustav Mahler
-  - en:Alexander von Zemlinsky
-image:
-  key: 6e89e9476fb136c2ddf01c25.webp
-  w: 800
-  h: 955
-  credit: Moritz Nähr
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
-  article: en:Symphony No. 6 (Mahler)
-  subject: Gustav Mahler
-  focus:
-    x: 0.57
-    y: 0.27
-  subject_by: model
+  q: "Perché Faliks e Schlosberg modificano il tempo di alcuni passaggi della Sesta di Mahler?"
+  a: "Al pianoforte il suono nasce e decade diversamente da quello degli strumenti orchestrali. I pianisti adattano la frase a quel diverso respiro."
+deep: "Nell’ultimo movimento, racconta Schlosberg, la densità della scrittura offre ogni volta possibilità diverse. Anche dopo anni di concerti, i due interpreti continuano a decidere insieme a quale linea dare risalto."
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.638Z
 ---
 
-# Al pianoforte l'orchestra va ripensata, non copiata
+# Come si porta la Sesta di Mahler su una sola tastiera?
 
-Nella trascrizione di Zemlinsky (compositore, autore di questa trascrizione) della Sesta Sinfonia di Mahler per pianoforte a quattro mani (eseguito da due pianisti alla stessa tastiera), Inna Faliks e Daniel Schlosberg non cercano di imitare l'orchestra nota per nota. Lasciano che sia il pianoforte, con i suoi limiti e le sue risorse, a guidare l'interpretazione. In sala un'orchestra ha il respiro dei suoi strumenti e l'acustica dell'ambiente, che il pianoforte non ha: per questo alcuni passaggi devono muoversi in modo diverso, e di conseguenza cambiano i tempi. ==Il pianoforte deve restare lo strumento che è.==
+Nella versione della Sesta sinfonia di Mahler trascritta da Alexander von Zemlinsky, due pianisti condividono una tastiera. Inna Faliks e Daniel Schlosberg spiegano che un passaggio nato per strumenti a fiato acquista un altro respiro al pianoforte. ==Anche con le stesse note, i pianisti possono dover cambiare il tempo della frase.== Nell’affollato movimento finale devono anche decidere quali voci portare in primo piano.

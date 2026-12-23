@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.428Z
 ---
 
-# Il severo Brahms adorava i valzer di Strauss
+# Il valzer che Brahms avrebbe voluto scrivere
 
-Brahms era noto per sinfonie imponenti e per la musica da camera, scritta per piccoli gruppi di strumenti. Eppure ammirava con entusiasmo i valzer di Johann Strauss II, il «Re del valzer», e i due diventarono amici nonostante la distanza tra le loro musiche. Un aneddoto racconta che la moglie di Strauss gli chiese di firmare il suo ventaglio-autografo: Brahms scrisse le prime battute del «Bel Danubio blu» e aggiunse che, purtroppo, non erano sue. ====
+Quando la moglie di Johann Strauss figlio gli porse un ventaglio da autografare, Brahms vi trascrisse le prime battute del Bel Danubio blu. Secondo l’aneddoto, aggiunse che purtroppo non le aveva scritte lui. Il gesto racconta un’amicizia musicale. ==L’autore di sinfonie e quartetti ammirava il modo in cui Strauss scriveva per la sala da ballo.==

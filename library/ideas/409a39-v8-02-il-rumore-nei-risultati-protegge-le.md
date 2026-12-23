@@ -13,6 +13,7 @@ source:
   id: 409a39999c8b
   lang: en
   title: How good are decisions? Evaluating decision quality in domains where evaluation is easy
+  author: "Dan Luu"
   site: danluu.com
   url: https://danluu.com/bad-decisions/
 anchor: The combination of volatility and skepticism of radical ideas heavily disincentivizes going against conventional wisdom.
@@ -40,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.480Z
 ---
 
-# Il rumore nei risultati protegge le decisioni convenzionali
+# Perché nel baseball conviene seguire la consuetudine
 
-Nel baseball i risultati delle partite sono molto variabili: una buona decisione può non dare frutti per molto tempo, e una scelta radicale seguita da pochi risultati negativi può costare il posto a chi l'ha presa. Secondo Dan Luu, questa volatilità, insieme alla diffidenza verso le idee radicali, scoraggia chi vorrebbe andare contro la saggezza convenzionale. Con campioni piccoli (pochi casi osservati) non si può giudicare né un giocatore né un allenatore, ma questo non ha impedito di farlo. ==Dove i risultati sono rumorosi, restare conformisti è la scelta più sicura per chi decide==, anche se meno efficace.
+Bastano poche partite perse per mettere in discussione la scelta di un allenatore. Per stabilire se fosse davvero una cattiva scelta, però, spesso servirebbero molte più partite. Dan Luu osserva che un allenatore che prova una soluzione insolita rischia il posto prima che emerga il risultato. ==La variabilità dei punteggi protegge le decisioni convenzionali, anche quando i dati suggeriscono di cambiare.==

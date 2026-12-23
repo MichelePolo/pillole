@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.711Z
 ---
 
-# Micado lavora a -190 °C per non accecarsi
+# Perché la camera MICADO viene raffreddata a −190 °C
 
-Micado, la camera nel vicino infrarosso (la parte dell'infrarosso più vicina alla luce visibile) dell'Extremely Large Telescope (Elt), osserva proprio alle lunghezze d'onda infrarosse in cui ogni corpo caldo emette. Anche lo strumento stesso emette calore in quella banda, e questa emissione termica potrebbe contaminare le osservazioni scientifiche. Per evitarlo, Micado opera dentro un grande criostato, un contenitore che lo raffredda a circa -190 °C, e a una pressione inferiore a un miliardesimo di quella atmosferica. ==Raffreddare lo strumento impedisce che il suo calore si sommi alla luce degli astri.== Mantenere insieme temperatura e vuoto così estremi è stata una delle parti più difficili del test.
+MICADO è una camera per il vicino infrarosso destinata all’Extremely Large Telescope. A quelle lunghezze d’onda anche le ottiche dello strumento emettono radiazione, che si aggiunge al debole segnale in arrivo dagli astri. ==Per ridurre questa luce di fondo si raffredda la camera stessa.== Nella prova in laboratorio le ottiche hanno lavorato sotto vuoto, a circa 190 gradi sotto zero.

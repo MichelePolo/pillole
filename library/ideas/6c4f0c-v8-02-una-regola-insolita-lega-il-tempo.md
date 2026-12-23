@@ -24,21 +24,12 @@ deep: Tsutsumi voleva realizzare un dramma indipendente che integrasse anche ele
 image_subjects:
   - en:Nagahama, Shiga
   - en:Time loop
-image:
-  key: ad1f7f5cc1e97ce7af8dd8ed.webp
-  w: 800
-  h: 792
-  credit: Craig Sunter from Manchester, UK
-  license: CC BY 2.0
-  page: https://commons.wikimedia.org/wiki/File:Time_Warp_(7178293244).jpg
-  article: it:Anello temporale
-  subject: Anello temporale
-  subject_by: model
+image_miss: Immagine generata dalla ricerca poco pertinente al soggetto della scheda.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.624Z
 ---
 
-# Una regola insolita lega il tempo al luogo
+# In Jimoto Loop il tempo dipende da un confine
 
-In Jimoto Loop il regista Masaya Tsutsumi ha dato al loop temporale, cioè a una giornata che si ripete, una regola insolita: finché si resta dentro un certo territorio il loop non si innesca. L'idea di partenza era un loop che intrappola nella città natale. Ne nasce un conflitto diverso da quello degli altri film sui loop temporali, qualcosa che, secondo Tsutsumi, nessuno aveva ancora fatto. È stato proprio questo a convincerlo che il film potesse funzionare. L'idea è nata prima di qualsiasi confronto con altri titoli del genere.
+Nel film di Masaya Tsutsumi, la ripetizione del tempo obbedisce a una regola geografica. Finché si rimane entro un certo territorio, la giornata può proseguire. ==È il tentativo di uscirne a innescare il ritorno.== Il regista racconta che la storia è nata proprio da questa domanda: come si vive se a trattenerti nella città natale è il tempo stesso?

@@ -20,25 +20,16 @@ anchor_check: exact
 quiz:
   q: Nel film Filipiñana di Rafael Manuel, che cosa rappresenta la perfezione geometrica delle immagini?
   a: Un ordine sociale che, come il prato del campo da golf, ha bisogno di manutenzione continua e dell'eliminazione di ogni elemento che lo disturbi, per mantenere l'immagine idilliaca della classe dominante.
-deep: "Raganelli colloca il film tra Tati e Roy Andersson, e vede in Playtime di Tati un modello: le sue architetture alienanti sono qui sostituite dal campo da golf. Quando Isabel parla con una collega dalla stessa tuta azzurrina, la scena richiama le due spettrali gemelle di Shining (film horror di Stanley Kubrick). Per il turismo predatorio e i cerimoniali di accoglienza il paragone è Paradise: Love di Ulrich Seidl."
+deep: "Raganelli paragona il campo da golf alle architetture di Playtime di Jacques Tati. Gli spazi e le distanze fra i personaggi mostrano quale comportamento ci si aspetta da ciascuno."
 image_subjects:
   - it:Tableau vivant
   - it:Filipiñana
-image:
-  key: 4697267555a8539f3fc850ca.webp
-  w: 800
-  h: 475
-  credit: Laura and Fulvio Original uploader was GuzonjinSin at en.wikipedia
-  license: CC BY 2.0
-  page: https://commons.wikimedia.org/wiki/File:Vanessa-Beecroft,-VB-61.-Still-Death!-Darfur-Still-Deaf-.jpg
-  article: it:Tableau vivant
-  subject: VB61 di Vanessa Beecroft
-  subject_by: model
+image_miss: Immagine generata dalla ricerca poco pertinente al soggetto della scheda.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.508Z
 ---
 
-# In Filipiñana la geometria delle immagini è ordine sociale
+# Chi tiene in ordine il prato di Filipiñana?
 
-Filipiñana di Rafael Manuel è girato in formato 4:3, quasi quadrato, con inquadrature fisse, piani prolungati (riprese lunghe senza stacchi), tableau vivant (scene in cui i personaggi si dispongono composti come in un quadro), coreografie, geometrie e simmetrie. Secondo il critico Giampiero Raganelli, questo formato punisce il paesaggio di natura artificiale che vorrebbe essere maestoso, in favore della verticalità dei rapporti umani. ==La perfezione geometrica delle immagini è il correlativo visivo di un ordine sociale che, come il manto erboso, richiede una manutenzione incessante.== Occorre estirpare sistematicamente ogni elemento perturbatore, perché nulla incrini la rappresentazione idilliaca costruita dalla classe dominante.
+In Filipiñana di Rafael Manuel, un campo da golf è ripreso in formato 4:3. La macchina da presa resta ferma, i personaggi si dispongono in file e gruppi, il prato sembra impeccabile. Il critico Giampiero Raganelli invita a osservare chi lavora per mantenere quell’ordine. ==Le simmetrie dell’inquadratura rendono visibile la gerarchia tra chi gioca e chi cura il campo.==

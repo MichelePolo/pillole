@@ -23,21 +23,12 @@ deep: Dopo le Sei sonate per violino, nei tre anni successivi Telemann pubblicò
 image_subjects:
   - it:Georg Philipp Telemann
   - it:Editoria musicale
-image:
-  key: e6b033b52ef3e6591c31a470.webp
-  w: 334
-  h: 500
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Mellon_Chansonnier,_MS91.jpg
-  article: it:Editoria musicale
-  subject: Il Mellon Chansonnier
-  subject_by: model
+image_miss: Immagine generata dalla ricerca poco pertinente al soggetto della scheda.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.749Z
 ---
 
-# Telemann pubblicava la propria musica da solo
+# Telemann incideva le lastre per stampare la sua musica
 
-Dal 1715 Telemann cominciò a pubblicare da sé la propria musica, saltando gli editori tradizionali. Incise di persona le lastre di rame da cui si stampavano le pagine, stampò le partiture e le vendette direttamente, a partire dalle Sei sonate per violino. Si occupava così di tutto il percorso, dalla composizione alla vendita. ==Aggirando gli editori, mantenne il pieno controllo sulle proprie opere.== Lo faceva mentre dirigeva la musica delle chiese cittadine e animava i concerti pubblici.
+A Francoforte, dal 1715, Georg Philipp Telemann cominciò a pubblicare direttamente alcune delle sue composizioni. Per le Sei sonate per violino incise le lastre di rame, stampò le partiture e le mise in vendita. ==La stessa mano che aveva scritto la musica preparava la matrice da cui sarebbero nate le copie.== Nei tre anni successivi pubblicò altre quattro raccolte strumentali.

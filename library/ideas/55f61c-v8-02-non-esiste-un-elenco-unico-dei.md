@@ -22,28 +22,11 @@ quiz:
   q: Nel Solah Shringar indù, che cosa cambia da una comunità all'altra e che cosa resta costante?
   a: Cambiano gli ornamenti e i rituali che li accompagnano, mentre resta costante il simbolismo di fondo.
 deep: La variazione si vede anche nei singoli ornamenti. I bajubandh, le fasce portate sulla parte alta del braccio, sono indossati di frequente dalle spose del Rajasthan e dell'India meridionale.
-image_subjects:
-  - en:Hindu wedding
-  - it:Induismo
-  - en:Solah Shringar
-image:
-  key: 267f8e2816f6323ee0eed976.webp
-  w: 640
-  h: 866
-  credit: This file is not in the public domain. Therefore you are requested to use the following next to the image if you reus…
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Hindu_Bride,_Ahmedabad,_Gujarat.jpg
-  article: it:Matrimonio indù
-  subject: Sposa indù
-  focus:
-    x: 0.41
-    y: 0.27
-  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.644Z
 ---
 
-# Non esiste un elenco unico dei sedici ornamenti
+# Perché i sedici ornamenti della sposa cambiano da un luogo all’altro
 
-Il Solah Shringar, i «sedici ornamenti» della sposa indù, non ha una lista fissa. Sia gli ornamenti sia i rituali che li accompagnano cambiano molto da regione a regione, da comunità a comunità, perfino da famiglia a famiglia. Questa variabilità riflette il carattere pluralista dell'induismo e la capacità della tradizione di adattarsi ai diversi contesti culturali del subcontinente indiano. ==Ciò che resta costante è il simbolismo di fondo==: la pratica unisce cosmesi, profumo e gioielli, ed è insieme una pratica estetica e un rito spirituale.
+Il nome Solah Shringar richiama sedici ornamenti, ma sarebbe difficile preparare un unico corredo valido per tutte le spose indù. Cosmetici, profumi e gioielli cambiano secondo la regione e le consuetudini familiari. In Rajasthan e nell’India meridionale, per esempio, molte spose portano un gioiello sulla parte alta del braccio. ==Il numero accomuna tradizioni che possono scegliere ornamenti diversi.==

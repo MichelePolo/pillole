@@ -32,6 +32,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.760Z
 ---
 
-# Con «9 to 5» le segretarie prendono la parola
+# Con 9 to 5 cambia chi racconta l’ufficio
 
-Fino ad allora il pop parlava delle segretarie e non lasciava parlare loro. Negli anni Ottanta, mentre le donne entravano in massa nel lavoro, qualcosa cambia: Donna Summer canta «She Works Hard for the Money» nel 1983, e Dolly Parton nel 1980 scrive «9 to 5», un rock honky-tonk (country vivace) di successo presso pubblici diversi. Nel film omonimo un gruppo di impiegate sequestra il capo e introduce orari flessibili, asilo e parità salariale; incassò oltre 103 milioni di dollari. Dove Greaves cantava il desiderio unilaterale del capo, Parton ==accusa gli uomini di abusare del potere==: «usano la tua mente e non ti riconoscono mai il merito».
+In molte canzoni pop del Novecento la segretaria era vista dalla scrivania del capo. Nel 1980 Dolly Parton scrisse 9 to 5 per l’omonimo film. La voce che si ascolta è quella di chi lavora, ha idee e vede altri prendersene il merito. ==Lo stesso ufficio cambia significato quando a raccontarlo è l’impiegata.== Nel film il cambiamento prende anche forme concrete, dagli orari flessibili all’asilo.

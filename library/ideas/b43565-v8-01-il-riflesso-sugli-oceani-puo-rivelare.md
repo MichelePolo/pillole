@@ -17,28 +17,19 @@ source:
 anchor: Cercare il riflesso della luce stellare sugli oceani potrebbe essere un modo per individuare esopianeti abitabili.
 anchor_check: exact
 quiz:
-  q: Nello studio di Osiris-Apex sulla Terra, quale segnale è stato cercato come possibile indizio di abitabilità di un esopianeta?
-  a: Il riflesso della luce della stella sugli oceani del pianeta, il bagliore della luce solare riflessa dall'acqua.
+  q: "Come è stato identificato il riflesso dell’oceano nelle osservazioni della Terra?"
+  a: "Il gruppo ha confrontato il bagliore con dati satellitari e ricostruzioni della copertura nuvolosa, distinguendolo dal riflesso di nubi alte o ghiaccio."
 deep: La sonda ha osservato la Terra dal 21 agosto al 18 settembre 2025, da circa 17 milioni di chilometri in avvicinamento. Il pianeta è passato da mezzo disco illuminato a una falce, angolo ideale per vedere i riflessi oceanici da lontano, come le onde riflettono al meglio il Sole al tramonto. Il confronto con i dati del satellite Noaa-20 e con la copertura nuvolosa ha escluso nubi alte e ghiaccio.
 image_subjects:
   - en:Osiris-Apex
   - en:Earth
   - it:Oceano
-image:
-  key: f5ca7c4529570e04f03dd102.webp
-  w: 800
-  h: 456
-  credit: Giorgio Eusebio Petetti
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Confini_tra_i_tre_oceani.png
-  article: it:Oceano
-  subject: Confini tra Atlantico, Pacifico e Indiano
-  subject_by: model
+image_miss: Immagine generata dalla ricerca poco pertinente al soggetto della scheda.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.704Z
 ---
 
-# Il riflesso sugli oceani può rivelare mondi abitabili
+# Come si riconosce un oceano da 17 milioni di chilometri?
 
-Un possibile modo per individuare esopianeti (pianeti che orbitano attorno ad altre stelle) abitabili è cercare il riflesso della luce della loro stella sugli oceani. Per metterlo alla prova, un gruppo di scienziati ha puntato gli strumenti della sonda Osiris-Apex della Nasa sulla Terra, l'unico pianeta che sappiamo essere coperto di oceani e abitato. Lo spettrometro (lo strumento che scompone la luce nelle sue lunghezze d'onda) ha registrato un segnale chiaro, che comprendeva il bagliore della luce solare riflessa dagli oceani. ==Se rilevato su un esopianeta, quel bagliore sarebbe un indicatore chiave di abitabilità.== I risultati sono stati pubblicati su Nature il 16 dicembre.
+La sonda OSIRIS-APEX ha osservato la Terra mentre il disco illuminato dal Sole si assottigliava fino a diventare una falce. In quella geometria è emerso un bagliore vicino al bordo del pianeta. Il confronto con le osservazioni delle nubi ha permesso di attribuirlo alla luce solare riflessa dall’oceano. ==La Terra offre così un banco di prova per cercare superfici liquide su pianeti tanto lontani da apparire come punti di luce.==

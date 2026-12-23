@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-20T02:20:54.495Z
 ---
 
-# New York cambiò lo stile maturo di Mondrian
+# Il ritmo di New York nella griglia di Mondrian
 
-Per vent'anni Piet Mondrian aveva perseguito in modo sistematico il suo stile maturo: colori primari dentro una griglia. Nato nei Paesi Bassi e stabilitosi a Parigi dopo la Prima guerra mondiale, alla vigilia della Seconda andò a Londra e poi negli Stati Uniti, a New York. L'impatto della città fu immediato. Nel 1942-1943 creò Broadway Boogie Woogie (genere musicale nato nel blues e nel jazz), dove ==reticoli più intricati danno un senso di profondità, movimento e complessità==. Il titolo richiama la musica, e il ritmo pulsante dell'opera suggerisce suono, attività frenetica ed entusiasmo.
+Dopo il trasferimento a New York, Piet Mondrian dipinse Broadway Boogie Woogie, nel 1942–43. Le linee della griglia, percorse da piccoli segmenti colorati, cambiano ritmo a ogni incrocio. ==Con elementi rettilinei e colori primari, Mondrian riuscì a suggerire il movimento della città.== Anche il titolo invita a seguire con l’occhio il ritmo di un brano musicale.

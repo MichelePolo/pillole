@@ -21,7 +21,7 @@ anchor_check: exact
 quiz:
   q: Secondo Bianchi, perché serve una valutazione di impatto sulla salute di area per i data center concentrati in un territorio?
   a: Perché rende visibili interazioni e diseguaglianze tra più impianti che sfuggono alla valutazione di ogni singolo progetto.
-deep: "La Valutazione ambientale strategica (VAS) riguarda piani e programmi e permette di discutere scenari territoriali. La Valutazione di impatto ambientale (VIA) esamina i progetti nei casi previsti dalla normativa. Non ogni data center è soggetto a VIA, né ogni scelta territoriale richiede una VAS: serve individuare per tempo lo strumento appropriato, soprattutto nei territori già gravati da pressioni ambientali."
+deep: "Valutare gli effetti sulla salute di un territorio richiede di considerare anche chi vi abita e quali altre attività vi sono già presenti. Un consumo contenuto su scala nazionale può diventare rilevante localmente."
 image_subjects:
   - it:Valutazione di impatto sanitario
   - en:Health impact assessment
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.740Z
 ---
 
-# Valutare un impianto alla volta non coglie gli effetti cumulativi
+# Che cosa succede quando più data center usano la stessa rete?
 
-Dove si concentrano molti data center, sostiene Fabrizio Bianchi, sommare le valutazioni dei singoli impianti può non cogliere gli effetti cumulativi su reti elettriche, acqua, suolo, rumore ed esposizioni. La Valutazione di impatto sulla salute (VIS), che esamina le conseguenze sanitarie, la distribuzione delle esposizioni e le vulnerabilità, può essere svolta a livello di area. ==Una VIS di area rende visibili interazioni e diseguaglianze che sfuggono all'esame del singolo progetto.== Prima di autorizzare le opere occorre poter discutere il modello di sviluppo, le alternative di localizzazione e quelle tecnologiche.
+Due impianti possono essere valutati separatamente e poi chiedere elettricità alla stessa rete o acqua allo stesso territorio. Fabrizio Bianchi propone di guardare anche all’area che li ospita. ==Una valutazione territoriale può mostrare dove si sommano le pressioni e su quali comunità ricadono.== La domanda cambia scala, dal singolo progetto alle risorse che più progetti condividono.

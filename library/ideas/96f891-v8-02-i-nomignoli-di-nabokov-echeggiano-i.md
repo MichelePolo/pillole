@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.762Z
 ---
 
-# I nomignoli di Nabokov echeggiano i nomi di Gogol'
+# Le farfalle nei nomignoli di Nabokov per Véra
 
-Nelle lettere alla moglie Véra, soprattutto negli anni Venti e Trenta, Vladimir Nabokov (lo scrittore russo-americano) usa vezzeggiativi come «farfallina» e «falenina». Secondo Luigi Azzariti-Fumaroli, richiamano i nomi inventati da Gogol' (lo scrittore russo autore del Naso). In un saggio del 1944 su Gogol', Nabokov stesso li descrive come soprannomi colti nell'atto di trasformarsi, perché «una metamorfosi è cosa sempre eccitante a guardarsi». Il nomignolo, allora, è un nome che cambia sotto gli occhi, come la farfalla che attraversa le sue fasi. ==È un riflesso dell'ispirazione di Nabokov, dominata da un costante processo di divenire==, secondo la formula del critico Alfred Appel.
+Nelle lettere alla moglie Véra, Vladimir Nabokov inventava nomignoli come «farfallina» e «falenina». Luigi Azzariti-Fumaroli li accosta a ciò che lo scrittore ammirava nei nomi dei personaggi di Gogol’. ==Il piacere del soprannome sta anche nel sentire una parola mentre si trasforma.== Per un autore appassionato di farfalle, la metamorfosi riguardava anche la lingua.

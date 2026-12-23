@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-23T02:20:45.746Z
 ---
 
-# I film di famiglia custodiscono la Storia per caso
+# Che cosa entra per caso in un film di famiglia?
 
-La storia italiana del Novecento ha un'iconografia ufficiale fatta di cinegiornali (i notiziari filmati proiettati al cinema), fotografie e servizi televisivi. La serie Sguardi in camera, ideata da Fondazione Home Movies e diretta da Paolo Simoni e Francesco Corsi, la racconta invece con vacanze, matrimoni, gite e ricorrenze: riprese pensate per la cerchia domestica e quasi mai per essere storiche. Secondo Roy Menarini, è lì che il tempo collettivo si deposita quasi per caso, talvolta ai margini dell'inquadratura. ==La Storia entra nelle immagini private senza che chi filma l'abbia previsto.==
+Chi filma un matrimonio vuole rivedere gli sposi. Anni dopo, uno storico potrebbe soffermarsi su chi sta ai bordi dell’inquadratura o sul luogo in cui si è riunita la famiglia. La serie italiana Sguardi in camera rilegge vacanze, gite e ricorrenze filmate per uso privato. ==Proprio ciò che chi filma dà per scontato può diventare una testimonianza del suo tempo.==
