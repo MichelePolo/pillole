@@ -17,9 +17,9 @@ source:
 anchor: This work is believed to draw inspiration from Mikhail Lermontov’s 1841 poem The Pine Tree, reflecting its poetic imagery and melancholic tone.
 anchor_check: exact
 quiz:
-  q: In che modo il quadro In the Wild North di Ivan Shishkin si collega alla poesia Il pino di Lermontov?
-  a: Si ritiene che il dipinto sia ispirato alla poesia, di cui riprende le immagini poetiche e il tono malinconico di solitudine.
-deep: 'Nei versi di Lermontov il pino dorme e dondola, e sogna di continuo una palma lontana, che cresce sola su una rupe cupa nella terra dove sorge il sole. Il tema è quindi la solitudine doppia di due alberi lontani. Il legame tra poesia e tela è però solo una supposizione: la fonte dice che il quadro "si ritiene" ispirato ai versi.'
+  q: "Che cosa aggiunge la poesia di Lermontov alla lettura del dipinto?"
+  a: "Il sogno di una palma lontana, che fa della solitudine del pino la storia di due alberi separati."
+deep: "L’accostamento ai versi offre una lettura della solitudine del paesaggio. La fonte presenta l’ispirazione letteraria come un’ipotesi, senza attribuire al pittore una dichiarazione d’intenti."
 image_subjects:
   - en:Ivan Shishkin
   - it:Il pino (poesia)
@@ -29,6 +29,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.844Z
 ---
 
-# Un pino innevato dipinto a partire da una poesia
+# Il pino di Šiškin e la palma che può soltanto sognare
 
-Ivan Shishkin, paesaggista russo, dipinse nel 1891 una notte d'inverno: al chiaro di luna, pini carichi di neve stanno sul bordo di una rupe. Non c'è traccia di vita, e questo accentua il silenzio e la sensazione di freddo intenso. Si ritiene che il quadro, intitolato In the Wild North, si ispiri alla poesia Il pino di Mikhail Lermontov, del 1841, che descrive un pino solitario su una cima spoglia, coperto di neve come da un mantello. ==L'immagine dipinta riprende la solitudine e la malinconia dei versi.==
+In un dipinto di Ivan Šiškin del 1891, un pino coperto di neve si staglia nella notte sul bordo di una rupe. Il quadro viene accostato a una poesia di Michail Lermontov. Nei versi anche il pino dorme sotto la neve, ma sogna una palma lontana che cresce solitaria in una terra calda. ==Nel quadro vediamo un solo albero in primo piano. La poesia gli dà un compagno che resta fuori dalla cornice.==

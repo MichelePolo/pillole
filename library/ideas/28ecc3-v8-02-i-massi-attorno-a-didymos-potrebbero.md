@@ -17,9 +17,9 @@ source:
 anchor: Come vengono prodotti questi frammenti, viene prodotta anche la polvere.
 anchor_check: exact
 quiz:
-  q: Perché la presenza di massi in movimento attorno a Didymos interessa lo strumento Vista del cubesat Milani?
-  a: Perché gli scontri tra i massi potrebbero produrre molta polvere, e Vista può misurarne le variazioni, da cui dedurre indirettamente la presenza di numerosi reimpatti.
-deep: "Prima dell'arrivo di Hera si pensava a un sistema di soli cinque corpi: due asteroidi, la sonda e due cubesat. Gli strumenti di bordo hanno invece rivelato centinaia di massi, da un pallone da calcio a una lavatrice. Dart è il sospettato più ovvio della loro origine, ma il legame è tutto da dimostrare."
+  q: "Che cosa potrebbe suggerire un picco di polvere vicino a Didymos?"
+  a: "Che si siano verificati nuovi impatti. La misura va confrontata con modelli della produzione e dispersione della polvere."
+deep: "Ernesto Palomba, responsabile scientifico di VISTA, distingue due domande. Lo strumento può cercare le tracce di reimpatti recenti. Stabilire da dove provenissero inizialmente i massi richiede altri indizi."
 image_subjects:
   - it:Didymos
   - en:Didymos
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.824Z
 ---
 
-# I massi attorno a Didymos potrebbero generare polvere
+# La polvere può raccontare che cosa urta un asteroide
 
-La polvere più fine, con particelle sotto i 10 milionesimi di metro, di solito viene soffiata via in fretta dal vento solare, il flusso di particelle emesso dal Sole, e ha quindi vita breve. Secondo Ernesto Palomba, responsabile scientifico di Vista, lo strumento italiano che sarà a bordo del cubesat (satellite miniaturizzato) Milani, i centinaia di massi che ruotano attorno a Didymos (un asteroide) e si reimpattano (ricadono e urtano tra loro) potrebbero creare una «fabbrica di polveri»: ogni frammento prodotto genera anche polvere. Vista non servirà a scoprire l'origine dei sassi, ma a misurare le variazioni della produzione di polvere. ==Quantità elevate in certi momenti indicherebbero indirettamente molti reimpatti==, ma per interpretare i dati servono ancora dei modelli.
+Attorno all’asteroide Didymos si muovono numerosi massi. Se un masso ricade sulla superficie, l’urto può liberare frammenti e polvere. Lo strumento italiano VISTA, sul piccolo satellite Milani della missione Hera, è progettato per misurare come varia la polvere nel tempo. ==Un aumento della polvere potrebbe essere un indizio di nuovi impatti.== Per interpretarlo occorre un modello di quanto materiale produce un urto e di quanto a lungo rimane nei dintorni.

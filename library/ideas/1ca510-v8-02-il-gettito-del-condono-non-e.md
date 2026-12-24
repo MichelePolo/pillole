@@ -18,9 +18,9 @@ source:
 anchor: Il gettito fiscale, tuttavia, non equivale a un beneficio economico netto per la collettività.
 anchor_check: exact
 quiz:
-  q: Perché per Ciffolilli il gettito stimato di un condono edilizio non basta a giudicarlo conveniente?
-  a: Perché le entrate sono una tantum, mentre i costi, come danni, ricostruzione e degrado, possono durare per generazioni e andrebbero messi nel conto.
-deep: "Nel conto vanno messi anche i benefici: la certezza giuridica, la regolarizzazione del patrimonio immobiliare e la riduzione dell'arretrato amministrativo. La sanatoria andrebbe poi confrontata con soluzioni alternative. Ciffolilli propone di subordinare ogni nuovo condono a un'analisi costi-benefici indipendente. Non sappiamo, ammette, quanta parte delle perdite per eventi estremi sarebbe stata evitabile con un più rigoroso rispetto delle norme."
+  q: "Perché il gettito immediato di un condono non ne misura da solo il beneficio collettivo?"
+  a: "Perché una parte dei costi e dei benefici si manifesta negli anni successivi, anche attraverso le infrastrutture e la messa in sicurezza."
+deep: "La domanda più difficile riguarda i danni futuri. Per stimarli bisognerebbe capire quanto cambierebbe l’esposizione al rischio nei diversi scenari, compreso quello in cui si interviene sugli stessi edifici in un altro modo."
 image_subjects:
   - it:Condono edilizio
   - it:Abusivismo edilizio in Italia
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.860Z
 ---
 
-# Il gettito del condono non è un beneficio netto
+# Quanto incassa un condono e quanto costa un quartiere?
 
-Quando si propone un condono edilizio si quantifica di solito il gettito atteso (le entrate fiscali previste): la relazione dell'emendamento alla legge di bilancio 2027 lo stima in 8,63 miliardi di euro, nell'ipotesi che aderiscano tutti gli interessati. Per Andrea Ciffolilli però il gettito fiscale non equivale a un beneficio economico netto per la collettività. Un'analisi costi-benefici (che confronta costi e benefici) dovrebbe contare anche i maggiori danni attesi dall'esposizione ai rischi, la messa in sicurezza e la ricostruzione, il degrado ambientale e paesaggistico, le infrastrutture per insediamenti non pianificati. ==Le entrate sono una tantum (cioè una sola volta), mentre alcuni costi possono durare per generazioni.==
+L’incasso di un condono edilizio entra nei conti pubblici una volta sola. Una strada, una rete idrica o la messa in sicurezza di un abitato possono invece richiedere spese per anni. L’economista Andrea Ciffolilli osserva che, per giudicare una sanatoria, ==occorre confrontare entrate e costi sullo stesso orizzonte di tempo==. Nel conto rientrano anche i vantaggi della regolarizzazione, come una maggiore certezza giuridica.

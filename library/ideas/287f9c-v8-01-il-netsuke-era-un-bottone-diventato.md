@@ -17,9 +17,9 @@ source:
 anchor: Designed to be buttons to hold one’s necessary goods, netsuke evolved to be beautiful little sculptures with two holes on the bottom.
 anchor_check: exact
 quiz:
-  q: A che cosa servivano in origine i netsuke giapponesi, prima di diventare piccole sculture?
-  a: "Erano fermagli simili a bottoni: i cordini del sagemono passavano nei loro due fori e il netsuke teneva il contenitore appeso alla fascia."
-deep: "I soggetti dei sei netsuke che hanno ispirato il compositore Stephen Hartke vanno da creature leggendarie, come il tengu, a un animale reale, il tanuki. L'ultimo è in avorio a grana molto fine e usa l'anabori, un intaglio incassato all'interno, poco comune: la grana stretta permette dettagli minuti, come montagne, ponti e un padiglione."
+  q: "Che cosa impediva al contenitore di scivolare via dalla cintura?"
+  a: "Il netsuke posto all’estremità del cordoncino si fermava contro la fascia."
+deep: "Si potevano appendere così una borsa, una tabacchiera o un contenitore per medicinali. I fori per il cordoncino aiutano ancora oggi a leggere la funzione di oggetti esposti in vetrina come piccole sculture."
 image_subjects:
   - en:Netsuke
   - it:Netsuke
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.750Z
 ---
 
-# Il netsuke era un bottone diventato scultura
+# La piccola scultura giapponese che teneva su un borsello
 
-Il netsuke nasce come oggetto d'uso quotidiano: una specie di bottone che serviva a reggere le cose necessarie. Il sagemono, un contenitore appeso che portava borsellino, tabacchiera o scatolette per le pillole, aveva i cordini infilati nei due fori del netsuke, e il netsuke veniva fermato nella fascia di chi lo indossava. Col tempo il fermaglio è diventato una piccola scultura, in osso o in legno. Gli intagliatori potevano scegliere qualunque soggetto: esseri mitici, racconti leggendari o storie morali in miniatura. ==Un oggetto pratico è diventato una piccola opera d'arte.==
+Nel Giappone tradizionale si poteva portare un piccolo contenitore appeso alla cintura del kimono. Il cordoncino passava sotto la fascia e terminava in un netsuke, un fermaglio abbastanza grande da impedirgli di scivolare. ==La scultura aveva un compito meccanico preciso: faceva da arresto al cordone.== In pochi centimetri di legno, osso o avorio, gli intagliatori ricavavano animali, personaggi e scene di vita.

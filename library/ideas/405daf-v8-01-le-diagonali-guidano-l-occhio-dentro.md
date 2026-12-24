@@ -17,9 +17,9 @@ source:
 anchor: The key to this painting is the diagonal movement that crosses the canvas from left to right and back again
 anchor_check: exact
 quiz:
-  q: In Hunters in the Snow di Bruegel, che cosa porta lo sguardo di chi guarda dentro il paesaggio?
-  a: Il movimento diagonale che attraversa la tela da sinistra a destra e ritorno, ripetuto anche dalle lance dei cacciatori.
-deep: "Dentro questa struttura si alternano scene in contrasto, che producono isolamento e malinconia: figure stanche in primo piano, villaggio e pattinatori più in basso. Un commento citato nell'articolo dice che nel quadro si può sentire il freddo e avvertire un'ovattata assenza di suoni, perché il paesaggio risucchia il rumore da ogni piccola scena umana."
+  q: "Quale dettaglio dei cacciatori ripete la diagonale del pendio?"
+  a: "Le lance che portano sulle spalle."
+deep: "Bruegel dipinse la scena nel 1565. In primo piano si distingue la fatica dei cacciatori che rientrano. Per accorgersi dei giochi dei pattinatori occorre lasciar scorrere lo sguardo molto più lontano."
 image_subjects:
   - it:Cacciatori nella neve
   - en:Hunters in the Snow
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.827Z
 ---
 
-# Le diagonali guidano l'occhio dentro il paesaggio
+# Come Bruegel porta lo sguardo dai cacciatori ai pattinatori
 
-In Hunters in the Snow, dipinto nel 1565 da Pieter Bruegel il Vecchio e oggi al Kunsthistorisches Museum di Vienna, lo sguardo non si ferma in un punto solo. Secondo Wendy Gray, la chiave è il movimento diagonale che attraversa la tela da sinistra a destra e poi di nuovo indietro. I cacciatori in primo piano portano lance che ripetono quelle diagonali, e da lì l'occhio scende nella valle, passando da un piano (fascia di profondità) all'altro del dipinto. ==Le diagonali portano chi guarda dentro il paesaggio, piano dopo piano.== Ne nasce una scena silenziosa, in cui la neve sembra assorbire i suoni delle piccole figure umane.
+Nei Cacciatori nella neve di Pieter Bruegel il Vecchio, tre uomini e i loro cani avanzano da sinistra, sul ciglio di un pendio. In basso si vedono figure minuscole sul ghiaccio. Che cosa collega i due gruppi? ==L’inclinazione delle lance riprende la discesa del terreno e accompagna l’occhio verso la valle.== La critica Wendy Gray invita a seguire queste diagonali per accorgersi di come il dipinto costruisca la profondità.

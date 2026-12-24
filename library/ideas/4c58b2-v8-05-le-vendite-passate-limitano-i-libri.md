@@ -18,9 +18,9 @@ source:
 anchor: ciò che il mercato ha già conosciuto finisce per delimitare ciò che gli sarà dato di conoscere
 anchor_check: exact
 quiz:
-  q: Secondo Quatraro, perché usare i dati di vendita dei libri già usciti per progettare quelli nuovi limita l'editoria?
-  a: Perché ciò che il mercato ha già conosciuto finisce per delimitare ciò che gli sarà dato di conoscere, e si pubblica solo ciò che somiglia a quanto ha già venduto.
-deep: "Quatraro la chiama una gabbia tautologica: vende solo ciò che vende. Il tentativo di uscirne è già stato fatto e messo a sistema, ma più con slogan che promettono libri sovversivi che con libri davvero diversi: spesso di sovversivo avevano solo la corazza. Il verbo leggere, ricorda, viene dal latino legere, «raccogliere», come scegliere."
+  q: "Qual è il limite dei precedenti commerciali nella scelta di un manoscritto?"
+  a: "Misurano la risposta ai titoli già pubblicati e offrono pochi punti di confronto per una proposta molto diversa."
+deep: "Per Quatraro la scelta comprende il rapporto che un libro ancora da fare potrebbe stabilire con altri libri e con i lettori. Una previsione basata sui risultati passati rappresenta solo una parte di quel lavoro."
 image_subjects:
   - it:Casa editrice
   - it:Libro
@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.942Z
 ---
 
-# Le vendite passate limitano i libri futuri
+# Il libro che manca dai dati di vendita
 
-Per Quatraro il mestiere editoriale è essenzialmente quello di scegliere, e si sceglie un testo anche per ciò che ancora non contiene: si immagina quale libro potrà diventare, che cosa accadrà ai lettori, con quali altri libri potrà dialogare. Ma all'editore si chiede di prevedere l'esito commerciale usando i dati dei libri già pubblicati, e così ==ciò che il mercato ha già conosciuto delimita ciò che gli sarà dato di conoscere==. Quatraro propone di tornare a fare libri che modifichino, anche di pochissimo, le condizioni del mercato: non si possono prevedere, ma si possono immaginare. In un'epoca di testi generabili senza limiti, la scelta editoriale potrebbe avere un'importanza mai avuta prima.
+Per decidere se pubblicare un manoscritto, un editore può cercare titoli simili e vedere quante copie hanno venduto. Ma che termine di paragone trova per un libro che propone qualcosa di insolito? Francesco Quatraro osserva che ==i dati descrivono soltanto i libri a cui è già stata data la possibilità di arrivare in libreria==. La scelta editoriale richiede anche d’immaginare che cosa potrebbe diventare il manoscritto dopo il lavoro con l’autore.

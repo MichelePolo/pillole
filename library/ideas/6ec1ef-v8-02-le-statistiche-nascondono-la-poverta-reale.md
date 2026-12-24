@@ -19,9 +19,9 @@ source:
 anchor: "Un uomo occupato in agricoltura voleva in effetti dire: non più di cento giornate lavorative in un anno, e con un salario di fame."
 anchor_check: exact
 quiz:
-  q: Nel censimento del 1951 a Gela, perché Sciascia diffida del dato sugli occupati in agricoltura?
-  a: Perché «occupato» nascondeva una condizione reale di non più di cento giornate di lavoro l'anno e salari di fame.
-deep: "Il censimento classificava per settore, ma non diceva quante giornate si lavorassero né quanto si guadagnasse. Sciascia aggiunge che a Gela si viveva come in qualsiasi altro paese della Sicilia interna, forse peggio per le condizioni igienico-sanitarie: il clima faceva salire gli indici di tubercolotici e tracomatosi, cioè di malati di tubercolosi e di tracoma, un'infezione degli occhi."
+  q: "Perché Sciascia accosta le giornate lavorate al numero di occupati in agricoltura?"
+  a: "Per rendere visibile la precarietà che il solo conteggio degli occupati per settore lasciava nascosta."
+deep: "Anche per le miniere di zolfo, osservava Sciascia, il nome del mestiere lasciava in ombra sospensioni del lavoro e paghe arretrate. Il suo ritratto di Gela affiancava alle cifre il calendario di chi da quel mestiere doveva vivere."
 image_subjects:
   - it:Gela
   - it:Leonardo Sciascia
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.835Z
 ---
 
-# Le statistiche nascondono la povertà reale siciliana
+# Quante giornate di lavoro nascondeva la parola «occupato»?
 
-Nel censimento del 1951 la maggior parte della popolazione attiva di Gela risultava impiegata in agricoltura, 7458 persone, e solo 1272 nelle industrie estrattive e manifatturiere. Leonardo Sciascia avverte che i dati vanno presi con cautela, specie se nascono da una realtà amorfa e sfuggente come quella siciliana. ==Un uomo «occupato in agricoltura» voleva dire in pratica non più di cento giornate di lavoro l'anno, con un salario di fame.== Nelle zolfare, le miniere di zolfo, significava lunghi periodi di sospensione e di scioperi, con paghe in arretrato in attesa che Regione o Stato sostenessero i gestori.
+Il censimento del 1951 registrò a Gela 7.458 persone occupate nell’agricoltura. Leonardo Sciascia invitava a chiedere quante giornate di lavoro contenesse quella parola. Nella realtà da lui descritta, un bracciante poteva rientrare fra gli occupati e lavorare al massimo cento giorni in un anno, per un salario molto basso. ==Il censimento indicava il settore in cui una persona lavorava. La durata del lavoro restava fuori da quella cifra.==

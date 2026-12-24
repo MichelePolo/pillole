@@ -17,9 +17,9 @@ source:
 anchor: Courbet’s masterful use of impasto emphasizes the weight and chill of the snow, with whites, grays, and earthy tones evoking the subdued winter atmosphere.
 anchor_check: exact
 quiz:
-  q: Nel quadro Village Edge in Winter di Courbet, come viene resa la sensazione di peso e freddo della neve?
-  a: Con l'impasto, cioè strati spessi di colore, e una tavolozza di bianchi, grigi e toni terrosi.
-deep: Courbet è un pittore realista francese dell'Ottocento. Il contrasto che regge la composizione è quello tra la quiete delle case, allineate lungo la diagonale, e la presenza imponente del massiccio roccioso che la interrompe. Il terreno aspro e la tavolozza spenta, cioè la gamma ridotta di colori, bastano a trasmettere isolamento senza ricorrere a figure.
+  q: "Che cosa significa impasto, osservando la neve dipinta da Courbet?"
+  a: "È uno strato spesso di colore che conserva un rilievo visibile sulla superficie del quadro."
+deep: "La tela risale al 1868 circa. Il sentiero e le case rurali disegnano una diagonale che si arresta contro il massiccio del Giura sullo sfondo."
 image_subjects:
   - en:Gustave Courbet
   - it:Ornans
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.844Z
 ---
 
-# Courbet rende il peso della neve con l'impasto
+# Courbet dà spessore alla neve con il colore
 
-Nel suo Village Edge in Winter, dipinto intorno al 1868, Gustave Courbet ritrae Ornans, la sua città natale, con le montagne del Giura sullo sfondo. Case rurali tranquille sono disposte lungo un sentiero in diagonale, e sopra di loro incombe una ripida parete di roccia. Courbet usa l'impasto, cioè una pittura stesa in strati spessi che lasciano rilievo sulla tela, per dare alla neve peso e freddezza. Con bianchi, grigi e toni terrosi crea un'atmosfera spenta, di isolamento e insieme di serenità, che rende ==la durezza dell'inverno in modo ruvido e poetico==.
+Nel dipinto Village Edge in Winter di Gustave Courbet, le case di Ornans seguono un sentiero ai piedi di una parete rocciosa. Per dipingere la neve Courbet usa l’impasto, una stesura di colore tanto spessa da lasciare un rilievo sulla tela. ==Il peso della neve si avverte anche nella materia con cui è dipinta.== Accanto ai bianchi, grigi e terre trattengono la luce del paesaggio invernale.

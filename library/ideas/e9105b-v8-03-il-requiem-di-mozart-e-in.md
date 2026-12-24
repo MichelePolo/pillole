@@ -18,28 +18,19 @@ source:
 anchor: what we consider one of Mozart’s greatest works is, at least partially, the work of someone else
 anchor_check: exact
 quiz:
-  q: Perché il Requiem di Mozart è considerato in parte opera di un altro compositore?
-  a: Perché Mozart morì lasciandolo completo solo per un terzo circa, e fu terminato dal suo allievo Süssmayr con gli schizzi rimasti e la conoscenza dello stile del maestro.
-deep: Alfano fu scelto dalla famiglia di Puccini, in parte perché il compositore stesso ammirava il collega più giovane. Anche la storia di Süssmayr, invece, appariva più naturale, perché era un allievo che conosceva il linguaggio del maestro.
+  q: "Chi completò la versione storica del Requiem eseguita dopo la morte di Mozart?"
+  a: "Franz Xaver Süssmayr."
+deep: "L’espressione «il Requiem di Mozart» identifica il progetto e il suo autore originario. Per capire come l’opera sia arrivata in sala da concerto occorre considerare anche il lavoro svolto sul manoscritto dopo la sua morte."
 image_subjects:
   - it:Requiem (Mozart)
   - it:Wolfgang Amadeus Mozart
   - it:Turandot
-image:
-  key: d0c3c813f649ff56292acb50.webp
-  w: 800
-  h: 585
-  credit: Autore sconosciuto
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:K626_Requiem_Mozart.jpg
-  article: it:Requiem (Mozart)
-  subject: Requiem di Mozart
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.852Z
 ---
 
-# Il Requiem di Mozart è in parte di un altro
+# Di chi è il finale del Requiem di Mozart?
 
-Quando Mozart morì, nel 1791, il suo Requiem (messa per i defunti) in re minore era completo per circa un terzo. A portarlo a termine fu il suo allievo Franz Xaver Süssmayr, che si servì degli schizzi rimasti e della conoscenza dello stile del maestro. Così una delle opere più celebri di Mozart occupa una posizione insolita: ==ciò che consideriamo uno dei suoi capolavori è, almeno in parte, opera di qualcun altro==. Un caso diverso è Turandot (opera lirica) di Puccini, morto nel 1924 senza finire il duetto finale: il completamento di Alfano (compositore italiano, collega più giovane di Puccini) lasciò perplessi alcuni, e secondo Toscanini c'era troppo Alfano nella Turandot di Puccini.
+Alla morte di Mozart, nel 1791, il Requiem in re minore era ancora sul tavolo di lavoro. Le parti superstiti si trovavano a stadi diversi di scrittura. Franz Xaver Süssmayr, che conosceva il linguaggio musicale di Mozart, portò a termine la versione poi entrata nel repertorio. ==Ascoltare quella versione significa ascoltare anche le scelte di un secondo compositore.==

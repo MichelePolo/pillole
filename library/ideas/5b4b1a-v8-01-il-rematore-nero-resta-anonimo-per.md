@@ -19,9 +19,9 @@ source:
 anchor: historians have come to the consensus that the man depicted beside Washington is, in fact, an anonymous sailor with the “Marblehead Mariners,”
 anchor_check: exact
 quiz:
-  q: Nel dipinto Washington Crossing the Delaware di Leutze, chi è secondo il consenso degli storici il rematore nero accanto a Washington?
-  a: Un marinaio anonimo dei Marblehead Mariners, il reparto che traghettò le truppe; nessuno dei nomi proposti ha prove a favore.
-deep: I Marblehead Mariners appartenevano al 14º Reggimento continentale, un reparto integrato di Marblehead, in Massachusetts, guidato dal generale di brigata John Glover. Vi servivano neri, immigrati e nativi americani, come nelle città marittime del Massachusetts, dove il commercio portava gente da tutto il mondo. L'identificazione con Billy Lee è alimentata dal mito del "patriot slave", secondo cui gli schiavi restavano volentieri in servitù.
+  q: "Quale distinzione aiuta a interpretare il rematore di Leutze?"
+  a: "Il ruolo dei marinai di Marblehead è documentato. Identificare con un nome preciso l’uomo nel dipinto richiederebbe altre prove."
+deep: "Tra i nomi proposti figurano Prince Whipple e William Lee. La partecipazione di uomini neri alla Rivoluzione americana è documentata. Rimane aperta l’identità che Leutze, dipingendo la scena molti anni dopo, volle dare a quel singolo rematore."
 image_subjects:
   - it:Washington attraversa il Delaware
   - en:Washington Crossing the Delaware
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.856Z
 ---
 
-# Il rematore nero resta anonimo, per gli storici
+# Chi rema accanto a Washington nel dipinto di Leutze?
 
-Nel dipinto di Emanuel Leutze, accanto a Washington, c'è un rematore nero di cui si vede poco: ha il volto girato, abiti semplici e un orecchino d'oro a cerchio all'orecchio destro. Sono stati proposti vari nomi: Prince Whipple (nato in Africa, poi schiavizzato e soldato continentale), Oliver Cromwell (membro della milizia del New Jersey), William "Billy" Lee, il servitore schiavizzato di Washington. Per nessuno c'è prova che fosse sulla barca con il generale. ==Gli storici concordano che sia un marinaio anonimo dei Marblehead Mariners==, i marinai che traghettarono le truppe quella notte. L'orecchino rafforza l'ipotesi, perché erano soprattutto i marinai a portarli. Potrebbe anche rappresentare in generale il contributo dei neri americani alla Rivoluzione.
+In Washington Crossing the Delaware di Emanuel Leutze, un rematore nero volta il viso di lato. Si distingue un orecchino a cerchio, ma nessun particolare permette di identificarlo con certezza. Fra i reparti che traghettarono le truppe c’erano i marinai di Marblehead, in Massachusetts, di cui facevano parte anche uomini neri. ==L’ipotesi del marinaio di Marblehead spiega la presenza della figura senza darle un nome che i documenti non confermano.==

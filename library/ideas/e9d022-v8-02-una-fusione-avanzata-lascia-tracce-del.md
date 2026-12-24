@@ -17,9 +17,9 @@ source:
 anchor: queste ultime tracciano i getti di particelle ad alta energia associati al buco nero supermassiccio che si cela al centro
 anchor_check: exact
 quiz:
-  q: In Centaurus A, che cosa documenta il passato di fusione tra le due galassie originali, ormai indistinguibili?
-  a: Una vasta fascia di polvere a forma di S lungo la zona equatoriale e strutture filamentari lungo l'asse minore, che tracciano i getti di particelle del buco nero centrale.
-deep: Il confronto con Arp 93, a 212 milioni di anni luce, mostra due stadi della stessa storia. Lì i nuclei delle due spirali sono ancora ben visibili e la struttura a spirale non è completamente distrutta, anche se la morfologia è già distorta. In Centaurus A, scoperta da James Dunlop nell'Ottocento, questa distinzione è ormai scomparsa.
+  q: "Quale dettaglio di Centaurus A viene collegato al suo passato di fusione?"
+  a: "La vasta fascia equatoriale di polvere a forma di S."
+deep: "Nella coppia Arp 93 si distinguono ancora i nuclei e parte dei bracci a spirale. Le due osservazioni offrono esempi di stadi diversi di una fusione galattica."
 image_subjects:
   - it:Centaurus A
   - en:Centaurus A
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.929Z
 ---
 
-# Una fusione avanzata lascia tracce del suo passato
+# La cicatrice di polvere di Centaurus A
 
-Centaurus A, nota anche come Arp 153, si trova a 12 milioni di anni luce, nella costellazione del Centauro. È una fusione galattica in fase avanzata: le due galassie originali non sono più distinguibili, riassemblate in una nuova configurazione. Il suo passato turbolento resta però documentato da una vasta fascia di polvere a forma di S lungo la zona equatoriale. Lungo l'asse minore ci sono poi strutture filamentari che tracciano i getti di particelle ad alta energia associati al buco nero supermassiccio (buco nero di massa molto superiore a quella delle stelle) al centro della galassia. ==Anche senza più riconoscere le galassie di partenza, restano segni visibili della fusione.==
+In Centaurus A le due galassie che si sono fuse non si distinguono più come sistemi separati. Eppure nelle immagini rimane una larga fascia scura che disegna una S attraverso la zona equatoriale. ==La distribuzione della polvere conserva una traccia dell’incontro anche dopo che le forme originarie si sono confuse.== Altri filamenti visibili nella stessa galassia seguono invece i getti associati al buco nero centrale.

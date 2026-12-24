@@ -12,14 +12,15 @@ source:
   id: 27ed09c103d1
   lang: en
   title: Random notes on improving the Redis LRU algorithm
+  author: Salvatore Sanfilippo
   site: antirez.com
   url: http://antirez.com/news/109
 anchor: Basically we do random sampling over the key space and evict
 anchor_check: exact
 quiz:
-  q: Come Redis 2.8 sceglieva quale chiave eliminare nella sua approssimazione di LRU?
-  a: Pescava a caso poche chiavi (3, poi 5 per impostazione predefinita) ed eliminava quella con il maggior tempo di inattività.
-deep: La precisione di questo schema dipende da quante chiavi si campionano. Con 10 chiavi per ciclo l'algoritmo risultava quasi accurato quanto un LRU teorico, e per il resto era difficile da migliorare. Il limite sta nella quantità di dati campionati nel database, non nella logica con cui si sceglie la chiave da eliminare.
+  q: "Fra quali chiavi Redis 2.8 cercava quella usata meno di recente?"
+  a: "Fra le poche chiavi estratte a caso dal database."
+deep: "Il metodo qualche volta sceglie proprio la chiave che sarebbe stata eliminata con un ordinamento completo. Aumentando il campione cresce la possibilità di trovare un dato inattivo da molto tempo, ma aumenta anche il lavoro per ogni eliminazione."
 image_subjects:
   - it:Redis
   - en:Redis
@@ -29,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.786Z
 ---
 
-# Redis approssima LRU campionando poche chiavi a caso
+# Come Redis decide che cosa dimenticare
 
-Redis 2.8 (archivio chiave-valore che tiene i dati in memoria) non poteva usare una lista concatenata (catena di elementi in cui ognuno punta al successivo): negli oggetti c'erano solo 24 bit liberi, sufficienti a memorizzare i bit meno significativi del tempo unix in secondi (il cosiddetto «LRU clock», che va in overflow dopo 194 giorni), e le chiavi stanno in una tabella hash piatta (tabella che associa ogni chiave ai suoi dati, senza livelli intermedi) a cui non si potevano affiancare altre strutture. Così LRU fu approssimato: per liberare spazio si pescano a caso 3 chiavi (poi N, con 5 come valore predefinito) e si elimina quella inattiva da più tempo. ==Non si prende mai la decisione migliore, ma è improbabile prenderne una pessima==: se esiste un gruppo di chiavi molto usate, è difficile pescarne cinque tutte recenti.
+Quando la memoria si riempie, una cache può liberare spazio eliminando il dato inutilizzato da più tempo. Trovare ogni volta il più vecchio in assoluto richiederebbe di tenere ordinati gli accessi. In Redis 2.8, racconta il suo autore Salvatore Sanfilippo, si estraevano poche chiavi a caso. ==La cache eliminava la meno recente fra quelle estratte.== Poteva così prendere una decisione senza esaminare tutte le chiavi.

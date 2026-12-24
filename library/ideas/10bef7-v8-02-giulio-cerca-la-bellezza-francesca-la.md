@@ -18,29 +18,19 @@ source:
 anchor: Con la spregiudicatezza delle nuove generazioni, la ragazza non cerca bellezza, ma funzionalità.
 anchor_check: exact
 quiz:
-  q: In Così come sei di Lattuada, che cosa distingue il modo di guardare il mondo dell'architetto Giulio da quello della giovane Francesca?
-  a: Giulio cerca e rimpiange la bellezza, anche quella del paesaggio che cambia; Francesca non la cerca e guarda solo alla funzionalità.
-deep: "Per Schiavoni il cinema di quegli anni va verso tendenze a cui Lattuada si sente estraneo, e a un autore come lui sembra restare solo la fuga nella contemplazione di una bellezza classica e astratta, fuori dal tempo. Anche le inquadrature dei due protagonisti in pose plastiche (che ricordano le sculture) cercano una classicità perduta: nella loro fissità fredda restituiscono la consistenza fisica dei corpi."
+  q: "Quale dettaglio del paesaggio rivela la distanza fra Giulio e Francesca?"
+  a: "Giulio teme che la scomparsa dei cipressi cambi il volto della Toscana. Francesca non condivide quella preoccupazione."
+deep: "Schiavoni ritrova lo sguardo di Giulio anche nelle inquadrature. Quando i protagonisti restano fermi in pose che ricordano delle sculture, il film sembra cercare nei loro corpi la bellezza classica che l’architetto teme di perdere."
 image_subjects:
   - it:Così come sei (film)
   - it:Firenze
   - it:Alberto Lattuada
-image:
-  key: aa87f04420b65e63fe6b350f.webp
-  w: 800
-  h: 533
-  credit: Kanchelskis
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Flag_of_Florence.svg
-  article: it:Firenze
-  subject: Bandiera di Firenze
-  bg: "#ffffff"
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.748Z
 ---
 
-# Giulio cerca la bellezza, Francesca la funzionalità
+# Due generazioni davanti ai cipressi di Firenze
 
-Nel film di Lattuada l'architetto Giulio Marengo, romano arrivato a Firenze per lavoro, cerca in una villa una statua da comprare per un cliente. Poco dopo osserva che il paesaggio toscano rischia di cambiare radicalmente per la morte dei cipressi. Alla giovane Francesca la cosa non importa: con la spregiudicatezza delle nuove generazioni, scrive Massimiliano Schiavoni, non cerca bellezza ma funzionalità. Giulio, invece, è spiazzato da un mondo disinvolto al quale sente di non appartenere. ==La distanza tra le due generazioni passa dal modo di guardare ciò che è bello.== Lui trova la propria villa nella giovinezza di lei, che ritiene senza tempo perché colta al suo apice fuggente.
+In Così come sei, film di Alberto Lattuada del 1978, l’architetto Giulio è a Firenze per cercare una statua per un cliente. Quando parla con Francesca, una ragazza conosciuta in città, osserva che la morte dei cipressi potrebbe cambiare il paesaggio toscano. Lei ascolta senza condividere la sua inquietudine. ==Per il critico Massimiliano Schiavoni, la distanza tra i due si vede già in quello che ciascuno nota del paesaggio.==

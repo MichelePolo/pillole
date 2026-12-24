@@ -19,9 +19,9 @@ source:
 anchor: Lo stesso metodo consentirà di stimare la massa dei due asteroidi, a partire dalle piccole variazioni del moto causate dalla loro attrazione gravitazionale.
 anchor_check: exact
 quiz:
-  q: Nella missione Hera, come si ricava la massa dei due asteroidi dai collegamenti radio tra sonda e cubesat?
-  a: Misurando con l'effetto Doppler le piccole variazioni del moto dei veicoli causate dall'attrazione gravitazionale degli asteroidi.
-deep: Dimostrare questa tecnologia è uno degli obiettivi cruciali della missione. Il sistema è stato sviluppato in origine per i droni terrestri dall'azienda portoghese Tekever Space, opera nella banda S, una fascia di frequenze radio, e ha una portata massima di 60 chilometri.
+  q: "Quale proprietà del segnale radio rivela piccoli cambiamenti del moto relativo?"
+  a: "La frequenza ricevuta varia per effetto Doppler."
+deep: "Una singola misura Doppler dice qualcosa sul moto lungo la direzione del collegamento. Seguendo nel tempo i segnali fra i veicoli, il gruppo di missione può ricostruire le traiettorie e confrontarle con quelle previste per masse diverse."
 image_subjects:
   - en:Hera (spacecraft)
   - en:Juventas (spacecraft)
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.825Z
 ---
 
-# I segnali radio misurano posizioni e masse degli asteroidi
+# Come si pesa un asteroide con un segnale radio
 
-I due cubesat di Hera, Juventas e Milani, satelliti miniaturizzati grandi quanto una scatola di scarpe, resteranno in contatto con la sonda madre tramite collegamenti radio intersatellitari e le trasmetteranno i propri dati, che lei invierà alla Terra. Quegli stessi segnali servono a misurare. L'effetto Doppler, cioè la lieve variazione di frequenza dovuta al moto relativo tra chi trasmette e chi riceve, permette di determinare con precisione posizioni e velocità relative dei tre veicoli. ==Lo stesso metodo consente di stimare la massa dei due asteroidi==, a partire dalle piccole variazioni del moto causate dalla loro attrazione gravitazionale.
+La sonda Hera e i suoi due piccoli satelliti, Juventas e Milani, si scambiano segnali radio per comunicare. Quando cambia la velocità con cui due veicoli si avvicinano o si allontanano, cambia leggermente anche la frequenza ricevuta. È l’effetto Doppler. ==Le variazioni del moto causate dalla gravità permettono di risalire alla massa degli asteroidi.== Lo stesso collegamento che trasporta i dati diventa così uno strumento di misura.

@@ -17,9 +17,9 @@ source:
 anchor: The violinist not only uses his fingers but also a guitar pick to imitate the shamisen sound.
 anchor_check: exact
 quiz:
-  q: Nel movimento Tanuki Playing the Samisen del Netsuke di Hartke, come fanno violino e pianoforte a imitare strumenti giapponesi?
-  a: Il violinista usa anche un plettro da chitarra, il pianista suona dentro la cassa, pizzica le corde e colpisce le barre metalliche del telaio con un maglio di legno.
-deep: "Nel folklore il tanuki è un animale notturno ritenuto maestro di trasformazioni e travestimenti, oltre che simbolo di fortuna e prosperità. Non è una creatura remota: può vivere in fondo alla propria strada. Il netsuke che ispira il brano, un tanuki con lo shamisen, risale al primo Novecento."
+  q: "Quale gesto cambia il timbro del violino nel movimento dedicato al tanuki?"
+  a: "Il violinista pizzica le corde anche con un plettro da chitarra per evocare lo shamisen."
+deep: "Il movimento prende il titolo dalla figura del tanuki musicista. Nel folklore giapponese questo animale è un maestro dei travestimenti. Anche gli strumenti occidentali, qui, prendono in prestito una voce diversa dalla propria."
 image_subjects:
   - en:Netsuke (composition)
   - en:Stephen Hartke
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.751Z
 ---
 
-# Violino e pianoforte imitano lo shamisen
+# Perché un violinista usa un plettro in Netsuke
 
-Nel terzo movimento del Netsuke (piccola scultura usata come fermaglio) di Stephen Hartke, ispirato a una scultura con un tanuki (il cane procione giapponese) che suona lo shamisen, strumento tradizionale a tre corde con un plettro (lamina per pizzicare le corde) triangolare, violino e pianoforte imitano strumenti giapponesi. Il violinista usa le dita ma anche un plettro da chitarra per ricreare il suono dello shamisen. Il pianista lavora dentro la cassa dello strumento, con pizzicati (le corde pizzicate invece di essere premute dai tasti) e ritmi, e colpisce con un grosso maglio di legno le barre metalliche del telaio del pianoforte.
+Un piccolo intaglio giapponese raffigura un tanuki, il cane procione, mentre suona uno shamisen. Nel brano da camera Netsuke, Stephen Hartke ha trasformato quella scena in un incontro fra timbri. ==Per evocare le tre corde pizzicate dello shamisen, il violinista adopera anche un plettro da chitarra.== Il pianista partecipa al gioco pizzicando le corde dentro lo strumento.

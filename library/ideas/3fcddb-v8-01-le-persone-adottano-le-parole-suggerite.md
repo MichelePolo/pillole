@@ -19,9 +19,9 @@ source:
 anchor: hanno usato il termine proposto dall’AI nel 58% delle occasioni, contro il 23% per l’alternativa
 anchor_check: exact
 quiz:
-  q: Nell'esperimento di Yakura e colleghi sui sinonimi, che cosa hanno fatto i partecipanti dopo la fine del dialogo con il chatbot?
-  a: Hanno continuato a usare, nelle descrizioni spontanee, il termine suggerito dall'AI molto più dell'alternativa, quasi senza accorgersi dello schema.
-deep: "L'imitazione linguistica è normale tra esseri umani, ma un sistema che conversa con moltissime persone le espone tutte a preferenze simili. L'esperimento non stabilisce quanto l'effetto duri nella vita quotidiana: mostra solo un meccanismo con cui potrebbe diffondersi. I dati vengono da un preprint, cioè uno studio non ancora sottoposto a revisione."
+  q: "Che cosa hanno misurato i ricercatori dopo aver tolto il chatbot?"
+  a: "Se i partecipanti continuavano a scegliere il suo stesso termine nel descrivere immagini nuove."
+deep: "Nella prova successiva a scelta obbligata, i partecipanti selezionavano il vocabolo del chatbot nel 63% dei casi. Soltanto 15 persone riferirono di aver individuato lo schema. I risultati erano presentati in un preprint."
 image_subjects:
   - en:Large language model
   - en:ChatGPT
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.892Z
 ---
 
-# Le persone adottano le parole suggerite dal chatbot
+# La parola del chatbot ritorna tre minuti dopo
 
-Hiromu Yakura e colleghi hanno fatto descrivere a 496 persone alcune immagini, con un chatbot che usava sempre uno di due sinonimi (per esempio mug o cup, «tazza»). Tre minuti dopo, davanti a nuove immagini e senza il chatbot, i partecipanti hanno scelto il termine proposto dall'AI nel 58% delle descrizioni spontanee, contro il 23% per l'alternativa. Nella prova a scelta obbligata il 63% delle scelte è ricaduto sul vocabolo suggerito. ==Le preferenze lessicali della macchina sono state assorbite anche dopo la fine del dialogo.== Solo 15 persone, il 3% del campione, hanno notato lo schema.
+In un esperimento di Hiromu Yakura e colleghi, 496 persone hanno descritto immagini insieme a un chatbot. Fra due parole possibili, come mug e cup, il programma usava sistematicamente la stessa. Tre minuti più tardi, davanti a immagini nuove e senza assistente, ==nelle descrizioni spontanee il termine usato dal chatbot è comparso nel 58% dei casi, l’alternativa nel 23%==. Il risultato riguarda quella prova a breve distanza dal dialogo.
