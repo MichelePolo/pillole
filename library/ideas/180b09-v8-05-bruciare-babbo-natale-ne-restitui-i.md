@@ -19,9 +19,9 @@ source:
 anchor: Davanti alla cattedrale viene impiccato e bruciato in effigie Babbo Natale, reo di aver sottratto alla Natività il suo carattere religioso.
 anchor_check: exact
 quiz:
-  q: Che cosa notò Lévi-Strauss sul rogo di Babbo Natale a Digione nel 1951?
-  a: Che il clero, volendo liberarsi di un idolo pagano, finì per restituirgli alcuni dei suoi più antichi caratteri rituali.
-deep: "Fedriga nota che, a tre quarti di secolo di distanza, la figura che il clero cattolico considerava una minaccia alla religiosità cristiana fa parte del patrimonio culturale che temiamo ci venga rubato. Secondo Lagioia, anche Nightmare Before Christmas (film d'animazione ideato da Tim Burton) mostra questo rapporto con la morte: Jack Skellington, abitante del paese di Halloween, tenta di appropriarsi del Natale e viene represso."
+  q: "Quale paradosso vide Lévi-Strauss nel rogo di Digione?"
+  a: "Chi voleva togliere forza alla figura di Babbo Natale le diede un nuovo ruolo al centro di una cerimonia collettiva."
+deep: "L’antropologo tornò sull’episodio nel saggio Babbo Natale giustiziato, pubblicato nel 1952. A interessarlo era il ruolo assegnato alla figura dagli adulti e dai bambini, anche quando si trovavano su fronti diversi della disputa."
 image_subjects:
   - it:Babbo Natale
   - it:Claude Lévi-Strauss
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.892Z
 ---
 
-# Bruciare Babbo Natale ne restituì i caratteri rituali
+# Il giorno in cui a Digione bruciarono Babbo Natale
 
-Il 23 dicembre 1951, a Digione, Babbo Natale fu impiccato e bruciato in effigie davanti alla cattedrale, accusato di aver sottratto alla Natività il suo carattere religioso. Risorse per iniziativa delle autorità municipali. Claude Lévi-Strauss (antropologo francese), in Babbo Natale giustiziato (1952), osservò che il clero, volendo liberarsi di un idolo pagano, aveva finito per restituirgli alcuni dei suoi più antichi caratteri rituali. Lo confrontò con i katchina, spiriti impersonati dagli adulti presso i Pueblo dell'America sudoccidentale, per capire il rapporto che attraverso Babbo Natale e i bambini intratteniamo con il mondo dei morti. ==La figura vista come minaccia alla fede è oggi parte del patrimonio che si teme di perdere.==
+Il 23 dicembre 1951, davanti alla cattedrale di Digione, fu bruciato un fantoccio di Babbo Natale. Chi aveva organizzato il gesto accusava il personaggio di offuscare il significato religioso della festa. Le autorità municipali ne misero poi in scena il ritorno. ==Per Claude Lévi-Strauss, il tentativo di cancellare Babbo Natale aveva finito per costruirgli un rito pubblico.==

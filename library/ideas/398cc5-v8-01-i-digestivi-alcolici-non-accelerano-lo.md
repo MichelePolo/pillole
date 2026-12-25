@@ -16,9 +16,9 @@ source:
 anchor: Dalle analisi risultò che nessun digestivo aveva accelerato il processo rispetto alla semplice acqua.
 anchor_check: exact
 quiz:
-  q: Nello studio tedesco del 2008 sui liquori da fine pasto, come si è confrontato lo svuotamento dello stomaco con quello dopo aver bevuto acqua?
-  a: Nessun digestivo alcolico ha accelerato lo svuotamento dello stomaco rispetto alla semplice acqua, né ha cambiato la sensazione di pienezza.
-deep: "Un altro studio, di un paio d'anni dopo e su una ventina di volontari, ha trovato un effetto opposto a quello sperato: lo stomaco di chi aveva bevuto vino e un bicchierino di acquavite di ciliegia si svuotava più lentamente rispetto a chi aveva bevuto acqua o tè. Anche qui nessuno ha riferito differenze nei disturbi della digestione o nella riduzione del senso di pienezza."
+  q: "Quale misura permise di confrontare l’acqua e i quattro digestivi?"
+  a: "Il tempo di dimezzamento del contenuto gastrico dopo lo stesso pasto, misurato con l’ecografia."
+deep: "Lo studio distingueva la velocità di svuotamento dalla sensazione di pienezza, rilevata con domande ai partecipanti. Il piccolo campione e il pasto standardizzato circoscrivono ciò che si può concludere da questa prova."
 image_subjects:
   - it:Digestivo
   - en:Aquavit
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.829Z
 ---
 
-# I digestivi alcolici non accelerano lo svuotamento dello stomaco
+# Il digestivo di fine pasto alla prova dell’ecografia
 
-Nel 2008 un gruppo di ricerca tedesco ha messo alla prova quattro liquori da fine pasto, cioè brandy, liquore alle erbe, distillato di pera e aquavit (un distillato di cereali o patate). I circa dieci volontari ne bevevano un bicchierino da 40 millilitri, con gradazione del 40 per cento; in altre occasioni bevevano acqua o un espresso. Con un'ecografia i ricercatori hanno misurato il tempo di svuotamento dello stomaco: ==nessun digestivo ha accelerato il processo rispetto alla semplice acqua==. Neppure le interviste hanno rivelato differenze nella sensazione di pienezza o di gonfiore. Lo studio è però piccolo e condotto in condizioni specifiche.
+In uno studio del 2008, dieci uomini sani consumarono lo stesso pasto in occasioni diverse. Subito dopo ricevevano, in ordine casuale, una delle bevande da confrontare. I ricercatori usarono l’ecografia per misurare quanto tempo serviva allo stomaco per svuotarsi a metà. ==Con brandy, liquore alle erbe, distillato di pera o acquavite, i tempi non differivano in modo significativo da quelli misurati con l’acqua.==

@@ -18,9 +18,9 @@ source:
 anchor: Una delle difficoltà più grandi è proprio quella di non far sentire la recitazione in un contesto in cui alcuni interpreti appartengono al posto
 anchor_check: exact
 quiz:
-  q: Perché in Alberi erranti di Salvatore Mereu il casting si è allargato rispetto ai suoi film precedenti?
-  a: Perché la storia non richiedeva la lingua del posto, quindi gli attori potevano essere scelti solo in base alla somiglianza con i personaggi.
-deep: "Mereu dice che non c'era un disegno: tra gli interpreti solo i bambini hanno un accento sardo, perché sono stati scelti nei dintorni, per vicinanza geografica, e non per marcare una differenza. Mescolare professionisti e non attori non era una novità per lui, ma qui la sfida era l'aderenza degli interpreti ai personaggi che aveva in mente."
+  q: "Quale possibilità si aprì per Mereu durante il casting di Alberi erranti?"
+  a: "Poté considerare anche attori professionisti che il requisito di parlare la lingua locale avrebbe escluso."
+deep: "Restava una difficoltà di regia. Accanto a un interprete del posto alla prima esperienza, una battuta pronunciata con troppa disinvoltura professionale poteva rompere la continuità della scena."
 image_subjects:
   - it:Alberi erranti
   - it:Salvatore Mereu
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.805Z
 ---
 
-# Senza il vincolo della lingua cambia il casting
+# Come la lingua di un film cambia il casting
 
-Nei film precedenti di Salvatore Mereu la lingua sarda restringeva la scelta degli attori. In Alberi erranti, tratto da un romanzo che non pone la questione della lingua, quel limite sparisce: il mondo raccontato non richiede una particolare declinazione linguistica. Così il regista ha potuto attingere al bacino di attori professionisti a cui di solito non poteva guardare, scegliendoli solo per quanto somigliano ai personaggi. ==La difficoltà più grande resta mescolarli ai non attori, senza far sentire la recitazione accanto a chi, appartenendo al luogo, non ne ha consapevolezza.==
+Nei film girati in sardo da Salvatore Mereu, trovare una persona adatta al ruolo significava anche trovarla capace di parlare la lingua del luogo. Per Alberi erranti, racconta il regista, il romanzo di partenza lasciava aperta quella scelta. Poteva quindi cercare interpreti professionisti in un gruppo più ampio. ==Una scelta linguistica fatta prima delle riprese cambiava già i volti che avrebbero potuto apparire sullo schermo.==

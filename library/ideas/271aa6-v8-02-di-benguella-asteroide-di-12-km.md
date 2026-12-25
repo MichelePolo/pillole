@@ -17,9 +17,9 @@ source:
 anchor: Benguella rientra in una fascia di dimensioni che abbiamo appena iniziato a esplorare
 anchor_check: exact
 quiz:
-  q: Perché per la sonda Hera l'asteroide Benguella è considerato una terra incognita?
-  a: Perché ha dimensioni ancora poco esplorate, un tipo spettrale sconosciuto, nessuna curva di luce che ne indichi forma e rotazione e un'origine misteriosa.
-deep: Per ragioni di meccanica orbitale (lo studio dei movimenti dei corpi in orbita) il sorvolo durerà un solo giorno, ma secondo Michel dovrebbe insegnare moltissimo. Hera raggiungerà Benguella dopo 11 mesi di viaggio nella parte interna della fascia degli asteroidi (la regione tra Marte e Giove con la maggior parte degli asteroidi). Michael Kueppers, responsabile scientifico del progetto presso l'Esa, osserva che ogni asteroide visitato finora ha riservato sorprese.
+  q: "Che cosa registra la curva di luce di un asteroide?"
+  a: "La variazione nel tempo della sua luminosità apparente. La periodicità può aiutare a ricostruirne la rotazione."
+deep: "Il sorvolo estende la missione oltre lo studio di Didymos e Dimorphos. A differenza della permanenza di Hera presso quei due asteroidi, l’incontro con Benguella è previsto come un passaggio ravvicinato."
 image_subjects:
   - en:Hera (spacecraft)
   - en:Patrick Michel
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.881Z
 ---
 
-# Di Benguella, asteroide di 12 km, si sa quasi nulla
+# Che cosa può raccontare la luce di Benguella?
 
-Benguella è un asteroide di 12 chilometri di diametro, oltre dieci volte più grande del sistema binario (coppia di asteroidi legati tra loro) Didymos-Dimorphos che la sonda Hera sta studiando. Secondo Patrick Michel, responsabile scientifico della missione, rientra in una fascia di dimensioni appena iniziata a esplorare. Ne è sconosciuto il tipo spettrale, cioè la classificazione basata sulla luce che riflette. Non c'è nessuna curva di luce osservata, cioè la variazione di luminosità nel tempo che darebbe indizi su forma e rotazione. Anche l'origine è misteriosa. Hera lo sorvolerà l'8 maggio 2028.
+L’ESA ha programmato per l’8 maggio 2028 il sorvolo di Benguella da parte della sonda Hera. Se ne stima il diametro, circa dodici chilometri, ma all’annuncio della missione mancava persino una curva di luce osservata. Si ottiene misurando la luminosità dell’asteroide a intervalli regolari. ==Mentre il corpo ruota, cambia la superficie illuminata che vediamo: la ripetizione del segnale può rivelare il periodo di rotazione e dare indizi sulla forma.==

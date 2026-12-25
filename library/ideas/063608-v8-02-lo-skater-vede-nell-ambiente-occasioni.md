@@ -17,28 +17,19 @@ source:
 anchor: skateboarders can identify features in their environment as ‘affordances’ for skating
 anchor_check: exact
 quiz:
-  q: Che cosa significa, per James Gibson, che un elemento dell'ambiente è un'affordance, e come si applica agli skater?
-  a: È una caratteristica che l'animale percepisce come occasione di azione; per lo skater una superficie o un bordo appaiono come possibilità di eseguire manovre.
-deep: Gli autori indicano tre caratteri dello skater's eye. Il primo è la motivazione a skateare le superfici scoperte, con il corpo o con l'immaginazione. Il secondo è il riconoscimento delle affordance. Il terzo è la loro taratura sulla persona. Per questo lo sguardo è plurale, ma allo stesso tempo sorprendentemente omogeneo tra gli skater.
+  q: "Perché uno stesso bordo offre possibilità diverse a due skater?"
+  a: "Perché ciò che possono farci dipende anche dalle loro capacità, dalla postura e dall’esperienza."
+deep: "Contano l’altezza del bordo e la superficie, ma anche la posizione dei piedi sulla tavola e le esperienze passate. Una manovra imparata ieri può far apparire una possibilità nuova lungo una strada percorsa per anni."
 image_subjects:
   - it:James Jerome Gibson
   - it:Affordance
   - it:Skateboard
-image:
-  key: 86f0cb25c3e3d964971edc35.webp
-  w: 800
-  h: 533
-  credit: 森正洋デザイン研究所 (Mori Masahiro Design Studio, LLC.)
-  license: CC BY 3.0
-  page: https://commons.wikimedia.org/wiki/File:2004_MujiWanoSyokki-TeasetMug_Masahiro-Mori.jpg
-  article: en:Affordance
-  subject: Tazza MUJI di Masahiro Mori
-  subject_by: model
+image: {"key": "14a1b6c47cb35c080140e5c0.webp", "w": 800, "h": 572, "credit": "Erin Patrice O'Brien", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Lenna_skates_in_front_of_the_Barclays_Center_-_Brooklyn,_NY.jpg", "article": "it:Skateboard (sport)", "subject": "Skateboard davanti al Barclays Center di Brooklyn"}
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.808Z
 ---
 
-# Lo skater vede nell'ambiente occasioni di azione
+# Che cosa vede uno skater nel bordo di un marciapiede?
 
-Buckareff e Glenney, seguendo lo psicologo ecologico James J Gibson, parlano di affordance: caratteristiche dell'ambiente che un animale percepisce come occasioni per agire. Per chi ha lo sguardo dello skater, un bordo, una ringhiera o una superficie liscia offrono la possibilità di eseguire una manovra, o di immaginarsi mentre la esegue. Quali superfici sembrino percorribili e in che modo dipende dalla persona: dal carattere, dalle capacità, dalla corporatura, dalla posizione (stance) sulla tavola e dalla storia personale. ==Due skater possono quindi vedere nella stessa superficie manovre diverse.==
+Per chi aspetta l’autobus, un marciapiede finisce con un gradino. Chi si muove in skateboard può scorgere nello stesso bordo l’inizio di una manovra. Andrei Buckareff e Brian Glenney spiegano questa differenza con un termine dello psicologo James Gibson, affordance. ==È una possibilità d’azione che nasce dall’incontro tra le caratteristiche del luogo e le capacità di chi lo attraversa.== Anche due skater, davanti allo stesso bordo, possono immaginare movimenti diversi.

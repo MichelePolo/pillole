@@ -11,36 +11,24 @@ source:
   id: 295439409a71
   lang: en
   title: Love (Stanford Encyclopedia of Philosophy)
-  author: Helm, Bennett
+  author: "Bennett Helm"
   site: plato.stanford.edu
   url: https://plato.stanford.edu/entries/love/
 anchor: To be fungible is to be replaceable by another relevantly similar object without any loss of value.
 anchor_check: exact
 quiz:
-  q: Perché giustificare l'amore con le qualità dell'amato fa nascere il problema della fungibilità?
-  a: Perché chiunque abbia le stesse qualità, o in grado maggiore, sembrerebbe valere altrettanto, e si avrebbe ragione di cambiare amato.
-deep: "Nozick risponde che scambiare l'amato con uno migliore significherebbe distruggere il «noi» in cui ci identifichiamo; Badhwar replica che così non si potrebbe smettere di amare, chiunque diventi l'altro: sarebbe dipendenza, non amore. Badhwar stessa concede che in linea di principio l'amato resti sostituibile, ma nell'esperienza lo viviamo come insostituibile."
+  q: "Quale difficoltà incontra una spiegazione dell’amore basata soltanto sulle qualità?"
+  a: "Altre persone possono avere le medesime qualità, mentre il legame riguarda una persona particolare."
+deep: "Una risposta discussa nella Stanford Encyclopedia of Philosophy chiama in causa la storia condivisa. Una qualità come la generosità può appartenere a molti. Un gesto ricevuto in un momento preciso della propria vita appartiene a una relazione particolare."
 image_subjects:
   - en:Fungibility
   - en:United States dollar
-image:
-  key: 31c007c3765cd88a27628135.webp
-  w: 800
-  h: 698
-  credit: US Federal Reserve
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:USDnotesNew.png
-  article: en:United States dollar
-  subject: Banconote in dollari statunitensi
-  focus:
-    x: 0.46
-    y: 0.35
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.871Z
 ---
 
-# Amare per le qualità sembra rendere l'amato sostituibile
+# Perché un elenco di qualità non identifica chi amiamo?
 
-Se l'amore si giustifica con le qualità dell'amato, nasce il problema della fungibilità, cioè della sostituibilità senza perdita di valore, come due banconote da 5 dollari date per una da 10. Se amo qualcuno perché ha certe qualità, chiunque le abbia andrebbe bene, e se un altro le ha in grado maggiore avrei ragione di cambiare con uno migliore. Eppure l'amore sembra un impegno profondamente personale verso un individuo, incompatibile con lo scambio. Whiting e Delaney rispondono appellandosi alla storia della relazione. ==Ma il solo fatto di aver amato in passato non sembra bastare a giustificare l'amare ancora.==
+Pensiamo a una persona amata e proviamo a elencare le sue qualità. Potremmo incontrare qualcun altro altrettanto generoso, spiritoso e attento. Avremmo allora lo stesso motivo per amare anche quella persona? È il problema che in filosofia si chiama fungibilità. ==Se la spiegazione si esaurisce nell’elenco, resta da spiegare perché l’amore sia rivolto proprio a quell’individuo.==

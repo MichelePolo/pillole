@@ -18,9 +18,9 @@ source:
 anchor: Lelouch conosce la facilità con cui lo spettatore attribuisce un significato a un gesto
 anchor_check: exact
 quiz:
-  q: In Roman de gare, perché il trucco di magia che un uomo mostra a una bambina risulta inquietante?
-  a: "Perché è preceduto dall'annuncio radiofonico di un assassino evaso che usa giochi di prestigio: lo spettatore dà al gesto il significato suggerito dalla scena precedente."
-deep: "L'attore Dominique Pinon alimenta il dubbio con la memoria dei suoi ruoli per Jean-Pierre Jeunet (regista) e del sicario (killer a pagamento) di Diva di Jean-Jacques Beineix, ma ha una bonomia che rende plausibili sia le confidenze sia le reticenze di Pierre. Padre di famiglia fuggito da casa, autore che scrive per conto di Judith Ralitzer, assassino evaso: tutto può convivere nella sua voce."
+  q: "Che cosa fa apparire inquietante il gioco di prestigio nell’area di servizio?"
+  a: "La sua posizione subito dopo l’annuncio alla radio, che porta lo spettatore a collegare i due episodi."
+deep: "Il critico Francesco Puma nota quanto poco occorra al film per rendere ambigua la scena. A quel punto lo spettatore ha già formulato un’ipotesi sull’uomo, benché il suo gesto ammetta ancora più interpretazioni."
 image_subjects:
   - it:Roman de gare
   - it:Claude Lelouch
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.796Z
 ---
 
-# Due scene accostate bastano a rendere sospetto un sorriso
+# Il sorriso che un taglio di montaggio rende sospetto
 
-In Roman de gare la radio annuncia l'evasione di un assassino, noto per i giochi di prestigio con cui avvicina le vittime. Poco dopo, in un'area di servizio, un uomo intrattiene una bambina con un trucco di magia. Secondo Francesco Puma, Claude Lelouch sa con quanta facilità lo spettatore dà un significato a un gesto in base all'immagine o alla parola che lo ha preceduto: gli basta questa semplice successione per compromettere l'innocenza di un sorriso. ==Il sospetto nasce dall'accostamento delle scene, non da ciò che il gesto mostra.==
+In Roman de gare di Claude Lelouch, la radio annuncia l’evasione di un uomo noto per i giochi di prestigio. Poco dopo, in un’area di servizio, uno sconosciuto fa un gioco di magia per una bambina. Preso da solo, il gesto potrebbe sembrare cortese. ==A far nascere il sospetto è il ricordo dell’annuncio che il montaggio ci ha appena fatto ascoltare.==

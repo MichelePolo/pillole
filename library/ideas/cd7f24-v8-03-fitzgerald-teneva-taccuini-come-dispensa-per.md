@@ -18,9 +18,9 @@ source:
 anchor: gli serviva un luogo in cui depositare alcuni ritagli derivati dai racconti e in cui registrare idee e osservazioni
 anchor_check: exact
 quiz:
-  q: Secondo Matthew Bruccoli, a che cosa servivano a Fitzgerald i suoi taccuini e che uso ne faceva per i racconti non ristampati?
-  a: Servivano a depositare ritagli dei racconti e a registrare idee e osservazioni; dai racconti da non ristampare sceglieva i brani riusabili in un romanzo.
-deep: "Le annotazioni erano divise per voci in ordine alfabetico, a costo di scrivere characters (personaggi) con la K: Karacters. Einaudi li ha pubblicati integralmente nel 1980, nell'edizione curata da Bruccoli, che aggiunge però una riserva: i taccuini dovevano probabilmente servire anche a tenere occupate le segretarie quando non c'era alcun lavoro urgente."
+  q: "Quale lavoro facevano i taccuini tra un racconto e il libro successivo?"
+  a: "Conservavano frammenti selezionati e osservazioni che Fitzgerald poteva ritrovare e riutilizzare."
+deep: "Matthew J. Bruccoli, curatore dei taccuini, descrive un archivio organizzato per voci alfabetiche. Una piccola eccentricità dell’indice è la voce riservata ai personaggi: Fitzgerald scriveva «Karacters», con la K."
 image_subjects:
   - en:F. Scott Fitzgerald
   - en:Matthew J. Bruccoli
@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.790Z
 ---
 
-# Fitzgerald teneva taccuini come dispensa per i romanzi
+# Perché Fitzgerald conservava brani dei racconti accantonati?
 
-Francis Scott Fitzgerald annotava nei suoi taccuini battute, descrizioni, conversazioni ascoltate per caso e idee per racconti. Secondo Matthew J. Bruccoli, il suo massimo studioso, li aveva cominciati con uno scopo preciso: ==avere un luogo in cui depositare i ritagli ricavati dai racconti e registrare idee e osservazioni==. Quando decideva che un racconto non andava più ristampato, ne sceglieva i brani che avrebbe potuto riusare in qualche romanzo. Il taccuino faceva da magazzino: il materiale non veniva buttato con il racconto che lo aveva ospitato, ma restava a disposizione per le opere successive.
+Quando decideva di non ristampare un racconto, Francis Scott Fitzgerald poteva ancora salvarne una battuta o una descrizione. Nei taccuini quei frammenti finivano accanto a conversazioni ascoltate e idee per altre storie. ==Un brano perdeva il suo posto nel racconto e ne guadagnava uno fra i materiali disponibili per un romanzo.==

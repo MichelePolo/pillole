@@ -18,9 +18,9 @@ source:
 anchor: I argue that what determines the level of risk is fragility. Fragility is concerned with what could easily happen.
 anchor_check: exact
 quiz:
-  q: Secondo Duncan Pritchard, che cosa determina il livello di rischio di un'attività, al posto della sola probabilità?
-  a: "La fragilità: quanto facilmente potrebbe verificarsi l'evento temuto, cioè quanto poco basta perché le cose vadano male."
-deep: "Di norma probabilità e fragilità vanno insieme: se un evento può accadere facilmente, di solito accade. Con la dinamite è così. Ma possono separarsi: un evento improbabile può comunque verificarsi con grande facilità. Nell'arrampicata libera integrale (salita senza corde né protezioni) basta un piede messo male, una presa che cede o una parete che si sgretola per precipitare, e nessuna salvaguardia lo impedisce."
+  q: "Che cosa indica la fragilità nell’esempio di Pritchard?"
+  a: "Quanto piccola può essere la differenza tra un passo riuscito e uno dalle conseguenze gravi."
+deep: "Pritchard discute la salita senza corda di Alex Honnold su El Capitan nel 2017. Nel suo ragionamento, la preparazione rende comprensibile la riuscita e lascia intatta la domanda su che cosa sarebbe bastato a produrre un esito diverso."
 image_subjects:
   - en:Duncan Pritchard
   - en:Alex Honnold
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.832Z
 ---
 
-# Il rischio dipende dalla fragilità, non solo dalla probabilità
+# Quanto poco basta perché una scalata vada male?
 
-Secondo il filosofo Duncan Pritchard, la visione standard misura il rischio con la probabilità dell'evento temuto: giocoliere con la dinamite, alta; giocoliere con le arance, bassa. Ma il caso di Alex Honnold, che nel 2017 scalò senza corde i 1.000 metri di El Capitan, la mette in crisi. Se la probabilità che morisse era bassa, la scalata risulterebbe poco rischiosa, e non lo è. Pritchard propone di definire il **livello di rischio** dalla fragilità: quanto facilmente l'evento temuto potrebbe verificarsi. ==Un rischio è alto quando le cose potrebbero andare male con poco==, anche se di solito non succede.
+Un arrampicatore esperto può ripetere un passo difficile con grande affidabilità. Se lo compie senza corda su una parete alta, però, anche un solo appoggio mancato può avere conseguenze irreversibili. Il filosofo Duncan Pritchard usa questo esempio per distinguere la probabilità di un errore dalla fragilità della situazione. ==La prima domanda è quanto spesso ci si aspetta che qualcosa vada storto. La seconda è quanto dovrebbe cambiare perché accada.==
