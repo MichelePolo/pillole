@@ -20,15 +20,20 @@ quiz:
   q: Come si distingue un gruppo stabile da un semplice raduno sulla barriera?
   a: Si riconoscono i singoli squali nel tempo e si verifica se certi individui tornano ad associarsi più spesso di quanto ci si aspetti per caso.
 deep: Una spiegazione possibile riguarda il cibo. Se uno squalo si dirige verso un banco di pesci, chi si trova nelle vicinanze può seguirlo. Gli autori hanno esplorato con simulazioni il vantaggio di questo comportamento. I trasmettitori documentavano gli incontri, mentre il vantaggio nella ricerca del cibo resta un’ipotesi.
+image_subjects:
+  - it:Squalo grigio di barriera
+  - it:Atollo di Palmyra
+  - it:Squalo
 image:
-  key: f54b3eba0071e437a97bf26a.webp
+  key: 83acaa9ae86053d21d17a7a1.webp
   w: 800
-  h: 600
-  credit: Marc Tarlock from San Francisco
-  license: CC BY-SA 2.0
-  page: https://commons.wikimedia.org/wiki/File:Carcharhinus_amblyrhynchos_papua_new_guinea.jpg
-  article: it:Carcharhinus amblyrhynchos
-  subject: Squalo grigio di barriera
+  h: 533
+  credit: USFWS - Pacific Region
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Palmyra_Atoll_NWR_aerial_FWS.jpg
+  article: it:Palmyra (atollo)
+  subject: Atollo di Palmyra
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.162Z

@@ -20,18 +20,23 @@ quiz:
   q: Quale indizio rivelava la profondità ai barbagianni in una distesa di punti casuali?
   a: Alcuni punti occupavano posizioni leggermente diverse nelle immagini destinate ai due occhi. Confrontandole, gli animali distinguevano la figura dal fondo.
 deep: Le immagini restavano ferme durante la prova. I barbagianni riuscivano sia a distinguere la figura dal fondo sia a stabilire quale piano apparisse più vicino. La loro migliore soglia misurata era di due minuti d’arco, cioè uno scarto angolare di appena un trentesimo di grado tra le immagini dei due occhi.
+image_subjects:
+  - it:Barbagianni
+  - it:Stereopsi
+  - it:Stereogramma
 image:
-  key: 458bc7e620f12efb0e5b94ed.webp
+  key: a637afcbdd1b01206a9c980e.webp
   w: 800
-  h: 897
-  credit: Stevie B
+  h: 879
+  credit: caroline legg
   license: CC BY 2.0
-  subject: Barbagianni al centro di falconeria di Lower Brockhampton, Inghilterra
+  page: https://commons.wikimedia.org/wiki/File:Barn_Owl_-_Tyto_alba_(53521785522).jpg
   article: it:Tyto alba
+  subject: Barbagianni
   focus:
-    x: 0.69
-    y: 0.29
-  page: https://commons.wikimedia.org/wiki/File:Tyto_alba_close_up.jpg
+    x: 0.66
+    y: 0.37
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T10:19:13.267Z

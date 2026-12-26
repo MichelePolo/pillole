@@ -22,6 +22,11 @@ quiz:
   q: "Come poterono i musei francesi scegliere 49 quadri della collezione confiscata agli Schloss?"
   a: "Jaujard invocò il diritto di prelazione, che dava ai musei la priorità nella scelta."
 deep: "Le opere destinate al museo progettato a Linz passarono da Parigi prima di essere trasportate in Germania. Dopo la guerra, la ricerca e la restituzione alla famiglia dovettero procedere dipinto per dipinto."
+image_subjects:
+  - en:Schloss Collection
+  - en:Jacques Jaujard
+  - en:Hitler's museum at Linz
+image_miss: "voce inesistente: en:Schloss Collection · voce senza immagine libera: en:Jacques Jaujard · voce inesistente: en:Hitler's museum at Linz"
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.674Z

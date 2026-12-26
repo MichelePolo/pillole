@@ -20,18 +20,23 @@ quiz:
   q: Quale possibile vantaggio attribuiscono gli autori al petto bianco illuminato dalla Luna?
   a: Il riflesso potrebbe far esitare la preda durante l’attacco. Lo studio ha documentato l’orientamento dei voli e presenta questa spiegazione come ipotesi.
 deep: Il risultato cambia a seconda di che cosa si conta. La probabilità di successo di un singolo attacco restava simile al variare della luce lunare. Considerando l’intera notte, però, con più luce i maschi bianchi catturavano prede a un ritmo maggiore e le loro uscite di caccia erano più brevi.
+image_subjects:
+  - it:Barbagianni
+  - it:Luna
+  - it:Caccia
 image:
-  key: 99d7f524f719422139137537.webp
+  key: a637afcbdd1b01206a9c980e.webp
   w: 800
-  h: 400
-  credit: Dannymoore1973
-  license: CC0 1.0
-  subject: Barbagianni in volo frontale, fotografato di giorno
+  h: 879
+  credit: caroline legg
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Barn_Owl_-_Tyto_alba_(53521785522).jpg
   article: it:Tyto alba
+  subject: Barbagianni
   focus:
-    x: 0.51
-    y: 0.58
-  page: https://commons.wikimedia.org/wiki/File:Front_view_of_a_barn_owl_-_Tyto_alba_-_in_flight.jpg
+    x: 0.66
+    y: 0.37
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T10:19:13.936Z

@@ -20,6 +20,9 @@ quiz:
   q: Quale caratteristica del battito sul petto era associata alla taglia?
   a: La frequenza di picco del suono. Era più bassa nei maschi con il dorso più largo.
 deep: I ricercatori hanno misurato anche la durata di ogni sequenza, il numero di battiti e il ritmo. Nessuna di queste tre misure mostrava un rapporto costante con la taglia. Per distinguere un maschio grande da uno piccolo, contare i colpi sarebbe quindi poco informativo.
+image_subjects:
+  - it:Gorilla di montagna
+  - en:Mountain gorilla
 image:
   key: 8303ebdc12024fc44fa336ea.webp
   w: 720
@@ -32,6 +35,7 @@ image:
   focus:
     x: 0.59
     y: 0.48
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.173Z

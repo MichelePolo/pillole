@@ -22,6 +22,23 @@ quiz:
   q: Nel Solah Shringar indù, che cosa cambia da una comunità all'altra e che cosa resta costante?
   a: Cambiano gli ornamenti e i rituali che li accompagnano, mentre resta costante il simbolismo di fondo.
 deep: La variazione si vede anche nei singoli ornamenti. I bajubandh, le fasce portate sulla parte alta del braccio, sono indossati di frequente dalle spose del Rajasthan e dell'India meridionale.
+image_subjects:
+  - en:Solah Shringar
+  - en:Hindu wedding
+  - en:Bridal jewellery
+image:
+  key: 267f8e2816f6323ee0eed976.webp
+  w: 640
+  h: 866
+  credit: This file is not in the public domain. Therefore you are requested to use the following next to the image if you reus…
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Hindu_Bride,_Ahmedabad,_Gujarat.jpg
+  article: it:Matrimonio indù
+  subject: Sposa indù ad Ahmedabad
+  focus:
+    x: 0.41
+    y: 0.27
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.644Z
