@@ -24,7 +24,16 @@ image_subjects:
   - it:James Jerome Gibson
   - it:Affordance
   - it:Skateboard
-image: {"key": "14a1b6c47cb35c080140e5c0.webp", "w": 800, "h": 572, "credit": "Erin Patrice O'Brien", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Lenna_skates_in_front_of_the_Barclays_Center_-_Brooklyn,_NY.jpg", "article": "it:Skateboard (sport)", "subject": "Skateboard davanti al Barclays Center di Brooklyn"}
+image:
+  key: 14a1b6c47cb35c080140e5c0.webp
+  w: 800
+  h: 572
+  credit: Erin Patrice O'Brien
+  license: CC BY-SA 4.0
+  page: https://commons.wikimedia.org/wiki/File:Lenna_skates_in_front_of_the_Barclays_Center_-_Brooklyn,_NY.jpg
+  article: it:Skateboard (sport)
+  subject: Lenna esegue un 360 flip a Brooklyn
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.808Z
