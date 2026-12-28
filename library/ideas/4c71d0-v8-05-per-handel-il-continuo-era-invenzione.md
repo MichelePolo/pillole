@@ -18,28 +18,19 @@ source:
 anchor: Handel viewed continuo playing not as a rigid foundation, but as an art of spontaneous invention, filling his accompaniments with dense harmonies, arpeggios, and expressive dissonances.
 anchor_check: exact
 quiz:
-  q: Come concepiva Handel il ruolo del continuo nelle sue opere, come nel Rinaldo?
-  a: Come un'arte di invenzione spontanea, con armonie dense, arpeggi e dissonanze espressive, non come un semplice sostegno rigido.
-deep: Quando l'aria fu pubblicata in seguito, includeva ulteriori elaborazioni per tastiera di William Babell. Quei passaggi sono rimasti come testimonianza duratura di un'epoca in cui il testo musicale scritto e l'improvvisazione dal vivo si intrecciavano, e non è facile distinguere fino a dove arrivi l'uno e dove cominci l'altra.
+  q: "Per chi fu scritta la parte di clavicembalo dell'aria «Vo' far guerra» del Rinaldo?"
+  a: "Per Handel stesso, che vi eseguiva spettacolari cadenze."
+deep: "Con quell'aria il giovane compositore conquistò Londra sia come autore sia come strumentista. Quando fu pubblicata, più tardi, conteneva altre elaborazioni per tastiera di William Babell, giovane prodigio dell'orchestra del Queen's Theatre: una testimonianza durevole di quella pratica."
 image_subjects:
   - it:Rinaldo (Händel)
   - it:Georg Friedrich Händel
   - it:Clavicembalo
-image:
-  key: 7664487c3464f5b20039ec8e.webp
-  w: 800
-  h: 1103
-  credit: Rouaud
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Deless-10.jpg
-  article: it:Clavicembalo
-  subject: Clavicembalo
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-16T02:21:19.489Z
 ---
 
-# Per Handel il continuo era invenzione spontanea
+# Per Handel l'accompagnamento era un'arte di improvvisare
 
-Handel non considerava il continuo, l'accompagnamento armonico di base, un sostegno rigido, ma un'arte dell'invenzione spontanea: riempiva gli accompagnamenti di armonie dense, arpeggi e dissonanze espressive. L'espressione più alta di questa libertà è l'aria «Vo' far guerra, e vincer voglio» di Armida, nel secondo atto del Rinaldo. Fu scritta per lasciare spazio a Handel stesso, con cadenze clavicembalistiche (passaggi solistici improvvisati) spettacolari, così che il giovane compositore conquistasse Londra sia come autore sia come strumentista. ==Il confine fra partitura scritta e improvvisazione dal vivo era fluido.==
+Nell'opera barocca il continuo è il gruppo di strumenti che sostiene l'armonia sotto le voci: nel Rinaldo di Handel, a Londra nel 1711, comprendeva clavicembali, arciliuti, organo e arpa. Handel non lo trattava come un sostegno rigido, ma come un'arte di invenzione spontanea, e riempiva gli accompagnamenti di armonie dense, arpeggi e dissonanze espressive. L'aria di Armida «Vo' far guerra, e vincer voglio», nel secondo atto, fu scritta per lasciare a Handel stesso spettacolari cadenze al clavicembalo, cioè passaggi solistici di bravura. ==In quell'epoca il confine tra partitura scritta e improvvisazione dal vivo era fluido.==

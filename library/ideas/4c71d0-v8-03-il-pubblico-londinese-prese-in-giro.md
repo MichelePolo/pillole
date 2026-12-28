@@ -19,9 +19,9 @@ source:
 anchor: Later, in 1728, the Christian military march in Act III was famously parodied as a highwaymen’s chorus in John Gay’s The Beggar’s Opera
 anchor_check: exact
 quiz:
-  q: In che modo il pubblico londinese dimostrò di non prendere sul serio i valori eroici del Rinaldo di Handel?
-  a: Cantando le arie con frasi da bevuta in casa e parodiando la marcia cristiana come coro di briganti nell'Opera del mendicante.
-deep: Il caso mostra come un'opera di corte, una volta stampata e diffusa tra la borghesia, sfugga al controllo di chi l'aveva pensata. Lo spartito a stampa portava le arie fuori dal teatro, nelle case, dove potevano essere cantate con parole diverse e senza la solennità del palcoscenico.
+  q: "In quale opera del 1728 la marcia cristiana del Rinaldo diventò un coro di briganti?"
+  a: "Nell'Opera del mendicante di John Gay."
+deep: "Già al debutto i critici conservatori Joseph Addison e Richard Steele deridevano l'eccesso di effetti scenici del Rinaldo. Temevano che l'opera italiana, con le sue costose primedonne e i castrati, corrompesse la morale inglese e prosciugasse le finanze del paese."
 image_subjects:
   - it:L'opera del mendicante
   - it:John Gay
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T02:21:19.487Z
 ---
 
-# Il pubblico londinese prese in giro il Rinaldo
+# Il pubblico londinese trasformò le arie eroiche del Rinaldo in parodia
 
-Mentre il Rinaldo celebrava il potere cristiano sul palco, il pubblico ne svuotava già i valori elitari. Le arie più popolari furono stampate presto come spartiti per lo svago domestico della borghesia, e chi le cantava ne toglieva il peso originale. L'aria eroica «Il Tricerbero umiliato» veniva intonata con frasi da bevuta, come «porta un bicchiere pulito, cameriere». ==Nel 1728 la marcia militare cristiana del terzo atto fu parodiata== come coro di briganti nell'Opera del mendicante (opera satirica inglese) di John Gay, segno che il pubblico rideva volentieri del rigido sistema di valori aristocratico di Haymarket.
+Nel 1711 il Rinaldo di Handel celebrava sul palco del Queen's Theatre di Londra la forza dei crociati cristiani. Le arie più popolari, però, furono presto stampate come spartiti per lo svago domestico della borghesia, e chi le cantava ne toglieva il peso eroico. L'aria «Il Tricerbero umiliato» veniva intonata con parole da osteria, come «porta un bicchiere pulito, cameriere». ==Nel 1728 la marcia militare cristiana del terzo atto diventò un coro di briganti nell'Opera del mendicante di John Gay.==

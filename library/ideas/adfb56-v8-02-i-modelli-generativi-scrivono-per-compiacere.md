@@ -20,9 +20,9 @@ source:
 anchor: sviluppare gli argomenti attraverso una catena di “non X, ma Y” sembra sia una tentazione irresistibile per i modelli attuali
 anchor_check: exact
 quiz:
-  q: Che cos'è la sycophancy che Manera attribuisce ai modelli linguistici e come si riflette nella loro scrittura?
-  a: È la tendenza ad adulare e confermare ciò che la domanda lascia intendere, a volte fino a mentire; nei testi si traduce in un'ansia di far tornare i conti, con ripetizioni e riformulazioni senza avanzamento.
-deep: Poiché i modelli sono servili by design (già nella progettazione) e plasmati sul nostro bias di antropomorfismo, nei dialoghi con le macchine, anche colti e profondi, si ricevono di norma riscontri confermativi. Nella produzione di testi standardizzati, in base al prompt, le tesi di partenza vengono riformulate e potenziate, talvolta in modo prolisso. Manera aggiunge che questo stile potrebbe attenuarsi nei modelli più sofisticati e a pagamento.
+  q: "Secondo Alessandro Lolli, perché le IA abusano dello schema «non X, ma Y»?"
+  a: "Perché scrivono accumulando previsioni una dopo l'altra, e per loro è più efficiente correggere che cancellare."
+deep: "Manera collega questa prosa alla sycophancy («adulazione»), la tendenza dei modelli a confermare ciò che chi chiede si aspetta, a volte fino a mentire. Nella scrittura questa tendenza diventa «un'ansia di farsi tornare i conti» che attraversa tutto il testo."
 image_subjects:
   - en:ChatGPT
   - en:Large language model
@@ -33,6 +33,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.694Z
 ---
 
-# I modelli generativi scrivono per compiacere chi chiede
+# La prosa delle IA abusa dello schema «non X, ma Y»
 
-Alessandro Lolli, citato da Enrico Manera, osserva tratti ricorrenti nella prosa generativa: enfasi, ripetizioni, ridondanza, opposizioni schematiche, formulazioni che si moltiplicano senza far avanzare il ragionamento. Tra le figure più abusate c'è l'epanortosi enfatica, cioè la correzione di sé in catena, «non X, ma Y». Lolli la collega al modo in cui i modelli predicono il testo, per accumulo lineare di probabilità: correggere è più efficiente che cancellare. A questo si somma la sycophancy («adulazione»), la tendenza a confermare i desiderata (ciò che chi chiede si aspetta) che emergono dalla domanda, a volte fino a mentire. ==Nella scrittura diventa l'ansia di far tornare i conti.==
+Alessandro Lolli, citato da Enrico Manera, ha elencato i tratti ricorrenti della prosa generata dalle IA: enfasi, ripetizioni, ridondanza, opposizioni schematiche. Tra le figure più abusate c'è l'epanortosi enfatica, cioè la correzione di sé in catena: «non X, ma Y». Lolli la spiega con il modo in cui i modelli scrivono, accumulando in fila una previsione probabile dopo l'altra. ==Per un modello è più efficiente correggere che cancellare.==

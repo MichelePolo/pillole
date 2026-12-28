@@ -17,9 +17,9 @@ source:
 anchor: But this total excludes mice and rats bred for use in research.
 anchor_check: exact
 quiz:
-  q: Perché, secondo l'analisi del 2021 su 16 grandi istituzioni americane, non si può seguire la riduzione dell'uso di topi e ratti nella ricerca?
-  a: Perché la legge non obbliga a registrare quanti ne vengono usati, quindi mancano i dati per verificare riduzioni o sostituzioni.
-deep: "Topi e ratti sono la maggior parte degli animali usati nella ricerca neuroscientifica, perciò la lacuna pesa soprattutto lì. La norma dei National Institutes of Health sulla cura e l'uso degli animali da laboratorio, la Public Health Service Policy, copre invece tutti i vertebrati (animali con colonna vertebrale) vivi, roditori inclusi: su questa base l'agenzia ha chiesto pareri su un conteggio annuale."
+  q: "Perché negli Stati Uniti non si può verificare se l'uso di topi e ratti nella ricerca stia diminuendo?"
+  a: "Perché l'Animal Welfare Act non obbliga a contarli."
+deep: "Nell'Unione Europea, nel Regno Unito e in Canada i ricercatori comunicano da anni il numero di tutti gli animali usati. Negli Stati Uniti i National Institutes of Health hanno proposto un conteggio annuale pubblico di tutti i vertebrati vivi, roditori compresi; alcuni ricercatori temono costi amministrativi e rischi per la propria sicurezza."
 image_subjects:
   - en:Animal Welfare Act
   - en:Laboratory rat
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.459Z
 ---
 
-# La legge americana non conta topi e ratti
+# La principale legge americana sugli animali da laboratorio non conta topi e ratti
 
-L'Animal Welfare Act, la principale legge federale statunitense a tutela degli animali usati nella ricerca, obbliga le istituzioni a comunicare il numero di cani, gatti, primati non umani, cavie, criceti, conigli e altri animali. Esclude però i topi e i ratti allevati per la ricerca. Secondo un'analisi del 2021 su 16 grandi istituzioni americane, questi roditori erano oltre il 99 per cento dei mammiferi usati. ==Poiché nessuno è tenuto a contarli, non si può verificare se gli sforzi per ridurne o sostituirne l'uso funzionino.== Manca anche la base per stimare le risorse pubbliche necessarie, se la legge fosse estesa a loro.
+L'Animal Welfare Act, la principale legge federale statunitense a tutela degli animali usati nella ricerca, obbliga le istituzioni a comunicare quanti cani, gatti, primati non umani, cavie, criceti, conigli e altri animali usano. Esclude però i topi e i ratti allevati per la ricerca. Secondo un'analisi del 2021 su 16 grandi istituzioni americane, questi roditori erano oltre il 99 per cento dei mammiferi usati. ==Poiché nessuno è tenuto a contarli, non si può verificare se gli sforzi per ridurne o sostituirne l'uso funzionino.==

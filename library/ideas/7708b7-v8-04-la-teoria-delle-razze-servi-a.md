@@ -19,9 +19,9 @@ source:
 anchor: in order to keep democracy for the whites, it was essential to develop a theory of separate races for the blacks
 anchor_check: exact
 quiz:
-  q: Nell'analisi di Louis Hartz sul Sud schiavista, perché gli intellettuali sudisti svilupparono una teoria delle razze separate?
-  a: Perché, restando dentro una tradizione liberale favorevole alla libertà, per mantenere la democrazia ai bianchi dovevano giustificare l'esclusione dei neri con una teoria razziale.
-deep: "Hartz ridicolizza questi autori, il cui pensiero è detto Illuminismo reazionario (il pensiero che difende la schiavitù), e dice che meriterebbero uno studio in chiave psichiatrica. Eugene Genovese (storico del Sud) li avrebbe presi sul serio più tardi. Secondo l'autore dell'articolo, Harvey Neptune, chi accusa Hartz di offensività razziale non lo ha letto bene: la sua analisi mostra la supremazia bianca come elemento essenziale del sogno del Sud."
+  q: "Secondo Hartz, perché i pensatori del Sud schiavista svilupparono una teoria di razze separate?"
+  a: "Per tenere la democrazia per i bianchi pur restando dentro una tradizione liberale."
+deep: "Così, conclude Hartz, una parte del liberalismo si fondò su «una delle dottrine più feroci e antiliberali dei tempi moderni». Per lo storico Harvey Neptune, chi accusa Hartz di offensività razziale non lo ha letto con attenzione: la sua analisi mostra la supremazia bianca come elemento essenziale del sogno del Sud."
 image_subjects:
   - it:George Fitzhugh
   - it:John Calhoun
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.395Z
 ---
 
-# La teoria delle razze servì a una democrazia bianca
+# Per Hartz il liberalismo costrinse il Sud schiavista a una teoria delle razze
 
-Louis Hartz sostiene che i pensatori del Sud schiavista, come George Fitzhugh, John Calhoun e Henry Hughes, non sfuggirono al liberalismo di Locke. Si dichiaravano patriarchi feudali mentre erano imprenditori di piantagione, e ne uscì un pensiero confuso e fantasioso. Poiché la tradizione dominante era favorevole alla libertà, per tenere la democrazia ai bianchi dovettero costruire una teoria di razze separate per i neri. Così una parte del liberalismo si fondò su una dottrina profondamente antiliberale. È la cosiddetta Herrenvolk democracy, la «democrazia del popolo dominante»: diritti politici uguali solo per il gruppo ritenuto superiore.
+I pensatori del Sud schiavista, come George Fitzhugh, John Calhoun e Henry Hughes, si presentavano come patriarchi feudali, ma per Louis Hartz erano capitalisti di piantagione che non erano mai usciti dal liberalismo di Locke. Proprio perché condividevano una tradizione favorevole alla libertà, dovevano giustificare la schiavitù dei neri e il rifiuto di dare loro la democrazia. ==«Per tenere la democrazia per i bianchi», scrive Hartz, «era essenziale sviluppare una teoria di razze separate per i neri».== È ciò che sarebbe stato chiamato presto «Herrenvolk democracy»: diritti politici uguali riservati al gruppo ritenuto superiore e negati a quello ritenuto inferiore.

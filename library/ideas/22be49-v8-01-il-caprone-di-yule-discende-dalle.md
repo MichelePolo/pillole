@@ -19,9 +19,9 @@ source:
 anchor: Over centuries, that pagan imagery evolved into an eerie, horned spirit of the Christmas season.
 anchor_check: exact
 quiz:
-  q: Da quale mito norreno deriva, secondo la tradizione scandinava, il Julbocken, il caprone di Yule?
-  a: "Dalle due capre che trainavano il carro del dio Thor nel cielo d'inverno: nei secoli quell'immagine diventò uno spirito cornuto del periodo natalizio."
-deep: Nel 1912 John Bauer dipinse il Julbocken per la copertina di una rivista svedese natalizia per ragazzi con lo stesso nome. Uno gnomo dal cappello rosso appuntito siede tranquillo su sacchi di regali, mentre sotto di lui un grande caprone dalle corna nere avanza in silenzio nella neve profonda. Bauer usò acquerello, matita, gouache bianca (colore opaco a base d'acqua) e vernice dorata.
+  q: "A quale mito norreno si fa risalire il Julbocken?"
+  a: "Alle due capre che trainavano il carro del dio Thor."
+deep: "Molto prima che Babbo Natale arrivasse nel Nord Europa, il Julbocken dominava il folklore scandinavo di mezzo inverno. Nel 1912 il pittore svedese John Bauer lo dipinse per la copertina di una rivista natalizia per ragazzi che portava lo stesso nome: uno gnomo dal cappello rosso siede sui sacchi dei doni, e sotto di lui un grande caprone dalle corna nere avanza nella neve."
 image_subjects:
   - en:Yule goat
   - en:Thor
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.659Z
 ---
 
-# Il caprone di Yule discende dalle capre di Thor
+# Il caprone di Natale scandinavo si fa risalire alle capre di Thor
 
-Nel folklore scandinavo del solstizio d'inverno il Julbocken, il caprone di Yule, ha radici in un mito norreno (dell'antica Scandinavia) precristiano: le due capre Tanngrisnir e Tanngnjóstr, che trainavano il carro del dio Thor nel cielo d'inverno. Nei secoli quell'immagine pagana diventò uno spirito cornuto e invisibile, che a dicembre controllava se le famiglie rispettassero i preparativi tradizionali di Yule, mentre i giovani, con pelli ispide e maschere cornute, facevano scherzi nelle fattorie vicine. ==Nell'Ottocento il folklore svedese gli diede un ruolo più mite==: portava i doni della vigilia di Natale insieme al Jultomte, lo gnomo di fattoria dal cappello rosso.
+Nel folklore scandinavo il Julbocken, il caprone di Yule, ha origini incerte, ma secondo una teoria diffusa risale a un mito norreno precristiano: le capre Tanngrisnir e Tanngnjóstr, che trainavano nel cielo il carro del dio Thor. Nei secoli la figura diventò uno spirito cornuto e invisibile, che a dicembre controllava se le famiglie rispettassero i preparativi di Yule, la festa di mezzo inverno. Intanto i giovani, coperti di pelli ispide e maschere con le corna, facevano scherzi nelle fattorie vicine. ==Nell'Ottocento il folklore svedese gli diede un ruolo più mite: portare i doni della vigilia di Natale insieme al Jultomte, lo gnomo di fattoria dal cappello rosso.==

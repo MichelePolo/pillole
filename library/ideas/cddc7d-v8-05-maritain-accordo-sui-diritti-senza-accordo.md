@@ -17,9 +17,9 @@ source:
 anchor: Maritain held that certain basic natural rights can be recognised by all, without there having to be agreement on their foundation.
 anchor_check: exact
 quiz:
-  q: Che rapporto vede Maritain tra l'accordo pratico sui diritti umani e l'accordo sul loro fondamento?
-  a: Alcuni diritti fondamentali possono essere riconosciuti da tutti senza accordo sul fondamento, anche se per lui una teoria adeguata dei diritti richiede la legge naturale.
-deep: "Per Maritain i diritti sono inalienabili e superiori alla società, ma non anteriori in senso temporale, e non fondano lo Stato: a fondarlo è il bene comune, in relazione al quale i diritti si possono ordinare gerarchicamente. Il filosofo libanese Charles Malik, tra i redattori della Dichiarazione, ne seguì da vicino il pensiero e la terminologia."
+  q: "Che cosa mostrava, per Maritain, il consenso sulla Dichiarazione universale del 1948?"
+  a: "Che alcuni diritti fondamentali possono essere riconosciuti da tutti senza accordo sul loro fondamento."
+deep: "Maritain sostenne la Dichiarazione all'UNESCO nel 1947–48, prima che l'Assemblea generale dell'ONU la adottasse. Il filosofo libanese Charles Malik, una delle figure principali del comitato che la redasse, seguiva da vicino il suo pensiero politico e la sua terminologia."
 image_subjects:
   - it:Dichiarazione universale dei diritti umani
   - en:Universal Declaration of Human Rights
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T02:21:19.575Z
 ---
 
-# Maritain: accordo sui diritti senza accordo sul fondamento
+# Per Maritain ci si può accordare sui diritti senza accordarsi sul perché
 
-Per Maritain i diritti naturali derivano dalla legge naturale (l'ordine morale che la ragione umana può scoprire): poiché il fine di ogni persona è la perfezione morale e spirituale, ognuno deve avere i mezzi per raggiungerla, e questi mezzi sono diritti «naturali». Come la legge naturale, anche i diritti vengono riconosciuti gradualmente nel tempo. Maritain riteneva che alcuni diritti fondamentali potessero essere riconosciuti da tutti senza accordo sul loro fondamento, e indicava come esempio il consenso sui diritti della Dichiarazione universale dei diritti umani delle Nazioni Unite del 1948. ==Insisteva però che una teoria adeguata dei diritti richiede un fondamento nella legge naturale.== Molti autori anglo-americani, come Rawls, respingono questa posizione.
+Per il filosofo francese Jacques Maritain i diritti naturali derivano dalla legge naturale, l'ordine morale che la ragione umana può scoprire. Poiché il fine di ogni persona è la perfezione morale e spirituale, ognuno deve avere i mezzi per raggiungerla, e questi mezzi sono diritti. ==Maritain riteneva che alcuni diritti fondamentali potessero essere riconosciuti da tutti senza un accordo sul loro fondamento.== Come esempio indicava il consenso sulla Dichiarazione universale dei diritti umani delle Nazioni Unite del 1948. Per lui, però, una teoria adeguata dei diritti richiedeva la legge naturale, una posizione respinta da molti autori anglo-americani, come Rawls.

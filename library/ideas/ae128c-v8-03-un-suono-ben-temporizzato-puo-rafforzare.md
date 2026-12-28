@@ -17,9 +17,9 @@ source:
 anchor: The sound is meant to function like a push on a swing.
 anchor_check: exact
 quiz:
-  q: Come dovrebbe agire un breve suono temporizzato sulle onde lente del sonno profondo, secondo Marc Züst?
-  a: Emesso in sincronia con i picchi delle onde lente, come una spinta data a un'altalena al momento giusto, dovrebbe rafforzarle progressivamente.
-deep: "Lo stesso Züst, che studia interventi sul sonno all'Università di Berna, descrive la stimolazione come un pacemaker (stimolatore del ritmo) per queste onde cerebrali, e la sta ancora testando. È un approccio sofisticato, che per ora non è alla portata di chi cerca semplicemente di addormentarsi: chi può provare subito usa suoni continui più semplici, come rumore colorato o musica rilassante."
+  q: "Come può un breve suono rafforzare il sonno profondo, secondo Marc Züst?"
+  a: "Se è emesso in sincronia con i picchi delle onde lente, come una spinta data a un'altalena al momento giusto."
+deep: "Züst lo paragona a un pacemaker per queste onde cerebrali, e sta ancora sperimentando il metodo. Per ora approcci così sofisticati non sono alla portata di chi fatica ad addormentarsi, che può provare suoni più semplici come il rumore colorato o la musica rilassante."
 image_subjects:
   - en:Slow-wave sleep
   - en:Delta wave
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.450Z
 ---
 
-# Un suono ben temporizzato può rafforzare il sonno profondo
+# Un suono dato al momento giusto può rafforzare il sonno profondo
 
-Invece di un suono continuo, si può usare un breve rumore emesso in un momento preciso. Il neuroscienziato Marc Züst, che sta sperimentando questo approccio, aspetta la fase di sonno profondo a onde lente (onde cerebrali di grande ampiezza e bassa frequenza), segue l'attività oscillatoria lenta del cervello e sincronizza gli stimoli sui picchi di quelle onde. ==Il suono funziona come una spinta data a un'altalena nel momento giusto==: ripetuta con il tempismo corretto, potrebbe rafforzare a poco a poco le onde lente. Poiché queste onde sono legate a funzioni del sonno come il consolidamento della memoria e l'eliminazione dei rifiuti dal cervello, gli scienziati ritengono che il sonno diventerebbe più efficiente.
+Invece di un suono continuo, si può usare un breve rumore emesso solo in momenti precisi. Il neuroscienziato Marc Züst, dell'Università di Berna, aspetta la fase di sonno profondo, detta a onde lente, e segue le lente oscillazioni dell'attività cerebrale. Poi sincronizza gli stimoli sui picchi di quelle onde. ==Il suono funziona come una spinta data a un'altalena: se arriva al momento giusto, può rafforzare a poco a poco le onde lente.== Queste onde sono legate a funzioni del sonno come il consolidamento della memoria e l'eliminazione dei rifiuti dal cervello, e gli scienziati pensano che così il sonno diventerebbe più efficiente.

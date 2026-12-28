@@ -2,7 +2,7 @@
 id: 3804dc-v8-03-nei-musicisti-la-mappa-delle-dita
 lang: it
 kind: dato
-context: Taub e l'imaging cerebrale negli esseri umani
+context: "Taub e i suonatori di strumenti ad arco"
 topics:
   - biologia
 subtopics:
@@ -17,31 +17,19 @@ source:
 anchor: Cortical representation of the fingers of the left hand of string players is larger than that in nonplayers, Taub and his colleagues reported in 1995.
 anchor_check: exact
 quiz:
-  q: Che cosa mostrò nel 1995 lo studio di Taub sui suonatori di strumenti ad arco?
-  a: Che la rappresentazione corticale delle dita della mano sinistra è più ampia che nei non suonatori e cresce con gli anni di pratica.
-deep: "Il dato sui musicisti è una correlazione: mostra che l'estensione della rappresentazione cresce con gli anni di esperienza, non quanto del cambiamento sia stato causato direttamente dalla pratica. Gauthier osserva che la forte dipendenza da dati di fMRI (risonanza magnetica funzionale) trasversali e correlazionali ha limitato la comprensione dei meccanismi molecolari sottostanti."
+  q: "Che cosa trovò lo studio del 1995 nel cervello dei suonatori di strumenti ad arco?"
+  a: "Una rappresentazione più ampia delle dita della mano sinistra."
+deep: "Nello stesso anno un altro studio di Taub e colleghi mostrò che in chi ha perso una mano la mappa della corteccia del tatto cambia: la zona del volto si estende verso quella che rappresentava la mano perduta. Lynne Gauthier osserva però che gli studi sulla plasticità si basano molto su dati di risonanza magnetica correlazionali, raccolti in un solo momento, e questo limita la comprensione dei meccanismi."
 image_subjects:
   - en:Functional magnetic resonance imaging
   - it:Corteccia cerebrale
   - en:Edward Taub
-image:
-  key: e08b2b68b1e1e12e4c27aa3c.webp
-  w: 452
-  h: 541
-  credit: OpenStax
-  license: CC BY 4.0
-  page: https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg
-  article: en:Functional magnetic resonance imaging
-  subject: Risonanza magnetica funzionale
-  focus:
-    x: 0.61
-    y: 0.47
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.231Z
 ---
 
-# Nei musicisti la mappa delle dita è più estesa
+# Chi suona uno strumento ad arco ha una mappa più ampia delle dita nel cervello
 
-Con l'imaging funzionale cerebrale (tecniche che registrano l'attività del cervello dall'esterno), arrivato negli anni Novanta, Taub e colleghi poterono cercare segni di riorganizzazione nel cervello umano adulto. Nel 1995 riportarono che nei suonatori di strumenti ad arco la rappresentazione corticale delle dita della mano sinistra è più ampia che nei non musicisti. L'ampiezza dell'aumento nelle dita che premono le corde correla con gli anni di pratica. Nello stesso anno uno studio su persone con la mano amputata mostrò che la rappresentazione somatosensoriale (legata al tatto) della mano perduta si spostava verso la regione che rappresenta il volto. ==La pratica prolungata si associa a rappresentazioni corticali più estese.==
+Negli anni Novanta l'imaging funzionale, che registra dall'esterno l'attività del cervello, permise di cercare segni di riorganizzazione nel cervello umano adulto. Nel 1995 Edward Taub e colleghi confrontarono chi suona uno strumento ad arco con chi non suona. ==Nei musicisti la rappresentazione delle dita della mano sinistra, quelle che premono le corde, occupava un'area più ampia della corteccia, lo strato esterno del cervello.==

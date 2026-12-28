@@ -17,9 +17,9 @@ source:
 anchor: "The painting is both a confession and a plea. Caravaggio seems to have painted himself twice: as a young man and as an old one."
 anchor_check: exact
 quiz:
-  q: Nel David con la testa di Golia di Caravaggio, che cosa rappresentano le due figure e perché David non appare vittorioso?
-  a: "Sono due autoritratti del pittore, giovane e vecchio: David guarda la testa di Golia con tristezza e pietà, perché il quadro è una confessione e una supplica di grazia."
-deep: Il quadro, ora alla Galleria Borghese, si trova nella stessa sala del Bacchino malato, l'opera dei primi anni romani in cui il giovane pittore, appena uscito dall'ospedale, si ritrasse come un dio febbricitante. Caravaggio morì nel luglio 1610 senza sapere se fosse stato perdonato.
+  q: "Perché Caravaggio mandò questo quadro al cardinale Scipione Borghese?"
+  a: "Sperava di ottenere la grazia."
+deep: "Oggi il quadro è alla Galleria Borghese, nella stessa sala del Bacchino malato, dipinto nei primi anni romani dopo un ricovero in ospedale e ritenuto anch'esso un autoritratto. Caravaggio morì nel luglio 1610 senza sapere se fosse stato perdonato."
 image_subjects:
   - it:David con la testa di Golia (Caravaggio, Vienna)
   - it:Caravaggio
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T02:21:19.482Z
 ---
 
-# Nel David Caravaggio si dipinge giovane e vecchio
+# Nel David con la testa di Golia Caravaggio si ritrae due volte
 
-Dipinto in esilio, dopo anni di fuga tra Napoli, Malta e la Sicilia, il David con la testa di Golia fu inviato al cardinale Scipione Borghese, nipote del papa, nella speranza di ottenere la grazia. È insieme una confessione e una supplica. Caravaggio sembra essersi ritratto due volte: David è un ragazzo di strada, selvaggio e sconsiderato, Golia un uomo malconosciuto e quasi distrutto, sopraffatto dal suo io più giovane. ==David non appare trionfante: guarda la testa mozzata con tristezza e qualcosa come pietà.==
+Caravaggio dipinse il David con la testa di Golia in esilio, dopo anni di fuga tra Napoli, Malta e la Sicilia, seguiti all'omicidio commesso a Roma nel 1606. Lo mandò al cardinale Scipione Borghese, nipote del papa, sperando di ottenere la grazia. Secondo Javier Abel Miguel il pittore sembra essersi ritratto due volte: da giovane nel David, un ragazzo di strada sconsiderato, e da vecchio in Golia, un uomo malconcio e quasi distrutto. ==Il David non appare trionfante: guarda la testa con tristezza e qualcosa di simile alla pietà.== Il quadro è insieme una confessione e una supplica.

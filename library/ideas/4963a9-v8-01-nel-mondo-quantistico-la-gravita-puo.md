@@ -18,29 +18,19 @@ source:
 anchor: Anche se ciascuna interazione trasferisce quantità di moto verso la massa, l’interferenza tra i due rami produce uno spostamento netto nella direzione opposta
 anchor_check: exact
 quiz:
-  q: Nello studio teorico di Saldanha, Marletto e Vedral, perché la sonda può essere spinta via invece che attratta?
-  a: Perché, selezionando solo certi stati finali della massa sorgente, le due attrazioni interferiscono in modo distruttivo e lo spostamento netto è opposto; l'effetto vale solo per quel sottoinsieme di risultati.
-deep: Come precisa Pablo Lima Saldanha, l'effetto non darebbe un modo per spegnere la gravità o costruire macchine antigravità. Il meccanismo di base, la quantum interference of force (interferenza quantistica della forza), è stato verificato finora solo con i fotoni (particelle di luce), non con la gravità. Le interazioni gravitazionali sono molto deboli e va ancora trovato un metodo per distinguere il segnale da altre forze.
+  q: "Nello studio di Saldanha, Marletto e Vedral, in quali casi la sonda viene spinta via dalla massa?"
+  a: "Solo nei casi selezionati in cui la massa finisce in un certo stato finale."
+deep: "Per Saldanha l'effetto non servirebbe a spegnere la gravità o a costruire macchine antigravità, ma darebbe la prova sperimentale che la gravità ha natura quantistica: il campo gravitazionale si troverebbe in sovrapposizione, cosa impossibile per una gravità classica. L'esperimento non è ancora stato fatto, e Vedral scommette che i fisici troveranno un modo entro il 2030."
 image_subjects:
   - en:Quantum gravity
   - en:Quantum superposition
   - en:Physical Review A
-image:
-  key: db7a3a31e66049f55b61b1bc.webp
-  w: 800
-  h: 800
-  credit: Cmglee
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Cube_of_theoretical_physics.svg
-  article: en:Quantum gravity
-  subject: Cubo della fisica teorica
-  bg: "#ffffff"
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.428Z
 ---
 
-# Nel mondo quantistico la gravità può respingere
+# Per un effetto quantistico la gravità potrebbe spingere via una sonda
 
-Secondo uno studio teorico di Saldanha, Marletto e Vedral, in un contesto quantistico la gravità può spingere via un oggetto. Una massa sorgente, grazie alla sovrapposizione quantistica (un sistema in una combinazione di stati diversi), occupa insieme due posizioni, una più vicina e una più lontana a un secondo oggetto che fa da sonda. La sonda subisce così due attrazioni di intensità diversa, e l'interazione genera entanglement (correlazione quantistica) tra i due oggetti. Se si misura la sorgente e si tengono solo i casi in cui finisce in un certo stato finale, i due rami interferiscono in modo distruttivo (le loro ampiezze si sommano con segno opposto) e ==lo spostamento netto della sonda va nella direzione opposta==. Considerando tutti gli esiti insieme, la gravità resta attrattiva.
+Pablo Lima Saldanha, Chiara Marletto e Vlatko Vedral hanno pubblicato su Physical Review A uno studio teorico su una massa in sovrapposizione quantistica, cioè in una combinazione di stati diversi. La massa occupa insieme due posizioni, una più vicina e una più lontana da un secondo oggetto che fa da sonda, e la sonda subisce due attrazioni di intensità diversa. Se alla fine si misura la massa e si tengono solo i casi in cui finisce in un certo stato, le due possibilità interferiscono in modo distruttivo, come onde che in parte si cancellano. ==Anche se ciascuna attrazione tira la sonda verso la massa, lo spostamento netto va nella direzione opposta.== Considerando tutti gli esiti insieme, la gravità resta attrattiva.

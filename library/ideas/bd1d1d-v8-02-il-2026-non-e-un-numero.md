@@ -11,17 +11,15 @@ source:
   id: bd1d1d51af79
   lang: en
   title: Stumbling into an interesting problem
-  author: John
+  author: "John D. Cook"
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/
 anchor: It’s a number of the form k² + 1, and T(n) = 1 if and only if n has this form.
 anchor_check: exact
 quiz:
-  q: Nello sviluppo in frazione continua di √n, per quali numeri n il periodo T(n) vale 1?
-  a: Solo per i numeri della forma k² + 1.
-warnings:
-  - occhiello di 10 parole (avviso oltre 8)
-deep: "Cook osserva che un periodo uguale a 1 è perfettamente legittimo, ma per un esempio espositivo è meglio una successione con un periodo un po' più lungo. Per questo ha scartato 2026: T(2026) = 1 gli sembrava troppo corto."
+  q: "Perché il 2026 non è un buon esempio per risolvere l'equazione di Pell?"
+  a: "Perché è della forma k² + 1 (45² + 1), e allora il periodo della frazione continua di √2026 vale 1, troppo corto."
+deep: "Cook ha poi scelto n = 41, il cui periodo vale 3. In genere T(n) si aggira intorno a √n, ma varia molto da un numero all'altro: è la successione A003285 dell'OEIS, l'enciclopedia online delle successioni di interi."
 image_subjects:
   - en:Pell's equation
   - en:Continued fraction
@@ -41,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.374Z
 ---
 
-# Il 2026 non è un numero neutro per Pell
+# Il 2026, scelto come numero qualunque, è speciale per l'equazione di Pell
 
-Il primo passo per risolvere l'equazione di Pell (un'equazione da risolvere in numeri interi), x² − n y² = 1, è sviluppare √n in frazione continua regolare, una scrittura che approssima il numero con interi e frazioni annidate, e trovare il periodo T(n), la lunghezza del blocco di termini che si ripete. Si ha T(n) = 1 se e solo se n è della forma k² + 1. Il 2026 ha proprio questa forma, quindi ==il valore scelto per la sua apparente banalità dà il periodo più corto possibile==, e non è affatto indifferente per questo problema.
+Nella scrittura matematica informale c'è una vecchia abitudine: per un esempio si usa come parametro l'anno in corso, per far capire che il valore non è stato scelto ad arte. Così John D. Cook ha pensato a n = 2026 per l'equazione di Pell, x² − n y² = 1, da risolvere in numeri interi. Il primo passo è scrivere √n come frazione continua, una catena di interi e frazioni annidate, e trovarne il periodo T(n), cioè la lunghezza del blocco di termini che si ripete. ==T(n) vale 1 se e solo se n ha la forma k² + 1, e 2026 è proprio 45² + 1.== Il numero «qualunque» dava così il periodo più corto possibile, troppo corto per un buon esempio.

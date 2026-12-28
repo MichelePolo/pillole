@@ -18,9 +18,9 @@ source:
 anchor: "A Friend in Need is also highly accessible: there are no esoteric clues or symbols."
 anchor_check: exact
 quiz:
-  q: Perché, secondo Sarah Mills, i dipinti della serie Dogs Playing Poker di Cassius Coolidge hanno tanto successo nonostante siano considerati kitsch?
-  a: Perché sono una parodia divertente del comportamento umano, senza simboli o misteri, e il loro umorismo è comprensibile a tutti.
-deep: "Secondo Sarah Mills, il piacere di vedere animali con qualità umane è antico, come il Gatto del Cheshire o il Bruco di Alice: ci vediamo messi a nudo senza prendere troppo sul serio né noi stessi né l'arte. Il successo supera le riserve del critico serio, e un cinico direbbe che, come pubblicità, il dipinto ha fatto bene il suo lavoro."
+  q: "Per che cosa fu realizzata la serie di dipinti con i cani che giocano a poker?"
+  a: "Per una campagna pubblicitaria di sigari."
+deep: "Secondo Mills gli animali con tratti umani non sono una novità, basta pensare al Gatto del Cheshire o al Bruco di Alice nel Paese delle Meraviglie: sono abbastanza vicini a noi da colpirci e abbastanza lontani da far ridere. Un cinico, aggiunge, direbbe che come pubblicità il dipinto ha fatto bene il suo lavoro."
 image_subjects:
   - en:Cassius Marcellus Coolidge
   - en:Dogs Playing Poker
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.426Z
 ---
 
-# I cani a poker piacciono perché fanno ridere
+# La serie dei cani che giocano a poker nacque per pubblicizzare sigari
 
-A Friend in Need fa parte di Dogs Playing Poker, una serie di 16 dipinti di Cassius Coolidge nata dopo il suo ingaggio, nel 1903, presso l'agenzia pubblicitaria Brown & Bigelow, per una campagna di sigari: i calendari con le immagini furono diffusi a migliaia in America. Spesso giudicati kitsch (arte di gusto popolare, considerata di basso livello), questi quadri funzionano perché divertono. Cani con tratti umani sono abbastanza vicini a noi da colpirci e abbastanza lontani da far ridere. Non hanno simboli nascosti né misteri. ==Per Sarah Mills, il loro umorismo arriva a tutti, senza esclusioni.==
+A Friend in Need di Cassius Coolidge fa parte di Dogs Playing Poker, una serie di 16 dipinti realizzata dopo che, nel 1903, il pittore cominciò a lavorare per l'agenzia pubblicitaria Brown & Bigelow. ==I quadri servivano a una campagna pubblicitaria per sigari, e i calendari che li riproducevano si diffusero a migliaia in tutta l'America.== Spesso sono liquidati come kitsch, cioè arte di gusto popolare considerata di basso livello. Secondo Sarah Mills devono il loro successo all'umorismo: una parodia del comportamento umano, senza simboli nascosti, che arriva a tutti.

@@ -18,9 +18,9 @@ source:
 anchor: these embryonic glia-like cells formed a distinct cluster that occupied the developing optic cord before neurons arrived a few days later
 anchor_check: exact
 quiz:
-  q: Nello studio sugli embrioni di Octopus vulgaris, che cosa cambia rispetto ai vertebrati nell'ordine di comparsa di glia e neuroni?
-  a: Nel polpo cellule di tipo gliale occupano il cordone ottico prima dei neuroni, mentre nei vertebrati compaiono prima i neuroni e poi le glia.
-deep: Le cellule precoci esprimono geni legati a proliferazione, guida dei neuroni e organizzazione del cervello; le popolazioni successive, geni della risposta ai neurotrasmettitori (sostanze chimiche con cui i neuroni si trasmettono segnali) e funzioni gliali più convenzionali. Nella chiocciola mela d'oro le stesse cellule esprimono soprattutto geni per l'omeostasi sinaptica (regolazione stabile della forza dei contatti tra neuroni). Che servano davvero alla migrazione dei neuroni va ancora verificato con studi funzionali.
+  q: "Nell'embrione di polpo, che cosa compare per primo nei cordoni ottici, le glia o i neuroni?"
+  a: "Le glia, alcuni giorni prima dei neuroni."
+deep: "Le prime cellule simili a glia esprimono geni legati alla proliferazione, alla guida dei neuroni e all'organizzazione del cervello: i ricercatori pensano che aiutino i neuroni a migrare e il cervello a espandersi, ma servono studi funzionali per dimostrarlo. Nella chiocciola mela d'oro, un altro mollusco, cellule simili esprimono soprattutto geni legati alla stabilità delle sinapsi, i punti di contatto tra neuroni."
 image_subjects:
   - it:Octopus vulgaris
   - it:Glia
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.798Z
 ---
 
-# Nell'embrione di polpo le glia precedono i neuroni
+# Nell'embrione di polpo le glia arrivano prima dei neuroni
 
-Nello studio pubblicato su Current Biology, il gruppo di Eve Seuntjens (KU Leuven) ha seguito lo sviluppo di embrioni di Octopus vulgaris. In quelli di una settimana, cellule con marcatori gliali (le glia sono cellule di supporto del sistema nervoso) si raccolgono nell'area che diventerà il lobo ottico e occupano i cordoni ottici alcuni giorni prima dell'arrivo dei neuroni. Nei vertebrati l'ordine è opposto: i progenitori neurali (cellule da cui derivano neuroni e glia) producono prima i neuroni e poi le glia. ==Nel polpo i cordoni ottici risultano inizialmente fatti di cellule gliali, non di neuroni==, contro le aspettative dei ricercatori.
+Le glia sono le cellule di supporto del sistema nervoso, e nei vertebrati le cellule progenitrici producono prima i neuroni e poi le glia. Il gruppo di Eve Seuntjens, alla KU Leuven, ha seguito lo sviluppo di embrioni di polpo comune (Octopus vulgaris). In quelli di una settimana, cellule con marcatori delle glia si raccolgono nell'area che diventerà il lobo ottico e occupano i cordoni ottici alcuni giorni prima che arrivino i neuroni. ==Si pensava che i cordoni ottici fossero fatti di neuroni, ma all'inizio sono fatti di glia.== «È andato contro tutte le nostre aspettative», dice Seuntjens.

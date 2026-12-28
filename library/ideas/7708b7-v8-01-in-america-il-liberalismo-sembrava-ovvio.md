@@ -19,31 +19,19 @@ source:
 anchor: liberalism was the product of ideological struggle, but on this North American side, it emerged as practically self-evident
 anchor_check: exact
 quiz:
-  q: Perché secondo Hartz negli Stati Uniti il liberalismo di Locke apparve naturale e senza alternative, a differenza dell'Europa?
-  a: "Perché nel Nuovo Mondo c'era poco feudalesimo da combattere: le idee di Locke sembravano già realtà e non servì una lotta ideologica, né nacque una coscienza di classe."
-deep: "Hartz si appoggia a Tocqueville e a Marx. Il risultato, per lui, fu una cultura politica dogmaticamente borghese, intellettualmente superficiale e perfino antifilosofica. Anche chi pretendeva uno status aristocratico finì per unirsi alla corsa capitalista. Per questo la stessa Rivoluzione americana fu, nel suo giudizio, poco rivoluzionaria: i coloni dovevano realizzare un passato già liberale, non demolirlo."
+  q: "Perché, secondo Hartz, negli Stati Uniti il liberalismo apparve come buon senso e non come una conquista?"
+  a: "Perché in America mancava un ordine feudale da abbattere."
+deep: "Per questo Hartz giudicava la Rivoluzione americana poco rivoluzionaria rispetto a quelle europee: avendo «ereditato la società più libera del mondo», i coloni non respingevano il passato, lo realizzavano. Anche la ribellione di Shays del 1787 segnava per lui «il limite estremo del radicalismo americano»."
 image_subjects:
   - en:The Liberal Tradition in America
   - it:John Locke
   - en:Louis Hartz
-image:
-  key: ef37a64f51412447063ee9fe.webp
-  w: 800
-  h: 925
-  credit: Godfrey Kneller
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:JohnLocke.png
-  article: it:John Locke
-  subject: John Locke
-  focus:
-    x: 0.5
-    y: 0.31
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.393Z
 ---
 
-# In America il liberalismo sembrava ovvio, non conquistato
+# Per Hartz in America il liberalismo sembrò buon senso, non una conquista
 
-Secondo lo storico Louis Hartz, negli Stati Uniti il liberalismo di John Locke, con individui liberi, proprietari e in competizione, non nacque da uno scontro di idee: si presentò come buon senso. Nel Nuovo Mondo le istituzioni feudali pesavano poco, e la libertà di individui isolati che in Europa Locke poteva solo immaginare in teoria acquistò una specie di evidenza pratica. In Europa il liberalismo fu il prodotto di una lotta ideologica; in America sembrava già scontato. ==Senza un ordine aristocratico da abbattere mancò il terreno per una coscienza di classe== e per il conflitto che il marxismo teorizzava.
+Nel libro The Liberal Tradition in America (1955) lo storico Louis Hartz confronta gli Stati Uniti con l'Europa occidentale. Nelle colonie nordamericane le istituzioni feudali avevano pesato poco, e la libertà individuale che John Locke aveva immaginato in teoria sembrava già una realtà. In Europa il liberalismo era nato da una lotta ideologica; in America appariva quasi evidente, una posizione di partenza. ==Per Hartz una società senza un ordine feudale da abbattere non diede spazio alla coscienza di classe né al conflitto ideologico teorizzato dal marxismo.==

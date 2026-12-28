@@ -18,9 +18,9 @@ source:
 anchor: Robinson used the compactness theorem to build a structure \(\mathbb{R}'\) that is a model of exactly the same sentences of \(L\) as \(\mathbb{R}\), but which has infinitesimals.
 anchor_check: exact
 quiz:
-  q: Nell'analisi non standard di Robinson, perché un teorema del calcolo dimostrato con gli infinitesimi vale anche per i numeri reali?
-  a: Perché il teorema è esprimibile in una frase del primo ordine e la struttura con infinitesimi soddisfa esattamente le stesse frasi dei reali, quindi la frase è vera anche in questi ultimi.
-deep: Dal punto di vista pratico i ragionamenti con infinitesimi sono spesso più facili da visualizzare di quelli con i limiti, e l'analisi non standard è uno strumento utile per gli analisti. Nel 2001 Jacques Fleuriot, nella sua tesi di dottorato, ha automatizzato la teoria della dimostrazione di questa analisi e ne ha usato per meccanizzare alcune dimostrazioni dei Principia di Newton.
+  q: "Perché nell'analisi non standard un teorema del calcolo dimostrato con gli infinitesimi vale anche per i numeri reali?"
+  a: "Perché si scrive come frase del primo ordine, e la struttura con infinitesimi rende vere le stesse frasi dei reali."
+deep: "I ragionamenti con gli infinitesimi sono di solito più facili da visualizzare di quelli con i limiti, e per questo l'analisi non standard è uno strumento utile agli analisti. Nel 2001 Jacques Fleuriot, nella sua tesi di dottorato, ne ha automatizzato le dimostrazioni e le ha usate per meccanizzare alcune prove dei Principia di Newton."
 image_subjects:
   - en:Abraham Robinson
   - en:Non-standard analysis
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.456Z
 ---
 
-# Gli infinitesimi tornano grazie ai limiti della logica
+# Robinson riportò gli infinitesimi nel calcolo grazie alla logica
 
-Leibniz usava gli infinitesimi, numeri maggiori di 0 e minori di 1/2, 1/3, 1/4 e così via, che però non esistono tra i reali. Nell'Ottocento il calcolo fu riscritto con i limiti. Abraham Robinson sfruttò due proprietà della logica del primo ordine (quella che quantifica solo sugli elementi): può esprimere cose arbitrariamente complesse sulle strutture finite, ma non distingue un infinito da un altro. Con il teorema di compattezza (se ogni parte finita ha un modello, lo ha l'intero insieme) costruì una struttura R' che soddisfa esattamente le stesse frasi del primo ordine dei reali R, ma contiene infinitesimi. ==Un teorema del calcolo dimostrato in R' con gli infinitesimi vale anche in R==, perché è esprimibile nel linguaggio.
+Leibniz costruì il calcolo con gli infinitesimi, numeri maggiori di 0 ma più piccoli di 1/2, 1/3, 1/4 e così via; tra i numeri reali, però, numeri così non esistono. Nell'Ottocento le dimostrazioni furono riscritte usando i limiti. Abraham Robinson sfruttò una debolezza della logica del primo ordine, un linguaggio formale con cui si scrivono molti teoremi del calcolo ma in cui non si può dire che i reali non hanno infinitesimi. Con un risultato di questa logica, il teorema di compattezza, costruì una struttura che rende vere esattamente le stesse frasi dei reali ma contiene infinitesimi. ==Così un teorema del calcolo scritto in quel linguaggio, se è dimostrato con gli infinitesimi nella nuova struttura, vale anche per i numeri reali.==

@@ -17,9 +17,9 @@ source:
 anchor: It’s after the Dreyfus Affair that the Left comes to power and pushes through the separation of church and state in 1905
 anchor_check: exact
 quiz:
-  q: Secondo Maurice Samuels, che cosa significava laïcité in Francia nell'Ottocento, prima dell'Affare Dreyfus?
-  a: Significava che le tre religioni principali (cattolicesimo, protestantesimo ed ebraismo) fossero trattate in modo uguale, non l'esclusione della religione.
-deep: "Lo scontro rientra in quella che i francesi chiamano guerra franco-francese, tra sinistra e destra, aperta fin dalla Rivoluzione: la Francia è un paese cattolico o uno Stato laico dove la religione è questione di coscienza privata? La Rivoluzione aveva bandito la Chiesa, Napoleone l'aveva richiamata, e nell'Ottocento aveva riacquistato parte del suo potere."
+  q: "Che cosa significava laïcité in Francia nell'Ottocento, secondo Samuels?"
+  a: "Che cattolicesimo, protestantesimo ed ebraismo erano trattati allo stesso modo."
+deep: "Lo scontro fa parte di quella che i francesi chiamano «guerra franco-francese» tra sinistra e destra, aperta dalla Rivoluzione: la Francia è un paese cattolico o uno Stato laico, in cui la religione è una questione di coscienza privata? La Rivoluzione aveva bandito la Chiesa, Napoleone l'aveva richiamata e nel corso dell'Ottocento la Chiesa aveva riguadagnato parte del suo potere."
 image_subjects:
   - it:Laicità
   - en:Laïcité
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.837Z
 ---
 
-# La laïcité rigida nasce come vendetta dopo l'Affare Dreyfus
+# In Francia la laicità rigida nacque in parte dall'Affare Dreyfus
 
-Oggi laïcité significa, nel caso francese, l'esclusione radicale della religione dalla sfera pubblica. Maurice Samuels ricorda però che è un significato recente, in parte frutto dell'Affare Dreyfus. Nell'Ottocento il termine voleva dire che le tre religioni maggiori, cattolicesimo (di gran lunga dominante, oltre il 95 per cento), protestantesimo ed ebraismo, venivano trattate allo stesso modo. La Chiesa si schierò contro Dreyfus, vedendo nel caso l'occasione per ristabilire la propria autorità. ==Dopo l'Affare la sinistra andò al potere e impose nel 1905 la separazione tra Stato e Chiesa per vendicarsi.==
+Oggi in Francia laïcité indica di solito l'esclusione netta della religione dalla vita pubblica. Secondo lo storico Maurice Samuels è un significato recente. Nell'Ottocento la parola voleva dire che le tre religioni principali, cattolicesimo, protestantesimo ed ebraismo, erano trattate allo stesso modo, anche se i cattolici erano oltre il 95 per cento. Durante l'Affare Dreyfus la Chiesa si schierò con forza contro il capitano ebreo, vedendo nel caso l'occasione per riaffermare la propria autorità. ==Secondo Samuels, la sinistra arrivata al potere dopo l'Affare impose nel 1905 la separazione tra Stato e Chiesa proprio per vendicarsi di quel ruolo.==

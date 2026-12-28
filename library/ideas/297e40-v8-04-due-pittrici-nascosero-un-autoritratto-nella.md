@@ -17,9 +17,9 @@ source:
 anchor: she was one of the first to incorporate a self-portrait into a still-life
 anchor_check: exact
 quiz:
-  q: Dove si trovano gli autoritratti nascosti da Clara Peeters e da Maria van Oosterwijck nelle loro nature morte?
-  a: "Nei riflessi di oggetti lucidi: Peeters nell'urna, Van Oosterwijck nella bottiglia di vetro, insieme al riflesso del suo studio."
-deep: "Una vanitas è una natura morta che richiama la vanità del mondo e dei piaceri della vita, spesso con oggetti di memento mori, ricordi della morte che mostrano quanto la vita sia fugace. Peeters amava firmare in modo insolito: in diverse nature morte il nome compare sul lato di un coltello ornato. Sono noti solo 39 dipinti con il suo nome."
+  q: "Dove si nasconde l'autoritratto di Clara Peeters nella Natura morta con noci, dolci e fiori?"
+  a: "Nel riflesso dell'urna."
+deep: "Peeters firmava spesso in modo insolito: in diverse nature morte il suo nome compare sul fianco di un coltello decorato. Il nome stesso del genere, in olandese stilleven, «vita immobile», si usò solo dal 1650 circa: prima si parlava di «pezzo di fiori», «piccola colazione» o «scena di banchetto»."
 image_subjects:
   - en:Clara Peeters
   - en:Maria van Oosterwijck
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.464Z
 ---
 
-# Due pittrici nascosero un autoritratto nella natura morta
+# Clara Peeters si ritrasse nei riflessi delle sue nature morte
 
-Clara Peeters dipingeva «colazioni», nature morte (quadri di oggetti inanimati) con cibi e stoviglie su fondo scuro e a prospettiva bassa (punto di vista basso, quasi all'altezza del tavolo). Nelle superfici lucide inserì i riflessi della stanza e anche di sé stessa: fu tra le prime a mettere un autoritratto in una natura morta. In Still Life with Nuts, Candy, and Flowers (1611) lo si trova nell'urna. Maria van Oosterwijck fece lo stesso nel Vanitas Still Life (1668, una natura morta sulla vanità del mondo): il suo volto è nella bottiglia di vetro a sinistra, insieme al riflesso del suo studio.
+Clara Peeters dipingeva «colazioni»: nature morte con cibi e stoviglie, su fondo scuro e viste dal basso. Nelle superfici lucide riproduceva i riflessi della stanza, compresa sé stessa. ==Fu tra le prime a inserire un autoritratto in una natura morta: nella Natura morta con noci, dolci e fiori del 1611 il suo volto si vede riflesso nell'urna.== Più tardi Maria van Oosterwijck fece lo stesso in una vanitas del 1668, una natura morta che ricorda quanto la vita sia fugace: si ritrasse nella bottiglia di vetro a sinistra, insieme al riflesso del suo studio.

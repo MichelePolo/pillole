@@ -2,7 +2,7 @@
 id: 9ee89d-v8-02-l-editoria-prova-prima-sul-romance
 lang: it
 kind: storia
-context: Sarah MacLean, il romance come banco di prova dell'editoria
+context: "Sarah MacLean, il romance e l'editoria"
 topics:
   - letteratura
   - economia
@@ -19,11 +19,9 @@ source:
 anchor: I think as goes romance, so goes publishing.
 anchor_check: exact
 quiz:
-  q: Perché, secondo Sarah MacLean, il romance funziona da canarino nella miniera per l'editoria?
-  a: Perché, restando fuori dall'editoria tradizionale, ha dovuto arrangiarsi e innovare, e spesso gli editori provano prima sul romance i nuovi formati, dal tascabile originale agli ebook.
-deep: "MacLean ricorda che il genere nacque dal commercio: secondo lei i libri furono pensati da uomini dell'editoria per donne che facevano la spesa al supermercato, e quindi non è un genere organico. Il tascabile costava poco, ma le lettrici erano disposte a spendere 1,99 dollari in più. Per gli ebook cita autrici come Bella Andre e Barbara Freethy, che misero online i propri libri."
-warnings:
-  - occhiello di 9 parole (avviso oltre 8)
+  q: "Quale romanzo del 1972 uscì direttamente in tascabile economico e vendette 2 milioni di copie in un anno?"
+  a: "The Flame and the Flower di Kathleen Woodiwiss."
+deep: "MacLean ricorda che il genere non è nato da sé: fu pensato da uomini dell'editoria per le donne che facevano la spesa al supermercato. Dopo il successo di Woodiwiss gli editori capirono che quelle lettrici, risparmiando e ritagliando i buoni sconto, avrebbero speso 1,99 dollari per un tascabile."
 image_subjects:
   - en:The Flame and the Flower
   - it:Romance
@@ -33,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.314Z
 ---
 
-# L'editoria prova prima sul romance le novità
+# Per Sarah MacLean l'editoria prova le novità prima sul romance
 
-Secondo Sarah MacLean, il romance è il canarino nella miniera dell'editoria: essendo rimasto fuori dall'editoria tradizionale, ha dovuto essere veloce e arrangiarsi, e spesso gli editori sperimentano su di esso i nuovi formati. Nel 1972 The Flame and the Flower di Kathleen Woodiwiss vendette 2 milioni di copie in un anno, uscendo direttamente in edizione tascabile economica (mass market), fino ad allora usata per ristampe e narrativa popolare (pulp). Poi il romance fu tra i primi generi su cui puntarono gli ebook, e MacLean sostiene che domini anche gli audiolibri e che abbia aperto la strada all'autopubblicazione.
+«Dove va il romance, va l'editoria», sostiene la romanziera Sarah MacLean: rimasto a lungo ai margini dell'editoria tradizionale, il genere è spesso il primo su cui gli editori provano i cambiamenti. Il tascabile economico venduto anche nei supermercati era nato per le ristampe e per la narrativa popolare detta pulp. Nel 1972 The Flame and the Flower di Kathleen Woodiwiss uscì direttamente in quel formato e vendette 2 milioni di copie nel primo anno. ==Secondo MacLean, a parte il pulp, il romance fu il primo genere per cui il tascabile economico diventò il formato delle novità.== Poi, racconta, fu il primo a puntare sugli ebook e aprì la strada all'autopubblicazione.

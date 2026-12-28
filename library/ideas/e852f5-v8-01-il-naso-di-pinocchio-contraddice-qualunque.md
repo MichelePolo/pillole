@@ -18,9 +18,9 @@ source:
 anchor: Se si allunga, ha detto la verità, e allora non doveva allungarsi.
 anchor_check: exact
 quiz:
-  q: Perché nel paradosso del mentitore con Pinocchio non si può dire né che la frase «Ora mi si allungherà il naso» sia vera né che sia falsa?
-  a: "Perché se è vera il naso non dovrebbe allungarsi, e se è falsa dovrebbe allungarsi: in entrambi i casi la regola del naso contraddice l'esito."
-deep: "Il paradosso nasce dall'incastro di due condizioni. La frase riguarda il comportamento futuro del naso, e il naso reagisce solo alle bugie, cioè al valore di verità della frase stessa. Per questo non esiste una via d'uscita: ogni scelta tra vero e falso viene smentita dalla regola che il racconto stabilisce, e il ragionamento si morde la coda."
+  q: "Perché la frase di Pinocchio «Ora mi si allungherà il naso» crea un paradosso?"
+  a: "Perché se il naso si allunga la frase era vera e non doveva allungarsi; se non si allunga era una bugia e doveva allungarsi."
+deep: "I paradossi sono situazioni in cui l'intuizione «litiga» con il ragionamento, e per questo allenano il pensiero critico. Il paradosso del mentitore è tra quelli proposti alle scuole italiane dal concorso «Pensare per paradossi», promosso tra gli altri dall'Università Roma Tre e dall'Associazione italiana di logica."
 image_subjects:
   - it:Pinocchio
   - en:Pinocchio
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-17T02:23:40.921Z
 ---
 
-# Il naso di Pinocchio contraddice qualunque esito
+# La frase di Pinocchio sul suo naso non può essere né vera né falsa
 
-Nella versione del paradosso del mentitore con Pinocchio, il burattino dice «Ora mi si allungherà il naso». Il naso però si allunga soltanto quando lui dice una bugia. Se il naso si allunga, l'affermazione era vera, e quindi non avrebbe dovuto allungarsi. Se non si allunga, l'affermazione era una bugia, e quindi avrebbe dovuto allungarsi. ==Entrambe le ipotesi portano a una contraddizione==: la verità della frase dipende da ciò che accade al naso, e ciò che accade al naso dipende dalla verità della frase. Così non si riesce ad assegnarle né il valore «vera» né il valore «falsa».
+In una versione del paradosso del mentitore, Pinocchio dice: «Ora mi si allungherà il naso». Il suo naso però si allunga solo quando dice una bugia. Se si allunga, la frase era vera, e allora non doveva allungarsi. Se non si allunga, la frase era una bugia, e allora doveva allungarsi. ==Qualunque cosa faccia il naso, contraddice la regola che lo governa.==

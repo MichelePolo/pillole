@@ -2,7 +2,7 @@
 id: e1326a-v8-01-cento-e-sia-somma-di-cubi
 lang: it
 kind: dato
-context: Daniele Aurelio, le curiosità sul numero cento
+context: "Il numero cento e il teorema di Nicomaco"
 topics:
   - matematica
 subtopics:
@@ -17,9 +17,9 @@ source:
 anchor: 100 è pari al quadrato della somma dei primi 4 numeri naturali
 anchor_check: exact
 quiz:
-  q: Che cosa hanno in comune, per il numero 100, la somma dei cubi e il quadrato della somma dei primi quattro numeri naturali?
-  a: "Danno lo stesso risultato: entrambi valgono 100."
-deep: Aurelio distingue due livelli. Che 100 sia la somma dei primi nove numeri primi (2, 3, 5, 7, 11, 13, 17, 19, 23, cioè numeri divisibili solo per 1 e per sé stessi) è per lui una semplice curiosità; il legame tra quadrato e cubi gli sembra più profondo. Il successore, 101, è il più piccolo numero primo palindromo di tre cifre, cioè uguale se letto al contrario.
+  q: "Che cosa dice il teorema di Nicomaco, che si vede nel numero 100?"
+  a: "Che la somma dei primi cubi è uguale al quadrato della somma dei primi numeri: 1³ + 2³ + 3³ + 4³ = (1 + 2 + 3 + 4)² = 100."
+deep: "Per Aurelio è invece una semplice curiosità che 100 sia anche la somma dei primi nove numeri primi, da 2 a 23. Il numero successivo, 101, è il più piccolo numero primo palindromo di tre cifre, cioè che si legge uguale nei due sensi."
 image_subjects:
   - it:Teorema di Nicomaco
   - en:Nicomachus's theorem
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.898Z
 ---
 
-# Cento è sia somma di cubi sia quadrato
+# La somma dei primi cubi è il quadrato della somma dei primi numeri
 
-Daniele Aurelio osserva che il numero 100 nasconde due uguaglianze legate ai primi quattro numeri naturali (1, 2, 3 e 4). La loro somma vale 10, e il suo quadrato è 100. Anche la somma dei loro cubi, 1³ + 2³ + 3³ + 4³, cioè 1 + 8 + 27 + 64, dà 100. Il legame tra le due espressioni passa, per Aurelio, dal teorema di Nicomaco (somma dei primi cubi uguale al quadrato della somma dei primi numeri). ==Il quadrato della somma e la somma dei cubi coincidono==, in questo caso, nello stesso numero.
+Daniele Aurelio nota che il numero 100 si ottiene in due modi dai primi quattro numeri naturali. La loro somma, 1 + 2 + 3 + 4, vale 10, e il suo quadrato è 100. Anche la somma dei loro cubi, 1 + 8 + 27 + 64, dà 100. ==Non è una coincidenza: lo garantisce il teorema di Nicomaco, per cui la somma dei primi cubi è uguale al quadrato della somma dei primi numeri.== Con tre numeri, per esempio, 1 + 8 + 27 fa 36, cioè 6 al quadrato.

@@ -18,9 +18,9 @@ source:
 anchor: La battaglia centrale (sia interiore, sia estetica) era contro l’ego, contro il dualismo del “questo mi piace / questo non mi piace”
 anchor_check: exact
 quiz:
-  q: Nella Lecture on Nothing tenuta da John Cage nel 1950, contro che cosa era rivolta la battaglia, interiore ed estetica, ispirata al pensiero orientale?
-  a: Contro l'ego e il dualismo di giudizi come mi piace/non mi piace, bello/brutto, arte/non arte; in musica, contro il Compositore che impone il suo stile agli esecutori.
-deep: La conferenza fu «composta» con l'aiuto dell'I Ching, il Libro dei Mutamenti, un testo cinese consultato per affidare le scelte al caso. Lo stesso schema aleatorio, cioè basato sul caso, Cage lo usava in quegli anni in alcune composizioni. In Europa, a Darmstadt nel 1959, ebbe l'amicizia di Luciano Berio ma detestò gli atteggiamenti supponenti di Pierre Boulez.
+  q: "Contro che cosa era rivolta la battaglia che Cage ricavò dal pensiero orientale?"
+  a: "Contro l'ego e i giudizi del tipo bello o brutto."
+deep: "In musica il suo maestro riconosciuto era Erik Satie, per l'ironia, la provocazione, la rinuncia e l'innovazione radicale. Da giovane Cage aveva studiato composizione con Arnold Schönberg, che cercò in ogni modo di scoraggiarlo dal comporre."
 image_subjects:
   - en:Lecture on Nothing
   - it:John Cage
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.488Z
 ---
 
-# Cage porta lo zen contro l'ego del Compositore
+# Dallo zen Cage ricavò una battaglia contro l'ego del compositore
 
-Nel 1950, all'Artists' Club di New York, John Cage tenne la Lecture on Nothing (Conferenza sul nulla), che apriva dicendo di essere lì e di non avere niente da dire. Secondo Daniele Martino, che riassume il libro di Kay Larson su Cage e lo zen, quella conferenza portava nell'avanguardia newyorchese ciò che Cage ricavava dal pensiero orientale: ==una battaglia contro l'ego e contro il dualismo== del «mi piace / non mi piace», del bello e del brutto, di ciò che è arte e ciò che non lo è. In musica significava rifiutare il Compositore monumentale, che detta agli esecutori il suo Verbo scritto e impone la propria estetica.
+Nel 1950, all'Artists' Club di New York, John Cage aprì la sua Lecture on Nothing (Conferenza sul nulla) con la frase «Sono qui, e non c'è niente da dire». Secondo Daniele Martino, che presenta il libro di Kay Larson su Cage e lo zen, la conferenza portava nell'avanguardia newyorchese ciò che Cage stava ricavando dal pensiero orientale. ==Al centro c'era una battaglia contro l'ego e contro i giudizi a coppie: mi piace o non mi piace, bello o brutto, arte o non arte.== In musica voleva dire rifiutare il Compositore monumentale, che detta agli esecutori la sua partitura e impone la propria estetica.

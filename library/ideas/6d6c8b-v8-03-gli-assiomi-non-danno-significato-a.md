@@ -18,9 +18,9 @@ source:
 anchor: geometric axioms tell us nothing whatever about the meanings of ‘point’, ‘line’ etc.
 anchor_check: exact
 quiz:
-  q: Nella geometria assiomatica di fine Ottocento, perché il vecchio quesito sul postulato delle parallele di Euclide smise di interessare i geometri?
-  a: "Perché i termini geometrici erano solo simboli primitivi senza significato: bastava trovare modelli degli altri assiomi che non soddisfano il postulato delle parallele."
-deep: "Il caso classico è l'addizione: negli assiomi dei gruppi abeliani il meno si ricava da zero e più, ma non si può definire il più da meno e zero, perché due gruppi abeliani possono avere lo stesso 0 e lo stesso meno con addizioni diverse. I matematici ottocenteschi parlarono di definizione parziale. Frege smontò questa dottrina, ma troppo tardi per evitare a Hilbert affermazioni infelici."
+  q: "Secondo Moritz Pasch, che cosa dicono gli assiomi della geometria su «punto» e «retta»?"
+  a: "Nulla sul loro significato: danno solo relazioni tra i concetti."
+deep: "Hilbert stesso, all'inizio dei suoi Fondamenti della geometria, scrisse però che i suoi assiomi danno «la descrizione esatta e matematicamente adeguata» delle relazioni «giacere», «tra» e «congruente». Era la dottrina della «definizione implicita», secondo cui gli assiomi definiscono insieme i concetti di cui parlano. Frege la smontò, ma troppo tardi per evitare a Hilbert quella frase."
 image_subjects:
   - en:David Hilbert
   - en:Hilbert's axioms
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.455Z
 ---
 
-# Gli assiomi non danno significato a «punto» e «retta»
+# Gli assiomi della geometria non dicono che cosa sia un punto
 
-Alla fine dell'Ottocento la geometria non studiava più lo spazio, ma le classi di strutture che soddisfano certi assiomi. Termini come «punto», «retta» e «tra» restavano solo come simboli primitivi, senza alcun significato associato. Così la domanda se il postulato delle parallele di Euclide (per un punto esterno passa una sola parallela) discendesse dagli altri assiomi cambiò forma: bastava trovare modelli della teoria che non lo soddisfano. David Hilbert li costruì nel 1899 con il metodo dell'interpretazione. La dottrina della «definizione implicita», secondo cui gli assiomi definirebbero in parte i concetti, è per Macpherson un errore: ==gli assiomi stabiliscono relazioni tra i termini, non i loro significati==, come sosteneva Moritz Pasch.
+Alla fine dell'Ottocento la geometria matematica non studiava più lo spazio, ma le classi di strutture che soddisfano certi assiomi. Parole come «punto», «retta» e «tra» restavano solo come simboli di partenza, senza un significato associato. Così la vecchia domanda se il quinto postulato di Euclide, quello sulle parallele, discendesse dagli altri cambiò forma: bastava trovare strutture che rendono veri gli altri assiomi ma non il postulato, e nel 1899 David Hilbert le costruì. ==Come aveva sostenuto nel 1882 il geometra Moritz Pasch, gli assiomi danno relazioni tra i concetti, non il loro significato.==

@@ -17,28 +17,19 @@ source:
 anchor: His gambit was that he was forcing them to sue him for slander, which would be a civil case
 anchor_check: exact
 quiz:
-  q: Perché Zola con «J'Accuse…!» cercò di farsi querelare dai vertici dell'esercito?
-  a: Perché una querela per diffamazione era un processo civile, dove l'esercito non poteva sopprimere le prove come nelle corti marziali contro Dreyfus.
-deep: Nel 1894 Alfred Dreyfus, capitano dell'esercito, fu accusato falsamente di aver venduto segreti alla Germania e condannato da una corte marziale con prove mai mostrate ai suoi avvocati. La moglie e il fratello scoprirono che il vero traditore era Esterhazy. Dopo un secondo processo ancora di condanna, ebbe la grazia nel 1899; fu dichiarato innocente nel 1906.
+  q: "Che cosa voleva ottenere Zola facendosi querelare dai vertici dell'esercito?"
+  a: "Un processo davanti a un tribunale ordinario, dove l'esercito non poteva nascondere le prove."
+deep: "Per Samuels l'idea dell'intellettuale pubblico, noto per i libri o per la scienza ma pronto a prendere posizione su una questione politica, nasce proprio con l'Affare Dreyfus. Dreyfus fu condannato di nuovo in un secondo processo e poi graziato nel 1899; fu dichiarato innocente e reintegrato nell'esercito solo nel 1906."
 image_subjects:
   - it:J'accuse...!
   - it:Émile Zola
   - it:Affare Dreyfus
-image:
-  key: 10741a5fdd7843463b332301.webp
-  w: 640
-  h: 727
-  credit: Henri Meyer
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Degradation_alfred_dreyfus.jpg
-  article: it:Affare Dreyfus
-  subject: Degradazione di Alfred Dreyfus
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.838Z
 ---
 
-# Zola sfidò l'esercito per ottenere un processo civile
+# Con «J'accuse» Zola cercò di portare il caso Dreyfus davanti a un tribunale non militare
 
-Émile Zola era uno scrittore celebre e ricco, e con l'articolo «J'Accuse…!» (Io accuso) accusò i vertici dell'esercito di collusione e di aver coperto il vero traditore. Sapeva di rischiare. Secondo Maurice Samuels la sua mossa mirava a costringerli a querelarlo per diffamazione: un processo civile, a differenza delle corti marziali (tribunali militari) contro Dreyfus, dove l'esercito aveva potuto nascondere le prove. Andò così, ma Zola fu condannato e dovette rifugiarsi in Inghilterra. ==L'idea dell'intellettuale pubblico, noto per la scrittura o per la scienza, che prende posizione su una questione politica, risale proprio all'Affare Dreyfus.==
+Nel 1894 il capitano Alfred Dreyfus fu condannato da una corte marziale con l'accusa, falsa, di aver venduto segreti militari alla Germania. Émile Zola, scrittore celebre e ricco, con l'articolo «J'accuse…!» («Io accuso») accusò i vertici dell'esercito di aver coperto il vero traditore, sapendo di rischiare. Secondo lo storico Maurice Samuels, ==Zola voleva costringerli a querelarlo per diffamazione, perché in un tribunale ordinario l'esercito non avrebbe potuto nascondere le prove come nella corte marziale.== Andò così, ma Zola fu condannato e dovette rifugiarsi in Inghilterra.

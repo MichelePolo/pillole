@@ -2,7 +2,7 @@
 id: 079ec9-v8-01-il-commercio-dei-tessuti-indiani-rese
 lang: it
 kind: concetto
-context: Parthasarathi e Riello, l'Oceano Indiano
+context: "Tessuti indiani e argento americano"
 topics:
   - storia
   - economia
@@ -19,28 +19,19 @@ source:
 anchor: The rising availability of bullion greatly expanded the use of money as Indians turned the silver into coins used across the Indian Ocean region.
 anchor_check: exact
 quiz:
-  q: Secondo Parthasarathi e Riello, che effetto ebbe sul denaro l'afflusso di argento pagato per i tessuti indiani nell'Oceano Indiano?
-  a: L'argento, trasformato in monete dagli indiani, ampliò molto l'uso del denaro in tutta la regione.
-deep: "L'espansione marittima non soppiantò il commercio terrestre, che restò attivo. Anche la produzione si spostò verso l'esterno: il cotone era coltivato e filato soprattutto nell'interno del subcontinente, mentre tessitura, candeggio e tintura avvenivano nelle zone costiere. Per questo la crescita dell'industria tessile richiese più trasporti e scambi via terra."
+  q: "Che cosa fecero gli indiani dell'argento ricevuto in pagamento per i loro tessuti?"
+  a: "Lo trasformarono in monete, che allargarono l'uso del denaro nella regione."
+deep: "La moneta d'argento facilitò anche i commerci via terra, lungo la rotta che dall'India nord-occidentale attraversava l'Asia centrale fino alla Russia. Il cotone era coltivato e filato soprattutto nell'interno del subcontinente, mentre tessitura, candeggio e tintura si facevano lungo la costa: anche per questo il boom fece crescere i trasporti via terra."
 image_subjects:
   - en:Spanish dollar
   - it:Oceano Indiano
   - it:Argento
-image:
-  key: 566c7e61320561b21b585601.webp
-  w: 800
-  h: 400
-  credit: Autore sconosciuto, ordered by Catholic Monarchs
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Reyes_Cat%C3%B3licos_8_reales_28829.jpg
-  article: en:Spanish dollar
-  subject: Real da 8 dei Re Cattolici
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.840Z
 ---
 
-# Il commercio dei tessuti indiani rese il denaro più diffuso
+# Il cotone indiano diffuse la moneta d'argento nell'Oceano Indiano
 
-Secondo gli storici Prasannan Parthasarathi e Giorgio Riello, nel lungo Settecento gli europei pagavano i tessuti di cotone indiani soprattutto in argento, in gran parte proveniente dalle Americhe. Anche ottomani, persiani e popoli del Sud-est asiatico, che ricevevano il metallo attraverso i propri scambi con l'Europa, lo usavano per comprare quei tessuti. L'afflusso di argento (bullion, il metallo in lingotti o in monete) fu trasformato in monete dagli indiani e circolò in tutta la regione dell'Oceano Indiano. ==La maggiore disponibilità di argento ampliò molto l'uso del denaro.== La moneta d'argento favorì anche gli scambi via terra, lungo la rotta dall'India nord-occidentale all'Asia centrale e alla Russia.
+Tra la fine del Seicento e l'inizio dell'Ottocento gli europei compravano in India grandi quantità di tessuti di cotone e li pagavano soprattutto in argento, in gran parte proveniente dalle Americhe. Facevano lo stesso ottomani, persiani e popoli del Sud-est asiatico, che ricevevano il metallo attraverso i propri scambi con l'Europa. ==Gli indiani trasformarono quell'argento in monete, e la maggiore disponibilità di metallo allargò molto l'uso del denaro in tutta la regione dell'Oceano Indiano.== È la ricostruzione degli storici Prasannan Parthasarathi e Giorgio Riello.

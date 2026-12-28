@@ -18,9 +18,9 @@ source:
 anchor: Vivaldi’s writing demands theatrical physicality, culminating in his longest surviving cadenza, dedicated to Count Leonardo Pontotti.
 anchor_check: exact
 quiz:
-  q: Che cosa distingue la cadenza del Concerto «Grosso Mogul» di Vivaldi rispetto alle altre che ci sono giunte?
-  a: È la più lunga cadenza di Vivaldi che ci sia pervenuta, un passo in cui il violino solista suona da solo.
-deep: Nell'esecuzione descritta dalla fonte, la violinista Chouchane Siranossian ha reso drammatiche le note sulle corde a vuoto (non premute dalle dita) con un arco teso ed essenziale. Nel recitativo, il movimento lento che imita il canto parlato dell'opera, ha ridotto il suono a un pianissimo (volume bassissimo) sottilissimo, che si sentiva comunque in sala, per poi esplodere in passaggi aggressivi.
+  q: "Che cosa ha di speciale la cadenza di questo concerto?"
+  a: "È la più lunga di Vivaldi che ci sia pervenuta."
+deep: "La cadenza è dedicata al conte Leonardo Pontotti. La trascrizione per organo di Bach è catalogata come BWV 594, e il titolo «Grosso Mogul» compare su una copia del concerto conservata a Schwerin, in Germania."
 image_subjects:
   - it:Grosso Mogul
   - it:Antonio Vivaldi
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-18T02:21:06.690Z
 ---
 
-# Il «Grosso Mogul» di Vivaldi ha la cadenza più lunga
+# Il «Grosso Mogul» contiene la cadenza più lunga di Vivaldi giunta fino a noi
 
-Il Concerto per violino in re maggiore RV 208 fu composto da Vivaldi nei primi anni del decennio 1710 e prende il nome da un celebre diamante indiano di 280 carati. Più tardi Bach lo trascrisse per organo (BWV 594). La scrittura chiede al solista una fisicità quasi teatrale: passaggi rapidi da una corda all'altra e bruschi spostamenti della mano sulla tastiera. Culmina in una cadenza, cioè un passo in cui il solista suona da solo, senza orchestra, dedicata al conte Leonardo Pontotti. ==È la cadenza più lunga che ci sia giunta di Vivaldi.==
+Il Concerto per violino in re maggiore RV 208 fu composto da Antonio Vivaldi nei primi anni del decennio 1710. Prende il nome dal Grosso Mogul, un celebre diamante indiano di 280 carati, e più tardi Johann Sebastian Bach lo trascrisse per organo. Al solista chiede passaggi rapidi da una corda all'altra e bruschi spostamenti della mano lungo la tastiera. ==Il concerto culmina nella più lunga cadenza di Vivaldi che ci sia pervenuta, un passaggio in cui il violino suona da solo, senza orchestra.==

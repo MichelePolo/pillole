@@ -18,9 +18,9 @@ source:
 anchor: All of the hypotheses about why big brains evolved are destroyed just by looking at an octopus
 anchor_check: exact
 quiz:
-  q: Perché, secondo Paul Katz, il polpo sfida le ipotesi sull'origine dei cervelli grandi?
-  a: Perché è solitario, vive poco, non accudisce i piccoli e non ha linguaggio, eppure ha un cervello grande e complesso, evoluto indipendentemente dai vertebrati.
-deep: Secondo Robyn Crook, della San Francisco State University, i due tipi di cervello mostrano molti esempi di convergenza (evoluzione indipendente di tratti simili), e il ruolo delle glia (cellule di supporto del sistema nervoso) nel guidare lo sviluppo sembra un altro. Gli invertebrati potrebbero avere meno tipi cellulari specializzati, quindi glia più plastiche. Confronti fra polpi e altri cefalopodi (gruppo di molluschi che include polpi, seppie e calamari) con cervelli di complessità diversa potrebbero chiarire se queste cellule svolgono funzioni diverse.
+  q: "Perché, secondo Paul Katz, il polpo smentisce le ipotesi sull'origine dei cervelli grandi?"
+  a: "Perché vive solo e poco, non alleva i piccoli e non ha linguaggio, eppure ha un cervello grande."
+deep: "Per la biologa Robyn Crook tra il cervello dei cefalopodi, il gruppo di polpi, seppie e calamari, e quello dei vertebrati ci sono molti esempi di convergenza, cioè di tratti simili evoluti in modo indipendente. Confrontare cefalopodi con cervelli di complessità diversa, dice, aiuterebbe a capire che cosa significhi avere un cervello complesso."
 image_subjects:
   - it:Octopus vulgaris
   - it:Cervello
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.800Z
 ---
 
-# Il polpo mette in crisi le teorie sui cervelli grandi
+# Il polpo mette in crisi le spiegazioni dei cervelli grandi
 
-Esseri umani e polpi hanno un antenato comune di circa 600 milioni di anni fa, e ciascuna linea ha evoluto in modo indipendente un cervello grande e complesso. Per il neuroscienziato Paul Katz i polpi infrangono tutte le norme delle spiegazioni sull'origine dei cervelli grandi: sono in genere solitari, vivono poco, non accudiscono i piccoli e non hanno linguaggio. ==Le ipotesi sul perché si evolvano cervelli grandi crollano appena si guarda un polpo.== Poiché i polpi hanno gli stessi elementi costitutivi dei vertebrati ma si sono evoluti separatamente, resta aperta la domanda di come animali diversi dai primati abbiano ottenuto cervelli grandi.
+Esseri umani e polpi discendono da un antenato comune vissuto circa 600 milioni di anni fa, e ciascuna linea ha evoluto per conto suo un cervello grande e complesso. Il neuroscienziato Paul Katz osserva che i polpi violano tutte le norme con cui si spiega un cervello grande: in genere vivono soli e poco, non allevano i piccoli e non hanno linguaggio. ==«Tutte le ipotesi sul perché si siano evoluti cervelli grandi crollano appena si guarda un polpo», dice Katz.== Resta così aperta la domanda su come animali diversi dai primati siano arrivati a cervelli grandi.

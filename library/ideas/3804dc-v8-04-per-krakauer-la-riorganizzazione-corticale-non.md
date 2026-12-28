@@ -18,9 +18,9 @@ source:
 anchor: The widely held idea that neuroplasticity in adults is a process of cortical “switcheroo” is misguided, because “there’s no such thing as reorganization,”
 anchor_check: exact
 quiz:
-  q: Che cosa sostiene John Krakauer sulla riorganizzazione della corteccia nel cervello adulto?
-  a: Che non c'è una vera riorganizzazione con cambio di funzione dei neuroni; le regioni potrebbero gestire più rappresentazioni fin dall'inizio.
-deep: "Krakauer cita una revisione del 2023 da lui co-firmata e uno studio più recente su tre persone sottoposte a imaging funzionale prima e dopo l'amputazione di un arto: la loro corteccia non si era riorganizzata. Per lui è un lavoro che mostra una cattiva interpretazione dei classici studi di riorganizzazione."
+  q: "Che cosa propone Krakauer al posto della riorganizzazione della corteccia?"
+  a: "Che le aree sappiano gestire più rappresentazioni fin dall'inizio."
+deep: "Krakauer cita uno studio su tre persone esaminate con la risonanza magnetica funzionale prima e dopo l'amputazione di un arto: la loro corteccia non si era riorganizzata. Gitendra Uswatte ritiene che possa avere ragione, ma chiede di replicare quegli esperimenti; Thomas Elbert giudica la tesi troppo categorica, più utile a mostrare i limiti della risonanza che a smentire la plasticità."
 image_subjects:
   - en:John Krakauer
   - it:Corteccia cerebrale
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.231Z
 ---
 
-# Per Krakauer la riorganizzazione corticale non esiste
+# Per Krakauer la corteccia adulta non si riorganizza davvero
 
-Secondo il neurologo John Krakauer, l'idea diffusa che il cervello adulto si adatti con un «cambio di ruoli» della corteccia (lo strato esterno del cervello) è fuorviante: riorganizzazione significherebbe che un'area cambia l'elaborazione locale e assume un'altra funzione. Ma gli studi di imaging dopo una lesione non mostrano che i neuroni corticali vengano riassegnati del tutto, né che la corteccia faccia crescere nuovi assoni. Krakauer ritiene inoltre che usare il termine «neuroplasticità» (la capacità del cervello di cambiare) nasconda quanto resta da spiegare. ==Le regioni corticali potrebbero gestire più tipi di rappresentazione fin dall'inizio, anziché riconvertirsi al momento.==
+Per il neurologo John Krakauer è fuorviante l'idea diffusa che, negli adulti, la plasticità sia uno «scambio di ruoli» tra aree della corteccia, lo strato esterno del cervello. Riorganizzazione vorrebbe dire che un'area cambia il modo in cui elabora i segnali e assume un'altra funzione. Ma gli studi di imaging dopo una lesione, sostiene, non mostrano neuroni riassegnati del tutto a un nuovo ruolo né la crescita di nuove fibre nervose. ==Secondo Krakauer le regioni della corteccia potrebbero saper gestire più tipi di rappresentazione fin dall'inizio, invece di riconvertirsi al bisogno.==

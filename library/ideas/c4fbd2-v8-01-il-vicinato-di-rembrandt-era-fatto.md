@@ -19,9 +19,9 @@ source:
 anchor: In the 17th century, up to 60% of residents in Amsterdam were foreigners.
 anchor_check: exact
 quiz:
-  q: Che cosa mostrano le ricerche d'archivio sui vicini di Rembrandt nell'Amsterdam del Seicento?
-  a: Che erano spesso stranieri, migranti economici e rifugiati politici, in una città in cui fino al 60 per cento degli abitanti veniva da fuori.
-deep: Secondo la mostra al Morgan Library & Museum di New York, curata da Sarah Mallory, questo ambiente plasmò la sua arte in un'epoca di trasformazione della Repubblica olandese, quando che cosa significasse essere olandesi veniva continuamente ridefinito. La casa di Rembrandt è oggi un museo a lui dedicato.
+  q: "Che cosa mostrano le ricerche d'archivio sui vicini di Rembrandt ad Amsterdam?"
+  a: "Che erano spesso stranieri: migranti economici e rifugiati politici."
+deep: "Tra i vicini c'era Manasseh Ben Israel, rabbino e studioso ebreo nato in Portogallo, che abitava a pochi passi e fu probabilmente suo amico: Rembrandt lo ritrasse in un'incisione del 1636. La mostra Rembrandt's Lions, al Morgan Library & Museum di New York, ricostruisce quanto questa presenza abbia contato nelle sue opere."
 image_subjects:
   - it:Rembrandt
   - en:Rembrandt
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-19T02:21:11.208Z
 ---
 
-# Il vicinato di Rembrandt era fatto di stranieri
+# I vicini di Rembrandt ad Amsterdam erano spesso stranieri
 
-Rembrandt abitava in Jodenbreestraat, ad Amsterdam, e ritraeva spesso le figure di vita quotidiana che vedeva nel quartiere. Le ricerche d'archivio mostrano che i suoi vicini erano spesso stranieri: migranti economici e rifugiati politici, anche provenienti dall'Africa. Nel Seicento, secondo la fonte, fino al 60 per cento degli abitanti di Amsterdam era straniero. Arrivavano con le navi mercantili oppure fuggivano dalle guerre di religione e dai conflitti politici europei. ==La città in cui lavorava Rembrandt era un luogo dove gli stranieri erano una parte enorme della popolazione==, e questa presenza entra nelle sue opere.
+Rembrandt abitava al numero 4 di Jodenbreestraat, ad Amsterdam, nella casa che oggi è un museo a lui dedicato, e ritraeva spesso le figure di vita quotidiana che vedeva nel quartiere. ==Le ricerche d'archivio mostrano che i suoi vicini erano spesso stranieri: migranti economici e rifugiati politici, alcuni arrivati perfino dall'Africa.== Nel Seicento Amsterdam accoglieva persone da tutto il mondo, che arrivavano con le navi mercantili o fuggivano dalle guerre di religione e dai conflitti politici europei.

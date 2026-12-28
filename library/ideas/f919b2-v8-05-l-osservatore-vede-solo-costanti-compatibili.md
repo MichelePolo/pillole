@@ -19,31 +19,19 @@ source:
 anchor: The selection effect prevents any confirmation of design.
 anchor_check: exact
 quiz:
-  q: Nell'argomento di Sober sul fine-tuning, a che cosa corrisponde la rete con le maglie da 10 pollici?
-  a: "All'osservatore umano, che può rilevare solo costanti compatibili con la vita: per questo l'evidenza non favorisce il progetto sul caso."
-deep: "L'analisi di Sober è criticata da Monton e Kotzen. Sober nota anche che, se ha ragione, sono fuori strada pure le spiegazioni naturalistiche del fine-tuning, come il multiverso. Una versione più debole è il principio antropico debole: poiché nessun'altra osservazione era possibile, non dovremmo stupirci di aver scoperto costanti adatte alla vita, e quindi non servirebbe una spiegazione speciale."
-warnings:
-  - occhiello di 10 parole (avviso oltre 8)
+  q: "Nell'argomento di Elliott Sober sul fine-tuning, che cosa rappresenta la rete con le maglie da 10 pollici?"
+  a: "L'osservatore umano, che può rilevare solo costanti compatibili con la vita."
+deep: "Una versione più debole dello stesso ragionamento è il principio antropico debole: non dovremmo stupirci di aver trovato costanti adatte alla vita, perché nessun'altra osservazione era possibile. Se Sober ha ragione, sono fuori strada anche le spiegazioni naturalistiche del fine-tuning, come il multiverso."
 image_subjects:
   - en:Fine-tuned universe
   - en:Elliott Sober
   - it:Principio antropico
-image:
-  key: 1dc9eaf035bcf9c1c4cd529c.webp
-  w: 800
-  h: 528
-  credit: NASA/WMAP Science Team
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg
-  article: en:Fine-tuned universe
-  subject: Cronologia dell'universo
-  bg: "#000000"
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-17T02:23:40.939Z
 ---
 
-# L'osservatore vede solo costanti compatibili con la vita
+# Per Sober la regolazione fine delle costanti non prova un progettista
 
-Il fine-tuning, cioè il fatto che le costanti fisiche ammettano la vita solo in intervalli strettissimi, sembra favorire il progetto sul caso. Elliott Sober obietta con un effetto di selezione osservativa. Jones getta una rete in un lago e prende solo pesci oltre i 10 pollici: sembra confermare che tutti i pesci siano così grandi, ma se la rete ha maglie da 10 pollici la prova dipende dalla rete e non dal lago. L'osservatore umano è come la rete: può rilevare solo costanti compatibili con la sua esistenza. Per Sober, quindi, la probabilità di osservare costanti adatte alla vita è la stessa con il progetto e con il caso, e ==la regolazione fine non conferma il progetto==.
+Il fine-tuning è il fatto che le costanti fisiche ammettono la vita solo entro intervalli molto stretti, e sembra favorire l'ipotesi di un progettista rispetto al caso. Elliott Sober obietta con un esempio. Jones getta una rete in un lago e prende solo pesci lunghi più di 10 pollici; ma se la rete ha maglie da 10 pollici, il risultato dipende dalla rete, non dal lago. ==L'osservatore umano è come quella rete: può rilevare solo costanti compatibili con la propria esistenza.== Per Sober, quindi, la regolazione fine non favorisce il progetto rispetto al caso.

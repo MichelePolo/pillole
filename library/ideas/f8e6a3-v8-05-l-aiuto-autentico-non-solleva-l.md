@@ -17,9 +17,9 @@ source:
 anchor: a form of care where the central aim is to free the Other from patterns of self-deception
 anchor_check: exact
 quiz:
-  q: Nella sollecitudine liberante di Heidegger, che cosa distingue il «saltare avanti» dal «saltare dentro»?
-  a: Saltare dentro si sostituisce all'altro togliendogli la responsabilità; saltare avanti gli restituisce la sua cura e la libertà di occuparsene.
-deep: "Una logica simile attraversa l'etica di Sartre e Beauvoir. Per Sartre, volendo la propria libertà si scopre che dipende da quella degli altri: bisogna volere che gli altri siano liberi nello stesso momento in cui si vuole la propria. Beauvoir ne ricava che volersi morali e volersi liberi sono una sola decisione, e descrive l'amore autentico come riconoscimento reciproco di due libertà, nessuna delle quali viene mutilata."
+  q: "Nella sollecitudine liberante di Heidegger, che cosa distingue il «saltare avanti» dal «saltare dentro»?"
+  a: "Saltare dentro si sostituisce all'altro e gli toglie la responsabilità; saltare avanti gliela restituisce."
+deep: "Sartre e Beauvoir arrivano a un'idea vicina. Per Beauvoir l'amore autentico è il «riconoscimento reciproco di due libertà», nessuna delle quali viene mutilata; per Sartre, chi vuole la propria libertà scopre che dipende interamente da quella degli altri."
 image_subjects:
   - it:Martin Heidegger
   - it:Essere e tempo
@@ -30,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-16T00:35:20.818Z
 ---
 
-# L'aiuto autentico non solleva l'altro dalla sua responsabilità
+# Per Heidegger aiutare davvero significa restituire all'altro la sua responsabilità
 
-Nell'Essere e tempo Heidegger (filosofo tedesco) descrive la «sollecitudine liberante» (befreiende Fürsorge), una forma di cura il cui scopo è liberare l'altro dall'autoinganno, perché possa affrontare e plasmare la propria esistenza. La contrappone al «saltare dentro» (einspringen): sostituirsi all'altro, trattandolo come una cosa dipendente da proteggere dall'inquietante domanda sull'esistenza. Heidegger vi riconosce una forma tacita di dominio, che gli toglie la responsabilità angosciosa della propria vita. L'aiuto autentico, invece, «salta avanti» (vorausspringt): ==restituisce all'altro la cura per la propria esistenza e la libertà di farsene carico.==
+In Essere e tempo Martin Heidegger descrive la «sollecitudine liberante» (befreiende Fürsorge), una forma di cura che vuole liberare l'altro dall'autoinganno, perché possa affrontare e plasmare la propria esistenza. La contrappone al «saltare dentro» (einspringen): sostituirsi all'altro, come se fosse una cosa da proteggere dalle domande inquietanti sull'esistenza. Heidegger vi vede una forma tacita di dominio, che toglie all'altro la responsabilità della propria vita. ==L'aiuto autentico invece «salta avanti»: restituisce all'altro la cura per la propria esistenza e la libertà di occuparsene.==

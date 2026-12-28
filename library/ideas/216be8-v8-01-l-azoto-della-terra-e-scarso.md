@@ -2,7 +2,7 @@
 id: 216be8-v8-01-l-azoto-della-terra-e-scarso
 lang: it
 kind: concetto
-context: Lo studio Inaf su Ngc 1333 Iras4a
+context: "L'azoto scarso della Terra"
 topics:
   - fisica
 subtopics:
@@ -17,28 +17,19 @@ source:
 anchor: trovandosi quasi interamente in una forma gassosa così sfuggente, questo elemento non è riuscito a legarsi alle rocce e ai materiali solidi
 anchor_check: exact
 quiz:
-  q: Secondo lo studio Inaf su Ngc 1333 Iras4a, perché la Terra è povera di azoto nonostante la sua importanza per la vita?
-  a: Perché almeno l'85 per cento dell'azoto era azoto molecolare, un gas molto volatile che non si è legato ai solidi dei pianeti rocciosi e si è disperso nello spazio.
-deep: "L'ipotesi dell'azoto molecolare come principale responsabile era nota da tempo, ma non verificabile: nelle regioni di formazione stellare questa molecola è di fatto invisibile ai telescopi. Lo studio la trasforma in un'evidenza osservativa, ma su un solo sistema, un giovane binario di protostelle (stelle giovani ancora in formazione) a circa mille anni luce, scelto come analogo del Sole nelle prime fasi di vita."
+  q: "Perché l'azoto non rimase intrappolato nei pianeti rocciosi in formazione?"
+  a: "Perché era quasi tutto azoto molecolare, un gas volatile che si disperse."
+deep: "Nelle regioni dove nascono stelle e pianeti l'azoto molecolare è di fatto invisibile ai telescopi. Il gruppo guidato da Giovanni Sabatini lo ha misurato in modo indiretto con il radiointerferometro Alma, in Cile, osservando alcuni ioni legati chimicamente alla sua presenza e facili da rilevare. Il sistema studiato, Ngc 1333 Iras4a, dista circa mille anni luce."
 image_subjects:
   - it:Azoto
   - it:Nebulosa solare
   - en:Nitrogen
-image:
-  key: 573d81734228a917bdb40fbf.webp
-  w: 800
-  h: 1200
-  credit: Robin Müller
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg
-  article: it:Azoto
-  subject: Azoto liquido
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-15T02:21:04.378Z
 ---
 
-# L'azoto della Terra è scarso perché era un gas volatile
+# La Terra è povera di azoto perché era quasi tutto gas volatile
 
-L'azoto è uno dei quattro elementi fondamentali della vita, con carbonio, idrogeno e ossigeno, eppure sulla Terra è raro: gran parte di quello presente nella nebulosa solare originaria (nube di gas e polvere da cui nacque il Sole) è andata perduta durante la formazione dei pianeti rocciosi. Era già noto che non stava nei granelli di polvere che hanno costruito il nucleo roccioso del pianeta, quindi doveva essere in fase gassosa. Secondo uno studio guidato dall'Inaf, almeno l'85 per cento dell'azoto si trova come azoto molecolare (due atomi di azoto legati insieme), una molecola molto volatile. ==Essendo quasi tutto gassoso, non si è legato a rocce e solidi== e si è disperso nello spazio.
+L'azoto è uno dei quattro elementi fondamentali della vita, con carbonio, idrogeno e ossigeno, e oggi forma circa l'80 per cento dell'atmosfera. Eppure sulla Terra, nel complesso, è raro: gran parte di quello presente nella nube di gas e polvere da cui nacque il Sole andò perduta mentre si formavano i pianeti rocciosi. Un gruppo dell'Inaf ha misurato, in un giovane sistema di due protostelle, stelle ancora in formazione simili al Sole, che almeno l'85 per cento dell'azoto è azoto molecolare, una molecola di due atomi molto volatile. ==Restando quasi tutto allo stato di gas, l'azoto non riuscì a legarsi alle rocce e ai solidi che formavano i pianeti, e si disperse nello spazio.==
