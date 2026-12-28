@@ -2,7 +2,7 @@
 id: 45a6ab-v8-05-le-coincidenze-sulla-difficolta-erano-un
 lang: it
 kind: concetto
-context: Daniel Lokshtanov, il punto cieco su ETH
+context: "Lokshtanov e l'ipotesi del tempo esponenziale"
 topics:
   - matematica
   - filosofia
@@ -19,9 +19,9 @@ source:
 anchor: The blind spot made an illusion of things being organized in a nice and neat way
 anchor_check: exact
 quiz:
-  q: Perché Daniel Lokshtanov considera ora un punto cieco le coincidenze osservate attorno all'ipotesi del tempo esponenziale?
-  a: "Perché per anni i migliori algoritmi noti coincidevano con le previsioni di ETH, che si è rivelata falsa: l'accordo dava l'illusione di un quadro ordinato."
-deep: "Il quadro faceva previsioni precise sui migliori algoritmi di centinaia di problemi, e per questo sembrava ben compreso. Lokshtanov dice ora che tutto si è rivelato completamente sbagliato, e Russell Impagliazzo ammette che le intuizioni sulla capacità degli algoritmi di progredire erano errate: la difficoltà sembrava provata dal fatto che nessuno trovava di meglio."
+  q: "Come legge oggi Lokshtanov le coincidenze che sembravano confermare l'ipotesi?"
+  a: "Come un punto cieco collettivo, che dava l'illusione di un quadro ordinato."
+deep: "La maggior parte degli informatici riteneva vera l'ipotesi, e su di essa erano stati dimostrati centinaia, forse migliaia di risultati del tipo «se 3SAT è difficile quanto dice ETH, lo è anche quest'altro problema». Russell Impagliazzo, uno dei tre che l'avevano formulata, ammette: «Le nostre intuizioni sulla capacità degli algoritmi di progredire erano sbagliate»."
 image_subjects:
   - en:Boolean satisfiability problem
   - en:P versus NP problem
@@ -32,6 +32,6 @@ model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.658Z
 ---
 
-# Le coincidenze sulla difficoltà erano un punto cieco
+# Le coincidenze che sembravano confermare un'ipotesi erano un punto cieco
 
-Per un quarto di secolo, problema dopo problema, il miglior algoritmo noto coincideva con ciò che ETH (l'ipotesi del tempo esponenziale) prevedeva come limite. Secondo Daniel Lokshtanov, o era un «insieme folle di coincidenze» o ETH era vera, e il giorno prima della confutazione avrebbe accettato volentieri una scommessa di circa 1 a 1000 contro di essa. Oggi legge quelle coincidenze come un punto cieco collettivo dei ricercatori. ==Il punto cieco dava l'illusione di un quadro ordinato==, mentre la realtà dei problemi difficili è probabilmente più eterogenea e irregolare di quanto si pensasse.
+L'ipotesi del tempo esponenziale (ETH), formulata alla fine degli anni Novanta, afferma, in sostanza, che 3SAT, il problema di soddisfare un insieme di regole logiche, non si può risolvere molto più in fretta che provando tutte le combinazioni. Per un quarto di secolo, problema dopo problema, il miglior algoritmo trovato coincideva con il limite previsto da ETH: per l'informatico Daniel Lokshtanov o era «un folle insieme di coincidenze» o l'ipotesi era vera. Nell'ottobre del 2026 OpenAI e Anthropic hanno presentato, separatamente, algoritmi per 3SAT abbastanza veloci da confutarla. ==Col senno di poi, per Lokshtanov quelle coincidenze erano probabilmente un punto cieco collettivo, che dava l'illusione di un quadro ordinato.==

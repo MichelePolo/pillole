@@ -11,18 +11,15 @@ source:
   id: a85008435eff
   lang: en
   title: Connecting statistics and complex analysis
-  author: John
+  author: "John D. Cook"
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/19/r-variance/
 anchor: The value of c that defines the 2-variance is the mean of the data z1, z2, …, zn.
 anchor_check: exact
 quiz:
-  q: Nella r-varianza degli zeri di un polinomio, che cosa cambia scegliendo r = 1 invece di r = 2 nel caso reale?
-  a: Il valore costante che minimizza la distanza dai dati diventa la mediana invece della media, e la misura di dispersione è lo scarto assoluto medio dalla mediana.
-deep: "La fonte precisa che la mediana è un minimizzatore della norma 1, ma può non essere l'unico: quando il numero di dati è pari, per esempio, più valori di c possono dare la stessa distanza minima. La definizione vale per r tra 0 e infinito, con una formula a parte per r = ∞."
-warnings:
-  - titolo di 12 parole (avviso oltre 10)
-  - corpo di 121 parole (60-120)
+  q: "Se la distanza dai dati si misura sommando gli scarti in valore assoluto, quale valore è il più vicino a tutti?"
+  a: "La mediana."
+deep: "Se i dati sono numeri complessi, cioè punti del piano, con la norma 2 il centro resta la media. Con la norma 1 diventa la mediana geometrica, il punto che rende minima la somma delle distanze; con la norma infinito è il centro del cerchio più piccolo che contiene tutti i punti."
 image_subjects:
   - it:Media (statistica)
   - it:Mediana (statistica)
@@ -33,6 +30,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.047Z
 ---
 
-# Media, mediana e metà campo di variazione sono casi di un'unica misura
+# Media, mediana e punto medio nascono dalla stessa ricerca del minimo
 
-Nel caso reale la r-varianza degli zeri di un polinomio (i valori che annullano il polinomio) è la distanza minima, misurata con la norma r (somma delle differenze assolute elevate a r, poi radice r-esima), tra il vettore dei dati (z1, …, zn) e un vettore costante (c, …, c). Il valore di c che realizza il minimo cambia con r. Per r = 2 è la media, e la 2-varianza è proporzionale alla deviazione standard (la radice della media dei quadrati degli scarti dalla media). Per r = 1 è la mediana, e la 1-varianza è lo scarto assoluto medio dalla mediana. Per r = ∞ è il punto medio tra massimo e minimo, e la ∞-varianza è metà del campo di variazione, cioè della differenza tra il valore più grande e il più piccolo. ==Indici di centro e di dispersione diversi nascono dalla stessa minimizzazione.==
+Dati alcuni numeri, si può cercare il valore più vicino a tutti, ma il risultato dipende da come si misura la distanza. Se si sommano i quadrati degli scarti (norma 2) è la media, se si sommano gli scarti in valore assoluto (norma 1) è la mediana, se conta solo lo scarto più grande (norma infinito) è il punto medio tra massimo e minimo. La distanza minima che resta misura la dispersione: con la norma 2 è proporzionale alla deviazione standard, con la norma infinito è metà dell'intervallo tra massimo e minimo. ==Indici di centro e di dispersione diversi nascono così dalla stessa minimizzazione.== Nell'articolo di Teng Zhang questa distanza minima, calcolata sugli zeri di un polinomio, si chiama r-varianza.

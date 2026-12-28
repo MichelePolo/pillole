@@ -19,9 +19,9 @@ source:
 anchor: Its incorporation into the Nativity scene possibly took place during the Baroque.
 anchor_check: exact
 quiz:
-  q: Perché, secondo l'associazione Amics del Caganer, il caganer può essere entrato nel presepe durante il Barocco?
-  a: Perché rappresentare un gesto così ordinario è coerente con il Barocco spagnolo, in cui aspetti quotidiani prima sottovalutati furono nobilitati e divennero temi artistici.
-deep: "La versione tradizionale è di argilla dipinta a mano e raffigura un contadino con la barretina, un berretto rosso di lana, a volte con la pipa. Ogni anno però nascono modelli nuovi. L'usanza non è solo catalana: la praticano anche Valencia e le Baleari, il Portogallo e alcune città italiane."
+  q: "Secondo l'associazione Amics del Caganer, in quale periodo la figurina sarebbe entrata nel presepe?"
+  a: "Forse durante il Barocco."
+deep: "Ogni anno escono modelli nuovi legati all'attualità: nel 1986 un caganer olimpico, quando Barcellona fu designata città olimpica, nel 2020 leader mondiali con la mascherina. Secondo Soledad Castillo Jara le novità e i modelli più venduti di ogni Natale indicano i temi più controversi dell'anno."
 image_subjects:
   - en:Caganer
   - en:Nativity scene
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.247Z
 ---
 
-# Forse il Barocco portò il caganer nel presepe
+# Il caganer arrivò forse nel presepe con il Barocco
 
-Secondo l'associazione Amics del Caganer, che si basa sul libro El caganer di Jordi Arruga e Josep Mañà, il caganer, una figurina che rappresenta una persona che defeca all'aperto con le natiche scoperte, compare già sulle piastrelle dei secoli XVI, XVII e XVIII. Il suo ingresso nel presepe sarebbe avvenuto forse durante il Barocco (movimento artistico dei secoli XVII e XVIII). Un gesto umano così ordinario è coerente con quel periodo in Spagna: ==aspetti della vita quotidiana prima sottovalutati furono nobilitati e diventarono temi artistici==.
+Nel presepe catalano, accanto a Maria, Giuseppe, i pastori e gli animali, compare spesso il caganer: una figurina che fa i suoi bisogni all'aperto, di solito nascosta dietro un cespuglio o sotto un ponte. Secondo l'associazione Amics del Caganer, che si basa sul libro «El caganer» di Jordi Arruga e Josep Mañà, la figura si trova già su piastrelle del Cinquecento, del Seicento e del Settecento, e forse entrò nel presepe durante il Barocco. ==Nella Spagna barocca aspetti della vita quotidiana prima trascurati furono nobilitati e diventarono soggetti artistici.== Per le proprietà fertilizzanti degli escrementi, si dice che porti fortuna e prosperità alla casa.

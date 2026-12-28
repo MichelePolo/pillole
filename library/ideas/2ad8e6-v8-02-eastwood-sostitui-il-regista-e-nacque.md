@@ -19,9 +19,9 @@ source:
 anchor: la Directors Guild of America ad introdurre quella che sarebbe diventata nota come Eastwood Rule
 anchor_check: exact
 quiz:
-  q: Che cosa vieta la Eastwood Rule introdotta dalla Directors Guild of America?
-  a: Impedisce a un attore-produttore di licenziare il regista di un film e di sostituirlo direttamente alla guida della lavorazione.
-deep: "Il caso mostra fin dove poteva arrivare, a metà anni Settanta, il potere di una star che era anche produttrice. Per Di Renzo il film nasce in una fase in cui Eastwood cerca di emanciparsi dalla propria immagine divistica: aveva esordito alla regia cinque anni prima con Brivido nella notte (1971) e si muoveva con disinvoltura tra generi diversi."
+  q: "Che cosa impedisce la Eastwood Rule della Directors Guild of America?"
+  a: "Che un attore-produttore licenzi il regista e ne prenda il posto."
+deep: "Nel 1976 Eastwood aveva esordito alla regia da appena cinque anni, con Brivido nella notte (1971). Per il critico Federico Di Renzo il film nasce mentre Eastwood cerca di emanciparsi dall'immagine di divo costruita con il pistolero di Sergio Leone e con l'ispettore Callaghan."
 image_subjects:
   - it:Il texano dagli occhi di ghiaccio
   - en:The Outlaw Josey Wales
@@ -32,6 +32,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.112Z
 ---
 
-# Eastwood sostituì il regista e nacque una regola
+# Eastwood prese il posto del regista, e nacque la Eastwood Rule
 
-Il texano dagli occhi di ghiaccio doveva essere diretto da Philip Kaufman. Clint Eastwood, che attraverso la sua società di produzione Malpaso aveva ormai un controllo crescente sui propri progetti, ne causò l'allontanamento e assunse direttamente la regia. Secondo la recensione di Federico Di Renzo, la vicenda spinse la Directors Guild of America, il sindacato dei registi statunitensi, a introdurre quella che sarebbe diventata nota come Eastwood Rule. La norma serve a impedire che un attore-produttore possa licenziare il regista di un film e prendere il suo posto alla guida della lavorazione.
+Il texano dagli occhi di ghiaccio (1976) doveva essere diretto da Philip Kaufman. Clint Eastwood, che con la sua società Malpaso controllava sempre di più i propri progetti, assunse la regia dopo l'allontanamento di Kaufman. ==Il caso spinse la Directors Guild of America, il sindacato dei registi statunitensi, a introdurre quella che divenne nota come Eastwood Rule.== La regola serve a impedire che un attore-produttore licenzi il regista di un film e ne prenda il posto alla guida della lavorazione.

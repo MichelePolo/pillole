@@ -18,9 +18,9 @@ source:
 anchor: He never said publicly whom the Requiem was for.
 anchor_check: exact
 quiz:
-  q: Che cosa aggiunse Brahms al suo Requiem tedesco dopo la prima esecuzione del 1868, e quale legame suggerisce con la madre?
-  a: Un quinto movimento per soprano su un testo di Isaia che parla di una madre che consola, mentre Brahms non dichiarò mai per chi fosse il Requiem.
-deep: Madre e figlio erano rimasti molto legati per tutta la vita. Il matrimonio dei genitori si era spezzato nei primi anni Sessanta e nel 1864 il padre se n'era andato, con grande dolore di Johannes, che tentò invano di riconciliarli. In una lunga lettera del gennaio 1865 Christiane gli scrisse di sospettare che il marito avesse messo da parte denaro per lasciarla.
+  q: "Che cosa aggiunse Brahms al Requiem tedesco dopo la prima del 1868?"
+  a: "Un quinto movimento per soprano e coro, con le parole di Isaia sulla consolazione di una madre."
+deep: "Madre e figlio rimasero legati per tutta la vita. Nel 1864 il padre, Johann Jakob, lasciò la casa, con grande dolore di Johannes, che tentò invano di riconciliarli; nel gennaio 1865 Christiane scrisse al figlio di sospettare che il marito avesse messo da parte denaro per lasciarla."
 image_subjects:
   - it:Un Requiem tedesco
   - it:Johannes Brahms
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.033Z
 ---
 
-# Il Requiem di Brahms nasce dopo la morte della madre
+# Brahms cominciò il Requiem tedesco poco dopo la morte della madre
 
-Christiane Brahms morì il 2 febbraio 1865, per un ictus, prima che il figlio Johannes riuscisse a raggiungere Amburgo. Poco dopo Brahms iniziò a lavorare a un Requiem, cioè una composizione sacra per coro e orchestra in memoria dei defunti, riprendendo materiale dei primi anni Cinquanta dell'Ottocento. Il Requiem tedesco fu eseguito per la prima volta a Brema, nel Venerdì Santo del 1868. Dopo il debutto Brahms aggiunse un quinto movimento per soprano, su parole del profeta Isaia: «Come uno che sua madre consola, così io vi consolerò». ==Non disse mai pubblicamente per chi fosse il Requiem.==
+Christiane Brahms morì il 2 febbraio 1865, pochi giorni dopo un ictus, prima che il figlio Johannes riuscisse ad arrivare ad Amburgo per salutarla. Poco dopo Brahms cominciò a lavorare a un Requiem, una composizione per i defunti, riprendendo materiale dei primi anni Cinquanta. Il Requiem tedesco debuttò a Brema il Venerdì Santo del 1868. ==Dopo la prima, Brahms aggiunse un quinto movimento, per soprano e coro, che include le parole di Isaia: «Come uno che sua madre consola, così io vi consolerò».== Non disse mai pubblicamente per chi fosse il Requiem.

@@ -19,9 +19,9 @@ source:
 anchor: Later, she managed to find him a place in a merchant guild, which meant he could enter the Medical-Surgical Academy.
 anchor_check: exact
 quiz:
-  q: Come riuscì Avdotya Antonova a far studiare il figlio Alexander Borodin, nato servo e quindi escluso dal ginnasio statale?
-  a: Pagò precettori privati e poi gli trovò un posto in una corporazione di mercanti, che gli permise di entrare all'Accademia medico-chirurgica.
-deep: Avdotya sostenne il figlio pur temendo i suoi esperimenti di chimica in casa, soprattutto i fuochi d'artificio fatti in proprio. Morì nel 1873, quattro anni dopo la prima della Prima sinfonia di Borodin e quando lui dirigeva ormai il laboratorio di chimica della stessa Accademia in cui lei lo aveva fatto entrare.
+  q: "Perché Borodin non poteva frequentare il ginnasio statale?"
+  a: "Perché era nato servo."
+deep: "In pubblico il bambino doveva chiamare la madre «zietta». Avdotya morì nel 1873, quando Borodin dirigeva ormai il laboratorio di chimica della stessa Accademia in cui lei lo aveva fatto entrare."
 image_subjects:
   - it:Aleksandr Borodin
   - en:Alexander Borodin
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.034Z
 ---
 
-# La madre di Borodin gli aprì la strada agli studi
+# La madre di Borodin, nato servo, trovò il modo di farlo studiare
 
-Alexander Borodin nacque nel 1833 a San Pietroburgo ed era registrato come figlio di un valletto servo del principe: di fatto era servo (lavoratore legato per legge al padrone) del proprio padre biologico, il principe Gedianov, che lo liberò nel 1840. Essendo nato servo, però, non poteva frequentare il ginnasio statale (scuola secondaria pubblica). Sua madre Avdotya Antonova pagò allora dei precettori privati, e tra le materie c'era anche la musica. Poi riuscì a farlo iscrivere a una corporazione di mercanti, ==requisito che gli permise di entrare nel 1850 all'Accademia medico-chirurgica==. Quella formazione lo rese medico e, in seguito, chimico.
+Il compositore Alexander Borodin nacque nel 1833 a San Pietroburgo, figlio di Avdotya Antonova e del principe Gedianov, che era sposato. Fu registrato come figlio di un valletto servo del principe: era quindi servo, cioè legato per legge a un padrone, del suo stesso padre biologico. Il principe lo liberò nel 1840, ma chi era nato servo non poteva frequentare il ginnasio statale. La madre pagò allora dei precettori privati, e fra le materie c'era anche la musica. ==Poi gli trovò un posto in una corporazione di mercanti, che gli permise di entrare nel 1850 all'Accademia medico-chirurgica e di diventare medico e poi chimico.==

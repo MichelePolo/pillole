@@ -2,7 +2,7 @@
 id: 549b04-v8-01-una-pergamena-puo-funzionare-da-archivio
 lang: it
 kind: concetto
-context: Lo studio sul vaiolo ovino negli York Gospels
+context: "Il vaiolo ovino nelle pergamene medievali"
 topics:
   - biologia
   - storia
@@ -19,31 +19,19 @@ source:
 anchor: Conserva quindi il DNA della pecora o del vitello da cui è stata ricavata e, se la pelle era infetta, anche quello dei relativi patogeni.
 anchor_check: exact
 quiz:
-  q: Perché una pergamena può contenere il DNA di un virus che infettava l'animale da cui fu ricavata?
-  a: Perché è pelle animale trattata, che conserva il DNA dell'animale e, se era infetto, anche quello dei suoi patogeni.
-deep: "Quasi tutto il materiale genetico appartiene all'animale: già lo screening iniziale ha richiesto in molti casi più di 100 milioni di letture, cioè di sequenze lette dallo strumento, per campione. Per i campioni con poco DNA residuo si sono usate sonde a RNA, molecole che si agganciano al genoma cercato: 15.646 in tutto, disegnate per i capripoxvirus (genere di virus che comprende quello ovino). Ogni prelievo su un codice unico resta comunque una scelta da giustificare."
+  q: "Perché una pergamena può contenere il DNA di un virus?"
+  a: "Perché è pelle animale: conserva il DNA dell'animale e, se era infetto, dei suoi patogeni."
+deep: "Quasi tutto il DNA estratto appartiene all'animale, tanto che già il primo esame ha richiesto spesso più di 100 milioni di letture per campione, cioè di frammenti letti dal sequenziatore. A sorpresa, il virus delle pecore è comparso soprattutto su pelle di vitello (10 fogli) e di capra (4), oltre che su 3 fogli di pecora."
 image_subjects:
   - en:Vaccinia
   - it:Pergamena
   - en:York Gospels
-image:
-  key: b0da8bfe9af9ae4b68c986a2.webp
-  w: 700
-  h: 538
-  credit: "Photo Credit: Content Providers(s): CDC/Cynthia Goldsmith"
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Vaccinia_virus_PHIL_2143_lores.jpg
-  article: en:Vaccinia
-  subject: Virus vaccinia al microscopio elettronico
-  focus:
-    x: 0.35
-    y: 0.39
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.849Z
 ---
 
-# Una pergamena può funzionare da archivio biologico
+# Una pergamena conserva il DNA dell'animale e dei suoi patogeni
 
-La pergamena non è carta ma pelle animale, in genere di ovino, trattata in un bagno di calce, raschiata e tesa. Per questo conserva il DNA dell'animale da cui deriva e, se la pelle era infetta, anche quello dei suoi patogeni, cioè degli agenti che causano malattie. Un gruppo dello University College Dublin ha sfruttato questa proprietà in uno studio pubblicato su Science Advances, trovando il genoma del virus del vaiolo ovino in fogli medievali. I campioni sono stati raccolti sfregando la pagina con una gomma da cancellare, senza tagliarne un pezzo. ==Un manoscritto può quindi essere letto come un archivio biologico.==
+La pergamena non è carta, ma pelle animale immersa in un bagno di calce, raschiata e tesa. ==Per questo conserva il DNA dell'animale da cui è stata ricavata e, se la pelle era infetta, anche quello dei suoi patogeni, cioè degli agenti che causano malattie.== Un gruppo dello University College Dublin ha trovato così il genoma del virus del vaiolo ovino in 17 fogli di pergamena medievali, tra cui tre degli York Gospels, codice miniato inglese dell'anno Mille. I campioni sono stati raccolti con una gomma da cancellare, senza tagliare pezzi delle pagine.

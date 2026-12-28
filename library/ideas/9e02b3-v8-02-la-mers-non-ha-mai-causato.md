@@ -16,9 +16,9 @@ source:
 anchor: Non è invece mai stata osservata una trasmissione sostenuta nella popolazione generale.
 anchor_check: exact
 quiz:
-  q: Perché il coronavirus MERS-CoV, pur trasmissibile da persona a persona, ha causato epidemie limitate?
-  a: Chi lo contrae raramente lo trasmette a molti altri; una possibile spiegazione è che si riproduce soprattutto nei polmoni e non nelle vie respiratorie superiori come il virus del COVID-19.
-deep: "Che i polmoni siano la sede preferita del virus è una spiegazione possibile, non dimostrata. Le epidemie registrate finora non sono state molto estese: la trasmissione tra persone è avvenuta soprattutto in contesti sanitari, dove in passato si erano verificati anche ampi focolai, mentre fuori da quegli ambienti non si sono formate catene di contagio durature."
+  q: "Perché il MERS-CoV, pur passando da persona a persona, causa epidemie limitate?"
+  a: "Forse perché si riproduce soprattutto nei polmoni, mentre il virus del COVID-19 si replica bene anche nel naso e nella gola."
+deep: "La MERS è una zoonosi, cioè una malattia che passa dagli animali alle persone, e la fonte principale per l'uomo sono i dromedari. Dal 2012, quando il virus è stato identificato, al dicembre 2026 i casi confermati nel mondo sono stati 2.649, l'84 per cento in Arabia Saudita."
 image_subjects:
   - it:MERS-CoV
   - it:Coronavirus
@@ -37,6 +37,6 @@ model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.831Z
 ---
 
-# La MERS non ha mai causato contagi sostenuti nella popolazione
+# Il virus della MERS si replica nei polmoni e contagia poco
 
-Il MERS-CoV si trasmette anche da persona a persona, soprattutto con contatti ravvicinati, ma chi lo contrae raramente lo passa a molte altre persone. Una possibile spiegazione riguarda la sede dell'infezione: a differenza del coronavirus del COVID-19, che si replica bene anche nelle cellule delle vie respiratorie superiori (naso e gola), il MERS-CoV si riproduce soprattutto nelle cellule dei polmoni. Dal 2012, quando il virus è stato identificato, sono stati confermati nel mondo 2.649 casi, l'84 per cento in Arabia Saudita. ==Una trasmissione sostenuta nella popolazione generale non è mai stata osservata.==
+Il MERS-CoV, il coronavirus che causa la MERS, passa anche da persona a persona, soprattutto con contatti ravvicinati, ma chi lo contrae raramente lo trasmette a molte altre persone. ==Una possibile spiegazione è che si riproduce soprattutto nelle cellule dei polmoni, mentre il coronavirus del COVID-19 si replica bene anche nelle vie respiratorie superiori, come naso e gola.== Anche per questo le epidemie di MERS sono rimaste limitate, con contagi tra persone soprattutto in contesti sanitari. Una trasmissione sostenuta nella popolazione generale non è mai stata osservata.

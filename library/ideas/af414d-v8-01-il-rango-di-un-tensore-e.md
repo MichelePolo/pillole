@@ -11,30 +11,20 @@ source:
   id: af414deb2ee2
   lang: en
   title: Tensor rank
-  author: John
+  author: "John D. Cook"
   site: John D. Cook | Applied Mathematics Consulting
   url: https://www.johndcook.com/blog/2026/12/20/tensor-rank/
 anchor: There is no analog of Gaussian elimination for tensors, and tensor rank is very hard to calculate.
 anchor_check: exact
 quiz:
-  q: Perché per il rango di un tensore non basta una decomposizione in tensori di rango 1 per conoscerlo?
-  a: Una decomposizione dà solo un limite superiore al rango; dimostrare che sia la più corta possibile è difficile, perché non esiste un analogo dell'eliminazione di Gauss.
-deep: Un tensore di rango 1 ha come entrata ijk il prodotto a_i b_j c_k delle componenti di tre vettori di lunghezza n, ed è l'analogo tridimensionale di una matrice di rango 1. Secondo l'articolo, il fatto che un risultato sul rango massimo dei tensori 4 × 4 × 4 sia ancora considerato nuovo mostra quanto sia stato difficile avanzare verso il problema generale.
+  q: "Perché è difficile stabilire il rango di un tensore?"
+  a: "Una scomposizione dice solo che il rango non supera un valore; dimostrare che non ne esiste una più corta è difficile."
+deep: "Nel dicembre 2026 è stato pubblicato su Hexagon un articolo che afferma di dimostrare che un tensore 4 × 4 × 4, su campi come quello dei numeri complessi, ha rango massimo 8, uno in più del rango tipico, 7, cioè quello che ha con probabilità 1 un tensore preso a caso. Per John D. Cook il fatto che sia un risultato nuovo mostra quanto sia stato difficile fare anche piccoli passi verso il problema generale."
 image_subjects:
   - en:Tensor rank
   - en:Tensor
   - en:Gaussian elimination
-image:
-  key: 8e9136636dde7a3b2e365cfc.webp
-  w: 800
-  h: 730
-  credit: "Components stress tensor cartesian.svg: Sanpaz / derivative work: TimothyRias"
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Components_stress_tensor.svg
-  article: en:Tensor
-  subject: Componenti del tensore degli sforzi di Cauchy
-  bg: "#ffffff"
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.743Z
@@ -42,4 +32,4 @@ created: 2026-12-24T02:20:42.743Z
 
 # Il rango di un tensore è molto difficile da calcolare
 
-Il rango di una matrice si calcola facilmente con l'eliminazione di Gauss. Per i tensori, cioè tabelle di numeri a più indici (qui un cubo n × n × n), non esiste un analogo, e calcolarne il rango è molto difficile. Il rango di un tensore è il numero minimo di tensori di rango 1, ciascuno prodotto tensoriale (le cui entrate sono i prodotti delle componenti dei tre vettori) di tre vettori non nulli, la cui somma riproduce il tensore. ==Per limitare il rango dall'alto basta esibire una decomposizione==, ma dimostrare che nessuna decomposizione più corta esiste è difficile.
+Il rango di una matrice si calcola facilmente con l'eliminazione di Gauss, ma per i tensori, qui cubi di numeri n × n × n, non esiste un metodo analogo. Il rango di un tensore è il numero minimo di tensori di rango 1 che, sommati, lo riproducono. Un tensore di rango 1 si ottiene da tre vettori non nulli: ogni numero del cubo è il prodotto di una componente di ciascuno. ==Mostrare una scomposizione basta a dire che il rango non supera un certo valore, ma dimostrare che non ne esiste una più corta è difficile.==

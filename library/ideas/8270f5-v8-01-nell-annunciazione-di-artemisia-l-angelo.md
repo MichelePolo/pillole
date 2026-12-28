@@ -17,9 +17,9 @@ source:
 anchor: Qui Gabriele è così vicino che sfiora un lembo dell’abito della Vergine e quasi la tocca
 anchor_check: exact
 quiz:
-  q: Nell'Annunciazione napoletana di Artemisia Gentileschi, come viene trattato lo spazio tra l'angelo e Maria rispetto ad altre Annunciazioni?
-  a: "È ridotto al minimo: Gabriele è inginocchiato vicinissimo a Maria e quasi la tocca, senza colonne, finestre o grate a separarli."
-deep: "Altrove l'intervallo sacro è riempito da vetrate, vasi di gigli o porticati in prospettiva con in fondo una porta chiusa o un giardino recintato. Nel quadro di Artemisia manca quasi ogni elemento d'ambiente: il punto di vista è ravvicinato, restano le due figure, il buio e lo squarcio di luce con la colomba dello Spirito Santo, che scende verso Maria."
+  q: "Nell'Annunciazione di Artemisia Gentileschi, quanto sono vicini l'angelo e Maria?"
+  a: "Moltissimo: Gabriele sfiora un lembo dell'abito di Maria."
+deep: "La scena è vista da molto vicino e quasi nulla indica dove si svolga. Maria sta su un rialzo che di solito separa il quadro dallo spazio del fedele, ma qui è quasi inghiottito dall'ombra: per Grazioli chi guarda sembra invitato a entrare nel quadro."
 image_subjects:
   - en:Annunciation (Artemisia Gentileschi)
   - it:Artemisia Gentileschi
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.225Z
 ---
 
-# Nell'Annunciazione di Artemisia l'angelo sfiora quasi la Vergine
+# Nell'Annunciazione di Artemisia l'angelo quasi tocca Maria
 
-In molte Annunciazioni l'angelo e Maria sono separati da una colonna, una finestra, una grata, oppure abitano due spazi diversi. Luigi Grazioli osserva che nell'Annunciazione di Artemisia Gentileschi, dipinta a Napoli, questa distanza è ridotta al minimo. Gabriele è inginocchiato di fronte a Maria e con un lembo dell'abito di lei quasi si tocca. Lo spazio intermedio che lo storico dell'arte Daniel Arasse chiama «intervallo sacro» (la distanza tra il divino e l'umano) qui è quasi cancellato. ==La scena è costruita sulla vicinanza, non sulla separazione.==
+In molte Annunciazioni l'angelo e Maria sono separati da una colonna, una finestra o una grata, oppure stanno in due spazi o in due pannelli diversi. Luigi Grazioli osserva che nell'Annunciazione dipinta da Artemisia Gentileschi a Napoli, attorno al 1630, Gabriele è inginocchiato davanti a Maria e sfiora un lembo del suo abito. ==Lo spazio tra i due, che lo storico dell'arte Daniel Arasse chiama «intervallo sacro», qui è ridotto al minimo.== Altrove quell'intervallo è riempito da vetrate, vasi di gigli o porticati in prospettiva.

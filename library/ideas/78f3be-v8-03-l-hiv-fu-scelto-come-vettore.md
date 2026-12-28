@@ -2,7 +2,7 @@
 id: 78f3be-v8-03-l-hiv-fu-scelto-come-vettore
 lang: it
 kind: storia
-context: Luigi Naldini all'Istituto Salk di San Diego
+context: "Luigi Naldini, l'HIV come vettore di geni"
 topics:
   - biologia
 subtopics:
@@ -17,9 +17,9 @@ source:
 anchor: capace di entrare nelle cellule umane con alta efficienza, e per di più senza che la cellula dovesse dividersi
 anchor_check: exact
 quiz:
-  q: Perché Luigi Naldini, a San Diego, pensò di trasformare l'HIV in vettore di geni invece di usare i retrovirus murini?
-  a: Perché l'HIV entra nelle cellule umane con efficienza molto più alta dei retrovirus murini, e anche senza che la cellula si divida.
-deep: Il progetto consisteva nel privare il virus di tutto ciò che lo rendeva capace di moltiplicarsi, tenendo solo la sua abilità di entrare nelle cellule umane, per usarlo come corriere di geni sani. Naldini ricorda che l'HIV era diventato da pochi anni l'agente di una drammatica epidemia. Dai laboratori milanesi di SR-Tiget, che dirige, sono poi uscite terapie per ADA-SCID, leucodistrofia metacromatica e sindrome di Wiskott-Aldrich, malattie rare.
+  q: "Perché l'HIV sembrò un buon corriere di geni?"
+  a: "Perché entra nelle cellule umane con alta efficienza, anche se non si stanno dividendo."
+deep: "Il virus così modificato compie un solo ciclo di infezione: non avendo più le istruzioni per fare altri virus, si esaurisce e lascia nella cellula il gene terapeutico. L'idea nacque discutendo con il laboratorio che studiava l'HIV, un piano sopra quello in cui lavorava Naldini."
 image_subjects:
   - it:HIV
   - it:Istituto Salk
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.044Z
 ---
 
-# L'HIV fu scelto come vettore perché entra bene nelle cellule
+# L'HIV fu scelto come corriere di geni perché entra bene nelle cellule umane
 
-A metà degli anni Novanta, all'Istituto Salk di San Diego, Luigi Naldini incontrò i vettori costruiti su retrovirus murini (di topo), che nelle cellule umane erano relativamente poco efficienti. L'HIV, invece, entra nelle cellule umane con alta efficienza e anche senza che la cellula debba dividersi. Dalla discussione con il laboratorio che studiava il virus, un piano più in alto, nacque l'idea: se si fosse riusciti a ==addomesticare l'HIV==, conservandone la capacità di infettare le cellule umane, molto superiore a quella dei virus murini, si sarebbe ottenuto un veicolo di terapia genica molto più efficace.
+Nella terapia genica un virus privato delle istruzioni per moltiplicarsi fa da corriere: porta nelle cellule malate una copia funzionante di un gene. A metà degli anni Novanta, all'Istituto Salk di San Diego, questi vettori si costruivano con retrovirus di topo, relativamente poco efficienti nelle cellule umane. L'HIV, anch'esso un retrovirus, entra invece nelle cellule umane con alta efficienza, anche quando non si stanno dividendo. ==Da qui nacque l'idea, racconta Luigi Naldini, di addomesticare l'HIV: togliergli la capacità di moltiplicarsi e tenere quella di entrare nelle cellule.==

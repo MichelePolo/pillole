@@ -19,9 +19,9 @@ source:
 anchor: Per quanto comuni nel mondo dei viventi, fino a oggi nessuno aveva mai individuato in natura fosfoesteri formatisi in assenza di processi biologici.
 anchor_check: exact
 quiz:
-  q: Che cosa ha mostrato il gruppo di Hirakawa sui fosfoesteri trovati nei campioni dell'asteroide Bennu?
-  a: Che composti con lo stesso tipo di legame fosforo-ossigeno-carbonio presente nel Dna possono formarsi senza processi biologici, e in laboratorio l'evaporazione li produce.
-deep: Lo studio, pubblicato su Nature, non dimostra che questi composti siano all'origine del Dna. Mostra che un legame tipico della biochimica può formarsi in modo abiotico, cioè senza organismi viventi, e che l'evaporazione riprodotta in laboratorio basta a ottenere uno dei due composti trovati sull'asteroide.
+  q: "Perché i fosfoesteri trovati nei campioni di Bennu sono una novità?"
+  a: "Perché si sono formati senza processi biologici."
+deep: "Secondo gli studi, i composti si sarebbero formati nelle acque salate del corpo celeste da cui è nato Bennu: evaporando, l'acqua concentrava le sostanze disciolte, come in una salina. Negli stessi campioni ci sono anche la catena di tre gruppi fosfato, l'adenina e il ribosio, cioè tutti gli ingredienti dell'Atp, la molecola con cui le cellule immagazzinano e usano l'energia, anche se non si sa se si siano mai combinati."
 image_subjects:
   - it:DNA
   - en:101955 Bennu
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2026-12-26T02:20:16.050Z
 ---
 
-# Legami simili a quelli del Dna si formano senza vita
+# Nei campioni di Bennu c'è un legame tipico del Dna, formato senza la vita
 
-Lungo i filamenti della doppia elica del Dna, zuccheri e gruppi fosfato sono tenuti insieme da legami in cui un atomo di ossigeno fa da ponte tra uno di carbonio e uno di fosforo. Questo legame caratterizza i fosfoesteri (esteri dell'acido fosforico, formati con un alcol), composti organici comuni nei viventi. Il gruppo di Yuta Hirakawa ha trovato nei campioni di Bennu due fosfoesteri semplici, i fosfati metilici ed etilici: finora nessuno aveva individuato in natura fosfoesteri formati senza processi biologici. In laboratorio, facendo evaporare una soluzione acquosa di fosfati inorganici e metanolo (il più semplice degli alcoli), i ricercatori hanno ottenuto proprio i fosfati metilici.
+Nel Dna zuccheri e gruppi fosfato sono uniti da legami in cui un atomo di ossigeno fa da ponte tra uno di carbonio e uno di fosforo: è il legame dei fosfoesteri, composti comuni negli esseri viventi. Il gruppo di Yuta Hirakawa ne ha trovati due semplici, i fosfati metilici ed etilici, nei campioni dell'asteroide Bennu portati a Terra dalla sonda Osiris-Rex della Nasa. ==Finora nessuno aveva mai trovato in natura fosfoesteri formati senza processi biologici.== In laboratorio, facendo evaporare una soluzione d'acqua con fosfati inorganici e metanolo, il più semplice degli alcoli, i ricercatori hanno ottenuto proprio i fosfati metilici.

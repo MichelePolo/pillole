@@ -4,8 +4,8 @@ lang: it
 kind: dato
 context: La pellagra, da Goldberger alla niacina
 topics:
-  - storia
   - biologia
+  - storia
 subtopics:
   - storia-della-scienza
   - genetica
@@ -19,9 +19,9 @@ source:
 anchor: Negli Stati Uniti il medico del servizio sanitario pubblico Joseph Goldberger tra gli anni dieci e venti del Novecento dimostrò che la pellagra nasceva dalla dieta e non da un contagio.
 anchor_check: exact
 quiz:
-  q: Che cosa dimostrò Joseph Goldberger sulla pellagra?
-  a: Che la pellagra deriva da una dieta povera, basata quasi solo su mais, e non da un contagio.
-deep: "In Italia nel 1881 si stimavano circa 150.000 malati tra Veneto e Lombardia, e i casi più gravi finivano nei manicomi veneziani di San Servolo e San Clemente. La risposta più diffusa alla fame fu partire: nell'ultimo quarto dell'Ottocento lasciarono il Veneto quasi due milioni di persone."
+  q: "Che cosa dimostrò Joseph Goldberger sulla causa della pellagra?"
+  a: "Che nasceva dalla dieta e non da un contagio."
+deep: "L'Italia la conobbe bene: nell'Ottocento la regione più colpita era il Veneto, dove la polenta era il cibo di ogni giorno di braccianti e piccoli contadini. Nel 1881 si stimavano circa 150.000 malati tra Veneto e Lombardia, e i casi più gravi finivano nei manicomi veneziani di San Servolo e San Clemente."
 image_subjects:
   - it:Joseph Goldberger
   - en:Joseph Goldberger
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.205Z
 ---
 
-# La pellagra nasce da una dieta povera, non dal contagio
+# La pellagra viene dalla dieta, non dal contagio
 
-La pellagra è una malattia della povertà dovuta alla carenza di niacina (vitamina B3) in una dieta fatta quasi solo di mais: provoca lesioni della pelle, disturbi intestinali e, nei casi più gravi, demenza. Il medico del servizio sanitario pubblico americano Joseph Goldberger dimostrò, tra gli anni dieci e venti del Novecento, che nasceva dalla dieta e non da un contagio. Il fattore mancante, la niacina, fu identificato solo nel 1937. ==Informazioni sulla corretta alimentazione e interventi contro povertà e disoccupazione ridussero il rischio.== Anche l'Italia la conobbe nell'Ottocento, soprattutto in Veneto, dove la polenta era il cibo di ogni giorno.
+La pellagra è una malattia della povertà, legata a una dieta fatta quasi solo di mais: provoca lesioni della pelle, disturbi intestinali e, nei casi più gravi, demenza. ==Tra gli anni dieci e venti del Novecento il medico del servizio sanitario pubblico statunitense Joseph Goldberger dimostrò che nasceva dalla dieta e non da un contagio.== Il fattore mancante, la niacina (vitamina B3), fu identificato solo nel 1937. Negli anni seguenti le informazioni sulla corretta alimentazione e gli interventi contro povertà e disoccupazione ridussero il rischio della malattia.

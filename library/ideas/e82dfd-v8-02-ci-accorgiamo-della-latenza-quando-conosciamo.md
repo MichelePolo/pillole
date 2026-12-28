@@ -2,7 +2,7 @@
 id: e82dfd-v8-02-ci-accorgiamo-della-latenza-quando-conosciamo
 lang: it
 kind: concetto
-context: "Tablet e visori VR: soglie di latenza"
+context: "Dan Luu, la latenza che non notiamo"
 topics:
   - psicologia
   - tecnologia
@@ -13,35 +13,24 @@ source:
   id: e82dfd989ec5
   lang: en
   title: Terminal latency
+  author: "Dan Luu"
   site: danluu.com
   url: https://danluu.com/term-latency/
 anchor: But input-to-display latency is so bad for every application that most people just expect terrible latency.
 anchor_check: exact
 quiz:
-  q: Nella teoria di Dan Luu, perché la latenza di stilo e visori VR dà più fastidio di quella di tastiera e mouse?
-  a: Perché per tablet e VR esiste un riferimento a latenza minima (carta e penna, girare la testa), mentre le applicazioni sono tutte lente e ci si abitua a ritardi alti.
-deep: "Luu scarta l'ipotesi che tastiera e mouse siano diversi dal tablet in modo da rendere la latenza meno percepibile. La trova poco plausibile: quando usa un terminale remoto che aggiunge decine di millisecondi, la scrittura gli sembra palesemente lenta. Aggiunge che nei test A/B (confronti tra due versioni) sulla latenza aggiuntiva le persone la notano, anche negli intervalli di cui parla l'articolo."
+  q: "Secondo Dan Luu, perché notiamo il ritardo di tablet e visori più di quello di tastiera e mouse?"
+  a: "Perché per tablet e visori conosciamo un paragone quasi istantaneo, come la penna sulla carta."
+deep: "Luu scarta l'idea che tastiera e mouse siano diversi per natura: quando usa un terminale remoto che aggiunge decine di millisecondi, scrivere gli sembra chiaramente lento. E nei confronti diretti con e senza ritardo aggiunto, le persone notano differenze di questa grandezza."
 image_subjects:
   - en:Virtual reality headset
   - en:Tablet computer
-image:
-  key: 3e112facf9d18011a616d5d2.webp
-  w: 800
-  h: 533
-  credit: Collision Conf
-  license: CC BY 2.0
-  page: https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR5_3671_(53804364983).jpg
-  article: en:Virtual reality headset
-  subject: Visore per realtà virtuale
-  focus:
-    x: 0.43
-    y: 0.31
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.231Z
 ---
 
-# Ci accorgiamo della latenza quando conosciamo l'alternativa
+# Notiamo i ritardi solo se conosciamo qualcosa di più rapido
 
-Nella demo di Microsoft Research del 2012, un dispositivo simulava latenze arbitrarie su un tablet: a 100 ms, tipica dei tablet di consumo, l'esperienza è pessima; a 10 ms il ritardo si nota ma è accettabile; sotto 1 ms è buona come carta e penna. Con i visori VR (caschi per la realtà virtuale) 20 ms vanno bene, 50 ms sembrano lenti e 150 ms sono insopportabili. Dan Luu spiega perché non ci si lamenta altrettanto di tastiera e mouse: per tablet e VR conosciamo un riferimento a bassissima latenza, cioè la penna su carta e il girare la testa senza visore. Con le applicazioni, invece, quasi tutte hanno latenza alta, e ci aspettiamo quindi ritardi pessimi.
+In una dimostrazione di Microsoft Research del 2012, su un tablet un ritardo di 100 millisecondi tra il gesto e la risposta dello schermo, valore tipico dei tablet comuni, rendeva l'esperienza pessima; sotto un millisecondo era buona come carta e penna. Con i visori per la realtà virtuale, 20 millisecondi vanno bene e 150 sono insopportabili. Della lentezza di tastiera e mouse invece ci si lamenta di rado, benché nei giochi su computer normali si misurino di solito circa 100 millisecondi. ==Per Dan Luu la differenza è che per tablet e visori conosciamo un paragone quasi istantaneo, la penna sulla carta e la testa che gira senza visore.== Al computer, invece, tutte le applicazioni sono lente e ci siamo abituati ad aspettarci ritardi.

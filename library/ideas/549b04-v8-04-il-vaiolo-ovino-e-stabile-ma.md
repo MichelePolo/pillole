@@ -2,7 +2,7 @@
 id: 549b04-v8-04-il-vaiolo-ovino-e-stabile-ma
 lang: it
 kind: concetto
-context: Il virus del vaiolo ovino a confronto con quello umano
+context: "Vaiolo ovino e vaiolo umano"
 topics:
   - biologia
 subtopics:
@@ -18,30 +18,19 @@ source:
 anchor: i nove geni inattivi nei virus attuali lo sono già nel genoma più antico (3.700 anni fa) e da allora non se ne sono aggiunti altri.
 anchor_check: exact
 quiz:
-  q: Nel vaiolo ovino, in che senso il virus è stabile rispetto a quello umano, e perché questo non significa che non muti?
-  a: I geni inattivi sono gli stessi da 3.700 anni, segno di un adattamento alla pecora già compiuto, ma il genoma accumula comunque differenze nel tempo.
-warnings:
-  - occhiello di 10 parole (avviso oltre 8)
-deep: Dal confronto tra sequenze antiche e moderne il gruppo stima che i capripoxvirus (genere di virus; vaiolo ovino, vaiolo caprino e dermatite nodulare contagiosa dei bovini) si siano separati tra 11.500 e 3.700 anni fa, nei millenni dell'addomesticamento. L'intervallo è il più ampio tra quattro modelli testati. Senza genomi antichi di vaiolo caprino e dermatite nodulare, l'albero potrebbe essere rivisto.
+  q: "Che cosa è cambiato negli ultimi 3.700 anni nei geni inattivi del vaiolo ovino?"
+  a: "Niente: sono sempre gli stessi nove, e non se ne sono aggiunti altri."
+deep: "I genomi più antichi vengono da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, in centri dove si lavoravano i metalli e si allevavano molte pecore. Dal confronto tra sequenze antiche e moderne il gruppo stima che vaiolo ovino, vaiolo caprino e dermatite nodulare contagiosa dei bovini si siano separati tra 11.500 e 3.700 anni fa, nei millenni in cui i loro ospiti venivano addomesticati. Gli stessi autori avvertono che, senza genomi antichi degli altri due virus, questo albero potrebbe essere rivisto."
 image_subjects:
   - en:Variola virus
   - en:Vaccinia
   - it:Vaiolo
-image:
-  key: f218a279b19a41d15d09624a.webp
-  w: 800
-  h: 871
-  credit: "Content Providers(s): CDC/ Dr. Fred Murphy; Sylvia Whitfield"
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Smallpox_virus_virions_TEM_PHIL_1849.JPG
-  article: en:Variola virus
-  subject: Virus del vaiolo al microscopio elettronico
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.850Z
 ---
 
-# Il vaiolo ovino è stabile, ma non fermo
+# Il vaiolo ovino ha gli stessi geni inattivi da 3.700 anni, ma muta
 
-Nel vaiolo umano i genomi antichi e moderni mostrano una progressiva inattivazione di geni nel tempo. Nel vaiolo ovino no: i nove geni inattivi (geni che hanno smesso di funzionare) nei virus attuali lo sono già nel genoma più antico, di 3.700 anni fa, e da allora non se ne sono aggiunti altri. Il gruppo di ricerca dello University College Dublin legge il dato come segno che l'adattamento alla pecora fosse già compiuto circa 4.000 anni fa. Stabile però non vuol dire fermo: ==i genomi accumulano comunque differenze con un chiaro segnale temporale==, quindi il virus continua a mutare.
+Nel vaiolo umano il confronto tra genomi antichi e moderni mostra che, col tempo, sempre più geni smettono di funzionare. Nel vaiolo ovino, malattia delle pecore, i nove geni inattivi dei virus attuali lo sono già nel genoma più antico, di 3.700 anni fa, e da allora non se ne sono aggiunti altri. Il gruppo di ricerca dello University College Dublin vede in questo il segno che l'adattamento del virus alla pecora fosse già compiuto circa 4.000 anni fa. ==Stabile però non vuol dire fermo: i genomi del vaiolo ovino continuano ad accumulare differenze nel corso del tempo.==

@@ -18,9 +18,9 @@ source:
 anchor: He believed the collision of tragedy and banality in that moment had marked his music ever since
 anchor_check: exact
 quiz:
-  q: Quale ricordo d'infanzia raccontò Gustav Mahler a Freud, e che cosa ne ricavava per la sua musica?
-  a: Ricordava di aver sentito un organetto suonare un motivo popolare mentre fuggiva da una scena drammatica in casa, e credeva che l'incontro tra tragedia e banalità avesse segnato la sua musica.
-deep: "Il ricordo nasce in una famiglia segnata da lutti: Marie Herrmann, madre di Mahler, ebbe quattordici figli con Bernhard Mahler e solo sei arrivarono all'età adulta. Gustav, nato nel 1860, era il maggiore tra i sopravvissuti e, dopo la morte dei genitori nel 1889, si assunse la responsabilità dei quattro fratelli minori."
+  q: "Che cosa sentì Gustav Mahler in strada, da bambino, fuggendo da una scenata del padre?"
+  a: "Un organetto a manovella che suonava un motivo popolare."
+deep: "La madre, Marie Herrmann, ebbe con Bernhard quattordici figli, e solo sei arrivarono all'età adulta. Gustav, nato nel 1860, era il maggiore dei sopravvissuti: nel 1889, morti entrambi i genitori, si prese la responsabilità dei quattro fratelli più piccoli."
 image_subjects:
   - it:Gustav Mahler
   - en:Gustav Mahler
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.220Z
 ---
 
-# Per Mahler tragedia e banalità si incontrano nella sua musica
+# Mahler legava la sua musica all'urto tra tragedia e banalità
 
-Decenni dopo, Gustav Mahler raccontò a Sigmund Freud un ricordo d'infanzia: durante un grave scoppio d'ira del padre era scappato di casa e in strada aveva sentito un organetto a manovella (uno strumento meccanico da strada) suonare un motivo popolare. Il compositore era convinto che l'urto tra tragedia e banalità in quell'istante avesse segnato da allora la sua musica. ==Il dramma privato e la musica da strada si erano incontrati nello stesso momento.== Molti ascoltatori e storici hanno fatto propria questa lettura.
+Bernhard Mahler, padre di Gustav, era un uomo violento, che sfogava la sua rabbia su moglie e figli. Da adulto Gustav raccontò a Sigmund Freud un ricordo d'infanzia: fuggito di casa durante una scenata del padre, aveva sentito in strada un organetto a manovella suonare un motivo popolare. ==Mahler era convinto che quell'urto tra tragedia e banalità avesse segnato da allora la sua musica.== Molti ascoltatori e storici hanno fatto propria questa lettura.

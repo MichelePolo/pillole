@@ -17,28 +17,18 @@ source:
 anchor: è l’area di un triangolo rettangolo se e solo se l’equazione ha infinite soluzioni fatte di frazioni
 anchor_check: exact
 quiz:
-  q: Che cosa lega l'area di un triangolo rettangolo con lati interi o frazionari all'equazione y² = x³ − n²x?
-  a: Un numero intero n è l'area di un triangolo rettangolo di questo tipo se e solo se l'equazione ha infinite soluzioni fatte di frazioni.
-deep: "Il limite pratico è che la ricerca diretta non decide: se le soluzioni non si trovano, non si sa se non esistono o se non si è cercato abbastanza. Serve quindi un criterio diverso dalla ricerca, e la congettura di Birch e Swinnerton-Dyer (ipotesi di due matematici di Cambridge) ne propone uno, basato su una funzione associata alla curva."
+  q: "Quando un numero intero n è l'area di un triangolo rettangolo con lati interi o frazionari?"
+  a: "Quando l'equazione y² = x³ − n²x ha infinite soluzioni fatte di frazioni."
+deep: "Il criterio da solo non basta: se le soluzioni non si trovano, non si sa se non esistono o se non si è cercato abbastanza. All'inizio degli anni Sessanta Bryan Birch e Peter Swinnerton-Dyer, a Cambridge, congetturarono che le soluzioni sono infinite se e solo se una funzione associata alla curva, detta funzione L, vale zero quando la sua variabile s è uguale a 1: per i triangoli, n sarebbe un'area se e solo se quella funzione si annulla in s = 1."
 image_subjects:
   - it:Curva ellittica
   - it:Problema del millennio
-image:
-  key: 451e2716aec3a056c18a2588.webp
-  w: 800
-  h: 1123
-  credit: "Addition_on_cubic.jpg: Jean Brette derivative work: Beao"
-  license: CC BY 3.0
-  page: https://commons.wikimedia.org/wiki/File:Addition_on_cubic_(clean_version).svg
-  article: it:Curva ellittica
-  subject: Addizione su una curva cubica
-  bg: "#ffffff"
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-24T02:20:42.837Z
 ---
 
-# Le aree dei triangoli diventano soluzioni di una curva ellittica
+# Una curva ellittica dice quali interi sono aree di triangoli rettangoli
 
-Una domanda vecchia di mille anni chiede quali numeri interi possono essere l'area di un triangolo rettangolo con i lati interi o frazionari. Il 6 va bene, perché è l'area del triangolo di lati 3, 4 e 5; va bene anche il 5, con lati 3/2, 20/3 e 41/6; con 1, 2, 3 e 4 non c'è niente da fare. A ogni numero intero n si associa l'equazione y² = x³ − n²x, detta curva ellittica. ==Il numero n è l'area di un triangolo rettangolo se e solo se l'equazione ha infinite soluzioni fatte di frazioni.==
+Una domanda vecchia di mille anni chiede quali numeri interi possono essere l'area di un triangolo rettangolo con i lati interi o frazionari. Il 6 va bene, con i lati 3, 4 e 5, e anche il 5, con i lati 3/2, 20/3 e 41/6; con 1, 2, 3 e 4, invece, non c'è niente da fare. A ogni intero n si associa l'equazione y² = x³ − n²x, un esempio di curva ellittica. ==Il numero n è l'area di un triangolo rettangolo se e solo se l'equazione ha infinite soluzioni fatte di frazioni.==

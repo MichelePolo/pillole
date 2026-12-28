@@ -18,9 +18,9 @@ source:
 anchor: You could contact someone – let’s call them Bob – outside the room via gravitational signals by moving a mass between two positions
 anchor_check: exact
 quiz:
-  q: Nello schema di comunicazione gravitazionale di Matthew Davis, come si trasmettono gli 0 e gli 1?
-  a: "Spostando una massa tra due posizioni dentro la stanza: ciascuna posizione corrisponde a un bit e produce un diverso campo gravitazionale all'esterno."
-deep: "Un gravimetro è uno strumento che misura l'accelerazione di gravità, per esempio con una massa appesa a una molla. Gli strumenti standard bastano per questa soglia, ma esistono sensori più sensibili: gravimetri superconduttori, interferometria con atomi freddi (misura le interferenze tra onde di atomi), nanosfere sospese otticamente e dispositivi microelettromeccanici. Gli autori dicono che con questi il segnale sarebbe rilevato ancora meglio."
+  q: "Nello schema di comunicazione di Matthew Davis, come si trasmettono gli 0 e gli 1?"
+  a: "Spostando una massa tra due posizioni."
+deep: "Il prezzo è la lentezza: nell'esperimento il messaggio ha coperto 70 centimetri al ritmo di un bit al minuto, anche per colpa di un ascensore degli anni Cinquanta. Davis pensa a messaggi brevi su distanze corte, per esempio da strutture protette o da bunker nucleari sigillati."
 image_subjects:
   - en:Gravimeter
   - en:University of Queensland
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-27T02:20:21.237Z
 ---
 
-# Spostare una massa permette di trasmettere bit
+# Un messaggio fatto di gravità è quasi impossibile da bloccare
 
-Il gruppo di Matthew Davis, all'Università del Queensland, propone di comunicare attraverso una barriera impenetrabile a luce, suoni e calore usando la gravità. Chi sta dentro una stanza schermata sposta una massa tra due posizioni, che corrispondono ai valori 0 e 1 del codice binario. Lo spostamento cambia il campo gravitazionale locale nel punto in cui si trova il ricevente, all'esterno, e il cambiamento si può misurare. Un calcolo dei ricercatori: spostare una massa di 100 kg da uno a due metri dentro la stanza varia l'accelerazione di gravità fuori di circa 5 nm/s², sopra la soglia di 1 nm/s² dei gravimetri commerciali. ==Il segnale è un cambiamento del campo gravitazionale, che nessuna schermatura ferma.==
+Matthew Davis e colleghi dell'Università del Queensland si sono chiesti come comunicare da una stanza perfettamente schermata, da cui non escono né luce né suoni né calore. Chi sta dentro sposta una massa tra due posizioni, che valgono 0 e 1: ogni spostamento cambia la gravità nel punto in cui si trova chi riceve, fuori dalla stanza, e un gravimetro, lo strumento che misura l'accelerazione di gravità, lo registra. Per provarlo hanno mosso il contrappeso da 1,8 tonnellate di un ascensore e, oltre un muro di mattoni, hanno ricevuto la parola «gravity». ==A differenza della luce e delle onde radio, che un involucro di metallo può fermare del tutto, il segnale gravitazionale è quasi impossibile da bloccare.==
