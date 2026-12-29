@@ -17,9 +17,9 @@ source:
 anchor: But, alas this latest calculation is in excellent agreement with measurements.
 anchor_check: exact
 quiz:
-  q: Che cosa ha mostrato il calcolo del momento magnetico del muone con QCD su reticolo fatto da Szabo e colleghi?
-  a: Che la previsione teorica concorda con le misure, quindi la discrepanza che suggeriva nuova fisica è sparita.
-deep: Un disaccordo tra teoria e misura apre la possibilità di particelle o forze ancora ignote; un accordo, come in questo caso, lascia il Modello Standard senza crepe su questo punto. Calcoli accurati dei parametri sono essenziali nella fisica delle particelle, ma possono essere molto difficili, proprio per i contributi della QCD.
+  q: "Che cosa ha mostrato il calcolo di Kalman Szabo e colleghi sul momento magnetico del muone?"
+  a: "Che la teoria è in ottimo accordo con le misure."
+deep: "Hamish Johnston lo cita come esempio di un problema generale: la fisica delle particelle cerca di spingersi oltre i confini del Modello Standard, e per farlo servono calcoli accurati, che a volte sono molto difficili."
 image_subjects:
   - en:Muon g-2
   - it:Muone
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-28T02:19:26.598Z
 ---
 
-# Il calcolo più preciso chiude l'anomalia del muone
+# Sul muone il calcolo più preciso concorda con le misure
 
-Il momento magnetico (l'intensità del suo magnetismo intrinseco) del muone, particella simile all'elettrone ma più pesante, ha a lungo resistito ai calcoli perché dipende dalla cromodinamica quantistica (QCD), la teoria della forza forte. Per oltre mezzo secolo le misure non sono coincise con le previsioni teoriche, e questo faceva sperare in fisica nuova oltre il Modello Standard, la teoria attuale delle particelle. Kalman Szabo, della Penn State University, e colleghi hanno unito la QCD su reticolo, una tecnica di calcolo numerico, a dati sperimentali, ottenendo il calcolo più preciso finora. ==Il risultato è in ottimo accordo con le misure==: la discrepanza non c'è più.
+Per anni le misure del momento magnetico del muone, cioè dell'intensità del suo magnetismo, non hanno coinciso con le previsioni teoriche. Il muone è una particella simile all'elettrone ma più pesante, e la discrepanza faceva sperare in una fisica nuova, oltre il Modello Standard, la teoria delle particelle note. Il calcolo è difficile perché dipende dalla cromodinamica quantistica (QCD), la teoria della forza che lega i quark. Kalman Szabo, della Penn State University, e colleghi hanno unito una tecnica di calcolo, la QCD su reticolo, a dati sperimentali e hanno ottenuto il calcolo più preciso finora. ==Il risultato è in ottimo accordo con le misure: la discrepanza che faceva sperare in una fisica nuova non c'è più.==

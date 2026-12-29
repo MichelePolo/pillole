@@ -17,27 +17,18 @@ source:
 anchor: un indicatore che quantifica il numero medio di passaggi concessi agli avversari per ogni intervento difensivo
 anchor_check: exact
 quiz:
-  q: Come si interpreta il PPDA (Passes Per Defensive Action) di una squadra di calcio?
-  a: "È il numero medio di passaggi concessi agli avversari per ogni azione difensiva: più è basso, più è intenso il pressing."
-deep: Nei dati di Marco Menale sulla Serie A 2026-27 guida il Frosinone con 9,1, seguito da Roma (10,2) e Como (11). Dopo 16 giornate il PPDA medio è 12,30 in Premier League e 13,51 in Serie A, quindi il campionato inglese resta quello con più pressing. Il testo precisa che il legame tra valore basso e pressione alta vale solo generalmente.
+  q: "Che cosa conta il PPDA per ogni azione difensiva di una squadra?"
+  a: "I passaggi concessi in media agli avversari."
+deep: "Allo stesso punto della stagione il PPDA medio era 12,30 in Premier League e 13,51 in Serie A, quindi il campionato inglese restava quello con più pressing. Con il suo 9,1 il Frosinone sarebbe stato secondo anche in Inghilterra, dietro il Brighton."
 image_subjects:
   - en:Gegenpressing
   - it:Calcio
-image:
-  key: 8a7a2e2154a3242fd1c63d4e.webp
-  w: 800
-  h: 1141
-  credit: Danielsltt
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Soccer_thirds.png
-  article: en:Association football tactics
-  subject: Tre zone di un campo da calcio
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-28T02:19:26.589Z
 ---
 
-# Il PPDA misura quanto una squadra pressa
+# Il PPDA misura il pressing contando i passaggi concessi
 
-Il PPDA (Passes Per Defensive Action) è un indicatore che quantifica quanti passaggi in media una squadra concede agli avversari per ogni azione difensiva, come un contrasto o un intercetto, fuori dal proprio terzo difensivo. Il valore va letto al contrario: ==più è basso, maggiore è in genere l'intensità della pressione sugli avversari==. Una squadra che interviene presto lascia all'avversario pochi passaggi prima di recuperare la palla, mentre una che aspetta nella propria metà campo ne concede molti.
+Il PPDA (Passes Per Defensive Action, passaggi per azione difensiva) è un indicatore usato nel calcio per misurare l'intensità del pressing. Conta quanti passaggi, in media, una squadra lascia fare agli avversari per ogni suo intervento difensivo, come un contrasto o un intercetto, fuori dal proprio terzo difensivo, cioè dalla fascia di campo più vicina alla propria porta. ==Il valore si legge al contrario: più è basso, più la pressione sugli avversari è, in genere, intensa.== Secondo i dati Opta Analyst commentati da Marco Menale, alla pausa natalizia della Serie A 2026-27 il valore più basso era quello del Frosinone, 9,1.

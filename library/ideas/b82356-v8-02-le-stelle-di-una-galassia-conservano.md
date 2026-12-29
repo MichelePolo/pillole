@@ -17,9 +17,9 @@ source:
 anchor: The 3D shell-like arrangement of the stars is like fossil remnants telling of a galaxy merger that began around 3 billion years ago.
 anchor_check: exact
 quiz:
-  q: Che cosa raccontano gli anelli e i gusci di stelle di Fornax A osservati dal telescopio Roman?
-  a: Sono come resti fossili di una fusione tra galassie iniziata circa 3 miliardi di anni fa.
-deep: Nell'immagine compare anche la galassia a spirale NGC 1317, poco a destra del centro. La lettura delle strutture come tracce di una fusione viene dalla descrizione dell'articolo, che parla di gusci stellari simili a fossili. Lo zoom di Roman mostra che quelle strisce diffuse non sono nebbia, ma insiemi di stelle distinte.
+  q: "Che cosa raccontano i gusci di stelle di Fornax A ripresi dal telescopio Roman?"
+  a: "Una fusione tra galassie cominciata circa 3 miliardi di anni fa."
+deep: "Nell'immagine di Roman compare anche, accanto a Fornax A, la galassia a spirale NGC 1317. Roman, lanciato il 30 agosto 2026, osserva il cielo dal secondo punto di Lagrange del sistema Sole-Terra, chiamato L2."
 image_subjects:
   - it:NGC 1316
   - en:NGC 1316
@@ -40,6 +40,6 @@ model: claude-sonnet-5-5
 created: 2026-12-28T02:19:26.603Z
 ---
 
-# Le stelle di una galassia conservano traccia delle fusioni
+# Fornax A conserva i resti di una fusione tra galassie
 
-NGC 1316, detta Fornax A, è una galassia lenticolare (con disco ma senza bracci a spirale) a circa 65 milioni di anni luce. Nelle immagini di Roman (il telescopio spaziale NASA) i suoi anelli concentrici e le sottili strisce di luce si rivelano composti da innumerevoli stelle singole. Questa disposizione tridimensionale a gusci è paragonabile a un resto fossile: racconta una fusione tra galassie iniziata circa 3 miliardi di anni fa. ==La struttura attuale di una galassia conserva la memoria== degli scontri che l'hanno formata, e solo una risoluzione sufficiente permette di leggerla.
+NGC 1316, detta Fornax A, è una galassia lenticolare, cioè con un disco ma senza bracci a spirale, a circa 65 milioni di anni luce da noi. Le prime immagini del telescopio spaziale Nancy Grace Roman della NASA mostrano che i suoi anelli concentrici e le deboli strisce di luce sono fatti di innumerevoli stelle singole. ==Queste stelle sono disposte in gusci tridimensionali, simili a resti fossili di una fusione tra galassie cominciata circa 3 miliardi di anni fa.==

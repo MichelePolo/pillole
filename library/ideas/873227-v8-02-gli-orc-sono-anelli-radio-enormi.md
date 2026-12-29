@@ -17,9 +17,9 @@ source:
 anchor: Gli Orc extragalattici sono strutture colossali, molto più estese delle stesse galassie che li ospitano, la cui origine è ancora oggetto di intenso dibattito scientifico
 anchor_check: exact
 quiz:
-  q: Che cosa sono gli odd radio circle e che cosa si sa della loro origine?
-  a: Sono giganteschi anelli di emissione radio, più estesi delle galassie che li ospitano; la loro origine è dibattuta (fusione di buchi neri, scontro tra galassie o venti galattici).
-deep: G266.18−1.15 era già stato catalogato tra 164 oggetti a forma di anello individuati nel piano galattico con i dati di MeerKat (radiotelescopio in Sudafrica), ma la sua natura era rimasta sconosciuta. Solo la nuova ricerca lo identifica come candidato Orc. Un campione così piccolo di esemplari confermati rende difficile distinguere tra i diversi meccanismi proposti.
+  q: "Che cosa si sa dell'origine degli odd radio circle?"
+  a: "È ancora dibattuta: fusione di buchi neri supermassicci, scontri tra galassie o venti galattici."
+deep: "G266.18−1.15 sembra immerso in Vela Jr, un resto di supernova della Via Lattea, ma secondo Filomena Bufano, prima autrice dello studio, la coincidenza è con ogni probabilità solo un effetto di prospettiva. Al centro dell'anello potrebbe esserci una galassia lontanissima con un nucleo galattico attivo, cioè un centro molto luminoso, nascosto dalle polveri; la conferma attende osservazioni spettroscopiche nell'ottico e nell'infrarosso."
 image_subjects:
   - en:Odd radio circle
   - en:Radio astronomy
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-29T02:20:21.555Z
 ---
 
-# Gli Orc sono anelli radio enormi di origine incerta
+# Gli Orc sono anelli radio giganteschi di origine ancora incerta
 
-Gli odd radio circle (Orc) sono anelli giganteschi di emissione radio, scoperti solo negli ultimi anni: ne sono stati confermati meno di dieci in tutto l'universo. Gli Orc extragalattici (che si trovano fuori dalla Via Lattea) sono molto più estesi delle galassie che li ospitano, e la loro origine è ancora oggetto di intenso dibattito scientifico. Le ipotesi sono tre: onde d'urto (fronti di compressione violenta che si propagano nel gas) generate dalla fusione di buchi neri supermassicci, lo scontro tra galassie oppure potenti venti galattici. ==Nessuna di queste spiegazioni è per ora stabilita.==
+Gli odd radio circle (Orc, «strani cerchi radio») sono anelli giganteschi di emissione radio scoperti solo negli ultimi anni: se ne contano meno di dieci confermati in tutto l'universo. Quelli extragalattici, cioè fuori dalla Via Lattea, sono molto più estesi delle galassie che li ospitano. ==Sulla loro origine non c'è accordo: potrebbero nascere da onde d'urto prodotte dalla fusione di buchi neri supermassicci, dallo scontro tra galassie o da potenti venti galattici.== Un nuovo candidato, G266.18−1.15, studiato da un gruppo guidato dall'Inaf, ha uno spettro radio insolitamente piatto: la sua luminosità cambia poco al variare della frequenza.

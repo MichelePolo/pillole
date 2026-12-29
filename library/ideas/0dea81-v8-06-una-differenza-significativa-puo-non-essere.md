@@ -2,7 +2,7 @@
 id: 0dea81-v8-06-una-differenza-significativa-puo-non-essere
 lang: it
 kind: concetto
-context: Dan Luu, i problemi degli studi su mouse e tastiera
+context: "Dan Luu, gli studi su mouse e tastiera"
 topics:
   - matematica
   - tecnologia
@@ -13,16 +13,15 @@ source:
   id: 0dea81117fa7
   lang: en
   title: The widely cited studies on mouse vs. keyboard efficiency are completely bogus
+  author: "Dan Luu"
   site: danluu.com
   url: https://danluu.com/keyboard-v-mouse/
 anchor: without providing enough information to tell if the results are actually significant or merely statistically significant
 anchor_check: exact
 quiz:
-  q: Nell'analisi di Dan Luu su tastiera e mouse, perché una differenza del 16,3 per cento nello scorrimento può non essere rilevante?
-  a: "Perché corrisponde a soli 0,08 secondi: può essere statisticamente significativa ripetendo la prova, ma è troppo piccola per avere importanza pratica."
-deep: Luu pensa che, ripetendo la misura abbastanza volte, otterrebbe una differenza statisticamente significativa anche tra 0,49 e 0,57 secondi. Per questo diffida degli studi che indicano solo una percentuale e un valore p, e di quelli che dichiarano guadagni di produttività complessiva del 20 per cento cambiando solo tipo di mouse, risultati che gli sembrano irragionevoli.
-warnings:
-  - occhiello di 10 parole (avviso oltre 8)
+  q: "Per Dan Luu, che cosa non basta a dire che una differenza tra mouse e tastiera conti davvero?"
+  a: "Che sia statisticamente significativa."
+deep: "Luu diffida anche degli studi che dichiarano grandi guadagni cambiando solo dispositivo, come un aumento del 20 per cento della produttività complessiva passando da un tipo di mouse a un altro. Altri difetti che trova sono l'età degli studi, alcuni della metà degli anni Ottanta, e la scelta di utenti inesperti."
 image_subjects:
   - it:Significatività statistica
   - en:Statistical significance
@@ -33,6 +32,6 @@ model: claude-sonnet-5-5
 created: 2026-12-28T02:19:26.608Z
 ---
 
-# Una differenza significativa può non essere importante
+# Una differenza statisticamente significativa può non avere importanza pratica
 
-Dan Luu rileva che molti studi sui dispositivi di input riportano un miglioramento, ad esempio del 7,8 per cento con p < 0,005, senza dare abbastanza informazioni per distinguere un risultato significativo nella pratica da uno solo statisticamente significativo. La significatività statistica dice che una differenza difficilmente è dovuta al caso, non che sia abbastanza grande da contare. Lo mostra con il proprio scorrimento di 4 pagine: 0,49 secondi con la tastiera e 0,57 con il mouse. La differenza, 0,08 secondi, si potrebbe presentare come un miglioramento del 16,3 per cento, ma non ha rilevanza pratica.
+Molti studi sui dispositivi di input riportano un miglioramento in percentuale, per esempio del 7,8 per cento, e lo dicono statisticamente significativo, senza dare abbastanza dati per capire se la differenza conti nella pratica. Dan Luu lo mostra con una propria misura: per scorrere quattro pagine impiega 0,49 secondi con la tastiera e 0,57 con il mouse. Ripetendo la prova abbastanza volte, sospetta, potrebbe ottenere un risultato statisticamente significativo, cioè difficilmente dovuto al caso. ==Ma la differenza è di 0,08 secondi: si potrebbe presentare come un miglioramento del 16,3 per cento, eppure non ha alcuna importanza pratica.==

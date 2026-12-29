@@ -2,7 +2,7 @@
 id: 5c01d5-v8-04-nel-tunnel-chi-ascolta-e-anche
 lang: it
 kind: concetto
-context: Zvika Serper, il Tunnel e il teatro nō
+context: "Kurosawa, il Tunnel e il teatro nō"
 topics:
   - cinema
 subtopics:
@@ -18,9 +18,9 @@ source:
 anchor: Nel Tunnel l’analogia ha un risvolto atroce, giacché l’uomo che ascolta conosce il seguito della storia e ne è responsabile.
 anchor_check: exact
 quiz:
-  q: Nel Tunnel di Kurosawa, che cosa rende atroce il paragone tra il reduce e il waki del teatro nō?
-  a: Il waki ascolta una storia che lo lega a un luogo, mentre il reduce conosce già il seguito ed è responsabile della morte dei soldati che gli parlano.
-deep: Quando il comandante si accusa davanti ai suoi ragazzi, Kurosawa dà come controcampo, cioè come inquadratura di chi ascolta, un intero plotone schierato, senza fermarsi sul volto di nessuno. Subito dopo il reduce, con umanissima incongruenza, racconta le sofferenze della prigionia, come se i morti dovessero consolarlo di essere rimasto in vita.
+  q: "Nel Tunnel di Kurosawa, a quale personaggio del teatro nō è stato accostato il sognatore?"
+  a: "Al waki, spesso un viandante a cui un'apparizione racconta la sua storia."
+deep: "Più avanti il comandante si accusa davanti ai suoi uomini di averli mandati a morire. Come controcampo, cioè come inquadratura di chi ascolta, Kurosawa non mostra il volto di un soldato ma l'intero plotone schierato."
 image_subjects:
   - it:Teatro nō
   - it:Sogni (film 1990)
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-28T02:19:26.580Z
 ---
 
-# Nel Tunnel chi ascolta è anche il colpevole
+# Nel Tunnel di Kurosawa chi ascolta i caduti ne è responsabile
 
-Il critico Zvika Serper ha accostato la parte del sognatore, nel Tunnel di Kurosawa, a quella del waki nel teatro nō (teatro classico giapponese): il personaggio, spesso un viandante, a cui un'apparizione racconta la vicenda che la lega al luogo dell'incontro. Nel Tunnel, osserva Francesco Puma, l'analogia ha un risvolto atroce. Il reduce, che ascolta i soldati morti del suo plotone, conosce il seguito della storia e ne è responsabile, perché li ha mandati a morire. Per questo, quando dal fondo della galleria si sente avvicinarsi il passo del plotone, si teme per un attimo che i soldati siano venuti a chiedergliene ragione.
+Nel Tunnel, episodio di Sogni (1990) di Akira Kurosawa, un ufficiale tornato dalla guerra incontra all'uscita di una galleria i soldati del suo plotone, sterminato in combattimento. Zvika Serper ha accostato il sognatore al waki del teatro nō, il teatro classico giapponese: un personaggio, spesso un viandante, a cui un'apparizione racconta la vicenda che la lega al luogo dell'incontro. ==Secondo Francesco Puma, nel Tunnel l'analogia diventa atroce, perché chi ascolta conosce il seguito della storia e ne è responsabile.== Quando dal fondo della galleria si sente avvicinarsi il passo del plotone, si teme per un attimo che i soldati vengano a chiedergliene conto.

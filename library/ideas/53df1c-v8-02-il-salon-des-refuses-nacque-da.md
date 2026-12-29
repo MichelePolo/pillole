@@ -19,9 +19,9 @@ source:
 anchor: The Salon des Refusés saw more than one thousand visitors a day, marking the first time that so many works were placed together in opposition
 anchor_check: exact
 quiz:
-  q: Come nacque il Salon des Refusés del 1863 a Parigi?
-  a: Dopo che la giuria aveva respinto due terzi delle opere, gli esclusi protestarono e Napoleone III, per evitare altri guai, permise una mostra speciale in cui il pubblico poteva giudicare le opere rifiutate.
-deep: Il rifiuto aveva conseguenze pesanti. Poiché il Salon si teneva ogni due anni, gli artisti scartati restavano di fatto esiliati per due anni dalla scena artistica più prestigiosa di Parigi. Sul retro delle loro tele veniva inoltre impressa una R rossa, per «Refuse» (rifiutato), e questo ne ostacolava la vendita privata.
+  q: "Perché nel 1863 Napoleone III concesse una mostra delle opere respinte dal Salon di Parigi?"
+  a: "Per placare la protesta e il boicottaggio degli esclusi, mentre il suo governo si indeboliva."
+deep: "Il rifiuto aveva un costo: le opere respinte venivano marchiate sul retro con una R rossa, per «refusé» (rifiutato), e questo ne ostacolava la vendita privata. Tra gli esclusi esposti c'era anche Le Déjeuner sur l'herbe di Manet."
 image_subjects:
   - en:Salon des Refusés
   - it:Salon de Parigi
@@ -43,4 +43,4 @@ created: 2026-12-29T02:20:21.365Z
 
 # Il Salon des Refusés nacque da una protesta di artisti
 
-Nel 1863 la giuria del Salon di Parigi, la principale vetrina ufficiale dell'arte francese, rifiutò due terzi delle opere presentate. Gli artisti esclusi protestarono e boicottarono il Salon. Napoleone III (imperatore di Francia), che non voleva altri problemi mentre il suo governo si indeboliva, permise allora di allestire una mostra speciale con tutte le opere respinte, lasciando che fosse il pubblico a giudicarle. Il Salon des Refusés attirò più di mille visitatori al giorno. ==Fu la prima volta che tante opere vennero esposte insieme in aperta opposizione agli arbitri del gusto== dell'École des Beaux-Arts, la scuola d'arte che dettava i criteri ufficiali.
+Nel 1863 la giuria del Salon di Parigi, la grande esposizione ufficiale, respinse due terzi delle opere presentate. Gli artisti esclusi protestarono e boicottarono il Salon. Napoleone III, che non voleva altri problemi mentre il suo governo si indeboliva, concesse una mostra speciale con tutte le opere respinte e lasciò giudicare il pubblico. ==Con più di mille visitatori al giorno, il Salon des Refusés fu la prima volta in cui tante opere vennero esposte insieme contro gli arbitri del gusto dell'École des Beaux-Arts.==

@@ -17,9 +17,9 @@ source:
 anchor: As the atom’s momentum uncertainty decreased, the interference in the scattered photons faded away.
 anchor_check: exact
 quiz:
-  q: Nella versione con fenditura mobile dell'esperimento della doppia fenditura, perché Bohr sosteneva che misurare il rinculo distrugge l'interferenza?
-  a: Perché il rinculo rende il fotone entangled con la fenditura, e questo cancella la figura di interferenza.
-deep: La fenditura mobile è un singolo atomo di rubidio, trattenuto in una pinzetta ottica (un fascio laser focalizzato che intrappola l'atomo) e raffreddato allo stato fondamentale, quello di energia minima. Questa configurazione ha permesso a Yu-Chen Zhang, Jian-Wei Pan e colleghi di misurare direttamente il rinculo associato a un singolo fotone, portando in laboratorio un esperimento mentale vecchio di quasi un secolo.
+  q: "Nell'esperimento della fenditura mobile, chi aveva ragione tra Einstein e Bohr?"
+  a: "Bohr: l'interferenza svanisce."
+deep: "L'atomo, trattenuto da una pinzetta ottica (un fascio laser focalizzato) e raffreddato allo stato di energia minima, ha permesso a Yu-Chen Zhang, Jian-Wei Pan e colleghi di misurare direttamente il rinculo dovuto a un singolo fotone. Così un esperimento mentale vecchio di quasi un secolo è diventato un esperimento reale."
 image_subjects:
   - en:Bohr–Einstein debates
   - en:Double-slit experiment
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-29T02:20:21.496Z
 ---
 
-# Bohr aveva ragione sulla fenditura mobile di Einstein
+# Un esperimento ha dato ragione a Bohr sulla fenditura mobile
 
-Al congresso Solvay del 1927 Einstein propose una variante dell'esperimento della doppia fenditura in cui una fenditura non è fissa. Se il fotone le trasmette una spinta, cioè quantità di moto, misurare il rinculo rivelerebbe il cammino percorso senza osservare il fotone e quindi senza distruggere la figura di interferenza. Bohr obiettò che il rinculo avrebbe reso il fotone entangled (correlato in modo quantistico) con la fenditura, cancellando l'interferenza. Un gruppo dell'Università di Scienza e Tecnologia della Cina ha realizzato l'esperimento: ==al diminuire dell'incertezza sulla quantità di moto dell'atomo, l'interferenza dei fotoni diffusi è scomparsa==. Ha prevalso la posizione di Bohr.
+Al congresso Solvay del 1927 Einstein propose una variante dell'esperimento della doppia fenditura con una fenditura libera di muoversi. Se il fotone le dà una spinta, misurarne il rinculo rivelerebbe da che parte è passato senza osservarlo direttamente, e quindi senza cancellare la figura di interferenza. Bohr obiettò che il rinculo avrebbe reso il fotone entangled con la fenditura, cioè legato a essa in modo quantistico, e l'interferenza sarebbe svanita. Un gruppo dell'Università di Scienza e Tecnologia della Cina ha poi realizzato l'esperimento usando come fenditura un solo atomo di rubidio. ==Man mano che l'incertezza sulla quantità di moto dell'atomo diminuiva, l'interferenza svaniva: aveva ragione Bohr.==

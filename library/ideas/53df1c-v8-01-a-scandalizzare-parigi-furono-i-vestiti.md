@@ -18,9 +18,9 @@ source:
 anchor: What shocked Paris, and the art world at large, was that the male guests were dressed in contemporary attire.
 anchor_check: exact
 quiz:
-  q: Nel *Déjeuner sur l'herbe* di Manet, che cosa scandalizzò i parigini del 1863, dato che il nudo accanto a uomini vestiti c'era già in Tiziano?
-  a: Gli uomini indossavano abiti contemporanei, quindi la scena poteva sembrare ambientata nella vita quotidiana dei parigini e non in un mondo mitico.
-deep: "Il Salon del 1863 fu severissimo: respinse due terzi delle opere presentate. Gli esclusi erano tenuti fuori dal Salon per due anni, perché si teneva ogni due anni, e i loro quadri portavano sul retro una R rossa, per «Refuse», che ne complicava la vendita privata. Il dipinto di Manet fu poi mostrato al Salon des Refusés (mostra parallela delle opere respinte)."
+  q: "Che cosa sconvolse i parigini nel Déjeuner sur l'herbe, visto che il nudo accanto a uomini vestiti c'era già in Tiziano?"
+  a: "Che gli uomini indossassero abiti dell'epoca."
+deep: "Secondo Ledys Chemin, Manet non era un rivoluzionario e non voleva fondare un'arte nuova: si presentò molte volte al Salon e fu accettato solo in poche occasioni. Non espose mai alle mostre degli impressionisti, ma con la sua audacia aprì loro la strada."
 image_subjects:
   - it:Le Déjeuner sur l'herbe
   - en:Le Déjeuner sur l'herbe
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-29T02:20:21.360Z
 ---
 
-# A scandalizzare Parigi furono i vestiti degli uomini
+# Nel Déjeuner sur l'herbe scandalizzarono gli abiti moderni degli uomini
 
-Édouard Manet vide dei parigini fare il bagno nella Senna e pensò al *Concerto campestre* di Tiziano (pittore veneziano del Cinquecento), dove nudi femminili siedono accanto a uomini vestiti. Da qui nacque *Le Bain*, noto poi come *Le Déjeuner sur l'herbe* (Colazione sull'erba), presentato al Salon del 1863 (la grande esposizione ufficiale di Parigi), dove provocò scandalo. Eppure lo schema era già in Tiziano, e a un occhio moderno il nudo sembra poco offensivo. Ciò che sconvolse fu che i due uomini portassero abiti contemporanei. ==Vestiti come i parigini dell'epoca, rendevano la scena possibile nel giardino di casa.==
+Vedendo alcuni parigini fare il bagno nella Senna, Édouard Manet pensò al Concerto campestre di Tiziano, dove nudi femminili siedono accanto a uomini vestiti. Ne nacque Le Bain, poi noto come Le Déjeuner sur l'herbe (Colazione sull'erba): Manet lo presentò al Salon del 1863, la giuria lo respinse e, esposto al Salon des Refusés, suscitò uno scandalo. Lo schema però era già in Tiziano, e a un occhio moderno il quadro sembra poco offensivo. ==A sconvolgere fu che gli uomini indossassero abiti dell'epoca: la scena poteva svolgersi nel giardino di casa dei parigini.==

@@ -17,9 +17,9 @@ source:
 anchor: The ancient skeptics improve their psychological condition by moving from turmoil to suspension of judgment, not by removing doubt.
 anchor_check: exact
 quiz:
-  q: Secondo Katja Vogt, da che cosa deriva la quiete dello scettico antico descritto da Sesto Empirico?
-  a: Dalla sospensione del giudizio a cui lo porta l'indagine sul contrasto tra le impressioni, non dall'eliminazione di un dubbio.
-deep: "In una credenza qualcosa sembra in un certo modo a qualcuno (dokein), ma c'è anche un elemento di giudizio o accettazione: il verbo doxazein significa spesso «giudicare che una cosa sia così». Gli ellenisti distinguono tre atteggiamenti verso le impressioni, cioè verso il modo in cui le cose ci appaiono: assenso, rifiuto e sospensione. Cicerone, traducendo, parla talvolta di dubitare, ma il dubbio non ha posto nello scetticismo greco."
+  q: "Secondo Katja Vogt, da che cosa viene la quiete dello scettico antico?"
+  a: "Dalla sospensione del giudizio, non dall'eliminazione di un dubbio."
+deep: "Per Vogt i concetti centrali dello scetticismo antico sono credenza, sospensione del giudizio, criterio di verità, apparenze e indagine; conoscenza, certezza e dubbio non vi hanno quasi alcun ruolo. Cicerone, traducendo in latino le idee scettiche, parla talvolta di dubitare («dubitari»), e nel passaggio da una lingua all'altra le idee cambiano: nello scetticismo greco il dubbio non ha posto."
 image_subjects:
   - en:Pyrrhonism
   - it:Scetticismo
@@ -32,4 +32,4 @@ created: 2026-12-29T02:20:21.518Z
 
 # Lo scetticismo antico non nasce dal dubbio
 
-Secondo Katja Vogt, i concetti centrali dello scetticismo greco sono la credenza (doxa), la sospensione del giudizio (epochê), il criterio di verità (ciò con cui si riconosce il vero), le apparenze e l'indagine; dubbio e certezza vi contano poco o nulla. Nel racconto di Sesto Empirico lo scettico è colpito dal contrasto tra le impressioni, e lo vive come turbamento. Indaga per stabilire che cosa sia vero, e l'indagine lo porta a sospendere il giudizio, da cui viene la quiete dell'animo (ataraxia). ==La pace arriva dalla sospensione del giudizio, non dalla rimozione di un dubbio.== Gli scettici antichi non si sforzano di dubitare di ciò che crederebbero, come vuole invece la tradizione cartesiana.
+Il dubbio sembra il segno distintivo dello scetticismo, ma secondo la studiosa Katja Vogt quello greco antico non ruota intorno al dubbio. Nel racconto di Sesto Empirico lo scettico è colpito dal contrasto tra le impressioni, cioè tra i modi in cui le cose gli appaiono, e lo vive come un turbamento. Indaga per stabilire che cosa sia vero, ma l'indagine lo porta a sospendere il giudizio, e da qui viene la quiete. ==Lo scettico antico trova pace sospendendo il giudizio, non eliminando un dubbio.== Non si sforza di dubitare di ciò che crederebbe, come fanno invece alcuni filosofi della tradizione cartesiana.

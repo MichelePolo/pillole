@@ -17,9 +17,9 @@ source:
 anchor: To think I never would have painted if my legs had been just a little longer.
 anchor_check: exact
 quiz:
-  q: Come arrivò Toulouse-Lautrec alla pittura, pur volendo fare il medico?
-  a: Una malattia ossea ereditaria e due incidenti fermarono la crescita delle sue gambe, e durante le cure a letto cominciò a disegnare e dipingere.
-deep: "I primi dipinti a olio riprendono il mondo della tenuta di famiglia: caccia, ambiente di corte, cavalli con carrozze, cavalieri e cani. Erano cavalli che amava ma non poteva montare. Già queste opere cercavano di fissare un momento spontaneo e vivace. Forse erano anche un modo per impressionare il padre, che si aspettava un figlio cavaliere, cacciatore e soldato."
+  q: "In quale situazione Toulouse-Lautrec si dedicò al disegno e alla pittura?"
+  a: "Durante le cure per la sua malattia, costretto a stare sdraiato."
+deep: "I primi quadri a olio ritraggono il mondo delle tenute di famiglia: caccia, cavalli con carrozze, cavalieri, cani. Erano cavalli che amava ma non poteva montare; secondo Petra Dragasevic quei dipinti forse servivano anche a impressionare il padre, che si aspettava un figlio cavaliere, cacciatore e soldato."
 image_subjects:
   - it:Henri de Toulouse-Lautrec
   - en:Henri de Toulouse-Lautrec
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-29T02:20:21.493Z
 ---
 
-# La malattia di Lautrec lo portò alla pittura
+# La malattia portò Toulouse-Lautrec alla pittura
 
-Henri de Toulouse-Lautrec voleva fare il medico o il chirurgo. Nato in una famiglia ricca, i cui membri si sposavano tra stretti consanguinei per non dividere i beni, soffriva di una malattia ossea ereditaria e, dopo due incidenti, le sue gambe smisero di crescere. Fu durante le cure, trascorse sdraiato, che cominciò a disegnare e a dipingere, attività che allora era considerata un passatempo piacevole. ==Senza quella disabilità non sarebbe diventato pittore==: lo disse lui stesso, osservando che non avrebbe mai dipinto se le sue gambe fossero state un po' più lunghe.
+Henri de Toulouse-Lautrec, nato ad Albi nel 1864, voleva fare il medico o il chirurgo. Nella sua famiglia, ricca e nobile, ci si sposava spesso tra parenti stretti per non dividere i beni, e questo causava problemi di salute ai figli: Henri soffriva di una malattia ossea ereditaria e, dopo due incidenti, le sue gambe smisero di crescere. ==Fu durante le cure, costretto a stare sdraiato, che si dedicò al disegno e alla pittura.== Lui stesso disse: «Pensare che non avrei mai dipinto se le mie gambe fossero state appena un po' più lunghe».

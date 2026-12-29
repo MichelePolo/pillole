@@ -17,9 +17,9 @@ source:
 anchor: Coiled objects can be ropes, but they can also be snakes.
 anchor_check: exact
 quiz:
-  q: Nel criterio di Carneade, che cosa si richiede in più per le questioni che contribuiscono alla felicità?
-  a: Un'impressione persuasiva, non deviata e anche esplorata a fondo, cioè esaminata insieme a quelle circostanti senza perdere persuasività.
-deep: "L'esempio è quello di uno scettico che cerca una corda in una stanza buia: prima di afferrare ciò che sembra una corda lo osserva e lo tocca con un bastone, perché un oggetto arrotolato può essere una corda o un serpente. Sesto lo presenta come criterio di verità, non solo di azione; Cicerone traduce pithanon con probabile, e alcuni studiosi vi leggono un'epistemologia fallibilista (che ammette di poter sbagliare)."
+  q: "Nel criterio di Carneade, che cosa si richiede in più nelle questioni che contano per la felicità?"
+  a: "Che l'impressione, oltre che persuasiva e non deviata, sia esaminata a fondo."
+deep: "Il criterio nasce come guida all'azione, ma Sesto Empirico lo presenta come criterio di verità. Cicerone traduce pithanon con «probabile», e alcuni studiosi vedono in Carneade un primo pensatore della verosimiglianza, con un'epistemologia fallibilista, cioè che ammette di poter sbagliare."
 image_subjects:
   - en:Carneades
   - en:Academic skepticism
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-29T02:20:21.524Z
 ---
 
-# Più la posta è alta, più si esamina
+# Per Carneade più una questione conta, più va verificata
 
-Carneade propone un criterio di adesione a tre gradi, fondato sul persuasivo (pithanon), cioè su ciò che convince o appare plausibile. Nelle questioni importanti lo scettico aderisce all'impressione persuasiva. In quelle più importanti, aderisce a un'impressione persuasiva e anche «non deviata», senza tensione con le impressioni circostanti. In quelle che contribuiscono alla felicità, la vuole inoltre esplorata a fondo: l'impressione e quelle che la circondano vengono esaminate da vicino senza che la sua persuasività diminuisca. ==L'esigenza di verifica cresce con l'importanza della questione.==
+Carneade, scettico dell'Accademia di Platone vissuto nel II secolo a.C., propose un criterio per aderire a un'impressione senza pretendere la certezza: il persuasivo (pithanon), ciò che convince. Nelle questioni importanti basta un'impressione persuasiva; in quelle più importanti deve essere anche «non deviata», cioè non in contrasto con le impressioni vicine; in quelle che contano per la felicità va anche esaminata a fondo. ==Più la questione è importante, più l'impressione va controllata prima di seguirla.== L'esempio è uno scettico che in una stanza buia cerca una corda: prima di prenderla la guarda bene e la tocca con un bastone, perché un oggetto arrotolato può anche essere un serpente.
