@@ -17,9 +17,9 @@ source:
 anchor: Under indoor illumination, however, the carrier density is much lower, leaving more traps unoccupied and increasing the relative importance of trap-assisted recombination.
 anchor_check: exact
 quiz:
-  q: Secondo Hyojung Cha, perché nelle celle solari organiche per interni la ricombinazione assistita dalle trappole pesa di più che sotto il sole?
-  a: Perché con luce debole la densità di portatori di carica è molto più bassa, quindi molte trappole restano vuote e il processo diventa relativamente più importante.
-deep: Nella Review di Cha e colleghi questo spostamento è chiamato regime shift (cambiamento di regime di funzionamento) guidato dalla densità di portatori. Una conseguenza è che le dispositivi limitati sempre più dall'estrazione della carica, dalle perdite alle interfacce e dalle correnti parassite di dispersione (cariche che scorrono dove non dovrebbero). Per questo le strategie che migliorano le prestazioni a un sole non si traducono necessariamente in buone celle per interni.
+  q: "Con la luce di una stanza, perché nelle celle solari organiche pesano di più le perdite attraverso le trappole?"
+  a: "Perché le cariche create dalla luce sono poche e molte trappole restano vuote."
+deep: "Nella loro rassegna scientifica, Cha e colleghi chiamano questo fenomeno un «cambiamento di regime» guidato dalla densità delle cariche. Al chiuso anche piccoli difetti e correnti parassite di dispersione, che sotto una luce intensa hanno effetti limitati, possono compromettere molto le prestazioni. Cha vorrebbe modi migliori per controllare la struttura del materiale su scala nanometrica e le interfacce con gli elettrodi, così da estrarre le cariche anche quando sono pochissime."
 image_subjects:
   - en:Organic solar cell
   - en:Solar cell
@@ -38,6 +38,6 @@ model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.158Z
 ---
 
-# Con poca luce cambia il processo che domina le perdite
+# Con poca luce una cella solare organica funziona in un altro regime
 
-Secondo Hyojung Cha, nelle celle solari organiche, cioè fotovoltaico a base di semiconduttori organici, la luce debole non rallenta soltanto tutto in modo uniforme. Sotto il sole la densità di portatori di carica fotogenerati (cariche elettriche create dalla luce) è alta e riempie molti stati trappola, livelli energetici in cui una carica può restare intrappolata; spesso conta la ricombinazione bimolecolare, cioè l'incontro tra due cariche opposte. Con l'illuminazione degli ambienti interni la densità è molto più bassa, molte trappole restano vuote e pesa di più la ricombinazione assistita dalle trappole. ==Cambia l'equilibrio tra i processi in competizione, e quindi il regime di funzionamento.==
+Le celle solari organiche per interni usano la luce di case e uffici per alimentare piccoli dispositivi elettronici. Secondo Hyojung Cha, dell'Università nazionale di Kyungpook in Corea del Sud, con poca luce non succede solo che tutto vada più piano. Sotto il sole le cariche create dalla luce sono molte e riempiono molti stati «trappola», livelli di energia in cui una carica può restare bloccata. ==Con la luce di una stanza le cariche sono poche, molte trappole restano vuote e le perdite di cariche attraverso le trappole pesano di più.== Per questo ciò che migliora una cella al sole non funziona per forza al chiuso.

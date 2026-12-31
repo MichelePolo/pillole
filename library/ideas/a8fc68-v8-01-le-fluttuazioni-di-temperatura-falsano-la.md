@@ -17,9 +17,9 @@ source:
 anchor: All’interno della Nebulosa Laguna, le temperature variano rapidamente da un punto all’altro, e ciò influisce sul modo in cui misuriamo l’abbondanza chimica
 anchor_check: exact
 quiz:
-  q: Nello studio sulla Nebulosa Laguna, perché i due metodi per misurare l'ossigeno davano risultati in contraddizione?
-  a: Perché non si teneva conto che la temperatura del gas varia rapidamente da un punto all'altro della nebulosa, e questo altera la misura dell'abbondanza.
-deep: Con i dati disponibili in passato non era possibile esaminare come il disaccordo tra i due metodi cambiasse al variare delle condizioni del gas. Il confronto è diventato possibile solo con una mappa punto per punto dell'intera nebulosa, che ha permesso di collegare la discrepanza alle variazioni locali di temperatura.
+  q: "Che cosa spiegava i valori discordi dell'ossigeno nella Nebulosa Laguna?"
+  a: "La temperatura del gas, che cambia da un punto all'altro."
+deep: "Lo studio si basa su una nuova mappa della nebulosa, ottenuta con il Local Volume Mapper, che unisce quattro piccoli telescopi all'Osservatorio di Las Campanas, in Cile, e ricava uno spettro del gas per ogni punto dell'immagine. Con i dati del passato non si poteva vedere come il disaccordo tra i due metodi cambiasse al variare delle condizioni del gas."
 image_subjects:
   - en:Lagoon Nebula
   - en:Emission nebula
@@ -39,6 +39,6 @@ model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.052Z
 ---
 
-# Le fluttuazioni di temperatura falsano la misura dell'ossigeno
+# Nella Nebulosa Laguna le misure discordi dipendevano dalla temperatura
 
-Per decenni due metodi diversi, entrambi ampiamente testati, hanno dato abbondanze di ossigeno incompatibili nella Nebulosa Laguna, una regione di formazione stellare a quattromila anni luce dalla Terra. Secondo lo studio guidato da Amrita Singh la causa è la temperatura del gas, che non è uniforme: varia rapidamente da un punto all'altro e influisce sul modo in cui si misura l'abbondanza chimica. ==Dove le misure di temperatura mostravano le maggiori discrepanze, lo stesso accadeva per quelle dell'ossigeno.== Una volta tenute in conto le fluttuazioni, i due metodi hanno dato risultati concordi.
+Nella Nebulosa Laguna, una regione di formazione stellare a quattromila anni luce dalla Terra, due metodi collaudati per misurare la composizione chimica davano da ottant'anni valori di ossigeno incompatibili. Uno studio guidato da Amrita Singh, dell'Università del Cile, ha trovato la causa: la temperatura del gas non è uniforme, ma cambia rapidamente da un punto all'altro. ==Dove le misure di temperatura erano più discordi, lo erano anche quelle dell'ossigeno.== Tenendo conto di queste variazioni, i due metodi hanno dato finalmente risultati concordi.

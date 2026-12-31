@@ -19,9 +19,9 @@ source:
 anchor: Van Gogh mixed red and blue to produce bright tones of violet, but the pigment has faded with light exposure
 anchor_check: exact
 quiz:
-  q: Perché negli Iris di Van Gogh i fiori oggi appaiono più blu di come li dipinse?
-  a: Il pigmento rosso, mescolato al blu per ottenere il viola, si è sbiadito con l'esposizione alla luce.
-deep: "Il caso mostra che un quadro non è un oggetto fermo: i pigmenti cambiano nel tempo e ciò che vediamo può differire dall'intenzione originale. La fonte cita un'analisi svolta dal Getty, che ha rivelato lo scarto tra i viola voluti dall'artista e il blu attuale, dovuto all'esposizione alla luce."
+  q: "Perché negli Iris di Van Gogh i fiori oggi sembrano blu?"
+  a: "Perché il pigmento rosso, mescolato al blu per fare il viola, si è sbiadito con la luce."
+deep: "Van Gogh compose il quadro senza orizzonte, avvicinando i fiori fino a riempire quasi tutta la tela con pennellate vivaci e ritmiche. Erano iris barbati, che quella primavera crescevano rigogliosi nel giardino chiuso della casa di cura."
 image_subjects:
   - it:Iris (Van Gogh)
   - it:Vincent van Gogh
@@ -41,6 +41,6 @@ model: claude-sonnet-5-5
 created: 2026-12-31T02:20:36.792Z
 ---
 
-# Gli iris di Van Gogh oggi sono più blu
+# Gli Iris di Van Gogh erano viola, oggi sembrano blu
 
-Nel 1889, nei primi tempi del ricovero nell'asilo di Saint-Rémy, Van Gogh dipinse gli iris del giardino interno con pennellate vivaci e ritmiche. Eliminò l'orizzonte e avvicinò i fiori, fino a riempire quasi tutto il piano del dipinto. Le analisi scientifiche hanno però mostrato che i fiori non appaiono più come li voleva l'artista. Per ottenere tonalità vivaci di viola mescolò rosso e blu, ma il pigmento rosso (la sostanza che dà colore alla pittura) si è sbiadito per l'esposizione alla luce. ==Oggi gli iris appaiono prevalentemente blu.==
+Nel 1889, nei primi tempi del ricovero nella casa di cura di Saint-Rémy, Van Gogh dipinse gli iris che crescevano nel giardino interno. Per ottenere viola brillanti mescolò il rosso con il blu. Analisi scientifiche hanno mostrato che il pigmento rosso, cioè la sostanza che dava quel colore, si è sbiadito con l'esposizione alla luce. ==Per questo oggi vediamo gli iris per lo più blu, non come li voleva il pittore.==

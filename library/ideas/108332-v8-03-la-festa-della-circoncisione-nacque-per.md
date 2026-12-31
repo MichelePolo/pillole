@@ -17,11 +17,9 @@ source:
 anchor: In order to tread under foot the customs of the heathen, our fathers ordained that private litanies should be held at the beginning of January
 anchor_check: exact
 quiz:
-  q: Per quale scopo, secondo il Concilio di Tours del 567, fu istituita la festa della Circoncisione al 1° gennaio?
-  a: Per sostituire le antiche usanze pagane di capodanno, fatte di bagordi e doni, con un rito cristiano.
-deep: "Il canone parla di «calpestare» i costumi dei pagani: l'intento era dunque dichiaratamente polemico. Le litanie private e i salmi erano pensati come alternativa devota ai festeggiamenti di capodanno. L'esito è incerto: l'articolo osserva che oggi la data è associata ai brindisi più che alla festa liturgica."
-warnings:
-  - occhiello di 9 parole (avviso oltre 8)
+  q: "Quali usanze doveva sostituire la festa della Circoncisione del 1° gennaio?"
+  a: "Le usanze pagane del capodanno, fatte di bagordi e scambi di doni."
+deep: "Gesù fu circonciso all'ottavo giorno, secondo la legge ebraica, e il Vangelo di Luca ne parla in un solo versetto. Oggi il 1° gennaio fa pensare più allo spumante che alla Circoncisione, e Amelia Soth si chiede se alla fine non abbiano vinto le tradizioni pagane."
 image_subjects:
   - en:Feast of the Circumcision
   - en:Council of Tours
@@ -44,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-31T02:20:36.561Z
 ---
 
-# La festa della Circoncisione nacque per soppiantare i riti pagani
+# La festa della Circoncisione nacque contro le usanze pagane del capodanno
 
-Il 1° gennaio, la festa della Circoncisione fu pensata per distogliere i fedeli dalle usanze pagane che accompagnavano il capodanno, fatte di bagordi e di scambi di doni. Lo dice un canone (regola della Chiesa) del Concilio di Tours del 567: per calpestare i costumi dei pagani, i padri stabilirono litanie (preghiere di invocazioni ripetute) private all'inizio di gennaio, salmi nelle chiese e, all'ottava ora del primo giorno del mese, la Messa della Circoncisione. ==Era una sostituzione di rito per rito.== Oggi il 1° gennaio evoca più lo spumante che la circoncisione, e l'autrice dell'articolo si chiede se alla fine non abbiano vinto le tradizioni pagane.
+Il 1° gennaio un'antica tradizione della Chiesa celebra la festa della Circoncisione di Gesù. La festa doveva distogliere i fedeli dalle usanze pagane del capodanno, fatte di bagordi e di scambi di doni. Uno dei canoni, cioè delle regole, del Concilio di Tours del 567 lo dice apertamente: per «calpestare» i costumi dei pagani si stabilirono litanie private a inizio gennaio, salmi nelle chiese e, il primo del mese, la Messa della Circoncisione. ==L'idea era offrire, nello stesso giorno, un rito cristiano al posto delle usanze pagane.==

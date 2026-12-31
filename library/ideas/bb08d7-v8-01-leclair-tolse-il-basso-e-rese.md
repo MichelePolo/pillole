@@ -18,9 +18,9 @@ source:
 anchor: But in these sonatas, Leclair rethinks the violinists’ roles and makes the two instruments equal partners, who don’t need accompaniment.
 anchor_check: exact
 quiz:
-  q: Nelle sonate per due violini di Leclair del 1730, che cosa comportava il «senza basso» per il ruolo dei due strumenti?
-  a: "Nessuno strumento accompagna: i due violini sono partner alla pari e, grazie alla doppia corda, bastano da soli a riempire il suono."
-deep: Leclair (1697–1764) è considerato il fondatore della scuola violinistica francese, e la sua musica fonde l'eleganza francese con il virtuosismo italiano più aggiornato. Anche nei duetti del 1773 di Maddalena Lombardini Sirmen il secondo violino a volte sostiene e a volte è un partner alla pari, ma i due strumenti restano sempre in dialogo, d'accordo o in contrasto.
+  q: "Che cosa mancava nelle sonate per due violini di Leclair, rispetto alla musica da camera del tempo?"
+  a: "Il basso continuo, cioè la linea di accompagnamento."
+deep: "Leclair (1697–1764) è considerato il fondatore della scuola violinistica francese, e la sua musica unisce l'eleganza francese al virtuosismo italiano più aggiornato. Due secoli dopo, Prokofiev prese invece un modello barocco per la sua Sonata per due violini del 1932: quattro movimenti lento–veloce–lento–veloce, come nella sonata da chiesa."
 image_subjects:
   - it:Jean-Marie Leclair
   - en:Sonata da chiesa
@@ -43,6 +43,6 @@ model: claude-sonnet-5-5
 created: 2026-12-31T02:20:36.571Z
 ---
 
-# Leclair tolse il basso e rese pari i violini
+# Leclair scrisse sonate per due violini senza basso
 
-Nel 1730 Jean-Marie Leclair (violinista e compositore francese) pubblicò sei sonate con un titolo insolito: «Sonates à deux violons sans basse», cioè per due violini senza basso. All'epoca la musica da camera comprendeva quasi sempre un basso continuo, una linea grave di accompagnamento affidata a una tastiera o a uno strumento come il violoncello. Leclair ripensa invece i ruoli: ==i due violini sono partner alla pari e non hanno bisogno di accompagnamento==. Per riempire il suono, ciascun violinista suona due corde insieme (la tecnica detta doppia corda), così che due strumenti sembrino un insieme molto più grande.
+Nel 1730 il violinista e compositore francese Jean-Marie Leclair pubblicò sei sonate «per due violini senza basso». La precisazione colpiva. Quasi tutta la musica da camera dell'epoca aveva un basso continuo, una linea di accompagnamento suonata da una tastiera o da uno strumento grave come il violoncello. ==Leclair fece dei due violini partner alla pari, senza bisogno di accompagnamento.== Per riempire il suono ciascuno suona due corde insieme, la tecnica della doppia corda, e due violini sembrano un gruppo molto più grande.

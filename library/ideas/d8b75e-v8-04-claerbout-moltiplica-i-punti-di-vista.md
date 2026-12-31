@@ -18,23 +18,14 @@ source:
 anchor: non sceglie infatti un punto di vista significativo nel tempo e nello spazio, ma lo moltiplica con insistenza
 anchor_check: exact
 quiz:
-  q: Che cosa fa Claerbout in The Algiers' Sections of a Happy Moment, a differenza di un fotografo che sceglie il punto di vista più significativo?
-  a: Moltiplica le prospettive su un solo istante, così le immagini fisse dilatano l'azione nel tempo e la fanno apparire fuori dal tempo.
-deep: "Come spiega Philippe Dubois, la scena è interamente costruita: i gabbiani sono stati fotografati a Ostenda, gli attori, in realtà marocchini, ripresi in studio, gli sfondi presi da archivi e rielaborati al computer. Barbara Probst moltiplica anche lei i punti di vista, con oltre dieci macchine fotografiche, ma parte da un momento reale. Claerbout rende reale l'irreale, senza voler ingannare."
+  q: "Che cosa mostrano le fotografie di The Algiers' Sections of a Happy Moment?"
+  a: "Un unico istante visto da molte prospettive."
+deep: "La scena sembra presa dal vero, ma è tutta costruita: come spiega Philippe Dubois, i gabbiani furono fotografati a Ostenda, gli attori, in realtà marocchini, furono ripresi in studio e gli sfondi di Algeri vennero da archivi diversi, rielaborati al computer. Per Gigliola Foschi a Claerbout non interessa ingannare, ma creare un'opera con un tempo innaturale."
 image_subjects:
   - en:David Claerbout
   - it:Gabbiano
   - it:Casbah di Algeri
-image:
-  key: b4ca07952f6eb92e1efd7c54.webp
-  w: 800
-  h: 532
-  credit: Francesco Flora
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Gabbiano_in_volo3.jpg
-  article: it:Larinae
-  subject: Gabbiano in volo
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.081Z
@@ -42,4 +33,4 @@ created: 2026-12-30T03:34:58.081Z
 
 # Claerbout moltiplica i punti di vista su un solo istante
 
-The Algiers' Sections of a Happy Moment (2008) è una successione serrata di immagini fisse in bianco e nero che mostrano un unico istante da molte prospettive: da vicino e da lontano, da un lato e dall'altro, dall'alto a volo d'uccello, dal basso. Un fotografo sceglierebbe il punto di vista più significativo; Claerbout lo moltiplica. Ogni scatto blocca un movimento, ma insieme le inquadrature dilatano l'azione nel tempo: si guarda a lungo il quasi nulla che accade in un piccolo campo da gioco della casbah di Algeri, dove dei giovani danno da mangiare a uno stormo di gabbiani. ==La scena sembra svolgersi fuori dal tempo.==
+The Algiers' Sections of a Happy Moment (2008) di David Claerbout è una sequenza serrata di fotografie in bianco e nero che mostrano un unico istante da molte prospettive: da vicino e da lontano, dai due lati, dall'alto a volo d'uccello e dal basso. Si vede un gruppo di giovani che, su un piccolo campo da gioco nella casbah di Algeri, dà da mangiare a uno stormo di gabbiani. ==Un fotografo sceglierebbe il punto di vista più significativo, Claerbout invece lo moltiplica.== Ogni immagine blocca un movimento, ma insieme le inquadrature dilatano l'azione nel tempo.

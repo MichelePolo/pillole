@@ -17,9 +17,9 @@ source:
 anchor: Se c'è qualcuno che mi ha realmente salvato la vita, è senz'altro quel ragazzo
 anchor_check: exact
 quiz:
-  q: Nel libro Non correte! Andate piano! di Roman Polanski, perché nel ghetto di Cracovia bisognava camminare lentamente?
-  a: "Per non farsi notare: la fretta avrebbe attirato l'attenzione, mentre camminare piano passava inosservato."
-deep: "Polanski definisce «decisamente infantile» l'idea di tornare a casa a prendere il pane, e il libro prende il titolo da quella frase. Nel campo di concentramento di Mauthausen, secondo il padre Ryszard, la regola era opposta: nella cava si lavorava a passo di corsa, scendendo e risalendo centottanta scalini."
+  q: "Perché nel ghetto di Cracovia bisognava camminare piano?"
+  a: "Per non farsi notare."
+deep: "Il libro, uscito in Francia nel 2025 e ora pubblicato da Adelphi, affianca ai ricordi di Roman due lunghe lettere del padre Ryszard, che il figlio gli chiese di scrivere nel 1973. Nel campo di concentramento di Mauthausen, racconta Ryszard, valeva la regola opposta: nella cava si lavorava a passo di corsa, scendendo e risalendo centottanta scalini."
 image_subjects:
   - en:Roman Polanski
   - it:Roman Polanski
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.137Z
 ---
 
-# Un consiglio di calma salvò Polanski bambino
+# Nel ghetto di Cracovia, camminare piano salvò Polanski bambino
 
-Nel ghetto di Cracovia, durante un rastrellamento dei tedeschi, il piccolo Roman Polanski e l'amico Stefan chiesero a un giovane addetto al servizio d'ordine polacco di lasciarli uscire per andare a casa «a prendere un po' di pane». Il ragazzo li lasciò andare con una raccomandazione: non correre, andare piano. Polanski la seguì, tenendo Stefan per mano, e nel suo libro scrive che, se qualcuno gli ha davvero salvato la vita, è quel ragazzo. ==Nel ghetto bisognava camminare piano per non essere notati==, e la fretta avrebbe attirato l'attenzione.
+Durante un rastrellamento dei tedeschi nel ghetto di Cracovia, Roman Polanski bambino e il suo amico Stefan chiesero a un giovane addetto al servizio d'ordine polacco di lasciarli uscire dal ghetto per andare a casa «a prendere un po' di pane». Il ragazzo li lasciò andare con una raccomandazione: «Non correte! Andate piano!». Polanski prese Stefan per mano e camminò piano. ==Nel ghetto bisognava camminare lentamente per non farsi notare.== Polanski scrive che, se qualcuno gli ha davvero salvato la vita, è quel ragazzo.

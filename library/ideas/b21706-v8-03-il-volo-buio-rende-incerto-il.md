@@ -2,7 +2,7 @@
 id: b21706-v8-03-il-volo-buio-rende-incerto-il
 lang: it
 kind: concetto
-context: La ricerca dei frammenti a Borgo Vercelli
+context: "Come cade una meteorite"
 topics:
   - fisica
 subtopics:
@@ -16,9 +16,9 @@ source:
 anchor: È proprio per questa fase finale buia che è complicato ricostruire con precisione dove cadono.
 anchor_check: exact
 quiz:
-  q: Perché è difficile prevedere con precisione dove cade una meteorite dopo che la sua scia si è spenta?
-  a: Perché nel volo buio il meteoroide non è più luminoso e quindi non viene ripreso, mentre continua a cadere fino a terra.
-deep: "Gli esperti ritengono probabile il recupero di frammenti perché il meteoroide ha rallentato molto prima di scomparire: più va piano, meno roccia si vaporizza. Alla fine della fase luminosa potevano restare tra 100 e 700 grammi di materiale, l'equivalente di una pallina da ping-pong o da tennis se fosse arrivato in un unico pezzo."
+  q: "Che cos'è il «volo buio» di una meteorite?"
+  a: "L'ultimo tratto della caduta, dopo che la scia luminosa si è spenta."
+deep: "Più il corpo va piano, meno roccia si vaporizza. Per questo gli esperti ritengono probabile trovare frammenti del meteoroide caduto nel Vercellese il 22 dicembre 2026: aveva rallentato fino a 14.400 chilometri orari, una velocità bassa per un corpo simile, e alla fine della fase luminosa ne potevano restare tra 100 e 700 grammi. I ricercatori della rete PRISMA li cercano in un'area di due chilometri quadrati."
 image_subjects:
   - it:Meteoroide
   - en:Meteoroid
@@ -28,6 +28,6 @@ model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.062Z
 ---
 
-# Il volo buio rende incerto il punto di caduta
+# L'ultimo tratto della caduta di una meteorite avviene al buio
 
-Quando un meteoroide rallenta, gli urti con le molecole dell'aria non bastano più a vaporizzare la roccia e la scia luminosa si spegne. Il corpo però continua a cadere fino a terra, nel cosiddetto volo buio. Poiché in questa fase nessuna telecamera lo vede, ricostruire con precisione dove atterri è complicato: per questo i ricercatori di PRISMA, la rete italiana di sorveglianza di meteore, cercano in un'area di due chilometri quadrati tra Villata, Borgo Vercelli e Vercelli. ====
+Un meteoroide, cioè un corpo roccioso che viaggia nello spazio, entra nell'atmosfera a velocità enormi, e gli urti con le molecole dell'aria ne scaldano la superficie fino a vaporizzarla. Negli urti atomi e molecole dell'aria e della roccia vaporizzata acquistano energia e ne rilasciano una parte come luce: è la scia della meteora. Attraversando strati d'aria sempre più densi, il corpo rallenta. ==Quando gli urti non bastano più a vaporizzare la roccia la scia si spegne, ma il corpo continua a cadere fino a terra: è il «volo buio».== In questa fase non è più visibile, e per questo è difficile ricostruire con precisione dove cada.

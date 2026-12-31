@@ -19,31 +19,19 @@ source:
 anchor: tramonti, notti e albe si susseguono a un ritmo incalzante e innaturale, mentre grandi nuvoloni paiono sospinti da un vento furioso
 anchor_check: exact
 quiz:
-  q: In The Forest and the Wood di Claerbout, che cosa accade agli alberi abbattuti dagli operai e a che idea filosofica la critica lo collega?
-  a: Gli alberi si rialzano mentre il tempo torna indietro, e Gigliola Foschi vi vede l'eterno ritorno di Nietzsche, un tempo circolare che si ripete.
-deep: "La scena è la Val Fex, in Engadina, dove Nietzsche trascorse otto estati e scrisse la seconda parte di Così parlò Zarathustra. Secondo Foschi l'opera denuncia in modo evidente l'azione distruttiva dell'uomo sulla natura. Chi guarda è preso da vertigine, incertezza e spaesamento: è una fotografia ibrida che è anche cinema, un ossimoro che espone all'ignoto."
+  q: "Che cosa accade ai larici abbattuti nel video The Forest and the Wood?"
+  a: "Si rialzano, mentre il tempo torna indietro."
+deep: "In quei luoghi Nietzsche scrisse la seconda parte di Così parlò Zarathustra. Foschi vede nell'opera anche una denuncia dell'azione distruttiva dell'uomo sulla natura. Claerbout dice di usare il cinema «come una forma obsoleta di narrazione» e di svuotarlo della sua funzione narrativa."
 image_subjects:
   - en:David Claerbout
   - en:Friedrich Nietzsche
   - it:Eterno ritorno
-image:
-  key: 62e3cd745a18cadd4d75b6bb.webp
-  w: 800
-  h: 1085
-  credit: Friedrich Hermann Hartmann
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg
-  article: en:Friedrich Nietzsche
-  subject: Friedrich Nietzsche
-  focus:
-    x: 0.51
-    y: 0.42
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.080Z
 ---
 
-# Claerbout mette in scena l'eterno ritorno di Nietzsche
+# Un video di Claerbout fa pensare all'eterno ritorno di Nietzsche
 
-A prima vista The Forest and the Wood sembra una cartolina alpina: una vallata con fiori in primo piano, un ruscello, prati con larici, una montagna innevata in lontananza. L'immagine è ferma come una fotografia, ma tramonti, notti e albe si susseguono a un ritmo innaturale, e grandi nuvole sembrano spinte da un vento furioso. Su un fianco della montagna una squadra di operai abbatte i larici uno dopo l'altro; poi gli alberi si rialzano, mentre il tempo avanza e torna indietro. Gigliola Foschi vi riconosce l'eterno ritorno di Nietzsche (filosofo tedesco), l'idea di un tempo circolare che si ripete all'infinito. ==Nella stessa immagine convivono fissità e accelerazione.==
+The Forest and the Wood, videoproiezione dell'artista belga David Claerbout, sembra a prima vista una cartolina: una valle alpina con fiori, un ruscello, larici e una montagna innevata. L'immagine resta ferma come una fotografia, ma tramonti, notti e albe si susseguono a un ritmo innaturale. Su un fianco della montagna alcuni operai abbattono i larici uno dopo l'altro, poi gli alberi si rialzano, mentre il tempo avanza e torna indietro. ==Per la critica Gigliola Foschi è una visualizzazione del tempo circolare, l'eterno ritorno pensato da Friedrich Nietzsche.== La valle è la Val Fex, in Engadina: lì e nella vicina Sils-Maria Nietzsche passò diverse estati.

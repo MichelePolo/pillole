@@ -12,33 +12,25 @@ source:
   id: 430204aba550
   lang: en
   title: How web bloat impacts users with slow connections
+  author: "Dan Luu"
   site: danluu.com
   url: https://danluu.com/web-bloat/
 anchor: The flaw in the “page weight doesn’t matter because average speed is fast” is that if you average the connection of someone in my apartment building
 anchor_check: exact
 quiz:
-  q: Perché, secondo Dan Luu, la velocità media globale di connessione non dimostra che il peso delle pagine web sia irrilevante?
-  a: "Perché la media mescola connessioni velocissime e lentissime: chi ha una connessione molto lenta non riesce a caricare pagine pesanti, qualunque sia il valore medio."
-deep: "Luu ammette che il peso della pagina non è l'unico fattore: si può costruire una pagina minuscola che si carica lentamente, o una pagina enorme che si carica bene perché il contenuto pesante non blocca il resto. Resta però il fatto che il peso totale è abbastanza correlato al tempo di caricamento."
+  q: "Perché la velocità media di connessione non dimostra che il peso delle pagine sia irrilevante?"
+  a: "Perché chi ha una connessione lentissima non carica comunque le pagine pesanti."
+deep: "Quando Luu lavorava a Google, gli raccontarono di un'ottimizzazione dopo la quale i tempi di caricamento misurati erano saliti invece di scendere. Il prodotto era diventato usabile con connessioni lente, e così era arrivato molto più traffico dall'Africa."
 image_subjects:
   - en:Dan Luu
   - en:Web page
   - en:Akamai Technologies
-image:
-  key: fa64490773c43f3743cbaf67.webp
-  w: 800
-  h: 513
-  credit: Screenshot by AHollender (WMF)
-  license: CC BY-SA 4.0
-  page: https://commons.wikimedia.org/wiki/File:Platypus_article_on_Vector_2022.png
-  article: en:Web page
-  subject: Articolo di Wikipedia su Vector 2022
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-30T03:34:58.043Z
 ---
 
-# La velocità media non dice chi resta escluso
+# La velocità media di internet nasconde chi resta escluso
 
-Si sente dire che il peso delle pagine web non conta, perché la velocità media di connessione nel mondo è alta: un rapporto di Akamai (azienda che distribuisce contenuti web) del 2014 indicava 3,9 megabit al secondo. Secondo Dan Luu il ragionamento è sbagliato, perché una media nasconde gli estremi. Se si fa la media tra chi abita in un edificio cablato a 1 Gbps (un gigabit al secondo) e chi usa un modem a 56k (connessione telefonica a 56 kilobit al secondo), si ottengono circa 500 Mbps, ma chi ha il modem non riuscirà comunque a caricare un sito da 5 MB. ==Un valore medio non descrive nessun utente reale.== Nel rapporto Akamai del 2016 ci sono interi paesi in cui più del 90% degli indirizzi IP è più lento di quella media.
+Si sente dire che il peso delle pagine web non conta, perché la velocità media di connessione nel mondo è alta: un rapporto dell'azienda Akamai del 2014 la indicava in 3,9 megabit al secondo. Per Dan Luu il ragionamento non regge. Facendo la media tra una connessione da 1 gigabit al secondo, come quella del suo palazzo, e un modem telefonico da 56 kilobit, si ottengono circa 500 megabit al secondo. ==Ma chi ha il modem non riuscirà comunque a caricare un sito da 5 megabyte.== Nel rapporto Akamai del 2016 ci sono interi paesi in cui oltre il 90% degli indirizzi IP è più lento di quella media.

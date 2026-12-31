@@ -19,9 +19,9 @@ source:
 anchor: Burns wrote that he ‘took down the song from an old man’, i.e., he collected it rather than wrote it
 anchor_check: exact
 quiz:
-  q: In che cosa la versione di Auld Lang Syne di Burns differisce dalle altre versioni raccolte della canzone?
-  a: "Cambia il tono: le altre parlano di amori perduti e di cuori freddi, la sua di ritrovare un'amicizia perduta."
-deep: Burns scrisse più strofe, ma oggi si canta soltanto la prima con il ritornello. Le altre parlano di comprare una pinta da bere insieme, dei giorni passati a vagare per le colline e di quelli trascorsi sull'acqua. Il testo si chiude con la mano offerta all'amico mentre si beve insieme.
+  q: "Di che cosa parla l'Auld Lang Syne di Burns, a differenza delle altre versioni raccolte?"
+  a: "Di un'amicizia da ritrovare, non di un amore perduto."
+deep: "La melodia che Burns conosceva gli sembrava «mediocre»: entro il 1799 i versi furono messi sulla melodia pentatonica, cioè costruita su una scala di cinque note, che si canta ancora oggi. Delle sue strofe di solito si canta solo la prima, con il ritornello."
 image_subjects:
   - it:Auld Lang Syne
   - it:Robert Burns
@@ -44,6 +44,6 @@ model: claude-sonnet-5-5
 created: 2026-12-31T02:20:36.739Z
 ---
 
-# Burns raccolse la canzone e ne cambiò il senso
+# Burns fece di Auld Lang Syne una canzone sull'amicizia
 
-Robert Burns scrisse nel 1788 i versi di Auld Lang Syne in scots (la lingua della Scozia), ma dichiarò di aver ==«preso la canzone da un vecchio»==: la raccolse dalla tradizione orale più che inventarla. La sua versione però si distingue molto dalle altre versioni raccolte, soprattutto nel tono. Quelle non attribuite a Burns parlano di un amore perduto da tempo, di un cuore diventato freddo, delle fiamme d'amore spente. Burns invece apre con una domanda retorica, se si debbano dimenticare i vecchi tempi, e risponde invitando a ricordarli, in particolare le amicizie. Il suo testo parla di ritrovare un'amicizia perduta, tra uomini o donne.
+Robert Burns scrisse i versi di Auld Lang Syne nel 1788, in lingua scots. Disse di aver «preso la canzone da un vecchio»: più che inventarla, la raccolse. Ma la cambiò molto. ==Le altre versioni raccolte parlano di un amore perduto e di un cuore diventato freddo, quella di Burns di un'amicizia da ritrovare.== Il testo si apre chiedendo se si debbano dimenticare i vecchi tempi e risponde invitando a ricordarli, soprattutto le vecchie amicizie.
