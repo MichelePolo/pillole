@@ -2,7 +2,7 @@
 id: 792f2c-v8-02-un-punto-di-buio-puo-superare
 lang: it
 kind: dato
-context: Le singolarità di fase ottiche nei cristalli di nitruro di boro
+context: "Le singolarità di fase ottiche"
 topics:
   - fisica
 subtopics:
@@ -18,11 +18,9 @@ source:
 anchor: they accelerate to velocities that exceed the speed of light in a vacuum
 anchor_check: exact
 quiz:
-  q: Perché le singolarità di fase ottiche, pur superando la velocità della luce nel vuoto, non violano la relatività ristretta?
-  a: Perché non hanno massa e non trasportano né energia né informazione.
-deep: "Il limite della velocità della luce vale per ciò che porta energia o informazione, e per le masse. Un punto in cui l'onda si annulla non è nessuna delle due cose: è un tratto del profilo dell'onda stessa. Per questo la sua velocità di spostamento può superare quella della luce senza contraddire Einstein, anche se il comportamento resta insolito."
-warnings:
-  - occhiello di 11 parole (avviso oltre 8)
+  q: "Perché queste singolarità possono superare la velocità della luce senza violare la relatività?"
+  a: "Perché non hanno massa e non trasportano né energia né informazione."
+deep: "Il fenomeno è stato notato mentre al Technion studiavano le interazioni tra luce e materia in cavità di alta qualità. Anche se compatibile con la relatività, resta un comportamento decisamente insolito."
 image_subjects:
   - en:Optical phase singularity
   - it:Technion - Istituto di tecnologia di Israele
@@ -33,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2027-01-01T02:19:54.066Z
 ---
 
-# Un punto di buio può superare la velocità della luce
+# Un punto di buio nella luce può superare la velocità della luce
 
-Le singolarità di fase ottiche sono punti di un'onda luminosa in cui l'ampiezza scende a zero: sono, in pratica, punti di buio. Ricercatori del Technion, in Israele, studiavano l'interazione tra luce e materia in cavità di alta qualità fatte di nitruro di boro esagonale. Hanno notato che, poco prima di incontrarsi, due singolarità di carica opposta accelerano fino a velocità superiori a quella della luce nel vuoto. ==Questo non viola la relatività ristretta (la teoria per cui nulla che porti energia supera la luce) di Einstein==, perché le singolarità non hanno massa e non trasportano né energia né informazione: sono una configurazione dell'onda, non un oggetto che viaggia.
+Le singolarità di fase ottiche sono punti di un'onda luminosa in cui l'ampiezza dell'onda scende a zero: piccoli punti di buio dentro la luce. Ricercatori del Technion, in Israele, le hanno osservate in cavità fatte di nitruro di boro esagonale. Poco prima di incontrarsi, due singolarità di carica opposta, cioè con l'onda che gira attorno a loro in versi opposti, accelerano fino a superare la velocità della luce nel vuoto. ==Questo non viola la relatività ristretta di Einstein, perché le singolarità non hanno massa e non trasportano né energia né informazione.==

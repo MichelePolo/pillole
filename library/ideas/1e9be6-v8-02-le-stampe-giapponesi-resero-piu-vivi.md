@@ -19,30 +19,19 @@ source:
 anchor: Despite financial instability, he amassed an impressive collection of more than 600 prints.
 anchor_check: exact
 quiz:
-  q: Che effetto ebbe sulla pittura di Van Gogh la sua passione per le stampe giapponesi?
-  a: La sua tavolozza diventò più brillante e vivace, e nei ritratti comparvero lievi tratti asiatici ispirati alle figure delle stampe.
-deep: Van Gogh teneva le stampe alle pareti di casa, dove gli davano gioia e conforto nei momenti difficili, e ne inserì alcune nei propri dipinti. Nell'autoritratto con l'orecchio bendato, la stampa dietro di lui è stata identificata come Geishe in un paesaggio di Satō Torakiyo.
-warnings:
-  - titolo di 11 parole (avviso oltre 10)
+  q: "Quante stampe giapponesi arrivò a collezionare Van Gogh?"
+  a: "Più di 600."
+deep: "Van Gogh decorava la casa con le stampe, che gli davano gioia e conforto nei momenti difficili, e ne inserì alcune nei suoi quadri. Nell'Autoritratto con l'orecchio bendato, del 1889, la stampa appesa dietro di lui è stata identificata come Geishe in un paesaggio di Satō Torakiyo. Nel 1888 scrisse al fratello Theo che non si può studiare l'arte giapponese senza diventare più felici e allegri."
 image_subjects:
   - it:Japonismo
   - en:Japonisme
   - it:Vincent van Gogh
-image:
-  key: f67023cd212fd8bebbc88f05.webp
-  w: 720
-  h: 1026
-  credit: James Tissot
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:James_Tissot_-_Young_Ladies_Looking_at_Japanese_Objects.jpg
-  article: en:Japonisme
-  subject: Giovani signore che osservano oggetti giapponesi
-  subject_by: model
+image_miss: Copertina esclusa in revisione editoriale.
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2027-01-01T02:19:54.068Z
 ---
 
-# Le stampe giapponesi resero più vivi i colori di Van Gogh
+# Le stampe giapponesi aiutarono a schiarire la tavolozza di Van Gogh
 
-Nell'Ottocento l'arte giapponese si diffuse in Europa e conquistò artisti, collezionisti e pubblico. Van Gogh comprò la sua prima xilografia (stampa ottenuta da una matrice di legno intagliata) poco dopo l'arrivo ad Anversa e, pur senza denaro, ne raccolse oltre 600. Ne studiò e copiò molte a olio, adattandone le tecniche. La sua tavolozza diventò più luminosa e vivace, e i ritratti presero lievi tratti asiatici, sul modello delle figure che ammirava. In una lettera al fratello Theo scrisse che studiare l'arte giapponese rende più felici e allegri.
+Nell'Ottocento l'arte giapponese conquistò in Europa artisti, collezionisti e pubblico. Van Gogh comprò la sua prima xilografia giapponese, una stampa ricavata da una matrice di legno intagliata, poco dopo l'arrivo ad Anversa. Nonostante le difficoltà economiche, ne raccolse più di 600, e molte le studiò e le copiò a olio, adattandone le tecniche. ==Accanto all'influenza degli impressionisti, conosciuti a Parigi, le stampe resero la sua tavolozza più luminosa e vivace, e perfino i ritratti presero lievi tratti asiatici.==

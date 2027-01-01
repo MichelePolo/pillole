@@ -18,9 +18,9 @@ source:
 anchor: when a black hole loses energy through Hawking radiation, it becomes hotter rather than colder, corresponding to a negative heat capacity
 anchor_check: exact
 quiz:
-  q: Che cosa accade alla temperatura di un buco nero che perde energia con la radiazione di Hawking?
-  a: Diventa più caldo invece che più freddo, cioè ha una capacità termica negativa.
-deep: La capacità termica negativa è un segnale di quanto i buchi neri stiano fuori dalla meccanica statistica usuale, che presuppone una crescita esponenziale degli stati microscopici. Che il nuovo impianto ne riproduca l'effetto senza forzature è il test a cui la fonte lo sottopone.
+  q: "Che cosa succede alla temperatura di un buco nero quando perde energia?"
+  a: "Aumenta: il buco nero diventa più caldo."
+deep: "La formula standard dell'entropia, quella di Boltzmann-Gibbs, presuppone che il numero di stati microscopici cresca in modo esponenziale con la dimensione del sistema, e nei buchi neri questo può non valere. Le entropie di gruppo non sono una formula unica: generano l'entropia adatta a ciascuna classe di sistemi, conservando temperatura, equilibrio termico e leggi della termodinamica."
 image_subjects:
   - it:Radiazione di Hawking
   - it:Buco nero
@@ -32,4 +32,4 @@ created: 2027-01-01T02:19:54.038Z
 
 # Un buco nero che perde energia diventa più caldo
 
-I buchi neri sono tra i sistemi termodinamici più insoliti. Quando uno di essi perde energia attraverso la radiazione di Hawking (radiazione emessa dai buchi neri per effetti quantistici), diventa più caldo invece che più freddo: ha cioè una capacità termica negativa, il contrario di quanto accade a un oggetto ordinario, che raffreddandosi cede calore. Il quadro delle entropie di gruppo, applicato ai buchi neri, riproduce questo comportamento in modo naturale. Gli autori lo indicano come il recupero di una caratteristica chiave della termodinamica dei buchi neri.
+Quando un buco nero perde energia emettendo la radiazione di Hawking, non si raffredda: diventa più caldo. ==I fisici lo descrivono dicendo che il buco nero ha una capacità termica negativa: la sua temperatura sale mentre la sua energia scende.== I buchi neri sono tra i sistemi termodinamici più insoliti che si conoscano, e questo ne è un esempio. Un nuovo quadro teorico, basato sulle cosiddette entropie di gruppo, riproduce questo comportamento in modo naturale.

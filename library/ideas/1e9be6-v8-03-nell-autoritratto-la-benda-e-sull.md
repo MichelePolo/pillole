@@ -17,9 +17,9 @@ source:
 anchor: This reversal occurred because Van Gogh painted self-portraits while looking in a mirror.
 anchor_check: exact
 quiz:
-  q: Perché nell'Autoritratto con l'orecchio bendato di Van Gogh la benda appare sul lato destro?
-  a: "Perché si dipinse guardandosi allo specchio, che inverte i lati: l'orecchio tagliato era il sinistro."
-deep: Il ritorno alla Casa Gialla avvenne dopo due settimane di ricovero in ospedale. Quell'episodio segnò l'inizio di un declino che portò poi al ricovero nel manicomio di Saint-Rémy. Il dipinto, del 1889, si trova alla Courtauld Gallery di Londra.
+  q: "Perché in questo quadro la benda di Van Gogh appare sul lato destro?"
+  a: "Perché dipingeva gli autoritratti guardandosi allo specchio, che inverte i lati."
+deep: "Dopo il gesto Van Gogh fu ricoverato per due settimane; cominciò allora un declino che lo portò al manicomio di Saint-Rémy. Le cause restano incerte: i litigi con Gauguin, la notizia del fidanzamento del fratello Theo, arrivata lo stesso giorno, o il tentativo di far tacere le voci che sentiva. Il quadro, dipinto una settimana dopo il ritorno nella Casa Gialla ormai vuota, è alla Courtauld Gallery di Londra."
 image_subjects:
   - it:Autoritratto con l'orecchio bendato
   - en:Self-Portrait with Bandaged Ear
@@ -42,6 +42,6 @@ model: claude-sonnet-5-5
 created: 2027-01-01T02:19:54.069Z
 ---
 
-# Nell'autoritratto la benda è sull'orecchio sbagliato
+# Nell'autoritratto bendato di Van Gogh lo specchio inverte i lati
 
-Nell'Autoritratto con l'orecchio bendato la benda sembra avvolgere il lato destro della testa, ma Van Gogh si era tagliato l'orecchio sinistro. Non è un errore: lui dipingeva gli autoritratti guardandosi in uno specchio, che inverte destra e sinistra. Nel quadro porta anche un berretto di pelliccia, comprato per tenere ferma la medicazione. Lo dipinse una settimana dopo essere tornato alla Casa Gialla, ormai vuota. Secondo Sandra Juszczyk, l'opera testimonia ambizione e resilienza: nonostante le sofferenze mentali e fisiche, Van Gogh era deciso a continuare a dipingere.
+La notte del 23 dicembre 1888 Van Gogh si ferì tagliandosi l'orecchio sinistro. Nell'Autoritratto con l'orecchio bendato, dipinto nel 1889, la benda sembra invece avvolgere il lato destro della testa. ==Non è un errore: Van Gogh dipingeva gli autoritratti guardandosi allo specchio, che inverte destra e sinistra.== Il berretto di pelliccia che porta nel quadro era stato comprato per tenere ferma la medicazione.

@@ -17,9 +17,9 @@ source:
 anchor: Sono due i motivi per cui il Sole, dal punto di vista astrologico, è nel segno del Leone, ma in realtà non è nella costellazione del Leone
 anchor_check: exact
 quiz:
-  q: Perché il segno zodiacale in cui si trova il Sole secondo l'astrologia non corrisponde alla costellazione davanti a cui si trova davvero?
-  a: Le costellazioni hanno estensioni diverse lungo l'eclittica mentre i segni sono dodici parti uguali, e la precessione degli equinozi ha spostato le stelle rispetto alle stagioni dopo la definizione dei segni.
-deep: "Il calendario Inaf 2027 lo mostra in pratica: il primo gennaio il Sole è davanti al Sagittario, non al Capricorno, e vi resta fino al 20 del mese. Il Sole passa poi per tredici costellazioni, perché entra anche in Ofiuco (il portatore di serpenti), che nello zodiaco degli astrologi non compare. Per questo il calendario ha quattordici tavole: il Sagittario apre e chiude l'anno."
+  q: "Il primo gennaio, davanti a quale costellazione si trova davvero il Sole?"
+  a: "Il Sagittario."
+deep: "Con i confini ufficiali dell'Unione astronomica internazionale, il Sole attraversa tredici costellazioni: c'è anche Ofiuco, il portatore di serpenti, che nello zodiaco degli astrologi non compare e dove il Sole resta diciotto giorni. Nella Vergine si trattiene circa quarantacinque giorni, nello Scorpione appena una settimana."
 image_subjects:
   - it:Zodiaco
   - en:Zodiac
@@ -44,4 +44,4 @@ created: 2027-01-01T02:19:54.070Z
 
 # I segni zodiacali non coincidono con le costellazioni
 
-Secondo Roberto Ragazzoni, presidente dell'Istituto nazionale di astrofisica (Inaf), due fattori separano il segno zodiacale dalla costellazione in cui il Sole si trova davvero. Il primo è geometrico: le costellazioni occupano porzioni molto diverse dell'eclittica, il percorso apparente del Sole nel cielo, mentre l'astrologia la divide in dodici parti uguali. Il secondo è la precessione degli equinozi, il lento movimento dell'asse terrestre scoperto dopo la nascita dell'astrologia. In più di duemila anni dalla definizione dei segni, le stelle sono scivolate rispetto alle stagioni. ==Il Sole «del Leone» per l'astrologia non si trova quindi davanti alla costellazione del Leone.==
+Per l'oroscopo chi nasce il primo gennaio è del Capricorno, ma quel giorno il Sole si trova davanti alle stelle del Sagittario e ci resta fino al 20. Roberto Ragazzoni, presidente dell'Istituto nazionale di astrofisica, indica due ragioni. Le costellazioni occupano tratti molto diversi dell'eclittica, il cammino apparente del Sole tra le stelle, mentre l'astrologia divide lo zodiaco in dodici parti uguali. ==Inoltre la precessione degli equinozi, un lento movimento dell'asse terrestre, in oltre duemila anni ha fatto scivolare le stelle rispetto alle stagioni.==

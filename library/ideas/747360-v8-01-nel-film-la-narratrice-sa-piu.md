@@ -18,9 +18,9 @@ source:
 anchor: Quante volte, leggendo i grandi romanzi dell’Ottocento, si è desiderato che a un’eroina
 anchor_check: exact
 quiz:
-  q: Nel film Mina Tannenbaum di Martine Dugowson, che cosa accade quando la voce narrante pretende di conoscere le intenzioni di Mina meglio di lei?
-  a: "Mina la interrompe e la contraddice, dicendo che la visita la voleva fare da tempo: il personaggio può smentire chi lo racconta."
-deep: "Il film è costruito come un'intervista televisiva: la cugina, che vende i quadri di Mina, è l'unica a cui la regista affida il compito di leggere nell'animo delle protagoniste. La sua autorità è però poco credibile, perché nell'atelier dice che per vedere i quadri c'è sempre tempo. L'interruzione di Mina dura un attimo, con due voci che si accavallano."
+  q: "Che cosa fa Mina quando la narratrice le attribuisce un'intenzione improvvisa?"
+  a: "La interrompe e la contraddice."
+deep: "Il film si presenta come un servizio televisivo con le interviste a chi ha conosciuto Mina, e la narratrice è la cugina che vende i suoi quadri. Più avanti, quando la cugina racconta che Ethel aveva finito per preferire il ricordo dell'amica alla sua presenza, Mina non interrompe più."
 image_subjects:
   - it:Mina Tannenbaum
   - en:Mina Tannenbaum
@@ -31,6 +31,6 @@ model: claude-sonnet-5-5
 created: 2027-01-01T02:19:54.078Z
 ---
 
-# Nel film la narratrice sa più dei personaggi
+# In Mina Tannenbaum la protagonista contraddice la voce narrante
 
-In Mina Tannenbaum, esordio di Martine Dugowson nel lungometraggio, una cugina di Mina presta la voce ai pensieri più riposti delle due amiche protagoniste, e sa perfino ciò che è accaduto prima della sua nascita. Per Francesco Puma il gioco ricorda i grandi romanzi dell'Ottocento, il cui narratore pretendeva di conoscere i moti dell'animo che l'eroina stessa ignorava. Qui però l'eroina può rispondere: Mina interrompe la voce narrante e protesta che la visita al padre di Ethel la voleva fare da tempo. ==Il film concede al personaggio il diritto di contraddire chi lo racconta.== Più avanti, quando la cugina dice che Ethel preferiva il ricordo di Mina alla sua presenza, Mina non interrompe più.
+In Mina Tannenbaum (1994), esordio nel lungometraggio di Martine Dugowson, una cugina della protagonista fa da voce narrante e legge nell'animo delle due amiche, Mina ed Ethel. Francesco Puma la accosta ai romanzieri dell'Ottocento, che pretendevano di conoscere perfino i sentimenti oscuri alle loro stesse eroine. Quando la narratrice sostiene che a Mina è venuta all'improvviso la voglia di fare una visita, Mina la interrompe: quella visita l'aveva in programma da tempo. ==Nel film accade ciò che molti lettori di quei romanzi hanno desiderato: il personaggio dice a chi lo racconta che si sbaglia.==
