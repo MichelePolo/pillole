@@ -20,6 +20,10 @@ quiz:
   q: Dove si concentra il rivestimento ricco di ferro sul dente del varano?
   a: Sulla punta e lungo le seghettature del bordo tagliente, visibili come una linea arancione.
 deep: Anche alcuni dinosauri carnivori avevano denti ricurvi e seghettati. Cercare lo stesso rivestimento nei loro fossili è difficile perché la fossilizzazione altera i segnali chimici. In alcuni teropodi si conserva invece un altro dettaglio, una particolare struttura dello smalto lungo i dentelli.
+image_subjects:
+  - it:Drago di Komodo
+  - it:Dente
+  - it:Rettili
 image:
   key: cf04910c1dd992409a9265e3.webp
   w: 800
@@ -29,6 +33,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg
   article: it:Varanus komodoensis
   subject: Varano di Komodo
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.164Z

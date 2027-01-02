@@ -20,6 +20,9 @@ quiz:
   q: Perché il fossile di un carnivoro aiuta a capire il falso pollice del panda rosso?
   a: Quel parente arboricolo possedeva già un falso pollice. La presa sui rami offre una spiegazione precedente alla specializzazione alimentare per il bambù.
 deep: Simocyon era grande all’incirca come un puma. Il confronto interessa anche il panda gigante, più lontano nella parentela. Le differenze nella forma delle ossa suggeriscono che nelle due famiglie il falso pollice si sia sviluppato indipendentemente.
+image_subjects:
+  - it:Panda rosso
+  - en:Red panda
 image:
   key: a969d2177b19d679c566f204.webp
   w: 800
@@ -28,7 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:A_Kis_Panda.jpg
   article: it:Ailurus fulgens
-  subject: Panda rosso
+  subject: Panda minore
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.175Z

@@ -20,6 +20,9 @@ quiz:
   q: Perché era importante ritirare la mano prima di lasciare andare il furetto?
   a: Così il furetto doveva usare l’informazione del gesto appena visto per scegliere il recipiente, quando il dito era già altrove.
 deep: Lo studio comprendeva anche una prova di contatto visivo. I furetti domestici sostenevano lo sguardo più a lungo davanti alla persona con cui vivevano che davanti allo sperimentatore. In una scelta tra le due persone, tendevano inoltre ad avvicinarsi a quella familiare.
+image_subjects:
+  - it:Furetto
+  - en:Domestic ferret
 image:
   key: 43d80d0f600f553ba5fe7f2b.webp
   w: 377
@@ -28,7 +31,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Furets_albinos_champagne_et_zibeline_sable.jpg
   article: it:Mustela furo
-  subject: Furetti domestici
+  subject: Furetti albini champagne e zibellino
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.177Z

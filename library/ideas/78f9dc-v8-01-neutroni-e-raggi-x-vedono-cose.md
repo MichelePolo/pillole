@@ -20,6 +20,21 @@ quiz:
   q: Perché nello studio del fossile di Meilynodraco i neutroni hanno distinto lo scheletro meglio dei raggi X nelle lastre grandi?
   a: I raggi X scambiavano per osso i minerali della roccia di pari densità, mentre i neutroni, sensibili ai nuclei e a elementi leggeri come l'idrogeno, hanno dato un segnale più chiaro dello scheletro.
 deep: "Nel caso del fossile la difficoltà dei raggi X era concreta: alcuni minerali dell'arenaria avevano la stessa densità delle ossa, e il software scambiava continuamente la roccia per osso. Secondo Torsten Scheyer, che ha guidato lo scavo, l'imaging neutronico (immagini ottenute con i neutroni) del corpo dell'animale ha reso possibile l'intero studio. Le due tecniche usano lo stesso rivelatore alla linea di fascio NEUTRA."
+image_subjects:
+  - en:Meilynodraco
+  - en:Neutron imaging
+  - en:X-ray
+image:
+  key: ff95126b480859b313f6a135.webp
+  w: 800
+  h: 608
+  credit: T. M. Scheyer, G. Sobral, V. Buffa, J. Pople, R. Zboray, S. Azad, I. A. Benjamin, S. Clarke, D. C. Medich, V. V. Yako…
+  license: CC BY 4.0
+  page: https://commons.wikimedia.org/wiki/File:Meilynodraco_amonamarthi_(holotype,_WDC-DMQ-288).png
+  article: en:Meilynodraco
+  subject: Ricostruzione virtuale di Meilynodraco amonamarthi
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-22T02:20:24.652Z

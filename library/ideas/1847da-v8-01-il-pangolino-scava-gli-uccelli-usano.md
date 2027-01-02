@@ -20,18 +20,20 @@ quiz:
   q: Quale parte della tana del pangolino usavano soprattutto gli uccelli?
   a: Il cumulo di terra all’ingresso. Molti dei mammiferi osservati utilizzavano invece il cunicolo.
 deep: Le osservazioni sono durate dal 2020 al 2023. Gli studiosi hanno distinto le tane in cui il pangolino tornava da quelle in cui le telecamere non lo hanno più ripreso. Attorno alle prime hanno osservato una rete più complessa di frequentazioni fra specie.
+image_subjects:
+  - en:Chinese pangolin
+  - en:Pangolin
+  - it:Pangolino
 image:
-  key: 342b6d253242e981455c4a84.webp
+  key: 571f762eceb6ae0a984110f2.webp
   w: 800
-  h: 600
-  credit: Valerius Tygart
-  license: CC BY-SA 3.0
-  page: https://commons.wikimedia.org/wiki/File:Tree_Pangolin.JPG
-  article: it:Manis tricuspis
-  subject: Pangolino tricuspide (Phataginus tricuspis). Lo studio sulle tane riguarda il pangolino cinese.
-  focus:
-    x: 0.39
-    y: 0.37
+  h: 535
+  credit: U.S. Fish and Wildlife Service Headquarters
+  license: CC BY 2.0
+  page: https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_(29054818144).jpg
+  article: en:Chinese pangolin
+  subject: Manis pentadactyla
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.166Z

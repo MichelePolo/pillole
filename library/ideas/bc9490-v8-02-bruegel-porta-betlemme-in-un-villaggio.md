@@ -26,7 +26,16 @@ image_subjects:
   - en:The Numbering at the Bethlehem Census
   - it:Pieter Bruegel il Vecchio
   - it:Censimento di Betlemme
-image: {"key": "3b77d5ad05f204d44c58e514.webp", "w": 800, "h": 558, "credit": "Pieter Bruegel il Vecchio · riproduzione di JackyM59", "license": "Pubblico dominio", "page": "https://commons.wikimedia.org/wiki/File:Le_d%C3%A9nombrement_de_Bethl%C3%A9em_par_Pieter_Brueghel_l%27Ancien_-_1566_-_Bruxelles.jpg", "article": "it:Censimento di Betlemme", "subject": "Il censimento di Betlemme, Pieter Bruegel il Vecchio (1566)"}
+image:
+  key: 3b77d5ad05f204d44c58e514.webp
+  w: 800
+  h: 558
+  credit: Pieter Bruegel il Vecchio · riproduzione di JackyM59
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Le_d%C3%A9nombrement_de_Bethl%C3%A9em_par_Pieter_Brueghel_l%27Ancien_-_1566_-_Bruxelles.jpg
+  article: it:Censimento di Betlemme
+  subject: Il censimento di Betlemme di Bruegel
+  subject_by: model
 prompt_version: v8
 model: claude-sonnet-5-5
 created: 2026-12-25T02:20:03.817Z

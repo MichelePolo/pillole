@@ -1,6 +1,13 @@
 {
   "https://aeon.co/feed.rss": {
     "seen": [
+      "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
       "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
       "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
       "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
@@ -33,10 +40,30 @@
       "https://aeon.co/essays/how-to-use-physics-to-make-sense-of-the-messiness-of-life",
       "https://aeon.co/essays/the-psychology-of-separating-church-and-state"
     ],
-    "checkedAt": "2026-12-14T02:18:03.277Z"
+    "checkedAt": "2027-01-02T02:17:26.544Z"
   },
   "https://antirez.com/rss": {
     "seen": [
+      "http://antirez.com/news/100",
+      "http://antirez.com/news/101",
+      "http://antirez.com/news/102",
+      "http://antirez.com/news/103",
+      "http://antirez.com/news/104",
+      "http://antirez.com/news/105",
+      "http://antirez.com/news/106",
+      "http://antirez.com/news/107",
+      "http://antirez.com/news/108",
+      "http://antirez.com/news/109",
+      "http://antirez.com/news/110",
+      "http://antirez.com/news/111",
+      "http://antirez.com/news/112",
+      "http://antirez.com/news/113",
+      "http://antirez.com/news/114",
+      "http://antirez.com/news/115",
+      "http://antirez.com/news/116",
+      "http://antirez.com/news/117",
+      "http://antirez.com/news/118",
+      "http://antirez.com/news/119",
       "http://antirez.com/news/120",
       "http://antirez.com/news/121",
       "http://antirez.com/news/122",
@@ -86,7 +113,7 @@
       "http://antirez.com/news/164",
       "http://antirez.com/news/167"
     ],
-    "checkedAt": "2026-12-14T02:17:53.375Z"
+    "checkedAt": "2027-01-02T02:17:19.141Z"
   },
   "https://chalkdustmagazine.com/feed/": {
     "seen": [
@@ -101,10 +128,24 @@
       "https://chalkdustmagazine.com/read/issue-24/",
       "https://chalkdustmagazine.com/interviews/in-conversation-with-alex-bellos/"
     ],
-    "checkedAt": "2026-12-14T02:18:02.979Z"
+    "checkedAt": "2027-01-02T02:17:25.401Z"
   },
   "https://daily.jstor.org/feed/": {
     "seen": [
+      "https://daily.jstor.org/the-entangled-world-of-mangroves/",
+      "https://daily.jstor.org/keeping-time-a-new-years-collection/",
+      "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
+      "https://daily.jstor.org/the-masculinity-of-debt/",
+      "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+      "https://daily.jstor.org/our-most-popular-stories-of-2026/",
+      "https://daily.jstor.org/who-is-the-black-man-in-washington-crossing-the-delaware/",
+      "https://daily.jstor.org/the-crossfit-ideology/",
+      "https://daily.jstor.org/percy-shelleys-steamboat-dreams/",
+      "https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/",
+      "https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/",
+      "https://daily.jstor.org/10-poems-about-the-stars-and-the-cosmos/",
+      "https://daily.jstor.org/how-indian-textiles-changed-the-world/",
+      "https://daily.jstor.org/the-quest-for-a-universal-antivenom/",
       "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
       "https://daily.jstor.org/six-short-stories-for-a-complicated-christmas/",
       "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
@@ -142,10 +183,30 @@
       "https://daily.jstor.org/the-rise-and-fall-of-shanghais-sing-song-girls/",
       "https://daily.jstor.org/how-the-phone-book-taught-america-to-ask-for-answers/"
     ],
-    "checkedAt": "2026-12-14T02:18:03.683Z"
+    "checkedAt": "2027-01-02T02:17:27.271Z"
   },
   "https://danluu.com/atom.xml": {
     "seen": [
+      "https://danluu.com/hiring-lemons/",
+      "https://danluu.com/programming-books/",
+      "https://danluu.com/hn-comments/",
+      "https://danluu.com/web-bloat/",
+      "https://danluu.com/startup-options/",
+      "https://danluu.com/keyboard-v-mouse/",
+      "https://danluu.com/term-latency/",
+      "https://danluu.com/sattolo/",
+      "https://danluu.com/branch-prediction/",
+      "https://danluu.com/keyboard-latency/",
+      "https://danluu.com/filesystem-errors/",
+      "https://danluu.com/ui-compatibility/",
+      "https://danluu.com/android-updates/",
+      "https://danluu.com/bad-decisions/",
+      "https://danluu.com/input-lag/",
+      "https://danluu.com/fsyncgate/",
+      "https://danluu.com/overwatch-gender/",
+      "https://danluu.com/deconstruct-files/",
+      "https://danluu.com/algorithms-interviews/",
+      "https://danluu.com/p95-skill/",
       "https://danluu.com/discontinuities/",
       "https://danluu.com/cli-complexity/",
       "https://danluu.com/corp-eng-blogs/",
@@ -195,7 +256,7 @@
       "https://danluu.com/zitron/",
       "https://danluu.com/ambitious/"
     ],
-    "checkedAt": "2026-12-14T02:17:54.674Z"
+    "checkedAt": "2027-01-02T02:17:21.626Z"
   },
   "https://feeds.aps.org/rss/recent/physics.xml": {
     "seen": [
@@ -206,6 +267,46 @@
   },
   "https://interlude.hk/feed/": {
     "seen": [
+      "https://interlude.hk/khrushchevs-piano-by-caroline-swinburne/",
+      "https://interlude.hk/fanny-mendelssohn-hensel-january-dreams/",
+      "https://interlude.hk/the-vienna-new-years-concert-2027-the-russian-question/",
+      "https://interlude.hk/graham-ross-british-conductor/",
+      "https://interlude.hk/8-of-the-best-unaccompanied-violin-duets-of-all-time/",
+      "https://interlude.hk/auld-lang-syne-from-robert-burns-to-guy-lombardo/",
+      "https://interlude.hk/antonio-pappano-born-on-december-30-1959-the-drama-behind-the-music/",
+      "https://interlude.hk/rachmaninoffs-best-works-decade-by-decade/",
+      "https://interlude.hk/engaging-the-audience-top-concert-picks-of-2026/",
+      "https://interlude.hk/from-vienna-to-tokyo-a-bat-for-new-years-eve/",
+      "https://interlude.hk/a-well-deserved-holiday/",
+      "https://interlude.hk/the-final-symphony-mozarts-jupiter/",
+      "https://interlude.hk/review-john-eliot-gardiners-once-as-i-remember/",
+      "https://interlude.hk/mothers-of-the-great-romantic-era-composers-mahler-mendelssohn-and-liszt/",
+      "https://interlude.hk/mothers-of-the-great-romantic-era-composers-wagner-brahms-and-more/",
+      "https://interlude.hk/strings-attached-jian-wang-born-on-december-26-1968-and-goran-sollscher/",
+      "https://interlude.hk/corellis-christmas-concerto-and-the-italian-tradition/",
+      "https://interlude.hk/christmas-music-secrets-a-behind-the-scenes-quiz/",
+      "https://interlude.hk/the-art-of-the-unfinished/",
+      "https://interlude.hk/the-little-sculptures-of-japan-stephen-hartkes-netsuke/",
+      "https://interlude.hk/les-chemins-qui-montent-live/",
+      "https://interlude.hk/telemann-in-frankfurt/",
+      "https://interlude.hk/composers-that-have-composed-for-silence/",
+      "https://interlude.hk/inna-faliks-and-daniel-schlosberg-interpret-mahlers-sixth-symphony-in-zemlinskys-four-hand-piano-transcription/",
+      "https://interlude.hk/the-untold-story-of-the-nutcracker/",
+      "https://interlude.hk/modern-piano-quintets-in-brazil/",
+      "https://interlude.hk/brahms-facts-13-facts-you-didnt-know-about-the-great-composer/",
+      "https://interlude.hk/finding-something-to-say-on-this-day-mitsuko-uchida-was-born-20-december/",
+      "https://interlude.hk/the-last-performances-of-the-great-composers-part-1/",
+      "https://interlude.hk/the-best-viola-sonatas-ever-written-8-masterpieces-from-hummel-to-shostakovich/",
+      "https://interlude.hk/the-10-most-expensive-musical-instruments-ever-sold-at-auction/",
+      "https://interlude.hk/snow-outside-fire-within-andrea-marcon-and-chouchane-siranossian-bring-theatrical-vivaldi-to-hamburg/",
+      "https://interlude.hk/uana-barreto-brings-hermeto-pascoals-calendario-do-som-to-the-piano/",
+      "https://interlude.hk/beethoven-with-four-hands-born-on-december-17-1770-love-friendship-and-little-mercy/",
+      "https://interlude.hk/the-enchantment-and-ideology-of-handels-rinaldo/",
+      "https://interlude.hk/shujaat-khan-ensemble-the-ouds-hindustani-heirs/",
+      "https://interlude.hk/franco-fagioli-we-need-a-lot-of-beauty-in-this-world/",
+      "https://interlude.hk/camille-saint-saens-died-on-december-16-1921-a-final-journey-to-algiers/",
+      "https://interlude.hk/composers-favourite-books-part-1-what-berlioz-schumann-and-debussy-read/",
+      "https://interlude.hk/musical-scandals-that-changed-history/",
       "https://interlude.hk/bad-news-youre-allergic-to-nuts/",
       "https://interlude.hk/piotr-anderszewski-infinite-conversation/",
       "https://interlude.hk/bomsori-kim-born-on-december-13-1989-five-essential-recordings/",
@@ -243,10 +344,15 @@
       "https://interlude.hk/how-well-do-you-know-chopin-10-question-quiz/",
       "https://interlude.hk/arthur-honegger-died-on-november-27-1955-five-symphonies-sounds-of-a-troubled-world/"
     ],
-    "checkedAt": "2026-12-14T02:18:17.181Z"
+    "checkedAt": "2027-01-02T02:17:37.341Z"
   },
   "https://lilianweng.github.io/index.xml": {
     "seen": [
+      "https://lilianweng.github.io/faq/",
+      "https://lilianweng.github.io/posts/2017-06-21-overview/",
+      "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+      "https://lilianweng.github.io/posts/2017-07-22-stock-rnn-part-2/",
+      "https://lilianweng.github.io/posts/2017-08-01-interpretation/",
       "https://lilianweng.github.io/posts/2017-08-20-gan/",
       "https://lilianweng.github.io/posts/2017-09-28-information-bottleneck/",
       "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
@@ -296,10 +402,32 @@
       "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
       "https://lilianweng.github.io/posts/2026-07-04-harness/"
     ],
-    "checkedAt": "2026-12-14T02:17:53.507Z"
+    "checkedAt": "2027-01-02T02:17:19.350Z"
   },
   "https://maddmaths.simai.eu/feed/": {
     "seen": [
+      "https://maddmaths.simai.eu/divulgazione/rubriche/dialogo-numeri-primi/dialogo-sui-numeri-primi-11/",
+      "https://maddmaths.simai.eu/divulgazione/rubriche/l-editoriale/il-2026-di-maddmaths/",
+      "https://maddmaths.simai.eu/divulgazione/humath/diario-da-bergen-la-matematica-dopo-lia-humath-project/",
+      "https://maddmaths.simai.eu/divulgazione/rubriche/la-lente-matematica/la-serie-a-alla-pausa-natalizia/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-23/",
+      "https://maddmaths.simai.eu/divulgazione/humath/humath-il-lato-umano-della-matematica-presentazione/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-22/",
+      "https://maddmaths.simai.eu/news-2/openai-birch-e-swinnerton-dyer/",
+      "https://maddmaths.simai.eu/archimede/indicazioni-licei-4_2026/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-21/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-20/",
+      "https://maddmaths.simai.eu/divulgazione/codogno-il-non-praticante/irrilevanti/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-19/",
+      "https://maddmaths.simai.eu/persone/il-cervello-e-il-sistema-complesso-per-eccellenza-intervista-a-martina-bulai/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-18/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-17/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-16/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-15/",
+      "https://maddmaths.simai.eu/ailaxmaddmaths/pensare-per-paradossi-2026-27-al-via-il-grande-concorso-per-le-scuole/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-14/",
+      "https://maddmaths.simai.eu/mathsjam/cento-mathsjam-ovvero-otto-anni-di-matematica-al-pub/",
+      "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-13/",
       "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-12/",
       "https://maddmaths.simai.eu/rudi-mathematici/newsletter/rm335/",
       "https://maddmaths.simai.eu/rudi-mathematici/rude-avvento-11/",
@@ -357,10 +485,11 @@
       "https://maddmaths.simai.eu/divulgazione/codogno-il-non-praticante/mai-fidarsi-di-una-risposta-semplice/",
       "https://maddmaths.simai.eu/news-2/quasi-risolta-la-congettura-di-graham/"
     ],
-    "checkedAt": "2026-12-14T02:17:56.654Z"
+    "checkedAt": "2027-01-02T02:17:22.292Z"
   },
   "https://musicologynow.org/feed/": {
     "seen": [
+      "https://musicologynow.org/the-changing-tunes-of-secretarial-work/",
       "https://musicologynow.org/when-the-music-stopped-rethinking-creativity-through-live-coding/",
       "https://musicologynow.org/queer-affects-and-big-feelings-on-the-i-saw-the-tv-glow-soundtrack/",
       "https://musicologynow.org/sonoridades-movilizadas-repertorios-afectivos-de-la-lucha-por-la-legalizacion-del-aborto/",
@@ -373,7 +502,7 @@
       "https://musicologynow.org/listening-for-foremothers-in-rosalias-lux/",
       "https://musicologynow.org/out-of-the-lab/"
     ],
-    "checkedAt": "2026-12-14T02:18:15.465Z"
+    "checkedAt": "2027-01-02T02:17:36.024Z"
   },
   "https://nmbx.newmusicusa.org/feed/": {
     "seen": [
@@ -388,10 +517,50 @@
       "https://newmusicusa.org/nmbx/five-years-five-reflections/",
       "https://newmusicusa.org/nmbx/how-music-can-make-a-city-the-louisville-example/"
     ],
-    "checkedAt": "2026-12-14T02:18:19.002Z"
+    "checkedAt": "2027-01-02T02:17:39.357Z"
   },
   "https://physicsworld.com/feed/": {
     "seen": [
+      "https://physicsworld.com/a/martian-volcanos-may-be-dormant-not-extinct/",
+      "https://physicsworld.com/a/scientists-condemn-us-approval-for-ai-data-centre-in-space/",
+      "https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/",
+      "https://physicsworld.com/a/generalized-entropy-framework-extends-the-foundations-of-thermodynamics/",
+      "https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/",
+      "https://physicsworld.com/a/simple-crystal-validates-quantum-critical-scaling-laws/",
+      "https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/",
+      "https://physicsworld.com/a/a-review-on-trap-dominated-physics-in-indoor-organic-photovoltaics/",
+      "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+      "https://physicsworld.com/a/a-new-trick-up-your-sleeve-a-wearable-touchscreen/",
+      "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+      "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/",
+      "https://physicsworld.com/a/transforming-quantum-dots-into-programmable-sources-of-coherent-light/",
+      "https://physicsworld.com/a/want-to-send-a-message-that-cant-be-blocked-try-using-gravity/",
+      "https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/",
+      "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
+      "https://physicsworld.com/a/physics-worlds-podcasts-highlights-of-2026-include-static-electricity-and-sci-fi-films/",
+      "https://physicsworld.com/a/word-wave-puzzle-no-11/",
+      "https://physicsworld.com/a/ask-me-anything-tabbetha-dobbins-resilience-comes-from-finding-a-successful-way-to-approach-uncertainty/",
+      "https://physicsworld.com/a/why-we-need-a-strong-theoretical-physics-community-in-the-advent-of-ai/",
+      "https://physicsworld.com/a/life-and-death-meteorology-the-true-science-behind-the-movie-pressure/",
+      "https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/",
+      "https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/",
+      "https://physicsworld.com/a/neutron-and-x-ray-imaging-reveals-new-jurassic-reptile-species/",
+      "https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/",
+      "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
+      "https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/",
+      "https://physicsworld.com/a/transforming-qa-data-into-clinical-intelligence-introducing-the-simon-analytics-platform/",
+      "https://physicsworld.com/a/quiz-of-the-week-what-could-confirm-the-creation-of-a-quark-gluon-plasma-in-light-nuclei-collisions/",
+      "https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/",
+      "https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/",
+      "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+      "https://physicsworld.com/a/new-microscope-uses-light-and-electrons-to-overcome-the-diffraction-limit-at-high-speed/",
+      "https://physicsworld.com/a/nanolasers-get-even-smaller/",
+      "https://physicsworld.com/a/physics-based-firms-pick-up-institute-of-physics-2026-business-awards-at-parliamentary-event/",
+      "https://physicsworld.com/a/a-review-on-quantum-materials-based-energy-harvesting/",
+      "https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/",
+      "https://physicsworld.com/a/levitated-magnet-sets-new-spinning-speed-record/",
+      "https://physicsworld.com/a/how-to-spot-a-quark-gluon-plasma-when-light-nuclei-collide/",
+      "https://physicsworld.com/a/ion-pumps-rise-to-the-noble-gas-challenge/",
       "https://physicsworld.com/a/philosophy-of-physics-degrees-heres-why-theyre-worth-studying/",
       "https://physicsworld.com/a/when-more-qubits-mean-fewer-errors/",
       "https://physicsworld.com/a/from-high-school-project-to-clinical-design-screening-for-alzheimers-disease/",
@@ -457,10 +626,25 @@
       "https://physicsworld.com/a/quantum-information-reveals-limits-of-neutrino-flavour-measurements/",
       "https://physicsworld.com/a/quiz-of-the-week-what-is-the-name-of-the-committee-that-seeks-to-get-stem-educated-democrats-into-office/"
     ],
-    "checkedAt": "2026-12-14T02:17:58.013Z"
+    "checkedAt": "2027-01-02T02:17:22.759Z"
   },
   "https://plato.stanford.edu/rss/sep.xml": {
     "seen": [
+      "https://plato.stanford.edu/entries/cusanus/",
+      "https://plato.stanford.edu/entries/moral-sentimentalism/",
+      "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "https://plato.stanford.edu/entries/love/",
+      "https://plato.stanford.edu/entries/nietzsche-life-works/",
+      "https://plato.stanford.edu/entries/civil-disobedience/",
+      "https://plato.stanford.edu/entries/polqar/",
+      "https://plato.stanford.edu/entries/aesthetics-18th-british/",
+      "https://plato.stanford.edu/entries/ibn-arabi-school/",
+      "https://plato.stanford.edu/entries/teleological-arguments/",
+      "https://plato.stanford.edu/entries/maritain/",
+      "https://plato.stanford.edu/entries/existentialism/",
+      "https://plato.stanford.edu/entries/william-champeaux/",
+      "https://plato.stanford.edu/entries/model-theory/",
+      "https://plato.stanford.edu/entries/common-knowledge/",
       "https://plato.stanford.edu/entries/neo-kantianism/",
       "https://plato.stanford.edu/entries/legal-probabilism/",
       "https://plato.stanford.edu/entries/content-teleological/",
@@ -526,7 +710,7 @@
       "https://plato.stanford.edu/entries/consequentializing/",
       "https://plato.stanford.edu/entries/closure-epistemic/"
     ],
-    "checkedAt": "2026-12-14T02:18:03.185Z"
+    "checkedAt": "2027-01-02T02:17:26.302Z"
   },
   "https://plus.maths.org/content/rss.xml": {
     "seen": [
@@ -541,10 +725,21 @@
       "https://plus.maths.org/international-congress-mathematicians-2026",
       "https://plus.maths.org/how-understanding-risk-empowers-communities"
     ],
-    "checkedAt": "2026-12-14T02:18:01.148Z"
+    "checkedAt": "2027-01-02T02:17:23.767Z"
   },
   "https://psyche.co/feed": {
     "seen": [
+      "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+      "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+      "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+      "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+      "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
+      "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
       "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
       "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
       "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
@@ -588,10 +783,12 @@
       "https://psyche.co/turning-points/my-er-regulars-spat-at-me-and-opened-my-mind",
       "https://psyche.co/turning-points/how-a-revelation-at-home-made-me-rethink-delusion"
     ],
-    "checkedAt": "2026-12-14T02:18:03.423Z"
+    "checkedAt": "2027-01-02T02:17:26.897Z"
   },
   "https://publicdomainreview.org/rss.xml": {
     "seen": [
+      "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
+      "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
       "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
       "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
       "https://publicdomainreview.org/collection/alpine-architecture",
@@ -694,10 +891,43 @@
       "https://publicdomainreview.org/collection/zetetic-astronomy",
       "https://publicdomainreview.org/collection/marian-wawrzeniecki"
     ],
-    "checkedAt": "2026-12-14T02:18:11.036Z"
+    "checkedAt": "2027-01-02T02:17:31.980Z"
   },
   "https://quinlan.it/feed/": {
     "seen": [
+      "https://quinlan.it/2027/01/01/paspocalypse/",
+      "https://quinlan.it/2027/01/01/million-dollar-baby/",
+      "https://quinlan.it/2026/12/31/mina-tannenbaum/",
+      "https://quinlan.it/2026/12/31/uscite-in-sala-31-dicembre-2026/",
+      "https://quinlan.it/2026/12/31/mezzogiorno-e-mezzo-di-fuoco/",
+      "https://quinlan.it/2026/12/31/falbalas/",
+      "https://quinlan.it/2026/12/30/paperino-e-lecologia/",
+      "https://quinlan.it/2026/12/30/space-cowboys/",
+      "https://quinlan.it/2026/12/28/i-ponti-di-madison-county/",
+      "https://quinlan.it/2026/12/28/lettera-a-breznev/",
+      "https://quinlan.it/2026/12/28/sogni/",
+      "https://quinlan.it/2026/12/28/ces-amours-la/",
+      "https://quinlan.it/2026/12/26/lassassinio-di-papa-natale/",
+      "https://quinlan.it/2026/12/26/jumanji-open-world/",
+      "https://quinlan.it/2026/12/26/le-mariage-de-chiffon/",
+      "https://quinlan.it/2026/12/26/il-texano-dagli-occhi-di-ghiaccio/",
+      "https://quinlan.it/2026/12/25/roman-de-gare/",
+      "https://quinlan.it/2026/12/25/intervista-a-salvatore-mereu/",
+      "https://quinlan.it/2026/12/24/cosi-come-sei/",
+      "https://quinlan.it/2026/12/24/salute/",
+      "https://quinlan.it/2026/12/23/intervista-a-masaya-tsutsumi/",
+      "https://quinlan.it/2026/12/22/intervista-a-kazuya-murayama/",
+      "https://quinlan.it/2026/12/20/lei-che-brilla-nella-battaglia/",
+      "https://quinlan.it/2026/12/15/unaltra-notte-violenta-e-silenziosa/",
+      "https://quinlan.it/2026/12/13/il-caso-marie-claire/",
+      "https://quinlan.it/2026/12/19/buddy-2026/",
+      "https://quinlan.it/2026/12/18/filipinana/",
+      "https://quinlan.it/2026/12/12/i-swear-e-piu-forte-di-me/",
+      "https://quinlan.it/2026/12/16/avengers-doomsday/",
+      "https://quinlan.it/2026/12/16/dune-parte-tre/",
+      "https://quinlan.it/2026/12/17/nella-gioia-e-nel-dolore/",
+      "https://quinlan.it/2026/12/17/uscite-in-sala-17-dicembre-2026/",
+      "https://quinlan.it/2026/12/14/cambiare-lacqua-ai-fiori/",
       "https://quinlan.it/2026/12/08/palestina-citazione/",
       "https://quinlan.it/2026/12/08/fiji/",
       "https://quinlan.it/2026/12/08/per-finta/",
@@ -761,10 +991,14 @@
       "https://quinlan.it/2026/11/06/rocky-ii/",
       "https://quinlan.it/2026/11/05/25-missione-hydra/"
     ],
-    "checkedAt": "2026-12-14T02:18:14.699Z"
+    "checkedAt": "2027-01-02T02:17:34.878Z"
   },
   "https://simonwillison.net/atom/entries/": {
     "seen": [
+      "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "https://simonwillison.net/2026/Dec/9/dbshare-town/",
       "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -789,7 +1023,7 @@
       "https://simonwillison.net/2026/Oct/12/python-3-15/",
       "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
     ],
-    "checkedAt": "2026-12-14T02:17:51.744Z"
+    "checkedAt": "2027-01-02T02:17:18.406Z"
   },
   "https://theconversation.com/profiles/nello-cristianini-241151/articles.atom": {
     "seen": [
@@ -801,7 +1035,7 @@
       "https://theconversation.com/eu-approves-draft-law-to-regulate-ai-heres-how-it-will-work-205672",
       "https://theconversation.com/ai-could-soon-be-making-major-scientific-discoveries-a-machine-could-even-win-a-nobel-prize-one-day-243996"
     ],
-    "checkedAt": "2026-12-14T02:17:54.921Z"
+    "checkedAt": "2027-01-02T02:17:21.930Z"
   },
   "https://thegradient.pub/rss/": {
     "seen": [
@@ -821,10 +1055,30 @@
       "https://thegradient.pub/dialog/",
       "https://thegradient.pub/virtue-ethics-ai-alignment/"
     ],
-    "checkedAt": "2026-12-14T02:17:54.201Z"
+    "checkedAt": "2027-01-02T02:17:20.897Z"
   },
   "https://www.agendadigitale.eu/feed/": {
     "seen": [
+      "https://www.agendadigitale.eu/sicurezza/nis2-quali-incidenti-segnalare-dal-1-gennaio-e-come-evitare-sanzioni/",
+      "https://www.agendadigitale.eu/cultura-digitale/wamo-conto-aziendale-zero-spese-iban-europeo/",
+      "https://www.agendadigitale.eu/infrastrutture/cloud-della-pa-perche-il-psn-conviene-ai-soci-anche-se-e-in-perdita/",
+      "https://www.agendadigitale.eu/infrastrutture/la-corsa-mondiale-alla-fibra-ottica-per-lai-che-insegna-allitalia-il-caso-prysmian/",
+      "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/modelli-ai-cinesi-il-piano-usa-per-identificare-chi-li-scarica/",
+      "https://www.agendadigitale.eu/cultura-digitale/hype-business-conto-partita-iva-bonus-100-euro/",
+      "https://www.agendadigitale.eu/sicurezza/nexi-cvv-rubati-il-rischio-dei-dati-conservati-senza-motivo/",
+      "https://www.agendadigitale.eu/cultura-digitale/trade-republic-saveback-cashback-1-per-cento/",
+      "https://www.agendadigitale.eu/intelligenza-artificiale-ai/il-controllo-umano-degli-agenti-ai-e-sempre-piu-difficile-ecco-perche/",
+      "https://www.agendadigitale.eu/cultura-digitale/lai-ci-cambia-le-parole-in-gioco-ce-la-sovranita-della-mente/",
+      "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/nuova-costituzione-di-claude-il-potere-di-disubbidire-allutente/",
+      "https://www.agendadigitale.eu/mercati-digitali/quanto-costa-leuro-digitale-i-conti-di-banca-ditalia/",
+      "https://www.agendadigitale.eu/quantum-computing/quantum-protagonisti/lutech-nel-quantum-computing-applicazioni-industriali-e-reti-sicure/",
+      "https://www.agendadigitale.eu/industria-5-0/dati-di-magazzino-il-costo-del-divario-tra-sistemi-e-realta-fisica/",
+      "https://www.agendadigitale.eu/intelligenza-artificiale-ai/i-semi-digitali-per-unitalia-migliore-nel-2027/",
+      "https://www.agendadigitale.eu/cittadinanza-digitale/pagamenti-digitali/le-migliori-carte-prepagate-senza-conto-corrente/",
+      "https://www.agendadigitale.eu/startup/startup-italiane-il-bilancio-del-2026-tra-successi-e-ritardi/",
+      "https://www.agendadigitale.eu/procurement/sovranita-ai-e-manovra-2027-lo-scontro-sugli-acquisti-pubblici/",
+      "https://www.agendadigitale.eu/whitepaper/pagamenti-digitali-whitepaper/quanto-costa-il-pos-tra-canone-e-commissioni/",
+      "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/modelli-ai-la-classifica-dopo-astra-6-3/",
       "https://www.agendadigitale.eu/sanita/tempi-di-risposta-dei-sistemi-clinici-cosa-misurare-dopo-il-collaudo/",
       "https://www.agendadigitale.eu/infrastrutture/nvidia-mossa-anti-contrabbando-si-fa-garante-dei-propri-clienti/",
       "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/quality-jobs-act-lue-vuole-un-umano-dietro-ogni-licenziamento/",
@@ -874,10 +1128,22 @@
       "https://www.agendadigitale.eu/industry-4-0/elezioni-usa-gli-effetti-su-digitale-e-ai-che-vedremo-anche-in-europa/",
       "https://www.agendadigitale.eu/quantum-computing/quantum-protagonisti/planckian-e-i-qubit-superconduttivi-tecnologia-e-obiettivi/"
     ],
-    "checkedAt": "2026-12-14T02:17:53.452Z"
+    "checkedAt": "2027-01-02T02:17:19.244Z"
   },
   "https://www.cinefiliaritrovata.it/feed/": {
     "seen": [
+      "https://www.cinefiliaritrovata.it/the-debut-nella-restaurazione-della-maschera/",
+      "https://www.cinefiliaritrovata.it/il-meglio-del-2026-secondo-i-redattori/",
+      "https://www.cinefiliaritrovata.it/i-migliori-film-del-2025-2-2-2/",
+      "https://www.cinefiliaritrovata.it/la-favola-concreta-di-la-vita-e-meravigliosa/",
+      "https://www.cinefiliaritrovata.it/addio-a-clint-eastwood-i-conflitti-degli-eroi-comuni/",
+      "https://www.cinefiliaritrovata.it/nella-gioia-e-nel-dolore-tra-sorrisi-e-lacrime/",
+      "https://www.cinefiliaritrovata.it/la-storia-fuori-campo-lavventura-di-sguardi-in-camera/",
+      "https://www.cinefiliaritrovata.it/le-spettacolari-contraddizioni-di-dune-parte-tre/",
+      "https://www.cinefiliaritrovata.it/avengers-doomsday-la-costosa-soap-opera-del-mcu/",
+      "https://www.cinefiliaritrovata.it/e-se-tutto-il-cinema-di-nanni-moretti-fosse-un-lungo-film-damore/",
+      "https://www.cinefiliaritrovata.it/exit-8-come-feed-scrollato-allinfinito/",
+      "https://www.cinefiliaritrovata.it/il-corsetto-per-resistere-con-dolcezza-a-tempi-feroci/",
       "https://www.cinefiliaritrovata.it/speciale-you-can-see-everything-metodo-in-abisso/",
       "https://www.cinefiliaritrovata.it/scrooge-e-la-maschera-liminale-di-johnny-depp/",
       "https://www.cinefiliaritrovata.it/unaltra-notte-violenta-e-silenziosa-o-come-santa-claus-si-ricompro-il-natale/",
@@ -900,10 +1166,50 @@
       "https://www.cinefiliaritrovata.it/junk-e-la-ballata-dello-slacker/",
       "https://www.cinefiliaritrovata.it/il-cile-di-helvio-soto/"
     ],
-    "checkedAt": "2026-12-14T02:18:17.046Z"
+    "checkedAt": "2027-01-02T02:17:36.668Z"
   },
   "https://www.dailyartmagazine.com/feed/": {
     "seen": [
+      "https://www.dailyartmagazine.com/10-places-from-iconic-paintings-to-visit-in-france/",
+      "https://www.dailyartmagazine.com/artsy-new-years-resolutions/",
+      "https://www.dailyartmagazine.com/masterpiece-story-self-portrait-with-bandaged-ear-by-vincent-van-gogh/",
+      "https://www.dailyartmagazine.com/hell-hath-no-fury-the-merry-murderesses-of-early-modern-art/",
+      "https://www.dailyartmagazine.com/10-japanese-shunga-that-will-shock-you/",
+      "https://www.dailyartmagazine.com/10-van-gogh-spring-paintings/",
+      "https://www.dailyartmagazine.com/a-decade-of-change-the-90s-at-tate-britain-london/",
+      "https://www.dailyartmagazine.com/a-new-way-to-look-at-roy-lichtenstein-at-the-whitney/",
+      "https://www.dailyartmagazine.com/henri-de-toulouse-lautrec-life-is-beautiful/",
+      "https://www.dailyartmagazine.com/10-things-to-know-about-edouard-manet/",
+      "https://www.dailyartmagazine.com/dinner-by-lamplight-felix-vallotton/",
+      "https://www.dailyartmagazine.com/gabriele-munter-breakfast-of-birds/",
+      "https://www.dailyartmagazine.com/chirstmas-cards-made-by-artists/",
+      "https://www.dailyartmagazine.com/tcaganer-christmas-tradition/",
+      "https://www.dailyartmagazine.com/andy-warhol-love-christmas/",
+      "https://www.dailyartmagazine.com/fish-paintings/",
+      "https://www.dailyartmagazine.com/lilla-cabot-perry-artworks/",
+      "https://www.dailyartmagazine.com/the-art-of-new-beginnings/",
+      "https://www.dailyartmagazine.com/winter-in-art-10-winter-paintings/",
+      "https://www.dailyartmagazine.com/pieter-bruegel-hunters-in-the-snow/",
+      "https://www.dailyartmagazine.com/erna-rosenstein-surrealist-in-the-country-where-surrealism-didnt-exist/",
+      "https://www.dailyartmagazine.com/tadeusz-rolke-in-10-photographs/",
+      "https://www.dailyartmagazine.com/the-schloss-collection/",
+      "https://www.dailyartmagazine.com/solah-shringar-the-art-of-bridal-adornment-in-hindu-tradition/",
+      "https://www.dailyartmagazine.com/masterpiece-story-adoration-of-the-shepherds-by-lorenzo-lotto/",
+      "https://www.dailyartmagazine.com/giotto-ognissanti-madonna/",
+      "https://www.dailyartmagazine.com/10-photographers-documenting-the-migrant-experience/",
+      "https://www.dailyartmagazine.com/5-artists-who-were-migrants/",
+      "https://www.dailyartmagazine.com/immigrants-and-refugees-in-rembrandts-world/",
+      "https://www.dailyartmagazine.com/banksy-refugees/",
+      "https://www.dailyartmagazine.com/the-holiday-tales-behind-5-artworks-you-may-not-know/",
+      "https://www.dailyartmagazine.com/beyond-the-woman-in-gold-the-story-of-adeles-bloch-bauer-nieces/",
+      "https://www.dailyartmagazine.com/wojtek-siudmak/",
+      "https://www.dailyartmagazine.com/art-in-harry-potter-films/",
+      "https://www.dailyartmagazine.com/5-caravaggisti-you-need-to-know/",
+      "https://www.dailyartmagazine.com/all-the-caravaggios-you-have-to-see-in-rome/",
+      "https://www.dailyartmagazine.com/tenebrism-101/",
+      "https://www.dailyartmagazine.com/caravaggisti-fans-epigons-masters/",
+      "https://www.dailyartmagazine.com/paintings-movie-accountant/",
+      "https://www.dailyartmagazine.com/women-of-the-dutch-golden-age/",
       "https://www.dailyartmagazine.com/christinas-world-andrew-wyeth/",
       "https://www.dailyartmagazine.com/masterpiece-story-the-reluctant-bride-by-auguste-toulmouche/",
       "https://www.dailyartmagazine.com/boys-plants-paintings/",
@@ -939,10 +1245,50 @@
       "https://www.dailyartmagazine.com/10-masterpieces-for-dailyart-apps-birthday/",
       "https://www.dailyartmagazine.com/holiday-season-is-coming-5-beautiful-christmas-cards/"
     ],
-    "checkedAt": "2026-12-14T02:18:15.516Z"
+    "checkedAt": "2027-01-02T02:17:36.292Z"
   },
   "https://www.doppiozero.com/rss.xml": {
     "seen": [
+      "https://www.doppiozero.com/anna-jermolaewa-loggetto-come-prisma",
+      "https://www.doppiozero.com/krasznahorkai-un-dittico",
+      "https://www.doppiozero.com/sperare-o-di-sperare",
+      "https://www.doppiozero.com/il-libro-perduto-di-antonin-artaud",
+      "https://www.doppiozero.com/fjord-interrogare-il-disagio",
+      "https://www.doppiozero.com/il-gatto-selvatico-10-la-mia-sardegna",
+      "https://www.doppiozero.com/david-claerbout-riavvolgere-il-tempo",
+      "https://www.doppiozero.com/polanski-di-me-e-di-mio-padre",
+      "https://www.doppiozero.com/michel-pastoureau-dipingere-il-colore",
+      "https://www.doppiozero.com/blade-runner-2099-una-sfera-di-empatia",
+      "https://www.doppiozero.com/italia-senza-canone",
+      "https://www.doppiozero.com/claudia-durastanti-confusione-rosa",
+      "https://www.doppiozero.com/christian-lehnert-laltra-germania",
+      "https://www.doppiozero.com/annunciazione-artemisia-gentileschi",
+      "https://www.doppiozero.com/dress-code-32-100-vera-pelle",
+      "https://www.doppiozero.com/alain-urrutia-e-il-morandi-strappato",
+      "https://www.doppiozero.com/fs-fitzgerald-tenero-e-il-tacchino",
+      "https://www.doppiozero.com/il-furto-delle-storie-di-natale",
+      "https://www.doppiozero.com/you-can-see-everything-cherchez-la-femme",
+      "https://www.doppiozero.com/il-gatto-selvatico-9-gela-realta-e-condizione-umana",
+      "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon",
+      "https://www.doppiozero.com/otello-scene-da-un-naufragio-psichico",
+      "https://www.doppiozero.com/deborah-levy-gertrude-stein-genio-parigi",
+      "https://www.doppiozero.com/pacchetti-entomologici",
+      "https://www.doppiozero.com/fabio-mauri-gli-anni-dellaquila",
+      "https://www.doppiozero.com/fiabe-filosofiche-scritte-e-cantate",
+      "https://www.doppiozero.com/ce-uno-sciamano-nel-tuo-giardino",
+      "https://www.doppiozero.com/conoscere-e-riconoscere",
+      "https://www.doppiozero.com/affidarsi-alle-mele-cezanne-e-noi",
+      "https://www.doppiozero.com/john-harrison-benvenuti-weirdland",
+      "https://www.doppiozero.com/john-cage-invenzioni-e-funghi",
+      "https://www.doppiozero.com/edipo-in-libano",
+      "https://www.doppiozero.com/yong-shu-hoong-intervista-da-singapore",
+      "https://www.doppiozero.com/il-gatto-selvatico-8-risotto-alla-milanese",
+      "https://www.doppiozero.com/suore-violenze-e-obbedienza",
+      "https://www.doppiozero.com/horvat-e-il-corpo-davanti-allimmagine",
+      "https://www.doppiozero.com/la-retorica-dellia",
+      "https://www.doppiozero.com/la-rete-dal-sogno-alla-merdificazione",
+      "https://www.doppiozero.com/maria-zambrano-antigone-diotima",
+      "https://www.doppiozero.com/saibene-milano-dalla-alla-z",
       "https://www.doppiozero.com/cibi-e-scorpacciate-fuori-orario",
       "https://www.doppiozero.com/gordon-matta-clark-creatore-distruttore",
       "https://www.doppiozero.com/pievani-ignoranza-fraudolenta-e-ignoranza-salutare",
@@ -1059,10 +1405,24 @@
       "https://www.doppiozero.com/il-gatto-selvatico-2-era-nato-per-il-cinema",
       "https://www.doppiozero.com/lascaux-il-rettangolo-originario"
     ],
-    "checkedAt": "2026-12-14T02:18:10.682Z"
+    "checkedAt": "2027-01-02T02:17:30.128Z"
   },
   "https://www.ilpost.it/scienza/feed/": {
     "seen": [
+      "https://www.ilpost.it/2026/12/31/rete-ovarii-ricercatrice-vestigiale-anbarci/",
+      "https://www.ilpost.it/2026/12/30/stazione-spaziale-internazionale-guasto-risolto-sistema-raffreddamento/",
+      "https://www.ilpost.it/2026/12/29/colorado-omicidio-1970-test-dna/",
+      "https://www.ilpost.it/2026/12/28/meteorite-vercelli-dicembre-2026/",
+      "https://www.ilpost.it/2026/12/26/best-of-bestie-7/",
+      "https://www.ilpost.it/2026/12/26/leisure-sickness-malattia-tempo-libero-vacanza/",
+      "https://www.ilpost.it/2026/12/25/pizzo-calabro-pesce-balestra-maculato-mediterraneo/",
+      "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/",
+      "https://www.ilpost.it/2026/12/24/amaro-dopo-pasto/",
+      "https://www.ilpost.it/2026/12/23/mers-cina/",
+      "https://www.ilpost.it/2026/12/21/solstizio-lnverno-2026/",
+      "https://www.ilpost.it/2026/12/19/weekly-beasts-620/",
+      "https://www.ilpost.it/2026/12/15/uova-guscio-studio-fragile-resistente/",
+      "https://www.ilpost.it/2026/12/14/latte-intero-scremato-salute/",
       "https://www.ilpost.it/2026/12/12/weekly-beasts-619/",
       "https://www.ilpost.it/2026/12/10/animali-buffi-3/",
       "https://www.ilpost.it/2026/12/08/prime-immagini-spazio-roman-space-telescope-nasa/",
@@ -1120,10 +1480,18 @@
       "https://www.ilpost.it/2026/10/30/posto-sicuro-treno/",
       "https://www.ilpost.it/2026/11/03/dentifricio-brufoli-serve-danni/"
     ],
-    "checkedAt": "2026-12-14T02:17:56.754Z"
+    "checkedAt": "2027-01-02T02:17:22.380Z"
   },
   "https://www.iltascabile.com/feed/": {
     "seen": [
+      "https://www.iltascabile.com/letterature/fantasia-canaglia/",
+      "https://www.iltascabile.com/societa/deus-ex-machina/",
+      "https://www.iltascabile.com/scienze/privilegio-relazionale/",
+      "https://www.iltascabile.com/recensioni/occidente-giustizia-gustavo-gozzi/",
+      "https://www.iltascabile.com/linguaggi/dentro-non-vogliamo-vedere-roba-genere/",
+      "https://www.iltascabile.com/letterature/manganello-sparito/",
+      "https://www.iltascabile.com/societa/bismillah-est-police/",
+      "https://www.iltascabile.com/scienze/riavvolgere-nastro-vita/",
       "https://www.iltascabile.com/recensioni/occhio-rasoio-mondo-interfaccia-ingrid-guardiola/",
       "https://www.iltascabile.com/linguaggi/felicity-conditions-cinema-regole-processo/",
       "https://www.iltascabile.com/letterature/prossimita-questi-pericoli/",
@@ -1159,10 +1527,30 @@
       "https://www.iltascabile.com/linguaggi/fauna-cadaverica-controculture/",
       "https://www.iltascabile.com/linguaggi/sogno-carnevale-rimosso/"
     ],
-    "checkedAt": "2026-12-14T02:18:08.344Z"
+    "checkedAt": "2027-01-02T02:17:29.062Z"
   },
   "https://www.johndcook.com/blog/feed/": {
     "seen": [
+      "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+      "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+      "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
+      "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+      "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "https://www.johndcook.com/blog/2026/12/26/good-integers/",
+      "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
+      "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+      "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+      "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+      "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+      "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+      "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+      "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+      "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+      "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
+      "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+      "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
       "https://www.johndcook.com/blog/2026/12/13/krzyz/",
       "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
       "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
@@ -1182,10 +1570,34 @@
       "https://www.johndcook.com/blog/2026/11/27/triangles-without-pentagons/",
       "https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/"
     ],
-    "checkedAt": "2026-12-14T02:18:03.087Z"
+    "checkedAt": "2027-01-02T02:17:25.747Z"
   },
   "https://www.lavoce.info/feed/": {
     "seen": [
+      "https://lavoce.info/archives/116868/perche-leuropa-deve-aprire-la-porta-del-suo-club-climatico/",
+      "https://lavoce.info/archives/116889/il-consenso-verso-lia-dipende-da-chi-investe-in-capitale/",
+      "https://lavoce.info/archives/116886/nel-mediterraneo-occidentale-isole-sorelle-che-si-conoscono-poco/",
+      "https://lavoce.info/archives/116936/salari-in-calo-quota-di-profitti-in-aumento-lo-spazio-per-i-rinnovi-contrattuali/",
+      "https://lavoce.info/archives/116940/la-ricetta-per-il-trasporto-pubblico-e-responsabilizzare-gli-enti-proprietari/",
+      "https://lavoce.info/archives/116921/sistema-elettorale-spagnolo-proporzionale-e-semplice/",
+      "https://lavoce.info/archives/116914/se-in-italia-votassimo-come-gli-spagnoli/",
+      "https://lavoce.info/archives/116882/nuove-regole-sui-prodotti-difettosi-alla-prova-dei-tribunali/",
+      "https://lavoce.info/archives/116965/condoni-e-disastri-una-rincorsa-tutta-italiana/",
+      "https://lavoce.info/archives/116917/il-punto-475/",
+      "https://lavoce.info/archives/116927/la-sanita-la-paghiamo-comunque-noi/",
+      "https://lavoce.info/archives/116849/unanalisi-imparziale-di-fine-legislatura-del-governo-meloni/",
+      "https://lavoce.info/archives/116857/la-struttura-salariale-dei-contratti-collettivi-dipende-da-chi-li-firma/",
+      "https://lavoce.info/archives/116818/perche-la-cina-ci-fa-cosi-tanta-paura/",
+      "https://lavoce.info/archives/116799/il-punto-474/",
+      "https://lavoce.info/archives/116761/neppure-zucman-vuole-la-patrimoniale/",
+      "https://lavoce.info/archives/116762/plusvalenze-sulle-seconde-case-unesenzione-fiscale-da-rivedere/",
+      "https://lavoce.info/archives/116734/leuro-digitale-la-rischiosa-scommessa-della-bce/",
+      "https://lavoce.info/archives/116735/disabilita-e-lavoro-il-divario-nasce-prima-della-disoccupazione/",
+      "https://lavoce.info/archives/116695/prin-datalab-piu-dati-per-finanziare-meglio-la-ricerca/",
+      "https://lavoce.info/archives/116709/il-punto-473/",
+      "https://lavoce.info/archives/116696/per-le-concessioni-idroelettriche-servono-le-gare/",
+      "https://lavoce.info/archives/116685/trump-e-warsh-la-luna-di-miele-e-finita-linflazione-no/",
+      "https://lavoce.info/archives/116686/dopo-antalya-chi-paga-la-transizione/",
       "https://lavoce.info/archives/116634/il-punto-472/",
       "https://lavoce.info/archives/116607/dove-il-sindaco-e-laureato-meno-morti-con-il-covid/",
       "https://lavoce.info/archives/116606/prin-il-treno-passa-ogni-anno-ma-con-pochi-posti/",
@@ -1271,10 +1683,26 @@
       "https://lavoce.info/archives/114881/il-punto-462/",
       "https://lavoce.info/archives/114919/dal-risiko-bancario-alla-sfida-del-mercato-finanziario-unico/"
     ],
-    "checkedAt": "2026-12-14T02:18:06.693Z"
+    "checkedAt": "2027-01-02T02:17:28.824Z"
   },
   "https://www.leparoleelecose.it/?feed=rss2": {
     "seen": [
+      "https://www.leparoleelecose.it/come-stai/",
+      "https://www.leparoleelecose.it/2026-libri-film-canzoni/",
+      "https://www.leparoleelecose.it/2026-la-poesia/",
+      "https://www.leparoleelecose.it/2026-le-idee/",
+      "https://www.leparoleelecose.it/2026-scuola/",
+      "https://www.leparoleelecose.it/borges-paz-e-i-maranza/",
+      "https://www.leparoleelecose.it/scrivere-per-resistere/",
+      "https://www.leparoleelecose.it/sulle-lettere-a-vera/",
+      "https://www.leparoleelecose.it/la-stupidita-nellepoca-dellia/",
+      "https://www.leparoleelecose.it/la-gradiva-gita-nel-desiderio/",
+      "https://www.leparoleelecose.it/the-trees-we-wear/",
+      "https://www.leparoleelecose.it/non-famoso-ma-popolare/",
+      "https://www.leparoleelecose.it/laion-di-riccardo-lombardi/",
+      "https://www.leparoleelecose.it/le-opere-e-i-giorni-9-nadia-terranova/",
+      "https://www.leparoleelecose.it/la-voce-degli-ultimi-awaz-e-khalf/",
+      "https://www.leparoleelecose.it/forme-di-conflittualita/",
       "https://www.leparoleelecose.it/rilkeana/",
       "https://www.leparoleelecose.it/prospettive-e-usi-di-deleuze/",
       "https://www.leparoleelecose.it/riconoscere-la-propria-voce/",
@@ -1316,10 +1744,36 @@
       "https://www.leparoleelecose.it/our-future-is-not-yours/",
       "https://www.leparoleelecose.it/su-scomparire-di-francesca-valente/"
     ],
-    "checkedAt": "2026-12-14T02:18:13.031Z"
+    "checkedAt": "2027-01-02T02:17:33.672Z"
   },
   "https://www.media.inaf.it/feed/": {
     "seen": [
+      "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
+      "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
+      "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
+      "https://www.media.inaf.it/2026/12/30/giovanni-schiaparelli-mario-carpino/",
+      "https://www.media.inaf.it/2026/12/29/svelato-il-mistero-della-laguna/",
+      "https://www.media.inaf.it/2026/12/29/mappa-diplomazia-spaziale/",
+      "https://www.media.inaf.it/2026/12/28/misterioso-anello-cosmico-nascosto-nella-via-lattea/",
+      "https://www.media.inaf.it/2026/12/28/meteorite-vercellese-prisma/",
+      "https://www.media.inaf.it/2026/12/24/tutti-gli-ingredienti-dellatp-in-un-asteroide/",
+      "https://www.media.inaf.it/2026/12/22/gianluca-masi-universo-infinito/",
+      "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/",
+      "https://www.media.inaf.it/2026/12/24/gse-starburst-omega-centauri/",
+      "https://www.media.inaf.it/2026/12/23/hera-cubesat-rocce-vaganti/",
+      "https://www.media.inaf.it/2026/12/23/atlante-galassie-peculiari-vst/",
+      "https://www.media.inaf.it/2026/12/22/prima-luce-micado/",
+      "https://www.media.inaf.it/2026/12/22/quel-luccichio-che-svela-un-oceano/",
+      "https://www.media.inaf.it/2026/12/21/buchi-neri-ringdown-orizzonte/",
+      "https://www.media.inaf.it/2026/12/21/webb-hebe/",
+      "https://www.media.inaf.it/2026/12/18/desi-1917-eso/",
+      "https://www.media.inaf.it/2026/12/17/galassia-ump-dla-1/",
+      "https://www.media.inaf.it/2026/12/16/cento-gw-lvk/",
+      "https://www.media.inaf.it/2026/12/16/lofar-esopianeta/",
+      "https://www.media.inaf.it/2026/12/15/didymos-ombra-dimorphos/",
+      "https://www.media.inaf.it/2026/12/15/burst-x-emri/",
+      "https://www.media.inaf.it/2026/12/14/gravita-repulsiva-interferenza-quantistica/",
+      "https://www.media.inaf.it/2026/12/14/ngc-1333-iras4a-alma/",
       "https://www.media.inaf.it/2026/12/11/durata-abitabilita-venere/",
       "https://www.media.inaf.it/2026/12/11/formazione-solchi-disco-protoplanetario/",
       "https://www.media.inaf.it/2026/12/11/inedita-coppia-cataclismica/",
@@ -1387,10 +1841,14 @@
       "https://www.media.inaf.it/2026/11/06/teg-001-meteorite-marziano/",
       "https://www.media.inaf.it/2026/11/06/meccanismo-antikythera-roma/"
     ],
-    "checkedAt": "2026-12-14T02:18:00.125Z"
+    "checkedAt": "2027-01-02T02:17:23.369Z"
   },
   "https://www.publicbooks.org/feed/": {
     "seen": [
+      "https://www.publicbooks.org/the-ecosystem-exists-as-community-sarah-maclean-and-katie-deane/",
+      "https://www.publicbooks.org/public-picks-2026/",
+      "https://www.publicbooks.org/gulliver-in-the-house-of-hermes/",
+      "https://www.publicbooks.org/maurice-samuels-jewish-assimilation-integration-dreyfus-affair/",
       "https://www.publicbooks.org/voyage-to-monticello/",
       "https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/",
       "https://www.publicbooks.org/can-we-stop-saying-post-9-11-now/",
@@ -1419,10 +1877,15 @@
       "https://www.publicbooks.org/thank-god-for-editors-imbolo-mbue-and-sarah-dimick/",
       "https://www.publicbooks.org/how-to-climb-a-lost-mountain-erik-reece-on-strip-mining-reclamation-and-the-kingdom-of-god/"
     ],
-    "checkedAt": "2026-12-14T02:18:11.371Z"
+    "checkedAt": "2027-01-02T02:17:32.490Z"
   },
   "https://www.quantamagazine.org/feed/": {
     "seen": [
+      "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
       "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
       "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
       "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
@@ -1447,10 +1910,28 @@
       "https://www.quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029/",
       "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"
     ],
-    "checkedAt": "2026-12-14T02:17:54.976Z"
+    "checkedAt": "2027-01-02T02:17:22.032Z"
   },
   "https://www.scienzainrete.it/rss.xml": {
     "seen": [
+      "https://www.scienzainrete.it/articoli/adozioni-internazionali-roux/",
+      "https://www.scienzainrete.it/articoli/prelievo-cnr-fondi-ricerca/",
+      "https://www.scienzainrete.it/articoli/bibliotecarie-cavallo-levatrici-appalachi/",
+      "https://www.scienzainrete.it/articoli/naldini-usare-geni-come-farmaci/",
+      "https://www.scienzainrete.it/articoli/semi-proibiti-corsini-ogm-tea/",
+      "https://www.scienzainrete.it/articoli/artificiale-troppo-artificiale-possibili-danni-ia-soprattutto-scuola/",
+      "https://www.scienzainrete.it/articoli/virus-pergamena-vaiolo-ovino/",
+      "https://www.scienzainrete.it/articoli/classifiche-ospedali-pne-agenas/",
+      "https://www.scienzainrete.it/articoli/comunita-energetiche-data-center-valutazione/",
+      "https://www.scienzainrete.it/articoli/sacchetti-nicotina-rischio-persone-piu-giovani/",
+      "https://www.scienzainrete.it/articoli/regno-gioco-toomey-comportamento-animale/",
+      "https://www.scienzainrete.it/articoli/2026-libri-scelti-scienza-rete/",
+      "https://www.scienzainrete.it/articoli/babele-bibliometria-indice-h/",
+      "https://www.scienzainrete.it/articoli/vietata-riproduzione-genitori-con-la-valigia/",
+      "https://www.scienzainrete.it/articoli/citta-da-reinventare/",
+      "https://www.scienzainrete.it/articoli/quando-decide-diritto-sapere-perche/",
+      "https://www.scienzainrete.it/articoli/lgbtqia-carcere-rapporto-antigone/",
+      "https://www.scienzainrete.it/articoli/penna-algoritmo-scienza-ia/",
       "https://www.scienzainrete.it/articoli/crittografia-intelligenza-artificiale-computer-quantistici/",
       "https://www.scienzainrete.it/articoli/golgi-malaria-cervello-cajal/",
       "https://www.scienzainrete.it/articoli/buco-artico-stazioni-ricerca-russe/",
@@ -1522,7 +2003,7 @@
       "https://www.scienzainrete.it/articoli/data-center-lombardia-comitati/",
       "https://www.scienzainrete.it/articoli/reclutamento-universitario-bibliometria/"
     ],
-    "checkedAt": "2026-12-14T02:17:55.634Z"
+    "checkedAt": "2027-01-02T02:17:22.162Z"
   },
   "https://www.sensesofcinema.com/feed/": {
     "seen": [
@@ -1547,7 +2028,7 @@
       "https://www.sensesofcinema.com/2026/interviews/a-daughter-of-revolution-marta-mateus-on-her-films/",
       "https://www.sensesofcinema.com/2026/cteq/acousmatic-retention-in-anne-marie-mievilles-le-livre-de-marie/"
     ],
-    "checkedAt": "2026-12-14T02:18:10.756Z",
+    "checkedAt": "2027-01-02T02:17:30.232Z",
     "error": "HTTP 403"
   },
   "https://www.theparisreview.org/blog/feed/": {
@@ -1573,6 +2054,26 @@
   },
   "https://www.thetransmitter.org/feed/": {
     "seen": [
+      "https://www.thetransmitter.org/best-of-neuroscience-2026/bradley-roberts/",
+      "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
+      "https://www.thetransmitter.org/best-of-neuroscience-2026/lucina-q-uddin/",
+      "https://www.thetransmitter.org/best-of-neuroscience-2026/linden-parkes/",
+      "https://www.thetransmitter.org/publishing/journal-pulls-paper-on-vaccination-schedules-and-autism/",
+      "https://www.thetransmitter.org/theoretical-neuroscience-podcast/is-the-brain-operating-at-a-critical-point/",
+      "https://www.thetransmitter.org/vision/frontal-cortex-keeps-close-eye-on-visual-signals-in-mice/",
+      "https://www.thetransmitter.org/spectrum/parvalbumin-interneurons-in-context-and-more/",
+      "https://www.thetransmitter.org/molecular-neuroscience/remembering-solomon-snyder-father-of-molecular-neuroscience/",
+      "https://www.thetransmitter.org/best-of-neuroscience-2026/anne-churchland/",
+      "https://www.thetransmitter.org/systems-neuroscience/brain-foundation-model-cuts-across-multiple-modalities/",
+      "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
+      "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
+      "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
+      "https://www.thetransmitter.org/brain-inspired/building-the-tools-to-capture-the-brains-complexity-across-scales/",
+      "https://www.thetransmitter.org/behavioral-neuroscience/remembering-brian-smith-skydiving-neuroethologist-who-revealed-individuality-in-honeybees/",
+      "https://www.thetransmitter.org/glial-cells/glia-helped-grow-larger-brains/",
+      "https://www.thetransmitter.org/spectrum/automating-analysis-of-monkey-behavior-and-more/",
+      "https://www.thetransmitter.org/policy/nih-floats-policy-that-would-require-reporting-rodent-numbers/",
+      "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
       "https://www.thetransmitter.org/publishing/autism-editor-in-chief-deeply-disappointed-and-apologetic-over-vaccination-schedule-paper/",
       "https://www.thetransmitter.org/cognitive-neuroscience/single-neurons-bear-markers-of-complex-thought/",
       "https://www.thetransmitter.org/psychedelics/this-is-your-mitochondria-on-psychedelics/",
@@ -1620,6 +2121,6 @@
       "https://www.thetransmitter.org/science-and-society/public-engagement-can-help-cultivate-support-for-animal-research/",
       "https://www.thetransmitter.org/systems-neuroscience/brain-registers-spatial-location-outside-hippocampus/"
     ],
-    "checkedAt": "2026-12-14T02:18:01.723Z"
+    "checkedAt": "2027-01-02T02:17:24.682Z"
   }
 }

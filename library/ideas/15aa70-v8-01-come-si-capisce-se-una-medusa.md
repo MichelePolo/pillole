@@ -20,15 +20,19 @@ quiz:
   q: Che cosa accadeva il giorno dopo una notte di riposo interrotto?
   a: Le meduse pulsavano meno e rispondevano con minore prontezza agli stimoli.
 deep: La medusa possiede neuroni distribuiti in una rete. I tre indizi considerati dagli studiosi erano la quiete reversibile, la minore prontezza nel rispondere e gli effetti della perdita di riposo il giorno dopo. Presi insieme, permettono di distinguere il sonno da un semplice rallentamento notturno.
+image_subjects:
+  - en:Cassiopea (jellyfish)
+  - en:Jellyfish
 image:
-  key: 480a04a6fb0b05d7fc2d10ac.webp
+  key: 00ca7761bd2464ea7514c0bf.webp
   w: 800
-  h: 533
-  credit: Marco Almbauer
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:Upside-down_jellyfish_(Cassiopea_xamachana).jpg
-  article: en:Cassiopea xamachana
-  subject: Medusa capovolta, Cassiopea xamachana
+  h: 532
+  credit: Dan90266
+  license: CC BY-SA 2.0
+  page: https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg
+  article: en:Jellyfish
+  subject: Chrysaora fuscescens
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.168Z

@@ -22,18 +22,20 @@ quiz:
   q: Perché i pescatori più giovani ricordavano meno specie divenute rare?
   a: Avevano iniziato a pescare quando alcune specie erano già rare. Mancava loro il ricordo di un mare in cui erano abbondanti.
 deep: Anche la memoria dei più anziani aveva un limite. Pochi citarono le ostriche perlifere, benché per secoli nel golfo ci fossero stati banchi abbastanza ricchi da sostenere una pesca commerciale. I banchi erano già crollati intorno al 1940. Per ritrovarne traccia, i ricercatori affiancarono alle interviste le descrizioni dei navigatori del Seicento.
+image_subjects:
+  - it:Golfo di California
+  - it:Pesca
+  - it:Ecologia
 image:
-  key: 8ae2973e3224df34bc736ce8.webp
+  key: f934d66c4f2bd96fb83f5c8b.webp
   w: 800
-  h: 533
-  credit: Nòus · illustrazione generata con IA
-  license: Illustrazione originale
-  page: https://nous.worksonmy.com/img/8ae2973e3224df34bc736ce8.webp
+  h: 991
+  credit: Credit Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC
+  license: Pubblico dominio
+  page: https://commons.wikimedia.org/wiki/File:Gulf_of_California.jpg
   article: it:Golfo di California
-  subject: Due generazioni di pescatori sullo stesso molo
-  focus:
-    x: 0.47
-    y: 0.38
+  subject: Golfo di California
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T06:34:39.590Z

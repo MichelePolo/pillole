@@ -20,6 +20,9 @@ quiz:
   q: Perché la preferenza per le uova fresche rispetto alle tracce non basta a dire dove la vespa deporrà?
   a: La prima prova misurava la direzione scelta. Nella prova di deposizione, il tasso di parassitizzazione risultava simile per uova giovani e meno recenti.
 deep: Tra avvicinarsi a una deposizione e usarla per la propria prole c’è un altro passaggio. Quando gli studiosi hanno confrontato uova di cimice giovani e meno recenti, per la vespa samurai la differenza nel tasso di parassitizzazione non era statisticamente significativa.
+image_subjects:
+  - en:Trissolcus japonicus
+  - en:Trissolcus basalis
 image:
   key: 7f8364a6e5aa45dccd7bec86.webp
   w: 640
@@ -27,9 +30,10 @@ image:
   credit: Elijah Talamas
   license: Pubblico dominio
   page: https://commons.wikimedia.org/wiki/File:Trissolcus_japonicus_Elijah_Talamas.jpg
-  article: it:Trissolcus japonicus
-  subject: Vespa samurai
+  article: en:Trissolcus japonicus
+  subject: Femmina di Trissolcus japonicus
   bg: "#d0d2d7"
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.184Z

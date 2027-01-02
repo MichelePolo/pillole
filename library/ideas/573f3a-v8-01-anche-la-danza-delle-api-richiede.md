@@ -20,15 +20,20 @@ quiz:
   q: Quale errore persisteva nelle api che avevano iniziato a danzare senza esperienza delle danze altrui?
   a: Continuavano a comunicare in modo impreciso la distanza della risorsa, anche dopo aver migliorato la direzione.
 deep: Con l’esperienza le giovani danzatrici miglioravano nella direzione. L’errore nella distanza, invece, durava per tutto il periodo di osservazione. Le api che avevano potuto seguire altre danzatrici prima del debutto erano più precise già alla loro prima esibizione.
+image_subjects:
+  - it:Ape mellifera
+  - en:Waggle dance
 image:
-  key: f227b42cc5b4b2c4e45722d5.webp
+  key: 6a4cb1d39424a74b842e3247.webp
   w: 800
-  h: 633
-  credit: John Severns (Severnjc)
-  license: Pubblico dominio
-  page: https://commons.wikimedia.org/wiki/File:European_honey_bee_extracts_nectar.jpg
-  article: it:Apis mellifera
-  subject: Ape mellifera su un fiore
+  h: 748
+  credit: Own work
+  license: CC BY-SA 2.5
+  page: https://commons.wikimedia.org/wiki/File:Bee_dance.svg
+  article: en:Waggle dance
+  subject: Danza dell'addome
+  bg: "#ffffff"
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.183Z

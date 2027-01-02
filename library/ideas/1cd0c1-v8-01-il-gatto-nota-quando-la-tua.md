@@ -20,6 +20,10 @@ quiz:
   q: Quale spostamento del suono sorprendeva di più i gatti?
   a: Sentire la stessa persona chiamarli all’improvviso da un punto distante dal primo.
 deep: Prima della prova il gatto sentiva il suo nome cinque volte dallo stesso punto. I ricercatori potevano poi cambiare la voce, la posizione o entrambe. Ripetendo l’esperimento con miagolii o suoni privi di voce, lo stesso effetto di sorpresa scompariva.
+image_subjects:
+  - it:Gatto domestico
+  - it:Cognizione animale
+  - it:Altoparlante
 image:
   key: 7ceb86460dca9de0dca01d80.webp
   w: 800
@@ -28,7 +32,8 @@ image:
   license: CC BY-SA 3.0
   page: https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg
   article: it:Felis silvestris catus
-  subject: Gatto domestico
+  subject: Gatto soriano
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.152Z

@@ -20,6 +20,9 @@ quiz:
   q: Quale parte dell’orecchio interno partecipa alla percezione delle vibrazioni nel geco tokay?
   a: Il sacculo, che invia informazioni sulle vibrazioni a bassa frequenza a una via nervosa uditiva.
 deep: Il segnale passa per un gruppo preciso di neuroni e poi raggiunge il mesencefalo. Un gruppo simile esiste anche in serpenti e tuatara. La sua presenza suggerisce dove cercare una sensibilità alle vibrazioni in altri rettili, ancora da verificare specie per specie.
+image_subjects:
+  - it:Gekko gecko
+  - en:Tokay gecko
 image:
   key: 90746058b174588c9444384a.webp
   w: 800
@@ -29,6 +32,7 @@ image:
   page: https://commons.wikimedia.org/wiki/File:Tokay_gecko_(Gekko_gecko)_(cropped).jpg
   article: it:Gekko gecko
   subject: Geco tokay
+  subject_by: model
 prompt_version: v8
 model: redazione-assistita
 created: 2026-12-22T12:47:17.178Z
