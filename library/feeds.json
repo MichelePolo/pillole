@@ -40,10 +40,11 @@
       "https://aeon.co/essays/how-to-use-physics-to-make-sense-of-the-messiness-of-life",
       "https://aeon.co/essays/the-psychology-of-separating-church-and-state"
     ],
-    "checkedAt": "2027-01-01T02:17:28.710Z"
+    "checkedAt": "2027-01-02T02:17:26.544Z"
   },
   "https://antirez.com/rss": {
     "seen": [
+      "http://antirez.com/news/100",
       "http://antirez.com/news/101",
       "http://antirez.com/news/102",
       "http://antirez.com/news/103",
@@ -112,7 +113,7 @@
       "http://antirez.com/news/164",
       "http://antirez.com/news/167"
     ],
-    "checkedAt": "2027-01-01T02:17:20.990Z"
+    "checkedAt": "2027-01-02T02:17:19.141Z"
   },
   "https://chalkdustmagazine.com/feed/": {
     "seen": [
@@ -127,10 +128,11 @@
       "https://chalkdustmagazine.com/read/issue-24/",
       "https://chalkdustmagazine.com/interviews/in-conversation-with-alex-bellos/"
     ],
-    "checkedAt": "2027-01-01T02:17:27.633Z"
+    "checkedAt": "2027-01-02T02:17:25.401Z"
   },
   "https://daily.jstor.org/feed/": {
     "seen": [
+      "https://daily.jstor.org/the-entangled-world-of-mangroves/",
       "https://daily.jstor.org/keeping-time-a-new-years-collection/",
       "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
       "https://daily.jstor.org/the-masculinity-of-debt/",
@@ -181,10 +183,11 @@
       "https://daily.jstor.org/the-rise-and-fall-of-shanghais-sing-song-girls/",
       "https://daily.jstor.org/how-the-phone-book-taught-america-to-ask-for-answers/"
     ],
-    "checkedAt": "2027-01-01T02:17:29.434Z"
+    "checkedAt": "2027-01-02T02:17:27.271Z"
   },
   "https://danluu.com/atom.xml": {
     "seen": [
+      "https://danluu.com/hiring-lemons/",
       "https://danluu.com/programming-books/",
       "https://danluu.com/hn-comments/",
       "https://danluu.com/web-bloat/",
@@ -253,7 +256,7 @@
       "https://danluu.com/zitron/",
       "https://danluu.com/ambitious/"
     ],
-    "checkedAt": "2027-01-01T02:17:23.863Z"
+    "checkedAt": "2027-01-02T02:17:21.626Z"
   },
   "https://feeds.aps.org/rss/recent/physics.xml": {
     "seen": [
@@ -264,6 +267,8 @@
   },
   "https://interlude.hk/feed/": {
     "seen": [
+      "https://interlude.hk/khrushchevs-piano-by-caroline-swinburne/",
+      "https://interlude.hk/fanny-mendelssohn-hensel-january-dreams/",
       "https://interlude.hk/the-vienna-new-years-concert-2027-the-russian-question/",
       "https://interlude.hk/graham-ross-british-conductor/",
       "https://interlude.hk/8-of-the-best-unaccompanied-violin-duets-of-all-time/",
@@ -339,7 +344,7 @@
       "https://interlude.hk/how-well-do-you-know-chopin-10-question-quiz/",
       "https://interlude.hk/arthur-honegger-died-on-november-27-1955-five-symphonies-sounds-of-a-troubled-world/"
     ],
-    "checkedAt": "2027-01-01T02:17:38.699Z"
+    "checkedAt": "2027-01-02T02:17:37.341Z"
   },
   "https://lilianweng.github.io/index.xml": {
     "seen": [
@@ -397,10 +402,11 @@
       "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
       "https://lilianweng.github.io/posts/2026-07-04-harness/"
     ],
-    "checkedAt": "2027-01-01T02:17:21.322Z"
+    "checkedAt": "2027-01-02T02:17:19.350Z"
   },
   "https://maddmaths.simai.eu/feed/": {
     "seen": [
+      "https://maddmaths.simai.eu/divulgazione/rubriche/dialogo-numeri-primi/dialogo-sui-numeri-primi-11/",
       "https://maddmaths.simai.eu/divulgazione/rubriche/l-editoriale/il-2026-di-maddmaths/",
       "https://maddmaths.simai.eu/divulgazione/humath/diario-da-bergen-la-matematica-dopo-lia-humath-project/",
       "https://maddmaths.simai.eu/divulgazione/rubriche/la-lente-matematica/la-serie-a-alla-pausa-natalizia/",
@@ -479,7 +485,7 @@
       "https://maddmaths.simai.eu/divulgazione/codogno-il-non-praticante/mai-fidarsi-di-una-risposta-semplice/",
       "https://maddmaths.simai.eu/news-2/quasi-risolta-la-congettura-di-graham/"
     ],
-    "checkedAt": "2027-01-01T02:17:24.672Z"
+    "checkedAt": "2027-01-02T02:17:22.292Z"
   },
   "https://musicologynow.org/feed/": {
     "seen": [
@@ -496,7 +502,7 @@
       "https://musicologynow.org/listening-for-foremothers-in-rosalias-lux/",
       "https://musicologynow.org/out-of-the-lab/"
     ],
-    "checkedAt": "2027-01-01T02:17:36.797Z"
+    "checkedAt": "2027-01-02T02:17:36.024Z"
   },
   "https://nmbx.newmusicusa.org/feed/": {
     "seen": [
@@ -511,10 +517,12 @@
       "https://newmusicusa.org/nmbx/five-years-five-reflections/",
       "https://newmusicusa.org/nmbx/how-music-can-make-a-city-the-louisville-example/"
     ],
-    "checkedAt": "2027-01-01T02:17:40.276Z"
+    "checkedAt": "2027-01-02T02:17:39.357Z"
   },
   "https://physicsworld.com/feed/": {
     "seen": [
+      "https://physicsworld.com/a/martian-volcanos-may-be-dormant-not-extinct/",
+      "https://physicsworld.com/a/scientists-condemn-us-approval-for-ai-data-centre-in-space/",
       "https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/",
       "https://physicsworld.com/a/generalized-entropy-framework-extends-the-foundations-of-thermodynamics/",
       "https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/",
@@ -618,7 +626,7 @@
       "https://physicsworld.com/a/quantum-information-reveals-limits-of-neutrino-flavour-measurements/",
       "https://physicsworld.com/a/quiz-of-the-week-what-is-the-name-of-the-committee-that-seeks-to-get-stem-educated-democrats-into-office/"
     ],
-    "checkedAt": "2027-01-01T02:17:25.209Z"
+    "checkedAt": "2027-01-02T02:17:22.759Z"
   },
   "https://plato.stanford.edu/rss/sep.xml": {
     "seen": [
@@ -702,7 +710,7 @@
       "https://plato.stanford.edu/entries/consequentializing/",
       "https://plato.stanford.edu/entries/closure-epistemic/"
     ],
-    "checkedAt": "2027-01-01T02:17:28.517Z"
+    "checkedAt": "2027-01-02T02:17:26.302Z"
   },
   "https://plus.maths.org/content/rss.xml": {
     "seen": [
@@ -717,7 +725,7 @@
       "https://plus.maths.org/international-congress-mathematicians-2026",
       "https://plus.maths.org/how-understanding-risk-empowers-communities"
     ],
-    "checkedAt": "2027-01-01T02:17:26.258Z"
+    "checkedAt": "2027-01-02T02:17:23.767Z"
   },
   "https://psyche.co/feed": {
     "seen": [
@@ -775,10 +783,11 @@
       "https://psyche.co/turning-points/my-er-regulars-spat-at-me-and-opened-my-mind",
       "https://psyche.co/turning-points/how-a-revelation-at-home-made-me-rethink-delusion"
     ],
-    "checkedAt": "2027-01-01T02:17:29.065Z"
+    "checkedAt": "2027-01-02T02:17:26.897Z"
   },
   "https://publicdomainreview.org/rss.xml": {
     "seen": [
+      "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
       "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
       "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
       "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
@@ -882,11 +891,12 @@
       "https://publicdomainreview.org/collection/zetetic-astronomy",
       "https://publicdomainreview.org/collection/marian-wawrzeniecki"
     ],
-    "checkedAt": "2027-01-01T02:17:33.315Z",
-    "error": "fetch failed"
+    "checkedAt": "2027-01-02T02:17:31.980Z"
   },
   "https://quinlan.it/feed/": {
     "seen": [
+      "https://quinlan.it/2027/01/01/paspocalypse/",
+      "https://quinlan.it/2027/01/01/million-dollar-baby/",
       "https://quinlan.it/2026/12/31/mina-tannenbaum/",
       "https://quinlan.it/2026/12/31/uscite-in-sala-31-dicembre-2026/",
       "https://quinlan.it/2026/12/31/mezzogiorno-e-mezzo-di-fuoco/",
@@ -981,10 +991,11 @@
       "https://quinlan.it/2026/11/06/rocky-ii/",
       "https://quinlan.it/2026/11/05/25-missione-hydra/"
     ],
-    "checkedAt": "2027-01-01T02:17:35.798Z"
+    "checkedAt": "2027-01-02T02:17:34.878Z"
   },
   "https://simonwillison.net/atom/entries/": {
     "seen": [
+      "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
       "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -1012,7 +1023,7 @@
       "https://simonwillison.net/2026/Oct/12/python-3-15/",
       "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
     ],
-    "checkedAt": "2027-01-01T02:17:19.481Z"
+    "checkedAt": "2027-01-02T02:17:18.406Z"
   },
   "https://theconversation.com/profiles/nello-cristianini-241151/articles.atom": {
     "seen": [
@@ -1024,7 +1035,7 @@
       "https://theconversation.com/eu-approves-draft-law-to-regulate-ai-heres-how-it-will-work-205672",
       "https://theconversation.com/ai-could-soon-be-making-major-scientific-discoveries-a-machine-could-even-win-a-nobel-prize-one-day-243996"
     ],
-    "checkedAt": "2027-01-01T02:17:24.283Z"
+    "checkedAt": "2027-01-02T02:17:21.930Z"
   },
   "https://thegradient.pub/rss/": {
     "seen": [
@@ -1044,10 +1055,11 @@
       "https://thegradient.pub/dialog/",
       "https://thegradient.pub/virtue-ethics-ai-alignment/"
     ],
-    "checkedAt": "2027-01-01T02:17:22.358Z"
+    "checkedAt": "2027-01-02T02:17:20.897Z"
   },
   "https://www.agendadigitale.eu/feed/": {
     "seen": [
+      "https://www.agendadigitale.eu/sicurezza/nis2-quali-incidenti-segnalare-dal-1-gennaio-e-come-evitare-sanzioni/",
       "https://www.agendadigitale.eu/cultura-digitale/wamo-conto-aziendale-zero-spese-iban-europeo/",
       "https://www.agendadigitale.eu/infrastrutture/cloud-della-pa-perche-il-psn-conviene-ai-soci-anche-se-e-in-perdita/",
       "https://www.agendadigitale.eu/infrastrutture/la-corsa-mondiale-alla-fibra-ottica-per-lai-che-insegna-allitalia-il-caso-prysmian/",
@@ -1116,10 +1128,11 @@
       "https://www.agendadigitale.eu/industry-4-0/elezioni-usa-gli-effetti-su-digitale-e-ai-che-vedremo-anche-in-europa/",
       "https://www.agendadigitale.eu/quantum-computing/quantum-protagonisti/planckian-e-i-qubit-superconduttivi-tecnologia-e-obiettivi/"
     ],
-    "checkedAt": "2027-01-01T02:17:21.090Z"
+    "checkedAt": "2027-01-02T02:17:19.244Z"
   },
   "https://www.cinefiliaritrovata.it/feed/": {
     "seen": [
+      "https://www.cinefiliaritrovata.it/the-debut-nella-restaurazione-della-maschera/",
       "https://www.cinefiliaritrovata.it/il-meglio-del-2026-secondo-i-redattori/",
       "https://www.cinefiliaritrovata.it/i-migliori-film-del-2025-2-2-2/",
       "https://www.cinefiliaritrovata.it/la-favola-concreta-di-la-vita-e-meravigliosa/",
@@ -1153,10 +1166,12 @@
       "https://www.cinefiliaritrovata.it/junk-e-la-ballata-dello-slacker/",
       "https://www.cinefiliaritrovata.it/il-cile-di-helvio-soto/"
     ],
-    "checkedAt": "2027-01-01T02:17:37.287Z"
+    "checkedAt": "2027-01-02T02:17:36.668Z"
   },
   "https://www.dailyartmagazine.com/feed/": {
     "seen": [
+      "https://www.dailyartmagazine.com/10-places-from-iconic-paintings-to-visit-in-france/",
+      "https://www.dailyartmagazine.com/artsy-new-years-resolutions/",
       "https://www.dailyartmagazine.com/masterpiece-story-self-portrait-with-bandaged-ear-by-vincent-van-gogh/",
       "https://www.dailyartmagazine.com/hell-hath-no-fury-the-merry-murderesses-of-early-modern-art/",
       "https://www.dailyartmagazine.com/10-japanese-shunga-that-will-shock-you/",
@@ -1230,10 +1245,12 @@
       "https://www.dailyartmagazine.com/10-masterpieces-for-dailyart-apps-birthday/",
       "https://www.dailyartmagazine.com/holiday-season-is-coming-5-beautiful-christmas-cards/"
     ],
-    "checkedAt": "2027-01-01T02:17:36.927Z"
+    "checkedAt": "2027-01-02T02:17:36.292Z"
   },
   "https://www.doppiozero.com/rss.xml": {
     "seen": [
+      "https://www.doppiozero.com/anna-jermolaewa-loggetto-come-prisma",
+      "https://www.doppiozero.com/krasznahorkai-un-dittico",
       "https://www.doppiozero.com/sperare-o-di-sperare",
       "https://www.doppiozero.com/il-libro-perduto-di-antonin-artaud",
       "https://www.doppiozero.com/fjord-interrogare-il-disagio",
@@ -1388,10 +1405,11 @@
       "https://www.doppiozero.com/il-gatto-selvatico-2-era-nato-per-il-cinema",
       "https://www.doppiozero.com/lascaux-il-rettangolo-originario"
     ],
-    "checkedAt": "2027-01-01T02:17:32.327Z"
+    "checkedAt": "2027-01-02T02:17:30.128Z"
   },
   "https://www.ilpost.it/scienza/feed/": {
     "seen": [
+      "https://www.ilpost.it/2026/12/31/rete-ovarii-ricercatrice-vestigiale-anbarci/",
       "https://www.ilpost.it/2026/12/30/stazione-spaziale-internazionale-guasto-risolto-sistema-raffreddamento/",
       "https://www.ilpost.it/2026/12/29/colorado-omicidio-1970-test-dna/",
       "https://www.ilpost.it/2026/12/28/meteorite-vercelli-dicembre-2026/",
@@ -1462,7 +1480,7 @@
       "https://www.ilpost.it/2026/10/30/posto-sicuro-treno/",
       "https://www.ilpost.it/2026/11/03/dentifricio-brufoli-serve-danni/"
     ],
-    "checkedAt": "2027-01-01T02:17:24.764Z"
+    "checkedAt": "2027-01-02T02:17:22.380Z"
   },
   "https://www.iltascabile.com/feed/": {
     "seen": [
@@ -1509,10 +1527,11 @@
       "https://www.iltascabile.com/linguaggi/fauna-cadaverica-controculture/",
       "https://www.iltascabile.com/linguaggi/sogno-carnevale-rimosso/"
     ],
-    "checkedAt": "2027-01-01T02:17:31.281Z"
+    "checkedAt": "2027-01-02T02:17:29.062Z"
   },
   "https://www.johndcook.com/blog/feed/": {
     "seen": [
+      "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
       "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
       "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
       "https://www.johndcook.com/blog/2026/12/29/site-updates/",
@@ -1551,7 +1570,7 @@
       "https://www.johndcook.com/blog/2026/11/27/triangles-without-pentagons/",
       "https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/"
     ],
-    "checkedAt": "2027-01-01T02:17:27.966Z"
+    "checkedAt": "2027-01-02T02:17:25.747Z"
   },
   "https://www.lavoce.info/feed/": {
     "seen": [
@@ -1664,7 +1683,7 @@
       "https://lavoce.info/archives/114881/il-punto-462/",
       "https://lavoce.info/archives/114919/dal-risiko-bancario-alla-sfida-del-mercato-finanziario-unico/"
     ],
-    "checkedAt": "2027-01-01T02:17:30.995Z"
+    "checkedAt": "2027-01-02T02:17:28.824Z"
   },
   "https://www.leparoleelecose.it/?feed=rss2": {
     "seen": [
@@ -1725,10 +1744,11 @@
       "https://www.leparoleelecose.it/our-future-is-not-yours/",
       "https://www.leparoleelecose.it/su-scomparire-di-francesca-valente/"
     ],
-    "checkedAt": "2027-01-01T02:17:35.096Z"
+    "checkedAt": "2027-01-02T02:17:33.672Z"
   },
   "https://www.media.inaf.it/feed/": {
     "seen": [
+      "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
       "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
       "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
       "https://www.media.inaf.it/2026/12/30/giovanni-schiaparelli-mario-carpino/",
@@ -1821,7 +1841,7 @@
       "https://www.media.inaf.it/2026/11/06/teg-001-meteorite-marziano/",
       "https://www.media.inaf.it/2026/11/06/meccanismo-antikythera-roma/"
     ],
-    "checkedAt": "2027-01-01T02:17:25.803Z"
+    "checkedAt": "2027-01-02T02:17:23.369Z"
   },
   "https://www.publicbooks.org/feed/": {
     "seen": [
@@ -1857,7 +1877,7 @@
       "https://www.publicbooks.org/thank-god-for-editors-imbolo-mbue-and-sarah-dimick/",
       "https://www.publicbooks.org/how-to-climb-a-lost-mountain-erik-reece-on-strip-mining-reclamation-and-the-kingdom-of-god/"
     ],
-    "checkedAt": "2027-01-01T02:17:33.800Z"
+    "checkedAt": "2027-01-02T02:17:32.490Z"
   },
   "https://www.quantamagazine.org/feed/": {
     "seen": [
@@ -1890,7 +1910,7 @@
       "https://www.quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029/",
       "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"
     ],
-    "checkedAt": "2027-01-01T02:17:24.382Z"
+    "checkedAt": "2027-01-02T02:17:22.032Z"
   },
   "https://www.scienzainrete.it/rss.xml": {
     "seen": [
@@ -1983,7 +2003,7 @@
       "https://www.scienzainrete.it/articoli/data-center-lombardia-comitati/",
       "https://www.scienzainrete.it/articoli/reclutamento-universitario-bibliometria/"
     ],
-    "checkedAt": "2027-01-01T02:17:24.527Z"
+    "checkedAt": "2027-01-02T02:17:22.162Z"
   },
   "https://www.sensesofcinema.com/feed/": {
     "seen": [
@@ -2008,7 +2028,7 @@
       "https://www.sensesofcinema.com/2026/interviews/a-daughter-of-revolution-marta-mateus-on-her-films/",
       "https://www.sensesofcinema.com/2026/cteq/acousmatic-retention-in-anne-marie-mievilles-le-livre-de-marie/"
     ],
-    "checkedAt": "2027-01-01T02:17:32.449Z",
+    "checkedAt": "2027-01-02T02:17:30.232Z",
     "error": "HTTP 403"
   },
   "https://www.theparisreview.org/blog/feed/": {
@@ -2101,6 +2121,6 @@
       "https://www.thetransmitter.org/science-and-society/public-engagement-can-help-cultivate-support-for-animal-research/",
       "https://www.thetransmitter.org/systems-neuroscience/brain-registers-spatial-location-outside-hippocampus/"
     ],
-    "checkedAt": "2027-01-01T02:17:26.931Z"
+    "checkedAt": "2027-01-02T02:17:24.682Z"
   }
 }
